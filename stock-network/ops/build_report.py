@@ -382,7 +382,7 @@ def build():
         "insider": insider, "earn": earn, "divergences": divergences,
         "waves": waves, "wave_notes": wave_notes, "n_universe": len(universe.get("tickers", [])),
         "learner_reports": len((learner_idx or {}).get("reports", [])),
-        "gaps": gaps, "base_date": base,
+        "gaps": gaps, "base_date": base, "edges_all": edges_all,
     }
 
 
@@ -442,8 +442,52 @@ def render_cards(D):
 <p class="thesis">{e(p.get("thesis"))}</p>
 <dl class="kv"><dt>Catalyst</dt><dd>{e(p.get("catalyst"))}</dd><dt>Risk</dt><dd>{e(p.get("risk"))}</dd>
 <dt>Cluster</dt><dd>cluster {e(p.get("cluster"))}</dd></dl>
-<ul class="hyp">{hyps}</ul></article>''')
+<ul class="hyp">{hyps}</ul>{reasoning(D, p)}</article>''')
     return "".join(out)
+
+
+SIG_LABEL = {"momentum_12_1": "12-1 month momentum", "analyst_upside": "Analyst upside", "llm_conviction": "agy conviction",
+             "quality": "Quality", "customer_spillover": "Customer spillover"}
+
+
+def reasoning(D, p):
+    """Expandable full reasoning: how the score was built, why this weight, links to the other picks."""
+    plan, t = D["plan"], p["ticker"]
+    sc = p.get("scores") or {}
+    sw = (plan.get("model_config_snapshot") or {}).get("signal_weights") or {}
+    cand = sorted(plan.get("candidates_considered", []), key=lambda c: -(fnum(c.get("composite")) or 0))
+    rank = next((i + 1 for i, c in enumerate(cand) if c["ticker"] == t), None)
+    rows = "".join(
+        f'<tr><td>{e(SIG_LABEL.get(k, k))}</td><td class="num">{(fnum(sc.get(k)) or 0):+.2f}</td><td class="num">{w:.2f}</td>'
+        f'<td class="num">{w * (fnum(sc.get(k)) or 0):+.2f}</td></tr>'
+        for k, w in sorted(sw.items(), key=lambda kv: -abs(kv[1] * (fnum(sc.get(kv[0])) or 0))) if k in sc)
+    if fnum(sc.get("insider_bonus")):
+        rows += f'<tr><td>Insider buying bonus</td><td></td><td></td><td class="num">{fnum(sc["insider_bonus"]):+.2f}</td></tr>'
+    rows += f'<tr><th>Composite</th><td></td><td></td><th class="num">{(fnum(p.get("composite")) or 0):+.2f}</th></tr>'
+    sz = plan.get("sizing") or {}
+    v = next((x for x in sz.get("views") or [] if x.get("ticker") == t and x.get("src") == "composite"), None)
+    post = (sz.get("posterior_annual") or {}).get(t)
+    maxw = (plan.get("model_config_snapshot") or {}).get("max_weight") or 0
+    wtxt = (f'Black-Litterman max-Sharpe sizing turned the composite into a view of {v["q"] * 100:.0f}% a year at confidence {v["conf"]:.2f} '
+            f'(more agy conviction, more confidence). Blended with how all {len(D["positions"])} picks move together, the model expects '
+            f'{(post or 0) * 100:.0f}% a year, so the target weight is {(fnum(p.get("weight")) or 0) * 100:.1f}% (cap {maxw * 100:.0f}%); '
+            f'whole shares make it {p.get("shares")} shares.') if v else ""
+    held = set(D["picks"])
+    links = []
+    for x in D.get("edges_all", []):
+        a, b = x.get("from"), x.get("to")
+        if t in (a, b) and (b if a == t else a) in held:
+            links.append(f'<li><strong>{e(a)} to {e(b)}</strong> <span class="tag">{e(x.get("type"))}, {e(x.get("strength"))}</span> '
+                         f'{e((x.get("what") or x.get("role") or "")[:240])}</li>')
+    ed = sc.get("earnings_date")
+    return (f'<details class="why"><summary>Full reasoning</summary>'
+            f'<p class="chk">Rank {rank} of {len(cand)} candidates by composite score; agy conviction {p.get("conviction")}.'
+            + (f' Reports earnings {e(ed)}, inside the month.' if ed else "") + '</p>'
+            f'<h4>How the score was built</h4><p class="chk">Each signal is a z-score against the whole universe (0 is average, +3 is the top). Weight times score is its contribution.</p>'
+            f'<table class="sig"><thead><tr><th>Signal</th><th class="num">z</th><th class="num">weight</th><th class="num">adds</th></tr></thead><tbody>{rows}</tbody></table>'
+            + (f'<h4>Why this weight</h4><p>{e(wtxt)}</p>' if wtxt else "")
+            + f'<h4>Links to other picks</h4><ul class="lk">{"".join(links[:8]) or "<li>No researched link to another pick.</li>"}</ul>'
+            '</details>')
 
 
 def render_strongest(D):
@@ -575,7 +619,7 @@ TOOL_GROUPS = [
          "Carry returns, features, z-scores and the equal-weight TECH100 index; everything in the pipeline passes through them.",
          "All collectors and the engine", "BSD-3-Clause", "https://pandas.pydata.org"),
         ("SciPy", ("scipy",), "Scientific computing library.",
-         "Hierarchical clustering of the correlation matrix, so the picks cannot all come from one crowded cluster.",
+         "Hierarchical clustering of the correlation matrix, which labels groups of look-alike stocks in the plan.",
          "engine/recommend (scipy.cluster)", "BSD-3-Clause", "https://scipy.org"),
         ("PyPortfolioOpt", ("PyPortfolioOpt", "pyportfolioopt"), "Portfolio optimisation library.",
          "Black-Litterman with Idzorek confidences, Ledoit-Wolf covariance, an efficient frontier with cluster caps, and discrete share allocation.",
@@ -850,6 +894,7 @@ svg text{font-family:var(--sans);font-size:13px;fill:var(--muted)}
 .bar i{display:block;height:100%;background:var(--pink);border-radius:2px}
 .chip{display:inline-block;border:1px solid var(--rule);border-radius:999px;padding:0 9px;font-size:var(--t4);line-height:22px;color:var(--ink);white-space:nowrap;background:var(--card)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:18px}
+.why{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}.why summary{cursor:pointer;font-weight:600}.why h4{margin:12px 0 4px;font-size:14px}.why p{margin:4px 0}.sig{border-collapse:collapse;width:100%;font-size:13.5px}.sig td,.sig th{padding:3px 6px 3px 0;text-align:left}.sig .num{text-align:right}.why .lk{padding-left:18px;margin:4px 0}.why .lk li{margin:4px 0;font-size:13.5px}
 .card{min-width:0;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:16px}
 .card header{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .card header>div{min-width:0}
@@ -997,7 +1042,7 @@ details p{max-width:72ch;margin-top:8px}
 <div class="route">
 <div class="st"><b>Collect</b>Prices, filings, events and news for every name.</div>
 <div class="st"><b>Graph</b>Supply-chain links researched, merged and scored.</div>
-<div class="st"><b>Recommend</b>Score, pick across clusters, size, whole shares.</div>
+<div class="st"><b>Recommend</b>Score, pick the 12 strongest names agy backs, size, whole shares.</div>
 <div class="st"><b>Track</b>Mark the plan to market against SPY, QQQ, SOXX.</div>
 <div class="st"><b>Learn</b>Attribution and signal tests; bounded weight changes.</div>
 <div class="st"><b>Archive</b>Ledger and equity curve from $30,000.</div>

@@ -141,6 +141,65 @@ def plan_svg(cur):
     return f'<svg viewBox="0 0 {W} {h}" class="plan" role="img" aria-label="Plan weights">{head}{"".join(rows)}</svg>'
 
 
+SIG_LABEL = {"momentum_12_1": "12-1 month momentum", "analyst_upside": "Analyst upside", "llm_conviction": "agy conviction",
+             "quality": "Quality", "customer_spillover": "Customer spillover"}
+
+
+def why_html(cur, graph):
+    """Full reasoning for each position: agy thesis, catalyst, risk, signal build-up, weight, links to other picks, checks."""
+    pos = sorted(cur.get("positions", []), key=lambda p: -p.get("weight", 0))
+    if not pos:
+        return ""
+    sw = (cur.get("model_config_snapshot") or {}).get("signal_weights") or {}
+    cand = sorted(cur.get("candidates_considered", []), key=lambda c: -(c.get("composite") or 0))
+    rank = {c["ticker"]: i + 1 for i, c in enumerate(cand)}
+    views = {v["ticker"]: v for v in (cur.get("sizing") or {}).get("views") or [] if v.get("src") == "composite"}
+    post = (cur.get("sizing") or {}).get("posterior_annual") or {}
+    maxw = (cur.get("model_config_snapshot") or {}).get("max_weight")
+    nodes = graph.get("nodes", {}) if isinstance(graph.get("nodes"), dict) else {}
+    held = {p["ticker"] for p in pos}
+    out = []
+    for p in pos:
+        t = p["ticker"]
+        sc = p.get("scores") or {}
+        rows = "".join(
+            f'<tr><td>{E(SIG_LABEL.get(k, k))}</td><td class="r">{sc.get(k, 0):+.2f}</td><td class="r">{w:.2f}</td><td class="r">{w * sc.get(k, 0):+.2f}</td></tr>'
+            for k, w in sorted(sw.items(), key=lambda kv: -abs(kv[1] * sc.get(kv[0], 0))) if k in sc)
+        if sc.get("insider_bonus"):
+            rows += f'<tr><td>Insider buying bonus</td><td></td><td></td><td class="r">{sc["insider_bonus"]:+.2f}</td></tr>'
+        rows += f'<tr class="tot"><td>Composite score</td><td></td><td></td><td class="r">{p.get("composite", 0):+.2f}</td></tr>'
+        v = views.get(t)
+        wtxt = (f'Black-Litterman max-Sharpe sizing. The composite score became a view of {v["q"]*100:.0f}% a year with confidence {v["conf"]:.2f} '
+                f'(higher agy conviction means more confidence); after blending with the covariance of all {len(pos)} picks the model expects '
+                f'{post.get(t, 0)*100:.0f}% a year, giving a target weight of {p["weight"]*100:.1f}% (cap {maxw*100:.0f}%). '
+                f'Whole shares make it {p.get("shares")} shares, ${p.get("dollars", 0):,.0f}, {p.get("actual_weight", 0)*100:.1f}% of capital.') if v else ""
+        links = []
+        for e_ in graph.get("edges", []):
+            a, b = e_.get("from"), e_.get("to")
+            if t not in (a, b):
+                continue
+            o = b if a == t else a
+            if o in held:
+                links.append((0, f'<li><b>{E(a)} &rarr; {E(b)}</b> <span class="muted">{E(e_.get("type") or "")}, {E(e_.get("strength") or "")}</span>: {E((e_.get("what") or e_.get("role") or "")[:260])}</li>'))
+        links = "".join(x for _, x in links[:8]) or '<li class="muted">No researched link to another pick.</li>'
+        hy = "".join(f'<li>{E(h.get("text") or "")} <span class="muted">Check: {E(h.get("check") or "")}</span></li>' for h in p.get("hypotheses") or [])
+        ed = sc.get("earnings_date")
+        name = (nodes.get(t) or {}).get("company") or ""
+        out.append(
+            f'<details class="why" id="why-{E(t)}"><summary><b>{E(t)}</b> {E(name)} <span class="muted">{p["weight"]*100:.1f}% &middot; '
+            f'agy conviction {p.get("conviction")} &middot; rank {rank.get(t, "?")} of {len(cand)} by score</span></summary>'
+            f'<div class="whyb"><h4>Why agy backs it</h4><p>{E(p.get("thesis") or "")}</p>'
+            f'<p><b>Catalyst:</b> {E(p.get("catalyst") or "n/a")}</p><p><b>Main risk:</b> {E(p.get("risk") or "n/a")}</p>'
+            + (f'<p><b>Earnings:</b> {E(ed)} falls inside the month, so expect a bigger move either way.</p>' if ed else "")
+            + f'<h4>How the score was built</h4><p class="muted">Each signal is a z-score against the whole universe (0 = average, +3 = top); weight &times; score = contribution.</p>'
+            f'<table class="sig"><tr><th>Signal</th><th class="r">z-score</th><th class="r">weight</th><th class="r">contribution</th></tr>{rows}</table>'
+            + (f'<h4>Why this weight</h4><p>{E(wtxt)}</p>' if wtxt else "")
+            + f'<h4>Supply-chain links to other picks</h4><ul>{links}</ul>'
+            + (f'<h4>How the call gets checked at month end</h4><ul>{hy}</ul>' if hy else "")
+            + '</div></details>')
+    return '<div class="whys"><h3>Why each stock is in the plan</h3>' + "".join(out) + '</div>'
+
+
 # ---------------------------------------------------------------- backtest
 def backtest_svg(bt):
     if not bt:
@@ -387,6 +446,7 @@ h3{font:600 20px/1.2 var(--f);margin:0 0 12px}
 .plan .tk{fill:var(--ink);font:600 15px var(--f)}.plan .bar{fill:var(--copper)}.plan .v{fill:#C9D6E6;font:13.5px var(--f)}
 .plan .cv{fill:var(--fog);font:13.5px var(--f)}.ax{fill:var(--fog);font:12.5px var(--f)}.plan .pr:hover .bar{fill:#F2C38A}
 .stat{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 22px}.stat dt{color:var(--fog)}.stat dd{margin:0}
+.whys{margin-top:36px}.whys h3{font-size:22px;margin-bottom:10px}.why{border-top:1px solid var(--trace);padding:12px 0}.why summary{cursor:pointer;font-size:16px}.whyb{max-width:62em;padding:6px 0 4px 2px;color:#C9D6E6}.whyb h4{margin:16px 0 4px;color:var(--ink);font-size:15px}.whyb p{margin:4px 0}.whyb ul{margin:4px 0;padding-left:20px}.whyb li{margin:3px 0}.sig{border-collapse:collapse;margin-top:6px;font-size:14px}.sig td,.sig th{padding:3px 12px 3px 0;text-align:left}.whys .muted{color:var(--fog)}.sig .r{text-align:right}.sig .tot td{border-top:1px solid var(--trace);font-weight:600}
 .quote{border-left:2px solid var(--copper);padding:2px 0 2px 16px;color:#C9D6E6;font-size:15px;max-width:40em}
 .bt .grid,.sched .grid{stroke:var(--trace);stroke-width:1}.bt .oos{fill:#183049}.curve{fill:none;stroke-width:2.4;stroke-linejoin:round}
 .lend{font:600 13px var(--f)}
@@ -426,7 +486,7 @@ function focus(t){net.classList.add('focus');const nb=new Set([t]);
 function clear(){net.classList.remove('focus');lines.forEach(l=>l.classList.remove('on'));nodes.forEach(n=>n.classList.remove('on'));if(card)card.innerHTML=base}
 nodes.forEach(n=>{n.addEventListener('mouseenter',()=>focus(n.dataset.t));n.addEventListener('click',()=>focus(n.dataset.t))});
 net.addEventListener('mouseleave',clear);
-document.querySelectorAll('.plan .pr').forEach(g=>{g.style.cursor='pointer';g.addEventListener('click',()=>{document.getElementById('top').scrollIntoView({behavior:'smooth'});focus(g.dataset.t)})});
+document.querySelectorAll('.plan .pr').forEach(g=>{g.style.cursor='pointer';g.addEventListener('click',()=>{const d=document.getElementById('why-'+g.dataset.t);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}focus(g.dataset.t)})});
 const st=[...document.querySelectorAll('.stage')],li=[...document.querySelectorAll('.stages li')];
 const sel=i=>{st.forEach((s,j)=>s.classList.toggle('sel',i==j));li.forEach((s,j)=>s.classList.toggle('sel',i==j))};
 st.forEach(s=>{s.addEventListener('click',()=>sel(+s.dataset.i));s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')sel(+s.dataset.i)})});
@@ -517,8 +577,9 @@ def build(live):
 </div></section>
 
 <section class="panel" id="p2"><h2>This month's plan</h2>
-<p class="lede">Twelve positions, sized so no single cluster of look-alike stocks dominates. Click a row to see the company in the network.</p>
-<div class="two"><div>{plan_svg(cur)}</div><div>{plan_side}</div></div></section>
+<p class="lede">The twelve highest-scoring stocks that agy backs, with no limit on how many come from the same group of look-alike stocks. Click a row for the full reasoning behind that stock.</p>
+<div class="two"><div>{plan_svg(cur)}</div><div>{plan_side}</div></div>
+{why_html(cur, graph)}</section>
 
 <section class="panel" id="p3"><h2>What $30,000 would have become</h2>
 <p class="lede">A five-year walk-forward test of the momentum signal that carries the most weight in the live model, rebalanced monthly and sized the same way.</p>

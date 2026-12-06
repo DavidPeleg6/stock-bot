@@ -24,3 +24,5 @@ metadata:
 
 **Why:** stated directly by the user on 2026-12-04.
 **How to apply:** default to this split of work in any stock-network session; see [[stock-network-pipeline]].
+
+- 2026-12-06: DP gave standing approval to push the rebuild kit (github.com/DavidPeleg6/stock-bot, private) without asking each time ("you can always push"). Making it public still needs an OK.
