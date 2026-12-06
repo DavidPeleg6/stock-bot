@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 21d08a5b-03a9-4f38-8520-3d76a20abab6
-  modified: 2026-12-06T16:27:39.289Z
+  modified: 2026-12-06T16:37:08.570Z
 ---
 
 Simulated $30k / 12-stock monthly recommender (7 until 2026-12-05; user asked for 10-12) over a supply-chain universe; 100 tickers on 2026-12-04, 205 on 2026-12-05 (waves 5-7; SKYT/ROKU/TOELY/QRVO removed), target 1,000 via weekly `expand` waves (Hermes job Wed 03:00, ≤30/wave).
@@ -20,7 +20,7 @@ Simulated $30k / 12-stock monthly recommender (7 until 2026-12-05; user asked fo
 
 - Scheduled Claude tasks (2026-12-05): `stocknet-daily-enrichment-correction` (06:00 daily: ops/enrichment_audit.py worklist -> Sonnet verify -> apply; originals archived to vault _archive/enrichment_originals/, link proposals queued in raw_data/enrichment_link_queue.json) and `stocknet-weekly-expansion` (Wed 03:00, +20 companies, research/narratives by Sonnet subagents, consumes the link queue). Hermes `expand` job paused in their favour.
 
-- Rebuild kit (2026-12-06): `stock-network/rebuild-kit/` is a local git repo (branch main, not pushed; no GitHub remote yet, `gh` not installed) with code + seeds, Hermes stocky profile/skills/scripts/cron export, Claude scheduled tasks + memory, SETUP.md, docs/architecture.html, Obsidian notes (also copied to vault folder `stock-bot setup/`). Refresh with `python tools/sync_from_live.py` (secret scan at the end). Creating/pushing a GitHub repo and public vs private needs DP's OK.
+- Rebuild kit (2026-12-06): `stock-network/rebuild-kit/` is a git repo pushed to private https://github.com/DavidPeleg6/stock-bot (branch main, DP chose private 2026-12-06; `gh` not installed, push uses Git Credential Manager) with code + seeds, Hermes stocky profile/skills/scripts/cron export, Claude scheduled tasks + memory, SETUP.md, docs/architecture.html, Obsidian notes (also copied to vault folder `stock-bot setup/`). Refresh with `python tools/sync_from_live.py` (secret scan at the end). To update: sync, commit, `git push`. Making it public needs DP's OK.
 
 **Why:** user put Claude in charge as orchestrator; stocky's local model is unreliable.
 **How to apply:** extend via these scripts and the config changelog; run validate_data.py before publishing; see [[stock-network-user-prefs]].

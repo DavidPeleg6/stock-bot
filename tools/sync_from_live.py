@@ -75,7 +75,6 @@ def sync():
         copy_tree(LIVE_NET / d, net / d)
     copy(LIVE_NET / ".claude" / "launch.json", net / ".claude" / "launch.json")
     copy(LIVE_NET / "system_flow.html", net / "system_flow.html")
-    copy(LIVE_NET / "system_flow.html", KIT / "docs" / "architecture.html")   # the live interactive flow + Tools & repos tab
     copy(LIVE_BOT / "AGENTS.md", KIT / "AGENTS.md")
 
     seeds = net / "raw_data"
@@ -114,6 +113,8 @@ def sync():
         shutil.rmtree(c / "memory")
     for m in CLAUDE_MEM.glob("*.md"):
         copy(m, c / "memory" / m.name)
+    import subprocess
+    subprocess.run([sys.executable, str(KIT / "tools" / "build_architecture.py"), "--live", str(LIVE_NET)], check=False)
     print("sync done")
 
 

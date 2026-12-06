@@ -4,7 +4,7 @@ updated: 2026-12-06
 ---
 # Architecture
 
-Back to [[Stock bot setup]]. Interactive flow with the Tools & repos tab: `docs/architecture.html` in the [[Rebuild kit]] (same page as `stock-network/system_flow.html`). One-page summary: `docs/setup-overview.html`.
+Back to [[Stock bot setup]]. Interactive page (supply-chain network, loop, plan, backtest, schedule, Tools & repos): `docs/architecture.html` in the [[Rebuild kit]], built by `tools/build_architecture.py`. Original flow diagram: `stock-network/system_flow.html`. One-page summary: `docs/setup-overview.html`.
 
 ## Actors
 

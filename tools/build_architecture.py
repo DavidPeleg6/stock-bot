@@ -1,0 +1,556 @@
+#!/usr/bin/env python3
+"""Build docs/architecture.html from the live stock-network files (read-only on the live side).
+
+    python tools/build_architecture.py [--live <stock-network folder>]
+
+The page is one self-contained file: every chart is pre-rendered SVG, so it reads correctly even where
+scripts are blocked (GitHub file preview, file viewers). A small script adds hover and click on top.
+Data: raw_data/graph.json (network), monthly_recommendations/current.json + tracking (plan),
+engine/output/backtest_long.json (backtest), hermes/cron exports + claude-code/scheduled-tasks (schedule).
+"""
+import argparse, html, json, math
+from datetime import datetime
+from pathlib import Path
+
+KIT = Path(__file__).resolve().parent.parent
+E = html.escape
+
+GROUPS = [  # (key, label, colour, industries)
+    ("chips", "Chips", "#7AA6F0", {"Semiconductors"}),
+    ("equip", "Chip equipment and materials", "#A98BEF", {"Semiconductor Equipment & Materials"}),
+    ("hw", "Hardware and components", "#4FC0B6", {"Electronic Components", "Computer Hardware", "Consumer Electronics",
+                                                  "Electronics & Computer Distribution", "Scientific & Technical Instruments"}),
+    ("sw", "Software, cloud and IT services", "#94CF7E", {"Software - Infrastructure", "Software - Application",
+                                                          "Internet Content & Information", "Information Technology Services",
+                                                          "Internet Retail", "Electronic Gaming & Multimedia", "Entertainment",
+                                                          "Advertising Agencies"}),
+    ("net", "Networks and telecom", "#EE8DB0", {"Communication Equipment", "Telecom Services"}),
+    ("pwr", "Power, data centres and industrial", "#CDB27C", {"Electrical Equipment & Parts", "Specialty Industrial Machinery",
+                                                              "Solar", "REIT - Specialty", "Building Products & Equipment",
+                                                              "Auto Parts", "Auto Manufacturers"}),
+]
+OTHER = ("other", "Other", "#7F8EA3")
+
+
+def group_of(industry):
+    for k, label, col, inds in GROUPS:
+        if industry in inds:
+            return k, col
+    return OTHER[0], OTHER[2]
+
+
+def load(p, default=None):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+# ---------------------------------------------------------------- network
+def network_svg(graph, holdings):
+    import networkx as nx
+    nodes = graph["nodes"]
+    G = nx.Graph()
+    G.add_nodes_from(nodes)
+    pairs = {}
+    rank = {"weak": 1, "moderate": 2, "strong": 3, "significant": 3, "critical": 4}
+    for e in graph["edges"]:
+        a, b = e.get("from"), e.get("to")
+        if a in nodes and b in nodes and a != b:
+            k = tuple(sorted((a, b)))
+            pairs[k] = max(pairs.get(k, 0), rank.get(e.get("strength"), 2))
+    G.add_edges_from(pairs)
+    core = max(nx.connected_components(G), key=len)
+    pos = nx.kamada_kawai_layout(G.subgraph(core))
+    pos = nx.spring_layout(G, pos={**pos, **{n: (0.0, 0.0) for n in G if n not in pos}},
+                           k=2.4 / math.sqrt(len(G)), iterations=120, seed=11)
+    # spread the dense hub: pull radius toward the rim (r -> r^0.6 around the median centre)
+    mx = sorted(p[0] for p in pos.values())[len(pos) // 2]; my = sorted(p[1] for p in pos.values())[len(pos) // 2]
+    rmax = max(math.hypot(x - mx, y - my) for x, y in pos.values()) or 1
+    def spread(x, y):
+        dx, dy = x - mx, y - my
+        r = math.hypot(dx, dy)
+        if r == 0:
+            return x, y
+        f = (r / rmax) ** 0.6 * rmax / r
+        return mx + dx * f, my + dy * f
+    pos = {n: spread(*p) for n, p in pos.items()}
+    W, H = 1600, 900
+    X0, X1, Y0, Y1 = 640, 1560, 50, 860          # network sits right of the title
+    xs = sorted(p[0] for p in pos.values()); ys = sorted(p[1] for p in pos.values())
+    q = lambda a, f: a[int(f * (len(a) - 1))]
+    minx, maxx, miny, maxy = q(xs, .02), q(xs, .98), q(ys, .02), q(ys, .98)
+    cl = lambda v: max(-0.04, min(1.04, v))
+    P = {n: (X0 + cl((x - minx) / (maxx - minx)) * (X1 - X0), Y0 + cl((y - miny) / (maxy - miny)) * (Y1 - Y0))
+         for n, (x, y) in pos.items()}
+    deg = dict(G.degree())
+    out = []
+    for (a, b), s in sorted(pairs.items(), key=lambda kv: kv[1]):
+        (x1, y1), (x2, y2) = P[a], P[b]
+        hot = a in holdings and b in holdings
+        cls = "e hot" if hot else ("e near" if (a in holdings or b in holdings) else "e")
+        out.append(f'<line class="{cls} s{s}" x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" data-a="{a}" data-b="{b}"/>')
+    labels = []
+    for n in sorted(nodes, key=lambda t: (t in holdings, deg.get(t, 0))):
+        info = nodes[n]
+        g, col = group_of(info.get("industry"))
+        mc = info.get("market_cap") or 1e9
+        r = max(3.2, min(15, 1.6 * math.log10(max(mc, 1e8)) - 11.5 + 0.18 * math.sqrt(deg.get(n, 0))))
+        x, y = P[n]
+        title = f"{n}: {info.get('company', n)} ({info.get('industry') or 'industry n/a'}), {deg.get(n, 0)} linked companies"
+        h = holdings.get(n)
+        if h:
+            title += f", in this month's plan at {h['weight'] * 100:.1f}%"
+            out.append(f'<circle class="halo" cx="{x:.1f}" cy="{y:.1f}" r="{r + 7:.1f}"/>')
+            labels.append(f'<text class="hl" x="{x + r + 9:.1f}" y="{y + 4:.1f}">{E(n)}</text>')
+        elif deg.get(n, 0) >= 38:
+            labels.append(f'<text class="bl" x="{x + r + 5:.1f}" y="{y + 4:.1f}">{E(n)}</text>')
+        out.append(f'<circle class="n g-{g}{" held" if h else ""}" cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{col}" '
+                   f'data-t="{E(n)}" data-name="{E(info.get("company", n))}" data-ind="{E(info.get("industry") or "")}" '
+                   f'data-deg="{deg.get(n, 0)}"' + (f' data-w="{h["weight"]:.4f}"' if h else "") + '>'
+                   f'<title>{E(title)}</title></circle>')
+    svg = (f'<svg id="net" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid meet" role="img" '
+           f'aria-label="Supply-chain network of {len(nodes)} tracked companies; this month\'s holdings are ringed">'
+           + "".join(out) + "".join(labels) + "</svg>")
+    return svg, len(nodes), len(pairs), len(graph["edges"])
+
+
+# ---------------------------------------------------------------- plan bars
+def plan_svg(cur):
+    pos = sorted(cur.get("positions", []), key=lambda p: -p.get("weight", 0))
+    if not pos:
+        return '<p class="empty">No plan file yet. The monthly run on the 1st writes monthly_recommendations/current.json.</p>'
+    W, rowh, left = 760, 38, 92
+    maxw = max(p["weight"] for p in pos)
+    rows = []
+    for i, p in enumerate(pos):
+        y = 26 + i * rowh
+        bw = (W - left - 190) * p["weight"] / maxw
+        conv = p.get("conviction")
+        rows.append(
+            f'<g class="pr" data-t="{E(p["ticker"])}"><title>{E(p["ticker"])}: {p["weight"]*100:.1f}% '
+            f'(${p.get("dollars", 0):,.0f}, {p.get("shares")} shares at ${p.get("entry_price", 0):,.2f}), '
+            f'composite {p.get("composite", 0):.2f}, agy conviction {conv}</title>'
+            f'<text class="tk" x="0" y="{y + 15}">{E(p["ticker"])}</text>'
+            f'<rect class="bar" x="{left}" y="{y}" width="{bw:.1f}" height="20" rx="3"/>'
+            f'<text class="v" x="{left + bw + 8:.1f}" y="{y + 15}">{p["weight"]*100:.1f}%  ·  ${p.get("dollars", 0):,.0f}</text>'
+            f'<text class="cv" x="{W - 4}" y="{y + 15}" text-anchor="end">{"" if conv is None else f"{conv:+.2f}"}</text></g>')
+    h = 26 + len(pos) * rowh
+    head = (f'<text class="ax" x="0" y="12">Ticker</text><text class="ax" x="{left}" y="12">Weight and dollars</text>'
+            f'<text class="ax" x="{W - 4}" y="12" text-anchor="end">agy conviction</text>')
+    return f'<svg viewBox="0 0 {W} {h}" class="plan" role="img" aria-label="Plan weights">{head}{"".join(rows)}</svg>'
+
+
+# ---------------------------------------------------------------- backtest
+def backtest_svg(bt):
+    if not bt:
+        return "", ""
+    mr, dates = bt["monthly_returns"], bt["monthly_dates"]
+    series = [("mom|bl_maxsharpe", "Momentum picks, Black-Litterman sized", "#E2A65A"),
+              ("EW_universe", "Every tracked company, equal weight", "#7AA6F0"),
+              ("SPY", "S&P 500 (SPY)", "#8EA4BE")]
+    curves = {}
+    for k, *_ in series:
+        v, c = 1.0, [1.0]
+        for r in mr[k]:
+            v *= 1 + r
+            c.append(v)
+        curves[k] = c
+    n = len(dates) + 1
+    W, H, L, R, T, B = 900, 380, 54, 70, 20, 36
+    lo = min(min(c) for c in curves.values()); hi = max(max(c) for c in curves.values())
+    ly = lambda v: T + (H - T - B) * (1 - (math.log(v) - math.log(lo)) / (math.log(hi) - math.log(lo)))
+    lx = lambda i: L + (W - L - R) * i / (n - 1)
+    oos = bt["windows"]["out_of_sample"][0]
+    oi = next((i for i, d in enumerate(dates) if d >= oos), n - 1)
+    parts = [f'<rect class="oos" x="{lx(oi):.1f}" y="{T}" width="{lx(n - 1) - lx(oi):.1f}" height="{H - T - B}"/>',
+             f'<text class="ax" x="{lx(oi) + 6:.1f}" y="{T + 14}">Out of sample</text>',
+             f'<text class="ax" x="{L + 6}" y="{T + 14}">In sample</text>']
+    for v in (1, 2, 4, 8):
+        if lo <= v <= hi:
+            parts.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{ly(v):.1f}" y2="{ly(v):.1f}"/>'
+                         f'<text class="ax" x="{L - 8}" y="{ly(v) + 4:.1f}" text-anchor="end">${30 * v:,.0f}k</text>')
+    for i, d in enumerate(dates):
+        if d[5:7] == "01" and (i == 0 or dates[i - 1][:4] != d[:4]):
+            parts.append(f'<text class="ax" x="{lx(i):.1f}" y="{H - 12}" text-anchor="middle">{d[:4]}</text>')
+    for k, label, col in series:
+        c = curves[k]
+        pts = " ".join(f"{lx(i):.1f},{ly(v):.1f}" for i, v in enumerate(c))
+        parts.append(f'<polyline class="curve" points="{pts}" stroke="{col}"><title>{E(label)}: $30k became ${30 * c[-1]:,.0f}k</title></polyline>')
+        parts.append(f'<circle cx="{lx(n - 1):.1f}" cy="{ly(c[-1]):.1f}" r="4" fill="{col}"/>'
+                     f'<text class="lend" x="{lx(n - 1) + 10:.1f}" y="{ly(c[-1]) + 4:.1f}" fill="{col}">${30 * c[-1]:,.0f}k</text>')
+    svg = f'<svg viewBox="0 0 {W} {H}" class="bt" role="img" aria-label="Backtest growth of $30,000">{"".join(parts)}</svg>'
+    legend = "".join(f'<li><span class="sw" style="background:{c}"></span>{E(l)}</li>' for _, l, c in series)
+    return svg, legend
+
+
+def bt_table(bt):
+    rows = []
+    for k, label in (("mom|bl_maxsharpe", "Momentum picks"), ("mom+spill|bl_maxsharpe", "Momentum + customer spillover"),
+                     ("EW_universe", "Equal-weight universe"), ("SOXX", "SOXX"), ("SPY", "SPY")):
+        s = bt["out_of_sample"].get(k)
+        if s:
+            rows.append(f"<tr><td>{E(label)}</td><td>{s['cagr_pct']:.1f}%</td><td>{s['sharpe']:.2f}</td>"
+                        f"<td>{s['max_dd_pct']:.1f}%</td></tr>")
+    return "".join(rows)
+
+
+# ---------------------------------------------------------------- schedule
+def schedule_svg(jobs):
+    """jobs: list of (label, runner, days[0=Mon], hour, minute, paused)."""
+    W, H, L, T = 980, 300, 56, 30
+    rowh = (H - T - 20) / 7
+    hx = lambda h: L + (W - L - 30) * h / 24
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    p = []
+    for h in range(0, 25, 3):
+        p.append(f'<line class="grid" x1="{hx(h):.1f}" x2="{hx(h):.1f}" y1="{T - 6}" y2="{H - 20}"/>'
+                 f'<text class="ax" x="{hx(h):.1f}" y="{T - 12}" text-anchor="middle">{h:02d}:00</text>')
+    for i, d in enumerate(days):
+        y = T + i * rowh
+        p.append(f'<text class="ax" x="0" y="{y + rowh / 2 + 4:.1f}">{d}</text>'
+                 f'<rect class="band" x="{L}" y="{y + rowh / 2 - 3:.1f}" width="{W - L - 30}" height="6" rx="3">'
+                 f'<title>Stocky enrichment every 20 minutes, all day</title></rect>')
+    col = {"hermes": "#4FC0B6", "claude": "#E2A65A", "agy": "#7AA6F0"}
+    for label, runner, ds, hh, mm, paused in jobs:
+        for d in ds:
+            y = T + d * rowh + rowh / 2
+            x = hx(hh + mm / 60)
+            cls = "job paused" if paused else "job"
+            p.append(f'<g class="{cls}"><title>{E(label)} ({days[d]} {hh:02d}:{mm:02d}{", paused" if paused else ""})</title>'
+                     f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{col[runner]}"/></g>')
+    return f'<svg viewBox="0 0 {W} {H}" class="sched" role="img" aria-label="Weekly schedule">{"".join(p)}</svg>'
+
+
+def parse_jobs():
+    jobs, monthly = [], []
+    def dmap(field):
+        """cron day-of-week (0/7 = Sun, 1 = Mon) -> row index with Mon = 0."""
+        if field == "*":
+            return list(range(7))
+        days = []
+        for part in field.split(","):
+            a, _, b = part.partition("-")
+            for v in range(int(a), int(b or a) + 1):
+                days.append((v - 1) % 7)
+        return days
+    srcs = [("hermes", KIT / "hermes/cron/jobs.default-profile.json"), ("hermes", KIT / "hermes/cron/jobs.stocky-profile.json")]
+    for runner, path in srcs:
+        for j in (load(path, {}) or {}).get("jobs", []):
+            expr = (j.get("schedule") or {}).get("expr")
+            if not expr or "merged into" in j["name"]:
+                continue
+            mi, hr, dom, mon, dow = expr.split()
+            name = j["name"].replace("Stocky ", "")
+            if dom != "*":
+                monthly.append((name, dom, mon, hr, mi, not j.get("enabled", True)))
+                continue
+            for h in hr.split(","):
+                jobs.append((name, runner, dmap(dow), int(h), int(mi), not j.get("enabled", True)))
+    sched = load(KIT / "claude-code/scheduled-tasks/schedules.json", {}) or {}
+    for t in sched.get("tasks", []):
+        mi, hr, dom, mon, dow = t["cronExpression"].split()
+        jobs.append((t["title"].replace("Stock network: ", "Claude: "), "claude", dmap(dow), int(hr), int(mi), False))
+    return jobs, monthly
+
+
+# ---------------------------------------------------------------- tools
+TOOLS = [
+    ("Data", [
+        ("yfinance", "Yahoo Finance client", "Every price, intraday quote, statement, analyst consensus, earnings date and news item, without a paid feed.", "refresh_prices, signals, fundamentals, sec_events, news", "Apache-2.0", "1.8.0", "https://github.com/ranaroussi/yfinance"),
+        ("edgartools", "SEC EDGAR parser", "Form 4 insider cluster buys, 10-K customers above 10% of revenue (which confirm supply-chain links), 8-K flags, and the filing passages researchers cite.", "sec_events, filing_excerpts", "MIT", "6.5.0", "https://github.com/dgunning/edgartools"),
+    ]),
+    ("Analytics", [
+        ("pandas and numpy", "Tables and arrays", "Returns, features, z-scores and the equal-weight TECH index.", "every collector and the engine", "BSD-3-Clause", "2.2.3 / 2.5.5", "https://pandas.pydata.org"),
+        ("SciPy", "Scientific computing", "Hierarchical clustering of the correlation matrix, so the picks cannot all come from one crowded cluster.", "engine/recommend", "BSD-3-Clause", "1.18.1", "https://scipy.org"),
+        ("PyPortfolioOpt", "Portfolio optimisation", "Black-Litterman with Idzorek confidences, Ledoit-Wolf covariance, cluster caps and whole-share allocation.", "engine/sizing", "MIT", "1.6.0", "https://github.com/robertmartin8/PyPortfolioOpt"),
+        ("NetworkX", "Graph algorithms", "Holds the company graph so neighbours, paths and clusters can be queried; also lays out the network on this page.", "build_graph, engine", "BSD-3-Clause", "3.4.2", "https://networkx.org"),
+        ("Cohen and Frazzini (2008)", "Economic Links and Predictable Returns", "Customers' returns predict their suppliers' returns: the basis of the customer-spillover feature. Weak in our backtest, so its weight sits near the floor.", "engine/features", "Academic paper", "", "https://doi.org/10.1111/j.1540-6261.2008.01379.x"),
+        ("Classical fundamentals", "DuPont, Piotroski F-score, Altman Z, DCF and reverse DCF", "Quality scores and a check on what each price already assumes.", "collectors/fundamentals", "Textbook methods", "", "https://en.wikipedia.org/wiki/Piotroski_F-score"),
+    ]),
+    ("Reasoning", [
+        ("agy", "Google Antigravity CLI running Gemini with web search", "Researches each company's links, discovers new ones weekly, reviews the top candidates with falsifiable hypotheses, explains each month's results and writes the classical narratives.", "agy_relationships, discover_links, maintain_links, recommend, learn", "Proprietary", "", "https://antigravity.google"),
+        ("Claude Code", "Anthropic's coding agent", "Owns and orchestrates the pipeline; Sonnet subagents verify Stocky's notes daily and research new companies weekly.", "development, scheduled tasks", "Proprietary", "", "https://claude.com/product/claude-code"),
+    ]),
+    ("Operations", [
+        ("Hermes Agent", "Nous Research agent runtime with cron", "Runs the script-only jobs, delivers their reports, and hosts Stocky.", "scheduling and delivery", "MIT", "0.23.5", "https://github.com/NousResearch/hermes-agent"),
+        ("Obsidian", "Markdown knowledge base", "One browsable note per company: supply-chain deep dive, classical analysis, signals and dated sourced notes.", "ops/build_obsidian.py", "Free for personal use", "", "https://obsidian.md"),
+    ]),
+]
+SKIPPED = [
+    ("Riskfolio-Lib", "Heavier than needed for a 12-position book.", "https://github.com/dcajasn/Riskfolio-Lib"),
+    ("skfolio", "Cardinality constraints need a MIP solver; Windows install risk.", "https://github.com/skfolio/skfolio"),
+    ("vectorbt", "Commons Clause licence and heavy.", "https://github.com/polakowo/vectorbt"),
+    ("backtesting.py", "Single-asset and AGPL.", "https://github.com/kernc/backtesting.py"),
+    ("bt", "pandas was enough.", "https://github.com/pmorissette/bt"),
+    ("FRED / fredapi", "A macro regime filter; a candidate for later.", "https://fred.stlouisfed.org"),
+]
+
+
+def tools_html():
+    out = []
+    for grp, items in TOOLS:
+        rows = "".join(
+            f'<li><div class="tn"><a href="{u}" target="_blank" rel="noopener">{E(n)}</a><span>{E(k)}</span></div>'
+            f'<p>{E(d)}</p><dl><dt>Used in</dt><dd>{E(w)}</dd><dt>Licence</dt><dd>{E(l)}</dd>'
+            + (f'<dt>Version</dt><dd>{E(v)}</dd>' if v else "") + "</dl></li>"
+            for n, k, d, w, l, v, u in items)
+        out.append(f'<section class="tg"><h3>{E(grp)}</h3><ul class="tools">{rows}</ul></section>')
+    skipped = "".join(f'<tr><td><a href="{u}" target="_blank" rel="noopener">{E(n)}</a></td><td>{E(w)}</td></tr>' for n, w, u in SKIPPED)
+    out.append(f'<section class="tg"><h3>Considered and left out</h3><table class="skip"><tbody>{skipped}</tbody></table></section>')
+    return "".join(out)
+
+
+# ---------------------------------------------------------------- page
+STAGES = [
+    ("Collect", "collectors/", "Prices for every tracked company, analyst targets, SEC filings and insider trades, earnings dates and news. Daily at 07:00, intraday checks at 17:30 and 21:30.", "status.json, price_data.json, sec_signals.json"),
+    ("Connect", "raw_data/graph.json", "Each company's suppliers, customers, competitors and partners, researched from filings, merged into one graph with lead-lag statistics per link.", "graph.json, edge_stats.json"),
+    ("Pick", "engine/recommend.py", "Scores momentum, analyst upside, quality and customer spillover; agy reviews the top 15; twelve are chosen with a correlation penalty and sized with Black-Litterman.", "current.json, YYYY-MM.md"),
+    ("Track", "engine/track.py", "Marks the plan to market every trading day against SPY, QQQ, SOXX and the equal-weight TECH index.", "YYYY-MM.tracking.json"),
+    ("Learn", "engine/learn.py", "At month end measures which signals predicted returns, asks agy why picks won or lost, and nudges the weights by at most 0.05.", "model_config.json, monthly_learner/"),
+    ("Remember", "engine/archive.py", "Keeps the ledger and equity curve, and feeds the learner's views into next month's pick.", "ledger.json"),
+]
+
+
+def loop_svg():
+    W, H = 1000, 330
+    cx = [110 + i * 156 for i in range(6)]
+    p = ['<path id="loopPath" class="loop" d="M 110 120 H 890 A 90 90 0 0 1 890 300 H 110 A 90 90 0 0 1 110 120 Z"/>']
+    p.append('<circle r="6" class="pulse"><animateMotion dur="14s" repeatCount="indefinite" rotate="auto">'
+             '<mpath href="#loopPath"/></animateMotion></circle>')
+    for i, (name, path, *_rest) in enumerate(STAGES):
+        x = cx[i]
+        p.append(f'<g class="stage" data-i="{i}" tabindex="0"><title>{E(name)}: {E(path)}</title>'
+                 f'<circle cx="{x}" cy="120" r="34"/><text class="sn" x="{x}" y="126" text-anchor="middle">{i + 1}</text>'
+                 f'<text class="sl" x="{x}" y="186" text-anchor="middle">{E(name)}</text>'
+                 f'<text class="sp" x="{x}" y="206" text-anchor="middle">{E(path)}</text></g>')
+    p.append('<text class="sp" x="500" y="292" text-anchor="middle">model_config.json carries what was learned into next month</text>')
+    for src, x, to in (("yfinance", 60, 110), ("SEC EDGAR", 175, 110), ("agy research", 300, 266), ("agy review", 440, 422)):
+        p.append(f'<text class="src" x="{x}" y="30" text-anchor="middle">{src}</text>'
+                 f'<line class="feed" x1="{x}" y1="40" x2="{to}" y2="84"/>')
+    return f'<svg viewBox="0 0 {W} {H}" class="loopsvg" role="img" aria-label="The monthly loop">{"".join(p)}</svg>'
+
+
+CSS = r"""
+:root{--wafer:#0D1B2A;--die:#132639;--die2:#183049;--trace:#25405F;--ink:#E7EEF6;--fog:#93A8C1;--copper:#E2A65A;--teal:#4FC0B6;--rose:#E5737F;
+ --f:"Bahnschrift","DIN Alternate","Barlow","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--wafer);color:var(--ink);font:16px/1.55 var(--f);font-variant-numeric:tabular-nums}
+a{color:var(--copper);text-underline-offset:3px}a:focus-visible,label:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.hero{position:relative;min-height:92vh;display:grid;grid-template-rows:1fr auto;overflow:hidden;
+ background:radial-gradient(120% 80% at 70% 30%,#16304A 0%,var(--wafer) 65%)}
+.hero svg#net{position:absolute;inset:0;width:100%;height:100%}
+#net .e{stroke:#6D8CB2;stroke-opacity:.10;stroke-width:1}
+#net .e.s4{stroke-opacity:.18}#net .e.near{stroke:var(--copper);stroke-opacity:.22}
+#net .e.hot{stroke:var(--copper);stroke-opacity:.75;stroke-width:1.6;stroke-dasharray:4 7;animation:flow 2.4s linear infinite}
+#net .n{stroke:var(--wafer);stroke-width:1.2;cursor:pointer;transition:opacity .2s}
+#net .halo{fill:none;stroke:var(--copper);stroke-width:2;opacity:.9}
+#net .hl{fill:var(--copper);font:600 15px var(--f)}#net .bl{fill:var(--fog);font:12px var(--f);opacity:.8}
+#net.focus .e{stroke-opacity:.03}#net.focus .n,#net.focus .halo,#net.focus text{opacity:.18}
+#net.focus .on{opacity:1!important;stroke-opacity:.9!important}#net.focus line.on{stroke:var(--ink)}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.title{position:relative;z-index:2;align-self:end;padding:0 5vw 5vh;max-width:760px;pointer-events:none}
+.title h1{font:700 clamp(56px,9vw,132px)/.86 var(--f);font-stretch:75%;font-variation-settings:"wdth" 75;letter-spacing:-.01em;margin:0 0 18px;
+ text-shadow:0 2px 30px var(--wafer)}
+.title p{font-size:clamp(17px,1.6vw,21px);max-width:34em;margin:0;color:#C9D6E6;text-shadow:0 1px 12px var(--wafer)}
+.title .facts{margin-top:14px;font-size:14px;color:var(--fog)}
+.card{position:absolute;z-index:3;left:5vw;top:7vh;width:300px;background:rgba(19,38,57,.92);border:1px solid var(--trace);
+ border-radius:10px;padding:14px 16px;backdrop-filter:blur(6px);font-size:14px}
+.card b{font-size:18px;display:block}.card .muted{color:var(--fog)}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}.legend li{display:flex;align-items:center;gap:8px;color:#C9D6E6}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}.ring{width:12px;height:12px;border:2px solid var(--copper);border-radius:50%;display:inline-block}
+nav.tabs{position:sticky;top:0;z-index:5;background:rgba(13,27,42,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--trace);
+ display:flex;gap:4px;padding:0 5vw;overflow-x:auto}
+nav.tabs label{padding:16px 14px 14px;cursor:pointer;color:var(--fog);white-space:nowrap;border-bottom:2px solid transparent;font-size:15px}
+nav.tabs label:hover{color:var(--ink)}
+input.tab{position:absolute;opacity:0;pointer-events:none}
+.panel{display:none;padding:56px 5vw 90px;max-width:1240px}
+#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6]{color:var(--ink);border-color:var(--copper)}
+#t1:checked~main #p1,#t2:checked~main #p2,#t3:checked~main #p3,#t4:checked~main #p4,#t5:checked~main #p5,#t6:checked~main #p6{display:block}
+h2{font:700 40px/1.05 var(--f);font-stretch:80%;font-variation-settings:"wdth" 80;margin:0 0 10px}
+h3{font:600 20px/1.2 var(--f);margin:0 0 12px}
+.lede{color:#C9D6E6;max-width:44em;margin:0 0 36px;font-size:18px}
+.loopsvg{width:100%;max-width:1000px;display:block}
+.loop{fill:none;stroke:var(--trace);stroke-width:2}.pulse{fill:var(--copper)}
+.stage circle{fill:var(--die2);stroke:var(--trace);stroke-width:2;transition:fill .2s,stroke .2s}
+.stage{cursor:pointer}.stage:hover circle,.stage.sel circle{fill:#21405F;stroke:var(--copper)}
+.sn{fill:var(--ink);font:700 22px var(--f)}.sl{fill:var(--ink);font:600 17px var(--f)}.sp{fill:var(--fog);font:12.5px var(--f)}
+.src{fill:var(--fog);font:13px var(--f)}.feed{stroke:var(--trace);stroke-dasharray:3 4}
+.stages{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.stages li{border-top:2px solid var(--trace);padding-top:12px;transition:border-color .2s}.stages li.sel{border-color:var(--copper)}
+.stages h4{margin:0 0 4px;font:600 18px var(--f)}.stages p{margin:0 0 6px;color:#C9D6E6;font-size:15px}.stages code{color:var(--fog);font:13px var(--f)}
+.actors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border:1px solid var(--trace);border-radius:12px;overflow:hidden}
+.actors div{padding:18px 20px;border-right:1px solid var(--trace)}.actors div:last-child{border:none}
+.actors h4{margin:0 0 6px;font:600 17px var(--f)}.actors p{margin:0;color:#C9D6E6;font-size:14.5px}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:start}
+.plan,.bt,.sched{width:100%;display:block}
+.plan .tk{fill:var(--ink);font:600 15px var(--f)}.plan .bar{fill:var(--copper)}.plan .v{fill:#C9D6E6;font:13.5px var(--f)}
+.plan .cv{fill:var(--fog);font:13.5px var(--f)}.ax{fill:var(--fog);font:12.5px var(--f)}.plan .pr:hover .bar{fill:#F2C38A}
+.stat{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 22px}.stat dt{color:var(--fog)}.stat dd{margin:0}
+.quote{border-left:2px solid var(--copper);padding:2px 0 2px 16px;color:#C9D6E6;font-size:15px;max-width:40em}
+.bt .grid,.sched .grid{stroke:var(--trace);stroke-width:1}.bt .oos{fill:#183049}.curve{fill:none;stroke-width:2.4;stroke-linejoin:round}
+.lend{font:600 13px var(--f)}
+.keys{list-style:none;padding:0;margin:14px 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:#C9D6E6}.keys li{display:flex;gap:8px;align-items:center}
+.sw{width:18px;height:3px;border-radius:2px;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:9px 10px;border-bottom:1px solid var(--trace);text-align:left}
+th{color:var(--fog);font-weight:400}.num td:not(:first-child),.num th:not(:first-child){text-align:right}
+.caveats{color:var(--fog);font-size:14.5px;max-width:46em;padding-left:18px}
+.sched .band{fill:#4FC0B6;opacity:.16}.job circle{stroke:var(--wafer);stroke-width:2}.job.paused circle{fill-opacity:.25;stroke:var(--fog);stroke-dasharray:2 2}
+.monthly{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 30px}
+.monthly li{border-top:1px solid var(--trace);padding-top:10px}.monthly b{display:block}.monthly span{color:var(--fog);font-size:14px}
+.tg{margin:0 0 44px}.tools{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:26px 36px}
+.tools li{border-top:1px solid var(--trace);padding-top:12px}.tn{display:flex;flex-direction:column}.tn a{font:600 18px var(--f);text-decoration:none}
+.tn span{color:var(--fog);font-size:14px}.tools p{margin:8px 0;color:#C9D6E6;font-size:15px}
+.tools dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:13.5px}.tools dt{color:var(--fog)}.tools dd{margin:0}
+.rules{list-style:none;padding:0;margin:0;max-width:52em;counter-reset:r}.rules li{padding:16px 0;border-top:1px solid var(--trace)}
+.rules b{display:block;font-size:17px;margin-bottom:2px}.rules span{color:#C9D6E6}
+footer{padding:28px 5vw 50px;color:var(--fog);font-size:13.5px;border-top:1px solid var(--trace)}
+.empty{color:var(--fog)}
+@media (max-width:900px){.stages{grid-template-columns:1fr 1fr}.actors{grid-template-columns:1fr 1fr}.actors div:nth-child(2){border-right:none}
+ .actors div:nth-child(-n+2){border-bottom:1px solid var(--trace)}.two{grid-template-columns:1fr}.card{display:none}}
+@media (max-width:600px){.hero{min-height:auto;grid-template-rows:auto auto}.hero svg#net{position:relative;height:auto;aspect-ratio:990/840}
+ .title{padding:8px 6vw 28px}.stages,.actors{grid-template-columns:1fr}.actors div{border-right:none;border-bottom:1px solid var(--trace)}h2{font-size:32px}}
+@media (prefers-reduced-motion:reduce){#net .e.hot{animation:none}.pulse{display:none}}
+"""
+
+JS = r"""
+(()=>{const net=document.getElementById('net');if(!net)return;
+const fit=()=>net.setAttribute('viewBox',innerWidth<=600?'600 30 990 840':'0 0 1600 900');fit();addEventListener('resize',fit);
+const card=document.getElementById('card'),base=card?card.innerHTML:'';
+const lines=[...net.querySelectorAll('line')],nodes=[...net.querySelectorAll('circle.n')];
+function focus(t){net.classList.add('focus');const nb=new Set([t]);
+ lines.forEach(l=>{const on=l.dataset.a===t||l.dataset.b===t;l.classList.toggle('on',on);if(on){nb.add(l.dataset.a);nb.add(l.dataset.b)}});
+ nodes.forEach(n=>n.classList.toggle('on',nb.has(n.dataset.t)));
+ const n=nodes.find(n=>n.dataset.t===t);if(card&&n){const w=n.dataset.w?`<div style="color:var(--copper);margin-top:6px">In this month's plan at ${(n.dataset.w*100).toFixed(1)}%</div>`:'<div class="muted" style="margin-top:6px">Not held this month</div>';
+ card.innerHTML=`<b>${t}</b><div>${n.dataset.name}</div><div class="muted">${n.dataset.ind||''}</div><div class="muted">${n.dataset.deg} linked companies</div>${w}`}}
+function clear(){net.classList.remove('focus');lines.forEach(l=>l.classList.remove('on'));nodes.forEach(n=>n.classList.remove('on'));if(card)card.innerHTML=base}
+nodes.forEach(n=>{n.addEventListener('mouseenter',()=>focus(n.dataset.t));n.addEventListener('click',()=>focus(n.dataset.t))});
+net.addEventListener('mouseleave',clear);
+document.querySelectorAll('.plan .pr').forEach(g=>{g.style.cursor='pointer';g.addEventListener('click',()=>{document.getElementById('top').scrollIntoView({behavior:'smooth'});focus(g.dataset.t)})});
+const st=[...document.querySelectorAll('.stage')],li=[...document.querySelectorAll('.stages li')];
+const sel=i=>{st.forEach((s,j)=>s.classList.toggle('sel',i==j));li.forEach((s,j)=>s.classList.toggle('sel',i==j))};
+st.forEach(s=>{s.addEventListener('click',()=>sel(+s.dataset.i));s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')sel(+s.dataset.i)})});
+})();
+"""
+
+
+def build(live):
+    graph = load(live / "raw_data/graph.json")
+    cur = load(live / "monthly_recommendations/current.json", {}) or {}
+    trk = load(live / f"monthly_recommendations/{cur.get('month')}.tracking.json", {}) or {}
+    bt = load(live / "engine/output/backtest_long.json")
+    uni = load(live / "raw_data/universe.json", {}) or {}
+    holdings = {p["ticker"]: p for p in cur.get("positions", [])}
+    net, n_nodes, n_pairs, n_edges = network_svg(graph, holdings)
+    gl = "".join(f'<li><span class="dot" style="background:{c}"></span>{E(l)}</li>' for _, l, c, _i in GROUPS)
+    gl += '<li><span class="ring"></span>Held this month</li>'
+    card = (f'<b>Hover a company</b><div class="muted">Dot size follows market cap. Lines are researched links: suppliers, '
+            f'customers, competitors, partners.</div><ul class="legend">{gl}</ul>')
+    n_uni = len(uni.get("tickers", []))
+
+    stages = "".join(f'<li data-i="{i}"><h4>{i + 1}. {E(n)}</h4><p>{E(d)}</p><code>{E(o)}</code></li>'
+                     for i, (n, _p, d, o) in enumerate(STAGES))
+    val, pnl = trk.get("value"), trk.get("pnl_pct")
+    rat = (cur.get("rationale") or "").split(". ")
+    rat = ". ".join(rat[:2]).strip().rstrip(".") + "." if rat and rat[0] else ""
+    plan_side = (f'<dl class="stat"><dt>Month</dt><dd>{E(str(cur.get("month", "n/a")))}</dd>'
+                 f'<dt>Prices as of</dt><dd>{E(str(cur.get("asof", "n/a")))}</dd>'
+                 f'<dt>Capital</dt><dd>${cur.get("capital", 0):,.0f} simulated, ${cur.get("cash", 0):,.2f} left as cash</dd>'
+                 + (f'<dt>Value</dt><dd>${val:,.0f} ({pnl:+.2f}%) as of {E(str(trk.get("as_of")))}</dd>' if val is not None else "")
+                 + '</dl>' + (f'<p class="quote">{E(rat)}</p><p class="ax" style="margin-top:8px">From the agy review in current.json</p>' if rat else ""))
+    bsvg, blegend = backtest_svg(bt)
+    caveats = ("<ul class='caveats'><li>Price signals only: analyst, quality and agy signals have no history, so they are not tested.</li>"
+               "<li>Survivorship bias: the universe is today's winners, which flatters every long-only line, the equal-weight one most.</li>"
+               "<li>The backtest holds 7 names; the live plan holds 12. Costs: 10 bps per unit of turnover.</li></ul>")
+    jobs, monthly = parse_jobs()
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    def dlabel(ds):
+        ds = sorted(set(ds))
+        if len(ds) == 7:
+            return "every day"
+        if len(ds) > 2 and ds == list(range(ds[0], ds[-1] + 1)):
+            return f"{days[ds[0]]} to {days[ds[-1]]}"
+        return ", ".join(days[d] for d in ds)
+    seen = {}
+    for n, r, ds, hh, mm, pz in jobs:
+        seen.setdefault((n, r, tuple(ds), pz), []).append(f"{hh:02d}:{mm:02d}")
+    wlist = "".join(f'<li><b><span class="dot" style="background:{"#E2A65A" if r == "claude" else "#4FC0B6"};margin-right:8px"></span>{E(n)}</b>'
+                    f'<span>{dlabel(ds)} at {" and ".join(ts)}{", paused" if pz else ""}</span></li>'
+                    for (n, r, ds, pz), ts in sorted(seen.items(), key=lambda kv: kv[1][0]))
+    mlist = "".join(f'<li><b>{E(n)}</b><span>{"day " + d if m == "*" else f"{d}/{m} (one-off)"} at {int(h):02d}:{int(mi):02d}'
+                    f'{", paused" if p else ""}</span></li>' for n, d, m, h, mi, p in monthly)
+    rules = [
+        ("One allocator", "Only engine/recommend.py writes a plan. Stocky never writes plans, ratings or the universe."),
+        ("Append-only notes", "Generated blocks are rebuilt each run. Stocky adds dated sections with a source on every line; Claude checks them the next morning and archives the originals."),
+        ("Numbers come from files", "Every quoted number cites status.json, fundamentals, classical or the plan, with its as-of date."),
+        ("Quota guard", "agy research stops below 30% of the weekly Gemini quota so the monthly review always has room."),
+        ("A daily auditor", "ops/validate_data.py writes ops/logs/validation_report.md; problems are reported, not patched by hand."),
+        ("Weekly vault backup", "A zip with per-file hashes; a run that deletes or halves notes is flagged."),
+        ("Stop means stop", "A stop request from David or Claude applies to every session until David lifts it."),
+    ]
+    rules_html = "".join(f"<li><b>{E(a)}</b><span>{E(b)}</span></li>" for a, b in rules)
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+    tabs = ["How it works", "This month's plan", "Backtest", "Schedule", "Tools and repos", "Rules"]
+
+    page = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock bot: system architecture</title><meta name="color-scheme" content="dark"><style>{CSS}</style></head>
+<body>
+<header class="hero" id="top">
+{net}
+<div class="card" id="card" aria-live="polite">{card}</div>
+<div class="title"><h1>Stock bot</h1>
+<p>{n_uni} tech companies tied together by {n_edges:,} researched supply-chain links. On the first of each month the twelve most likely to rise get a simulated $30,000, and the result teaches next month's pick.</p>
+<p class="facts">Ringed: this month's holdings. Hover any company to trace its links.</p></div>
+</header>
+{"".join(f'<input type="radio" name="tab" class="tab" id="t{i + 1}"{" checked" if i == 0 else ""}>' for i in range(6))}
+<nav class="tabs" aria-label="Sections">{"".join(f'<label for="t{i + 1}" tabindex="0">{E(t)}</label>' for i, t in enumerate(tabs))}</nav>
+<main>
+<section class="panel" id="p1"><h2>A loop that runs every month</h2>
+<p class="lede">Data comes in every day, a plan goes out on the 1st, and what the month teaches goes back into the model. Click a stage to read it.</p>
+{loop_svg()}<ol class="stages">{stages}</ol>
+<div class="actors">
+<div><h4 style="color:var(--copper)">Claude Code</h4><p>Owns the code and every decision. Checks Stocky's notes at 06:00 daily; adds supply-chain companies every Wednesday.</p></div>
+<div><h4 style="color:#7AA6F0">agy (Gemini)</h4><p>The reasoning inside the pipeline: link research, the review of each month's candidates, and the post-mortem.</p></div>
+<div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports; adds sourced facts to notes every 20 minutes. Never decides.</p></div>
+<div><h4 style="color:#B79BE8">Obsidian</h4><p>One note per company with its links, classical analysis and signals, rebuilt after every daily run.</p></div>
+</div></section>
+
+<section class="panel" id="p2"><h2>This month's plan</h2>
+<p class="lede">Twelve positions, sized so no single cluster of look-alike stocks dominates. Click a row to see the company in the network.</p>
+<div class="two"><div>{plan_svg(cur)}</div><div>{plan_side}</div></div></section>
+
+<section class="panel" id="p3"><h2>What $30,000 would have become</h2>
+<p class="lede">A five-year walk-forward test of the momentum signal that carries the most weight in the live model, rebalanced monthly and sized the same way.</p>
+{bsvg}<ul class="keys">{blegend}</ul>
+<div class="two" style="margin-top:28px"><div><h3>Out of sample, {E(" to ".join(bt["windows"]["out_of_sample"])) if bt else ""}</h3>
+<table class="num"><thead><tr><th>Strategy</th><th>Yearly growth</th><th>Sharpe</th><th>Worst drop</th></tr></thead><tbody>{bt_table(bt) if bt else ""}</tbody></table></div>
+<div><h3>Read with care</h3>{caveats}</div></div></section>
+
+<section class="panel" id="p4"><h2>When things run</h2>
+<p class="lede">Local time on the PC. The faint band behind every day is Stocky's 20-minute enrichment.</p>
+{schedule_svg(jobs)}
+<ul class="keys"><li><span class="dot" style="background:#4FC0B6"></span>Hermes job</li><li><span class="dot" style="background:#E2A65A"></span>Claude scheduled task</li><li><span class="dot" style="border:1px dashed var(--fog)"></span>Paused</li></ul>
+<h3 style="margin-top:34px">Every week</h3><ul class="monthly">{wlist}</ul>
+<h3 style="margin-top:34px">Every month</h3><ul class="monthly">{mlist}</ul></section>
+
+<section class="panel" id="p5"><h2>Tools and repos</h2>
+<p class="lede">Every library, data source and outside tool the pipeline runs on, what each adds, and what was weighed and left out.</p>
+{tools_html()}</section>
+
+<section class="panel" id="p6"><h2>House rules</h2>
+<p class="lede">What keeps three agents from stepping on each other. The full text is AGENTS.md and Stocky's SOUL.md.</p>
+<ol class="rules">{rules_html}</ol></section>
+</main>
+<footer>Built {now} from the live files: graph of {n_nodes} companies and {n_pairs:,} linked pairs ({n_edges:,} directed links), plan {E(str(cur.get("month")))} as of {E(str(cur.get("asof")))}. Simulation only: nothing here places trades or is investment advice. Rebuild with <code>python tools/build_architecture.py</code>.</footer>
+<script>{JS}</script>
+</body></html>"""
+    out = KIT / "docs" / "architecture.html"
+    out.write_text(page, encoding="utf-8")
+    print(f"wrote {out} ({len(page) / 1024:.0f} KB)")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--live", default=r"C:\Users\David\Desktop\stock-bot\stock-network")
+    build(Path(ap.parse_args().live))

@@ -114,6 +114,14 @@ def latest_learner(ctx, target_month):
 
 
 def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
+    # Calendar dates from raw_data/events.json (yfinance calendar), always passed so the reviewer never guesses them
+    # (2026-12-06 audit: plan said SNX reports "late December"; data had 2027-01-07).
+    ev = (load_json(RAW / "events.json", {}) or {}).get("tickers", {}) or {}
+
+    def dates(t):
+        e = ev.get(t) or {}
+        return [e.get("next_earnings"), e.get("last_earnings"), e.get("ex_dividend")]
+
     def make(k_edges, hyp_chars):
         rows = []
         for t in cand:
@@ -130,6 +138,7 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
                 "ret1m3m12m": [rd(sg.get(k)) for k in ("ret_1m", "ret_3m", "ret_12m")], "rsi": rd(sg.get("rsi14")),
                 "vol20d": rd(sg.get("vol_20d_ann_pct")), "revg": rd(s.get("revenue_growth_pct")), "fpe": rd(s.get("forward_pe")),
                 "earn": r["earnings_date"] if r["event_risk"] else None,
+                "dates": dates(t),
                 "edges": ticker_edges(graph, t, k_edges, hyp_chars),
             })
         return {"asof": asof_date, "month": month, "zkeys": ["analyst_upside", "momentum_12_1", "customer_spillover", "quality"],
@@ -157,6 +166,10 @@ SOURCING RULES (your text is shown to the investor and drives money decisions):
 - State as fact only what a filing, company release or earnings call says; prefix anything from press/analyst reports with "reported:".
 - Never upgrade a claim (e.g. a delayed 10-Q is not a "material weakness" unless the filing or company says so).
 - Every number you quote must come from the DATA below or from a source you found today; do not recall figures from memory.
+- DATES: "dates" = [next_earnings, last_earnings, last_ex_dividend] from the market calendar (next_earnings may be an estimate).
+  Use these dates; if a company release you found today confirms a different date, use it and cite it. Never guess a date,
+  and never call an event a catalyst for this month unless its date falls inside the month (a dividend whose ex-date has
+  passed, or earnings after the month ends, are not this month's catalysts). Fiscal periods: name them as the company does.
 - Judge each ticker on its own evidence; a conviction near 0 is the right answer when evidence is mixed or thin.
 For EACH candidate give:
 - conviction: number in [-1,1] (positive = expect to outperform SPY over the next month; weigh the quant scores but override them if news says so)

@@ -24,7 +24,9 @@ README.md                 this file
 SETUP.md                  from-scratch setup guide (start here)
 AGENTS.md                 shared rules for every agent working in stock-bot/
 .env.example              every setting and secret the system reads (copy to .env)
-docs/architecture.html    interactive system flow (live copy of stock-network/system_flow.html) with the Tools & repos tab
+docs/architecture.html    interactive architecture page built from live data by tools/build_architecture.py
+                          (network, monthly loop, plan, backtest, schedule, Tools & repos, rules).
+                          The original flow diagram is stock-network/system_flow.html
 docs/setup-overview.html  one-page summary: actors, schedule, guardrails
 obsidian/                 Obsidian notes about the setup (copy into your vault)
 stock-network/            the pipeline: collectors/ (data), engine/ (model), ops/ (cron entry, notes, report, audits)
