@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 21d08a5b-03a9-4f38-8520-3d76a20abab6
-  modified: 2026-12-06T09:28:21.992Z
+  modified: 2026-12-06T16:28:08.348Z
 ---
 
 - Use subagents on Sonnet (never Opus); Claude orchestrates.
@@ -19,6 +19,8 @@ metadata:
 - David writes his own lines in notes too (e.g. 'my own note about MU' under Stocky notes): never drop plain prose lines when correcting stocky sections (enrichment_audit.py keeps them).
 - Target: 1,000 tracked companies, +100/week via supply-chain discovery only; at 1,000 keep the size and swap weak names via collectors/radar.py.
 - Universe expansion must follow supply-chain links ("common denominators"), not index lists; keep it tech.
+
+- (2026-12-06) Claude always works alongside the Hermes agent (stocky) on tasks, and must stay in sync with the existing Claude Code session that runs the pipeline (read memory + AGENTS.md first, don't disrupt running jobs). DP wants the setup published as a GitHub repo under their own account (see rebuild-kit in [[stock-network-pipeline]]).
 
 **Why:** stated directly by the user on 2026-12-04.
 **How to apply:** default to this split of work in any stock-network session; see [[stock-network-pipeline]].
