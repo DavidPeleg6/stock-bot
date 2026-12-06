@@ -1,6 +1,6 @@
 ---
 name: stock-analysis
-description: "Answer questions on the stock-network plan from its files; read-only"
+description: "Stock-network plan Q&A and append-only note enrichment."
 version: 1.0.0
 author: Claude Code
 ---
@@ -31,11 +31,14 @@ Append 1-5 short lines under the note's final `## Stocky notes` heading. Touch n
 Add NEW facts to an existing universe note without overriding anything (see SOUL.md ENRICHMENT DUTY).
 
 ### Procedure
-1. Read the target note's tail (last 20 lines via `offset=-20` in `read_file`) to locate the `## Stocky notes` heading and any existing dated subsections.
-2. Gather facts via `web_search` — batch 3-5 related tickers per call for efficiency.
-3. Append data using `patch` (not `write_file`): find the `## Stocky notes` heading and insert
+1. Pick targets with a backlog scan (`execute_code`): iterate `universe.json` "tickers", skip those with no note file, and regex-check each note for a recent `New data collected` section. Match the heading's em-dash `—` exactly and use a date window covering the last 2-3 days (e.g. `New data collected — 2026-12-0[456]`); an exact single-date match gives false positives on tickers already enriched yesterday.
+2. Resolve identity BEFORE searching: look the ticker up in `status.json` ("company") or `raw_data/fundamentals/<T>.json`. Short/ambiguous symbols (e.g. `S`) return wrong companies on generic web searches. ADR/OTC tickers (NTDOY, MRAAY, SIEGY, TYOYY) must be searched under the underlying company name (Nintendo, Mitsubishi UFJ, Siemens, Tokyo Electron), never the ticker.
+3. Read the target note's tail (last 20 lines via `offset=-20` in `read_file`) to locate the `## Stocky notes` heading and any existing dated subsections.
+4. Gather facts via `web_search` — batch 3-5 related tickers per call for efficiency.
+5. Append data using `patch` (not `write_file`): find the `## Stocky notes` heading and insert
    `### New data collected — YYYY-MM-DD` followed by fact bullets and source citations.
-4. Verify: after patching, re-read the last 30 lines to confirm the new section landed correctly and nothing was overwritten.
+   For 5+ tickers, one `execute_code` loop is safer than many patches: per ticker, skip if `New data collected — <today>` already appears anywhere in the file, locate `## Stocky notes`, skip blank lines after the heading, and insert the dated block by string splice — never rewriting existing text.
+6. Verify: after patching, re-read the last 30 lines to confirm the new section landed correctly and nothing was overwritten.
 
 ### Multi-ticker fast pass (for 4+ tickers)
 - First check existence with a single `execute_code` or `terminal` listing all target tickers — skip any that do not exist.

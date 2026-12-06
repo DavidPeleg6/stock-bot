@@ -9,7 +9,7 @@ from pathlib import Path
 ENGINE = Path(__file__).resolve().parent
 LOGS = ENGINE / "logs"
 AGY = os.environ.get("AGY_BIN", r"C:\Users\David\AppData\Local\agy\bin\agy.exe")
-MODEL = os.environ.get("AGY_MODEL", "gemini-4-hydrogen-medium")
+MODEL = os.environ.get("AGY_MODEL", "gemini-4-neon-medium")   # stock-pick reasoning (recommend, learn); Neon since 2026-12-06 at DP's request
 PRINT_TIMEOUT = 1200
 PROC_TIMEOUT = 1300
 MAX_ARG_CHARS = 24000   # CreateProcess limit is ~32k chars; longer prompts go through a file

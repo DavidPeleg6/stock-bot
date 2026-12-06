@@ -599,7 +599,7 @@ TOOL_LAYERS = [
     ("Graph", "Supply-chain links, their evidence and lead-lag statistics."),
     ("Signals", "Momentum, analyst upside, quality, customer spillover."),
     ("Reasoning", "LLM review with web search; falsifiable hypotheses."),
-    ("Sizing", "Correlation-aware picks, Black-Litterman weights, whole shares."),
+    ("Sizing", "Top-12 picks, Black-Litterman weights, whole shares."),
     ("Learning", "Monthly attribution and bounded weight changes."),
 ]
 
@@ -636,7 +636,7 @@ TOOL_GROUPS = [
          "collectors/fundamentals", "Textbook methods, no package", "https://en.wikipedia.org/wiki/Piotroski_F-score"),
     ]),
     ("Reasoning", [
-        ("agy (Google Antigravity CLI)", None, "Command-line agent running Gemini 4 Hydrogen (Medium) with web search.",
+        ("agy (Google Antigravity CLI)", None, "Command-line agent with web search: Gemini 4 Neon (Medium) reviews the stock picks and runs the learner; Gemini 4 Hydrogen (Medium) researches supply-chain links.",
          "Researches each ticker's relationships, discovers links weekly, maintains them monthly, reviews candidates with falsifiable hypotheses, runs the learner's root-cause analysis and writes the classical-analysis narratives.",
          "collectors/agy_relationships, discover_links, maintain_links; engine/recommend, learn", "Proprietary",
          "https://antigravity.google"),

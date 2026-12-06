@@ -28,7 +28,7 @@ Budget about half a day: 30 minutes of installs, 1-2 hours for the first data bu
    [Environment]::SetEnvironmentVariable("HERMES_HOME", "D:\Hermes", "User")
    ```
 5. **agy** (Antigravity CLI, Gemini). Install it, sign in, then check `agy usage` shows a weekly quota.
-   The pipeline calls it as `agy -p ... --model gemini-4-hydrogen-medium`.
+   The pipeline calls it as `agy -p ... --model <model>`: `gemini-4-neon-medium` for the stock-pick review and learner (engine/agy_client.py), `gemini-4-hydrogen-medium` for relationship research (collectors/agy_relationships.py).
 6. **Git** (`winget install Git.Git`) if you will clone this kit from GitHub.
 
 ## 2. Put the files in place
