@@ -1,0 +1,84 @@
+{
+  "ticker": "BIDU",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Multi-year July 2025 deal to deploy thousands of Apollo Go robotaxis on Uber across international markets; Dubai launch and London pilots.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Uber scales Apollo Go in the Middle East, then Apollo Go cumulative rides exceed 25M by end of 2026.",
+      "source": "Baidu 20-F (FY2025); Q4/FY2025 results (Business, Apollo Go)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LYFT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "August 2025 partnership to deploy Apollo Go in Germany and the UK on Lyft's platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If London/Germany pilots begin in H1 2026, then Apollo Go European revenue starts within 4 quarters.",
+      "source": "Baidu 20-F (FY2025); Q4/FY2025 results",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Xiaomi is named among competitors in internet, AI and smart devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Xiaomi's AI assistant gains user time, then Baidu app MAU growth slows within 4 quarters.",
+      "source": "Baidu 20-F (FY2025); Q4/FY2025 results (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alibaba Cloud and Qwen compete with Baidu AI Cloud and Ernie (named).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alibaba Cloud grows 2x faster than Baidu AI Cloud, then Baidu share falls within 4 quarters.",
+      "source": "Baidu 20-F (FY2025); Q4/FY2025 results (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tencent named competitor in online services and AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tencent captures more search/AI ad budgets, then Baidu core ad revenue declines within 2 quarters.",
+      "source": "Baidu 20-F (FY2025); Q4/FY2025 results (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "GPUs for AI cloud and Ernie training; Chinese curbs on H20 pushed Baidu toward Kunlunxin P800 and domestic chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US export curbs tighten, then Baidu AI cloud capacity growth slows within 2 quarters.",
+      "source": "Caixin analysis 2025-10-22; Baidu Q4 2025 results",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Revenue is mainly advertising and AI cloud; no single customer disclosure. AI Cloud Infra about RMB 20B in FY2025. Kunlunxin proposed spin-off January 2026. Huawei, Alibaba, Volcano Engine are named cloud rivals. Apollo Go partners AutoGo, PostBus are not US-listed.",
+  "key_risks": [
+    "Export controls on AI chips",
+    "China ad cycle",
+    "Robotaxi regulation",
+    "Kunlunxin spin-off",
+    "VIE/delisting risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

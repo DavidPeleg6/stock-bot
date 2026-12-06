@@ -1,0 +1,150 @@
+{
+  "ticker": "NBIS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Blackwell and Vera Rubin GPUs, Vera CPUs, Quantum-X800 InfiniBand, and Spectrum-X networking for Nebius AI data centers, backed by a $2B NVIDIA pre-funded warrant investment in March 2026 for a 5 GW roadmap by 2030.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays Vera Rubin or Blackwell rack shipments by more than one quarter, then Nebius will miss its 2027 revenue guidance of $12B-$13B within two quarters.",
+      "source": "Nebius Group Form 6-K and NVIDIA press release, March 11, 2026 (https://www.sec.gov/, https://www.nvidia.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Five-year dedicated GPU infrastructure capacity contract valued at $17.4B (up to $19.4B with options) hosted primarily at Nebius's Vineland, New Jersey data center campus.",
+      "revenue_exposure": "unknown (contracted ~$3.5B/yr average over 5 years vs. NBIS FY2026 guidance of $3.0B-$3.4B; filings anonymize Customer A-E)",
+      "strength": "critical",
+      "hypothesis": "If third-party colocation or power delays at Vineland slip Microsoft tranche deliveries by another quarter, then Nebius's near-term quarterly revenue recognition will fall below consensus within one quarter.",
+      "source": "Nebius Group Form 6-K and press release, September 8, 2025 (https://nebius.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Five-year AI cloud infrastructure agreement initially signed for $3B in Nov 2025 and expanded in March 2026 to up to $27B ($12B dedicated Vera Rubin capacity plus $15B contingent capacity backstop).",
+      "revenue_exposure": "unknown (up to $27B over 5 years starting early 2027; filings anonymize Customer A-E)",
+      "strength": "critical",
+      "hypothesis": "If Meta reduces external GPU cluster spending in favor of internal custom silicon, then Nebius's $15B contingent backstop utilization and 2027-2028 RPO conversion will slow within two quarters.",
+      "source": "Nebius Group press release and Form 6-K, November 2025 and March 2026 (https://nebius.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Largest pure-play AI neocloud peer competing directly with Nebius for hyperscaler and frontier AI lab GPU cluster contracts and NVIDIA hardware allocations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave wins a higher allocation of NVIDIA Vera Rubin systems or undercuts GPU rental pricing by >10%, then Nebius's non-hyperscaler enterprise win rate and gross margins will compress within two quarters.",
+      "source": "Market and peer filings analysis, 2025-2026 (https://www.nasdaq.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Oracle Cloud Infrastructure competes directly with Nebius for large-scale NVIDIA GPU training clusters and enterprise AI workloads such as Snowflake.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle aggressively bundles OCI GPU clusters with enterprise database discounts, then Nebius's enterprise neocloud pipeline growth will decelerate within two quarters.",
+      "source": "Nebius Q3 2026 disclosures and cloud market reporting, November 2026 (https://dutchstartup.ai/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Amazon Web Services competes with Nebius AI Cloud as an incumbent hyperscaler for enterprise AI model training and inference workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS cuts H100/Blackwell EC2 instance pricing by 15% or more, then Nebius's gross margin on non-contracted on-demand GPU capacity will decline within two quarters.",
+      "source": "Nebius Form 20-F and industry reporting, 2025-2026 (https://www.techzine.eu/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud Platform competes with Nebius AI Cloud for AI/ML training and inference workloads using NVIDIA GPUs and proprietary TPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud expands external TPU and Blackwell availability at lower cost per token, then Nebius Token Factory inference growth will slow within two quarters.",
+      "source": "Nebius Form 20-F and industry reporting, 2025-2026 (https://www.techzine.eu/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Strategic autonomous mobility partnership in which Uber and Nebius committed up to $375M in Oct 2025 to scale Nebius subsidiary Avride's robotaxis and delivery robots on Uber and Uber Eats.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Avride fails to hit commercial robotaxi or delivery deployment milestones in US cities like Dallas and Austin, then Uber will withhold conditional milestone funding within four quarters.",
+      "source": "Nebius Group and Uber announcement, October 2025 (https://nebius.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Palantir named Nebius its preferred sovereign AI infrastructure partner in Sept 2026, integrating Nebius compute and inference endpoints into Palantir Foundry and Apollo.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If sovereign AI enterprise adoption through Palantir Foundry accelerates in Europe and the US, then Nebius's high-margin enterprise software-attached cloud revenue will grow faster than guidance within three quarters.",
+      "source": "Palantir and Nebius joint press release, September 8, 2026 (https://nebius.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Snowflake added Nebius AI Cloud in Q3 2026 as an official external GPU compute provider for AI workloads alongside Microsoft Azure and Oracle.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake shifts a larger share of Cortex AI training and inference workloads to Nebius GPU clusters, then Nebius's non-hyperscaler enterprise revenue mix will increase within two quarters.",
+      "source": "Nebius Q3 2026 financial results and shareholder disclosures, November 2026 (https://dutchstartup.ai/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Shopify is a disclosed enterprise customer utilizing Nebius's GPU training clusters and AI infrastructure to scale merchant and developer AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify expands generative AI merchant tooling workloads on Nebius clusters, then Nebius's recurring enterprise ARR will increase measurably within two quarters.",
+      "source": "Nebius customer disclosures, 2025-2026 (https://nebius.com/)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IREN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AI data center and neocloud operator repurposing low-cost power infrastructure from bitcoin mining to compete for high-density GPU cloud demand.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IREN secures multi-hundred-megawatt hyperscaler GPU hosting contracts at lower power costs, then competition for power-ready data center sites and neocloud pricing will intensify within three quarters.",
+      "source": "AI infrastructure peer analysis, 2025-2026 (https://tickeron.com/)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Severe and intensifying customer concentration: in FY2025 (Form 20-F filed April 30, 2026), Customer A and Customer B accounted for 25% and 15% of total revenue, respectively (vs. 27% and <10% in FY2024). By Q3 2026 (Form 6-K filed November 12, 2026), three unnamed customers represented 33%, 22%, and 15% of quarterly revenue (70% combined), while a single customer accounted for 75% of quarter-end trade receivables. Multi-billion-dollar multi-year contracts with Microsoft ($17.4B-$19.4B) and Meta (up to $27B) dominate future RPO and 2027 revenue targets ($12B-$13B).",
+  "key_risks": [
+    "Extreme customer and receivables concentration (top three customers at 70% of Q3 2026 revenue and one customer at 75% of trade receivables) creating acute counterparty, pricing, and contract-renewal risk.",
+    "Single-vendor hardware dependence on NVIDIA for GPUs, networking (Quantum-X800 InfiniBand), and next-gen Rubin platform allocations, alongside export control and geopolitical compliance risks.",
+    "Execution and timeline risk on massive greenfield and third-party colocation data center buildouts (such as Vineland, NJ power/noise compliance and colocation slips that pushed some capacity into early 2027).",
+    "Heavy multi-billion-dollar capital expenditure requirements through 2027-2030 to reach >5 GW of capacity, risking liquidity strain or margin compression if utilization lags or AI demand cools."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:18:06",
+    "seconds": 107
+  }
+}

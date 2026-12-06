@@ -1,0 +1,206 @@
+{
+  "ticker": "SLAB",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TXN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Texas Instruments agreed on Feb 4, 2026 to acquire SLAB for $231/share ($7.5B EV) to combine wireless IoT connectivity with TI's internal 300mm fabs, while both remain competitors until H1 2027 close.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If regulators clear TXN's $7.5B acquisition of SLAB by H1 2027, then TXN will begin shifting SLAB wafer production from external foundries to TI's internal 300mm fabs to capture $450M in annual synergies within 3 years post-close.",
+      "source": "Texas Instruments Press Release & SLAB FY2025 Form 10-K (Feb 4–10, 2026), https://www.ti.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is SLAB's largest global authorized distributor, fulfilling and stocking SLAB's wireless SoCs and MCUs for OEMs and contract manufacturers.",
+      "revenue_exposure": "~28% of SLAB revenue (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Arrow Electronics experiences a 10%+ sequential inventory destocking in industrial/IoT components, then SLAB's quarterly revenue will decline or decelerate within 1–2 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026) and Q3 2026 Form 10-Q (ended Oct 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures the vast majority of SLAB's CMOS mixed-signal and wireless IoT silicon wafers.",
+      "revenue_exposure": "<1% of TSM revenue (inferred from SLAB FY2025 revenue of $785M)",
+      "strength": "critical",
+      "hypothesis": "If TSMC suffers a major Taiwan fab disruption or >10% mature-node wafer price hike, then SLAB's gross margins and product delivery lead times will deteriorate within 1–2 quarters until TXN fab migration occurs.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries manufactures next-generation SLAB wireless IoT SoCs on its 40nm Ultra Low Power (40ULP-ESF3) platform in Malta, New York.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SLAB ramps 40ULP-ESF3 wireless SoC volume at GlobalFoundries' Malta, NY fab, then SLAB's reliance on Taiwan-based wafer supply will measurably decline over 4–8 quarters.",
+      "source": "GlobalFoundries & Silicon Labs Partnership Announcement (Oct 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding (including SPIL) provides outsourced semiconductor assembly, packaging, and test (OSAT) services in Taiwan for SLAB's fabless ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Taiwan OSAT capacity tightens or faces geopolitical/seismic disruption at ASE facilities, then SLAB's finished-goods shipments will face delays within 1–2 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026) & OSAT industry disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced IC assembly, packaging, and final test services for SLAB's wireless and mixed-signal devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor expands non-Taiwan packaging capacity for IoT MCUs, then SLAB can diversify OSAT geographic concentration within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026) & OSAT industry disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Arm licenses Cortex-M processor cores (M0+, M3, M4, M33) embedded inside SLAB's low-power wireless MCUs and SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Arm raises Cortex-M royalty rates or introduces new IoT architecture licensing tiers, then SLAB's per-unit COGS or R&D licensing expense will increase within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Amazon collaborates with SLAB as a core silicon partner for Amazon Sidewalk and Matter, using SLAB's EFR32SG23/SG28 SoCs for long-range smart-home and asset-tracking devices.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon accelerates international expansion and enterprise asset-tracking adoption on Amazon Sidewalk in 2026–2027, then SLAB's Sub-GHz and BLE wireless SoC design wins and revenue will grow over the next 2–4 quarters.",
+      "source": "Silicon Labs Amazon Sidewalk & Works With Disclosures (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Google partners with SLAB on Matter and Thread smart-home connectivity standards so OEM devices using SLAB SoCs interoperate with Google Nest and Android ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google mandates new Matter/Thread capabilities across Android and Nest ecosystems, then SLAB's multi-protocol Matter SoC shipments will see accelerated OEM adoption within 2–4 quarters.",
+      "source": "Silicon Labs Works With & Matter Ecosystem Disclosures (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple collaborates on the Matter and HomeKit standards, enabling smart-home accessories built on SLAB's Thread, BLE, and Wi-Fi SoCs to integrate natively with Apple devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands Thread/Matter smart-home hardware support across iOS and HomePod devices, then OEM demand for SLAB's Matter-certified wireless SoCs will increase within 2–4 quarters.",
+      "source": "Silicon Labs Matter Ecosystem Disclosures (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP Semiconductors competes directly with SLAB in low-power wireless IoT SoCs (BLE, Thread, Zigbee, Matter, Wi-Fi) and embedded microcontrollers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NXP gains share in Matter-over-Thread smart-home MCUs via aggressive bundling, then SLAB's Home & Life wireless revenue growth will decelerate within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics competes directly with SLAB in 32-bit wireless microcontrollers (STM32W), Bluetooth LE, and industrial/smart-home IoT silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STMicroelectronics cuts pricing on STM32W wireless MCUs to utilize internal European fab capacity, then SLAB will face gross margin or market-share pressure in industrial IoT within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualcomm competes with SLAB in low-power Wi-Fi, Bluetooth, and IoT edge connectivity chips for smart-home and industrial devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm bundles low-power Wi-Fi/BLE IoT silicon with its edge AI processors at lower ASPs, then SLAB's Wi-Fi 6/7 IoT growth will face headwinds within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip Technology competes with SLAB in embedded microcontrollers and wireless IoT connectivity modules across industrial and commercial markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microchip aggressively discounts bundled MCU plus wireless connectivity packages as industrial demand recovers, then SLAB's Industrial & Commercial segment growth will slow within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes with SLAB in Wi-Fi and Bluetooth wireless connectivity chips for consumer and smart-home IoT applications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom increases focus on mid-tier smart-home Wi-Fi/BLE combo chips, then SLAB's Wi-Fi SoC design-win conversion rate will decline within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYNA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synaptics (expansion candidate) competes directly with SLAB in wireless IoT connectivity (Veros Wi-Fi 7, Bluetooth 6, Thread, Matter) and edge AIoT platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Synaptics wins major smart-home OEM sockets with its Veros Wi-Fi 7/BT 6/Thread combo SoCs, then SLAB's high-end smart-home connectivity share will face pressure within 2–4 quarters.",
+      "source": "Silicon Laboratories FY2025 Form 10-K (filed Feb 10, 2026) & Synaptics Veros disclosures (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Semtech (expansion candidate) competes with SLAB in Sub-GHz low-power wide-area IoT radios via LoRa, while both serve as key radio silicon providers for Amazon Sidewalk.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OEMs standardize Amazon Sidewalk long-range deployments on Semtech LoRa over Sub-GHz FSK, then SLAB's Sub-GHz Sidewalk SoC share will underperform within 2–4 quarters.",
+      "source": "Semtech & Silicon Labs Amazon Sidewalk disclosures (2025–2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "SLAB sells heavily through channel distributors: in FY2025 (Form 10-K filed Feb 10, 2026), Arrow Electronics (ARW) accounted for 28% of total revenue ($785M) and Edom Technology (Taiwan: 3048.TW, not US-listed) accounted for 21%, totaling 49% of revenue across two distributors; both remained >10% customers through 9M 2026 (Q3 2026 10-Q).",
+  "key_risks": [
+    "Pending $7.5B acquisition by Texas Instruments (announced Feb 4, 2026, targeted close H1 2027) carries regulatory approval risk, deal-integration uncertainty, and suspended forward guidance.",
+    "Extreme distributor concentration, with Arrow Electronics (28%) and Edom Technology (21%) representing 49% of FY2025 revenue.",
+    "Heavy manufacturing and geographic concentration in Taiwan and the Pacific Rim across wafer foundries (primarily TSMC, plus SMIC) and OSATs (ASE/SPIL, Amkor), with foundry/OSAT requalification taking up to 12 months.",
+    "Lack of long-term guaranteed capacity or fixed-price contracts with third-party foundries and OSATs prior to planned post-merger reshoring into TI's internal 300mm fabs.",
+    "Intense competition in wireless IoT connectivity (Matter, BLE, Wi-Fi, Sub-GHz) from larger diversified peers (NXPI, STM, QCOM, AVGO, MCHP) and specialized rivals (SYNA, SMTC, Nordic, Espressif)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:23:10",
+    "seconds": 103
+  }
+}

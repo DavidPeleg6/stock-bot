@@ -1,0 +1,282 @@
+{
+  "ticker": "GOOGL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Google pays Apple traffic acquisition costs for default Search placement in Safari, driving high-margin mobile search query volume.",
+      "revenue_exposure": "~5% of AAPL total revenue (~20% of AAPL Services revenue, ~$20B/yr est. per DOJ antitrust filings)",
+      "strength": "critical",
+      "hypothesis": "If DOJ search antitrust appeals force termination of Safari default revenue-sharing agreements, then Alphabet's iOS search query share and AAPL's high-margin Services operating income will decline measurably within 2 quarters of enforcement.",
+      "source": "Alphabet Inc. FY2025 Form 10-K (filed Feb 5, 2026); DOJ Search Antitrust Remedies Proceedings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Google licenses custom Gemini AI models and cloud compute to power Apple Intelligence and Siri conversational features via Private Cloud Compute.",
+      "revenue_exposure": "<1% of GOOGL total revenue (~$1B/yr reported, ~1.7% of Google Cloud FY2025 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands Gemini-powered Siri features across international markets in 2027, then Google Cloud AI inference revenue from Apple will step up by >$500M annualized within 4 quarters.",
+      "source": "Industry reporting on Apple-Google Gemini Siri agreement (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom co-designs and supplies custom AI accelerator ASICs (TPUs) and networking silicon to Alphabet under a partnership extended through 2031.",
+      "revenue_exposure": "~30%-45% of AVGO total revenue (largest anchor of AVGO's ~$58B FY2026 AI semiconductor revenue, per earnings disclosures)",
+      "strength": "critical",
+      "hypothesis": "If Alphabet shifts more than 20% of next-generation TPU 8i/9i design volume to alternative ASIC vendors such as MediaTek, then Broadcom's custom XPU revenue growth will decelerate by >10 percentage points within 3 quarters.",
+      "source": "Broadcom FQ3/FQ4 2026 earnings commentary; supply-chain reporting (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Celestica manufactures and integrates TPU-based AI accelerator servers and high-speed data center switches for Google Cloud.",
+      "revenue_exposure": "~32% of CLS revenue (FY2025 Form 10-K, largest customer >10% tier)",
+      "strength": "critical",
+      "hypothesis": "If Alphabet trims or delays 2027 TPU rack deployment schedules due to data center power constraints, then Celestica's Connectivity & Cloud Solutions revenue growth will slow by >800 bps within 2 quarters.",
+      "source": "Celestica Inc. FY2025 Form 10-K; Celestica Investor Day & earnings commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures Google's custom 3nm TPU silicon (e.g., TPU v7 Ironwood) and provides CoWoS advanced packaging capacity.",
+      "revenue_exposure": "~2%-4% of TSM revenue (estimated hyperscale ASIC share; exact customer breakdown undisclosed)",
+      "strength": "critical",
+      "hypothesis": "If TSMC CoWoS packaging allocation to Google TPUs lags Alphabet's 2026-2027 CapEx ramp, then Google Cloud TPU availability and external AI capacity additions will face delivery delays within 2 quarters.",
+      "source": "Supply-chain reporting on Google TPU v7/8th-gen TSMC 3nm & CoWoS (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Google Cloud purchases NVIDIA Hopper and Blackwell GPUs to serve enterprise AI customers alongside its in-house TPU fleet.",
+      "revenue_exposure": "~5%-10% of NVDA revenue (estimated among top hyperscale buyers; exact GOOGL share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Google's external TPU adoption (e.g., Anthropic and Oracle distribution) captures >30% of Google Cloud AI workloads, then Alphabet's incremental NVIDIA GPU CapEx share will decline within 4 quarters.",
+      "source": "Alphabet CapEx disclosures & NVIDIA hyperscale AI infrastructure reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell co-develops custom silicon, CXL memory interfaces, NICs, and optical DSPs that attach to Google's TPU and cloud infrastructure.",
+      "revenue_exposure": "unknown (estimated mid-single-digit % of MRVL data center revenue)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet accelerates deployment of TPU 8i/8i Max clusters requiring CXL memory expansion and 1.6T optical interconnects, then Marvell's custom ASIC and electro-optics revenue will beat consensus by >5% within 3 quarters.",
+      "source": "Industry reporting on Marvell-Google TPU ecosystem commercial framework (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies High Bandwidth Memory (HBM3e/HBM4) and enterprise DRAM used in Google's TPU 8th-gen modules and Cloud servers.",
+      "revenue_exposure": "unknown (hyperscale HBM & data center DRAM buyer)",
+      "strength": "strong",
+      "hypothesis": "If Google doubles HBM capacity per TPU module in its 8i Max rollout, then Micron's non-NVIDIA HBM bit shipments will expand faster than total HBM market growth within 3 quarters.",
+      "source": "TrendForce & semiconductor supply-chain reporting on Google TPU 8i Max HBM3e (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Google Cloud deploys Intel Xeon server CPUs and has explored Intel Foundry (18A) as a second-source wafer option for custom TPUs.",
+      "revenue_exposure": "unknown (low-single-digit % of INTC DCAI revenue; foundry volume nascent)",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry 18A meets yield targets for Google custom TPU test shuttles, then Alphabet will award commercial multi-million-unit wafer orders to Intel within 4 quarters.",
+      "source": "Semiconductor supply-chain reporting on Google TPU Intel Foundry 18A diversification (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Google Cloud deploys AMD EPYC server processors and Instinct MI-series GPUs as merchant compute options for enterprise workloads.",
+      "revenue_exposure": "unknown (low-to-mid single-digit % of AMD Data Center revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud expands AMD Instinct MI400/MI450 instance availability to offset NVIDIA GPU tightness, then AMD's hyperscale GPU revenue share at Google will rise measurably within 3 quarters.",
+      "source": "Hyperscale AI compute & AMD Instinct/EPYC cloud deployment reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Arista supplies high-speed 800G and 1.6T Ethernet switching hardware supporting AI cluster fabrics across hyperscale data centers including Google.",
+      "revenue_exposure": "unknown (GOOGL is a tier-1 hyperscale cloud networking buyer, though Google also builds internal Jupiter switches)",
+      "strength": "moderate",
+      "hypothesis": "If Alphabet's 2026 CapEx surge toward ~$200B includes increased merchant 800G/1.6T Ethernet leaf-spine deployments, then Arista's cloud titan AI networking orders will accelerate within 2 quarters.",
+      "source": "AI Ethernet networking & Arista hyperscale reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv manufactures high-capacity liquid cooling Coolant Distribution Units (CDUs) built to Google's Project Deschutes 5th-gen OCP specifications.",
+      "revenue_exposure": "unknown (hyperscale liquid-cooling demand drove >100% YoY organic order growth at VRT in FY2026)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet transitions >50% of new 2026-2027 TPU data center capacity to direct-to-chip liquid cooling, then Vertiv's Americas thermal management backlog will grow by >15% YoY within 2 quarters.",
+      "source": "Open Compute Project / Vertiv Project Deschutes CDU disclosures & VRT FY2026 order reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies electrical power distribution, switchgear, and UPS systems required to energize Alphabet's rapidly expanding AI data center footprint.",
+      "revenue_exposure": "unknown (hyperscale data center electrical infrastructure buyer)",
+      "strength": "moderate",
+      "hypothesis": "If power-grid interconnection bottlenecks delay Alphabet's greenfield data center energization in 2027, then Eaton's data center switchgear lead times and backlog will remain >12 months within 3 quarters.",
+      "source": "Hyperscale data center power & CapEx reporting (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Seagate supplies high-capacity nearline HDDs for Google Cloud's exabyte-scale object storage and AI training data lakes.",
+      "revenue_exposure": "~10%-14% of STX revenue (STX FY2026 10-K reports one customer at 14% and Data Center at 80% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet sustains ~$195B-$205B annual CapEx with expanded AI data lake retention, then Seagate's nearline exabyte shipments will grow >20% YoY within 2 quarters.",
+      "source": "Seagate Technology FY2026 Form 10-K (ended July 3, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital supplies enterprise nearline HDDs to hyperscale cloud operators including Google Cloud.",
+      "revenue_exposure": "~10%+ of WDC revenue (WDC FY2026 10-K reports Cloud end-market at 89% of revenue and 3 customers >=10% each)",
+      "strength": "strong",
+      "hypothesis": "If hyperscale cloud storage CapEx slows after 2026 build-outs, then Western Digital's Cloud segment gross margins will compress by >200 bps within 3 quarters.",
+      "source": "Western Digital FY2026 Form 10-K (ended July 3, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence partnered with Google Cloud in April 2026 to run the Gemini-powered ChipStack AI Super-Agent for semiconductor design, alongside Google's use of Cadence EDA tools.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue; strategic EDA/AI workflow partnership)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise semiconductor customers adopt Cadence ChipStack on Google Cloud in 2027, then Google Cloud's silicon-design vertical consumption will increase measurably within 4 quarters.",
+      "source": "Cadence & Google Cloud ChipStack AI Super-Agent partnership announcement (April 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Meta signed a landmark six-year, $10B+ Google Cloud contract in August 2025 for AI servers, storage, and networking to scale Llama and gen-AI workloads.",
+      "revenue_exposure": "~3% of Google Cloud annual revenue (~$1.7B/yr annualized vs. $58.71B FY2025 Google Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If Meta shifts AI training workloads from Google Cloud onto its own internal data centers or Meta Compute platform in 2027, then Google Cloud's backlog growth rate will decelerate within 3 quarters.",
+      "source": "Google Cloud-Meta $10B+ 6-year contract reporting (August 2025); Alphabet FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Amazon Web Services and Amazon Ads compete directly with Google Cloud and Google Search/YouTube for enterprise AI workloads and digital ad budgets.",
+      "revenue_exposure": "0% direct seller share (head-to-head competition across $58.71B Google Cloud and $264.9B Search+YouTube ads)",
+      "strength": "critical",
+      "hypothesis": "If AWS Trainium custom silicon achieves lower inference cost-per-token than Google TPUs for enterprise foundation models, then Google Cloud's YoY revenue growth will trail AWS within 3 quarters.",
+      "source": "Alphabet Inc. FY2025 Form 10-K; hyperscale cloud & digital ad market reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Microsoft Azure, Copilot, and Bing compete directly with Google Cloud, Workspace, Gemini, and Google Search across enterprise and consumer AI.",
+      "revenue_exposure": "0% direct seller share (direct competition across cloud, productivity software, and search)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft 365 Copilot seat penetration surpasses 25% of enterprise accounts, then Google Workspace's net seat expansion and enterprise cloud attach rates will slow within 4 quarters.",
+      "source": "Alphabet Inc. FY2025 Form 10-K (Risk Factors); enterprise AI competition reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla's Robotaxi and Cybercab autonomous ride-hailing network competes directly with Alphabet's Waymo across major U.S. metropolitan markets.",
+      "revenue_exposure": "0% direct seller share (competing in autonomous mobility; Waymo valued >$100B in 2026)",
+      "strength": "moderate",
+      "hypothesis": "If Tesla achieves unsupervised Cybercab commercial operations in >5 U.S. metros without safety drivers, then Waymo's paid weekly trip growth rate in overlapping cities will decelerate within 3 quarters.",
+      "source": "Waymo vs. Tesla robotaxi market reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google partnered with Oracle to distribute and sell Google TPU AI compute capacity through Oracle Cloud Infrastructure, expanding TPU reach beyond Google Cloud.",
+      "revenue_exposure": "unknown (<2% of Google Cloud revenue initially; strategic external TPU distribution)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise demand for non-NVIDIA AI compute on OCI accelerates in 2027, then Google's external TPU hardware/cloud revenue via Oracle will scale to >$1B annualized within 4 quarters.",
+      "source": "Google-Oracle TPU cloud distribution partnership reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce expanded its Google Cloud alliance in 2025-2026 to integrate Gemini into Agentforce, link BigQuery zero-copy data, and run Hyperforce on Google Cloud.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue; drives enterprise Gemini and BigQuery consumption)",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Hyperforce migrations onto Google Cloud accelerate in late 2026-2027, then Google Cloud enterprise database and Vertex AI Gemini API usage will rise measurably within 3 quarters.",
+      "source": "Salesforce & Google Cloud expanded Agentforce/Hyperforce partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Google licenses Arm Neoverse V2 and N3 CPU architectures to build its custom Axion server processors (C4A/N4A) and 8th-gen TPU host CPUs.",
+      "revenue_exposure": "unknown (low-single-digit % of ARM royalty/licensing revenue; strategic x86 replacement)",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud migrates >25% of internal and customer general-purpose compute onto Arm-based Axion N4A/C4A instances, then Arm's hyperscale data center royalty revenue will beat consensus within 4 quarters.",
+      "source": "Arm & Google Cloud Axion C4A/N4A & TPU 8th-gen host CPU disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The Trade Desk competes with Google's ad-tech stack (DV360/AdX), testified in the DOJ ad-tech antitrust trial, and is impacted by Sept 2026 behavioral remedies.",
+      "revenue_exposure": "0% direct seller share (competes for open-internet programmatic ad spend)",
+      "strength": "moderate",
+      "hypothesis": "If Judge Brinkema's Sept 2026 behavioral remedies forcing Prebid interoperability at Google AdX take full effect, then The Trade Desk's win rates on Google-served publisher inventory will increase within 3 quarters.",
+      "source": "DOJ Google Ad Tech Antitrust Remedies Ruling (September 2026); TTD executive trial testimony",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Alphabet Inc. (GOOGL) has a highly diversified advertising and cloud customer base with no single end-customer exceeding 10% of its $402.84B FY2025 consolidated revenue. However, Alphabet exhibits major channel and infrastructure supplier concentration: it relies heavily on key search distribution partners—most notably Apple (~$20B/yr TAC) and OEMs—and on a concentrated AI hardware supply chain led by Broadcom (TPU ASIC co-design), TSMC (3nm wafer & CoWoS packaging), and Celestica (~32% of CLS revenue from Google TPU server integration). On the Cloud side, large multi-year commitments such as Meta ($10B+ over 6 years) and Anthropic (multi-gigawatt TPU commitments) represent growing enterprise concentration.",
+  "key_risks": [
+    "Antitrust structural and behavioral remedies: DOJ search distribution litigation threatening the ~$20B/yr Apple Safari default search agreement and September 2026 ad-tech behavioral mandates (Prebid interoperability and 6-year court monitor) could compress Search TAC economics and ad-stack take rates.",
+    "Massive AI CapEx escalation and FCF compression: Capital expenditures surging from ~$91B in FY2025 toward $195B-$205B projected in 2026 strain free cash flow and increase sensitivity to enterprise AI monetization ROI.",
+    "Semiconductor packaging, memory, and power bottlenecks: Heavy dependence on TSMC CoWoS packaging, HBM3e/HBM4 memory supply, Broadcom custom ASIC execution, and data center electrical grid availability creates delivery risk for TPU 7/8 rollouts and Google Cloud backlog conversion.",
+    "Search monetization shift from Generative AI: Transitioning users to AI Overviews and conversational Gemini interfaces risks altering traditional ad-click unit economics while facing intense competition from Microsoft/OpenAI, Meta, and Amazon."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:38:34",
+    "seconds": 130
+  }
+}

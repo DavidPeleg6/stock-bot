@@ -1,0 +1,162 @@
+{
+  "ticker": "ZS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Zscaler partners with AWS for Marketplace distribution (surpassing $1B in cumulative AWS Marketplace sales), GenAI security via a mid-2026 Strategic Collaboration Agreement with Bedrock/SageMaker, and public cloud capacity hosting for Zero Trust workload connectors.",
+      "revenue_exposure": "unknown (>$1B cumulative AWS Marketplace sales; <1% of AMZN revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace enterprise software procurement slows by >15% YoY, then Zscaler's cloud-marketplace-sourced new ACV growth will decelerate by at least 300 bps within 2 quarters.",
+      "source": "Zscaler FY2026 Form 10-K (filed 2026-09-03) and Zscaler AWS SCA / Security Hub Extended announcements (2025-2026), https://www.zscaler.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Zscaler integrates Zero Trust Exchange with Microsoft Azure and Microsoft Entra Agent ID and distributes through Microsoft Marketplace, surpassing $1B in lifetime marketplace TCV in November 2026.",
+      "revenue_exposure": "unknown (>$1B lifetime Microsoft Marketplace TCV; <1% of MSFT revenue)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles competing Entra Internet/Private Access SSE features into Microsoft 365 E5 at no incremental cost, then Zscaler's win rate in Microsoft-centric enterprise accounts will decline within 2-4 quarters.",
+      "source": "Zscaler Microsoft Marketplace $1B TCV announcement (2026-11) and Zscaler FY2026 Form 10-K (2026-09-03), https://www.zscaler.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Zscaler integrates with Google Cloud Network Security Integration, Google SecOps, Vertex AI, Workspace, and Chrome Enterprise, winning 2026 Google Cloud Partner of the Year for Security in the Application category.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud accelerates enterprise adoption of Vertex AI and SecOps by >25% YoY, then Zscaler's joint GCP-attached workload and data protection bookings will expand sequentially within 2 quarters.",
+      "source": "Zscaler Google Cloud Partner of the Year 2026 & Zero Trust Gateway announcements (2026), https://www.zscaler.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zscaler embeds NVIDIA Nemotron 3.5 ASR, OpenShell Reference Architecture, NeMo Guardrails, NIM, and Morpheus into Zscaler AI Guard and Zero Trust Exchange to secure enterprise LLMs and autonomous AI agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise deployments of NVIDIA NeMo and OpenShell agentic AI stacks grow rapidly, then attach rates for Zscaler AI Guard among Zscaler's enterprise base will rise meaningfully within 2-3 quarters.",
+      "source": "Zscaler-NVIDIA Nemotron 3.5 ASR (2026-12), OpenShell (2026-10), and NeMo Guardrails (2026-03) announcements, https://www.zscaler.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TD SYNNEX serves as a major global IT distributor enabling resellers and enterprise customers to procure and deploy Zscaler's Zero Trust Exchange platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TD SYNNEX expands cloud cybersecurity distribution incentives or shifts focus toward rival SASE vendors, then Zscaler's North American/EMEA mid-market channel billings velocity will slow within 2 quarters.",
+      "source": "TD SYNNEX / Zscaler distribution partnership disclosures (2025-2026), https://www.businesswire.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "HPE Aruba Networking collaborates with Zscaler to deliver integrated SASE and Zero Trust connectivity from branch offices and IoT endpoints to cloud applications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE Aruba SD-WAN enterprise refresh cycles accelerate following networking backlog normalization, then Zscaler's joint branch-to-cloud SASE deal volume will increase within 2-3 quarters.",
+      "source": "HPE Aruba & Zscaler integrated SASE partner solution materials (2025-2026), https://www.hpe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nokia selected Zscaler's Zero Trust Exchange to modernize its global internal corporate network security architecture and secure its distributed workforce.",
+      "revenue_exposure": "unknown (<10% of ZS revenue; no single end-customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Nokia undergoes major workforce restructuring or shifts internal IT security consolidation to a hardware-centric SASE vendor, then Zscaler's renewal ACV with Nokia will contract at the next multi-year renewal cycle.",
+      "source": "Zscaler Nokia customer case study (2025-2026), https://www.zscaler.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks is Zscaler's primary enterprise SASE/SSE competitor via Prisma Access and Prisma SASE, leveraging firewall platformization bundles against Zscaler's cloud-native proxy architecture.",
+      "revenue_exposure": "N/A (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If Palo Alto Networks increases aggressive Prisma SASE platformization discounting during firewall refresh cycles, then Zscaler's net dollar retention rate and new enterprise logo win rate will face compression within 2 quarters.",
+      "source": "Zscaler FY2026 Form 10-K (filed 2026-09-03) and SASE competitive analyses (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare competes directly with Zscaler in SSE, web filtering, and Zero Trust network access via its Cloudflare One edge-delivered security platform.",
+      "revenue_exposure": "N/A (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Cloudflare wins large Fortune 500 Zero Trust replacements on lower latency and edge pricing, then Zscaler will experience heightened pricing pressure in commercial and upper-enterprise SSE renewals within 2-3 quarters.",
+      "source": "Zscaler FY2026 Form 10-K (filed 2026-09-03) and SSE market comparisons (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco competes with Zscaler via Cisco Secure Access and Cisco Umbrella, bundling cloud security with its large installed base of enterprise switching, routing, and SD-WAN hardware.",
+      "revenue_exposure": "N/A (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Cisco successfully converts its legacy Umbrella and Meraki/Catalyst SD-WAN installed base to Cisco Secure Access, then Zscaler's greenfield enterprise SASE pipeline in Cisco-heavy accounts will shrink within 2-4 quarters.",
+      "source": "Zscaler FY2026 Form 10-K (filed 2026-09-03), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Longtime strategic and technical Zero Trust/endpoint partner (>2,000 mutual customers) that entered a definitive agreement on November 23, 2026 to acquire Zscaler in an all-stock deal valued at ~$43.9B.",
+      "revenue_exposure": "unknown (pending ~$43.9B all-stock acquisition by CRWD)",
+      "strength": "critical",
+      "hypothesis": "If antitrust regulators issue a Second Request or block CrowdStrike's ~$43.9B acquisition of Zscaler, then Zscaler's stock spread to the 1.135 CRWD exchange ratio will widen sharply and standalone SASE competitive risks will re-emerge within 1-2 quarters.",
+      "source": "CrowdStrike-Zscaler definitive acquisition press release (2026-11-23), https://www.crowdstrike.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Okta is a core identity-and-access integration partner, providing joint Zero Trust reference architectures that connect Okta Workforce Identity with Zscaler Zero Trust Exchange.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Okta suffers another high-profile identity security breach or loses enterprise IAM share to Microsoft Entra ID, then Zscaler's joint Okta-led Zero Trust deal pipeline will slow within 2 quarters.",
+      "source": "Zscaler-Okta Zero Trust integration and joint solution documentation (2025-2026), https://www.zscaler.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet competes with Zscaler in enterprise and mid-market SASE via FortiSASE and FortiGate SD-WAN appliances, targeting customers favoring unified hardware-plus-cloud security.",
+      "revenue_exposure": "N/A (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Fortinet accelerates FortiSASE attach rates across its global FortiGate SD-WAN base, then Zscaler's mid-market and branch-office SSE win rates will face headwinds within 2-3 quarters.",
+      "source": "Zscaler FY2026 Form 10-K (filed 2026-09-03), https://www.sec.gov",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Zscaler's FY2026 Form 10-K (year ended July 31, 2026, filed September 3, 2026), no single end-customer accounted for 10% or more of total revenue. However, Zscaler relies heavily on an indirect channel model (~85% of FY2026 revenue, vs. ~88% in FY2025): its top five channel partners represented 31% of FY2026 revenue (up from 28% in FY2025 and 25% in FY2024), and its largest single intermediary (Channel Partner A) accounted for ~12-13% of revenue and 13% of net accounts receivable.",
+  "key_risks": [
+    "Regulatory approval, shareholder approval, and post-merger integration execution risks tied to CrowdStrike's pending ~$43.9B all-stock acquisition of Zscaler (announced November 23, 2026, expected to close H2 CRWD FY2028).",
+    "Intense SASE/SSE competition and platformization bundling pressure from Palo Alto Networks (PANW), Cisco (CSCO), Cloudflare (NET), Fortinet (FTNT), and Microsoft (MSFT).",
+    "Reliance on non-exclusive channel partners (~85% of FY2026 revenue; top 5 at 31%) and cloud marketplaces (AWS, Azure) where partner disintermediation or shifting incentives could slow billings.",
+    "Operational dependency on 160+ global data centers and leased public cloud infrastructure (AWS, Azure, GCP), exposing Zscaler to outage, latency, or cybersecurity incident risks.",
+    "Continued GAAP net losses ($63.2M in FY2026) and shareholder dilution driven by high stock-based compensation and heavy R&D and go-to-market investments."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:24:12",
+    "seconds": 93
+  }
+}

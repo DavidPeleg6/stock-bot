@@ -1,0 +1,50 @@
+{
+  "ticker": "INTU",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Intuit runs most online offerings on Amazon Web Services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a multi-hour regional outage, then QuickBooks/TurboTax online availability falls within the same week.",
+      "source": "Intuit FY2026 10-K filed 2026-09-09 (Business: technology)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Intuit also uses Google Cloud Platform for most online systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud raises prices or has an outage, then Intuit's cloud cost or availability is hit within 1-2 quarters.",
+      "source": "Intuit FY2026 10-K filed 2026-09-09 (Business: technology)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "PayPal listed as payment option within Intuit's merchant services.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PayPal ends QuickBooks integration, then Intuit payments volume falls slightly within 2 quarters.",
+      "source": "Intuit FY2026 10-K filed 2026-09-09 (Payment processing solutions)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (consumer and small business). OpenAI (private) signed a $100M+ multiyear deal (announced 2025-11-18; Axios/Bloomberg Law) for models and TurboTax/QuickBooks apps inside ChatGPT, medium confidence with no ticker. Filing says AI providers may lower barriers to entry.",
+  "key_risks": [
+    "AI-driven competition",
+    "Tax-free filing policy",
+    "Cloud dependency",
+    "Seasonality"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

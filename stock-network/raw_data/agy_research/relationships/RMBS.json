@@ -1,0 +1,172 @@
+{
+  "ticker": "RMBS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Memory interface chips (RCD/PMIC/SPD) sold to major DRAM makers incl. Micron for server modules; Micron also a patent licensee.",
+      "revenue_exposure": "Top 5 customers 66% of 2025 revenue; product revenue 49% of total (customers individually not named)",
+      "strength": "strong",
+      "hypothesis": "If Micron raises DDR5 server module output 15%+ QoQ, then Rambus product revenue rises within 2 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (Item 1: chips sold to Micron, Samsung, SK hynix)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Samsung buys memory interface chips for server modules and is a patent licensee (settlement/license from 2010).",
+      "revenue_exposure": "Within top-5 customers, 66% of 2025 revenue (not individually disclosed)",
+      "strength": "strong",
+      "hypothesis": "If Samsung's DDR5 module mix shifts to in-house interface chips, then Rambus product revenue falls within 3 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (Item 1; exhibit 10.9/10.10 Samsung license)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "AMD is a named patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD licence is not renewed, then Rambus royalties fall within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "NVIDIA is a named patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA AI GPU volumes grow 30%+, then Rambus royalty revenue rises within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Qualcomm named as patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Qualcomm renews its license, then Rambus royalties are unchanged within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Marvell named as patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Marvell shipments rise, then Rambus royalties rise within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Broadcom named as patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom renews its license, then Rambus royalties are stable within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "STMicroelectronics named as patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ST renews, then Rambus royalty is stable within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Western Digital named as patent licensee.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If WDC renews, then Rambus royalties are stable within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (licensee list)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MPWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in memory interface chips (PMIC).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MPS gains DDR5 PMIC share, then Rambus PMIC attach falls within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas named competitor in memory interface chips (RCD).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Renesas gains RCD share, then Rambus share falls below mid-40% within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments named competitor in memory interface chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TI gains DDR5 PMIC share, then Rambus PMIC revenue falls within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cadence named IP competitor (controllers/PHY).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cadence wins HBM4 IP designs, then Rambus IP bookings fall within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synopsys named IP competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Synopsys wins HBM4 IP designs, then Rambus IP bookings fall within 4 quarters.",
+      "source": "Rambus 10-K filed 2026-02-18 (competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Top five customers were 66% of 2025 revenue (62% in 2024 and 2023). Chips sold to DRAM makers Micron, Samsung and SK hynix (no US ticker for SK hynix) and directly to system makers and cloud providers. Product 49% of revenue. Montage Technology (China) is also a competitor.",
+  "key_risks": [
+    "Top-5 concentration 66%",
+    "DRAM cycle",
+    "Competition from Renesas/MPS/Montage",
+    "Royalty renewal risk",
+    "Fabless supply"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

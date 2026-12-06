@@ -1,0 +1,195 @@
+{
+  "ticker": "ADBE",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides EC2 GPU instances, S3 data pipelines, and cloud hosting for training Adobe Firefly models and running Adobe Experience Platform.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences an extended multi-region GPU capacity shortage or raises EC2 AI compute pricing by >15%, then Adobe's Digital Experience and Firefly gross margins will compress by at least 50 bps within 2 quarters.",
+      "source": "AWS & Adobe Strategic Collaboration Announcements and Adobe FY2025 Form 10-K Risk Factors (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA supplies CUDA-X, NeMo, Cosmos, Omniverse 3D digital twin libraries, and RTX GPU acceleration to train Firefly Foundry models and accelerate Creative Cloud apps.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation AI Enterprise or Nemotron/Cosmos model optimizations for Firefly Foundry, then Adobe's enterprise AI-first ARR growth will decelerate by >10 percentage points within 2 quarters.",
+      "source": "NVIDIA & Adobe Firefly Foundry / Omniverse Partnership Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft provides Azure/Azure OpenAI integration for GenStudio and embeds Adobe Acrobat Sign and Express into Microsoft 365, Teams, and Windows, while competing via Microsoft Designer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles Microsoft Designer and native PDF/e-signature AI tools into core Microsoft 365 E3/E5 seats at no extra charge, then Adobe Document Cloud net new ARR growth will slow within 3 quarters.",
+      "source": "Adobe FY2025 Form 10-K (January 2026) and Adobe/Microsoft Windows & M365 Ecosystem Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google integrates its Imagen, Veo, and Gemini models into Adobe Firefly and Photoshop, embeds Acrobat into Google Drive and Gmail, and connects Vertex AI to Firefly Foundry.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google offers commercial-grade Imagen and Veo editing directly inside Google Workspace at lower standalone pricing, then Adobe Express and Creative Cloud SMB seat churn will increase within 4 quarters.",
+      "source": "Adobe MAX 2026 & Google Cloud Vertex AI / Workspace Partnership Announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple distributes Adobe mobile and desktop apps via its App Stores and provides Apple Silicon, Metal GPU frameworks, and visionOS for native macOS, iPadOS, and Vision Pro workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple introduces native Apple Intelligence creative editing suites bundled into macOS and iPadOS, then Adobe Creative Cloud prosumer conversion on Apple hardware will decline within 4 quarters.",
+      "source": "Apple App Store Awards & Adobe Creative Cloud Apple Silicon / visionOS Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD SYNNEX acts as a major global IT distributor reselling Adobe Creative Cloud and Document Cloud subscriptions to enterprise and SMB channel partners.",
+      "revenue_exposure": "<10% of ADBE revenue (FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If TD SYNNEX experiences a >10% contraction in North American commercial software billings, then Adobe's indirect channel Digital Media net new ARR will underperform consensus within 2 quarters.",
+      "source": "Adobe FY2025 Form 10-K and TD SYNNEX Form 10-K Vendor Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adobe GenStudio and Express connect directly to Meta Ads Manager, Advantage+, and Conversions API to generate and activate compliant social ad variants, while Meta's open-source Llama/media models compete with Firefly.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta expands Advantage+ Creative with free, zero-latency generative ad studio tools that bypass external creative suites, then Adobe GenStudio adoption among performance marketers will slow within 3 quarters.",
+      "source": "Adobe GenStudio for Performance Marketing & Meta Advantage+ Integration Guides (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Qualcomm collaborates with Adobe to run Photoshop, Premiere Pro, and core Creative Cloud apps natively on Snapdragon X Series ARM64 processors and Adreno GPUs for Copilot+ PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm Snapdragon X PCs capture >15% of enterprise laptop shipments, then native ARM64 Creative Cloud adoption will reduce macOS hardware dependency for mobile creators within 4 quarters.",
+      "source": "Qualcomm & Adobe Native ARM64 Support Documentation for Premiere Pro 26.x / Photoshop (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce Marketing Cloud, Data Cloud, and Agentforce compete directly against Adobe Experience Cloud and Real-Time CDP for enterprise marketing orchestration and customer data budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Data Cloud achieves >25% attach rate among Fortune 500 Marketing Cloud renewals, then Adobe Digital Experience subscription revenue growth will decelerate below 8% YoY within 3 quarters.",
+      "source": "Adobe FY2025 Form 10-K Competition Disclosures & Enterprise CX Market Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP Customer Experience and SAP Business AI compete with Adobe Experience Cloud and Adobe Commerce in enterprise B2B commerce and front-office autonomous workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP accelerates migration of S/4HANA ERP customers onto bundled SAP CX and Joule AI suites, then Adobe Commerce enterprise win rates in manufacturing and wholesale will fall within 4 quarters.",
+      "source": "SAP Sapphire Autonomous Enterprise Updates & Enterprise CX Competitive Reviews (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle CX and Marketing Cloud (Eloqua, Responsys) compete with Adobe Experience Cloud by bundling database-backed infrastructure and front-to-back-office enterprise suites.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle's multi-cloud database partnerships drive higher CX suite cross-sell among large database accounts, then Adobe Experience Platform replacement cycles will lengthen within 4 quarters.",
+      "source": "Oracle CX & Adobe Experience Cloud Competitive Landscape Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shopify Plus competes directly with Adobe Commerce (Magento) for mid-market and enterprise merchants evaluating SaaS migration ahead of Adobe Commerce 2.4.6/2.4.7 support deadlines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify Plus captures >30% of merchants migrating off Adobe Commerce 2.4.6/2.4.7 prior to May 2027 end-of-support, then Adobe Digital Experience Commerce ARR will face measurable headwinds within 3 quarters.",
+      "source": "Adobe Commerce Support Lifecycle Policy & Shopify Plus Migration Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Figma (NYSE: FIG, IPO July 2025) is Adobe's primary rival in collaborative UI/UX product design, web publishing (Figma Sites), and marketing workflows (Figma Buzz) following the blocked acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Figma expands Figma Buzz and Figma Sites enterprise seat penetration by >25% YoY, then Adobe Creative Cloud and Adobe Express enterprise seat expansion will decelerate within 3 quarters.",
+      "source": "Figma NYSE IPO Filings (July 31, 2025) and Creative Software Competitive Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DOCU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "DocuSign leads the standalone e-signature and Intelligent Agreement Management (IAM) market, competing directly against Adobe Acrobat Sign for enterprise contract workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DocuSign IAM captures >20% enterprise upgrade adoption over standalone e-signature plans, then Adobe Acrobat Sign's standalone enterprise win rate will decline within 3 quarters.",
+      "source": "DocuSign IAM & Adobe Acrobat Sign Competitive Benchmarks (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Snowflake provides zero-copy federated audience composition and streaming data sharing with Adobe Experience Platform (Real-Time CDP and Journey Optimizer) without duplicating enterprise datasets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake zero-copy federated audience adoption grows >40% YoY among AEP customers, then Adobe Digital Experience net retention will improve by >100 bps within 3 quarters.",
+      "source": "Snowflake & Adobe Experience Platform Zero-Copy Integration Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture serves as a top global systems integrator with over 7,500 Adobe-skilled professionals, co-innovating on Agentic AI (CX Enterprise) and deploying Experience Cloud at scale.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture reduces headcount or co-investment in its Adobe CX practice in favor of competing CRM/AI stacks, then Adobe Digital Experience enterprise implementation timelines and bookings will slow within 3 quarters.",
+      "source": "Accenture & Adobe Global CX Orchestration Partner / Agentic AI Announcements (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Adobe's FY2025 Form 10-K (fiscal year ended November 28, 2025, filed January 2026), no single customer or distributor (such as TD SYNNEX or Ingram Micro) accounted for 10% or more of total consolidated net revenue ($23,769M in FY2025; $17,649M Digital Media, $5,864M Digital Experience, $256M Publishing and Advertising) or trade receivables. Q3 FY2026 revenue reached $6.76B with exit ARR of $27.50B.",
+  "key_risks": [
+    "Intensifying competition from collaborative design platforms (Figma, Canva/Affinity) and hyperscaler/open-source AI ecosystems (Microsoft, Google, Meta) eroding Creative Cloud and Express seat growth.",
+    "Generative AI intellectual property, copyright liability, output quality, and monetization execution risks around Adobe Firefly and third-party model integrations.",
+    "Reliance on third-party public cloud infrastructure (such as AWS) and channel distributors, where outages, pricing changes, or cybersecurity breaches could disrupt SaaS delivery and brand trust.",
+    "Enterprise IT budget scrutiny and elongated sales cycles in Digital Experience against entrenched rivals (Salesforce, SAP, Oracle, Shopify Plus).",
+    "Evolving global data privacy, cross-border data transfer, AI governance, and antitrust regulations increasing compliance costs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:29:05",
+    "seconds": 117
+  }
+}

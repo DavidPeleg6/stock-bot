@@ -1,0 +1,239 @@
+{
+  "ticker": "SAP",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as a primary hyperscaler host for RISE with SAP and integrates Microsoft Fabric, 365 Copilot, and Power Platform with SAP S/4HANA and SuccessFactors.",
+      "revenue_exposure": "unknown (not separately disclosed in SAP FY2025 Form 20-F or MSFT filings)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure raises infrastructure pricing or experiences prolonged enterprise cloud outages, then SAP cloud gross margin or RISE with SAP net-new cloud backlog growth will compress within 1-2 quarters.",
+      "source": "SAP Form 20-F FY2025 (filed Feb 26, 2026) and SAP/Microsoft RISE with SAP on Azure announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS operates under a Strategic Collaboration Agreement with SAP to host RISE with SAP workloads, SAP Business AI Platform, and SAP Business Data Cloud across global regions.",
+      "revenue_exposure": "unknown (not separately disclosed in SAP FY2025 Form 20-F or AMZN filings)",
+      "strength": "critical",
+      "hypothesis": "If AWS accelerates native RISE with SAP migration tooling and regional data-residency rollouts, then SAP Current Cloud Backlog growth in regulated industries will accelerate within 2-4 quarters.",
+      "source": "AWS & SAP Strategic Collaboration Agreement announcements and SAP Q2/Q3 2026 earnings commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud hosts RISE with SAP deployments and provides zero-copy SAP Business Data Cloud integration with BigQuery alongside Gemini-to-Joule agentic AI interoperability.",
+      "revenue_exposure": "unknown (not separately disclosed in SAP FY2025 Form 20-F or GOOGL filings)",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of SAP Business Data Cloud Connect for BigQuery scales rapidly, then Google Cloud enterprise ERP migration wins and SAP BTP consumption will increase within 2-4 quarters.",
+      "source": "Google Cloud & SAP Business Data Cloud / Gemini Agentic AI partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA co-developed OpenShell runtime security for the SAP Business AI Platform and supplies Nemotron reasoning/speech models, cuOpt optimization, and Omniverse physical AI blueprints for SAP Joule and IBP.",
+      "revenue_exposure": "unknown (software/AI platform co-engineering; not separately disclosed)",
+      "strength": "strong",
+      "hypothesis": "If enterprise customers adopt SAP Joule autonomous agents and NVIDIA cuOpt-powered SAP IBP at scale, then SAP Business AI attach rates and cloud ERP ARPU will expand within 2-4 quarters.",
+      "source": "NVIDIA & SAP Business AI Platform / OpenShell announcements and SAP TechEd/Sapphire disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle is SAP's most direct rival across cloud ERP, supply chain, database, and enterprise SaaS via Oracle Fusion Cloud ERP and NetSuite.",
+      "revenue_exposure": "unknown (direct market-share competitor)",
+      "strength": "critical",
+      "hypothesis": "If Oracle wins large multinational ERP modernization deals or undercuts RISE with SAP pricing, then SAP Cloud ERP Suite net-new cloud backlog growth will decelerate within 2-4 quarters.",
+      "source": "SAP Form 20-F FY2025 (filed Feb 26, 2026) peer benchmarking and Oracle Form 10-K competitive disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Intel and SAP collaborate on Physical AI warehouse automation integrating SAP Extended Warehouse Management with Intel edge AI/OpenVINO, alongside long-standing Xeon optimization for SAP S/4HANA.",
+      "revenue_exposure": "unknown (not separately disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If industrial enterprises deploy SAP EWM with Intel edge AI robotics at scale, then SAP supply chain cloud adoption in manufacturing and logistics will rise within 3-4 quarters.",
+      "source": "Intel & SAP TechEd 2026 Physical AI announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AMD migrated its global enterprise core to RISE with SAP S/4HANA Cloud private edition and uses SAP BTP for GenAI supply chain troubleshooting, while SAP workloads also run on AMD EPYC servers.",
+      "revenue_exposure": "unknown (<1% of SAP revenue; no single customer is material per SAP Form 20-F)",
+      "strength": "moderate",
+      "hypothesis": "If AMD expands semiconductor manufacturing complexity and post-acquisition integration, then its SAP BTP and cloud ERP consumption will grow within 2-4 quarters.",
+      "source": "SAP & AMD AXCENT / RISE with SAP case study disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "HPE delivers certified private-cloud infrastructure via HPE GreenLake for RISE with SAP S/4HANA Cloud Private Edition and is itself a large-scale SAP HANA customer.",
+      "revenue_exposure": "unknown (not separately disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If regulated enterprises prefer on-premise/colocated private cloud over public hyperscalers for RISE with SAP, then HPE GreenLake SAP bookings will grow within 2-4 quarters.",
+      "source": "HPE & SAP Global Technology Partner / GreenLake for RISE with SAP disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Dell provides certified infrastructure via Dell APEX for RISE with SAP S/4HANA Cloud Private Edition and utilizes SAP software internally.",
+      "revenue_exposure": "unknown (not separately disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If enterprises delay public hyperscaler migrations in favor of sovereign or colocated RISE deployments, then Dell APEX certified SAP infrastructure demand will increase within 2-4 quarters.",
+      "source": "Dell & SAP APEX for RISE with SAP partner documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco provides certified UCS server and data-center networking architectures for SAP HANA and integrates Webex/Contact Center with SAP Sales and Service Cloud.",
+      "revenue_exposure": "unknown (not separately disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise customers upgrade on-premise SAP HANA data-center fabrics alongside cloud transitions, then Cisco UCS SAP-certified infrastructure sales will benefit within 2-4 quarters.",
+      "source": "Cisco & SAP joint reference architecture and CX integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple and SAP co-develop native iOS/Vision Pro enterprise SDKs for SAP Mobile Start while SAP standardizes its internal global workforce on Apple Mac and iOS devices.",
+      "revenue_exposure": "unknown (not separately disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Apple enterprise Mac and iOS adoption continues to expand in Fortune 500 field operations, then demand for SAP Mobile Start and native iOS SAP BTP apps will grow within 2-4 quarters.",
+      "source": "Apple & SAP enterprise partnership and Jamf/Apple at Work disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TSMC runs core global semiconductor manufacturing, materials management, and financial accounting operations on SAP S/4HANA across Taiwan and international fabs such as Arizona.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TSMC ramps overseas fab capacity in the US, Japan, and Europe, then its SAP S/4HANA licensing and cloud/support footprint will expand within 2-4 quarters.",
+      "source": "TSMC SAP S/4HANA engineering and operations disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ASML uses SAP Business Suite/ERP and SAP Analytics Cloud to manage global lithography fab logistics, customer-site inventory, and order management.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "moderate",
+      "hypothesis": "If ASML increases High-NA EUV system shipment volumes and global service complexity, then its SAP supply chain and analytics software usage will expand within 2-4 quarters.",
+      "source": "ASML SAP ERP/SAC operational disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nokia signed a multi-year RISE with SAP agreement announced in June 2026 to migrate its core SAP S/4HANA enterprise environment onto Microsoft Azure.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Nokia successfully executes its RISE with SAP on Azure migration milestones, then SAP will recognize incremental cloud ERP subscription revenue over the 2026-2028 ramp window.",
+      "source": "SAP, Microsoft, and Nokia strategic RISE with SAP announcement (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Jabil utilizes SAP S/4HANA Cloud across its global electronics manufacturing services and supply chain operations.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "weak",
+      "hypothesis": "If Jabil integrates new manufacturing acquisitions onto its unified ERP core, then its SAP S/4HANA Cloud seat and transaction volume will grow within 2-4 quarters.",
+      "source": "SAP & Jabil S/4HANA Cloud customer case study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture is SAP's premier global system integrator for RISE with SAP and SAP Business AI/Joule transformations, embedding GenAI delivery tooling across joint enterprise deployments.",
+      "revenue_exposure": "unknown (ecosystem services partner; Accenture's SAP practice is a multi-billion-dollar channel)",
+      "strength": "critical",
+      "hypothesis": "If Accenture slows SAP transformation hiring or delays client S/4HANA migration timelines, then SAP Current Cloud Backlog conversion and cloud ERP go-lives will decelerate within 1-3 quarters.",
+      "source": "Accenture & SAP GenAI/Joule enterprise transformation partnership releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "IBM delivers RISE with SAP on IBM Cloud/Power, launched IBM Ready for SAP Solutions in 2026, and integrated watsonx/Consulting Advantage agents with SAP Joule via the Agent2Agent standard.",
+      "revenue_exposure": "unknown (ecosystem services and infrastructure partner)",
+      "strength": "strong",
+      "hypothesis": "If IBM Ready for SAP Solutions gains traction among midmarket and regulated enterprises, then SAP private cloud ERP adoption in those segments will accelerate within 2-4 quarters.",
+      "source": "IBM & SAP Ready for SAP Solutions and Agent2Agent announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce competes directly against SAP Customer Experience (CX) in CRM and front-office AI agents while coexisting with SAP ERP in large enterprise accounts.",
+      "revenue_exposure": "unknown (direct market-share competitor)",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce captures enterprise front-office AI budgets ahead of SAP Joule, then SAP CX cloud growth and cross-sell attach rates will lag within 2-4 quarters.",
+      "source": "SAP Form 20-F FY2025 (filed Feb 26, 2026) peer group and enterprise SaaS market disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Workday competes directly with SAP SuccessFactors in cloud Human Capital Management (HCM) and with SAP S/4HANA Cloud in enterprise financial management.",
+      "revenue_exposure": "unknown (direct market-share competitor)",
+      "strength": "strong",
+      "hypothesis": "If Workday wins core HCM and finance replacements at legacy SAP ECC customers, then SAP SuccessFactors and Cloud ERP Suite net retention will face pressure within 2-4 quarters.",
+      "source": "SAP Form 20-F FY2025 (filed Feb 26, 2026) peer group and enterprise SaaS market disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow competes with SAP in enterprise workflow orchestration and increasingly acts as an overarching AI agent portal above underlying ERP systems.",
+      "revenue_exposure": "unknown (direct market-share and workflow-layer competitor)",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow becomes the primary enterprise AI orchestration layer over SAP systems of record, then SAP's ability to monetize Joule and BTP workflow seats will compress within 2-4 quarters.",
+      "source": "SAP Form 20-F FY2025 (filed Feb 26, 2026) peer group and enterprise workflow market disclosures",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per SAP SE's Form 20-F for FY2025 (filed February 26, 2026), SAP serves hundreds of thousands of enterprises globally across diverse industries and geographies, and no single customer accounts for a material percentage of consolidated revenue or credit risk.",
+  "key_risks": [
+    "Hyperscaler concentration and infrastructure dependency: SAP relies heavily on Microsoft Azure, AWS, and Google Cloud to host RISE with SAP and Business AI workloads; outages, capacity bottlenecks, or margin/pricing shifts at hyperscalers directly affect cloud delivery and gross margins (~74.3% in Q3 2026).",
+    "EU antitrust settlement impact on on-premise maintenance leverage: Under the July 9, 2026 legally binding 10-year European Commission commitments (Case AT.40823), SAP must allow landscape splitting, waive reinstatement fees, and permit targeted license terminations on-premise, giving legacy ECC customers more commercial leverage to delay RISE with SAP migrations.",
+    "Longer deal cycles and backend-loaded revenue ramps: Large enterprise and public-sector RISE with SAP contracts exhibited extended negotiation cycles and back-end loaded ramps in late 2025, creating quarter-to-quarter volatility in Current Cloud Backlog (CCB) growth.",
+    "Intensifying competition in ERP, HCM, CRM, and agentic AI: Direct competition from Oracle in cloud ERP, Workday in HCM/finance, Salesforce in CRM, and ServiceNow in cross-enterprise AI workflow orchestration threatens seat expansion and Business AI/Joule monetization.",
+    "Upfront AI compute and data-center investment pressure: Scaling internal AI infrastructure and sovereign/proprietary compute capacity has created modest near-term cloud gross margin headwinds if Business AI monetization lags capex."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:14:53",
+    "seconds": 77
+  }
+}

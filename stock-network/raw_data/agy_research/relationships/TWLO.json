@@ -1,0 +1,73 @@
+{
+  "ticker": "TWLO",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts Twilio's platform; 10-K flags AWS terms/outages as a risk.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a major outage, then Twilio availability and usage revenue are hit the same quarter.",
+      "source": "Twilio 10-K filed 2026-02-24 (risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Multi-year strategic partnership (May 2025) for conversational AI on Azure AI Foundry.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Azure AI Foundry integration reaches GA, then Twilio AI/voice usage grows 20%+ YoY within 4 quarters.",
+      "source": "Twilio press release 2025-05-14",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Twilio is building an Apple Messages for Business channel (10-K).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple opens broader Messages for Business APIs, then Twilio messaging volume rises within 4 quarters.",
+      "source": "Twilio 10-K filed 2026-02-24",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google RCS and Google voice/speech integrations; Google filtering policies also named as risk.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google changes RCS A2P policy, then Twilio messaging economics shift within 2 quarters.",
+      "source": "Twilio 10-K filed 2026-02-24",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAND",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bandwidth (outside universe) competes in CPaaS voice and messaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bandwidth takes enterprise voice share, then Twilio voice growth slows within 4 quarters.",
+      "source": "Twilio 10-K filed 2026-02-24 (names CPaaS competitors by category)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer above 10% disclosed. Competitors named by category: CPaaS firms, regional carriers, CRM/CX vendors, customer-data platforms. Carrier relationships are generic in the filing (no named carriers), so carrier links were dropped. Twilio relies on network service providers for fees, and AWS for hosting.",
+  "key_risks": [
+    "AWS dependence",
+    "Carrier fee changes",
+    "Usage-based volatility",
+    "AI competition",
+    "Spam/filtering policy changes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

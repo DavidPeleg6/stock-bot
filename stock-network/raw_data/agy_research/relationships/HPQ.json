@@ -1,0 +1,173 @@
+{
+  "ticker": "HPQ",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies x86 CPUs and AI PC processors that power the majority of HP's commercial and consumer Personal Systems lineup.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If INTC experiences a wafer or packaging supply bottleneck on client x86 processors, then HPQ Personal Systems unit shipments and commercial PC revenue growth will decelerate within 1-2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies x86 Ryzen processors, APUs, and Radeon GPUs for HP commercial laptops, consumer PCs, and workstations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD gains client CPU share with next-generation Ryzen AI processors, then HPQ will expand AMD-based commercial EliteBook and ProBook SKU mix within 2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies discrete GPUs and AI workstation silicon (including GB300-based ZGX Fury AI workstations) for HP's high-margin Z workstation and gaming PC lines.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVDA restricts allocation of client/workstation GPUs in favor of data center accelerators, then HPQ workstation ASPs and delivery lead times will face pressure within 1-2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025); HP Inc. 2026 ZGX Fury AI Workstation announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Licenses Windows operating system and Copilot+ AI PC software capabilities that underpin HP's core Personal Systems ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MSFT enterprise Windows 11/Copilot+ PC upgrade demand slows, then HPQ Commercial Personal Systems revenue growth will decelerate within 1-2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies DRAM and NAND flash memory components whose industry-wide price spikes directly drive HP's PC bill-of-materials cost.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MU DRAM and NAND contract prices rise more than 15% year-over-year due to data center AI demand, then HPQ Personal Systems operating margin will remain compressed below 4% within 1-2 quarters.",
+      "source": "HP Inc. Q4 FY2026 Earnings Release (Nov 24, 2026); HP Inc. FY2025 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies OEM client NVMe SSDs (including WD_Black lines) for HP commercial desktops, notebooks, and OMEN gaming PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WDC tightens client NAND SSD supply to prioritize enterprise storage, then HPQ will face higher PC storage BOM costs and shift allocation toward alternative NAND vendors within 1-2 quarters.",
+      "source": "HP Inc. product specifications and 2025-2026 OEM client SSD supply chain disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides ChromeOS for HP Chromebooks and collaborates on Device-to-Device-Infrastructure (HP NearSense) for Android-to-PC interoperability.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL education and enterprise Chromebook adoption rebounds, then HPQ consumer and education Personal Systems unit volumes will improve within 2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K; HP Imagine NearSense announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Serves as preferred AWS cloud provider for HP's Workforce Experience Platform (50M+ devices) and hybrid AI PC partner for AWS Quick on 32GB+ HP AI PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN expands AWS Quick on-device enterprise AI deployments across HP commercial fleets, then HPQ Workforce Experience Platform recurring software attach will increase within 4 quarters.",
+      "source": "HP Inc. & AWS re:Invent hybrid AI PC partnership announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly against HP Personal Systems in global laptops and desktops, holding 9.0% global PC share in 2025 vs. HP's 20.2%.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AAPL aggressively discounts M-series MacBooks in commercial and education channels, then HPQ Personal Systems ASP and unit share in North America will face headwinds within 2 quarters.",
+      "source": "IDC Worldwide Quarterly Personal Computing Device Tracker FY2025 (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Acts as HP's largest global IT distributor, representing HP's sole >10% revenue customer and a critical channel for commercial PC and print fulfillment.",
+      "revenue_exposure": "12% of HPQ net revenue in FY2025 (HPQ FY2025 Form 10-K); 12.6% of HPQ gross accounts receivable as of Oct 31, 2025",
+      "strength": "critical",
+      "hypothesis": "If SNX reduces PC and print inventory days on hand by more than 10%, then HPQ quarterly sell-in revenue and working capital cash conversion will be negatively impacted within 1 quarter.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025); TD SYNNEX Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAJPY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Serves as a single-source supplier of certain laser printer engines and laser toner cartridges for HP's high-margin Printing segment.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CAJPY experiences manufacturing disruptions or unilaterally modifies laser engine supply terms, then HPQ Printing segment operating margin (19.7% in Q4 FY2026) and supplies revenue will decline within 1-2 quarters.",
+      "source": "HP Inc. FY2025 Form 10-K (fiscal year ended Oct 31, 2025); HP Inc. Q4 FY2026 Earnings Release (Nov 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies ARM-based Snapdragon X Elite, X Plus, and X2 processors with integrated NPUs for HP OmniBook and EliteBook Next-Gen AI PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If QCOM Snapdragon X-series enterprise software compatibility improves and NPU adoption accelerates, then HPQ ARM-based commercial AI PC mix will rise within 2-3 quarters.",
+      "source": "HP Inc. & Qualcomm Next-Gen AI PC product announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head with HP in commercial PCs, workstations, and enterprise peripherals, holding 14.4% global PC share in 2025 vs. HP's 20.2%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DELL sacrifices PC gross margins to defend commercial enterprise share amid rising memory costs, then HPQ Commercial Personal Systems pricing power and operating margins will compress within 1-2 quarters.",
+      "source": "IDC Worldwide Quarterly Personal Computing Device Tracker FY2025 (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global #1 PC maker (24.9% share in 2025 vs. HP's 20.2%) competing directly across consumer, commercial, and AI PC segments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If LNVGY leverages greater scale to absorb DRAM/NAND cost inflation without raising ASPs, then HPQ will lose global PC unit share (already down 29% YoY in Q4 FY2026) over the next 2 quarters.",
+      "source": "IDC Worldwide Quarterly Personal Computing Device Tracker FY2025 (Jan 2026); HP Inc. Q4 FY2026 Earnings Release (Nov 24, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025, one distributor customer, TD Synnex Corp (SNX), accounted for 12% of HP Inc.'s net revenue (and 12.6% of gross accounts receivable as of October 31, 2025); no single customer accounted for 10% or more of net revenue in FY2024 or FY2023.",
+  "key_risks": [
+    "Memory and component cost inflation ('memflation') compressing Personal Systems operating margins (down to 3.0% in Q4 FY2026) and driving unit volume declines (-29% YoY in Q4 FY2026).",
+    "Single-source supplier dependencies disclosed in the FY2025 10-K, notably Canon (CAJPY) for laser printer engines/toner cartridges and Intel/AMD/NVIDIA for customized x86 CPUs and GPUs.",
+    "Channel concentration risk with TD Synnex Corp (SNX) representing 12% of FY2025 net revenue and 12.6% of gross receivables.",
+    "Secular decline in Printing supplies and commercial printing demand (-1% YoY Printing revenue in Q4 FY2026), which remains HP's primary profit engine (19.7% operating margin).",
+    "Intense PC price and AI-PC share competition from Lenovo (LNVGY), Dell (DELL), and Apple (AAPL)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:01:55",
+    "seconds": 84
+  }
+}

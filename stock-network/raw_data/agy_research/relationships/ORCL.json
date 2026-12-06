@@ -1,0 +1,293 @@
+{
+  "ticker": "ORCL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Oracle procures massive volumes of NVIDIA Blackwell and Vera Rubin NVL72 GPU systems and Vera CPUs to power OCI AI Superclusters scaling past 1 million GPUs and targeting over 3 GW of capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays volume shipments of Vera Rubin NVL72 racks by one quarter, then Oracle's OCI IaaS revenue growth will decelerate by at least 500 bps within two quarters.",
+      "source": "Oracle & NVIDIA Press Release at Oracle AI World (2026-10-27), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Oracle deploys AMD Instinct MI450 GPU superclusters (50,000-GPU initial commitment), EPYC CPUs, and Pensando DPUs on OCI to diversify AI accelerator supply beyond NVIDIA.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD misses its Q3 CY2026 deployment ramp for the 50,000-GPU MI450 Helios cluster on OCI, then AMD's Data Center GPU revenue will miss consensus estimates within one quarter.",
+      "source": "Oracle & AMD Press Release at Oracle AI World (2025-10-14), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Oracle collaborates with Intel on a multiyear agreement to integrate Xeon 6 and upcoming Diamond Rapids server processors into planned OCI X14 x86 compute instances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel delays Diamond Rapids Xeon production by more than one quarter, then Oracle will shift general-purpose OCI X14 compute allocation toward AMD EPYC and Arm instances within two quarters.",
+      "source": "Intel Newsroom / OCI Collaboration Announcement (2025-2026), https://www.intel.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle embeds Oracle Database@Azure directly inside Microsoft Azure data centers while simultaneously competing with Azure in hyperscale IaaS/PaaS and enterprise applications.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If enterprise adoption of Oracle Database@Azure slows by 20% QoQ, then Oracle's multicloud database revenue growth rate will decelerate within two quarters.",
+      "source": "Oracle FY2026 Form 10-K (2026-06-22), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle operates Oracle Database@Google Cloud inside GCP data centers to capture multicloud enterprise database workloads while competing with GCP in cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands Oracle Database@Google Cloud regional availability by 50% in FY2027, then Oracle's multicloud database consumption revenue will grow over 100% YoY within three quarters.",
+      "source": "Oracle FY2026 Form 10-K & Q1 FY2027 Earnings Call (2026-09-10), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle offers Oracle Database@AWS across AWS regions to let AWS customers run Exadata and Autonomous Database natively while competing with AWS in cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS customers migrate 10% more legacy on-premise Oracle databases via Oracle Database@AWS, then Oracle's cloud database services revenue will accelerate within two quarters.",
+      "source": "Oracle FY2026 Form 10-K & Q1 FY2027 Earnings Release (2026-09-10), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Meta contracts multi-year OCI AI compute capacity under a reported ~$20 billion agreement to train and serve large-scale AI models.",
+      "revenue_exposure": "unknown (~$20B multi-year OCI contract vs. ORCL $67.4B FY2026 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Meta shifts a major portion of its frontier LLM training workloads from OCI back to internal clusters, then Oracle's RPO growth and OCI utilization rate will decline within two quarters.",
+      "source": "Bloomberg / Financial News Reports on Oracle-Meta Cloud Deal (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Arista supplies high-speed 400G/800G/1.6T Ethernet switching platforms used in ultra-low-latency AI backend fabrics across hyperscale cloud clusters including OCI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle increases OCI data center CapEx above $30B per quarter, then Arista's cloud titan networking revenue will beat consensus within two quarters.",
+      "source": "Arista Networks Investor Materials & Industry Reports (2025-2026), https://www.arista.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Broadcom provides high-speed Ethernet switching silicon (Tomahawk series) and custom AI inference ASICs tied to the OCI and OpenAI accelerator ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom experiences substrate or CoWoS packaging bottlenecks on Tomahawk switches or custom AI ASICs, then OCI cluster commissioning timelines will slip within two quarters.",
+      "source": "Industry Supply Chain Reports & Oracle AI Infrastructure Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Oracle partners with Marvell in the Open Compute Project (OCP) on standardized in-server Hardware Security Modules (LiquidSecurity HSM) and leverages Marvell optical/connectivity silicon for OCI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle standardizes OCP server security across its gigawatt-scale OCI buildouts using Marvell HSMs, then Marvell's data center security and connectivity revenue will rise within three quarters.",
+      "source": "Marvell Technology OCP Collaboration Press Release (2025-2026), https://www.marvell.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv supplies liquid-cooling thermal management systems and rack power distribution hardware critical for Oracle's high-density NVIDIA Blackwell and Vera Rubin data center racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vertiv extends lead times on liquid-cooling CDUs by more than 8 weeks, then Oracle's quarterly megawatt data center capacity additions will fall short of its 850 MW/quarter pace within two quarters.",
+      "source": "Data Center Infrastructure Industry Reports & Oracle Q1 FY2027 CapEx Disclosures (2026-09-10)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies switchgear, medium-voltage electrical equipment, UPS systems, and busways required to power Oracle's multi-gigawatt AI data center campuses.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton's electrical switchgear backlog constraints delay grid-to-rack energization, then Oracle's CapEx-to-revenue conversion from its $664B RPO will be pushed out by at least one quarter.",
+      "source": "Eaton Data Center Backlog Reports & Oracle FY2026 Form 10-K (2026-06-22)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies High-Bandwidth Memory (HBM) and high-capacity enterprise DRAM/NAND embedded in the GPU accelerators and AI servers deployed across OCI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron HBM supply tightens and DRAM ASPs rise over 15% QoQ, then Oracle's OCI hardware CapEx per megawatt will increase within two quarters.",
+      "source": "Micron Earnings Commentary & AI Data Center Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Seagate supplies high-capacity nearline HDDs used in hyperscale cloud object and archival storage layers across OCI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscale AI training dataset retention on OCI doubles YoY, then Seagate's nearline exabyte shipments to cloud providers will grow over 20% YoY within two quarters.",
+      "source": "Seagate Technology Industry Commentary & Storage Supply Chain Reports (2025-2026), https://www.seagate.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital supplies high-capacity enterprise nearline HDDs and SSDs supporting mass data storage in hyperscale cloud data centers including OCI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle accelerates OCI AI data lake storage deployments, then Western Digital's cloud enterprise storage revenue will expand within two quarters.",
+      "source": "Western Digital / Storage Industry Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC serves as the critical tier-2 foundry manufacturing NVIDIA GPUs, AMD Instinct/EPYC chips, and custom AI silicon that power OCI Superclusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC CoWoS advanced packaging capacity falls below hyperscale AI demand by 15%, then Oracle's GPU cluster delivery schedule will experience multi-month delays within two quarters.",
+      "source": "TSMC HPC Foundry Reports & Oracle AI Supercluster Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Celestica provides ODM server rack integration and high-speed networking hardware manufacturing supporting hyperscale AI data center deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle increases direct ODM rack procurement to bypass traditional server OEMs, then Celestica's Connectivity & Cloud Solutions revenue will grow faster than industry average within two quarters.",
+      "source": "Celestica & Hyperscale ODM Supply Chain Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol supplies high-speed copper and optical interconnect cabling required for dense GPU-to-GPU and rack-scale networking in AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If OCI scales rack-level liquid-cooled NVL72 clusters by 50% in FY2027, then Amphenol's IT datacom interconnect revenue will grow over 20% YoY within two quarters.",
+      "source": "Amphenol / DesignCon AI Interconnect Industry Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Oracle provides Managed Services for Mac on OCI for Apple-ecosystem developers and integrates Apple Messages for Business into Oracle Digital Assistant.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If enterprise adoption of macOS CI/CD cloud builds accelerates, then Oracle's specialized developer cloud instances will see incremental usage growth within four quarters.",
+      "source": "Oracle Cloud Infrastructure Product Documentation (2025-2026), https://www.oracle.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Semiconductor design enterprises run Cadence EDA workloads on OCI compute clusters and use Oracle Fusion Cloud applications for operations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If semiconductor firms shift 15% more EDA verification workloads to cloud burst capacity, then OCI high-performance CPU instance consumption by EDA customers will rise within three quarters.",
+      "source": "Oracle Semiconductor Industry Solutions Documentation (2025-2026), https://www.oracle.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP competes directly with Oracle in Enterprise Resource Planning (ERP), SCM, and HCM cloud applications (RISE with SAP vs. Oracle Fusion Cloud ERP and NetSuite).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If SAP accelerates RISE with SAP cloud migrations among Fortune 500 enterprises, then Oracle's Fusion Cloud ERP SaaS revenue growth will decelerate below 10% YoY within two quarters.",
+      "source": "Oracle FY2026 Form 10-K Risk Factors & Competition (2026-06-22), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce competes head-to-head with Oracle in CRM, customer experience (CX), and enterprise AI agent applications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce's Agentforce gains >10% market share in enterprise front-office AI workflows, then Oracle's CX SaaS growth will lag overall cloud application growth within two quarters.",
+      "source": "Oracle FY2026 Form 10-K Competition Section (2026-06-22), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CoreWeave operates as a specialized AI neocloud competing directly with OCI for frontier AI lab and enterprise NVIDIA GPU cluster contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave undercuts OCI bare-metal Blackwell/Rubin GPU rental pricing by 15%, then Oracle's net new AI cloud RPO bookings will slow within two quarters.",
+      "source": "CoreWeave IPO Prospectus / Filings & Industry Reports (2025-2026), https://www.coreweave.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle and Palantir maintain a strategic alliance deploying Palantir Foundry and AIP on OCI distributed and sovereign cloud environments for defense and enterprise clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US government and allied defense sovereign AI spending increases by 20% in FY2027, then joint OCI-Palantir sovereign cloud contract bookings will expand within two quarters.",
+      "source": "Oracle & Palantir Strategic Partnership Announcements (2025-2026), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snowflake competes with Oracle Autonomous Database and OCI data lake services in cloud data warehousing, analytics, and AI data platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake's multi-cloud Iceberg table adoption captures enterprise data workloads from legacy databases, then Oracle's standalone database license and support revenue will decline faster within three quarters.",
+      "source": "Oracle FY2026 Form 10-K & Cloud Data Platform Competitive Analysis (2026-06-22)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2026 Form 10-K (for the fiscal year ended May 31, 2026, filed June 22, 2026), Oracle reported total revenues of $67.4 billion and disclosed that no single customer accounted for 10% or more of total revenues in fiscal 2026, 2025, or 2024. However, Oracle's Remaining Performance Obligations (RPO) surged 363% YoY to $638 billion as of May 31, 2026—and reached $664 billion in Q1 FY2027 (ended August 31, 2026)—creating substantial backlog concentration in a small cohort of mega-scale AI and tech customers, notably OpenAI (a reported $300B, 5-year compute commitment tied to Project Stargate), Meta (~$20B multi-year deal), xAI, and ByteDance/TikTok.",
+  "key_risks": [
+    "Extreme CapEx and negative free cash flow strain: Oracle's CapEx jumped from $21.2B in FY2025 to $55.7B in FY2026 and $28.5B in Q1 FY2027 alone, turning Q1 FY2027 free cash flow negative (-$5B) and requiring heavy debt/equity financing and upfront customer prepayments.",
+    "Backlog and counterparty concentration risk: A massive share of the $664B RPO is tied to frontier AI labs (especially OpenAI/Stargate) whose ability to fund and commercialize compute commitments depends on their own revenue scaling and capital raises.",
+    "AI hardware and power/cooling supply bottlenecks: OCI's ability to convert RPO into revenue depends on timely delivery of NVIDIA Blackwell/Vera Rubin GPUs, AMD MI450 clusters, TSMC CoWoS packaging, and power/liquid-cooling equipment from Vertiv and Eaton.",
+    "Multicloud cannibalization risk: As disclosed in the FY2026 10-K, embedding Oracle Database inside Microsoft Azure, Google Cloud, and AWS risks facilitating customer migration away from native OCI infrastructure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:56:31",
+    "seconds": 126
+  }
+}

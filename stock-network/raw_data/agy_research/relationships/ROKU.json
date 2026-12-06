@@ -1,0 +1,84 @@
+{
+  "ticker": "ROKU",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Amazon is a top retail channel for Roku devices, a DSP partner (mid-2025) and also a competitor via Fire TV.",
+      "revenue_exposure": "Amazon, Best Buy, Walmart and Target together were 81% of Devices revenue in 2025",
+      "strength": "strong",
+      "hypothesis": "If Amazon DSP spend on Roku inventory scales, then Roku platform revenue growth exceeds 15% within 4 quarters.",
+      "source": "Roku 10-K filed 2026-02-13; Q4 2025 call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google TV/Android TV OS and Chromecast compete with the Roku OS; YouTube is a key channel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google TV gains TV OS share by 3 points, then Roku active accounts growth slows within 4 quarters.",
+      "source": "Roku 10-K filed 2026-02-13 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple TV competes in streaming devices.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple cuts Apple TV prices, then Roku player share falls within 4 quarters.",
+      "source": "Roku 10-K filed 2026-02-13 (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "customer",
+      "what": "Walmart is a retail channel and now a competitor via Onn products and the Vizio OS (acquired).",
+      "revenue_exposure": "Within the 81% top-4 retailer Devices share",
+      "strength": "strong",
+      "hypothesis": "If Walmart moves house-brand TVs to the Vizio OS, then Roku TV unit share at Walmart falls within 4 quarters.",
+      "source": "Roku 10-K filed 2026-02-13; Q4 2025 call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy is a top retail channel for Roku devices.",
+      "revenue_exposure": "Within the 81% top-4 retailer Devices share",
+      "strength": "moderate",
+      "hypothesis": "If Best Buy cuts shelf space, then Roku device sell-in falls within 2 quarters.",
+      "source": "Roku 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target is a top retail channel.",
+      "revenue_exposure": "Within the 81% top-4 retailer Devices share",
+      "strength": "moderate",
+      "hypothesis": "If Target reduces TV assortments, then Roku device sell-in falls within 2 quarters.",
+      "source": "Roku 10-K filed 2026-02-13",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Amazon, Best Buy, Walmart and Target were 81% of 2025 Devices revenue. Walmart is also a rival after its Vizio OS push. Devices are made by unnamed contract manufacturers and ODMs in China, SE Asia, Brazil and Mexico.",
+  "key_risks": [
+    "Retailer concentration (81% of devices)",
+    "Walmart-Vizio OS",
+    "Amazon/Google competition",
+    "Tariffs",
+    "Ad cycle"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

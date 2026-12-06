@@ -1,0 +1,91 @@
+{
+  "ticker": "UCTT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMAT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Gas/fluid delivery systems, frames, process modules and cleaning services for Applied Materials; named >10% customer.",
+      "revenue_exposure": "Part of 58.7% combined top-2 (AMAT+LRCX) of FY2025 revenue; each >10% (UCT FY2025 10-K filed 2026-02-23)",
+      "strength": "critical",
+      "hypothesis": "If Applied Materials guides WFE shipments down 10%+, then UCT Products-segment revenue falls within 2 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Business: customers; concentration)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Gas/fluid delivery subsystems and parts cleaning for Lam Research; named >10% customer.",
+      "revenue_exposure": "Part of 58.7% combined top-2 (AMAT+LRCX) of FY2025 revenue; each >10% (UCT FY2025 10-K filed 2026-02-23)",
+      "strength": "critical",
+      "hypothesis": "If Lam Research reports lower etch/deposition shipments, then UCT revenue falls within 2 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Business: customers; concentration)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ichor named as UCT's principal competitor in gas delivery systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ichor wins a new Lam/AMAT gas-box program, then UCT gas delivery share/revenue declines within 4 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Jabil named competitor for other critical subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Jabil wins a major WFE subsystem outsourcing award, then UCT subsystem bookings fall within 3 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Celestica named competitor for other critical subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Celestica announces a new semicap subsystem customer, then UCT subsystem share erodes within 4 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BHE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Benchmark Electronics named competitor for other critical subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Benchmark announces semicap subsystem wins, then UCT subsystem share erodes within 4 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Parker Hannifin named competitor in gas delivery components (outside-universe, NYSE: PH).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Parker gains share in ultra-high-purity components, then UCT component revenue growth lags within 4 quarters.",
+      "source": "UCT FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Top two customers (Applied Materials and Lam Research, each >10%) were 58.7% of FY2025 revenue (54.5% FY2024, 57.4% FY2023); ~95.7% of FY2025 revenue from semiconductor end markets. Individual split not given. Other named OEM customers not identified in the filing.",
+  "key_risks": [
+    "Revenue is highly dependent on WFE OEM outsourcing; no long-term volume commitments (purchase orders)."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

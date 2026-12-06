@@ -1,0 +1,153 @@
+{
+  "ticker": "EQIX",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AWS is a cloud and xScale hyperscale tenant. Equinix hosts AWS Direct Connect private on-ramps in its IBX sites, which drives enterprise interconnection demand.",
+      "revenue_exposure": "<1% of AMZN revenue (colocation spend is immaterial to AMZN). EQIX does not name AWS as a 10% customer; no figure disclosed.",
+      "strength": "strong",
+      "hypothesis": "If AWS cuts or defers xScale leasing commitments or Direct Connect on-ramp deployments at Equinix, then EQIX xScale and interconnection bookings would decline within 2 quarters of the next earnings call.",
+      "source": "Equinix Form 10-K FY2025 (customer and ecosystem description) and Equinix investor materials; summarized via web search, not read directly",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Azure ExpressRoute on-ramps and hyperscale xScale capacity at Equinix IBX sites; Microsoft is a key cloud ecosystem node.",
+      "revenue_exposure": "<1% of MSFT revenue; not disclosed",
+      "strength": "strong",
+      "hypothesis": "If Microsoft slows its Azure data center capex or leasing guidance, then EQIX xScale pre-leasing announcements would slow within 2 quarters.",
+      "source": "Equinix Form 10-K FY2025 (cloud ecosystem); web search summary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Google Cloud Interconnect on-ramps and hyperscale colocation at Equinix IBX sites, which are a core node in Equinix Fabric.",
+      "revenue_exposure": "<1% of GOOGL revenue; not disclosed",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud pulls on-ramp or xScale commitments from Equinix, then EQIX interconnection revenue growth would slow within 2 quarters.",
+      "source": "Equinix Form 10-K FY2025; web search summary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "OCI FastConnect on-ramps and colocation at Equinix IBX sites.",
+      "revenue_exposure": "<1% of ORCL revenue; not disclosed",
+      "strength": "moderate",
+      "hypothesis": "If Oracle raises its OCI capex guide for colocation leasing, then EQIX would announce additional OCI-related capacity or bookings within 2 quarters.",
+      "source": "Equinix cloud ecosystem disclosures; web search summary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Equinix announced the Equinix Inference Exchange with NVIDIA and Together AI (Q3 2026 earnings, 2026-10-28). NVIDIA GPU systems (via DGX-ready and OEM partners) are deployed in liquid-cooled IBX space.",
+      "revenue_exposure": "unknown; immaterial to NVDA revenue",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA ships next-generation liquid-cooled rack-scale systems in volume, then EQIX liquid-cooling bookings (already more than 10x year over year in Q3 2026) would keep rising within 2 quarters.",
+      "source": "Equinix Q3 2026 earnings call, 2026-10-28; web search summary, secondary sources",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Dell and AMD built a 1.2 MW liquid-cooled AI deployment in an Equinix Dallas data center (Q3 2026 call). Dell is a hardware partner, and its enterprise AI customers are also potential Equinix colocation customers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Dell's AI server backlog keeps growing, then EQIX enterprise AI colocation bookings would increase within 2 quarters.",
+      "source": "Equinix Q3 2026 earnings call, per Seeking Alpha summary",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "AMD silicon is deployed in the Dell liquid-cooled AI deployment in Equinix Dallas.",
+      "revenue_exposure": "unknown; immaterial",
+      "strength": "weak",
+      "hypothesis": "If AMD Instinct enterprise deployments scale, then Equinix would name additional AMD-based high-density deployments within 2 quarters.",
+      "source": "Equinix Q3 2026 call, per Seeking Alpha summary",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty is the main global colocation and interconnection competitor, and it also has hyperscale JVs.",
+      "revenue_exposure": "The relationship is 100% competitive. EQIX and DLR are direct peers.",
+      "strength": "critical",
+      "hypothesis": "If DLR reports faster pricing growth on new colocation deals than EQIX's 12% year-over-year, then EQIX would see slower retail bookings growth within 2 quarters.",
+      "source": "Equinix and Digital Realty 10-K filings (competition sections)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv supplies power and thermal equipment (UPS, cooling, liquid cooling CDUs) used in data center builds. I believe Equinix is a Vertiv customer, but I did not confirm a named relationship in a 2025–2026 source.",
+      "revenue_exposure": "unknown; Equinix is not a disclosed 10% customer",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv's data center backlog or lead times lengthen, then EQIX build delivery would slip within 2 to 3 quarters.",
+      "source": "Industry inference; no direct source found",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies switchgear and UPS equipment to colocation builders. I did not confirm a named Equinix relationship.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Eaton's electrical equipment lead times rise, then EQIX capex delivery would slip within 2 quarters.",
+      "source": "Industry inference; no direct source found",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cisco switching and routing equipment is typical in Equinix Fabric and IBX network infrastructure. I did not confirm this in a filing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cisco's lead times improve or worsen, then EQIX network capex timing would shift within 2 quarters.",
+      "source": "Industry inference",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AI cloud providers such as CoreWeave are potential Equinix colocation tenants. I did not verify a direct Equinix relationship in a filing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CoreWeave disclosed Equinix as a data center provider, then EQIX bookings would show it within 2 quarters.",
+      "source": "Unverified; included as a candidate only",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Equinix serves more than 10,000 customers and has no disclosed 10% customer. Revenue is diversified across enterprise, network, cloud and content verticals. Hyperscalers are concentrated in xScale, which runs mostly through JVs with GIC and PGIM; those JVs are largely off balance sheet, so xScale tenant concentration is higher than in retail. The relationships with AMZN, MSFT, GOOGL and ORCL are ecosystem-level and rest on general descriptions, not quantified revenue. Most tracked-universe suppliers (VRT, ETN, CSCO) are inferences with no named source.",
+  "key_risks": [
+    "Power and grid availability constraints, plus community and regulatory scrutiny of data centers, could delay builds.",
+    "Hyperscalers could build their own capacity or shift leasing to competitors (DLR, private operators), which would hurt xScale.",
+    "The xScale JV model depends on GIC and PGIM capital availability.",
+    "Supplier lead times for power and cooling gear (VRT, ETN) could slow AI-density deployments.",
+    "Interest-rate and capex funding costs affect AFFO.",
+    "Supplier and customer relationships with tracked names are mostly unverified, so treat the low-confidence rows as hypotheses to test, not facts.",
+    "Research used web search summaries, not direct filing reads. Verify the figures against the 10-K and Q3 2026 transcript before acting."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:46:50",
+    "seconds": 38
+  }
+}

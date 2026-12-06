@@ -1,0 +1,39 @@
+{
+  "ticker": "TDY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Boeing production rates cited by Teledyne as a driver of its commercial aerospace businesses (avionics, sensors, engines components).",
+      "revenue_exposure": "unknown; no commercial customer >10% of net sales in 2025 or 2024",
+      "strength": "moderate",
+      "hypothesis": "If Boeing cuts 737/787 production rates by 10%+, then Teledyne commercial aerospace sales fall within 2 quarters.",
+      "source": "Teledyne FY2025 10-K filed 2026-02-20 (Risk factors: aircraft production rates)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Airbus production rates cited by Teledyne as a driver of commercial aerospace businesses.",
+      "revenue_exposure": "unknown; no commercial customer >10% of net sales",
+      "strength": "moderate",
+      "hypothesis": "If Airbus slows A320 deliveries by 10%+, then Teledyne commercial aerospace sales fall within 2 quarters.",
+      "source": "Teledyne FY2025 10-K filed 2026-02-20 (Risk factors)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No commercial customer exceeded 10% of net sales (total company or any segment) in 2025 or 2024. U.S. Department of War (formerly DoD) is the principal U.S. Government customer: $1,203.6M in 2025 ($1,062.7M in 2024), roughly 20% of ~$6.1B sales (approximate). Engineered Systems segment has a single program >10% of segment sales. Non-U.S. customers ~48% of sales; China-based customers ~4%. The 10-K names no competitors (each market has distinct rivals) and no suppliers beyond noting sole-source parts. 2026 contract news (Teledyne FLIR: Bulgaria Stryker kits $32M and $48M, CBP $28.8M, U.S. Army CBRN) involves governments, not universe tickers; Jan 2026 acquisition of DD-Scientific (private).",
+  "key_risks": [
+    "Defense budget and U.S. Government funding dependence",
+    "Commercial aircraft production rates (Boeing/Airbus)",
+    "Sole-source parts in Defense Electronics",
+    "Tariffs / U.S.-China tension"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

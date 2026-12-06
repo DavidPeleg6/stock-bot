@@ -1,0 +1,173 @@
+{
+  "ticker": "UBER",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uber relies on Google Maps for core global navigation with no viable alternative and on Google Cloud Platform for distributed compute, storage, and AI workloads.",
+      "revenue_exposure": "<1% of GOOGL revenue (UBER disclosed $2.1B minimum spend across 2022 Cloud Computing Service Agreements through Nov 2029 and $2.4B total non-cancelable cloud/network commitments as of Dec 31, 2025)",
+      "strength": "critical",
+      "hypothesis": "If Google materially increases Google Maps API pricing or experiences a multi-day Google Cloud outage, then Uber's Mobility and Delivery gross margins or trip volumes will decline measurably within 1 quarter.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K, Item 1A Risk Factors & Purchase Obligations (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alphabet's majority-owned Waymo both partners with Uber in select U.S. cities and competes directly via its standalone Waymo One robotaxi app following a $16.0B funding round in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Waymo expands standalone Waymo One rides by >50% in overlapping U.S. metros without adding new Uber app integrations, then Uber's U.S. Mobility trip share in those cities will contract within 4 quarters.",
+      "source": "Alphabet Inc. FY2025 Form 10-K and Uber Technologies, Inc. FY2025 Form 10-K (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uber signed a 7-year strategic cloud partnership with Oracle to migrate core workloads from private data centers onto Oracle Cloud Infrastructure (OCI).",
+      "revenue_exposure": "<1% of ORCL revenue (part of UBER's $2.1B multi-year cloud commitments through Nov 2029)",
+      "strength": "strong",
+      "hypothesis": "If OCI experiences a major regional compute outage or misses migration SLAs, then Uber's core dispatch latency or cloud operating costs will rise within 1 quarter.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K (filed Feb 13, 2026) and Oracle/Uber Cloud Partnership disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Amazon integrated Uber Eats directly into Amazon.com and the Amazon Shopping app in November 2026, offering U.S. Prime members $0 delivery fees on $25+ restaurant orders and replacing Grubhub; Uber also uses AWS for portions of its cloud workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon Prime member adoption of the embedded Uber Eats perk exceeds 10% of U.S. Prime households, then Uber Delivery Gross Bookings growth will accelerate by at least 200 bps YoY within 2 quarters.",
+      "source": "Uber / Amazon Prime Partnership Announcement (Nov 2026) and Uber FY2025 Form 10-K (Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber and NVIDIA partnered to deploy up to 100,000 Level 4 robotaxis starting in 2027 using NVIDIA DRIVE AGX Hyperion 10, DRIVE AV software, and Cosmos/Alpamayo models trained on Uber driving data.",
+      "revenue_exposure": "unknown (commercial fleet deployments slated to begin 1H 2027)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays DRIVE AGX Hyperion 10 or DRIVE AV commercial certification past 1H 2027, then Uber's planned Los Angeles and San Francisco robotaxi rollouts will slip by at least 2 quarters.",
+      "source": "NVIDIA & Uber GTC Washington Press Release (Oct 28, 2025) and GTC Taipei Munich Robotaxi Announcement (Jun 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla's vertically integrated robotaxi strategy (Cybercab, FSD, and proprietary Tesla app) competes directly against Uber's open multi-partner autonomous aggregator model.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla achieves unsupervised FSD commercial scale across 5+ major U.S. cities on its proprietary app without integrating onto Uber, then Uber's U.S. Mobility take-rate or trip growth will face measurable pressure within 4 quarters.",
+      "source": "Uber and Tesla 2025-2026 Robotaxi Strategy & Earnings Commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Uber integrated Uber Direct into Shopify Plus checkout and POS systems in the U.S., Canada, and France in December 2025 to power on-demand same-day local retail delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify Plus merchant adoption of Uber Direct expands to >20% of eligible North American retail locations, then Uber's non-restaurant Delivery Gross Bookings will grow faster than restaurant delivery within 3 quarters.",
+      "source": "Uber & Shopify Partnership Announcement (Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple integrates Apple Pay across Uber and Uber Eats globally and runs recurring Apple Card co-promotions including Uber One trials and 3% Daily Cash / bonus Uber Cash offers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple discontinues Apple Card Daily Cash or Uber One promotional integrations, then Uber One new subscriber additions from iOS users will decelerate within 2 quarters.",
+      "source": "Apple Card & Uber One Promotional Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Uber uses Microsoft enterprise cloud/automation tools (Azure, Power Automate, and AI developer coding tools), while Microsoft uses Uber for Business for corporate employee travel.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Uber caps consumption-based AI developer tool spending across its engineering org, then its per-seat software spend with Microsoft and AI tool vendors will flatten within 2 quarters.",
+      "source": "Uber for Business Customer Disclosures and 2026 Developer AI Tool Budget Reports",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "DoorDash is Uber Eats' primary U.S. restaurant, grocery, and local commerce delivery competitor, generating $102B in Marketplace GOV and $13.7B in revenue in FY2025.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DoorDash increases DashPass promotional subsidies in U.S. metro markets, then Uber Eats will face higher consumer incentives or slower U.S. Delivery Gross Bookings growth within 2 quarters.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K (Feb 13, 2026) and DoorDash, Inc. FY2025 Form 10-K (early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LYFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lyft is Uber's primary North American ridesharing competitor, facilitating 945.5 million rides and $6.3B in revenue in FY2025 while expanding into Europe via FREENOW.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lyft cuts North American rider pricing or raises driver incentives by >5%, then Uber's U.S. Mobility EBITDA margin will compress within 1-2 quarters.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K (Feb 13, 2026) and Lyft, Inc. FY2025 Form 10-K (early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AUR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Aurora Innovation partners with Uber Freight on commercial driverless autonomous trucking operations, and Uber holds a strategic minority equity stake in Aurora.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Aurora delays commercial driverless lane expansion with Uber Freight, then Uber Freight's autonomous corridor volume targets and the carrying value of Uber's equity stake will decline within 2 quarters.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K (Feb 13, 2026) and Aurora Innovation, Inc. FY2025 Form 10-K (Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LCID",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Lucid partnered with Uber and Nuro to supply Lucid Gravity EVs for next-generation autonomous robotaxi fleets on the Uber network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lucid misses Lucid Gravity production ramp targets in 2026-2027, then Uber's initial Gravity-based robotaxi fleet deployment will be delayed within 2 quarters.",
+      "source": "Lucid Group, Inc. FY2025 Form 10-K (Feb 24, 2026) and Uber AV Ecosystem Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GRAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Grab operates the leading mobility and delivery super-app in Southeast Asia, where Uber holds a strategic minority equity stake following its regional divestiture.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Grab's market capitalization drops >20% due to Southeast Asian ride-hailing or delivery competition, then Uber will record a corresponding mark-to-market investment loss within 1 quarter.",
+      "source": "Uber Technologies, Inc. FY2025 Form 10-K (Feb 13, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Uber's FY2025 Form 10-K (filed Feb 13, 2026), Uber has no single customer accounting for 10% or more of consolidated revenue ($52.0B), as its two-sided marketplace diversifies revenue across 202 million Monthly Active Platform Consumers, drivers, and merchants globally. Concentration risk instead sits on the supplier side—specifically Google Maps (no viable global alternative) and multi-year cloud infrastructure commitments ($2.1B minimum spend through Nov 2029; $2.4B total non-cancelable network/cloud commitments as of Dec 31, 2025) across Google Cloud, Oracle Cloud Infrastructure, and AWS.",
+  "key_risks": [
+    "Single-vendor dependency on Google Maps for core navigation and routing with no viable global substitute (FY2025 10-K Item 1A).",
+    "Coopetition and disintermediation risk from Alphabet's Waymo ($16.0B early-2026 funding round) and Tesla's vertically integrated Cybercab/FSD robotaxi network.",
+    "Multi-year cloud infrastructure lock-in and outage exposure across Google Cloud, Oracle OCI, and AWS ($2.4B non-cancelable commitments as of Dec 31, 2025).",
+    "Intense cross-segment competition in core U.S. markets from DoorDash (Delivery) and Lyft (Mobility) pressuring take-rates and incentive spend.",
+    "Execution and timeline risk on Uber's multi-billion-dollar autonomous aggregator pivot (NVIDIA DRIVE Hyperion 10, Lucid, Aurora, WeRide) if L4 hardware/software certification slips past 2027."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:27:07",
+    "seconds": 97
+  }
+}

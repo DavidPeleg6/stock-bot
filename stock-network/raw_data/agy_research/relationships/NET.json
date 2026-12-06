@@ -1,0 +1,217 @@
+{
+  "ticker": "NET",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cloudflare's Gen 13 (March 2026) and Gen 12 edge servers rely exclusively on AMD EPYC CPUs (192-core EPYC 9965 Turin and EPYC 9684X Genoa-X) after phasing out Intel Xeon processors.",
+      "revenue_exposure": "unknown (<1% of AMD Data Center revenue; Cloudflare FY2025 total CapEx ~$316M)",
+      "strength": "critical",
+      "hypothesis": "If AMD delays next-generation EPYC server CPU shipments by more than one quarter, then Cloudflare's server refresh cadence and gross margin expansion will slow within 1-2 quarters.",
+      "source": "Cloudflare Blog 'Introducing Gen 13: Cloudflare's next-generation server architecture' (March 2026) & Cloudflare FY2025 Form 10-K (Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cloudflare deploys NVIDIA GPUs globally to power serverless edge inference on Workers AI, uses NVIDIA Mellanox ConnectX-6 Dx NICs in Gen 13 servers, and partners with NVIDIA on AI agent security governance.",
+      "revenue_exposure": "unknown (<1% of NVDA Data Center revenue)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA GPU allocation to edge inference workloads tightens or prices rise >15%, then Cloudflare's Workers AI gross margins or CapEx intensity will face measurable pressure within 2 quarters.",
+      "source": "Cloudflare Workers AI documentation & Gen 13 server architecture post (March 2026); BigGo AI Agent Security report (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Cloudflare specifies Micron 7600 Pro PCIe 5.0 NVMe E1.S SSDs alongside 768 GB DDR5-6400 memory in its Gen 13 edge server builds.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron experiences severe enterprise NAND/DDR5 supply constraints or >20% ASP spikes, then Cloudflare's per-server hardware BOM cost for Gen 13 rollouts will increase within 1-2 quarters.",
+      "source": "Cloudflare Blog 'Introducing Gen 13' (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cloudflare utilizes Intel Ethernet Network Adapter E830-CDA2 controllers in its dual 100 GbE OCP 3.0 NICs for Gen 13 edge servers, despite having exited Intel Xeon CPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel discontinues or delays E830-series 100 GbE network adapter supply, then Cloudflare will shift NIC procurement share toward NVIDIA Mellanox ConnectX adapters within 1-2 quarters.",
+      "source": "Cloudflare Blog 'Introducing Gen 13' (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cloudflare deploys Arista 7000 series switches (such as 7280R/DR3) and Arista EOS in its global backbone and IXP expansions, while supporting Arista Magic WAN as an on-ramp partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cloudflare accelerates 100G/400G backbone and IXP capacity expansion, then Arista switching orders from edge/cloud network operators will see incremental support within 1-2 quarters.",
+      "source": "Cloudflare Network On-Ramp Partner documentation & internet.asn.au backbone routing analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloudflare operates as a key second-hop egress proxy partner for Apple's iCloud Private Relay, handling encrypted Safari web traffic and leasing IP capacity, and co-signed the Dec 2026 PQC acceleration statement.",
+      "revenue_exposure": "unknown (Cloudflare FY2025 Form 10-K reports no customer >=10% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If Apple expands iCloud Private Relay default adoption or shifts egress relay traffic share away from Cloudflare, then Cloudflare's global edge traffic volume and peering utilization will shift measurably within 1-2 quarters.",
+      "source": "Apple iCloud Private Relay documentation, Huntress analysis (2025-2026), & Cloudflare PQC joint statement (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS competes directly with Cloudflare in CDN (CloudFront), WAF/DDoS, and serverless compute/object storage (Workers and zero-egress R2 vs. Lambda/S3), despite co-signing the Dec 2026 PQC joint statement.",
+      "revenue_exposure": "unknown (not a direct seller/buyer relationship)",
+      "strength": "critical",
+      "hypothesis": "If AWS eliminates or substantially reduces CloudFront and S3 data egress fees globally, then Cloudflare R2 and CDN net dollar retention growth will decelerate within 2-4 quarters.",
+      "source": "Cloudflare FY2025 Form 10-K (Feb 26, 2026) & InfoWorld/CRN cloud competition coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cloudflare integrates Cloudflare One Zero Trust/SASE with Microsoft Entra ID, Intune, and Azure Sentinel, participates in the Bandwidth Alliance, and collaborates on Edge privacy protocols and PQC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles Entra SSE/Zero Trust aggressively into Microsoft 365 E5 renewals at low incremental cost, then Cloudflare One enterprise attach rates among Microsoft-centric accounts will slow within 2-4 quarters.",
+      "source": "Cloudflare & Microsoft Zero Trust integration documentation (2025-2026) & Cloudflare browser privacy/PQC announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloudflare collaborates with Google on post-quantum TLS (Merkle Tree Certificates), Chrome human/bot privacy protocols, Workspace CASB/logging integrations, and the Dec 2026 PQC statement while competing in cloud edge/security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Chrome enforces accelerated legacy CA deprecation and quantum-resistant TLS standards in 2027, then enterprise migration demand for Cloudflare's managed PQC edge termination will increase within 2-4 quarters.",
+      "source": "Google Security Blog & Cloudflare PQC/privacy protocol announcements (June & Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloudflare maintains the Cloudflare@OCI strategic partnership and Bandwidth Alliance integration to eliminate data transfer fees between Oracle Cloud Infrastructure and Cloudflare's edge.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure continues gaining AI/enterprise workload share, then joint Cloudflare@OCI multi-cloud security and zero-egress traffic adoption will expand within 2-3 quarters.",
+      "source": "Oracle Cloud Infrastructure Cloudflare@OCI documentation (2025-2026) & PQC joint statement (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cloudflare serves as a launch partner for Meta's open-weights Llama models (Llama 2 through Llama 4 variants) on Workers AI for low-latency serverless edge inference.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta releases major open-weights Llama model upgrades optimized for small/edge inference, then developer Neuron consumption on Cloudflare Workers AI will increase within 1-2 quarters.",
+      "source": "Cloudflare Workers AI & Meta Llama launch blog posts (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cloudflare partners with Cisco to integrate Cisco Catalyst SD-WAN directly with Cloudflare One SASE/SSE, while competing against Cisco's native cloud security offerings (e.g., Hypershield).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco prioritizes native Hypershield/Secure Access bundling over third-party SSE on-ramps in Catalyst SD-WAN renewals, then Cloudflare One branch SD-WAN attach rates will face headwinds within 2-4 quarters.",
+      "source": "Cisco Catalyst SD-WAN + Cloudflare SASE integration guide & Dell'Oro security reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GDDY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "In 2026, GoDaddy partnered with Cloudflare to embed Cloudflare's AI traffic and bot-control tools across GoDaddy's SMB customer base and collaborated on secure AI agent transaction standards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GoDaddy rolls out Cloudflare AI bot-control defaults across its hosted SMB domains, then Cloudflare's SMB network traffic visibility and bot-management monetization will grow within 2-3 quarters.",
+      "source": "Adweek & PR Newswire GoDaddy/Cloudflare AI bot-control partnership announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cloudflare leases colocation space and hosts Direct Cloudflare Network Interconnect (CNI) and Equinix Fabric nodes inside major Equinix IBX facilities globally (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix raises power/colocation pricing or faces power constraints in Tier-1 metros, then Cloudflare's network bandwidth/colocation cost of revenue will experience upward pressure within 2-4 quarters.",
+      "source": "Cloudflare Direct CNI locations documentation & FY2025 Form 10-K (Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cloudflare houses edge compute hardware and Direct CNI / ServiceFabric interconnection points inside Digital Realty data centers such as ATL13 and JFK10 (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty expands ServiceFabric interconnection availability across new global metros, then Cloudflare's enterprise private network on-ramp footprint will scale alongside it within 2-4 quarters.",
+      "source": "Cloudflare Direct CNI documentation & Digital Realty ServiceFabric materials (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai competes directly with Cloudflare in CDN, WAF/DDoS web security, edge compute, and microsegmentation (outside tracked universe).",
+      "revenue_exposure": "unknown (not a direct seller/buyer relationship)",
+      "strength": "strong",
+      "hypothesis": "If Akamai aggressively discounts legacy CDN contracts to defend market share while bundling Guardicore security, then Cloudflare's enterprise win rates in media/retail accounts will face pricing pressure within 2-3 quarters.",
+      "source": "Cloudflare FY2025 Form 10-K (Feb 26, 2026) & Akamai 10-K competitive disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zscaler is Cloudflare's primary pure-play competitor in Zero Trust Network Access (ZTNA), Secure Web Gateway (SWG), and SSE/SASE enterprise perimeter replacement (outside tracked universe).",
+      "revenue_exposure": "unknown (not a direct seller/buyer relationship)",
+      "strength": "critical",
+      "hypothesis": "If Zscaler accelerates large-enterprise Zero Trust Exchange displacements with AI-driven DLP bundles, then Cloudflare One's enterprise SASE net new ACV growth will face direct headwinds within 2-4 quarters.",
+      "source": "Cloudflare FY2025 Form 10-K (Feb 26, 2026) & Gartner/industry SASE analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes directly with Cloudflare in SASE (Prisma SASE) and enterprise network security platform consolidation (outside tracked universe).",
+      "revenue_exposure": "unknown (not a direct seller/buyer relationship)",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks' platformization discounting strategy captures more firewall-to-SASE migrations, then Cloudflare's large-enterprise SASE pipeline conversion will lengthen within 2-4 quarters.",
+      "source": "Cloudflare FY2025 Form 10-K (Feb 26, 2026) & PANW SASE competitive reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Cloudflare's FY2025 Form 10-K (filed February 26, 2026), no single customer accounted for 10% or more of total revenue or net accounts receivable, reflecting a highly diversified global customer base across developers, SMBs, and large enterprises.",
+  "key_risks": [
+    "Intense competition from cloud hyperscalers (AWS, Microsoft Azure, Google Cloud) and specialized SASE/security vendors (Zscaler, Palo Alto Networks, Akamai).",
+    "Dependence on third-party colocation facilities (e.g., Equinix, Digital Realty) and ISP peering/bandwidth arrangements, where pricing spikes or disruptions could compress gross margins.",
+    "High capital intensity to scale global edge and AI inference infrastructure (FY2025 CapEx ~$316M), including reliance on key silicon suppliers such as AMD and NVIDIA.",
+    "Network outages, security vulnerabilities, or breaches that could damage customer trust and reputation.",
+    "Enterprise sales execution, macro IT spending restraint, and evolving global privacy, AI, and data-localization regulations."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:11:53",
+    "seconds": 104
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "ticker": "MBLY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "STM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "STMicroelectronics is sole supplier of EyeQ SoCs (wafers fabricated with TSMC upstream).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If STM supply of EyeQ SoCs is constrained, then Mobileye EyeQ shipments fall within 1-2 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Risk factors: supply)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC named as a single-location critical supplier for EyeQ wafer production.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC advanced-node capacity at 7nm/5nm is disrupted, then EyeQ6/EyeQ7 availability slips within 2 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Risk factors: suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts REM mapping/Roadbook, AMaaS and Moovit platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS suffers a major regional outage, then Mobileye cloud-dependent REM/AMaaS services are interrupted within the same day.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Risk factors: suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Intel is controlling shareholder (~77% equity) and strategic partner under Master Transaction Agreement; Mobileye supplies EyeQ for Intel internal use.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel sells down or distributes its MBLY stake, then MBLY share overhang/float changes within 6 months.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Related party; Master Transaction Agreement)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APTV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Aptiv named Tier 1 customer of EyeQ.",
+      "revenue_exposure": "~15% of 2025 revenue (2024: 14%) (Mobileye FY2025 10-K filed 2026-02-12)",
+      "strength": "strong",
+      "hypothesis": "If Aptiv cuts ADAS volume (e.g., program delays), then Mobileye revenue falls within 2 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VLEEY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Valeo (OTC ADR) named Tier 1 customer of EyeQ.",
+      "revenue_exposure": "~17% of 2025 revenue (2024: 20%) (Mobileye FY2025 10-K filed 2026-02-12)",
+      "strength": "strong",
+      "hypothesis": "If Valeo ADAS volumes drop, then Mobileye EyeQ revenue falls within 2 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Magna named Tier 1 customer (outside-universe, NYSE: MGA).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Magna ADAS program volumes fall, then Mobileye revenue declines within 2 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Volkswagen Group is Surround ADAS customer (announced Mar 2025; programs ramping) and SuperVision/MOIA robotaxi partner.",
+      "revenue_exposure": "unknown (some OEMs 11-17% of revenue, unnamed)",
+      "strength": "strong",
+      "hypothesis": "If VW Group Surround ADAS launches slip, then Mobileye 2027 volume guidance is cut within 2 quarters.",
+      "source": "Mobileye press releases 2025-03 and 2026-01; Q1 2026 call (2026-04-23)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NVIDIA named silicon competitor in ADAS/AV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA wins a top-10 OEM Drive Thor ADAS program, then Mobileye loses share of that platform within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arriver/Qualcomm named silicon competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm Snapdragon Ride wins a Mobileye-incumbent OEM, then Mobileye volume falls within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMD named silicon competitor (ADAS/automotive).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMD wins a new ADAS design, then Mobileye faces additional pricing pressure within 4 quarters.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP named silicon competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP wins a high-volume front-camera ADAS slot, then Mobileye ADAS share declines within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas named silicon competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Renesas R-Car ADAS gains an OEM award, then Mobileye share declines within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments named silicon competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI wins entry-level ADAS sockets, then Mobileye low-end EyeQ volume erodes within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla named as in-house ADAS developer (indirect competitor).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla licenses FSD to other OEMs, then Mobileye's addressable OEM base shrinks within 2 years.",
+      "source": "Mobileye FY2025 10-K filed 2026-02-12 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "2025: top Tier 1 customers ZF 30%, Valeo 17%, Aptiv 15% of revenue (2024: 27/20/14%). Four OEMs were 17%, 12%, 11%, 11% of revenue (unnamed); eight OEMs = 82%. ZF is private (not tradable). Supplier ECU maker Quanta Computer is Taiwan-listed (no US ticker). Intel owns ~77% of equity / ~97% of voting power. Third Surround ADAS win with Mahindra and an unnamed US top-10 OEM (Jan 2026).",
+  "key_risks": [
+    "Sole-source EyeQ supply from STMicroelectronics; Tier 1 customer concentration; in-house OEM ADAS (Tesla, Mercedes, GM); Intel control."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

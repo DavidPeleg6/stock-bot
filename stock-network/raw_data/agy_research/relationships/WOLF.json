@@ -1,0 +1,58 @@
+{
+  "ticker": "WOLF",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "RNECY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "10-year SiC wafer (150mm then 200mm) supply agreement signed July 2023 with $2B deposit; Renesas also holds a warrant and convertible second-lien notes post-restructuring.",
+      "revenue_exposure": "unknown share; FY2026 10-K reports two >10% customers aggregating ~38-41% (Renesas not itemised in excerpt)",
+      "strength": "critical",
+      "hypothesis": "If Renesas delays its SiC power-device ramp, then Wolfspeed wafer revenue falls within 2 quarters.",
+      "source": "Wolfspeed 8-K/press release 2023-07-05; Wolfspeed FY2026 10-K filed 2026-08-20 (Renesas notes/warrant, concentration)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon named SiC power semiconductor competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon's SiC capacity at Kulim ramps faster than expected, then SiC wafer/device pricing falls within 4 quarters hurting Wolfspeed margins.",
+      "source": "Wolfspeed FY2026 10-K filed 2026-08-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi named SiC competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If onsemi expands vertically integrated SiC output, then Wolfspeed device share declines within 4 quarters.",
+      "source": "Wolfspeed FY2026 10-K filed 2026-08-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics named SiC competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM raises SiC revenue guidance, then Wolfspeed ASP pressure intensifies within 4 quarters.",
+      "source": "Wolfspeed FY2026 10-K filed 2026-08-20 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Two customers each >10% of revenue, in aggregate 41%/38% (Jul-Sep 2025 / Oct 2025-Jun 2026 periods) and 37% in FY2025 and FY2024; one is a distributor. ~45% of revenue via distributors. Names not given in excerpts. Emerged from Chapter 11 on 2025-09-29. Private/non-US counterparties: Bosch, Silan, ROHM (ROHCY OTC).",
+  "key_risks": [
+    "Post-Chapter 11 customer confidence and leverage; large customer concentration; reliance on Renesas deposit/notes; SiC price competition from Chinese suppliers."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

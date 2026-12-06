@@ -1,0 +1,58 @@
+{
+  "ticker": "ICHR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "LRCX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fluid (gas/chemical) delivery subsystems; named largest customer.",
+      "revenue_exposure": "Part of 76% combined with AMAT of 2025 sales (Ichor FY2025 10-K filed 2026-02-20)",
+      "strength": "critical",
+      "hypothesis": "If Lam Research cuts etch/dep tool build rates 15%+, then Ichor revenue falls proportionally within 2 quarters.",
+      "source": "Ichor FY2025 10-K filed 2026-02-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fluid delivery subsystems; named largest customer.",
+      "revenue_exposure": "Part of 76% combined with LRCX of 2025 sales (Ichor FY2025 10-K filed 2026-02-20)",
+      "strength": "critical",
+      "hypothesis": "If Applied Materials reports WFE order weakness, then Ichor revenue declines within 2 quarters.",
+      "source": "Ichor FY2025 10-K filed 2026-02-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fluid delivery subsystems for ASML tools (EUV-related gas control); named among largest customers.",
+      "revenue_exposure": "<10% of 2025 sales (not a >10% customer)",
+      "strength": "moderate",
+      "hypothesis": "If ASML raises EUV shipments, then Ichor ASML-related revenue rises within 3 quarters.",
+      "source": "Ichor FY2025 10-K filed 2026-02-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UCTT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ultra Clean named as the principal competitor in fluid delivery subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UCT wins a Lam/AMAT gas-box share shift, then Ichor revenue declines within 4 quarters.",
+      "source": "Ichor FY2025 10-K filed 2026-02-20 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Two customers >10% of 2025 sales, Lam Research and Applied Materials, combined 76% of total sales (individual split not disclosed in filing excerpt). ASML also named among largest customers by 2025 sales. Purchase-order basis, no minimum volumes.",
+  "key_risks": [
+    "Extreme dependence on LRCX and AMAT; WFE cyclicality; no long-term contracts."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

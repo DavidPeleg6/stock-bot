@@ -1,0 +1,183 @@
+{
+  "ticker": "CRM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Salesforce runs core Hyperforce infrastructure on AWS and integrates Amazon Bedrock foundation models and Amazon Connect voice into Agentforce 360.",
+      "revenue_exposure": "unknown (<5% of AMZN AWS revenue; undisclosed in FY26 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AWS raises cloud compute or Bedrock inference pricing by >10%, then Salesforce's subscription gross margin will compress by 50-100 bps within 2-4 quarters.",
+      "source": "Salesforce & AWS Press Releases (Dec 3, 2025; Sep 15, 2026) and Salesforce FY26 Form 10-K (Mar 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Salesforce signed a 7-year $2.5B Google Cloud agreement to run Hyperforce natively on GCP and integrate Gemini Enterprise and BigQuery zero-copy sharing with Agentforce.",
+      "revenue_exposure": "~0.5% of GOOGL Google Cloud annual revenue (~$357M/yr implied by 7-yr $2.5B deal)",
+      "strength": "strong",
+      "hypothesis": "If Salesforce accelerates Hyperforce workload migrations to Google Cloud in 2027, then Google Cloud's enterprise SaaS backlog growth will outpace AWS's share of new CRM AI deployments within 4 quarters.",
+      "source": "Salesforce & Google Cloud Press Release (Sep 15, 2026) and Feb 2025 7-year $2.5B deal announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce and NVIDIA co-developed the Koa CRM reasoning model on NVIDIA Nemotron and integrate NVIDIA NIM microservices and CUDA-X into Agentforce and Missionforce Foundry.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Salesforce's Agentforce and Missionforce Foundry doubles AWU consumption over the next year, then demand for NVIDIA NIM enterprise inference licenses among Salesforce regulated customers will rise measurably within 2-3 quarters.",
+      "source": "Salesforce & NVIDIA Dreamforce 2026 Press Release (Sep 15, 2026) and Missionforce Foundry Release (Dec 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft competes directly against Salesforce across CRM, enterprise workflows, and agentic AI via Dynamics 365, Azure, and Microsoft Copilot, while maintaining zero-copy data bridges.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft bundles Dynamics 365 and Copilot AI agents at a steep enterprise EA discount, then Salesforce's net new Sales/Service Cloud seat expansion will decelerate by >200 bps within 2-4 quarters.",
+      "source": "Salesforce FY26 Form 10-K (Mar 2, 2026) and Dreamforce 2026 Ecosystem Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle competes with Salesforce in enterprise CRM, customer data platforms, and autonomous AI agent suites via Oracle AI Data Platform and Fusion Cloud CX.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Oracle's Fusion Cloud CX and AI Data Platform win large ERP-led consolidation deals, then Salesforce's win rate in Fortune 500 front-office renewals will decline within 3-4 quarters.",
+      "source": "Salesforce FY26 Form 10-K (Mar 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Dell is a flagship enterprise customer using Salesforce AI and supply chain workflow tools to automate procurement and compress supplier onboarding timelines.",
+      "revenue_exposure": "unknown (<1% of CRM revenue; no customer >10% per FY26 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Dell expands Agentforce Supply Chain deployment across additional hardware divisions, then Salesforce will report higher enterprise multi-cloud attach rates in industrial/tech verticals within 2-3 quarters.",
+      "source": "Salesforce Dreamforce Customer Case Study / Cloud Wars (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce partnered with HP Inc. to run Salesforce POS natively across HP Engage retail hardware devices for unified omnichannel store operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If retail chains accelerate store-hardware refreshes with HP Engage POS bundles, then Salesforce Commerce Cloud retail adoption will increase over the next 2-4 quarters.",
+      "source": "Salesforce & HP Press Release (Sep 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce integrates Meta's WhatsApp Business API and Messenger as core customer-facing channels for Agentforce and Marketing Cloud, alongside Click-to-WhatsApp ad attribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta further increases WhatsApp Business API per-message fees, then Salesforce Marketing Cloud messaging credit margins or customer adoption of WhatsApp-based Agentforce workflows will soften within 1-2 quarters.",
+      "source": "Salesforce WhatsApp Message Credits Documentation & Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cisco participates in Salesforce's AgentExchange ecosystem to provide plug-and-play interoperability between Cisco Webex Contact Center AI agents and Salesforce CRM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise contact centers standardize on Webex Contact Center paired with AgentExchange, then joint Cisco-Salesforce Service Cloud deployments will increase within 2-4 quarters.",
+      "source": "Salesforce AgentExchange Launch Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple and Salesforce maintain a long-standing enterprise mobile partnership optimizing native Salesforce iOS apps and SDK integrations for mobile field and sales teams.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple restricts enterprise iOS background data or on-device AI APIs, then Salesforce mobile app engagement metrics among enterprise field reps will face friction within 2 quarters.",
+      "source": "Salesforce Mobile SDK & Enterprise Ecosystem Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow competes directly with Salesforce in enterprise workflow automation, customer service management, and autonomous AI agents (Workflow Data Fabric vs. Agentforce).",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow's CRM and customer service workflow bookings grow >25% YoY, then Salesforce Service Cloud's incremental net-new ACV share will face measurable pressure within 2-3 quarters.",
+      "source": "Salesforce FY26 Form 10-K (Mar 2, 2026) and Enterprise AI Agent Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP competes with Salesforce in large enterprise customer experience and front-office CRM suites, while also serving as an ERP system of record that Salesforce integrates with.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If SAP S/4HANA cloud migrations accelerate with bundled SAP CX modules, then Salesforce's expansion pace in European manufacturing enterprises will slow within 3-4 quarters.",
+      "source": "Salesforce FY26 Form 10-K (Mar 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe competes head-to-head against Salesforce Marketing Cloud and Data 360 via Adobe Experience Cloud and GenStudio for enterprise digital marketing orchestration.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Adobe GenStudio captures >15% incremental share of enterprise marketing-cloud budgets, then Salesforce Marketing & Commerce Cloud revenue growth will trail core Sales Cloud growth by >300 bps within 2-4 quarters.",
+      "source": "Gartner & Enterprise CX Competitive Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUBS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HubSpot competes aggressively against Salesforce in SMB and mid-market CRM—and increasingly upmarket—with a unified single-database architecture and Breeze AI.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If HubSpot's upmarket enterprise customer additions accelerate >20% YoY, then Salesforce's SMB and lower mid-market Sales Cloud churn will tick up within 2-3 quarters.",
+      "source": "HubSpot & Salesforce Market Positioning Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Workday and Salesforce maintain a strategic AI alliance integrating Workday AI with Agentforce and Slack to deliver unified HR, finance, and CRM employee service agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If joint Workday-Salesforce AI employee service agents achieve broad adoption among Fortune 1000 accounts, then Slack's enterprise seat retention and Slackbot MAUs will outperform standalone collaboration peers within 2-4 quarters.",
+      "source": "Salesforce & Workday Joint AI Partnership Announcements (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Salesforce's FY2026 Form 10-K (for the fiscal year ended January 31, 2026, filed March 2, 2026), no single customer accounts for more than 10% of total consolidated revenues ($41.5B), reflecting a highly diversified global enterprise software customer base across industries and geographies.",
+  "key_risks": [
+    "Hyperscaler dependency and infrastructure cost pressure from multi-year cloud hosting commitments (AWS and the 7-year $2.5B Google Cloud agreement) as Agentforce and Data 360 compute consumption scales.",
+    "Intense competitive encroachment in CRM and autonomous AI agents from bundled platform giants (Microsoft Dynamics 365/Copilot), ERP/CX rivals (Oracle, SAP), and workflow/mid-market challengers (ServiceNow, Adobe, HubSpot).",
+    "Business-model transition risk from traditional seat-based SaaS subscriptions to consumption-based AI pricing (Agentic Work Units and Flex Credits), alongside integration execution risk from acquisitions such as Informatica.",
+    "Macroeconomic IT spending scrutiny or slower enterprise AI ROI realization delaying conversion of Salesforce's $72.4B total RPO ($35.1B cRPO as of FY26) into recognized revenue."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:11:48",
+    "seconds": 98
+  }
+}

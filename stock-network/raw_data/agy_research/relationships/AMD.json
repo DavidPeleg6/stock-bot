@@ -1,0 +1,261 @@
+{
+  "ticker": "AMD",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures virtually all of AMD's 7nm and below CPUs, Instinct GPUs, FPGAs, and Adaptive SoCs and provides CoWoS advanced packaging.",
+      "revenue_exposure": "<10% of TSM revenue (below 10% disclosure threshold in TSMC FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If TSMC delays CoWoS or leading-edge 2nm/3nm wafer allocations to AMD by one quarter, then AMD Data Center GPU revenue growth will decelerate sequentially within 1-2 quarters.",
+      "source": "AMD FY2025 Form 10-K (filed Feb 4, 2026) and TSMC FY2025 Form 20-F (filed Apr 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies 12-high 36GB HBM3E memory stacks for AMD Instinct MI350/MI355 accelerators and is positioned to supply HBM4 for MI450.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Micron experiences HBM3E or HBM4 yield shortfalls or allocates supply away from AMD, then AMD's Instinct MI350/MI450 shipment ramp will miss consensus volume targets within 1-2 quarters.",
+      "source": "Micron and AMD MI350 HBM3E collaboration announcement (2025) and AMD MI450 disclosures (2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Meta signed a multi-year agreement to deploy up to 6 GW of AMD Instinct GPUs (starting with 1 GW of custom MI450, EPYC Venice, and Helios racks in 2H 2026) backed by performance warrants for up to 160M AMD shares.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K); expected to exceed 10% as 6 GW MI450 ramp scales",
+      "strength": "critical",
+      "hypothesis": "If Meta delays data center power readiness or shifts Helios/MI450 orders toward internal MTIA silicon, then AMD will record lower Data Center GPU revenue and slower warrant tranche vesting within 2 quarters.",
+      "source": "AMD Q1-Q3 2026 Form 10-Q filings and Meta-AMD 6 GW agreement disclosures (Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Microsoft purchases AMD EPYC CPUs and Instinct GPUs (including Helios rack-scale systems) for Azure cloud instances and semi-custom SoCs for Xbox Series X|S consoles.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft cuts Azure capex or shifts AI inference capacity from Instinct to in-house Maia accelerators, then AMD's Data Center segment growth will slow within 2 quarters.",
+      "source": "AMD FY2025 Form 10-K (filed Feb 4, 2026) and AMD Q3 2026 earnings release (Nov 3, 2026), https://www.amd.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AWS deploys AMD EPYC server processors across EC2 instance families (including Turin-based C8a/M8a/R8a and Zen 6 C9a previewed late 2026) while favoring internal Trainium/Graviton silicon for AI.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If AWS accelerates migration of general-purpose EC2 workloads from x86 EPYC to custom Graviton CPUs, then AMD's hyperscale server CPU share gains will moderate within 2-3 quarters.",
+      "source": "AWS EC2 C9a/C8a instance announcements (2025-2026), https://aws.amazon.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Google Cloud deploys 5th Gen AMD EPYC Turin processors across C4D, N4D, and H4D VM families paired with Titanium offloads while relying on TPUs for core AI compute.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands Axion ARM VM adoption at the expense of C4D/N4D EPYC instances, then AMD's cloud server CPU unit growth at GCP will decelerate within 2-3 quarters.",
+      "source": "Google Cloud C4D/N4D general availability announcements (2025), https://cloud.google.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding (via subsidiary SPIL) provides outsourced assembly, test, mark, and packaging (ATMP) and CoWoS-like 2.5D/3D overflow packaging for AMD processors and GPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE/SPIL experiences advanced 2.5D packaging bottlenecks or capex delays, then AMD's multi-chiplet EPYC and Instinct supply lead times will lengthen within 1-2 quarters.",
+      "source": "AMD FY2025 Form 10-K (filed Feb 4, 2026), https://www.amd.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor provides advanced semiconductor packaging services directly for AMD and signed a 10-year Arizona packaging agreement with TSMC supporting joint customers including AMD.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor delays its Peoria, Arizona advanced packaging ramp, then AMD's ability to localize U.S. back-end AI chip packaging will be pushed out beyond 2027.",
+      "source": "Amkor-TSMC Arizona packaging disclosures and Amkor-AMD packaging confirmations (2025-2026), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Celestica partnered with AMD to design and manufacture scale-up UALoE networking switches for the AMD Helios rack-scale AI platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Celestica encounters manufacturing or component bottlenecks on UALoE scale-up switches, then AMD Helios 72-GPU rack deployments will slip within 1-2 quarters.",
+      "source": "Celestica-AMD Helios UALoE switch partnership announcement (2025-2026), https://www.celestica.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Arista Networks co-engineers 800G/1.6T Ethernet AI fabrics with AMD for Instinct GPU clusters and co-founded the Ultra Ethernet Consortium (UEC) alongside AMD.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If hyperscalers standardize AI scale-out clusters on UEC Ethernet rather than InfiniBand, then Arista switch attach rates on AMD Instinct deployments will increase within 2-4 quarters.",
+      "source": "AMD-Arista UEC and AI networking disclosures (2025-2026), https://www.amd.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Broadcom supplies Tomahawk/Jericho Ethernet switch silicon, Thor NICs, and PCIe switches deployed in open-standard AI clusters alongside AMD EPYC and Instinct, while competing in custom AI ASICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom's custom AI XPU wins at hyperscalers displace merchant GPUs, then AMD's addressable Instinct accelerator TAM will compress within 3-4 quarters.",
+      "source": "Broadcom-AMD open Ethernet AI fabric ecosystem disclosures (2025-2026), https://www.broadcom.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell competes with AMD in custom AI silicon, DPUs, and data center connectivity while participating in the broader Ethernet AI cluster ecosystem.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Marvell wins additional hyperscaler custom AI ASIC sockets, then merchant GPU demand for AMD Instinct at those clouds will grow more slowly within 3-4 quarters.",
+      "source": "Industry and company AI custom silicon disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cadence Design Systems supplies EDA software, verification tools, and high-speed interface IP (PCIe/CXL) used by AMD to design EPYC, Ryzen, and Instinct chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD expands multi-chiplet 2nm/3nm tape-outs for Venice and MI450 successors, then AMD's multi-year EDA and IP licensing spend with Cadence will rise within 2-4 quarters.",
+      "source": "AMD FY2025 Form 10-K IP/software license commitment disclosures (Feb 4, 2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NVIDIA is AMD's primary competitor in data center AI accelerators (Blackwell/Rubin vs. Instinct MI350/MI450/Helios) and discrete gaming GPUs.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA executes on-time Rubin rack-scale volume shipments with aggressive pricing, then AMD's Instinct MI450 gross margins or market share targets will face pressure within 2 quarters.",
+      "source": "AMD FY2025 Form 10-K and Q3 2026 earnings commentary (Nov 3, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel is AMD's primary competitor in x86 server CPUs (EPYC vs. Xeon) and client PCs (Ryzen vs. Core), while AMD has reportedly evaluated Intel's 14A foundry node as a future option.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Intel's next-generation Xeon processors regain per-core performance or TCO parity with EPYC Turin/Venice, then AMD's server CPU share gains will stall within 2-3 quarters.",
+      "source": "AMD FY2025 Form 10-K (Feb 4, 2026) and industry foundry evaluation reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Eaton supplies high-density rack PDUs and liquid-cooling/CDU rack emulators validated for high-power AMD EPYC and Instinct AI data center deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If 800 VDC and >100 kW rack deployments for AMD Helios accelerate across neoclouds, then Eaton's data center power hardware orders tied to AI factories will rise within 2-3 quarters.",
+      "source": "Eaton liquid-cooling and rack emulator validation disclosures (2025-2026), https://www.eaton.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Vertiv supplies liquid cooling and high-voltage power infrastructure required for >100 kW AI racks including AMD Instinct and Helios deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If liquid-cooled Helios rack shipments ramp sharply in 2026-2027, then Vertiv's thermal management backlog from AI data centers will expand within 2 quarters.",
+      "source": "Data center AI thermal and power ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Oracle Cloud Infrastructure committed to deploy 50,000 AMD Instinct MI450 GPUs in Helios superclusters starting Q3 2026 alongside broad OCI EPYC cloud instances.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K); ramping in 2H 2026",
+      "strength": "critical",
+      "hypothesis": "If OCI delays its 50,000-GPU MI450/Helios supercluster buildout, then AMD's 2H 2026-1H 2027 Data Center GPU revenue will fall short of expectations within 1-2 quarters.",
+      "source": "Oracle OCI supercluster announcement and AMD Q3 2026 earnings release (Nov 3, 2026), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Sanmina acquired ZT Systems' data center manufacturing business from AMD on Oct 27, 2025 for up to $3.0B and serves as AMD's preferred NPI manufacturing partner for Helios rack-scale AI systems.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Sanmina struggles to scale liquid-cooled Helios rack assembly at former ZT Systems facilities, then AMD's rack-scale AI system deliveries to hyperscalers will slip within 1-2 quarters.",
+      "source": "Sanmina ZT Systems manufacturing acquisition closing release (Oct 27, 2025), https://www.sanmina.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries manufactures 12nm and 14nm wafers for AMD's I/O dies and chipsets under a multi-year Wafer Supply Agreement ($2.1B commitment through Dec 31, 2025, with ongoing 12nm/14nm supply in FY2025 10-K).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD transitions future I/O dies off 12nm/14nm to TSMC 6nm/4nm nodes faster than expected, then GlobalFoundries' wafer revenue from AMD will decline within 2-4 quarters.",
+      "source": "AMD FY2025 Form 10-K (Feb 4, 2026) and GlobalFoundries WSA amendment, https://gf.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Sony purchases semi-custom AMD SoCs to power PlayStation 5 game consoles within AMD's Client and Gaming segment.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K; total Gaming segment was $3.91B or 11.3% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If Sony PlayStation 5 hardware unit sales decline faster as the console generation matures (as Gaming fell 40% YoY in Q3 2026), then AMD's semi-custom Gaming revenue will remain depressed until next-gen console ramps.",
+      "source": "AMD FY2025 Form 10-K (Feb 4, 2026) and Q3 2026 earnings release (Nov 3, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HPE integrates AMD Instinct MI350/MI355X accelerators and EPYC CPUs into ProLiant servers and is a primary enterprise OEM shipping AMD Helios 72-GPU rack-scale systems.",
+      "revenue_exposure": "<10% of AMD revenue in FY2025 (AMD FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If enterprise demand for on-premises liquid-cooled Helios racks lags hyperscale adoption, then HPE's AI server backlog conversion tied to AMD will slow within 2 quarters.",
+      "source": "AMD and HPE ProLiant/Helios enterprise infrastructure disclosures (2025-2026), https://www.amd.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per AMD's FY2025 Form 10-K (filed Feb 4, 2026), no single customer accounted for 10% or more of consolidated net revenue ($34,639M) in FY2025 or FY2024 (compared to one Client and Gaming customer at 18% in FY2023). However, Data Center revenue surged to $8.55B in Q3 2026 (~64% of $13.38B total revenue), and landmark multi-gigawatt MI450/Helios commitments with Meta (up to 6 GW with 160M share warrants), Oracle (50,000 MI450 GPUs), and private AI lab OpenAI are expected to materially increase customer concentration in 2026-2027.",
+  "key_risks": [
+    "Single-source reliance on TSMC for 7nm and below wafers and CoWoS advanced packaging, exposing AMD to capacity allocation bottlenecks and Taiwan geopolitical/seismic risk.",
+    "HBM3E and HBM4 high-bandwidth memory supply constraints and yield risks (including Micron and peers) for Instinct MI350 and MI450 accelerators.",
+    "Execution risk in ramping 72-GPU liquid-cooled Helios rack-scale systems via preferred NPI manufacturing partner Sanmina (post-ZT Systems divestiture) and OSATs ASE/SPIL and Amkor.",
+    "Financial and balance-sheet exposure from tens of billions in multi-year wafer/substrate/cloud purchase commitments and performance-based customer warrants (e.g., Meta 160M shares under ASC 606) disclosed in FY2025 10-K and 2026 10-Q filings.",
+    "Hyperscaler vertical integration (AWS Trainium/Graviton, Google TPU/Axion, Microsoft Maia/Cobalt, Meta MTIA) alongside intense competition from NVIDIA (Blackwell/Rubin) and Intel (Xeon)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:42:27",
+    "seconds": 129
+  }
+}

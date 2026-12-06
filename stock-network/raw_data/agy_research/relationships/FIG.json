@@ -1,0 +1,95 @@
+{
+  "ticker": "FIG",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Figma's platform is hosted by AWS; 10-K risk factor says AWS has discretion over terms and outages affect operations.",
+      "revenue_exposure": "AI infrastructure/hosting cost rose $49M in FY2025; GAAP gross margin 88% to 82%",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a multi-hour regional outage, then Figma reports user-facing downtime and a credit/guidance comment within 1 quarter.",
+      "source": "Figma 10-K FY2025 (filed 2026-02-18), risk factors",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Figma AI (Make) relies on off-the-shelf foundation models; Gemini is among models offered; partnership announced publicly.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google changes Gemini API pricing 50%+, then Figma non-GAAP gross margin moves 100+ bps within 2 quarters.",
+      "source": "Figma 10-K FY2025 (relies on third-party foundation models); Figma/Google announcements 2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Figma integrates with Microsoft Copilot/VS Code and Azure OpenAI models; also overlaps via Designer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft ships design-to-code natively, then Figma Dev Mode growth slows within 4 quarters.",
+      "source": "Figma product announcements 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe competes in design/creative software with Firefly and Express; Adobe's 2022 Figma acquisition was abandoned in 2023.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Adobe bundles a collaborative UI design tool free, then Figma net dollar retention falls below 125% within 4 quarters.",
+      "source": "Figma 10-K FY2025 (competition risk); industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wix Studio and Base44 AI app builders compete with Figma Make/Sites in website and prototype creation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Wix AI builder users grow 100%+, then Figma Sites/Make paid-seat growth slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce is an enterprise Figma user/ecosystem partner; minor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If large enterprises cut seat counts 10%, then Figma enterprise expansion slows within 2 quarters.",
+      "source": "Figma customer references",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA appears among enterprise AI design users; not confirmed as a named partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NVIDIA expands Figma seats, then Figma reports enterprise logo growth within 2 quarters.",
+      "source": "None direct",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer concentration disclosed; 1,405 customers >$100K ARR at 12/31/2025; NDR 136%. Q3 2026 revenue $391M (+43%); Figma covered Figma Agent inference costs, non-GAAP gross margin 82%. Foundation-model providers (OpenAI, Anthropic, Google) are not US-listed except GOOGL.",
+  "key_risks": [
+    "AWS hosting dependency",
+    "AI model/inference cost inflation squeezing gross margin",
+    "AI-native design tools commoditizing the product",
+    "Adobe/Canva competition",
+    "Counterparty links beyond AWS rest on thin evidence"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

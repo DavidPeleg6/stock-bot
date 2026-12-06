@@ -1,0 +1,117 @@
+{
+  "ticker": "DASTY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Feb-2026 long-term strategic partnership: NVIDIA uses Dassault MBSE for AI factory design (Rubin); Dassault virtual twins run on NVIDIA models/Omniverse/BioNeMo.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA expands Omniverse DSX Blueprint adoption, then Dassault announces new joint 3DEXPERIENCE offerings or customer wins within 2 quarters.",
+      "source": "Dassault Systemes/NVIDIA press release (2026-02-03)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synopsys (now owns Ansys) overlaps with SIMULIA simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SNPS-Ansys bundling gains share, then SIMULIA growth lags Dassault average within 4 quarters.",
+      "source": "Industry coverage 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Digital Industries Software (Teamcenter/NX) is the main PLM/CAD competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens wins a top-10 aerospace PLM program, then Dassault ENOVIA bookings fall within 4 quarters.",
+      "source": "Industry coverage; Dassault URD 2025 competition section (not fetched)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PTC (Windchill/Creo) competes in PLM/CAD (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PTC gains mid-market PLM share, then Dassault new licence growth slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Autodesk competes in CAD/AEC and design (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Autodesk Fusion wins SME share, then Dassault SOLIDWORKS growth slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloud deployment partner for 3DEXPERIENCE; scope for 2026 unverified.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Azure capacity constraints persist, then Dassault cloud software growth (14% in Q3 2026) slows within 4 quarters.",
+      "source": "Dassault Q3 2026 results (cloud +14%); historical releases",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS hosts Dassault cloud offerings; scope unverified.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS pricing changes, then Dassault cloud gross margin moves 50+ bps within 4 quarters.",
+      "source": "Historical Dassault releases",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Automotive OEMs are a major Dassault vertical; Tesla not confirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If auto OEM R&D budgets fall 5%, then Dassault Transportation & Mobility licence growth slows within 2 quarters.",
+      "source": "Dassault annual report vertical mix",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Overlap/partnership in manufacturing operations software (DELMIA vs SAP Digital Manufacturing).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP bundles MES, then DELMIA growth slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Dassault Systemes (Euronext: DSY) reports ~370,000 customers (press) / 390,000+ (Impact Report); no customer concentration disclosed in sources reviewed. Q3 2026: revenue ~EUR1.55B (+5% cc), cloud +14%, FY26 growth target 4-5%; ArisGlobal acquisition completed. URD 2025 (filed 2026-03-31) could not be retrieved, so competition/customer detail is from industry knowledge.",
+  "key_risks": [
+    "Auto/aerospace R&D cycles",
+    "SaaS transition",
+    "FX (EUR/USD)",
+    "Competition from Siemens, PTC, Autodesk, Synopsys-Ansys",
+    "Annual report sections not retrieved; most links low/medium"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

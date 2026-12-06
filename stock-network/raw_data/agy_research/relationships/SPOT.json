@@ -1,0 +1,173 @@
+{
+  "ticker": "SPOT",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Spotify runs its core audio streaming, data analytics, and AI infrastructure on Google Cloud Platform (GCP) under a non-cancelable multi-year purchase commitment.",
+      "revenue_exposure": "unknown (SPOT total non-cancelable purchase obligations including GCP are €1,575M in FY2025 20-F)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud suffers a prolonged multi-region outage or raises GCP compute and egress pricing at contract renewal, then Spotify's service uptime or gross margin will deteriorate within 1-2 quarters.",
+      "source": "Spotify Technology S.A. FY2025 Form 20-F (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google competes directly in music and podcast streaming via YouTube Music while also acting as a mobile distribution gatekeeper via Google Play and a programmatic ad partner via DV360.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If YouTube Music bundles deeper exclusive video-podcast features into YouTube Premium, then Spotify's ad-supported-to-Premium conversion in overlapping markets will slow within 2-3 quarters.",
+      "source": "Spotify Technology S.A. FY2025 Form 20-F (filed Feb 10, 2026) and EEA DMA compliance reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SONY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Spotify licenses recorded music and publishing rights from Sony Music Group under an expanded September 2025 multi-year global agreement including US direct publishing licensing.",
+      "revenue_exposure": "unknown (SPOT paid >$11B total royalties in 2025, with ~50% to major labels including SONY, UNVGY, and WMG)",
+      "strength": "critical",
+      "hypothesis": "If Sony Music Group demands higher per-stream minimum guarantees or restricts catalog rights upon renewal, then Spotify's cost of revenue will rise and gross margin will compress within 2 quarters.",
+      "source": "Spotify & Sony Music Group Partnership Announcement / Music Business Worldwide (Sept 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple competes directly via Apple Music, Apple Podcasts, and Apple Books while controlling iOS App Store distribution and in-app billing terms contested under the EU DMA.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EU DMA enforcement or antitrust rulings force Apple to remove external-link commissions on iOS subscriptions, then Spotify's iOS subscriber conversion and Premium gross margin will improve within 2 quarters.",
+      "source": "Spotify Technology S.A. FY2025 Form 20-F (filed Feb 10, 2026) and Apple EU DMA terms updates (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes directly with Spotify across music streaming and audiobooks through Amazon Music and Audible.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands Audible or Amazon Music Unlimited inclusions within Prime at no extra fee, then Spotify's net Premium subscriber additions in North America and Europe will slow within 2 quarters.",
+      "source": "Spotify Technology S.A. FY2025 Form 20-F (filed Feb 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Amazon Ads connected Amazon DSP to the Spotify Ad Exchange in late 2025 and expanded to programmatic podcast inventory in mid-2026.",
+      "revenue_exposure": "unknown (supports SPOT's €1,836M FY2025 Ad-Supported revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Amazon DSP programmatic spend on Spotify Ad Exchange scales following the 2026 podcast integration, then Spotify's Ad-Supported revenue growth will accelerate within 2-3 quarters.",
+      "source": "Amazon Ads & Spotify Partnership Announcements (late 2025 and mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Spotify integrated with Meta's conversational AI assistant (Muse) and Ray-Ban/Oakley Meta smart glasses for voice- and vision-matched music playback.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta smart glasses adoption scales materially in 2026-2027, then Spotify's wearable-driven listening engagement and retention will increase within 4 quarters.",
+      "source": "Meta / RouteNote AI & Smart Glasses Integration Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Tesla embeds Spotify natively in its vehicle infotainment software with voice-controlled playback (including 2026 Grok assistant integration) via Premium Connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla's active vehicle fleet grows and voice-first infotainment usage rises, then Spotify's in-car listening hours and Premium retention will incrementally increase within 4 quarters.",
+      "source": "Tesla Software Update & In-Car Ecosystem Reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Microsoft partners with Spotify on promotional user acquisition by offering up to 3 months of Spotify Premium through Microsoft Rewards for Bing and Edge users.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft discontinues or expands Spotify Premium redemptions in Microsoft Rewards, then Spotify's promotional trial sign-ups in eligible markets will shift modestly within 2 quarters.",
+      "source": "Microsoft Rewards / Bing Promotional Terms (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "UNVGY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Spotify licenses recorded music and publishing from Universal Music Group under a January 2025 Streaming 2.0 renewal and a May 2026 generative AI fan-remix licensing deal.",
+      "revenue_exposure": "unknown (SPOT paid >$11B total royalties in 2025, with ~50% to major labels including UNVGY)",
+      "strength": "critical",
+      "hypothesis": "If Spotify's May 2026 UMG-licensed generative AI remix add-on achieves strong Premium attach rates, then both Spotify's ARPU and UMG's digital streaming revenue will increase within 2-4 quarters.",
+      "source": "Universal Music Group & Spotify Press Releases (Jan 2025 and May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WMG",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Spotify licenses recorded music and Warner Chappell publishing from Warner Music Group under a February 2025 multi-year global agreement covering new paid tiers and bundles.",
+      "revenue_exposure": "unknown (SPOT paid >$11B total royalties in 2025, with ~50% shared among major labels including WMG)",
+      "strength": "critical",
+      "hypothesis": "If Warner Music Group enforces higher royalty floors on Spotify's superfan or audiobook bundles under the 2025 pact, then Spotify's incremental bundle gross margin will be capped within 2 quarters.",
+      "source": "Warner Music Group Press Release (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NFLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Spotify and Netflix partnered in late 2025 (rolling out in early 2026) to distribute full-video versions of flagship Spotify Studio and The Ringer podcasts on Netflix.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If video podcast viewing on Netflix drives broader audience discovery of Spotify's talk catalog, then Spotify's podcast ad monetization and brand engagement will improve within 3 quarters.",
+      "source": "TechCrunch / Music Business Worldwide (late 2025 and early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "The Trade Desk serves as a launch demand-side platform (DSP) partner on the Spotify Ad Exchange (SAX), enabling programmatic omnichannel buying of Spotify audio and video ads.",
+      "revenue_exposure": "unknown (supports SPOT's €1,836M FY2025 Ad-Supported revenue)",
+      "strength": "moderate",
+      "hypothesis": "If programmatic audio ad budgets routed through The Trade Desk on SAX grow as a share of Spotify ad sales, then Spotify's Ad-Supported gross margin will expand within 2-3 quarters.",
+      "source": "Spotify Ad Exchange Launch Reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SIRI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SiriusXM (including Pandora) competes with Spotify for North American in-car listening time, spoken-word audiences, and digital audio advertising budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SiriusXM continues losing in-car subscriber share as automakers standardize native IP-connected infotainment, then Spotify will gain North American automotive listening share within 4 quarters.",
+      "source": "Audio Streaming Competitive Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Spotify is a B2C subscription and ad-supported platform (€17,186M FY2025 revenue: €15,350M Premium, €1,836M Ad-Supported) with >300M paid subscribers and no single customer concentration. Instead, concentration risk sits on the supply side: Spotify relies heavily on three major music groups (UNVGY, SONY, WMG), which together with major-affiliated distributors account for roughly half (~50%) of the >$11B in 2025 royalties paid out, and relies critically on Google Cloud Platform (GOOGL) for cloud infrastructure.",
+  "key_risks": [
+    "Supply-side content licensing concentration with UNVGY, SONY, and WMG, where minimum guarantees or direct-licensing rate resets could compress Spotify's ~32% gross margin (€11,690M FY2025 cost of revenue).",
+    "Single-cloud infrastructure dependence on Google Cloud Platform (GOOGL), backed by €1,575M in total non-cancelable purchase obligations as of FY2025.",
+    "Intense competition and platform-gatekeeper friction from vertically integrated tech ecosystems (AAPL Apple Music/App Store, AMZN Amazon Music/Audible, GOOGL YouTube Music/Google Play) despite EU DMA regulatory openings.",
+    "Ad-Supported revenue sensitivity (€1,836M in FY2025) to macroeconomic ad budgets and programmatic execution across third-party DSP partners such as Amazon DSP and The Trade Desk.",
+    "Generative AI music proliferation and licensing compliance risks requiring tight alignment with major labels and independent rightsholders."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:11:33",
+    "seconds": 82
+  }
+}

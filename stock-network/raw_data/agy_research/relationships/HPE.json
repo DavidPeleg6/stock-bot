@@ -1,0 +1,260 @@
+{
+  "ticker": "HPE",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Single-source supplier of GPUs and rack-scale AI architectures powering HPE Cray, ProLiant AI servers, and HPE Private Cloud AI.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVDA experiences a 1-quarter allocation bottleneck or shipment delay on Blackwell/Rubin GPUs, then HPE's Cloud & AI server revenue conversion from its $10.5B AI backlog will slip by at least 10-15% within 1-2 quarters.",
+      "source": "HPE FY2025 Form 10-K (filed Dec 18, 2025) & HPE Q4 FY2026 Earnings Release (Nov 23, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Single-source/primary supplier of x86 Xeon microprocessors (including Xeon 6) for HPE ProLiant servers and edge/telecom platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If INTC delays volume shipments of next-generation Xeon server CPUs by one quarter, then HPE's enterprise general-purpose server refresh revenue will decelerate within 1-2 quarters.",
+      "source": "HPE FY2025 Form 10-K (filed Dec 18, 2025) & Intel/HPE Xeon 6 announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Primary supplier of x86 EPYC server processors (6th Gen EPYC in ProLiant Gen13) and Instinct MI400-series accelerators for HPE's AMD Helios rack-scale AI systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD gains 300+ bps of enterprise server CPU share or ramps Helios MI450X/MI455X volume on schedule, then HPE's non-NVIDIA AI and ProLiant Gen13 server bookings will grow by double digits within 2-3 quarters.",
+      "source": "HPE FY2025 Form 10-K (filed Dec 18, 2025) & AMD/HPE Helios & ProLiant Gen13 announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Key supplier of server DRAM (DDR5) and enterprise SSDs used across HPE ProLiant servers, AI systems, and storage arrays.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MU raises server DDR5/HBM contract pricing by >15% due to tight supply, then HPE's server gross margins will face 100-200 bps of near-term compression unless offset by pass-through pricing within 1-2 quarters.",
+      "source": "HPE Q4 FY2026 Earnings Call / Market Reports (Nov 2026) & HPE ProLiant ecosystem disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Major supplier of high-capacity enterprise HDDs and mass storage components integrated into HPE Alletra storage arrays and ProLiant servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STX extends enterprise nearline HDD lead times beyond 16 weeks, then HPE's hybrid cloud storage delivery lead times and working capital will lengthen within 1-2 quarters.",
+      "source": "Enterprise storage supply chain disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplier of enterprise HDDs and flash storage drives utilized across HPE's enterprise storage and server portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WDC reduces enterprise flash or HDD wafer/capacity output by >10%, then HPE's storage bill-of-materials costs will increase within 1-2 quarters.",
+      "source": "Enterprise storage supply chain disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies Ethernet switching silicon, RAID controllers, and server connectivity ICs for HPE servers and networking hardware, while simultaneously competing with HPE Morpheus VM Essentials via VMware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO raises VMware subscription pricing or restricts OEM licensing terms further, then HPE Morpheus VM Essentials adoption and ProLiant attach rates will accelerate within 2-4 quarters.",
+      "source": "Broadcom/HPE partner disclosures & HPE Morpheus VM Essentials announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies data infrastructure semiconductors including storage controllers, NICs, and high-speed optical/PAM4 connectivity silicon for HPE server and storage systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRVL experiences supply constraints on 800G/1.6T PAM4 DSPs or storage controllers, then HPE's high-speed networking and AI cluster shipments will face component bottlenecks within 1-2 quarters.",
+      "source": "Marvell Technology HPE ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Foundry manufacturer for HPE's custom Slingshot HPC interconnect ASICs and HPE Juniper Networking's custom Express 5 and Trio 6 routing ASICs (7nm/16nm).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSM increases 7nm/advanced-node wafer pricing by >10% or restricts capacity, then HPE's Juniper PTX/MX router and Slingshot interconnect gross margins will compress within 2-3 quarters.",
+      "source": "Juniper Express 5 / Trio 6 Hot Chips & HPE Slingshot technical disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Electronics manufacturing services (EMS) and rack-integration partner providing assembly and supply-chain manufacturing for HPE and Juniper networking/server hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CLS suffers a facility disruption or capacity shortfall in North America/APAC, then HPE's enterprise networking and server fulfillment times will slip within 1-2 quarters.",
+      "source": "Celestica Form 10-K & Juniper Networks manufacturing disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-speed copper/optical interconnects, backplane connectors, and rack cabling critical for HPE's dense AI and enterprise server racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If APH delays deliveries of high-speed 800G/1.6T rack interconnects, then HPE's liquid-cooled AI rack integration cadence will slow within 1-2 quarters.",
+      "source": "AI data center interconnect ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Co-engineers and supplies factory-integrated CoolChip coolant distribution units (CDUs) and liquid-cooling manifolds for HPE's high-density AI server racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VRT faces CDU manufacturing bottlenecks as AI rack densities exceed 100kW, then HPE's liquid-cooled AI server installations will be delayed within 1-2 quarters.",
+      "source": "HPE & Vertiv liquid-cooled NVIDIA NVL72 / AI rack integration announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Alliance partner providing intelligent power management, UPS, and grid-to-chip electrical/thermal reference architectures for HPE AI and composable infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ETN's power distribution and switchgear lead times extend further in AI data centers, then HPE's turnkey enterprise AI factory deployments will push out by 1-2 quarters.",
+      "source": "Eaton HPE Alliance & NVIDIA DSX/Rubin reference architecture disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Direct competitor in high-speed data center and AI backend Ethernet switching, where HPE competes using its combined Juniper QFX/PTX and Slingshot portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ANET wins >50% of new hyperscale 800G Ethernet AI fabric deployments, then HPE's Data Center Networking revenue growth will remain below 15% YoY over the next 2-4 quarters.",
+      "source": "HPE Q4 FY2026 Earnings Release (Nov 23, 2026) & Juniper acquisition strategic filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Hybrid and multi-cloud ecosystem partner integrating AWS workloads and management workflows with HPE GreenLake.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN shifts enterprise customers exclusively to AWS Outposts for on-premises workloads, then HPE GreenLake hybrid cloud bookings growth will decelerate within 2-4 quarters.",
+      "source": "HPE GreenLake Multi-Cloud documentation & AWS hybrid integration guides (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Hybrid cloud partner supporting Microsoft Azure Local / Azure Stack HCI integrations on HPE ProLiant and HPE GreenLake.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT increases native Azure Local hardware-software bundling with rival OEMs, then HPE's GreenLake hybrid cloud share in Microsoft-centric enterprises will decline within 2-4 quarters.",
+      "source": "HPE GreenLake & Microsoft Azure hybrid cloud documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Multi-cloud partner enabling workload orchestration and hybrid cloud visibility between Google Cloud Platform and HPE GreenLake.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GOOGL expands Google Distributed Cloud hardware partnerships with competing OEMs, then HPE GreenLake's GCP-linked hybrid cloud attach rate will soften within 3-4 quarters.",
+      "source": "HPE GreenLake Multi-Cloud documentation (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Multi-year agreement (Sept 2026) to deploy HPE Juniper Networking (PTX, MX, QFX, EX) across Oracle Cloud Infrastructure gigawatt-scale AI data centers, backed by HPE equity warrants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ORCL accelerates OCI gigawatt AI data center capex in FY2027, then HPE's Networking segment revenue will exceed its current ~12% YoY growth rate within 2-4 quarters.",
+      "source": "HPE & Oracle Expanded AI Infrastructure Collaboration Press Release (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Primary rival in enterprise campus/branch WLAN, switching, routing, and data center networking following HPE's $14B acquisition of Juniper Networks.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CSCO aggressively bundles Catalyst/Meraki discounts with security to defend campus share, then HPE's Networking segment operating margins will face pressure within 2-3 quarters.",
+      "source": "DOJ Settlement & HPE-Juniper Acquisition Closing Releases (July 2025 / August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiercest traditional competitor across enterprise servers (PowerEdge vs. ProLiant), AI GPU clusters, and enterprise storage.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DELL uses its supply-chain scale to undercut HPE on AI server pricing by >5%, then HPE will either cede AI server market share or see Cloud & AI operating margins compress from 18.4% within 1-2 quarters.",
+      "source": "HPE FY2026 Q4 Earnings & Competitive Enterprise Server Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Agile competitor in high-density, liquid-cooled AI servers and rapid-turnaround rack-scale GPU clusters for neoclouds and enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SMCI resolves governance/supply bottlenecks and beats HPE to market by 1+ quarter on next-gen NVIDIA Rubin racks, then HPE's neocloud AI order share will decline within 2 quarters.",
+      "source": "Enterprise AI Server Market Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tier-1 global IT distributor for HPE enterprise servers, storage, and networking; HPE's FY2025 10-K discloses one distributor accounted for ~10% of total net revenue.",
+      "revenue_exposure": "<10% of SNX revenue (FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If SNX reduces enterprise hardware inventory days due to SMB IT spending weakness, then HPE's channel sell-in revenue in Server and Networking will dip within 1 quarter.",
+      "source": "HPE FY2025 Form 10-K (Dec 18, 2025) & TD SYNNEX FY2025 Form 10-K",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Dec 18, 2025), HPE disclosed that one distributor represented approximately 10% of total net revenue (primarily in Server and Networking), compared with two distributors at ~14% and ~11% in FY2024. No single end-customer exceeded 10% of revenue, though channel distributors (e.g., TD SYNNEX, Ingram Micro) and hyperscale/neocloud AI buyers (such as Oracle in FY2026-2027) drive concentrated order flow.",
+  "key_risks": [
+    "Single-source semiconductor dependence on NVIDIA (GPUs), Intel (Xeon CPUs), and AMD (EPYC/Instinct) exposes HPE to allocation bottlenecks and industry-wide component cost inflation (notably DDR5/HBM memory).",
+    "Execution and integration risk from the $14B Juniper Networks acquisition (closed July 2025), including elevated debt service and DOJ-mandated divestiture of Instant On and Mist AI Ops source code licensing.",
+    "Intense AI server and enterprise storage price/margin competition from Dell Technologies (DELL), Supermicro (SMCI), and Lenovo, alongside networking rivalry with Cisco (CSCO) and Arista Networks (ANET).",
+    "Power, grid, and liquid-cooling infrastructure bottlenecks (CDUs, switchgear) that can delay customer acceptance and revenue recognition of HPE's $10.5B AI Systems and Networks-for-AI backlog."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:57:00",
+    "seconds": 129
+  }
+}

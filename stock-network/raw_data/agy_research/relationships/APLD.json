@@ -1,0 +1,120 @@
+{
+  "ticker": "APLD",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CoreWeave leases 400 MW of critical IT load at Polaris Forge 1 (Ellendale, ND) under about 15-year take-or-pay leases, which is the anchor of APLD's contracted backlog.",
+      "revenue_exposure": "~100% of Polaris Forge 1 lease revenue (about $10.7B base term). This is a large share of APLD revenue and a negligible share of CRWV spend. Exact FY2026 10-K percentage not verified.",
+      "strength": "critical",
+      "hypothesis": "If CoreWeave delays or fails to energize GPU capacity in Polaris Forge 1 Buildings 2-4, then APLD's recognized lease revenue will come in below guidance within 2 quarters.",
+      "source": "APLD 8-Ks and press releases on the CoreWeave leases (May 2025, Aug 2025) and the CoreWeave guarantee and letter-of-credit announcement (2026), via web search summaries. The FY2026 10-K was not read directly.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "APLD is an NVIDIA Partner Network member that designs its campuses for NVIDIA GPU clusters, and NVIDIA has been reported as an equity investor in APLD. NVIDIA GPU roadmaps (e.g. Rubin) set APLD's power and cooling specs.",
+      "revenue_exposure": "unknown. APLD is negligible to NVDA revenue, and NVDA is not an APLD revenue source.",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA's next-generation rack power density rises above current Polaris Forge design specs, then APLD will announce design changes or retrofit capex within 12 months.",
+      "source": "APLD press releases on the NVIDIA Partner Network, via web search summary. Equity stake from 13F filings, not re-verified.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "A search summary linked Oracle to Polaris Forge 2 (200 MW initial phase). APLD's own releases name only an unnamed US investment-grade hyperscaler, so this is unconfirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If APLD or Oracle publicly names Oracle as the Polaris Forge 2 tenant, then APLD's Polaris Forge 2 backlog will be attributable to ORCL within 6 months.",
+      "source": "Single web search summary (applieddigital.com redirect), no filing identified.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Candidate identity for the unnamed investment-grade hyperscaler tenant at Polaris Forge 2, Polaris Forge 3 and Delta Forge 1 (about 300 MW leases). There is no evidence of a named tenant, so this is a hypothesis only.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Polaris Forge 2 tenant is disclosed as MSFT, AMZN or GOOGL, then that company's capex commentary will cite North Dakota capacity within 2 quarters.",
+      "source": "No source names the tenant. Based on APLD descriptions of an unnamed tier-one investment-grade hyperscaler.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Electrical gear such as switchgear, UPS and power distribution is a plausible supply category for AI campus builds. No APLD-specific Eaton contract was found.",
+      "revenue_exposure": "unknown, likely under 1% of ETN revenue",
+      "strength": "weak",
+      "hypothesis": "If APLD announces additional campus construction starts, then lead-time commentary from electrical-gear suppliers like ETN will cite data center orders within 2 quarters.",
+      "source": "Generic data center industry coverage in a web search summary. No APLD-specific filing found.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Thermal management and liquid cooling are likely supply categories for Polaris Forge's closed-loop liquid cooling design. No APLD-specific Vertiv contract was found.",
+      "revenue_exposure": "unknown, likely under 1% of VRT revenue",
+      "strength": "weak",
+      "hypothesis": "If APLD starts Polaris Forge 3 or Delta Forge 1 construction, then VRT will cite incremental liquid-cooling orders within 3 quarters.",
+      "source": "Generic industry coverage in a web search summary. No APLD-specific filing found.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CORZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Core Scientific is a bitcoin-miner-turned-AI colocation provider that also hosts CoreWeave, so the two compete for the same tenant and power capacity.",
+      "revenue_exposure": "unknown. CRWV is a large share of CORZ revenue.",
+      "strength": "moderate",
+      "hypothesis": "If CoreWeave shifts new campus awards toward CORZ or other hosts, then APLD's new lease announcements will slow within 2 quarters.",
+      "source": "Industry knowledge, not verified in this session.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large colocation and wholesale data center operator competing for hyperscale and AI leases.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscale leasing pricing per kW falls, then APLD will face lower renewal and new-lease economics within 12 months.",
+      "source": "Industry knowledge, not verified in this session.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty competes for hyperscale and AI data center leases.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If DLR announces a major AI lease in a secondary market near APLD's, then APLD's pipeline conversion will slow within 2 quarters.",
+      "source": "Industry knowledge, not verified in this session.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "APLD's contracted backlog is very concentrated. CoreWeave leases cover about 400 MW at Polaris Forge 1, worth roughly $10.7B. The remainder of a backlog above $41B (about 1.5 GW) is largely unnamed investment-grade hyperscalers, which the company says account for roughly 75%. These figures come from web search summaries, not a directly read 10-K. Macquarie Asset Management provides up to $5B of preferred equity (a financing partner, not in the tracked universe). Hyperscaler tenants are unnamed in the material found, so there is no verified link to MSFT, AMZN, GOOGL or META.",
+  "key_risks": [
+    "Counterparty concentration: CoreWeave is leveraged, and its lease guarantees and a $50M letter of credit are small relative to about $10.7B of leases.",
+    "Unnamed hyperscaler tenants limit how well exposure can be checked.",
+    "Construction and energization delays, including power interconnect, equipment lead times and cost overruns.",
+    "Heavy capex funding needs, including project debt, preferred equity and dilution.",
+    "AI demand or GPU financing cycles weakening and reducing tenant leasing.",
+    "Rising GPU rack power density causing obsolescence or retrofit capex.",
+    "This mapping rests on search summaries, and the FY2026 10-K was not read directly. Supplier relationships (ETN, VRT) are generic and unconfirmed. The Oracle tie is unconfirmed."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:19",
+    "seconds": 37
+  }
+}

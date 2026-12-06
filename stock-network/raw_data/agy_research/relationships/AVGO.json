@@ -1,0 +1,294 @@
+{
+  "ticker": "AVGO",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies FBAR RF front-end filters, Wi-Fi/Bluetooth connectivity chips, and custom ASICs under a >$30B multi-year supply agreement extended through 2031.",
+      "revenue_exposure": "~10-20% of AVGO revenue (historically ~20% total, ~10% post-AI surge; Wall Street estimates & SEC/AMP disclosures)",
+      "strength": "critical",
+      "hypothesis": "If AAPL replaces AVGO Wi-Fi/Bluetooth or FBAR RF modules with in-house silicon ahead of the 2031 agreement expiry, then AVGO wireless semiconductor revenue will decline by >15% within 4 quarters.",
+      "source": "Broadcom FY2025 Form 10-K (Dec 18, 2025) & Apple American Manufacturing Program / SEC supply agreement updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Co-designs and supplies custom AI Tensor Processing Units (including TPU v7 Ironwood) and high-speed Tomahawk/Jericho networking silicon for Google Cloud.",
+      "revenue_exposure": "unknown (part of top 5 end customers representing ~40% of AVGO FY2025 net revenue)",
+      "strength": "critical",
+      "hypothesis": "If GOOGL shifts next-generation TPU v8/v9 ASIC design work to an internal team or rival ASIC vendor, then AVGO AI semiconductor revenue growth will decelerate materially within 4-6 quarters.",
+      "source": "Broadcom Q3 FY2026 Earnings Release (Sep 2, 2026) & FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Co-develops and supplies custom MTIA AI training/inference accelerators (extending to 2nm nodes) and Ethernet scale-out/scale-up fabrics under a multi-year agreement through 2029.",
+      "revenue_exposure": "unknown (part of top 5 end customers representing ~40% of AVGO FY2025 net revenue)",
+      "strength": "critical",
+      "hypothesis": "If META cuts its annual data center AI CapEx guidance by >15%, then AVGO custom XPU and AI networking backlog additions will slow within 2 quarters.",
+      "source": "Broadcom-Meta Multi-Year Strategic Partnership Disclosures & Q3 FY2026 Earnings Call (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Serves as Arista's predominant single-source merchant silicon supplier for Tomahawk and Jericho data center Ethernet switching chips.",
+      "revenue_exposure": "unknown (critical input to ANET's hardware; ANET does not disclose exact % of AVGO revenue)",
+      "strength": "critical",
+      "hypothesis": "If AVGO experiences a 2+ quarter wafer or CoWoS packaging allocation bottleneck on Tomahawk 6 chips, then ANET AI networking product revenue and gross margins will compress within 1-2 quarters.",
+      "source": "Arista Networks Form 10-K Risk Factors (2025-2026) & Broadcom FY2026 Earnings Calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies Tomahawk 4/5/6 and Tomahawk 6-Davisson co-packaged optics (CPO) switch silicon for Celestica's DS4101, DS6000, and DS6005 open AI data center switches.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO accelerates commercial volume shipments of Tomahawk 6 and Davisson CPO silicon, then CLS Communications Solutions revenue will expand by >20% YoY within 2-3 quarters.",
+      "source": "Celestica DS6000 / DS6005 Product Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Fabricates ~95% of Broadcom's outsourced semiconductor wafers, including leading-edge 3nm/2nm custom AI XPUs, networking switches, and CoWoS advanced packaging.",
+      "revenue_exposure": "unknown (~95% of AVGO's contract-manufactured wafer volume per AVGO disclosures)",
+      "strength": "critical",
+      "hypothesis": "If TSM raises 3nm/2nm wafer or CoWoS packaging prices by >10% or faces geopolitical capacity disruption, then AVGO semiconductor gross margins or XPU delivery timelines will deteriorate within 1-2 quarters.",
+      "source": "Broadcom FY2025 Form 10-K (Dec 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides outsourced semiconductor assembly, test, and advanced fan-out/2.5D packaging services as a primary OSAT subcontractor named in Broadcom's 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO shifts more high-density XPU and wireless module assembly away from internal or rival OSATs, then AMKR communications and computing packaging utilization will rise within 2 quarters.",
+      "source": "Broadcom FY2025 Form 10-K (Dec 18, 2025) & Amkor Supplier Recognition Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides high-volume backend assembly, testing, multi-die integration, and co-packaged optics (CPO) packaging via ASE/SPIL as a named 10-K subcontractor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO ramps Tomahawk 6 CPO and 3.5D XDSiP chiplet volumes, then ASX advanced packaging revenue growth will outpace legacy wirebond packaging within 2-3 quarters.",
+      "source": "Broadcom FY2025 Form 10-K (Dec 18, 2025) & Industry OSAT Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies HBM3E and next-generation HBM4 high-bandwidth memory stacks integrated into Broadcom's custom AI XPUs via 3.5D XDSiP packaging.",
+      "revenue_exposure": "unknown (pass-through HBM cost is a material driver of AVGO XPU BOM and gross margin dilution)",
+      "strength": "strong",
+      "hypothesis": "If MU HBM3E/HBM4 pricing rises by >15% due to tight supply, then AVGO consolidated non-GAAP semiconductor gross margin will compress by 50-150 bps within 1-2 quarters as memory is passed through.",
+      "source": "Broadcom 3.5D XDSiP Disclosures & Micron HBM4 Roadmap / Market Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides AI-driven Electronic Design Automation (EDA) tools including Cadence Cerebrus for automated floorplanning, PPA optimization, and tape-out of 3nm/5nm/2nm chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO expands custom XPU tape-outs for hyperscalers toward 2nm nodes, then CDNS recurring EDA software and IP licensing bookings from ASIC designers will grow within 2-4 quarters.",
+      "source": "Cadence Design Systems Broadcom Case Study & AI EDA Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI compute (AVGO custom hyperscaler XPUs vs. NVDA merchant GPUs) and AI cluster networking (AVGO Tomahawk Ultra/Ethernet vs. NVDA NVLink/InfiniBand).",
+      "revenue_exposure": "unknown (direct competition across AI infrastructure TAM)",
+      "strength": "critical",
+      "hypothesis": "If hyperscalers allocate a higher share of 2027 AI CapEx to custom ASICs over merchant GPUs, then AVGO AI semiconductor revenue will grow faster YoY than NVDA Data Center revenue over the following 4 quarters.",
+      "source": "Broadcom FY2025 Form 10-K & Q3 FY2026 Earnings Call (Sep 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Closest direct public competitor in hyperscale custom AI ASICs, high-speed data center switching/optical connectivity silicon, and storage controllers.",
+      "revenue_exposure": "unknown (direct competition in custom cloud ASICs and electro-optics)",
+      "strength": "strong",
+      "hypothesis": "If MRVL wins a major next-generation custom XPU socket at a Tier-1 hyperscaler previously served by AVGO, then AVGO custom ASIC market share expectations will face downward revision within 2-4 quarters.",
+      "source": "Broadcom FY2025 Form 10-K Competition Section (Dec 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in data center AI accelerators, custom silicon/SoCs, and embedded networking processors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD Instinct GPU and custom SoC adoption accelerates at hyperscalers seeking merchant alternatives to NVDA, then AVGO custom XPU pipeline expansion could face pricing or socket competition within 4 quarters.",
+      "source": "Broadcom FY2025 Form 10-K Competition Section (Dec 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in custom ASICs, data center networking components, and enterprise server infrastructure silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If INTC Foundry and custom silicon units win Tier-1 hyperscale ASIC packaging or compute contracts, then AVGO could face incremental competitive pricing pressure within 4-6 quarters.",
+      "source": "Broadcom FY2025 Form 10-K Competition Section (Dec 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in smartphone radio frequency (RF) front-end modules and wireless connectivity components, particularly for mobile OEM sockets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SWKS gains RF front-end content share in next-generation flagship smartphones, then AVGO wireless semiconductor revenue growth will underperform smartphone unit growth within 2-3 quarters.",
+      "source": "Broadcom FY2025 Form 10-K Competition Section (Dec 18, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Collaborates on open-source AI cluster networking standards (Multipath Reliable Connections / MRC) and enterprise private-cloud infrastructure alongside Tomahawk Ethernet switch deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT accelerates Azure custom Maia silicon and open Ethernet cluster deployments using MRC standards, then AVGO high-speed Ethernet switching demand from cloud providers will increase within 2-4 quarters.",
+      "source": "Broadcom Multipath Reliable Connections (MRC) Announcement (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS develops in-house custom AI accelerators (Trainium) and CPUs (Graviton) directly competing against third-party custom ASIC models, while also consuming merchant data center networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN relies exclusively on internal teams and non-AVGO ASIC partners for Trainium4/5 while scaling AWS AI capacity, then AVGO will remain excluded from AWS's primary compute ASIC spend over the next 4 quarters.",
+      "source": "AWS Custom Silicon & Broadcom FY2025 10-K Risk Factors (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Ecosystem interoperability where Broadcom PCIe Gen 5/6 MegaRAID and HBA Tri-Mode controllers connect host servers to Seagate enterprise HAMR HDDs and NVMe SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscale and enterprise storage server refresh cycles accelerate around HAMR high-capacity drives, then AVGO enterprise storage/PCIe controller shipments will rise within 2 quarters.",
+      "source": "Broadcom MegaRAID/HBA 9700 Series & Storage Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Ecosystem interoperability where Broadcom PCIe Gen 5/6 Tri-Mode storage controllers and PCIe switches manage data pipelines to Western Digital enterprise NVMe SSDs and nearline HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise AI data-lake buildouts drive higher NVMe/nearline storage attach rates, then AVGO PCIe switch and storage adapter revenue will grow within 2 quarters.",
+      "source": "Broadcom Storage Adapter & PCIe Gen 6 Switch Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Indirect optical interconnect ecosystem linkage where Fabrinet manufactures high-speed optical transceivers (400G/800G/1.6T) paired with Broadcom switching silicon in AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AVGO shifts hyperscale AI switching aggressively toward Co-Packaged Optics (Tomahawk 6-Davisson) over pluggable transceivers, then FN traditional pluggable optical transceiver growth could face headwinds within 4-6 quarters.",
+      "source": "AI Datacom Supply Chain Analysis (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate: provides Synopsys.ai EDA tools, verification agents, and semiconductor IP critical to designing Broadcom's 3nm/2nm custom AI XPUs and networking switches.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO increases the complexity and cadence of 2nm chiplet and SerDes designs, then SNPS EDA and IP licensing revenue from semiconductor leaders will expand within 2-4 quarters.",
+      "source": "Synopsys AI Design Flow & Semiconductor Supply Chain Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Expansion candidate: major networking OEM that purchases Broadcom merchant silicon while also partnering on VMware Cloud Foundation (VCF) bundles and competing in enterprise networking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CSCO shifts a higher share of its Silicon One internal ASICs into data center switches instead of Broadcom merchant silicon, then AVGO merchant switch revenue from Tier-1 OEMs will soften within 3-4 quarters.",
+      "source": "Broadcom Advantage / VMware Partner Disclosures & 10-K Competition Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: strategic Value-Add OEM (VAO) partner that co-engineers and distributes turnkey VMware Cloud Foundation (VCF) private-cloud and Private AI server stacks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise customers balk at Broadcom's VMware subscription pricing and migrate off VCF, then DELL co-engineered private cloud server attach rates will decline within 2-4 quarters.",
+      "source": "Broadcom VMware Explore & Value-Add OEM Partner Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: strategic Value-Add OEM (VAO) partner bundling Broadcom's VMware Cloud Foundation (VCF) and Private AI software into enterprise server infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom's restructured VCSP/reseller incentives compress partner margins, then HPE may prioritize alternative hypervisor or hybrid-cloud stacks in enterprise bids within 2-4 quarters.",
+      "source": "Broadcom Advantage Program & VMware Partner Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: direct competitor in wireless connectivity, broadband, and mobile RF semiconductor components.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If QCOM bundles cellular modems with RF front-end and Wi-Fi chips more aggressively at Android/mobile OEMs, then AVGO wireless connectivity share outside AAPL will contract within 3-4 quarters.",
+      "source": "Broadcom FY2025 Form 10-K Competition Section (Dec 18, 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Broadcom's FY2025 Form 10-K (fiscal year ended Nov 2, 2025, total net revenue $63,887M), direct sales to distributor WT Microelectronics accounted for 32% of net revenue (up from 28% in FY2024), while aggregate sales to Broadcom's top five end customers through all channels accounted for ~40% of net revenue. Individual end-customer shares are not broken out by name in the 10-K, though analysts estimate Apple represents ~10-20% of total revenue (historically ~20%, diluted by surging AI semiconductor sales, which reached $16.7B in Q3 FY2026 and are guided to $58B for FY2026), driven alongside custom XPU hyperscale/AI lab customers including Google, Meta, ByteDance, OpenAI, and Anthropic.",
+  "key_risks": [
+    "Extreme customer and distributor concentration: top 5 end customers represent ~40% of net revenue and WT Microelectronics represents 32% of direct net revenue, while AI growth relies heavily on a small cohort of hyperscalers (GOOGL, META) and frontier AI labs (OpenAI, Anthropic).",
+    "Single-foundry and advanced packaging dependency: ~95% of outsourced wafers are fabricated by TSMC, exposing AVGO to leading-edge node (3nm/2nm), CoWoS, and geopolitical Taiwan Strait supply risks.",
+    "In-house hyperscaler silicon insourcing: key custom XPU customers (GOOGL, META, AAPL) could internalize more ASIC design or dual-source with rivals like MRVL, reducing AVGO's long-term XPU take rate.",
+    "Gross margin dilution from HBM pass-through: surging custom XPU shipments carry heavy HBM3E/HBM4 memory content (e.g., from MU), which acts as a lower-margin pass-through and compresses consolidated gross margins.",
+    "VMware software churn and partner friction: aggressive transition to VMware Cloud Foundation (VCF) subscriptions and partner tier restructuring risk driving enterprise workloads to public clouds or rival hypervisors."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:42:17",
+    "seconds": 129
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "ticker": "SNOW",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake hosts the majority of its AI Data Cloud workloads on AWS and signed a 5-year, $6B Strategic Collaboration Agreement on May 27, 2026 for AWS Graviton and GPU-accelerated EC2 instances.",
+      "revenue_exposure": "unknown (~$900M-$1.25B/yr minimum under May 2026 $6B 5-yr SCA, ~1% of AWS revenue; majority of SNOW's $1.26B FY2026 cost of product revenue)",
+      "strength": "critical",
+      "hypothesis": "If AWS raises GPU or Graviton EC2 pricing for Snowflake or imposes restrictive data egress terms upon contract renewal, then Snowflake's non-GAAP product gross margin will compress by at least 100 bps within 2 quarters.",
+      "source": "Snowflake FY2026 Form 10-K (filed 2026-03-20) and AWS/Snowflake $6B SCA announcement (2026-05-27, https://www.nasdaq.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS competes directly with Snowflake via Amazon Redshift, bundling native cloud data warehousing and analytics with core AWS infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS bundles Amazon Redshift credits with enterprise AWS EDP renewals at >20% effective discounts, then Snowflake's net revenue retention (NRR) on AWS-hosted accounts will decelerate by at least 3 percentage points within 4 quarters.",
+      "source": "Snowflake FY2026 Form 10-K, Risk Factors (filed 2026-03-20, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake runs a major portion of its enterprise workloads on Microsoft Azure and announced an expanded multi-billion-dollar, ~5-year Azure infrastructure commitment on December 2, 2026, alongside Copilot, Foundry, and OneLake integrations.",
+      "revenue_exposure": "unknown (multi-billion-dollar 5-yr Azure commitment announced Dec 2026, <1% of MSFT Intelligent Cloud revenue)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Marketplace co-selling and Azure Consumption Commitment (ACC) drawdown alignment accelerate following the Dec 2026 expansion, then Snowflake's Azure-hosted product revenue growth will outpace overall product revenue growth within 4 quarters.",
+      "source": "Snowflake-Microsoft expanded partnership announcement (2026-12-02, https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "Microsoft competes directly with Snowflake through Microsoft Fabric and Azure Synapse Analytics, which Microsoft names as a rival to its database and BI stack.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Fabric captures >15% of enterprise Azure data-warehouse migrations via Power BI bundling, then Snowflake's net new customer additions in the mid-market segment will slow within 4 quarters.",
+      "source": "Snowflake FY2026 Form 10-K, Risk Factors (filed 2026-03-20, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake operates its AI Data Cloud on Google Cloud Platform (GCP), including Axion C4A VMs, and natively integrates Google Gemini 3 Pro and Gemini 2.5 Flash models into Snowflake Cortex AI.",
+      "revenue_exposure": "unknown (<1% of Google Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands GCP Marketplace co-selling and Gemini-in-Cortex adoption among regulated enterprises, then Snowflake's GCP-hosted product consumption will grow faster than its overall 45% YoY Q3 FY27 product revenue pace within 4 quarters.",
+      "source": "Snowflake-Google Cloud Gemini & Cortex AI integration announcements (2025-2026, https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud competes directly with Snowflake via Google BigQuery, offering serverless analytics and native AI integration inside GCP.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud discounts BigQuery and Vertex AI bundles for multi-cloud customers, then Snowflake's win rate in GCP-first enterprises will decline within 3 quarters.",
+      "source": "Snowflake FY2026 Form 10-K, Risk Factors (filed 2026-03-20, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake integrates NVIDIA AI Enterprise, NeMo Retriever, CUDA-X libraries, and TensorRT-LLM/NIM microservices into Snowflake Cortex AI, Snowpark Container Services, and Snowflake ML for GPU-accelerated enterprise AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays next-generation GPU availability at hyperscalers or raises NVIDIA AI Enterprise licensing fees, then Snowflake's Cortex AI inference gross margins or feature rollout timelines will slip within 2 quarters.",
+      "source": "Snowflake & NVIDIA AI partnership documentation (2025-2026, https://www.snowflake.com and https://www.nvidia.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Announced in October 2026 at Oracle AI World, Snowflake AI Data Cloud runs natively as a first-party service on Oracle Cloud Infrastructure (OCI) and can be purchased using Oracle Universal Credits.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Fusion ERP and Autonomous Database customers adopt native OCI Snowflake via Oracle Universal Credits, then Snowflake's net new Global 2000 customer bookings will increase measurably within 4 quarters.",
+      "source": "Oracle AI World / Snowflake OCI partnership announcement (2026-10, https://www.oracle.com and https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "Oracle competes with Snowflake in enterprise data warehousing and analytics through Oracle Autonomous Database and Exadata.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle's unified OLTP/OLAP Autonomous Database pricing undercuts multi-cloud data warehousing TCO, then Snowflake will see slower legacy Oracle migration pipelines within 4 quarters.",
+      "source": "Snowflake FY2026 Form 10-K & industry competitive analyses (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce and Snowflake operate an expanded v2 Zero Copy data-sharing partnership (over 1,000 joint customers) exposing Salesforce Data 360 objects as native Apache Iceberg tables in Snowflake.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce 360 adoption drives higher real-time querying of Iceberg-backed Data 360 tables in Snowflake, then Snowflake's Cortex AI and query consumption among joint CRM customers will rise within 3 quarters.",
+      "source": "Dreamforce 2026 / Salesforce 2026 System of Context Partner of the Year award (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake and SAP offer the SAP Snowflake solution extension for SAP Business Data Cloud (BDC), enabling zero-copy sharing of semantically rich SAP ERP data with Snowflake AI/ML.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP Business Data Cloud migrations accelerate among Fortune 500 ERP customers, then Snowflake's enterprise data-engineering and Cortex AI consumption will expand within 4 quarters.",
+      "source": "SAP & Snowflake Business Data Cloud collaboration announcement (2025-2026, https://www.sap.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake and Palantir provide bidirectional, zero-copy interoperability via Snowflake Iceberg Tables between Snowflake AI Data Cloud and Palantir Foundry/AIP.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir AIP commercial deployments grow >30% YoY, then Snowflake's Iceberg Table query volume from joint commercial and public-sector customers will increase within 3 quarters.",
+      "source": "Snowflake-Palantir strategic partnership announcement (late 2025, https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake and Palo Alto Networks collaborate on multi-cloud Data Security Posture Management (DSPM) integrations and are anchor members of the U.S. Commerce-approved American AI/SI Data Stack Consortium (2026).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. federal and allied-nation AI stack export deals under the American AI/SI Data Stack Consortium close in 2027, then Snowflake's public-sector and international RPO will expand within 4 quarters.",
+      "source": "Snowflake & Palo Alto Networks press releases (2026, https://www.paloaltonetworks.com and https://www.snowflake.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Netflix uses Snowflake Data Clean Rooms to enable privacy-safe ad campaign measurement, reach, frequency, and attribution for its ad-supported tier.",
+      "revenue_exposure": "<10% of SNOW revenue (FY2026 10-K: no customer >=10%); exact share unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix's ad-supported tier scales programmatic ad volume, then Netflix's Snowflake Data Clean Room query consumption will grow within 3 quarters.",
+      "source": "Netflix-Snowflake Data Clean Rooms case coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eaton is a flagship joint enterprise customer using Snowflake AI Data Cloud integrated with Palantir for intelligent power management and data governance workflows.",
+      "revenue_exposure": "<10% of SNOW revenue (FY2026 10-K: no customer >=10%); exact share unknown",
+      "strength": "weak",
+      "hypothesis": "If Eaton expands AI-driven grid and industrial analytics across its global manufacturing sites, then Eaton's Snowflake consumption will increase within 4 quarters.",
+      "source": "Snowflake-Palantir partnership announcement citing Eaton (late 2025, https://www.snowflake.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Spotify integrates Snowflake data structures within internal tooling (such as Backstage data extensions) and advertisers use automated connectors to ingest Spotify Ads data into Snowflake.",
+      "revenue_exposure": "<10% of SNOW revenue (FY2026 10-K: no customer >=10%); exact share unknown",
+      "strength": "weak",
+      "hypothesis": "If Spotify expands its self-serve audio ad network, then third-party and internal Snowflake analytics workloads tied to Spotify ad attribution will grow within 4 quarters.",
+      "source": "Spotify engineering & ad-connector ecosystem documentation (2025-2026, https://www.spotify.com)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "Expansion candidate: IBM competes with Snowflake via IBM Db2 Warehouse, watsonx.data, and Confluent (acquired by IBM on March 17, 2026 for $11B), which also overlaps in real-time data streaming ingestion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM bundles Confluent streaming with watsonx.data for regulated enterprises, then Snowflake's Snowpipe Streaming adoption in financial services could face pricing headwinds within 4 quarters.",
+      "source": "IBM acquisition of Confluent closing announcement (2026-03-17, https://www.ibm.com) & competitive analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: Announced August 31, 2026, CrowdStrike's Falcon platform is available on the Snowflake Marketplace via the Capacity Drawdown program with federated search and Next-Gen SIEM telemetry routing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises adopt Snowflake Marketplace Capacity Drawdown to procure CrowdStrike Falcon SIEM, then Snowflake's security data lake consumption and RPO burn rate will accelerate within 3 quarters.",
+      "source": "CrowdStrike Fal.Con 2026 partnership announcement (2026-08-31, https://www.crowdstrike.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: ServiceNow and Snowflake maintain a Zero Copy partnership connecting ServiceNow Workflow Data Fabric and AI agents directly to Snowflake data without ETL duplication.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow Workflow Data Fabric adoption rises among Fortune 500 IT/operations teams, then bi-directional Zero Copy query volume on Snowflake will increase within 3 quarters.",
+      "source": "Snowflake & ServiceNow Zero Copy partnership documentation (2025-2026, https://www.servicenow.com and https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TDC",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "Expansion candidate: Teradata Vantage is a direct enterprise data warehouse competitor contesting hybrid-cloud analytics and agentic BI migrations against Snowflake.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Teradata retains large on-premises banking and telecom accounts via hybrid AI offerings, then Snowflake's legacy enterprise migration bookings in those verticals will slow within 4 quarters.",
+      "source": "Snowflake FY2026 Form 10-K & Teradata competitive filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: Datadog provides complementary cloud observability for Snowflake environments (monitoring query latency, credit consumption, and system health) while competing adjacently for SaaS infrastructure wallet share.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If enterprise Snowflake deployments grow in complexity across multi-cloud AI workloads, then joint Datadog-Snowflake observability attach rates will rise within 4 quarters.",
+      "source": "Cloud ecosystem & SaaS peer analyses (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Snowflake's FY2026 Form 10-K (for the fiscal year ended January 31, 2026, filed March 20, 2026), no single customer accounted for 10% or more of total revenue (FY2026, FY2025, or FY2024) or 10% or more of net accounts receivable. Snowflake's RPO stood at $9.77B as of January 31, 2026 and $9.57B as of October 31, 2026 (Q3 FY27).",
+  "key_risks": [
+    "Hyperscaler co-opetition: Snowflake depends on AWS, Microsoft Azure, and Google Cloud for its underlying infrastructure (majority on AWS) while competing directly against Redshift, Microsoft Fabric/Synapse, and BigQuery, exposing SNOW to bundling, egress fees, and margin pressure.",
+    "Multi-billion-dollar non-cancelable cloud purchase commitments: Large minimum spend thresholds (including the May 2026 $6B 5-year AWS SCA and Dec 2026 multi-billion-dollar Azure commitment) require shortfall payments if customer consumption slows.",
+    "Intense best-of-breed and AI competition: Private rival Databricks ($190B private valuation) and legacy/hybrid vendors (Oracle, IBM/Confluent, Teradata) aggressively compete for AI/ML, lakehouse, and streaming workloads.",
+    "AI inference and GPU cost pressure: Scaling Snowflake Cortex AI and Snowpark Container Services increases GPU-related cost of product revenue ($1.26B in FY2026), creating gross margin risk if AI pricing or utilization lags.",
+    "Consumption-model macro sensitivity: Customer spend is usage-based rather than seat-based, making near-term product revenue ($1.68B in Q3 FY27, +45% YoY) sensitive to enterprise IT budget optimization."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:21:32",
+    "seconds": 131
+  }
+}

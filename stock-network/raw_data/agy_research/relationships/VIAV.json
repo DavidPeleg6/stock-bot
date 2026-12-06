@@ -1,0 +1,160 @@
+{
+  "ticker": "VIAV",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AT&T named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T cuts network capex 10%+, then VIAVI NSE field-instrument revenue falls within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon cuts capex, then VIAVI NSE revenue falls within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUMN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumen's capex declines, then VIAVI fiber-test revenue falls within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena named as an NSE customer (lab and production test).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ciena guides 800G/1.6T coherent shipments higher, then VIAVI lab/production test revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cisco named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco raises networking capex orders, then VIAVI NE test revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ericsson named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ericsson 5G RAN shipments rise, then VIAVI test revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nokia named as an NSE customer.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nokia network infrastructure sales rise, then VIAVI test revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "America Movil named as an NSE customer (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If America Movil capex rises, then VIAVI LATAM NSE revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Deutsche Telekom named as an NSE customer (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Deutsche Telekom fiber capex rises, then VIAVI EMEA NSE revenue rises within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lockheed Martin named as an OSP customer (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lockheed F-35 deliveries drop, then VIAVI OSP A&D revenue falls within 4 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KEYS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named NSE competitor; Keysight acquired Spirent (Jan 2025 offer $1.46B) and divested its high-speed ethernet/security test lines to VIAVI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Keysight integrates Spirent's remaining lines faster, then VIAVI Spirent-acquired product revenue falls short of plan within 4 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition); VIAVI press release 2025-10-16",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KEYS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "VIAVI acquired Spirent's high-speed ethernet, network security and channel emulation testing business (divested by Keysight/Spirent) for $425M cash, closed 2025-10-16, financed by a $600M term loan.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If integration delivers, then VIAVI NSE revenue in FY2027 exceeds FY2026 by 15%+ including Spirent lines.",
+      "source": "VIAVI press release 2025-10-16 (closing); lightwaveonline 2025-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent is a named OSP competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Coherent wins 3D-sensing/filter share, then VIAVI OSP revenue falls within 4 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (Business: customers/competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "VIAVI FY2026 (Jun 27 2026) revenue grew ~40% per summaries; FY2025 revenue $1.08B. The 10-K cites reliance on key customers and a highly concentrated customer base but the visible text gives no percentage; secondary summary says OSP depends on SICPA (private). Seiko Epson and SICPA (private/non-US-listed) are named OSP customers. Apple is not named in the 10-K, so no AAPL edge. FY2026 regional split: Americas 45.0%, APAC 30.9%, EMEA 24.1%.",
+  "key_risks": [
+    "Customer concentration",
+    "Telecom capex cyclicality",
+    "Spirent integration and $600M term loan",
+    "Competition from Keysight/Spirent and EXFO"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

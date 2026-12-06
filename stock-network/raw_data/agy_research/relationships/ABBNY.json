@@ -1,0 +1,150 @@
+{
+  "ticker": "ABBNY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Collaboration on 800 VDC architecture for 1MW AI racks and DSX Blueprint integration; ABB DC portfolio launched.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's 800 VDC racks ship in volume, then ABB reports data center electrification orders above prior-year by 100%+ within 3 quarters.",
+      "source": "ABB press releases (Oct 2025, DSX Blueprint 2026); ABB Q3 2026 results",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APLD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ABB supplies medium-voltage electrical infrastructure to Applied Digital's 300 MW Polaris Forge 2 AI campus (initial 200 MW leased to a US hyperscaler).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Applied Digital completes Polaris Forge 2 buildings in 2026-2027, then ABB books further follow-on orders within 4 quarters.",
+      "source": "ABB news: ABB expands partnership with Applied Digital (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric is the closest electrification/data center power competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider wins a top-3 hyperscaler framework deal, then ABB data center order growth falls below 50% within 2 quarters.",
+      "source": "Industry coverage; ABB Q3 2026 results",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton competes in electrical distribution and data center power.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton's data center orders grow faster than ABB's for 2 quarters, then ABB Electrification share is eroding.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vertiv competes in data center power/infrastructure; also a potential partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv backlog growth exceeds 40%, then ABB faces tighter DC capacity/lead times within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Vernova competes in grid/electrification equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GEV electrification backlog doubles, then ABB grid-related margin pressure within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hubbell competes in utility and electrical components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Hubbell gains DC share, then ABB component sales slow within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SoftBank agreed in Oct 2025 to buy ABB Robotics for $5.4B EV (ABB pre-tax gain ~$2.4B, cash ~$5.3B; expected close mid-late 2026; closing not confirmed in sources).",
+      "revenue_exposure": "Robotics revenue $2.3B in 2024 = ~7% of ABB revenue",
+      "strength": "strong",
+      "hypothesis": "If regulators clear the deal, then ABB books a ~$2.4B gain and treats Robotics as discontinued within 2 quarters.",
+      "source": "ABB/SoftBank announcement (2025-10-08); Futurum Q3 2026 (Robotics discontinued, gain targeted by year-end)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teradyne's Universal Robots competes with ABB cobots; ABB Robotics is being divested.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the SoftBank deal closes, then ABB's robotics competitive exposure to Teradyne ends within 2 quarters.",
+      "source": "ABB Robotics divestment announcements",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscalers are ABB data center customers; none named by ABB.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscaler capex rises 15%, then ABB data center orders grow 100%+ within 4 quarters.",
+      "source": "ABB Q3 2026 coverage (no named hyperscalers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens competes broadly in electrification and automation (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens gains smart infrastructure share, then ABB Electrification margin expansion stalls within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VoltaGrid",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ABB received orders for 35 synchronous condensers with flywheels from VoltaGrid for data center power projects (private; shown for completeness).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VoltaGrid deploys more microgrid sites, then ABB books additional orders within 4 quarters.",
+      "source": "ABB news 2026 (orders booked Q2 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "ABB (Switzerland; OTC ADR, no SEC 20-F in sources). 2025 revenue $33.22B; Q3 2026 orders record $12.06B (+40% comparable), Electrification orders $7.67B (+70%), data center orders more than doubled; backlog $32.26B. No customer >10% disclosed. Robotics sale to SoftBank pending as of last report.",
+  "key_risks": [
+    "Data center capex cycle and 12-24 month lead times",
+    "Execution/capacity",
+    "Competition from Schneider, Siemens, Eaton",
+    "Robotics divestment closing risk",
+    "Hyperscaler customers not named"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

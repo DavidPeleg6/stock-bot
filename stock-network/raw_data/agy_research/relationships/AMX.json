@@ -1,0 +1,72 @@
+{
+  "ticker": "AMX",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ericsson named as a key supplier of handsets/network equipment/services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ericsson delays RAN deliveries to Latin America, then AMX network rollout schedules slip within 2 quarters.",
+      "source": "America Movil FY2025 Form 20-F filed 2026-04-28 (Risk factors: key suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia named as a key supplier of network equipment/services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nokia cuts Latin America RAN/IP support, then AMX capex deployment delays occur within 2 quarters.",
+      "source": "America Movil FY2025 Form 20-F filed 2026-04-28 (Risk factors: key suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIAV",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "America Movil is named as a customer in VIAVI's 10-K (network test and service-enablement).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMX trims 2027 capex, then VIAVI NSE orders from Latin America fall within 2 quarters.",
+      "source": "VIAVI FY2025 10-K filed 2025-08 (customers); cross-reference in relationships/VIAV.json",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T operates in Mexico (AT&T Mexico), competing with Telcel in wireless. Not confirmed in AMX's 20-F excerpt.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AT&T Mexico intensifies prepaid pricing, then Telcel ARPU growth slows within 2 quarters.",
+      "source": "General industry knowledge; not found in filing excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TEF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Telefonica (Movistar) competes across LatAm markets (Peru, Chile, Colombia, etc.). Not verified in the 20-F excerpt.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Telefonica exits further LatAm markets and sells to rivals, then AMX consolidation share rises within 12 months.",
+      "source": "Yahoo Finance article on AMX capex target after Telefonica Chile sale (2026); competitor status not confirmed in 20-F excerpt",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (consumer/enterprise telecom across ~20 countries). 20-F names Huawei, Ericsson and Nokia as key suppliers (Huawei not US-tradable). 2026 deals: acquired Desktop (Brazil, ~73%, March 2026) and WOW Peru (July 2026); full 100% of Claro Chile owned since 2025-07-28; Telekom Austria is a consolidated subsidiary. Edge candidates for handset makers (Apple, Samsung) not confirmed in filing.",
+  "key_risks": [
+    "Dependence on a few network suppliers (Huawei, Ericsson, Nokia)",
+    "FX exposure (MXN and LatAm currencies)",
+    "Regulatory risk (Mexico telecom regulator overhaul, preponderant-operator rules)",
+    "Capex 14-15% of revenue guidance"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:54:12"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "ticker": "RDDT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Content licensing for Google AI training/Gemini and real-time data (deal early 2024, ~$60M/yr reported).",
+      "revenue_exposure": "~$60M/yr reported (~5% of Reddit revenue combined with OpenAI ~10%)",
+      "strength": "strong",
+      "hypothesis": "If Google does not renew its Reddit data licence on terms >= current, then Reddit data-licensing revenue falls 25%+ within 2 quarters of expiry.",
+      "source": "Reddit 10-K 2026-02-06; WSJ/Bloomberg reports 2025-09 & 2026-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud Platform is one of Reddit's two cloud service providers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GCP has a major outage, then Reddit availability is impaired within the same day.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Risk factors: CSPs)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS is one of Reddit's two CSPs; Oct 20, 2025 AWS outage made Reddit inaccessible.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS us-east-1 has another widespread outage, then Reddit is inaccessible within the same day.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Risk factors: CSPs)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google (search, YouTube) competes for ads and attention; also Reddit's main traffic source.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google changes ranking/AI Overviews to reduce Reddit links, then Reddit logged-out DAUq fall within 1-2 quarters.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Competition; SEO risk)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta named competitor for ad budgets and user time.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta cuts ad prices, then Reddit ad ARPU growth slows within 2 quarters.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snap named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Snap gains ad share among SMBs, then Reddit ad growth slows within 3 quarters.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pinterest named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Pinterest ad pricing improves, then Reddit ad share in discovery categories falls within 3 quarters.",
+      "source": "Reddit FY2025 10-K filed 2026-02-06 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Revenue is mainly advertising; data licensing roughly 5% of revenue (reported ~$140M AI licensing 2025). Google (~$60M/yr, reported) and OpenAI (private; ~$70M/yr est.) are named licensing counterparties in press; renewal talks with Google reported turbulent (WSJ, Jul 2026). OpenAI/Anthropic/Perplexity are private and not edges.",
+  "key_risks": [
+    "Dependence on Google search traffic; AI licensing renewals 2027; LLMs substituting for Reddit visits."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

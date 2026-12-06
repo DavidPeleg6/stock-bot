@@ -1,0 +1,62 @@
+{
+  "ticker": "ENPH",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "FLEX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Flex manufactures Enphase microinverters and batteries (South Carolina and Mexico plants); the 10-K says Enphase relies on a small number of unnamed contract manufacturers.",
+      "revenue_exposure": "Enphase is a significant US EMS customer for Flex (not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If Flex's South Carolina line is disrupted, then Enphase US shipments miss guidance within 1 quarter.",
+      "source": "Enphase 10-K filed 2026-02-17 (contract manufacturer risk); Enphase/Flex press releases; pv-magazine May 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla Powerwall competes with Enphase IQ Battery in US residential storage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Powerwall gains 5 points of US home-battery share, then Enphase battery revenue growth drops below the market within 2 quarters.",
+      "source": "Industry knowledge; Enphase 10-K filed 2026-02-17 (competition, unnamed)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SEDG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SolarEdge is Enphase's main residential inverter competitor in the US and Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SolarEdge cuts prices more than 10%, then Enphase gross margin falls at least 100 bps within 2 quarters.",
+      "source": "Industry knowledge; Enphase 10-K filed 2026-02-17 (competition, unnamed)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GNRC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Generac competes in home energy storage and backup power.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Generac's PWRcell wins share with installers, then Enphase storage attach rate falls within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "One customer (unnamed, a distributor) accounted for ~39% of 2025 net revenue (48% in 2024, 40% in 2023) (10-K filed 2026-02-17). US = 81% of revenue. LFP battery cells are single-sourced from two unnamed China-based vendors, with tariff impact. ASIC foundry not named in filing; TSMC link dropped as unverified.",
+  "key_risks": [
+    "Distributor concentration (39%)",
+    "US residential solar tax-credit expiry",
+    "Tariffs on China-sourced battery cells",
+    "Sole-source ASICs and cells",
+    "Competition from Tesla/SolarEdge"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "ticker": "INFY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CTSH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cognizant/TriZetto sued Infosys for trade-secret misappropriation; Infosys counterclaimed antitrust against Cognizant. Also direct IT-services rival.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the TriZetto case is lost, then Infosys books a damages charge within 4 quarters.",
+      "source": "Infosys FY2026 20-F filed 2026-06-15 (Legal proceedings)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Accenture is a leading large global consulting competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture wins AI transformation deals at Infosys clients, then Infosys large-deal TCV declines within 2 quarters.",
+      "source": "Infosys FY2026 20-F filed 2026-06-15 (Competition: large global consulting firms)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WIT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wipro is an India-based tech services competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wipro undercuts pricing in large deals, then Infosys margins fall within 4 quarters.",
+      "source": "Infosys FY2026 20-F filed 2026-06-15 (Competition: India-based firms)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Infosys is a RISE with SAP Validated Partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP S/4HANA migrations slow, then Infosys ERP services revenue slows within 4 quarters.",
+      "source": "Infosys FY2026 20-F filed 2026-06-15 (Business: alliances)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft announced Copilot deployments across Infosys, TCS, Wipro, Cognizant (Dec 2025; 50,000+ licenses each).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Copilot adoption disappoints, then Infosys AI-led revenue targets slip within 4 quarters.",
+      "source": "Microsoft news 2025-12-11; Analytics India Mag 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Fiscal 2026: five largest clients 12.9% of revenue, ten largest ~20.5%; North America 56.1%, Europe 32.1%. Clients not named. Anthropic (private) Claude-in-Topaz partnership announced 2026-02-17 (TechCrunch); OpenAI usage also reported.",
+  "key_risks": [
+    "AI-driven deflation of services",
+    "Visa and immigration policy",
+    "Client GCC insourcing",
+    "TriZetto litigation"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

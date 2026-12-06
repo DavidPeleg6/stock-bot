@@ -1,0 +1,151 @@
+{
+  "ticker": "VRT",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-engineers high-density power and direct-to-chip liquid cooling reference architectures (including the 2.3 MW CoolChip CDU qualified as NVIDIA DSX Ready in Sept 2026) for GB200, GB300, and Rubin AI clusters.",
+      "revenue_exposure": "unknown (co-engineering partner; drives indirect hyperscale and colocation demand)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays volume shipments of next-generation Rubin liquid-cooled racks by more than one quarter, then Vertiv's organic order growth rate will decelerate sequentially within 1-2 quarters.",
+      "source": "Vertiv Press Release (Sept 2026) & Vertiv Investor Relations (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Validates Vertiv Liebert XDU coolant distribution units and 800VDC power platforms as a qualified thermal supplier for Intel Gaudi 3 AI accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel cancels or materially scales back Gaudi AI accelerator deployments, then Vertiv's Gaudi-validated CDU attach volume will decline without materially impacting total consolidated revenue within 2 quarters.",
+      "source": "Vertiv & Technology Magazine (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies critical power distribution (UPS, busways, 800VDC) and liquid cooling thermal systems for hyperscale AI data centers and collaborates via the Open Compute Project (OCP) on cooling standards.",
+      "revenue_exposure": "unknown (no single customer >=10% of VRT revenue per FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft reduces annual data center capital expenditure guidance by 15% or more, then Vertiv's Americas organic order intake will slow noticeably within 1-2 quarters.",
+      "source": "Vertiv FY2025 Form 10-K (filed Feb 13, 2026) & Vertiv OCP Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies mission-critical power management, prefabricated modular blocks, and thermal cooling infrastructure supporting AWS hyperscale AI and cloud data center buildouts.",
+      "revenue_exposure": "unknown (no single customer >=10% of VRT revenue per FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Amazon Web Services accelerates gigawatt-scale AI cluster capex above consensus, then Vertiv's deferred revenue and 12-18 month delivery backlog visibility will expand within 2 quarters.",
+      "source": "Vertiv FY2025 Form 10-K (filed Feb 13, 2026) & Industry Capex Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides high-density data center power and thermal management equipment for Google Cloud AI campuses and collaborates alongside Google in OCP working groups on liquid cooling.",
+      "revenue_exposure": "unknown (no single customer >=10% of VRT revenue per FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet shifts a larger share of TPU data center cooling entirely to proprietary in-house CDUs, then Vertiv's thermal share of wallet at Google facilities will contract within 2-4 quarters.",
+      "source": "Vertiv FY2025 Form 10-K (filed Feb 13, 2026) & Vertiv OCP Working Group Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies high-capacity power distribution and liquid-to-air/direct-to-chip thermal management infrastructure for hyperscale AI training clusters.",
+      "revenue_exposure": "unknown (no single customer >=10% of VRT revenue per FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Meta pauses or defers multi-hundred-megawatt AI data center construction phases, then Vertiv's large-project milestone billing and deferred revenue growth will moderate within 1-2 quarters.",
+      "source": "Vertiv FY2025 Form 10-K (filed Feb 13, 2026) & Q3 2026 Earnings Release (Oct 28, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly across global data center electrical distribution (UPS, switchgear, busways) and integrated liquid cooling following Eaton's acquisition of Boyd's thermal division.",
+      "revenue_exposure": "not applicable (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If Eaton bundles Boyd liquid cooling with its switchgear at a 5-10% discount to win hyperscale RFPs, then Vertiv's adjusted operating margin expansion (25.2% in Q3 2026) will compress within 2-3 quarters.",
+      "source": "Vertiv Q3 2026 Earnings (Oct 28, 2026) & Industry Competitive Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes as Vertiv's largest global rival in Data Center Physical Infrastructure, spanning electrical switchgear, EcoStruxure software, modular data centers, and liquid cooling (Motivair).",
+      "revenue_exposure": "not applicable (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If Schneider Electric expands Motivair CDU manufacturing capacity faster than Vertiv in North America, then Vertiv's share of new NVIDIA-certified liquid cooling deployments will decline within 2-4 quarters.",
+      "source": "Industry DCPI Reports & Competitive Filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MOD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in fast-growing data center precision HVAC, air-handling, and liquid-cooling auxiliary thermal systems for hyperscale and colocation facilities.",
+      "revenue_exposure": "not applicable (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Modine wins major sole-source chiller and CDU awards with Tier-1 colocation operators, then Vertiv's thermal management organic sales growth will lag consensus within 2-3 quarters.",
+      "source": "Industry Data Center Cooling Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly at the rack level in server enclosures, overhead power distribution, and precision liquid-cooling manifolds and direct-to-chip hardware.",
+      "revenue_exposure": "not applicable (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If nVent captures a larger share of OCP-standardized rack manifolds from server ODMs, then Vertiv's rack-level thermal attachment rate will decrease within 2-3 quarters.",
+      "source": "Industry Data Center Infrastructure Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies next-generation power management and free-cooling thermal infrastructure to Digital Realty, including the Nov 2025 ROM1 Rome campus award and multi-site European deployments.",
+      "revenue_exposure": "unknown (below 10% of VRT revenue)",
+      "strength": "strong",
+      "hypothesis": "If Digital Realty delays European AI-ready campus energization schedules due to utility grid bottlenecks, then Vertiv's EMEA revenue conversion from backlog will slip by 1-2 quarters.",
+      "source": "Vertiv Press Release on Digital Realty ROM1 (Nov 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Strategic Nov 2025 collaboration integrating Vertiv's modular power and cooling systems with Caterpillar (and Solar Turbines) natural gas turbines and engines for on-site CCHP data center power.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If utility grid interconnection queues for new US data centers lengthen further, then joint Vertiv-Caterpillar CCHP orders will accelerate as a share of Vertiv's power bookings within 2-3 quarters.",
+      "source": "Vertiv & Caterpillar Joint Announcement (Nov 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Vertiv's FY2025 Form 10-K (filed Feb 13, 2026), no single customer accounts for 10% or more of consolidated net sales ($10.2B in FY2025; $14.65B FY2026 midpoint guidance). However, revenue and backlog ($15.0B at year-end 2025; 12-18 months visibility as of Q3 2026) are materially concentrated in a small cohort of large hyperscale cloud, AI cloud, and colocation operators.",
+  "key_risks": [
+    "Hyperscale capex cyclicality and order deferral/cancellation risk given 12-18 month backlog visibility and large fixed-price or milestone-based contracts.",
+    "Intensifying full-stack competition as power incumbents (Eaton via Boyd thermal, Schneider Electric via Motivair) bundle switchgear with liquid cooling.",
+    "Single-source and limited-source component bottlenecks, tariff/trade policy shifts, and raw material inflation despite Vertiv's regional 'Local +1' sourcing strategy.",
+    "Rapid GPU thermal/power architecture transitions (e.g., 100kW+ to 600kW racks and 800VDC power) requiring continuous R&D, M&A integration (e.g., Strategic Thermal Labs, UIG), and execution without margin erosion.",
+    "Customer-side utility grid interconnection delays that can push out data center energization timelines and Vertiv's revenue recognition from deferred revenue ($3.63B as of mid-2026)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:45:40",
+    "seconds": 84
+  }
+}

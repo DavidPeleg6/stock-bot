@@ -1,0 +1,128 @@
+{
+  "ticker": "GEV",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SMNEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Energy: named competitor in Power (gas turbines) and Electrification.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Siemens Energy expands heavy-duty turbine capacity materially, then GEV's gas turbine price increases moderate within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MHVYF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mitsubishi Power (Mitsubishi Heavy Industries): named Power-segment competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MHI adds turbine slots, then GEV's slot-reservation pricing weakens within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric: named Electrification competitor (data-center power/electrical).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider wins larger data-center electrical orders, then GEV Electrification data-center orders slow within 2 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens: named Electrification competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens gains grid-automation share, then GEV Electrification order growth lags within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HTHIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hitachi (Hitachi Energy): named Electrification competitor in grid equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Hitachi Energy adds transformer capacity, then GEV grid-equipment backlog conversion slips within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rolls-Royce: named Power-segment (nuclear/SMR) competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Rolls-Royce SMR wins accelerate, then GEV Hitachi BWRX-300 order timing slips within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "GE Vernova and NVIDIA collaborated on reference designs for gigascale AI factories centered on 800 VDC power; GEV also launched a medium-voltage UPS for AI factories.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If 800 VDC AI-factory deployments scale, then GEV Electrification data-center orders keep growing above 50% YoY within 4 quarters.",
+      "source": "GE Vernova whitepaper 'AI Factory 800 VDC Reference Designs' (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Chevron plans power plants supplying data centers directly; GEV to supply seven large gas turbines (2025 report).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Chevron reaches FID on its data-center power projects, then GEV books the seven-turbine order within 4 quarters.",
+      "source": "Industry press 2025 (power-eng/eenews coverage of GEV Q-reports)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XEL",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Xcel Energy signed a strategic alliance with GE Vernova in Feb 2026 including a reservation agreement for five F-class gas turbines and multi-GW wind turbine capacity reservation, to support a ~6 GW data-center outlook (outside-universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Xcel converts the reservation into firm orders, then GEV Power orders include the five F-class units within 4 quarters.",
+      "source": "POWER Magazine, Xcel Energy inks dual alliances with GE Vernova, NextEra (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "GE Aerospace (formerly GE) licenses the GE name and Monogram to GE Vernova under a Trademark License Agreement; loss would force rebranding (outside-universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the trademark license is terminated, then GEV discloses rebranding costs within 4 quarters.",
+      "source": "GE Vernova 10-K FY2025 (filed 2026-01-29) (Risk factors: trademark license)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "GEV does not name a >10% customer; ~100 gas-power customers across 25 countries, ~20% of the ~100 GW under contract explicitly tied to data-center load (utility/IPP/industrial are ~80%). The 10-K notes limited experience with nontraditional customers such as hyperscalers. Named data-center deals include Crusoe (29 LM2500XPRESS aeroderivative units, July 2025; Crusoe is private) and Blue Energy (private). Prolec GE JV partner Xignux is private.",
+  "key_risks": [
+    "Turbine capacity and supplier bottlenecks",
+    "Data-center demand cyclicality and hyperscaler contract structures",
+    "Fixed-price contract losses",
+    "Wind segment weakness",
+    "Competition including Chinese entrants"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

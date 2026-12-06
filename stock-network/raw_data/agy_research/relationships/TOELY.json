@@ -1,0 +1,95 @@
+{
+  "ticker": "TOELY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TSMC is a leading customer for coater/developers, etch and deposition tools (share not disclosed).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC raises capex, then Tokyo Electron equipment orders rise within 2 quarters.",
+      "source": "Tokyo Electron FY3/2026 results (Mar 2026); Benzinga Jun 2026; major customers include TSMC and Samsung (company profile)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung is a major DRAM/NAND customer noted among key capex drivers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Samsung pushes DRAM/HBM capex, then TEL DRAM revenue rises within 2 quarters.",
+      "source": "Tokyo Electron FY3/2026 results; Benzinga Jun 2026 (major customers include Samsung)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Memory customers (DRAM was 31% of FY3/2026 sales; 36% in Q3); Micron is a likely buyer but TEL does not name memory customers.",
+      "revenue_exposure": "DRAM about 31% of TEL FY3/2026 net sales across all DRAM customers",
+      "strength": "strong",
+      "hypothesis": "If Micron raises HBM capex, then TEL DRAM tool shipments rise within 3 quarters.",
+      "source": "Tokyo Electron FY3/2026 mix; TrendForce Jan 2026 (DRAM etch demand)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "TEL track systems run inline with ASML EUV/DUV scanners; TEL dominates EUV coater/developers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ASML EUV shipments rise, then TEL coater/developer shipments rise within 2 quarters.",
+      "source": "TEL and ASML disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lam competes in etch and deposition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lam wins more memory etch, then TEL etch share falls within 4 quarters.",
+      "source": "Industry share data",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied competes in deposition, etch and cleaning.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Applied gains share in China, then TEL China share drops within 4 quarters.",
+      "source": "Industry share data",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMICY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "China chip makers (SMIC is the largest listed) drive 34.1% of FY3/2026 sales; TEL does not name SMIC.",
+      "revenue_exposure": "China about 34.1% of TEL FY3/2026 net sales (all China customers)",
+      "strength": "strong",
+      "hypothesis": "If US/Japan export controls tighten further, then TEL China share falls below 30% within 4 quarters.",
+      "source": "TEL FY3/2026; TrendForce Jun 2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Tokyo Electron (TSE 8035, ADR TOELY) is not an SEC filer; sources are results and press. FY3/2026 net sales JPY2,443.5B (+0.5%), operating income JPY624.9B (-10.4%), overseas 90.2%, China 34.1%; DRAM 31%, non-volatile memory 10%, non-memory 59% (full year). TEL raised FY26 capex 48% to a record, betting on DRAM etch demand. Customer percentages not disclosed by name. SK Hynix (a key customer) has no US ticker and is omitted.",
+  "key_risks": [
+    "China export controls",
+    "Memory capex cycle",
+    "Customer concentration among TSMC, Samsung, SK Hynix, Micron",
+    "JPY volatility"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

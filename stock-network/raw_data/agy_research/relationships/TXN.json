@@ -1,0 +1,272 @@
+{
+  "ticker": "TXN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies foundational analog, power management, and sensor semiconductors for iPhones and other Apple devices, supported by U.S. 300mm fab capacity in Sherman, TX and Lehi, UT.",
+      "revenue_exposure": "~12% of TXN revenue (FY2025 10-K single-customer disclosure, widely identified as Apple)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts iPhone or Mac unit production down by >10% YoY or qualifies an alternative PMIC supplier, then TXN Analog segment revenue will decline sequentially within 1-2 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026) & Apple American Manufacturing Program Press Release (Aug 2025), https://www.apple.com/newsroom/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Co-develops 800V high-voltage DC (HVDC) power distribution architectures and supplies GaN/hot-swap power ICs for Nvidia next-generation >1MW AI server racks.",
+      "revenue_exposure": "unknown (contributes to TXN Data Center end-market, ~13% of total revenue in Q3 2026)",
+      "strength": "strong",
+      "hypothesis": "If Nvidia accelerates 800V HVDC AI rack deployments in 2026-2027, then TXN Data Center revenue will sustain >50% YoY growth over the next 2-4 quarters.",
+      "source": "TI 800V Data Center Power Architecture Collaboration & Q3 2026 Earnings Call (Oct 21, 2026), https://www.ti.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies GaN-based power management and high-efficiency 800V DC bus conversion ICs integrated into Vertiv's high-density AI data center power racks.",
+      "revenue_exposure": "unknown (part of TXN Data Center segment)",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv's high-density AI power rack shipments grow >30% YoY, then TXN's industrial/data center power IC orders will increase within 1-2 quarters.",
+      "source": "TI & Vertiv 800VDC Data Center Power Solutions Coverage (2025-2026), https://www.ti.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies analog power management, interface, and embedded microcontroller ICs used across Tesla's automotive ECUs, EV powertrains, and energy storage systems.",
+      "revenue_exposure": "unknown (part of TXN Automotive end-market)",
+      "strength": "moderate",
+      "hypothesis": "If Tesla's quarterly vehicle deliveries or Megapack deployments fall >15% below consensus, then TXN's North American automotive revenue will soften within 1-2 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026) & Automotive Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies power delivery, voltage regulation, and thermal protection analog ICs for Supermicro's liquid- and air-cooled AI server racks.",
+      "revenue_exposure": "unknown (part of TXN Data Center end-market)",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro's AI server rack shipments slow due to GPU allocation or customer delays, then TXN's data center power IC bookings will decelerate within 1-2 quarters.",
+      "source": "TXN Data Center Power Architecture & AI Server Supply Chain Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies analog power management, signal-conditioning, and embedded ICs for Dell's commercial PCs, enterprise servers, and AI infrastructure platforms.",
+      "revenue_exposure": "unknown (part of TXN Enterprise Systems & Personal Electronics)",
+      "strength": "moderate",
+      "hypothesis": "If Dell's Infrastructure Solutions Group server revenue grows >20% YoY, then TXN's enterprise and data center analog sales will expand within 1-2 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026) & Enterprise Server Supply Chain Reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies analog power management, clocking, and interface semiconductors for Cisco's enterprise switches, routers, and communications equipment.",
+      "revenue_exposure": "unknown (part of TXN Communications Equipment end-market)",
+      "strength": "moderate",
+      "hypothesis": "If Cisco's networking hardware product orders decline >10% YoY, then TXN's communications equipment revenue will contract within 1-2 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Selectively procures external wafer foundry capacity for specialized analog/embedded nodes while actively transferring outsourced volume back to internal 300mm fabs.",
+      "revenue_exposure": "<1% of TSM revenue (TXN targets >95% internal wafer sourcing by 2030)",
+      "strength": "moderate",
+      "hypothesis": "If TXN completes planned external foundry transfers into Sherman SM1 and Lehi LFAB on schedule, then TXN's wafer purchases from TSMC will decline over the next 4-8 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026), https://www.ti.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Procures deposition, etch, and planarization wafer fabrication equipment to outfit 300mm fabs in Sherman, TX (SM1/SM2) and Lehi, UT (LFAB1/LFAB2).",
+      "revenue_exposure": "unknown (TXN total CapEx was $4.55B in FY2025)",
+      "strength": "strong",
+      "hypothesis": "If TXN reduces its annual CapEx guidance by >20% after completing SM1/LFAB2 tool installations, then AMAT's trailing-node U.S. ICAPS equipment bookings will soften within 2-3 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026) & Apple AMP Press Release (Aug 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Procures wafer etch and deposition tools for high-volume 300mm analog and embedded semiconductor manufacturing lines.",
+      "revenue_exposure": "unknown (part of TXN $4.55B FY2025 CapEx)",
+      "strength": "moderate",
+      "hypothesis": "If TXN delays phase-2 equipment move-in at Sherman SM2 or Lehi LFAB2, then LRCX's foundry/logic ICAPS tool shipments to North America will slip within 2 quarters.",
+      "source": "TXN 300mm Fab Expansion & WFE Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Procures process control, wafer inspection, and metrology equipment to maintain yield across automated 300mm cleanrooms.",
+      "revenue_exposure": "unknown (part of TXN $4.55B FY2025 CapEx)",
+      "strength": "moderate",
+      "hypothesis": "If TXN ramps wafer starts at Sherman SM1 faster than planned, then KLAC's process-control service and tool revenue from U.S. IDMs will rise within 2-3 quarters.",
+      "source": "TXN 300mm Fab Expansion & WFE Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Procures DUV lithography systems for patterning foundational 28nm-130nm analog and embedded processing wafers at 300mm fabs.",
+      "revenue_exposure": "unknown (part of TXN $4.55B FY2025 CapEx)",
+      "strength": "moderate",
+      "hypothesis": "If TXN's 2027 CapEx drops sharply post-CHIPS buildout, then ASML's mature-node DUV backlog from U.S. analog IDMs will moderate within 3-4 quarters.",
+      "source": "TXN Sherman/Lehi Fab Expansion Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Selectively uses Amkor as an outsourced semiconductor assembly and test (OSAT) subcontractor to supplement internal packaging capacity.",
+      "revenue_exposure": "unknown (TXN performs the majority of assembly and test in-house)",
+      "strength": "weak",
+      "hypothesis": "If TXN experiences a >25% surge in data center or industrial unit volumes exceeding internal assembly capacity, then overflow OSAT orders to Amkor will increase within 1-2 quarters.",
+      "source": "TXN FY2025 Form 10-K (filed Feb 6, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Licenses electronic design automation (EDA) software tools for analog, mixed-signal, and embedded processor IC design.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TXN integrates Silicon Labs' wireless engineering teams post-acquisition, then Cadence EDA seat and license renewals across the combined entity will be renegotiated within 4 quarters of deal close.",
+      "source": "Semiconductor EDA Ecosystem & TI Design Flow Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Licenses EDA design tools and semiconductor IP blocks used to tape out embedded processing and mixed-signal chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TXN expands its 28nm-45nm embedded MCU roadmap following its 300mm ramp, then Synopsys IP and EDA tool utilization at TXN will increase over the next 4 quarters.",
+      "source": "Semiconductor EDA Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in automotive electronics, microcontrollers, and analog/mixed-signal ICs across global Tier-1 OEMs.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If TXN leverages its lower-cost 300mm internal fabs to cut automotive analog prices by >5%, then NXPI's gross margins in overlapping analog/MCU sockets will face pressure within 2-4 quarters.",
+      "source": "TXN & NXPI FY2025 Form 10-K Filings (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in automotive and industrial power management, intelligent sensing, and power semiconductor solutions.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If ON loses share in non-SiC automotive power management ICs to TXN's 300mm capacity, then ON's Analog & Mixed-Signal Group revenue growth will lag TXN's automotive growth over 2-4 quarters.",
+      "source": "TXN & ON FY2025 Form 10-K Filings (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes as a major IDM in general-purpose microcontrollers, industrial power management, and automotive analog ICs.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If TXN's embedded processing recovery in China and Europe outpaces STM's microcontroller segment for two consecutive quarters, then STM is losing share in industrial MCU sockets.",
+      "source": "TXN FY2025 10-K & Q3 2026 Earnings Transcripts (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: TXN's closest pure-play analog and DSP rival across industrial, automotive, communications, and instrumentation markets.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "critical",
+      "hypothesis": "If TXN's Industrial segment sustains >35% YoY growth while ADI's Industrial growth trails by >10 percentage points, then TXN is recapturing broad-market analog share via TI.com direct channels and 300mm pricing.",
+      "source": "TXN FY2025 10-K & Q3 2026 Earnings Call (Oct 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes directly in embedded microcontrollers (MCUs) and mixed-signal/analog chips for industrial and automotive customers.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If TXN closes its $7.5B Silicon Labs acquisition in H1 2027, then MCHP's wireless-enabled MCU market share in industrial IoT will face heightened competitive pressure within 4 quarters of close.",
+      "source": "TXN & MCHP FY2025 10-K Filings & TI-Silicon Labs Acquisition Release (Feb 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes fiercely in automotive power semiconductors and 800V HVDC data center power conversion architectures.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If Nvidia-aligned hyperscalers standardize on Infineon SiC/GaN modules over TXN's integrated GaN/hot-swap reference stacks, then TXN's data center growth rate will decelerate within 3-4 quarters.",
+      "source": "TI & Infineon 800V VDC Data Center Power Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MPWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes head-to-head in high-density multiphase power management ICs for AI data centers and automotive systems.",
+      "revenue_exposure": "not applicable (competitors)",
+      "strength": "strong",
+      "hypothesis": "If TXN wins >20% socket share on next-generation AI accelerator boards via 800V-to-sub-1V power stacks, then MPWR's Enterprise Data revenue growth will moderate within 2-3 quarters.",
+      "source": "TXN Data Center Power Architecture & Industry Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SLAB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: Pending $7.5B all-cash acquisition announced Feb 4, 2026 (expected close H1 2027) to combine Silicon Labs' wireless connectivity with TXN's 300mm manufacturing scale.",
+      "revenue_exposure": "100% acquisition target ($7.5B enterprise/equity value, ~$450M targeted annual synergies)",
+      "strength": "critical",
+      "hypothesis": "If antitrust regulators block or delay the TI-Silicon Labs merger beyond H1 2027, then TXN's embedded wireless IoT expansion will stall and SLAB shares will trade down toward standalone valuation within 1 quarter.",
+      "source": "TI Definitive Agreement to Acquire Silicon Labs Press Release (Feb 4, 2026), https://www.ti.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per TXN's FY2025 Form 10-K (filed Feb 6, 2026), one end customer accounted for 12% of total revenue in both FY2025 and FY2024 (up from <10% in FY2023), recognized primarily in the Analog segment ($14.01B, or 79% of ~$17.7B FY2025 revenue). While unnamed in the 10-K, industry disclosures and Apple's August 2025 American Manufacturing Program announcement identify Apple as a core domestic customer. Otherwise, TXN's customer base is highly diversified across >100,000 customers, with >80% of revenue transacted directly (including TI.com) rather than through distributors.",
+  "key_risks": [
+    "Heavy capital intensity and depreciation drag from the multi-year 300mm fab buildout ($4.55B CapEx in FY2025 across Sherman SM1/SM2 and Lehi LFAB1/LFAB2) if industrial or automotive utilization softens.",
+    "Customer concentration risk at the 12% single-customer level (widely linked to Apple) exposing TXN's Analog segment to flagship smartphone/device unit cycles and dual-sourcing.",
+    "Regulatory, financing, and integration execution risks around the $7.5B all-cash acquisition of Silicon Labs (announced Feb 4, 2026, targeted to close H1 2027), including multi-jurisdictional antitrust review and $450M synergy realization.",
+    "Intensifying competition in high-growth 800V AI data center power delivery and automotive electrification from MPWR, IFNNY, ADI, NXPI, and ON.",
+    "Geopolitical and trade-policy exposure across China (a major automotive/industrial demand hub) and U.S. CHIPS Act funding milestone compliance."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:10:08",
+    "seconds": 105
+  }
+}

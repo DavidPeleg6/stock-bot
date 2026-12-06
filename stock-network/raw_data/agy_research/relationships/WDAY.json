@@ -1,0 +1,184 @@
+{
+  "ticker": "WDAY",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Workday hosts its cloud applications on AWS infrastructure and integrates Workday Data Cloud with AWS for zero-copy data access and AI agent interoperability.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region cloud outage or raises enterprise hosting pricing materially at contract renewal, then Workday will face service disruptions or gross margin compression within 1-2 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026); Workday Data Cloud AWS announcement (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Workday hosts applications on Google Cloud infrastructure and integrates Workday Data Cloud with Google BigQuery and Gemini Enterprise.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud accelerates enterprise adoption of Gemini Enterprise and BigQuery zero-copy integrations, then Workday will see higher AI SKU attach rates and Data Cloud usage within 2-4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026); Workday & Google Cloud partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Workday integrates its HCM and finance workflows and AI agents with Microsoft Copilot and Teams while utilizing Microsoft as a co-sell ecosystem partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft expands enterprise Copilot seat penetration across Fortune 500 accounts, then Workday will capture incremental partner-sourced net-new ACV from joint workflow deployments within 2-4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026); Workday earnings and partner disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle competes head-to-head with Workday in large-enterprise cloud ERP, Financial Management, and Human Capital Management via Oracle Fusion Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Oracle bundles Fusion Cloud ERP/HCM aggressively with OCI cloud infrastructure discounts, then Workday's large-enterprise net-new subscription bookings growth will decelerate within 2-4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP competes directly with Workday in global enterprise ERP and HCM through SAP S/4HANA Cloud and SAP SuccessFactors.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If SAP accelerates legacy on-premises ECC migrations into S/4HANA Cloud and SuccessFactors bundles, then Workday's win rates in multinational ERP replacement deals will decline within 2-4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce partners with Workday on zero-copy data sharing and Agent Partner Network interoperability while also using Workday Financial Management as an enterprise customer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce's Agentforce adoption creates overlap with back-office employee workflows, then Workday and Salesforce will experience heightened competition over enterprise AI agent orchestration within 4 quarters.",
+      "source": "Workday Agent Partner Network & customer case study disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cisco is the official launch partner for Workday Agent Passport, embedding Cisco AI Defense to test and monitor Workday AI agents against prompt injection and data leaks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise security concerns slow autonomous AI agent rollouts, then Workday's Agent Passport integration with Cisco AI Defense will support faster enterprise AI SKU conversion within 2-4 quarters.",
+      "source": "Workday Agent Passport launch announcement (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nvidia uses Workday as its cloud HCM and workforce management system of record to support rapid global headcount scaling.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia continues rapid global employee expansion, then its seat count and module expansion on Workday will grow proportionally within 2-4 quarters.",
+      "source": "Workday official customer profile (workday.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Netflix uses Workday across HCM, Financial Management, Payroll, and Procure-to-Pay to unify back-office enterprise operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix expands international production hubs and headcount, then its Workday subscription footprint and add-on module usage will increase within 2-4 quarters.",
+      "source": "Workday official customer case study (workday.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Spotify uses Workday cloud applications for enterprise HR, organizational alignment, and workforce management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify executes further workforce restructuring or headcount reductions, then its seat-based Workday HCM subscription expansion will slow at renewal within 2-4 quarters.",
+      "source": "Workday official customer disclosures (workday.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture is Workday's premier global systems integrator and launched a joint Forward Deployed Engineering program in October 2026 to deploy Workday AI agents.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Accenture scales its Forward Deployed Engineering capacity for Workday AI agents, then Workday's AI SKU ARR growth and enterprise go-live velocity will accelerate within 2-3 quarters.",
+      "source": "Workday & Accenture Forward Deployed Engineering announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ADP maintains a strategic global payroll and compliance alliance with Workday while also competing in mid-to-large enterprise HCM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If multinational enterprises prioritize unified native payroll over third-party compliance connectors, then Workday will capture higher native payroll attach rates at ADP's expense within 4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026); Workday-ADP strategic alliance disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow competes with Workday for the enterprise employee experience and agentic workflow automation layer via HR Service Delivery while integrating with Workday as the HR system of record.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow expands HRSD and AI agent orchestration directly across employee workflows, then Workday's ability to monetize front-end self-service AI agents will face pricing pressure within 2-4 quarters.",
+      "source": "Workday FY2026 Form 10-K (filed March 6, 2026); industry competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart uses Workday at massive enterprise scale for core HR, payroll integration, and global workforce management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart expands frontline digital HR and AI self-service adoption across its workforce, then Workday will benefit from sustained enterprise renewal and add-on SKU expansion within 2-4 quarters.",
+      "source": "Workday customer & integration disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM collaborates with Workday across the Agent Partner Network and enterprise hybrid-cloud/AI governance integrations while overlapping indirectly in enterprise analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM Consulting prioritizes competing SAP or Oracle AI transformation practices, then Workday's IBM-sourced enterprise pipeline will soften within 2-4 quarters.",
+      "source": "Workday Agent Partner Network & enterprise ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Workday reported $9.552 billion in FY2026 total revenue ($8.833 billion subscription) and disclosed in Note 1 of its FY2026 Form 10-K (filed March 6, 2026) that no single customer accounted for more than 10% of total revenues in fiscal 2026, 2025, or 2024, or more than 10% of net trade and other receivables as of January 31, 2026. Outside the United States, no individual country accounted for more than 10% of total revenues.",
+  "key_risks": [
+    "Dependence on third-party public cloud infrastructure providers (specifically AWS and Google Cloud) and co-location data centers, where outages, capacity constraints, or unfavorable contract renewals could disrupt service delivery and compress margins.",
+    "Intensifying competition in cloud ERP, HCM, and agentic AI from legacy enterprise software giants (Oracle, SAP), workflow platforms (ServiceNow), and emerging AI-native point solutions.",
+    "Execution, security, and regulatory risks around embedding generative and agentic AI into core HR and finance workflows, including potential algorithmic bias, data privacy violations, or inaccurate automated outputs.",
+    "Macroeconomic uncertainty, tight enterprise IT budgets, and public-sector procurement/appropriations delays lengthening sales cycles and pressuring net-new ACV and seat expansion.",
+    "Complex global data residency and cross-border transfer regulations (such as EU data sovereignty requirements) increasing compliance and infrastructure localization costs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:23:01",
+    "seconds": 90
+  }
+}

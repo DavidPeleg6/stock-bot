@@ -1,0 +1,228 @@
+{
+  "ticker": "CRWD",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CrowdStrike hosts its cloud-native Falcon platform primarily on Amazon Web Services (AWS) and sells through AWS Marketplace (exceeding $5B cumulative sales) under an expanded multi-billion-dollar AI security commitment.",
+      "revenue_exposure": "unknown (CRWD reports no single customer >10% of revenue; AWS Marketplace cumulative sales >$5B as of Dec 2026)",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a major multi-region outage or raises cloud hosting pricing materially, then CrowdStrike will experience Falcon service degradation or gross margin compression within 1-2 quarters.",
+      "source": "CrowdStrike FY2026 Form 10-K (filed March 5, 2026); CrowdStrike AWS re:Invent Announcement (December 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft competes directly against CrowdStrike in endpoint and SOC security via Microsoft Defender for Endpoint and Microsoft Sentinel bundled in M365 E5, while CrowdStrike also relies on Windows OS compatibility and Microsoft Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft increases M365 E5 security bundling discounts by >15%, then CrowdStrike's net new ARR growth in mid-market and enterprise segments will decelerate within 2 quarters.",
+      "source": "CrowdStrike FY2026 Form 10-K (filed March 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks is CrowdStrike's primary platform-consolidation rival, competing head-to-head with Falcon across endpoint, cloud, and SIEM via Cortex XDR and Prisma Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Palo Alto Networks accelerates Cortex XDR free-migration bundling, then CrowdStrike's enterprise win rates or Falcon Flex ARR expansion will face pricing pressure within 2 quarters.",
+      "source": "Industry competitive analyses (2025-2026); CrowdStrike Q3 FY27 Earnings Coverage (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CrowdStrike integrates Falcon and Falcon Guardian with NVIDIA accelerated computing infrastructure to secure enterprise AI workloads and agentic AI pipelines, naming NVIDIA its Global Partner of the Year in September 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA enterprise AI infrastructure shipments slow by >20% YoY, then CrowdStrike's AI workload security attach rates will decelerate within 2-3 quarters.",
+      "source": "CrowdStrike Fal.Con 2026 Global Partner of the Year Announcement (September 2026); NVIDIA Q3 Earnings Report (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Dell integrates CrowdStrike Falcon and Falcon Guardian directly into Dell AI Factory with NVIDIA hardware at the point of sale to deliver pre-validated security for enterprise AI deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell AI Factory server and rack deployments grow >30% YoY, then CrowdStrike's point-of-sale AI infrastructure security ARR will accelerate within 2 quarters.",
+      "source": "CrowdStrike & Dell AI Factory Announcement (November 2026); CrowdStrike Q3 FY27 Earnings Call (November 23, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CrowdStrike distributes Falcon via Google Cloud Marketplace, participates in Google's Unified Security Recommended program, and serves as an inaugural launch partner for the Google Agent Cloud Ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud enterprise AI agent adoption accelerates meaningfully, then CrowdStrike's multi-cloud CNAPP and Falcon Cloud Security ARR on GCP will expand within 2 quarters.",
+      "source": "CrowdStrike Google Cloud Security Partner of the Year Announcement (April 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "CrowdStrike and Intel optimize Falcon Data Security for Intel-powered AI PCs using CPU, GPU, NPU acceleration and Intel Threat Detection Technology to prevent local AI data leaks without performance loss.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel AI PC commercial refresh shipments fall short of expectations by >15%, then CrowdStrike's incremental endpoint AI data-security upsell velocity will slow within 2-3 quarters.",
+      "source": "Intel & CrowdStrike RSA 2026 Partnership Announcement (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CrowdStrike provides Falcon Cloud Security (CNAPP and Cloud Detection and Response) natively on Oracle Cloud Infrastructure (OCI) to protect multi-cloud workloads and AI models.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure enterprise workload growth accelerates >40% YoY, then CrowdStrike's Falcon Cloud Security adoption among OCI customers will increase within 2-3 quarters.",
+      "source": "CrowdStrike OCI Support Announcement (February 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CrowdStrike integrates Falcon Shield with Salesforce Security Center and embeds Charlotte AI into Salesforce Agentforce for Security to protect agentic AI workflows and Slack collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Agentforce enterprise adoption slows significantly, then CrowdStrike's SaaS and agentic workflow security module attach rates will soften within 2 quarters.",
+      "source": "CrowdStrike & Salesforce Strategic Partnership Announcement at Fal.Con 2025 (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TD SYNNEX serves as CrowdStrike's Global Distributor Partner of the Year and distributes Project QuiltWorks AI security solutions to SMBs globally through its MSP and MSSP network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TD SYNNEX experiences channel inventory or partner enablement slowdowns in North America and Europe, then CrowdStrike's SMB and mid-market net new ARR will decelerate within 1-2 quarters.",
+      "source": "CrowdStrike Project QuiltWorks SMB Expansion Announcement (August 2026); TD SYNNEX Partner Recognition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Arrow Electronics partners with CrowdStrike as a global distributor to extend Project QuiltWorks AI-driven vulnerability discovery and remediation to SMBs via MSPs and MSSPs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arrow Electronics expands MSP onboarding for Project QuiltWorks across EMEA and North America, then CrowdStrike's channel-sourced SMB customer additions will rise within 2-3 quarters.",
+      "source": "CrowdStrike Project QuiltWorks SMB Expansion Announcement (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "CrowdStrike and Cisco maintain XDR and network telemetry interoperability (including CrowdXDR Alliance hooks) alongside joint cyber threat advisories, while overlapping in broader XDR.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco bundles its native Cisco XDR more aggressively with firewall renewals, then joint Cisco-CrowdStrike XDR deployments will face higher churn within 2-3 quarters.",
+      "source": "Cisco & CrowdStrike XDR Ecosystem Documentation; Joint Threat Advisories (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes with CrowdStrike in enterprise endpoint security through its legacy Symantec and Carbon Black software divisions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom increases Symantec and Carbon Black renewal pricing or reduces support investment, then CrowdStrike will win additional enterprise endpoint displacement deals within 2 quarters.",
+      "source": "Enterprise Endpoint Security Competitive Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cloudflare and CrowdStrike operate in complementary edge/network and endpoint security layers with third-party XDR/MDR log integrations, though without a major exclusive 2025-2026 joint alliance.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cloudflare expands its Zero Trust SASE suite to directly target endpoint telemetry following CrowdStrike's Zscaler deal, then co-existence friction between NET and CRWD will increase within 3 quarters.",
+      "source": "Cybersecurity Sector & XDR/MDR Ecosystem Coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "On November 23, 2026, CrowdStrike announced a definitive all-stock agreement to acquire Zscaler for ~$43.9B (expected close H2 FY28) to combine Falcon endpoint/workload security with Zscaler Zero Trust SASE.",
+      "revenue_exposure": "unknown (combined pro forma ARR cited at >$10B as of November 2026)",
+      "strength": "critical",
+      "hypothesis": "If antitrust regulators block or materially delay CrowdStrike's $43.9B acquisition of Zscaler beyond H2 FY28, then CrowdStrike's SASE consolidation roadmap and stock multiple will face downward pressure within 2 quarters.",
+      "source": "CrowdStrike & Zscaler Definitive Acquisition Agreement Press Release (November 23, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "S",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SentinelOne is CrowdStrike's closest pure-play EDR/XDR competitor, challenging Falcon in autonomous endpoint and AI-driven security operations with its Singularity platform and Purple AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SentinelOne gains significant enterprise share via lower-priced Singularity bundles, then CrowdStrike's net new ARR or gross retention in competitive displacements will soften within 2 quarters.",
+      "source": "Endpoint Security Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet competes with CrowdStrike in mid-market and distributed enterprise security consolidation via its FortiGate and Security Fabric portfolio, despite occasional cross-vendor ZTA integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fortinet's Security Fabric refresh cycle captures more mid-market endpoint budgets, then CrowdStrike's mid-market module expansion will decelerate within 2-3 quarters.",
+      "source": "Enterprise Security Competitive Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Okta competes increasingly with CrowdStrike in identity and AI agent access security as CrowdStrike expands Falcon Identity (including via its SGNL acquisition), while both also integrate in enterprise XDR log pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike accelerates cross-selling of Falcon Identity and SGNL capabilities to existing endpoint customers, then Okta's identity threat detection attach rates will face headwinds within 2-3 quarters.",
+      "source": "Identity & Cybersecurity Convergence Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow integrates CrowdStrike Falcon Insight EDR and Threat Intelligence Security Center on the ServiceNow Store and uses Falcon Adversary Intelligence to automate incident response.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow expands native SecOps workflow automation adoption among Fortune 500 enterprises, then CrowdStrike's Falcon Adversary Intelligence and automated triage attach rates will rise within 2 quarters.",
+      "source": "ServiceNow Store Integrations & CrowdStrike Customer Case Disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "CrowdStrike historically reports no single end-customer accounting for more than 10% of total revenue (FY2026 total revenue was $4.8B, 95% subscription). Concentration risk sits primarily on the infrastructure and channel side—specifically heavy operational reliance on Amazon Web Services (AWS) for hosting the Falcon platform and >$5B in cumulative AWS Marketplace sales, alongside global channel distributors such as TD SYNNEX and Arrow Electronics.",
+  "key_risks": [
+    "Heavy operational dependence on Amazon Web Services (AWS) as the primary cloud hosting provider for the Falcon platform, exposing CrowdStrike to third-party outages, capacity constraints, and hosting cost inflation.",
+    "Ongoing commercial, reputational, and legal fallout from the July 19, 2024 Windows content configuration update incident ('July 19 Incident'), including customer commitment packages, discounts, and potential litigation liabilities.",
+    "Operating system dependency on Microsoft Windows alongside intense direct competition from Microsoft Defender for Endpoint/Sentinel bundled into M365 E5 and Palo Alto Networks' platformization strategy.",
+    "Regulatory, shareholder, and integration execution risks around the pending $43.9B all-stock acquisition of Zscaler (announced November 23, 2026, expected to close H2 FY28).",
+    "Reliance on channel partners, VARs, and cloud marketplaces (AWS, Google Cloud, Microsoft) for go-to-market execution, where partner hesitation or longer sales cycles can pressure net new ARR."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:27:55",
+    "seconds": 95
+  }
+}

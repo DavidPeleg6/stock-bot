@@ -1,0 +1,161 @@
+{
+  "ticker": "KLIC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ASX",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "OSAT customer class buys wire/ball bonders and advanced packaging tools; ASE is the largest OSAT, but K&S does not name customers in the 10-K text reviewed.",
+      "revenue_exposure": "Customer concentration: 'small number of customers account for a high percentage of net revenue' (10-K); not named",
+      "strength": "strong",
+      "hypothesis": "If ASE raises FY2027 capex by 20%+, then KLIC ball-bonder orders rise 10%+ QoQ within 2 quarters.",
+      "source": "K&S 10-K FY2026 (filed 2026-11-19): major customers include IDMs, OSATs, foundry service providers",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "OSAT customer class for wire bonding and advanced packaging equipment; not named by K&S.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor raises capex 15%+, then KLIC revenue grows 10%+ QoQ within 2 quarters.",
+      "source": "K&S 10-K FY2026 customer class description",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Foundry service providers are a named customer class; TSMC advanced packaging (CoWoS/TCB) is a plausible buyer of K&S Advanced Solutions, unconfirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC raises advanced packaging capex, then KLIC Advanced Solutions revenue (>$100M in FY2026) grows 30%+ within 3 quarters.",
+      "source": "K&S 10-K FY2026; Q4 FY2026 results (Advanced Solutions ex-Project W $112.7M)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "K&S shipped its first HBM thermocompression system to a large memory customer in the Dec-2025 quarter (unnamed); qualification ongoing, volume production expected 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the HBM TCB tool completes qualification, then KLIC books repeat HBM TCB orders within 3 quarters.",
+      "source": "K&S Q1 FY2026 call summary; FQ4 FY2026 coverage (memory customer unnamed)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "IDM customer class for advanced packaging/TCB; Intel not named.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intel expands advanced packaging capacity, then KLIC TCB shipments rise within 4 quarters.",
+      "source": "K&S 10-K FY2026 (IDM customer class)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Analog/power IDMs buy wire bonders; named only as a customer class by K&S.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If analog IDM capex rises 10%+, then KLIC general semi ball-bonder revenue rises within 2 quarters.",
+      "source": "K&S 10-K FY2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Automotive/industrial IDMs use wedge and ball bonders; K&S cites automotive and industrial demand drivers; not named.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If EV capacity needs recover, then KLIC wedge bonding revenue (down $8.3M in FY2026) turns positive within 4 quarters.",
+      "source": "K&S 10-K FY2026 (wedge bonding discussion)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BESIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BE Semiconductor is a named major equipment competitor; competes in die attach and hybrid bonding.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BESI wins HBM4 hybrid-bonding adoption at a top-3 memory maker, then KLIC HBM TCB orders slip within 2 quarters.",
+      "source": "K&S 10-K FY2026 (Competition: named list)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Applied Materials holds a stake in BESI and sells packaging tools; relationship to K&S is indirect/competitive in advanced packaging; not named by K&S.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Applied/BESI hybrid bonding displaces TCB, then KLIC TCB revenue growth falls below 20% within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AEIS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Possible supplier of power/subsystems; K&S relies on sole-source parts but names no suppliers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If sole-source part shortages arise, then KLIC shipments slip within 2 quarters.",
+      "source": "K&S 10-K FY2026 (sole source suppliers, none named)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASMPT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ASM Pacific Technology is the first-named equipment competitor (0522.HK, outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASMPT gains share in China wire bonding, then KLIC ball bonding revenue growth falls below market within 3 quarters.",
+      "source": "K&S 10-K FY2026 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDSN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nordson is a named competitor in dispensing/advanced equipment (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nordson wins dispensing share, then KLIC APS/other revenue is flat within 4 quarters.",
+      "source": "K&S 10-K FY2026 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "002185.SZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tianshui Huatian Technology (China OSAT) was 30.3% of accounts receivable and Haosheng Industrial 13.0% at FY2025 end per XBRL concentration tags; receivables not revenue.",
+      "revenue_exposure": "30.3% of K&S accounts receivable at FY2025 year-end (not revenue); ~53.5% of FY2025 revenue from China-headquartered customers",
+      "strength": "strong",
+      "hypothesis": "If Huatian cuts packaging capex 20%, then KLIC China ball bonder orders fall within 2 quarters.",
+      "source": "K&S 10-K FY2025 (filed 2025-11), Note 16 XBRL tags",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "10-K FY2026: customers are IDMs, OSATs, foundries and automotive electronics suppliers; 'a small number of customers will continue to account for a high percentage of net revenue.' FY2025 10-K: ~53.5% of revenue from China-headquartered customers and ~90.5% shipped outside the US; receivable concentration Huatian 30.3%, Haosheng 13.0%. Revenue concentration percentages by customer were not retrievable; named OSAT/TSMC links remain unverified.",
+  "key_risks": [
+    "Semiconductor equipment cyclicality and OSAT capex",
+    "China concentration (>50% of revenue)",
+    "Hybrid bonding displacing TCB; BESI competition",
+    "Receivables concentration in a few Chinese OSATs",
+    "Customer names not disclosed; ASX/AMKR/TSM links are inferred"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

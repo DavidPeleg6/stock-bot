@@ -1,0 +1,173 @@
+{
+  "ticker": "LITE",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies advanced Indium Phosphide laser components and silicon photonics for NVIDIA's AI data center interconnects under a multi-year strategic partnership backed by NVIDIA's $2B convertible preferred investment.",
+      "revenue_exposure": "unknown (multi-billion-dollar purchase commitments announced Mar 2, 2026; potential contributor to Customer A at 26.6% or Customer B at 15.0% of LITE FY2026 revenue)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation gigawatt-scale AI rack deployments or shifts to alternative laser suppliers, then Lumentum's Cloud & Networking revenue growth and capacity utilization will decelerate within two quarters.",
+      "source": "Lumentum & NVIDIA Joint Press Release (2026-03-02, https://www.lumentum.com); Lumentum FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Marvell agreed to acquire Lumentum in an all-stock deal (~$115B EV, 4.500 MRVL shares per LITE share) to combine custom AI silicon and DSPs with Lumentum's lasers and OCS, building on prior optical interoperability partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If U.S. or Chinese antitrust regulators block or impose material divestitures on the Marvell-Lumentum merger, then Lumentum's standalone equity valuation and joint 1.6T/CPO product roadmap will face immediate repricing within one month of the regulatory ruling.",
+      "source": "Marvell & Lumentum Acquisition Announcement (2026-11-02, https://www.marvell.com / https://www.lumentum.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies MEMS-based Optical Circuit Switches (OCS) and high-speed optical components for Google's AI data center and TPU pod topologies.",
+      "revenue_exposure": "unknown (LITE OCS quarterly revenue crossed $100M in FY2026 with a $400M+ backlog; potential contributor to Customer A at 26.6% or Customer B at 15.0% in FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Google reduces external OCS procurement in favor of in-house optical switching hardware, then Lumentum's OCS backlog and quarterly OCS revenue growth will slow within two quarters.",
+      "source": "Lumentum FY2026 Earnings Call Transcripts (2026); Supply chain reporting (futunn.com / simpletechtrend.com, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies 3D-sensing Vertical-Cavity Surface-Emitting Laser (VCSEL) chips for Face ID in Apple devices within Lumentum's Industrial Tech segment.",
+      "revenue_exposure": "unknown (historically a >10% LITE customer; sits inside Industrial Tech segment at ~20% of LITE's $3.01B FY2026 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Apple dual-sources a larger share of Face ID VCSEL wafers or alters iPhone 3D-sensing module architecture, then Lumentum's Industrial Tech segment revenue will decline within two quarters.",
+      "source": "Lumentum FY2026 Form 10-K & Earnings Reports (semiconductor-today.com / clarifo.com, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Fabrinet provides outsourced custom optical packaging and precision electro-mechanical assembly services for Lumentum's optical components and transceivers.",
+      "revenue_exposure": "<10% of FN revenue (below the 10% disclosure threshold in FN FY2026 and FY2025 10-Ks; previously 19% in FY2020)",
+      "strength": "strong",
+      "hypothesis": "If Fabrinet experiences capacity constraints or yield disruptions at its Thailand optical packaging facilities, then Lumentum's transceiver and module shipments will be delayed within one quarter.",
+      "source": "Fabrinet FY2026 Form 10-K (ended June 26, 2026, sec.gov); Lumentum FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Directly competes with Broadcom in EML and CW laser chips, silicon photonics, and high-speed AI optical interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom accelerates internal EML laser and co-packaged optics adoption across hyperscale switch customers, then Lumentum's 200G-per-lane laser pricing power and market share will compress within three quarters.",
+      "source": "TrendForce / TradingView industry analysis on MRVL-LITE vs AVGO (2026-11)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies 800G/1.6T optical transceivers and laser components supporting AWS AI data center expansions, alongside AWS evaluation of OCS architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS cuts AI data center networking capex or shifts transceiver qualification away from Lumentum modules, then Lumentum's Cloud & Networking sequential order growth will moderate within two quarters.",
+      "source": "Lumentum FY2026 Earnings Calls & Industry Reporting (barchart.com / simpletechtrend.com, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-speed optical transceivers and laser diodes for Meta's AI training clusters while Meta pilots Optical Circuit Switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta slows East-West AI cluster fabric buildouts or delays OCS deployment, then Lumentum's 800G/1.6T transceiver and OCS shipment ramp will decelerate within two quarters.",
+      "source": "Lumentum FY2026 Earnings Calls & Industry Reporting (insidedeeptech.com / barchart.com, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies optical transceivers and EML/CW laser components into Microsoft Azure's AI data center networking ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Azure defers 800G/1.6T optical interconnect upgrades across its AI data centers, then Lumentum's cloud transceiver demand visibility will weaken within two quarters.",
+      "source": "Lumentum FY2026 Earnings Calls & Industry Reporting (barchart.com / lumentum.com, 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Lumentum's 800G and 1.6T pluggable optical transceivers interoperate with Arista's high-speed AI Ethernet switch platforms in hyperscale deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista loses hyperscale AI Ethernet switching share to proprietary InfiniBand or co-packaged optics alternatives, then demand for Lumentum's pluggable 1.6T transceivers will soften within three quarters.",
+      "source": "Lumentum 2026 Product & Ecosystem Disclosures (lumentum.com, 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary direct competitor in Indium Phosphide (InP) lasers, EML/CW laser chips, 800G/1.6T optical transceivers, and industrial lasers for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Coherent resolves InP wafer yield bottlenecks faster than Lumentum ramps its Greensboro fab, then Coherent will capture incremental hyperscale EML market share and pressure Lumentum's ASPs within two quarters.",
+      "source": "Lumentum & Coherent FY2026 Form 10-K / Industry Comparisons (onebullex.com / financefeeds.com, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies coherent optical subassemblies, ROADMs, and narrow-linewidth pump lasers integrated into Ciena's WaveLogic optical transport and DCI systems.",
+      "revenue_exposure": "unknown (historically a >10% LITE customer in earlier periods; not separately named in FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ciena's cloud Data Center Interconnect (DCI) order growth slows or Ciena vertically integrates more optical subassemblies, then Lumentum's telecom/DCI component revenue will decline within two quarters.",
+      "source": "Lumentum Form 10-K & Optical Transport Industry Reporting (sec.gov / telecomlead.com, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies optical components and lasers to Cisco's networking systems while competing with Cisco's Acacia unit in coherent pluggable modules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco expands internal Acacia laser sourcing for its 800G ZR/ZR+ coherent pluggables, then Lumentum's component shipments to Cisco will contract within two quarters.",
+      "source": "Optical Networking Industry Reporting & SEC Filings Context (sdxcentral.com / sec.gov, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies optical components, pump lasers, and ROADM subsystems used in Nokia's coherent optical transport and DCI networking equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia loses optical transport market share to Ciena or Cisco in North American carrier and cloud DCI deployments, then Lumentum's component orders from Nokia will soften within two quarters.",
+      "source": "Optical Transport Industry Reporting & SEC Filings Context (telecomlead.com / sec.gov, 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Lumentum's FY2026 Form 10-K (ended June 27, 2026), two unnamed customers each accounted for 10% or more of total net revenue: Customer A represented 26.6% (up from 15.4% in FY2025 and 18.9% in FY2024) and Customer B represented 15.0% (vs. 16.0% in FY2025 and 11.4% in FY2024), totaling 41.6% of FY2026 net revenue. Gross accounts receivable as of June 27, 2026 was concentrated with two customers at 30% and 11% of total gross accounts receivable.",
+  "key_risks": [
+    "Extreme customer concentration (41.6% of FY2026 revenue from two unnamed customers) and sensitivity to volatile hyperscale AI capex cycles that can create inventory or underutilized capacity mismatches.",
+    "Reliance on sole-source and limited-source suppliers without long-term supply agreements for certain specialized materials, equipment, and components (FY2026 Form 10-K).",
+    "Regulatory and antitrust closing risk on the November 2, 2026 all-stock acquisition agreement by Marvell Technology (~$115B EV), which faces a multi-year review horizon (projected 2028 close) and U.S./foreign (including China) regulatory scrutiny.",
+    "Geopolitical, tariff, and export control risks impacting international shipments, overseas manufacturing footprints, and U.S.-China trade exposure.",
+    "Manufacturing execution and yield risk as Lumentum expands Indium Phosphide (InP) wafer fab capacity (including its Greensboro, NC facility) to fulfill multi-year sold-out laser and OCS backlogs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:00:06",
+    "seconds": 122
+  }
+}

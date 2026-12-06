@@ -1,0 +1,208 @@
+{
+  "ticker": "IFNNY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Infineon is in NVIDIA's MGX AI-factory ecosystem. It supplies CoolGaN intermediate bus converters and SiC JFET and control ICs for 800V HVDC rack power.",
+      "revenue_exposure": "unknown; AI data-center power was about EUR1.7B of Infineon FY2026 revenue (~10% of EUR16.35B), and NVIDIA is not a disclosed direct customer",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA ramps 800V HVDC rack platforms (Kyber-class) in volume, then Infineon's AI data-center power revenue grows toward its ~EUR3.5B FY2027 target, with the first evidence in the next two quarterly reports (within 6 months).",
+      "source": "Infineon Q4/FY2026 results (Nov 2026); Infineon-NVIDIA 800V HVDC announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Infineon outsources some advanced-node logic (e.g. 28nm AURIX MCUs) to TSMC. It also co-owns ESMC, the TSMC-led Dresden fab, as a minority investor.",
+      "revenue_exposure": "Infineon is a small customer (<1% of TSMC revenue, estimate)",
+      "strength": "strong",
+      "hypothesis": "If TSMC cuts mature-node (28/22nm) wafer allocation or raises prices more than 10%, then Infineon's automotive MCU gross margin falls or its lead times lengthen within 2 quarters.",
+      "source": "Infineon annual report FY2025 and ESMC announcements (2023-2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Infineon acquired Marvell's Automotive Ethernet business (~$2.5B, announced April 2025). This adds automotive networking and zonal-architecture content.",
+      "revenue_exposure": "The business was about $0.25B of Marvell revenue (~3-4%), now divested",
+      "strength": "moderate",
+      "hypothesis": "If Infineon integrates the Marvell automotive Ethernet products into its AURIX zonal offering, then it reports automotive Ethernet design-win growth within 4 quarters.",
+      "source": "Infineon press release (Apr 2025) and closing announcement (Aug 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Infineon works with Eaton on solid-state transformer and medium-voltage power platforms for AI data centers, using SiC power devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eaton announces commercial shipments of SST-based data-center power gear, then Infineon's SiC power module orders rise within 12 months.",
+      "source": "Infineon/Eaton collaboration coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Head-to-head rival in automotive MCUs, SiC and GaN power, and secure elements.",
+      "revenue_exposure": "Overlap is large; ~35-40% of STM revenue is automotive",
+      "strength": "critical",
+      "hypothesis": "If STM cuts SiC MOSFET pricing by more than 10%, then Infineon's Power & Sensor Systems segment margin falls within 2 quarters.",
+      "source": "Infineon and STM FY2025 reports; industry coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP competes with Infineon in automotive MCUs and processors, radar, and secure connectivity. It is also an ESMC co-owner with Infineon.",
+      "revenue_exposure": "~50% of NXP revenue is automotive",
+      "strength": "strong",
+      "hypothesis": "If NXP wins a major zonal-controller platform at a top-5 OEM, then Infineon AURIX share erosion is reported within 4 quarters.",
+      "source": "NXP and Infineon filings 2025; ESMC announcements",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in SiC MOSFETs for EV traction inverters and in AI data-center power.",
+      "revenue_exposure": "unknown; SiC is a major ON growth driver",
+      "strength": "strong",
+      "hypothesis": "If onsemi announces a larger 800V data-center power design win, then Infineon cites pricing pressure or share loss in AI power within 2 quarters.",
+      "source": "onsemi and Infineon 2025 earnings calls",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in analog, power management, and industrial and automotive MCUs.",
+      "revenue_exposure": "~35% of TXN revenue is automotive and industrial overlap (estimate)",
+      "strength": "moderate",
+      "hypothesis": "If TXN's 300mm capacity ramp lowers analog and power prices, then Infineon's industrial power margin falls within 3 quarters.",
+      "source": "TXN and Infineon 2025 earnings calls",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in MCUs, SiC, and automotive and industrial embedded control.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microchip's inventory correction ends and it raises SiC prices, then Infineon's MCU share is stable or up within 2 quarters.",
+      "source": "Company filings 2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas competes in automotive MCUs and power ICs and sells to the same Japanese and global OEMs.",
+      "revenue_exposure": "~50% of Renesas revenue is automotive",
+      "strength": "strong",
+      "hypothesis": "If Renesas recovers MCU share with its next-generation R-Car and RH850 platforms, then Infineon's automotive MCU growth slows within 4 quarters.",
+      "source": "Renesas and Infineon 2025 reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Overlap in industrial power and sensing, and in data-center power management ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ADI expands data-center power IC share, then Infineon reports slower growth in industrial and AI power ICs within 4 quarters.",
+      "source": "Industry coverage 2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MPWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Monolithic Power competes with Infineon in AI server point-of-load and power-stage ICs, including those used with NVIDIA GPU boards.",
+      "revenue_exposure": "~40% of MPWR revenue is enterprise data/AI (estimate)",
+      "strength": "strong",
+      "hypothesis": "If MPWR gains core-voltage power-stage share on NVIDIA's next platform, then Infineon's AI power growth guidance is cut or flat within 2 quarters.",
+      "source": "MPWR and Infineon 2025 earnings calls",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Infineon uses outsourced assembly and test (OSAT) providers for part of its back end, including Amkor. Evidence on the share is thin.",
+      "revenue_exposure": "unknown, likely <5% of Amkor revenue",
+      "strength": "weak",
+      "hypothesis": "If Amkor reports automotive OSAT capacity tightness, then Infineon's lead times lengthen within 2 quarters.",
+      "source": "Infineon annual report (back-end partners); not confirmed in a specific filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Infineon supplies some components (e.g. secure elements and power or connectivity parts) into the consumer device ecosystem. Apple is not a disclosed Infineon customer.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple changes its secure-element or connectivity sourcing, then Infineon's Connected Secure Systems revenue changes by more than 2% within 4 quarters.",
+      "source": "Analyst summaries; no filing disclosure",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tesla is a likely buyer of Infineon automotive power and MCU parts. Tesla also designs its own SiC and compute, and the relationship is not disclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla's vehicle volume falls more than 10% YoY, then Infineon's automotive revenue in the following quarter shows less than 1% sequential impact.",
+      "source": "Industry commentary; no filing disclosure",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WOLF",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Infineon has historically bought SiC wafers and substrates from Wolfspeed under a supply agreement. It now relies on a multi-sourced supply base and its own Kulim fab. (Outside the tracked universe.)",
+      "revenue_exposure": "Infineon was a notable but non-primary Wolfspeed customer",
+      "strength": "weak",
+      "hypothesis": "If Wolfspeed's restructuring disrupts SiC wafer supply, then Infineon shifts volume to other SiC wafer suppliers (e.g. Coherent) with no more than 2% automotive supply impact within 2 quarters.",
+      "source": "Wolfspeed-Infineon agreements (2018-2020); Infineon FY2025 report",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Coherent supplies SiC substrates and wafers to the power-semiconductor industry. Infineon is a plausible customer but is not confirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Coherent expands 200mm SiC substrate capacity, then Infineon's SiC wafer sourcing mix shifts toward Coherent within 12 months.",
+      "source": "Coherent SiC announcements 2025; not confirmed",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Infineon is highly diversified, with no single customer disclosed above 10% of revenue. Automotive is about 45% of revenue (about EUR2.1B of the EUR4.7B in Q4 FY2026), and customers span OEMs, Tier-1s, distributors (Arrow, Avnet, WPG, etc.), and PSU makers (Delta, Lite-On, Flex Power). Most US-listed tracked-universe links are via distribution, shared supply chains, or competition, rather than direct disclosed sales. AI data-center power (EUR1.7B in FY2026, targeted at about EUR3.5B in FY2027) is the main concentration vector. Its demand is tied to NVIDIA and hyperscaler capex.",
+  "key_risks": [
+    "AI data-center capex slowdown or NVIDIA platform and architecture shifts (e.g. 800V timing)",
+    "SiC price competition from Chinese suppliers and STM/onsemi",
+    "Automotive and EV demand softness and tariff exposure",
+    "Competition from MPWR, ADI and others in AI power stages",
+    "Reliance on TSMC and ESMC for advanced-node logic, and fab execution (Dresden, Kulim)",
+    "FX (EUR/USD) and Chinese localization of semiconductors",
+    "Most counterparty linkages here are not directly disclosed in filings, so several entries are low confidence and need verification against the FY2026 annual report and earnings call transcripts. Search results were summarized via redirect links, so primary URLs were not verified."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:03",
+    "seconds": 50
+  }
+}

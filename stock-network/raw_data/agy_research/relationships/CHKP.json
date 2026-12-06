@@ -1,0 +1,150 @@
+{
+  "ticker": "CHKP",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named as a primary network-security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Palo Alto wins more firewall refresh deals, then Check Point product/license growth stays below 5% YoY within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named primary network-security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fortinet gains SMB/mid-market firewall share, then Check Point security-subscription growth decelerates within 2 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named primary network-security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles firewalls into networking deals more aggressively, then Check Point enterprise gateway wins slow within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in cloud/SASE and zero-trust.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zscaler wins SASE migrations, then Check Point Harmony SASE growth slows within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in endpoint/cloud security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike bundling expands, then Check Point Harmony Endpoint renewals fall within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "S",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SentinelOne named as an endpoint competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SentinelOne discounts endpoint, then Check Point Harmony Endpoint pricing falls within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom (Symantec/Carbon Black) named as a competitor in specific products.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom bundles security with VMware, then Check Point cloud-security attach declines within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft named as a competitor in specific products (email, endpoint).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft bundles more security into E5, then Check Point Harmony email/endpoint churn rises within 4 quarters.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Check Point relies on third-party cloud providers such as AWS; failures could hurt its cloud offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS has a major outage, then Check Point cloud-delivered services report degradation within the quarter.",
+      "source": "Check Point 20-F FY2025 (filed 2026-03-31) (Risk factors)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Check Point is a launch partner integrating its AI Defense Plane with Google Cloud Agent Gateway/Agent Registry (April 2026; GA late June 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Google Cloud integration reaches GA, then Check Point announces AI-security attach wins on Google Cloud within 4 quarters.",
+      "source": "Check Point press release 2026-04-22",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Arrow Electronics: launch distributor in Check Point's 2020 Distribution Marketplace Program (Europe via ArrowSphere). Check Point derives ~39% of sales from its top 3 distributors and ~57% from its top 10; individual distributors are not named in the 20-F excerpts.",
+      "revenue_exposure": "Top 3 distributors = ~39% of 2025 sales; top 10 = ~57% (20-F FY2025); Arrow share unknown",
+      "strength": "moderate",
+      "hypothesis": "If a top-3 distributor cuts inventory, then Check Point quarterly product revenue misses within 1 quarter.",
+      "source": "Check Point press release 2020-08-12; Check Point 20-F FY2025 (filed 2026-03-31)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Ingram Micro: launch distributor in the 2020 marketplace program (US/Canada/Netherlands) and has regional distributor agreements (e.g. Hong Kong/Macau).",
+      "revenue_exposure": "Top 3 distributors = ~39% of 2025 sales; Ingram share unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ingram Micro deprioritizes Check Point, then Check Point regional product sales fall within 2 quarters.",
+      "source": "Check Point press release 2020-08-12; Ingram Micro announcement; Check Point 20-F FY2025 (filed 2026-03-31)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Verified in the FY2025 20-F: ten largest distributors were ~57% of 2025 sales (56% in 2024) and the three largest ~39% (39%/40% in 2024/2023); no minimum purchase commitments. Distributors are not named in the filing (Westcon-Comstor, a private distributor, also has a worldwide agreement). Hardware is manufactured mainly in Taiwan with limited-supplier components.",
+  "key_risks": [
+    "Distributor concentration (top 3 = 39% of sales)",
+    "Platform competition from Palo Alto, Fortinet, Cisco, Zscaler, Microsoft",
+    "Taiwan-based hardware manufacturing",
+    "Israel regional conflict",
+    "Pricing/bundling by larger rivals"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

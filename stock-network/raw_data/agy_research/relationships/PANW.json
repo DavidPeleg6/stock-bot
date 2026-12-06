@@ -1,0 +1,195 @@
+{
+  "ticker": "PANW",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "PANW committed nearly $10 billion over multiple years to migrate key internal workloads to Google Cloud, power security copilots with Vertex AI and Gemini, and integrate Prisma AIRS with Google Cloud AI.",
+      "revenue_exposure": "unknown (multi-year commitment approaching $10B; total PANW purchase commitments $8.3B as of July 31, 2026)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud experiences a major Vertex AI or GCP infrastructure outage, then PANW will face material service disruptions or SLA penalties across its cloud-delivered security services within 1 quarter.",
+      "source": "Palo Alto Networks & Google Cloud Strategic Partnership Announcement (December 2025); Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "PANW sells VM-Series virtual firewalls and Cloud NGFW on AWS Marketplace under usage-based licensing and co-sells cloud security solutions with AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace enterprise cloud security procurement slows by more than 10% year-over-year, then PANW's Cloud NGFW and virtual firewall subscription bookings growth will decelerate within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026); Palo Alto Networks 2026 Partner Awards",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft competes directly against PANW's platformization strategy by bundling Entra ID, Sentinel, and Defender into M365/Azure enterprise agreements, despite PANW also selling on Azure Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft increases security bundle discounting within M365 E5 renewals, then PANW's Cortex XSIAM and CyberArk identity win rates in enterprise accounts will compress within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "PANW distributes VM-Series virtual firewalls on Oracle Cloud Marketplace and partners with OCI to deliver native cloud security, Prisma Access SASE, and inline threat prevention.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure AI data center capacity expansion accelerates above 30% year-over-year, then PANW's OCI Marketplace virtual firewall consumption will increase measurably within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026); Palo Alto Networks & Oracle Solution Brief (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "PANW integrates Prisma AIRS AI Runtime Security onto NVIDIA BlueField DPUs via NVIDIA DOCA to enforce hardware-isolated zero-trust security for AI factories and agentic AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of NVIDIA BlueField DPUs in AI factories exceeds 25% penetration, then PANW's Prisma AIRS attachment rate in AI infrastructure deals will rise within 3 quarters.",
+      "source": "Palo Alto Networks & NVIDIA AI Factory Security Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "PANW and Arista Networks integrate Arista's programmable data center switching fabrics and AVA automation with PANW NGFW and Strata to secure East-West AI and hybrid-cloud traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista Networks loses data center switching share to white-box or rival AI fabrics, then PANW's joint Strata data-center Zero Trust deal pipeline will soften within 2 quarters.",
+      "source": "Palo Alto Networks & Arista Networks Data Center Security Partnership Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco competes directly with PANW across enterprise network firewalls, SASE (Cisco Secure Access), and SecOps/SIEM following Cisco's integration of Splunk.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco successfully bundles Splunk SIEM with Cisco Secure Access at aggressive enterprise discounts, then PANW's Cortex XSIAM and Prisma SASE net-new ARR growth will slow within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "PANW integrates Virtual NGFWs and Prisma SD-WAN Virtual ION into Dell NativeEdge, PowerEdge servers, and PowerProtect Cyber Recovery Vaults for joint enterprise deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell NativeEdge and PowerEdge enterprise server shipments decline by more than 10% year-over-year, then PANW's joint edge virtual firewall and SD-WAN deployments will moderate within 2 quarters.",
+      "source": "Palo Alto Networks & Dell Technologies Joint Solutions Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "PANW collaborates with HPE (including HPE Aruba ClearPass and Juniper networking) on integrated SASE and zero-trust network access deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE prioritizes Juniper's native security stack over third-party integrations post-acquisition, then PANW's joint enterprise SASE win rate in HPE networking accounts will decline within 3 quarters.",
+      "source": "HPE Aruba & Palo Alto Networks Partner Integration Documentation; SDxCentral (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "PANW utilizes Intel x86 Xeon Scalable processors and hardware-accelerated instruction sets across its physical NGFW appliances and cloud security processing nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel experiences severe Xeon server CPU supply constraints or price hikes, then PANW's physical firewall appliance gross margins or lead times will be pressured within 2 quarters.",
+      "source": "Intel & Palo Alto Networks Technical Briefs (2025-2026); Palo Alto Networks FY2026 Form 10-K sole-source component disclosures (September 10, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes with PANW in enterprise endpoint security and SASE (via Symantec/Carbon Black) while intersecting in private cloud deployments running on VMware Cloud Foundation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom bundles Symantec security aggressively into VMware Cloud Foundation renewals, then PANW's VM-Series and Prisma Cloud expansion inside VCF accounts will slow within 2 quarters.",
+      "source": "Gartner Peer Insights & Enterprise Security Competitive Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FLEX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Flextronics International (Flex) serves as PANW's primary electronics manufacturing services (EMS) provider, assembling most of its physical hardware firewall products in U.S. facilities.",
+      "revenue_exposure": "unknown (accounts for assembly of most of PANW physical product revenue, which is ~20% of PANW's $11.48B FY2026 total revenue)",
+      "strength": "critical",
+      "hypothesis": "If Flex experiences a manufacturing disruption or labor/component stoppage at its U.S. assembly facilities, then PANW's hardware product revenue and appliance delivery lead times will be materially impacted within 1 quarter.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet is PANW's primary direct rival in physical/virtual Next-Generation Firewalls (NGFW) and unified SASE, competing aggressively on ASIC-based price-performance.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fortinet accelerates enterprise firewall refresh discounts using custom ASIC appliances, then PANW's product revenue growth and billings margin will face pricing pressure within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CrowdStrike competes head-to-head with PANW in endpoint detection and response (EDR), XDR, cloud workload protection, and enterprise security platform consolidation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CrowdStrike captures a higher share of enterprise SIEM/XDR consolidation deals with Falcon Next-Gen SIEM, then PANW's Cortex XSIAM annual recurring revenue growth will decelerate within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zscaler is PANW's chief pure-play cloud security rival, competing directly against Prisma Access in Secure Access Service Edge (SASE), SSE, and Zero Trust Network Access.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Zscaler wins large multinational Zero Trust Exchange displacement deals, then PANW's Prisma SASE net-new seat additions will trail consensus estimates within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Following PANW's acquisition of IBM's QRadar SaaS assets, IBM and PANW partner to migrate QRadar SaaS customers to Cortex XSIAM while IBM adopts Cortex XSIAM and Prisma SASE internally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IBM QRadar SaaS customer migrations to Cortex XSIAM stall below plan, then PANW's SecOps platformization ARR and contingent consideration realizations will underperform within 2 quarters.",
+      "source": "Palo Alto Networks FY2026 Form 10-K (September 10, 2026); IBM & Palo Alto Networks QRadar Transition Documentation (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Palo Alto Networks' FY2026 Form 10-K (for the fiscal year ended July 31, 2026, total revenue $11.48B), no single end-customer accounted for 10% or more of total revenue. However, PANW has material channel/distributor concentration: two distributors each accounted for 15% of total revenue in FY2026 (30% combined), compared to three distributors accounting for 18.8%, 14.4%, and 11.0% in FY2025.",
+  "key_risks": [
+    "Integration and execution risk from major M&A including the $25B CyberArk acquisition (closed February 2026), Chronosphere, Protect AI, and IBM QRadar SaaS asset migration.",
+    "Reliance on third-party cloud hyperscalers (including $8.3B in total purchase commitments as of July 31, 2026 and a nearly $10B multi-year Google Cloud commitment) to host cloud-delivered security services.",
+    "Hardware supply chain concentration on Flextronics (Flex) as primary EMS provider and sole-source suppliers for specific firewall components.",
+    "Intense competition and bundling pressure from hyperscalers/incumbents (Microsoft, Cisco) and pure-play security platforms (CrowdStrike, Fortinet, Zscaler) amid PANW's platformization transition.",
+    "Geopolitical and regional disruption risk given significant R&D and operational personnel located in Israel, alongside tariff and macroeconomic pressures on enterprise IT budgets."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:16:19",
+    "seconds": 86
+  }
+}

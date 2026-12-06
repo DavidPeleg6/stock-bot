@@ -1,0 +1,83 @@
+{
+  "ticker": "TCEHY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Tencent holds ~8.1% of Spotify ordinary shares (16.63M shares at 2025-12-31) from the 2017 stake swap; Spotify in turn holds ~9% of Tencent Music.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tencent sells down its Spotify stake, then SPOT sees a share overhang within 1 quarter.",
+      "source": "Spotify FY2025 Form 20-F ownership table (as of 2025-12-31), via web search",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Tencent received roughly 10,000 Nvidia H200 chips under relaxed Chinese import rules (reported Aug 2026), with a US-licensed allowance up to ~100k units mostly kept offshore.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Beijing tightens H200 import approvals, then Tencent AI-capex deployment slows and NVDA China data-center revenue falls within 2 quarters.",
+      "source": "Financial Times via Digital Trends / TechRepublic / Tom's Hardware, Aug 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Oracle reportedly signed a ~5-year lease of ~100k advanced AI chips in Southeast Asia data centers for Tencent (~$7B per Tom's Hardware); not confirmed by the companies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle's SE Asia capacity slips, then Tencent offshore AI training is delayed within 2 quarters.",
+      "source": "Tom's Hardware report, 2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BIDU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Baidu competes with Tencent in AI/cloud/online advertising in China.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Baidu's ERNIE-based ads win share, then Tencent ad growth slows within 2 quarters.",
+      "source": "General industry knowledge; no filing citation (non-SEC filer)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alibaba (outside universe, NYSE: BABA) competes in cloud, payments, gaming and e-commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Alibaba cuts cloud prices, then Tencent Cloud margins compress within 2 quarters.",
+      "source": "General industry knowledge; no filing citation (non-SEC filer)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TME",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Tencent Music Entertainment (NYSE: TME, outside universe) is a Tencent-controlled affiliate; Spotify holds a reciprocal stake.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TME's content costs spike, then Tencent equity-income from TME declines within 2 quarters.",
+      "source": "General knowledge of 2017 stake swap; Spotify 20-F",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Non-SEC filer; the helper could not find filings. Consumer/ads/fintech business with no single customer concentration. Private counterparties (ByteDance, Epic, Riot) are not edges. US chip access depends on export licenses and Beijing approvals.",
+  "key_risks": [
+    "US export controls and Chinese import approvals for Nvidia chips",
+    "China regulatory risk (gaming, antitrust)",
+    "US delisting/Pentagon 1260H list risk",
+    "Reliance on offshore AI compute leases"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:54:12"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ticker": "TTD",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon DSP is named alongside Google as a large-company DSP competitor; trade press reports Amazon DSP expanding to offsite inventory (Netflix, Spotify, SiriusXM) and some agency spend shifting.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon DSP cuts fees or wins more agency spend, then TTD revenue growth stays near or below 0% YoY for 2 more quarters.",
+      "source": "Trade Desk 10-K FY2025 (filed 2026-02-27) (Competition: 'divisions of large... companies such as Google and Amazon'); AdExchanger/eMarketer 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google (DV360 and walled gardens) named as a competitor and also as a supplier of inventory/Chrome; the 10-K notes TTD competes with companies it has business relationships with.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google ad tech remedies loosen supply paths, then TTD open-internet share rises within 4 quarters.",
+      "source": "Trade Desk 10-K FY2025 (filed 2026-02-27) (Competition; inventory supply)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Agency holding companies drive TTD volume: two holding companies each exceeded 10% of Gross Billings in 2025 (30% combined). The 10-K does not name them; Omnicom and Publicis are the likeliest. Trade press (single source) says Omnicom agencies shifted spend to Amazon DSP in Q3 2026 (denied by TTD).",
+      "revenue_exposure": "Two holding companies = 30% of 2025 Gross Billings (names not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If one of the two largest holding companies moves 10%+ of spend to another DSP, then TTD gross billings growth falls by 3+ points within 2 quarters.",
+      "source": "Trade Desk 10-K FY2025 (filed 2026-02-27) (Concentrations); eMarketer 2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PUBGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Publicis: trade press says a March 2026 Publicis audit advised clients against TTD, reportedly resolved by June 2026 (single-source). Likely one of the two >10% holding companies but unconfirmed (outside-universe).",
+      "revenue_exposure": "Part of 30% two-holding-company concentration if confirmed",
+      "strength": "strong",
+      "hypothesis": "If Publicis re-escalates its audit dispute, then TTD US agency billings fall within 2 quarters.",
+      "source": "Industry press 2026 (single source); Trade Desk 10-K FY2025 (filed 2026-02-27)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Netflix ad-supported inventory is sold via TTD and others; reportedly also opened to Amazon DSP.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix shifts more demand to Amazon DSP, then TTD Netflix-related CTV spend declines within 4 quarters.",
+      "source": "AdExchanger/eMarketer 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Verified in the 10-K: two agency holding companies accounted for 30% of 2025 Gross Billings (one at 14% in 2024, 12% in 2023); two clients were >=10% each (30% combined) of accounts receivable and two suppliers >=10% each (34% combined) of accounts payable. TTD Q3 2026 revenue was $736M vs $739M (first YoY decline; a strategic partner added ~3 points). OpenAI ad-sales talks were reported in March 2026 (single-source, status unconfirmed; OpenAI private). TTDKY in the universe is unrelated to this company and was not mapped.",
+  "key_risks": [
+    "Amazon DSP competition",
+    "Agency holding company concentration (30% of billings from two) and disputes",
+    "Google antitrust/Chrome cookie outcomes",
+    "Kokai/OpenPath channel friction",
+    "Revenue now declining YoY"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

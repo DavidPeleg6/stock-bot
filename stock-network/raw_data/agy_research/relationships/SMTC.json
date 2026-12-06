@@ -1,0 +1,250 @@
+{
+  "ticker": "SMTC",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSEM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Tower Semiconductor is Semtech's primary foundry partner for Silicon Germanium (SiGe) wafers used in 800G, 1.6T, and 3.2T FiberEdge TIAs, drivers, and CopperEdge equalizers.",
+      "revenue_exposure": "unknown (multi-year capacity commitment announced Oct 13, 2026)",
+      "strength": "critical",
+      "hypothesis": "If Tower Semiconductor experiences a fab disruption in Israel or delays SiGe capacity expansion, then Semtech's Signal Integrity data center shipments and gross margins will decline within 1-2 quarters.",
+      "source": "Tower Semiconductor & Semtech Press Release (Oct 13, 2026); Semtech FY2026 Form 10-K (Mar 23, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Semtech supplies CopperEdge 224G/lane linear equalizers for Active Copper Cables (ACCs) and FiberEdge optical ICs validated alongside NVIDIA AI server rack platforms.",
+      "revenue_exposure": "unknown (drives SMTC data center revenue of $145M in Q3 FY2027, guided ~$520M for FY2027)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA shifts rack-level GPU interconnects away from Active Copper Cables toward optical or alternative backplanes, then Semtech's CopperEdge revenue growth will decelerate within 1-2 quarters.",
+      "source": "Semtech OFC 2026 Live Demo Announcements; Semtech Q3 FY2027 Earnings Call & Analyst Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Semtech supplies CopperEdge 224G/lane redriver ICs to Amphenol for 1.6T OSFP Active Copper Cables and collaborates on LPO and XPO MSA standards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amphenol increases 1.6T OSFP ACC unit shipments to hyperscalers, then Semtech's Signal Integrity CopperEdge revenue will rise within 1 quarter.",
+      "source": "Semtech OFC 2025 1.6T OSFP ACC Announcement & XPO MSA Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies 5G and LTE Modem-RF chipsets (Snapdragon X61, X62, X65, X85) powering Semtech's Sierra Wireless EM92/EM94 cellular modules and AirLink routers.",
+      "revenue_exposure": "unknown (negligible share of QCOM revenue; core BOM input for SMTC IoT Systems)",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm raises 5G modem chipset pricing or faces supply allocation constraints, then Semtech's IoT Systems and Connectivity gross margins will compress within 1-2 quarters.",
+      "source": "Semtech & Sierra Wireless EM9295/EM9492 Product Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Semtech's LoRa radio ICs and modulation IP power Amazon Sidewalk's international IoT network rollout alongside hyperscale data center interconnect demand.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon accelerates Sidewalk gateway and endpoint deployments across North America and new international markets, then Semtech's LoRa IC revenue will expand within 2-3 quarters.",
+      "source": "Semtech Press Release on Amazon Sidewalk International Rollout (Mar 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is an authorized global distributor channeling Semtech's analog, protection, sensing, and IoT products to OEM customers.",
+      "revenue_exposure": "unknown (~74% of SMTC FY2026 net sales flowed through independent distributors; Customer B was 14% and Customer A was 11%)",
+      "strength": "strong",
+      "hypothesis": "If Arrow Electronics reduces semiconductor channel inventory days, then Semtech's near-term sell-in revenue will soften within 1 quarter.",
+      "source": "Semtech FY2026 Form 10-K (Mar 23, 2026); Arrow Electronics Authorized Distributor Portal",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Avnet acts as an authorized global distributor (including Avnet Americas and Avnet Silica) fulfilling Semtech's signal integrity, protection, and IoT lines.",
+      "revenue_exposure": "unknown (part of ~74% of SMTC FY2026 net sales through independent distributors)",
+      "strength": "moderate",
+      "hypothesis": "If Avnet reports broad-based industrial and IoT demand restocking, then Semtech's distribution channel orders will increase within 1-2 quarters.",
+      "source": "Semtech FY2026 Form 10-K (Mar 23, 2026); Avnet Authorized Distributor Listings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures external mixed-signal, analog, and IoT semiconductor wafers for Semtech's fab-lite operating model.",
+      "revenue_exposure": "unknown (<1% of TSM revenue)",
+      "strength": "strong",
+      "hypothesis": "If TSMC increases mature-node wafer pricing or experiences Taiwan-related supply disruptions, then Semtech's analog and IoT lead times will lengthen within 1-2 quarters.",
+      "source": "Semtech FY2026 Form 10-K (Mar 23, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE provides outsourced semiconductor assembly, packaging, and test (OSAT) services for Semtech's analog and mixed-signal devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE experiences packaging capacity bottlenecks or labor disruptions in Asia, then Semtech's finished-goods shipments will be delayed within 1 quarter.",
+      "source": "Semtech FY2026 Form 10-K (Mar 23, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Arista Networks collaborates with Semtech in the LPO and XPO MSAs to standardize 200G/lane Linear Pluggable Optics for high-density 1.6T AI switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista Networks accelerates customer deployments of 1.6T LPO switch ports, then Semtech's FiberEdge and DirectEdge linear TIA/driver demand will rise within 1-2 quarters.",
+      "source": "Semtech XPO MSA & LPO MSA Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco participates alongside Semtech in the LPO MSA to advance low-power, DSP-free optical interconnects for hyperscale AI networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco broadens LPO optical qualification across its AI switching portfolio, then Semtech's optical linear IC addressable market will expand within 2-3 quarters.",
+      "source": "LPO MSA & Optical Interconnect Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Meta participates in the LPO MSA and represents hyperscale AI cluster demand driving Semtech's 800G and 1.6T optical and copper interconnect ramps.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta increases AI data center capex and adopts LPO or ACC interconnects at scale, then Semtech's Signal Integrity revenue will beat consensus within 1-2 quarters.",
+      "source": "LPO MSA Disclosures & Semtech Q3 FY2027 Earnings Call (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Lumentum collaborates in the LPO MSA and optical ecosystem where its high-speed lasers pair with Semtech's FiberEdge TIAs and drivers inside 800G/1.6T modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum expands high-speed EML and CW laser supply for 1.6T transceivers, then Semtech's FiberEdge TIA and driver shipments will grow in tandem within 1 quarter.",
+      "source": "LPO MSA & OFC 2025-2026 Optical Ecosystem Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Credo competes directly with Semtech in AI rack copper cabling, pitting Credo's DSP-based Active Electrical Cables (AECs) against Semtech's DSP-free CopperEdge ACCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Credo wins a higher share of 1.6T hyperscale copper cable deployments with AECs, then Semtech's CopperEdge ACC market share will compress within 2 quarters.",
+      "source": "Semtech Earnings Calls & AI Interconnect Market Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Astera Labs competes in AI server and line-card signal integrity, where its retimers vie against Semtech's lower-power CopperEdge onboard linear equalizers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If hyperscalers standardize on Astera Labs retimers rather than linear equalizers for next-generation inference platforms, then Semtech's FY2028 CopperEdge revenue ramp will fall short within 2-4 quarters.",
+      "source": "Semtech Q3 FY2027 Earnings Call (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell competes in 800G and 1.6T optical data center links, where its PAM4 optical DSPs compete against Semtech's DSP-free DirectEdge LPO analog ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell's low-power optical DSPs retain dominance in 1.6T pluggable modules over LPO architectures, then Semtech's DirectEdge growth will slow within 2-3 quarters.",
+      "source": "Semtech DirectEdge Announcements & Optical Interconnect Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes in high-speed data center optical and copper connectivity as its Tomahawk CPO switches and DSPs challenge Semtech's pluggable linear analog solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom accelerates commercial Co-Packaged Optics (CPO) adoption with hyperscalers, then Semtech's pluggable optical TIA and driver demand will face headwinds within 4 quarters.",
+      "source": "Optical Interconnect & CPO vs LPO Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments competes with Semtech across broad-market ESD/TVS circuit protection, power management, and industrial sensing semiconductors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Texas Instruments aggressively cuts pricing on broad-market analog and protection ICs, then Semtech's Advanced Protection and Sensing margins will tighten within 2 quarters.",
+      "source": "Semtech Peer & Analog Semiconductor Industry Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip Technology competes with Semtech in analog/mixed-signal, signal integrity, and industrial IoT connectivity solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microchip launches aggressive bundling in industrial IoT connectivity and analog protection, then Semtech's industrial segment share will face pressure within 2-3 quarters.",
+      "source": "Semtech Peer & Semiconductor Competitive Landscape Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MTSI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MACOM Technology Solutions is Semtech's primary pure-play competitor in 200G/lane TIAs, laser drivers, and LPO/LRO analog ICs for 800G, 1.6T, and 3.2T optical modules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MACOM captures majority share in 200G/lane LPO TIAs and drivers at top transceiver OEMs, then Semtech's >50% 1.6T FiberEdge market share target will erode within 2-3 quarters.",
+      "source": "OFC & ECOC 2025-2026 Product Announcements & Optical IC Analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "TE Connectivity collaborates with Semtech on 400G and 200G/lane high-speed copper interconnect engineering, co-presenting technical papers at DesignCon 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TE Connectivity commercializes next-generation 1.6T/3.2T copper cable assemblies co-engineered with Semtech equalizers, then Semtech's CopperEdge unit volumes will rise within 2-3 quarters.",
+      "source": "Semtech & TE Connectivity DesignCon 2026 Technical Collaboration Disclosures (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Semtech's FY2026 Form 10-K (fiscal year ended Jan 25, 2026; net sales $1.05B), two unnamed customers exceeded 10% of net sales: Customer B accounted for 14% (13% in FY2025) and Customer A accounted for 11% (10% in FY2025). Independent distributors accounted for ~74% of net sales in FY2026 (~72% in FY2025), creating significant channel concentration.",
+  "key_risks": [
+    "Heavy reliance on Tower Semiconductor (TSEM) for specialized SiGe wafer fabrication, including capacity in Israel exposed to geopolitical and expansion-execution risks.",
+    "High distributor concentration (~74% of FY2026 net sales) and top-two customer concentration (25% combined in FY2026), amplifying inventory digestion swings.",
+    "Hyperscaler architecture shifts (such as NVIDIA rack/thermal modifications in early 2025 or transitions from ACC/LPO to AEC, DSP, or CPO) creating sharp demand volatility in Signal Integrity.",
+    "Intense competition in 800G/1.6T data center interconnects from MACOM (MTSI), Credo (CRDO), Astera Labs (ALAB), Marvell (MRVL), and Broadcom (AVGO).",
+    "Geographic supply-chain exposure to Taiwan, China, Israel, Malaysia, and Vietnam for third-party foundries and OSAT assembly/test operations."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:22:59",
+    "seconds": 119
+  }
+}

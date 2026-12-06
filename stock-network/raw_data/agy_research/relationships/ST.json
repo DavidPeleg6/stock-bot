@@ -1,0 +1,40 @@
+{
+  "ticker": "ST",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TXN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "In 2006 Sensata entered a perpetual, royalty-free cross-license with its former owner Texas Instruments for specified technology; legacy link, not a current supply relationship.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI changes or challenges the 2006 cross-license, then Sensata discloses it in a 10-K/8-K within 12 months (low base rate).",
+      "source": "Sensata 10-K filed 2026-02-27 (IP/license section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TE Connectivity is a direct competitor in automotive and industrial sensors; 10-K says Sensata faces 3-4 suppliers per application but does not name them.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TE gains share in EV/hybrid pressure sensing, then Sensata Automotive segment growth lags the market by 2+ points within 4 quarters.",
+      "source": "Industry knowledge; Sensata 10-K filed 2026-02-27 (competition, unnamed)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer exceeded 10% of net revenue in 2023-2025; top ten customers average 36 years of relationship (10-K filed 2026-02-27). Automotive is 57.0% of revenue; ~20% of revenue from China. The 10-K does not name customers or suppliers; an OEM EV program cancellation produced termination payments (Q3 2026 call, customer unnamed). Few named links could be verified.",
+  "key_risks": [
+    "Auto production/EV cycle",
+    "China exposure and tariffs",
+    "Goodwill impairments and leverage",
+    "Customer price-downs",
+    "No named customer disclosure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "ticker": "MRVL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies custom AI accelerator silicon (Trainium ecosystem), optical DSPs, and Celestial AI Photonic Fabric interconnects to AWS under a 5-year strategic agreement and two warrant deals.",
+      "revenue_exposure": "~14% of MRVL revenue (FY2026 10-K Customer A, widely attributed to AWS)",
+      "strength": "critical",
+      "hypothesis": "If AMZN delays Trainium 3 or Photonic Fabric rack deployments, then MRVL Data Center revenue growth and warrant tranche vesting will decelerate within 1-2 quarters.",
+      "source": "Marvell FY2026 Form 10-K (for FY ended Jan 31, 2026) & Marvell/Amazon Warrant Disclosures (Dec 2, 2024; Dec 2, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Co-designs custom AI inference accelerators, storage controllers, NICs, and memory interface controllers attaching to Google's TPU ecosystem under an August 2026 warrant agreement.",
+      "revenue_exposure": "unknown (warrant vests up to 58.97M shares tied to $120B cumulative revenue through FY2033)",
+      "strength": "critical",
+      "hypothesis": "If GOOGL ramps non-TPU custom inference and memory-interface silicon faster than planned, then MRVL custom ASIC revenue and warrant vesting will accelerate within 2-4 quarters.",
+      "source": "Marvell Technology & Google Commercial Agreement / Warrant Filing (Aug 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Provides custom silicon IP/co-design support for Microsoft's Maia AI accelerator family and 800G/1.6T optical DSPs for Azure data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT increases Azure AI capex and Maia 200+ deployments, then MRVL custom silicon and electro-optics orders will rise within 1-2 quarters.",
+      "source": "Industry & Earnings Analysis of Marvell Custom XPU Programs (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies 800G and 1.6T PAM4 optical DSPs (Spica/Nova/Ara) and custom data center connectivity silicon for Meta's hyperscale AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If META accelerates 1.6T optical transceiver upgrades across Llama training clusters, then MRVL electro-optics revenue will outperform consensus within 1-2 quarters.",
+      "source": "Marvell 1.6T PAM4 DSP Announcements & Q3 FY27 Earnings Commentary (Dec 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Primary wafer foundry and CoWoS advanced packaging supplier for MRVL's 5nm, 3nm, and 2nm custom AI ASICs, Teralynx switches, and optical DSPs.",
+      "revenue_exposure": "unknown (MRVL relies predominantly on TSMC for advanced-node wafers)",
+      "strength": "critical",
+      "hypothesis": "If TSM restricts CoWoS advanced packaging or 3nm/2nm wafer allocation to MRVL, then MRVL will face shipment delays and gross margin pressure within 1-2 quarters.",
+      "source": "Marvell FY2026 Form 10-K (for FY ended Jan 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Outsourced semiconductor assembly and test (OSAT) supplier providing advanced IC packaging and testing for MRVL's data center and networking chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMKR experiences advanced packaging capacity bottlenecks or yield issues, then MRVL backend lead times will lengthen within 1-2 quarters.",
+      "source": "Marvell FY2026 Form 10-K & Semiconductor OSAT Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Major OSAT partner (ASE Technology Holding) providing backend IC assembly, advanced packaging, and testing services for MRVL networking and compute silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASX raises advanced packaging pricing or faces substrate/capacity constraints, then MRVL cost of goods sold will increase within 1-2 quarters.",
+      "source": "Marvell FY2026 Form 10-K & OSAT Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Supplies High Bandwidth Memory (HBM) and enterprise DRAM integrated and co-qualified alongside MRVL's custom AI XPUs and memory interface controllers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MU faces HBM3e/HBM4 supply shortages, then MRVL custom AI accelerator rack shipments will be gated within 1-2 quarters.",
+      "source": "Marvell Custom Silicon Ecosystem & HBM Integration Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary rival in a ~95% duopoly for hyperscaler custom AI ASICs (~60-70% AVGO vs ~30-40% MRVL) as well as 800G/1.6T PAM4 optical DSPs and Ethernet switches.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AVGO wins next-generation custom XPU sockets at GOOGL or META at MRVL's expense, then MRVL's long-term custom silicon pipeline growth will slow within 2-4 quarters.",
+      "source": "2025-2026 Custom AI ASIC & Optical DSP Market Share Analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes against MRVL-enabled hyperscaler custom XPUs and Ethernet/optical fabrics via merchant GPUs and InfiniBand, though MRVL also joined NVDA's NVLink Fusion ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVDA merchant GPUs and InfiniBand capture higher hyperscaler capex share over custom ASICs and Ethernet, then MRVL Data Center growth will moderate within 2-3 quarters.",
+      "source": "Nvidia Computex NVLink Fusion Announcement (May 2025) & 2026 AI Infrastructure Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies custom HDD controller SoCs, read/write channels, and preamplifiers for Western Digital's enterprise and nearline hard disk drives.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WDC nearline enterprise HDD unit shipments rebound or contract sharply, then MRVL storage controller revenue will move in tandem within 1 quarter.",
+      "source": "Marvell Storage Product Disclosures & Industry Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies preamplifiers and legacy/collaborative HDD silicon components, though Seagate designs much of its enterprise HDD SoC silicon internally or via Broadcom.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If STX shifts additional preamplifier or controller designs in-house, then MRVL storage segment revenue will face incremental headwinds within 2-4 quarters.",
+      "source": "Storage Industry Component Breakdowns (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies high-speed Ethernet switch silicon (Teralynx) and connectivity components used in Celestica's open-architecture 800G/1.6T white-box AI data center switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CLS ramps 1.6TbE DS6000/DS6005 AI switch deliveries to hyperscalers, then MRVL Teralynx switch silicon shipments will increase within 1-2 quarters.",
+      "source": "Celestica 1.6TbE Switch Announcements & Marvell Teralynx Releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Precision optical contract manufacturer assembling 800G and 1.6T optical transceivers that incorporate MRVL's PAM4 optical DSPs for hyperscale networks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FN experiences component or yield bottlenecks on 1.6T optical module assembly, then MRVL optical DSP revenue recognition will be delayed within 1 quarter.",
+      "source": "Optical Interconnect Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies EDA software, multi-physics signoff tools, and certified 3nm/2nm design flows used by MRVL to tape out custom AI ASICs and 224G SerDes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CDNS delays certified 2nm PDK/EDA tool updates for TSMC nodes, then MRVL next-generation custom silicon tape-outs could slip within 2-3 quarters.",
+      "source": "Marvell 2nm/3nm Platform Releases & Cadence Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Expansion candidate: MRVL announced an all-stock agreement on Nov 1-2, 2026 to acquire Lumentum ($115B implied EV, expected close 1H 2028) to combine DSPs/switches with lasers and OCS.",
+      "revenue_exposure": "unknown (combined entity targets >$22B FY2028 revenue and $1B+ cost synergies)",
+      "strength": "critical",
+      "hypothesis": "If regulators block or delay the MRVL-LITE merger beyond 1H 2028, then MRVL's vertically integrated optical-electrical roadmap will face execution delays within 4-6 quarters.",
+      "source": "Marvell & Lumentum Definitive Merger Agreement / Form 8-K (Nov 1-2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate: Critical EDA software and interface IP (PCIe, UCIe, SerDes) vendor supporting MRVL's 3nm and 2nm custom silicon tape-outs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SNPS raises EDA/IP licensing fees on advanced 2nm/3nm nodes, then MRVL R&D operating expenses will increase within 2-4 quarters.",
+      "source": "Marvell 2nm/3nm Platform & EDA Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Expansion candidate: Major enterprise and cloud networking OEM customer integrating MRVL's optical DSPs, PHYs, and data center connectivity silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CSCO accelerates AI data center Ethernet and optical transport orders, then MRVL carrier/enterprise networking revenue will strengthen within 1-2 quarters.",
+      "source": "Telecom & Data Center Networking Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Expansion candidate: Key 5G RAN customer utilizing MRVL's 5nm OCTEON and OCTEON Fusion baseband processors inside Nokia ReefShark chipsets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NOK global 5G RAN capital spending remains depressed, then MRVL Communications and Other revenue will stay subdued within 1-2 quarters.",
+      "source": "Marvell 5G RAN / Nokia ReefShark Disclosures & Q3 FY27 Results (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Direct competitor in AI data center connectivity, competing against MRVL in low-power optical DSPs, retimers, and short-reach interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CRDO gains market share in 800G/1.6T optical DSPs at major hyperscalers, then MRVL electro-optics gross margins or share will face pressure within 2-4 quarters.",
+      "source": "AI Data Center Connectivity Market Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In MRVL's FY2026 Form 10-K (ended Jan 31, 2026), Customer A accounted for 14% of net revenue (up from 13% in FY2025) and Distributor A accounted for 37% of net revenue (up from 34% in FY2025). Data Center reached 84% of total revenue in Q3 FY2027 ($2.65B of $3.155B), heavily concentrated among a small number of US hyperscalers (AMZN, GOOGL, MSFT, META) backed by multi-year custom silicon warrant agreements with AMZN and GOOGL.",
+  "key_risks": [
+    "Extreme foundry and advanced packaging concentration at TSMC (TSM) in Taiwan for 5nm/3nm/2nm wafers and CoWoS capacity, creating geopolitical and allocation risks.",
+    "High customer and distributor concentration (Customer A at 14% and Distributor A at 37% of FY2026 net revenue) plus warrant-linked hyperscaler dependence.",
+    "Intense competitive pressure from Broadcom (AVGO) in custom AI ASICs and optical DSPs, as well as Nvidia (NVDA) merchant GPUs and proprietary fabrics.",
+    "Regulatory and integration execution risk on the pending $115B all-stock acquisition of Lumentum (LITE), which is not expected to close until 1H 2028.",
+    "Product roadmap and capex volatility at hyperscalers, exemplified by MRVL's late-2026 cancellation of dedicated UALink switches as customers pivoted to Ethernet."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:40:00"
+  }
+}

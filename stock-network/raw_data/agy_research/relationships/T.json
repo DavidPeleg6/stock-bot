@@ -1,0 +1,250 @@
+{
+  "ticker": "T",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Corning supplies optical fiber, cable, and Evolv connectivity hardware essential for AT&T's fiber-to-the-home expansion toward 60 million locations by 2030.",
+      "revenue_exposure": "unknown (>$3B multi-year Sept 2026 contract + >$1B Oct 2024 contract vs. GLW FY2025 net sales of $15.63B)",
+      "strength": "critical",
+      "hypothesis": "If Corning experiences optical fiber manufacturing delays at its North Carolina facilities, then AT&T's quarterly fiber location passings will fall short of its 2030 buildout run-rate within 1-2 quarters.",
+      "source": "AT&T & Corning Press Release (Sept 29, 2026) and Corning Form 10-K (FY2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ciena supplies high-capacity optical transport systems for AT&T's core fiber backbone, including 1.6 Tbps single-carrier wavelength deployments.",
+      "revenue_exposure": "~10.5% of CIEN revenue (Ciena annual filings)",
+      "strength": "strong",
+      "hypothesis": "If AT&T slows long-haul optical backbone upgrades following its Lumen fiber integration, then Ciena's North American telecom service provider revenue will decelerate within 2 quarters.",
+      "source": "Ciena & AT&T 1.6 Tbps Trial Announcement (2025) and Ciena Annual Report",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia provides AT&T's IMS Voice Core, VoNR software, and Nokia Cloud Platform under a multi-year expansion despite AT&T phasing out Nokia RAN radios.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T accelerates migration of legacy voice traffic onto Nokia's Cloud Platform VoNR stack, then Nokia's Network Infrastructure and Cloud & Network Services margins in North America will improve within 2-3 quarters.",
+      "source": "Nokia Press Release (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "AT&T purchases and resells Apple iPhones to wireless subscribers via installment plans, anchoring its $24.49B FY2025 equipment revenue and postpaid upgrades.",
+      "revenue_exposure": "unknown (major contributor to T's $24.49B FY2025 equipment revenue)",
+      "strength": "critical",
+      "hypothesis": "If Apple's flagship iPhone launch experiences supply constraints or delayed AI feature rollouts, then AT&T's Q4 equipment revenue and postpaid phone upgrade rate will decline year-over-year within 1 quarter.",
+      "source": "AT&T FY2025 Form 10-K (filed Feb 9, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as AT&T's preferred cloud for non-network workloads, hosts parts of its 5G core, and powers the AT&T IoT Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T expands enterprise adoption of the Azure-hosted AT&T IoT Marketplace, then Microsoft's telecom vertical Azure consumption will grow measurably within 2-4 quarters.",
+      "source": "Ericsson/AT&T IoT Marketplace Release (Oct 2025) and Microsoft/AT&T Cloud Alliance",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud provides Gemini Enterprise for CX and BigQuery powering AT&T's internal AskAT&T AI hub, while AT&T also retails Google Pixel devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T scales Gemini Enterprise for CX across additional call-center workflows, then AT&T's customer care operating expenses per subscriber will decline within 2-3 quarters.",
+      "source": "Google Cloud Customer Case Study (2025-2026) and AT&T Device Promotions",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AT&T Business and AWS jointly offer AWS Interconnect - last mile with AT&T to give enterprises dedicated, resilient private connectivity for AI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise demand for private last-mile AI data transport onto AWS accelerates, then AT&T Business fiber and dedicated cloud-interconnect revenues will rise within 2-4 quarters.",
+      "source": "AT&T Business Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AT&T uses Oracle Cloud Infrastructure to host large-scale corporate databases and Oracle Fusion Cloud ERP and supply chain applications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T consolidates newly acquired Lumen Mass Markets billing systems onto Oracle Cloud Infrastructure, then Oracle's OCI enterprise database consumption will increase within 2-3 quarters.",
+      "source": "Fierce Network Cloud Infrastructure Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "AT&T partners with Cisco (Mobility Services Platform and AI Grid) and Nvidia to deliver low-latency Edge AI and IoT connectivity for industrial enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If industrial enterprises adopt AT&T-Cisco-Nvidia Edge AI deployments, then AT&T's enterprise IoT connectivity ARPU will expand within 3-4 quarters.",
+      "source": "AT&T Edge AI Initiative Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Nvidia provides accelerated computing infrastructure integrated with AT&T's IoT core and Cisco's AI Grid for real-time enterprise edge AI inference.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia's enterprise edge GPU supply tightens due to hyperscaler demand, then AT&T's commercial rollout of Edge AI managed services will experience deployment delays within 1-2 quarters.",
+      "source": "AT&T Edge AI Initiative Press Release (2025-2026) and AT&T FY2025 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Dell supplies Open RAN server infrastructure and hardware supporting AT&T's network virtualization and live Open Telco AI (OTel 2.0) workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T accelerates Open RAN cell-site modernization beyond current targets, then Dell's telecom-grade server orders will increase within 1-2 quarters.",
+      "source": "AT&T Open RAN Ecosystem Updates & RCR Wireless (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Intel Xeon 6 SoCs power AT&T's virtualized Cloud RAN stack, enabling AI-native link adaptation and higher spectral efficiency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel delays next-generation Xeon 6 SoC shipments for telecom workloads, then AT&T's Cloud RAN virtualization milestones with Ericsson will slip within 2 quarters.",
+      "source": "Ericsson & AT&T MWC Cloud RAN Showcase (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AMD supplies compute silicon alongside Dell for AT&T's live Open Telco AI (OTel 2.0) production deployments to lower AI inference costs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AT&T expands OTel 2.0 inference workloads across additional network operations centers, then AMD's enterprise server CPU/GPU adoption in telecom will increase within 2-4 quarters.",
+      "source": "RCR Wireless OTel 2.0 Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "AT&T licenses Broadcom's VMware enterprise virtualization software following their late-2024 licensing settlement, while evaluating long-term workload restructuring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T migrates legacy VMware workloads to alternative cloud-native platforms after its settlement term, then Broadcom's telecom software renewal value with AT&T will decline within 4 quarters.",
+      "source": "TheStreet / Industry Reporting on Broadcom-AT&T VMware Settlement (2024-2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Palo Alto Networks powers AT&T Dynamic Defense, embedding AI-driven zero-trust threat prevention into AT&T's enterprise network offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of AT&T Dynamic Defense grows among mid-market and Fortune 500 clients, then Palo Alto Networks' SASE/network security billings through telecom channels will rise within 2-3 quarters.",
+      "source": "AT&T Cybersecurity & Palo Alto Networks Product Page (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce Customer 360, MuleSoft, Data Cloud, and Agentforce form AT&T's core CRM and AI-assisted retail upgrade platform across stores and call centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T's Agentforce retail deployment reduces in-store upgrade transaction times, then AT&T's Mobility customer churn and retail sales productivity will improve within 2 quarters.",
+      "source": "Salesforce Customer Story / Light Reading (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ericsson is AT&T's primary RAN vendor and systems integrator under a $14B multi-year Open RAN modernization contract replacing legacy Nokia gear.",
+      "revenue_exposure": "25.9% of ERIC revenue (Ericsson FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If AT&T trims wireless capex or slows Open RAN cell-site conversions in 2027, then Ericsson's Networks segment revenue and Americas sales will contract materially within 1-2 quarters.",
+      "source": "Ericsson FY2025 Form 20-F and AT&T Open RAN Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASTS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "AST SpaceMobile partners with AT&T to provide direct-to-cell satellite broadband over AT&T spectrum, completing the first live ground-to-satellite handoff in Oct 2026.",
+      "revenue_exposure": "unknown (pre-commercial / early beta stage)",
+      "strength": "strong",
+      "hypothesis": "If AST SpaceMobile experiences launch or Block 2 BlueBird satellite deployment delays, then AT&T's commercial direct-to-cell service launch will trail T-Mobile's Starlink offering within 2-4 quarters.",
+      "source": "AT&T Press Release (Oct 2026) and SatNews (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Verizon is AT&T's primary national rival across postpaid wireless, enterprise telecom, and converged fiber/fixed wireless broadband.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Verizon intensifies postpaid phone promotional subsidies or fixed wireless pricing, then AT&T's Mobility EBITDA margins or net subscriber additions will face pressure within 1-2 quarters.",
+      "source": "AT&T FY2025 Form 10-K (filed Feb 9, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "T-Mobile US competes aggressively against AT&T in 5G wireless, FWA broadband, and satellite-to-cell via Starlink, bolstered by UScellular integration.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If T-Mobile gains broader commercial traction with Starlink direct-to-device before AST SpaceMobile reaches continuous coverage, then AT&T's rural wireless market share will erode within 2-4 quarters.",
+      "source": "AT&T FY2025 Form 10-K (filed Feb 9, 2026) and Industry Reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SATS",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "AT&T agreed in Aug 2025 to acquire 50 MHz of 3.45 GHz and 600 MHz spectrum from EchoStar for ~$23B (FCC approved May 2026) to expand 5G and FWA capacity.",
+      "revenue_exposure": "~$23B one-time asset sale (FCC approved May 2026)",
+      "strength": "strong",
+      "hypothesis": "If AT&T deploys the acquired 3.45 GHz EchoStar spectrum across its Ericsson Open RAN sites on schedule, then AT&T's fixed wireless access (AT&T Internet Air) subscriber additions will accelerate within 2-3 quarters.",
+      "source": "AT&T Press Release (Aug 2025) and FCC Approval (May 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "AT&T's $125.65B FY2025 revenue is highly fragmented across ~120M U.S. wireless subscribers, consumer fiber households, and enterprise/government clients, with no single customer posing a material concentration risk (FY2025 Form 10-K). Conversely, AT&T creates significant customer concentration for key network suppliers, notably representing 25.9% of Ericsson's FY2025 net sales and ~10.5% of Ciena's annual revenue.",
+  "key_risks": [
+    "Hyperscaler AI capex pressuring global supply chains for semiconductors and critical network components (AT&T FY2025 Form 10-K, Item 1A).",
+    "Vendor concentration in the $14B Ericsson Open RAN transition and multi-year >$3B Corning fiber buildout.",
+    "Elevated capital intensity ($20.84B FY2025 capex; $22.02B including vendor financing) alongside large M&A and spectrum commitments ($23B EchoStar spectrum, $5.75B Lumen Mass Markets fiber).",
+    "Intense wireless and broadband competition from Verizon, T-Mobile (UScellular integration and Starlink D2D), and cable MVNOs (Comcast, Charter).",
+    "Dependence on third-party handset ecosystems (Apple iPhone, Samsung Galaxy) to sustain $24.49B in annual equipment revenue and low postpaid churn."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:21:00",
+    "seconds": 99
+  }
+}

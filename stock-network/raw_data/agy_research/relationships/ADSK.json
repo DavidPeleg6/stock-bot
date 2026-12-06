@@ -1,0 +1,105 @@
+{
+  "ticker": "ADSK",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD Synnex is Autodesk's largest distributor; share of Autodesk revenue fell to 14% in FY2026 from 33% (FY2025) and 39% (FY2024) under the new transaction model.",
+      "revenue_exposure": "14% of ADSK revenue (FY2026, year ended 2026-01-31, 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Autodesk's direct share of revenue rises above 70% in FY2027, then TD Synnex-sourced share of ADSK revenue falls below 10% within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Business: distribution; Risk Factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Autodesk relies on Amazon Web Services for hosting of cloud-based products; a strategic collaboration agreement was signed June 2026 with Fusion sold via AWS Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS suffers a multi-hour regional outage, then Autodesk cloud product availability degrades the same day.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Business; Risk Factors); Autodesk/AWS strategic collaboration announcement 2026-06",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PTC named as primary global competitor; Autodesk explored but dropped a 2025 bid to acquire PTC. PTC agreed in Oct 2026 to be acquired by Schneider Electric.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Schneider-PTC deal closes (expected by Q3 2027), then Autodesk faces a better-capitalised CAD/PLM competitor in manufacturing, with Autodesk net new manufacturing ARR growth slowing within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition); Digital Engineering 24/7 2025 (Autodesk ends PTC pursuit); evertiq 2026-10-05",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dassault Systemes (incl. SolidWorks) named as primary global competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dassault gains CAD seats vs Autodesk Fusion, then Autodesk design-segment subscription growth decelerates within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe named as primary global competitor (media and entertainment/design tools).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Adobe bundles 3D/video generative AI into Creative Cloud at no extra cost, then Autodesk M&E segment growth slows within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle (Aconex/construction cloud) named as competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle wins large construction-cloud platform deals, then Autodesk Construction Cloud bookings growth slows within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens PLM named as primary global competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens Digital Industries Software growth exceeds 12% YoY, then Autodesk manufacturing share loss accelerates within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bentley Systems (BSY, US-listed) named as primary competitor in infrastructure design.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bentley outgrows Autodesk in infrastructure subscriptions, then Autodesk AEC growth decelerates within 4 quarters.",
+      "source": "Autodesk FY2026 10-K filed 2026-03-03 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "TD Synnex 14% of FY2026 revenue (33% FY2025, 39% FY2024) as Autodesk moves to a direct 'new transaction model' (63% direct in FY2026 vs 42% FY2025); no other customer >=10%. ~1,170 resellers/distributors worldwide. Hexagon, Nemetschek, Trimble, Procore, MSC and 3D Systems also named as competitors (non-universe; Nemetschek/Hexagon are non-US-ordinary listings; TRMB and PCOR are US-listed).",
+  "key_risks": [
+    "Transition to new transaction model / channel disruption",
+    "AI-driven design disruption of seat-based pricing",
+    "AWS hosting dependency",
+    "Schneider-owned PTC strengthens a manufacturing competitor"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

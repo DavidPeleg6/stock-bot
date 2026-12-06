@@ -1,0 +1,283 @@
+{
+  "ticker": "SNX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Distributes Apple endpoint hardware (Mac, iPad, iPhone) to commercial and retail channels as SNX's largest single vendor.",
+      "revenue_exposure": "unknown (~12% of SNX revenue, ~$7.5B in FY2025 per SNX FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple reduces commercial channel distributor rebates or shifts enterprise Mac fulfillment direct, then SNX endpoint solutions revenue growth and gross margin will decelerate within two quarters.",
+      "source": "TD SYNNEX FY2025 Form 10-K (filed January 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Distributes HP Inc. commercial PCs, printers, and imaging supplies across global IT reseller channels.",
+      "revenue_exposure": "unknown (~10% of SNX revenue in FY2025 per SNX FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If HP Inc. commercial AI PC unit shipments grow more than 10% year-over-year, then SNX Endpoint Solutions billings will expand by at least mid-single digits within two quarters.",
+      "source": "TD SYNNEX FY2025 Form 10-K (filed January 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Serves as a select global distribution partner for the full HPE compute, storage, hybrid cloud, and networking portfolio across 37+ countries.",
+      "revenue_exposure": "unknown (<10% of SNX revenue)",
+      "strength": "strong",
+      "hypothesis": "If HPE enterprise server and GreenLake hybrid cloud orders accelerate, then SNX Advanced Solutions billings will see corresponding sequential growth within one to two quarters.",
+      "source": "TD SYNNEX Global Distribution Expansion Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Distributes Dell Technologies client devices, PowerEdge servers, and storage as Dell steers smaller commercial partners toward distribution.",
+      "revenue_exposure": "unknown (<10% of SNX revenue)",
+      "strength": "strong",
+      "hypothesis": "If Dell continues shifting mid-market and transactional commercial partner fulfillment from direct to distribution, then SNX Advanced Solutions market share will increase within two quarters.",
+      "source": "TD SYNNEX FY2025 Form 10-K and Dell Partner Program Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Distributes Cisco enterprise networking, cybersecurity, and collaboration hardware and software as Cisco's Global and Americas Distributor of the Year.",
+      "revenue_exposure": "unknown (<10% of SNX revenue)",
+      "strength": "strong",
+      "hypothesis": "If Cisco enterprise campus networking and security product orders rebound, then SNX Advanced Solutions networking revenue will rise within one to two quarters.",
+      "source": "TD SYNNEX Cisco Partner Summit Announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Distributes Microsoft Windows/AI PCs, Azure cloud subscriptions, and Copilot/security software via Destination AI enablement programs.",
+      "revenue_exposure": "unknown (<10% of SNX revenue)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Windows 11 enterprise refresh and SMB Copilot adoption accelerate, then SNX software and cloud gross billings will outpace overall IT distribution growth within two quarters.",
+      "source": "TD SYNNEX Q3 FY2026 Earnings Call & Microsoft Partner Announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Distributes NVIDIA GPUs and accelerated computing platforms (including HGX and NVL72 architectures) for enterprise AI factories and Hyve rack builds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA data center GPU supply allocation to enterprise channel and ODM rack integrators tightens, then SNX Hyve and Advanced Solutions AI server billings will be constrained within one quarter.",
+      "source": "TD SYNNEX Q3 FY2026 Earnings Call Transcript (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies custom hyperscale server and rack manufacturing via Hyve Solutions (serving all top 5 U.S. hyperscalers) and distributes AWS cloud solutions.",
+      "revenue_exposure": "unknown (one unnamed customer was 11% of SNX revenue in FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Amazon AWS increases data center capital expenditure on custom AI and compute racks, then SNX Hyve Solutions gross billings and working capital requirements will increase within one to two quarters.",
+      "source": "TD SYNNEX Q3 FY2026 Earnings Release & CRN Hyve Report (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners as Google Cloud Distribution Market Reach Partner of the Year to scale cloud and AI software, alongside Hyve hyperscale infrastructure ties.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud expands channel-led enterprise AI and Workspace adoption, then SNX cloud marketplace billings will grow sequentially within two quarters.",
+      "source": "TD SYNNEX Partner Recognition & Q3 FY2026 Earnings Call (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Distributes Broadcom's VMware virtualization/cloud software and Symantec/Carbon Black cybersecurity portfolios across North America and Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom further restricts direct VMware partner tiers and consolidates distribution, then SNX European and Americas software billings will experience heightened renewal volatility within two quarters.",
+      "source": "TD SYNNEX Broadcom/VMware Distribution Expansion Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Distributes Arista Networks client-to-cloud data center switching and AI-ready networking architectures across Europe and channel partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista Networks expands enterprise AI data center switching sales in EMEA, then SNX European networking distribution revenue will grow within two quarters.",
+      "source": "TD SYNNEX Arista Networks Partnership Expansion Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Distributes Vertiv critical power, racks, and thermal/liquid cooling infrastructure for high-density AI data centers via SNX Advanced Solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv enterprise AI data center power and cooling backlog converts to channel shipments, then SNX data center infrastructure attach rates will increase within two quarters.",
+      "source": "TD SYNNEX Vertiv Partner Program Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Distributes Intel client and Xeon server CPUs, data center building blocks, and storage controllers through Global Computing Components.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel commercial client CPU shipments recover on corporate PC refreshes, then SNX Global Computing Components volume will rise within one to two quarters.",
+      "source": "TD SYNNEX & Intel Partner Alliance Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Distributes AMD EPYC server processors, Ryzen commercial/desktop CPUs, and graphics components to system builders and VARs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD gains further server CPU market share with EPYC in enterprise channels, then SNX component distribution mix will shift toward AMD within two quarters.",
+      "source": "TD SYNNEX Global Computing Components Line Card (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Distributes Micron DDR5 server memory and enterprise SSDs optimized for AI and cloud data center infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron DRAM and enterprise NAND contract prices rise more than 10% sequentially, then SNX component distribution revenue and inventory carrying values will increase within one quarter.",
+      "source": "TD SYNNEX & Micron Authorized Distributor Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Distributes Seagate high-capacity enterprise HDDs (including 30TB Mozaic3+ HAMR drives) and Exos storage systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Seagate HAMR high-capacity drive supply expands to enterprise storage resellers, then SNX storage component billings will grow within two quarters.",
+      "source": "TD SYNNEX Seagate Storage Promotion & Line Card (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Distributes Western Digital enterprise/client HDDs, SSDs, and NAS storage solutions across regional IT channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Western Digital enterprise nearline HDD demand softens, then SNX storage component revenue will decelerate within one to two quarters.",
+      "source": "TD SYNNEX Hardware Line Card (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Distributes Oracle Database AI, cloud infrastructure, and public sector software via SNX and subsidiary DLT Solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. federal and public sector spending on Oracle cloud and database modernization accelerates, then SNX DLT Solutions public sector billings will increase within two quarters.",
+      "source": "TD SYNNEX Solution Days & DLT Solutions Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Distributes Supermicro server systems and pre-configured Ready to Ship data center bundles to channel partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro experiences server delivery delays or margin pressure in enterprise channels, then SNX may shift channel server fulfillment toward HPE or Dell within one to two quarters.",
+      "source": "TD SYNNEX Supermicro Ready to Ship Announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly as the closest global broadline IT and cloud distributor peer across hardware, software, and digital marketplaces.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Ingram Micro aggressively discounts broadline IT hardware or cloud marketplace fees to gain share, then SNX gross margins will compress within two quarters.",
+      "source": "TD SYNNEX FY2025 Form 10-K & Industry Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in enterprise computing solutions (ECS), cloud infrastructure, and electronic components distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arrow Electronics expands its enterprise computing solutions vendor roster in EMEA or North America, then SNX Advanced Solutions growth in overlapping segments will face pricing pressure within two quarters.",
+      "source": "IT Distribution Industry Peer Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in global electronic components and embedded semiconductor distribution against SNX's Global Computing Components division.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Avnet experiences an inventory digestion cycle in semiconductor components, then SNX component distribution margins will face similar cyclical headwinds within two quarters.",
+      "source": "IT & Component Distribution Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies IT hardware, software, and cloud solutions to downstream value-added reseller CDW for corporate, government, and education end-customers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CDW reports weaker corporate or public sector IT hardware demand, then SNX North American Endpoint and Advanced Solutions billings will slow within one quarter.",
+      "source": "IT Channel Supply Chain Filings & Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Acts as IBM and Red Hat's leading global value-added distributor, contributing ~$4B to IBM revenue and expanding into 20 new countries in 2026.",
+      "revenue_exposure": "unknown (~$4B of IBM global revenue per 2026 press reports)",
+      "strength": "strong",
+      "hypothesis": "If IBM Red Hat and Select Blue AI software adoption accelerates across the 20 newly added APAC, EMEA, and LATAM countries, then SNX international software gross billings will expand within two to three quarters.",
+      "source": "TD SYNNEX IBM Distribution Expansion Press Release (August 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per TD SYNNEX's FY2025 Form 10-K (filed January 27, 2026), one unnamed customer accounted for 11% of consolidated net revenue in FY2025 (down from 12% in FY2024, and 11% in FY2023), while no single customer represented 10% or more of consolidated accounts receivable at year-end. On the supplier side, vendor concentration is higher: Apple products represented 12% and HP Inc. represented 10% of SNX's consolidated FY2025 revenue ($62.51B).",
+  "key_risks": [
+    "High vendor concentration with Apple (12% of FY2025 revenue) and HP Inc. (10% of FY2025 revenue) under non-exclusive, short-term, terminable distribution agreements.",
+    "Customer concentration with a single unnamed customer representing 11% of FY2025 revenue alongside hyperscale customer concentration in the rapidly scaling Hyve Solutions segment.",
+    "Working capital intensity and free cash flow consumption during rapid Hyve hyperscale AI rack scaling (Hyve billings surged 117% YoY to $7.0B in Q3 FY2026).",
+    "Dependence on third-party supplier finance programs and credit facilities to manage liquidity and cash conversion cycles amid higher interest rates or credit tightening.",
+    "Thin operating margins typical of wholesale IT distribution, exposing earnings to vendor rebate changes, OEM direct-fulfillment shifts, and price competition from peers such as INGM and ARW."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:10:11",
+    "seconds": 108
+  }
+}

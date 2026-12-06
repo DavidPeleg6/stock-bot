@@ -1,0 +1,84 @@
+{
+  "ticker": "BHE",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMAT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Applied Materials is Benchmark's largest customer; Benchmark builds subsystems/electronics for semiconductor capital equipment.",
+      "revenue_exposure": "14% of BHE sales in 2025 and 2024, 12% in 2023 (10-K); about $370M of $2.66B",
+      "strength": "critical",
+      "hypothesis": "If Applied Materials cuts WFE-related outsourced orders 20%, then Benchmark Semi-Cap sector revenue falls at least 10% YoY within 2 quarters.",
+      "source": "Benchmark 10-K filed 2026-02-24 (customer concentration note)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large EMS peer competing for medical, A&D, industrial and computing programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Jabil wins a major BHE program, then Benchmark sector revenue growth lags peers within 4 quarters.",
+      "source": "Benchmark 10-K competition section; EMS peer set",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FLEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EMS peer in industrial, medical and computing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Flex wins a major BHE program, then Benchmark revenue lags within 4 quarters.",
+      "source": "Benchmark 10-K competition section; EMS peer set",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "High-mix EMS peer with overlapping A&D, medical, semi-cap and industrial end markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sanmina outgrows BHE by 5+ points in A&D/medical, then BHE is losing share within 4 quarters.",
+      "source": "Benchmark 10-K competition section; EMS peer set",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EMS/HPC peer overlapping in advanced computing and communications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Celestica AI/HPC revenue grows >30% YoY while BHE AC&C is flat, then share is shifting within 3 quarters.",
+      "source": "Benchmark 10-K competition section; EMS peer set",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLXS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Plexus competes in A&D, medical and industrial high-mix EMS (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Plexus wins A&D programs, then BHE A&D growth slows within 4 quarters.",
+      "source": "Benchmark 10-K competition section; EMS peer set",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Ten largest customers were 51% of 2025 sales (50% 2024, 52% 2023); Applied Materials alone 14%. Sales $2.66B in 2025. Components bought via distributors, not named in the 10-K, so no supplier links are asserted. Five sectors: AC&C, A&D, industrial, medical, semi-cap.",
+  "key_risks": [
+    "Applied Materials concentration (14%)",
+    "Top-10 customers 51% of sales",
+    "Semi-cap cyclicality",
+    "Component shortages/tariffs",
+    "Thin EMS margins"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

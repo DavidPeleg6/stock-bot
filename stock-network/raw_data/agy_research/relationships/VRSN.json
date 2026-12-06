@@ -1,0 +1,107 @@
+{
+  "ticker": "VRSN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "GDDY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "VeriSign supplies wholesale .com and .net domain registrations and renewals to GoDaddy, the world's largest ICANN-accredited retail registrar.",
+      "revenue_exposure": "unknown (VRSN FY2025 10-K discloses its largest unnamed customer at ~31% of 2025 revenue, down from ~32% in 2024 and 2023; GoDaddy's 10-K notes heavy reliance on VeriSign)",
+      "strength": "critical",
+      "hypothesis": "If VeriSign executes a permitted wholesale .com price increase, then GoDaddy's domain gross margins will compress unless retail prices are raised within 2 quarters.",
+      "source": "VeriSign FY2025 Form 10-K (filed Feb 5, 2026) and GoDaddy Form 10-K, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "VeriSign supplies wholesale .com and .net domain registry services to Amazon Route 53, an ICANN-accredited registrar, while Amazon's e-commerce marketplace also acts as an alternative online presence channel.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Route 53 expands developer domain promotions and cloud bundling, then VeriSign's new .com/.net registration additions will increase measurably within 1-2 quarters.",
+      "source": "VeriSign FY2025 Form 10-K (filed Feb 5, 2026) and AWS Route 53 documentation, https://www.verisign.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google operates competing gTLD registries (such as .app and .dev) and influences domain monetization and search-driven registration demand via Google Search and ad networks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Search materially reduces organic visibility or ad-placement payouts for parked/monetized domains, then VeriSign's .com/.net renewal rate will decline within 2-4 quarters.",
+      "source": "VeriSign FY2025 Form 10-K (filed Feb 5, 2026), Item 1A Risk Factors & Competition, https://www.verisign.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft competes indirectly for online presence and ad-monetization traffic via Bing and offers cloud-native enterprise DNS via Azure DNS.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft Bing changes advertiser compensation policies for domain-based properties, then speculative .com/.net domain renewals at VeriSign will soften within 2-4 quarters.",
+      "source": "VeriSign FY2025 Form 10-K (filed Feb 5, 2026), Item 1A Risk Factors, https://www.verisign.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "VeriSign supplies wholesale .com and .net registry access to Tucows, a major publicly traded wholesale and retail ICANN-accredited domain registrar.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tucows' wholesale domain registrar volume contracts by >5% YoY, then VeriSign's quarterly new .com/.net registration growth will decelerate within 1 quarter.",
+      "source": "VeriSign Q3 2026 Earnings Release (Oct 22, 2026) & Registry-Registrar Model Disclosures, https://www.verisign.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WIX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "VeriSign supplies wholesale .com and .net domain registrations to Wix, an ICANN-accredited registrar that bundles domains into SMB website-building subscriptions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wix's net new premium website subscriptions accelerate due to AI site-building adoption, then VeriSign's .com/.net new registration additions will rise within 1-2 quarters.",
+      "source": "VeriSign Q3 2026 Earnings Release (Oct 22, 2026), https://www.verisign.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare competes in Managed DNS and edge infrastructure while also operating Cloudflare Registrar, an ICANN-accredited at-cost registrar that sources .com/.net domains wholesale from VeriSign.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cloudflare Registrar captures significant retail share by offering zero-markup .com renewals, then traditional registrars' promotional marketing spend for .com will shift within 2-4 quarters.",
+      "source": "VeriSign FY2025 Form 10-K (filed Feb 5, 2026) & Cloudflare Registrar documentation",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai competes with VeriSign in enterprise-grade Managed DNS, edge security, and high-availability traffic routing infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Akamai bundles aggressive enterprise DNS pricing with CDN/security renewals, then VeriSign's non-registry enterprise DNS/security opportunities will face pricing pressure within 2-4 quarters.",
+      "source": "Industry competitive analysis & VeriSign FY2025 Form 10-K (filed Feb 5, 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Feb 5, 2026; total revenue $1,656.6M), VeriSign disclosed that its largest unnamed customer accounted for approximately 31% of total revenues in 2025 (vs. ~32% in 2024 and 2023). VeriSign states that losing this customer would not have a material adverse effect because end-user registrants would likely transfer their .com/.net domains to other ICANN-accredited registrars.",
+  "key_risks": [
+    "Regulatory and pricing constraints under the NTIA Cooperative Agreement for .com and ICANN Registry Agreements for .com/.net",
+    "High registrar channel concentration, with a single unnamed registrar representing ~31% of FY2025 revenue",
+    "Substitution from alternative gTLDs/ccTLDs (e.g., Google Registry) and closed e-commerce or social platforms (Amazon, Google, Microsoft) bypassing standalone domains",
+    "Sensitivity of domain renewal rates to search and online advertising monetization changes at Google and Bing",
+    "Operational and cybersecurity risk across VeriSign's proprietary data centers (Dulles/Ashburn VA, New Castle DE) and global root name server infrastructure"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:49:17",
+    "seconds": 96
+  }
+}

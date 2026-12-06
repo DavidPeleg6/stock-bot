@@ -1,0 +1,282 @@
+{
+  "ticker": "ARM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Apple licenses Arm architecture under a multi-decade agreement extending past 2040 for its A-series mobile and M-series Mac processors, anchoring Arm's client ecosystem.",
+      "revenue_exposure": "<5% of ARM revenue (estimated under $0.30/device legacy contract rate)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts a flagship Mac or iPhone auxiliary controller off Arm architecture, then Arm's client royalty growth will decelerate by >200 bps within 4 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Tom's Hardware (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "NVIDIA licenses Arm architecture for its Grace and next-generation Vera data center CPUs, pairing them via NVLink-C2C with Blackwell and Rubin GPUs as AI supercomputing head nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA's Vera Rubin rack shipments miss consensus by >15% in a fiscal year, then Arm's data center royalty revenue growth will slow materially within 2 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Arm investor materials (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "AWS licenses Arm Neoverse IP for custom Graviton4 and Graviton5 server CPUs, which also serve as host processors for AWS Trainium3 AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS increases Graviton5 share of new EC2 general-purpose instances by >10 percentage points, then Arm's infrastructure royalty share will rise measurably within 3 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Arm cloud infrastructure updates (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Microsoft licenses Arm Neoverse N2 and V3 IP for its Azure Cobalt 100 and 3nm Cobalt 200 (up to 132-core) custom cloud CPUs, alongside Windows-on-Arm PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft expands Azure Cobalt 200 deployment across >25% of new general-purpose Azure VMs, then Arm's CSS and v9 infrastructure royalty mix will increase within 4 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Arm infrastructure disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Google licenses Arm Neoverse IP for its custom Axion cloud CPUs (C4A/N4A) and anchors Arm's mobile royalty pool via the Android smartphone ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google migrates >20% of internal search and cloud database workloads onto Axion C4A/N4A instances, then Arm's hyperscaler royalty revenue will accelerate within 4 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Arm ecosystem disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Meta is a foundational co-development and launch customer for Arm's first in-house merchant silicon, the Arm AGI CPU, integrating it into OCP Yosemite YV5 racks alongside MTIA accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta delays commercial deployment of Arm AGI CPU in its Yosemite YV5 racks by >2 quarters, then Arm's merchant silicon revenue ramp and gross margin trajectory will miss consensus within 2 quarters.",
+      "source": "Arm AGI CPU launch disclosures & TrendForce / Tom's Hardware (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures Arm's in-house Arm AGI CPU on its N3P (3nm) process node and serves as the primary leading-edge foundry for Arm Neoverse CSS and Total Design partners.",
+      "revenue_exposure": "unknown (N3P wafer spend is a minor fraction of TSM's total revenue)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences N3P capacity constraints or >10% wafer price hikes, then Arm's AGI CPU launch margins and partner CSS tape-out schedules will slip within 2 quarters.",
+      "source": "Arm AGI CPU technical disclosures & Tom's Hardware / ServeTheHome (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Broadcom is a founding Arm Total Design partner and licensee that combines Arm Neoverse CSS with custom ASIC design services and PCIe/CXL networking silicon for hyperscalers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom wins >2 new hyperscaler custom CPU/XPU ASIC programs built on Neoverse CSS, then Arm's infrastructure licensing bookings will rise within 3 quarters.",
+      "source": "Arm Total Design announcements & SiliconANGLE (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Marvell is an Arm Total Design partner and licensee building custom cloud ASICs, Octeon DPUs, and data center connectivity silicon on Arm Neoverse CSS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell's custom cloud silicon revenue grows >30% YoY on Arm-based designs, then Arm's Total Design licensing and royalty pipeline will expand within 3 quarters.",
+      "source": "Arm Total Design partner announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence is a foundational Arm Total Design EDA and IP partner providing pre-validated design flows, simulation tools, and interface IP optimized for Neoverse CSS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cadence releases next-generation certified EDA flows for Arm CSS N4/V3 ahead of competitors, then joint custom silicon tape-outs will accelerate within 3 quarters.",
+      "source": "Arm Total Design & Cadence ecosystem announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel's x86 Xeon and Core CPUs compete directly with Arm Neoverse, custom hyperscaler Arm CPUs, and the Arm AGI CPU in servers and PCs, even as Intel Foundry (18A) partners in Arm Total Design.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Intel Xeon loses >300 bps of data center CPU unit share in a year, then Arm-based server CPU share will gain correspondingly within 4 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Intel Foundry disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMD's x86 EPYC server processors (such as Turin) and Ryzen client CPUs compete directly against Arm Neoverse CSS and the Arm AGI CPU for cloud and enterprise workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AMD EPYC Turin/next-gen server share gains stall below 2% QoQ against hyperscaler custom silicon, then Arm's data center CPU share will exceed 25% of hyperscale deployments within 4 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); Arm AGI CPU competitive benchmarks (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "NXP Semiconductors subscribes to Arm Total Access and pays high-volume per-unit royalties on Arm Cortex-M microcontrollers and automotive edge processors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP's automotive and industrial MCU shipments recover >10% YoY, then Arm's IoT and automotive royalty revenue will rebound within 2 quarters.",
+      "source": "Arm & NXP Total Access licensing disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "ASE Group participates in the Arm Total Design and Chiplet System Architecture (CSA) ecosystem, aligning its VIPack 2.5D/3D packaging with UCIe and Arm CHI-C2C standards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE's advanced packaging capacity utilization remains >90% due to AI accelerator demand, then multi-die Arm CSS chiplet time-to-market will lengthen within 2 quarters.",
+      "source": "Arm Total Design & ASE VIPack chiplet ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Amkor collaborates in the Arm ecosystem as a 2.5D/fan-out OSAT packaging and test partner, expanding US Arizona and Asian capacity for Arm-based data center chiplets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor's Arizona advanced packaging ramp is delayed by >6 months, then US-sourced Arm data center chiplet assembly capacity will remain constrained within 4 quarters.",
+      "source": "Arm ecosystem & Amkor Arizona expansion disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Micron co-validates LPDDR, DDR5, and HBM memory with Arm mobile and Neoverse platforms, while DRAM pricing cycles directly affect Arm-based smartphone and edge unit volumes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If mobile DRAM/NAND prices rise >20% YoY and compress OEM BOMs, then Arm's smartphone unit royalty growth will slow within 2 quarters.",
+      "source": "Arm ecosystem memory validation & semiconductor market reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Tesla utilizes Arm-based processing cores in its automotive/FSD compute and Optimus humanoid robotics platforms via direct or merchant silicon licensing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla scales Optimus humanoid robot production above 50,000 units/year, then Arm's physical AI and robotics embedded licensing visibility will improve within 4 quarters.",
+      "source": "Arm physical AI / robotics ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "ON Semiconductor licenses Arm Cortex-M and specialized embedded cores for power management, automotive, and IoT companion microcontrollers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ON Semiconductor shifts new automotive power-control MCUs to RISC-V, then Arm's embedded microcontroller royalty share at ON will decline within 6 quarters.",
+      "source": "Arm embedded ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Skyworks Solutions licenses embedded Arm cores for wireless connectivity and IoT RF/mixed-signal microcontrollers, paying standard embedded per-chip royalties.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Skyworks' IoT and broad-markets wireless MCU volume declines >10% YoY, then Arm's IoT royalty contribution from RF companion chips will dip within 2 quarters.",
+      "source": "Arm embedded ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "SoftBank Group (~86% parent owner) is also a major related-party customer under licensing and consulting agreements ($704M in FY2026) and owns Arm licensee Ampere Computing (acquired Nov 2025).",
+      "revenue_exposure": "~14.3% of ARM revenue ($704M in FY2026, up from $145M in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If SoftBank reduces AI compute consulting/licensing commitments to Arm in FY2027, then Arm's licensing revenue growth will decelerate by >500 bps within 2 quarters.",
+      "source": "Arm Holdings Form 20-F (FY2026, filed May 26, 2026); SoftBank/Ampere acquisition disclosures (Nov 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Qualcomm is a top-five Arm architecture/core licensee for Snapdragon mobile and PC chips; an Oct 2026 Delaware jury found Arm breached its ALA and interfered with QCOM's Meta deal ($2 nominal damages, royalty-suspension ruling pending).",
+      "revenue_exposure": "~9% of ARM revenue (~$300M/year estimated)",
+      "strength": "critical",
+      "hypothesis": "If Judge Noreika rules that Arm's ALA breach entitles Qualcomm to suspend royalty payments, then Arm's annual royalty revenue will drop by ~$300M within 2 quarters.",
+      "source": "Qualcomm vs. Arm Delaware federal jury verdict (October 13, 2026); Futurum Group / QZ (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Synopsys is a foundational Arm Total Design EDA and IP partner providing pre-integrated verification flows and high-speed interface IP for Arm Neoverse CSS custom silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Synopsys expands its pre-validated Neoverse CSS IP library by >20% YoY, then hyperscaler custom Arm SoC time-to-tape-out will compress further within 4 quarters.",
+      "source": "Arm Total Design & Synopsys ecosystem disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "STMicroelectronics licenses Arm Cortex-M and Cortex-A cores for its high-volume STM32 microcontrollers and MPUs, integrating deeply with Arm Keil MDK software tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics' industrial and automotive STM32 MCU inventory correction ends with >10% order growth, then Arm's IoT/embedded royalty revenue will inflect upward within 2 quarters.",
+      "source": "Arm & STMicroelectronics STM32/Keil ecosystem disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Texas Instruments licenses Arm Cortex-based processor cores across its automotive, industrial automation, and embedded SoC portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Texas Instruments accelerates migration of industrial embedded lines from proprietary DSPs/MCUs to Arm Cortex cores, then Arm's industrial royalty base will expand within 4 quarters.",
+      "source": "Arm & Texas Instruments embedded processor disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In Form 20-F for FY2026 (ended March 31, 2026; total revenue $4,920M), Arm reported that its top five customers accounted for ~57% of total net revenue (up from 56% in FY2025). This top-five group explicitly includes Arm China (PRC revenues were ~18% of total revenue, with ~$790-$791M recognized under the Arm China IPLA) and majority parent SoftBank Group Corp. ($704M or ~14.3% of FY2026 revenue under related-party licensing/consulting agreements, up from $145M in FY2025). Qualcomm (~9% of revenue) and Apple (<5% under a legacy low-rate agreement) are also key individual royalty contributors.",
+  "key_risks": [
+    "Legal and royalty-suspension risk from the October 2026 Qualcomm Delaware verdict: pending judicial decision on whether Arm's ALA breach allows Qualcomm to suspend ~$300M/year in royalties for up to 5 years (~$1.5B total exposure).",
+    "High customer and related-party concentration: top 5 customers represent ~57% of FY2026 revenue, including ~18% PRC/Arm China exposure (an independently controlled entity subject to US-China export controls) and ~14.3% related-party revenue from parent SoftBank.",
+    "Strategic execution and channel-conflict risk from entering merchant silicon with the Arm AGI CPU (2026), which increases R&D and foundry/packaging supply-chain exposure (TSMC N3P) and risks alienating downstream licensee customers.",
+    "Accelerating competitive pressure from open-source RISC-V architectures in embedded, edge AI, automotive, and China-based silicon—especially if Arm's Armv9/CSS royalty rate increases push licensees toward alternatives."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:57:08",
+    "seconds": 111
+  }
+}

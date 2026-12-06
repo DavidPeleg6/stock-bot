@@ -1,0 +1,83 @@
+{
+  "ticker": "EMR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens competes in industrial automation, software and test. Not named in the 10-K excerpt.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens bundles automation + software at discount, then Emerson Control Systems & Software orders slip within 3 quarters.",
+      "source": "General industry knowledge; Emerson 10-K does not name rivals",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB competes in process automation and measurement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABB wins large process-automation projects, then Emerson Intelligent Devices orders slip within 3 quarters.",
+      "source": "General industry knowledge; Emerson 10-K does not name rivals",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric (with AVEVA) competes in industrial software and automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Schneider/AVEVA gain in industrial software, then AspenTech ARR growth slows within 4 quarters.",
+      "source": "General industry knowledge; Emerson 10-K does not name rivals",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ROK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rockwell Automation (outside universe, NYSE: ROK) competes in discrete/hybrid automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rockwell wins hybrid/discrete automation share, then Emerson discrete software orders slip within 3 quarters.",
+      "source": "General industry knowledge; Emerson 10-K does not name rivals",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "KEYS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Keysight competes with Emerson's NI test and measurement business.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Keysight gains share in semiconductor/EV test, then NI revenue growth slows within 3 quarters.",
+      "source": "General industry knowledge; NI acquisition noted in Emerson reports",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Emerson launched DeltaV automation for AI-scale data centers (Aug 2026), targeting thermal/electrical/mechanical control used by data-center infrastructure vendors; Vertiv is an adjacent peer rather than a confirmed partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscaler data-center buildouts accelerate, then Emerson DeltaV data-center orders rise within 2-3 quarters.",
+      "source": "Emerson press release 2026-08-03 (AI-scale data centers); Vertiv link inferred",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2026 net sales $18,982M (+5%); acquired remaining AspenTech shares (~$7.2B, closed 2025-03-12) and NI; no customer >10% mentioned. 10-K discusses reliance on independent sales reps/distributors. Nov 19, 2026 collaboration with Databricks (private) on industrial data (AspenTech Inmation) is not an edge.",
+  "key_risks": [
+    "Industrial capex cyclicality",
+    "Integration of AspenTech and NI",
+    "Tariffs/China exposure",
+    "Rivals Siemens, Rockwell, ABB, Schneider (not named in 10-K)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:54:12"
+  }
+}

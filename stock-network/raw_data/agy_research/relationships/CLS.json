@@ -1,0 +1,173 @@
+{
+  "ticker": "CLS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Manufactures and integrates custom AI accelerator (TPU) server racks and high-speed 800G/1.6T networking switches for Google data centers.",
+      "revenue_exposure": "~32% of CLS revenue in FY2025 (FY2025 Form 10-K, Customer A) and ~35% in Q3 2026 (Q3 2026 Form 10-Q)",
+      "strength": "critical",
+      "hypothesis": "If GOOGL reduces its annual data center TPU and networking capex guidance by more than 15%, then CLS Connectivity & Cloud Solutions segment revenue growth will decelerate by at least 10 percentage points within 2 quarters.",
+      "source": "Celestica FY2025 Form 10-K (filed Feb 27, 2026) and Q3 2026 Form 10-Q / Earnings Release (Oct 26, 2026); Seeking Alpha customer concentration analysis (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies hyperscale 800G/1.6T Ethernet switches and rack-level AI infrastructure hardware for Meta data centers.",
+      "revenue_exposure": "Disclosed key CCS customer; estimated ~12%-17% of CLS revenue as one of Customers B/C in FY2025-Q3 2026 (exact split undisclosed in filings)",
+      "strength": "strong",
+      "hypothesis": "If META shifts its next-generation AI back-end switch orders to an alternative ODM, then CLS CCS networking revenue will miss consensus estimates by at least 5% within 2 quarters.",
+      "source": "Celestica SEC filings (FY2025 Form 10-K, Feb 27, 2026; Q3 2026 Form 10-Q, Oct 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides joint-design manufacturing and system integration for AWS cloud data center networking and compute hardware.",
+      "revenue_exposure": "Disclosed key CCS customer; estimated ~12%-17% of CLS revenue as one of Customers B/C in FY2025-Q3 2026 (exact split undisclosed in filings)",
+      "strength": "strong",
+      "hypothesis": "If AMZN AWS slows its custom AI cluster and data center networking deployment pace by 15% year-over-year, then CLS CCS segment revenue will decline sequentially within 2 quarters.",
+      "source": "Celestica SEC filings (FY2025 Form 10-K, Feb 27, 2026; Q3 2026 Form 10-Q, Oct 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Co-develops and manufactures 1.6T AI data center switches such as the DS6005 and DS6000/DS6001 platforms built around Broadcom Tomahawk 6 silicon and co-packaged optics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO delays volume production of its Tomahawk 6 switch silicon by more than one quarter, then CLS 1.6T switch shipment ramp will slip by at least 1-2 quarters.",
+      "source": "Celestica press releases & Nasdaq/Seeking Alpha coverage on DS6005/Tomahawk 6 platforms (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Engineered the DS6010 high-speed switching platform specifically for AMD's Helios rack-scale AI architecture.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD Helios rack-scale AI platform adoption exceeds 20% of its data center GPU deployments, then CLS DS6010 platform order backlog will increase measurably within 2 quarters.",
+      "source": "TradingView / Fool.com coverage of Celestica DS6010 and AMD Helios platform (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes directly for the top market share spot in Ethernet AI back-end data center switch sales while both serve the broader AI factory rack ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA Spectrum-X Ethernet switch adoption captures more than 50% of hyperscaler AI back-end switch spend, then CLS market share in AI back-end Ethernet switching will decline within 3 quarters.",
+      "source": "Dell'Oro Group / Lightwave / SDxCentral Ethernet AI back-end switch market share reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "CLS's disaggregated white-box JDM 800G and 1.6T Ethernet switches compete directly against Arista's branded data center switching gear at hyperscalers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ANET wins major 1.6T AI back-end switch share at top hyperscalers over white-box JDM alternatives, then CLS networking switch revenue growth will lag overall AI switch market growth within 2-3 quarters.",
+      "source": "Dell'Oro Group / SDxCentral / Seeking Alpha AI data center switching reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "APH",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Strategic collaboration to co-engineer 224G intra-rack copper interconnects, OverPass-to-PHD architectures, and high-current power solutions for AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If APH experiences supply bottlenecks in 224G high-speed copper interconnect assemblies, then CLS next-generation AI rack integration deliveries will face lead-time extensions within 1-2 quarters.",
+      "source": "Amphenol Communications Solutions & Celestica strategic collaboration announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Collaborates on open networking and storage hardware architectures for cloud and enterprise data center deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If INTC loses further data center server CPU market share below 65%, then CLS open-networking platforms tied to Intel reference designs will see flat-to-declining demand within 2 quarters.",
+      "source": "Celestica open ecosystem & enterprise solutions disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "FN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in high-complexity optical and electro-optical networking hardware manufacturing for data center and telecom customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FN expands its hyperscaler optical and switch assembly capacity faster than industry demand, then CLS will face pricing pressure on new CCS optical/networking program bids within 2-3 quarters.",
+      "source": "Stratrix / GNG Research / MarketChameleon EMS peer comparisons (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tier-one global EMS/ODM competitor vying for hyperscale cloud, AI server rack, and data center infrastructure manufacturing contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JBL wins a major next-generation hyperscaler AI rack integration contract from one of CLS's top three customers, then CLS CCS segment revenue concentration and growth will moderate within 2-4 quarters.",
+      "source": "CSIMarket / Tickeron / MarketChameleon EMS industry comparisons (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FLEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tier-one global EMS/ODM competitor competing across cloud infrastructure, liquid-cooled data center hardware, and enterprise electronics manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FLEX aggressively expands domestic U.S. AI rack manufacturing capacity at lower margin thresholds, then CLS will experience operating margin compression of at least 30 bps on contract renewals within 3 quarters.",
+      "source": "MarketChameleon / GNG Research EMS competitive landscape reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SANM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EMS peer competing in high-complexity communications networking, aerospace/defense, and industrial electronics manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SANM captures incremental market share in high-reliability aerospace and communications programs, then CLS Advanced Technology Solutions (ATS) segment growth will underperform peer averages within 2-3 quarters.",
+      "source": "KoalaGains / MarketChameleon EMS peer comparisons (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Long-standing EMS and supply-chain manufacturing partner for Cisco networking hardware, even as CLS's JDM white-box switches overlap competitively in AI back-end fabrics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CSCO shifts more of its Nexus and AI routing hardware manufacturing in-house or to competing EMS providers, then CLS enterprise communications revenue will decline within 2-3 quarters.",
+      "source": "Celestica partner disclosures & WWT/Seeking Alpha networking reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme and rising customer concentration in the Connectivity & Cloud Solutions (CCS) segment: in FY2025, three customers individually exceeded 10% of total revenue at 32%, 14%, and 12% (58% combined), and top 10 customers represented 79% of total revenue (FY2025 Form 10-K). Concentration increased further in Q3 2026, with three customers accounting for 35%, 17%, and 14% of total revenue (66% combined in Q3 2026; 65% YTD 9M 2026 per Q3 2026 Form 10-Q).",
+  "key_risks": [
+    "Extreme customer concentration with 66% of Q3 2026 revenue tied to three hyperscale CCS customers (including ~35% from Customer A), creating severe sensitivity to any hyperscaler AI capex pullback or insourcing.",
+    "Geopolitical and geographic supply chain concentration in Asia (including Thailand, mainland China, and Taiwan), exposing semiconductor sourcing and manufacturing continuity to regional disruptions or sanctions.",
+    "Trade policy and tariff volatility (including U.S. IEEPA/Section 301 tariffs and USMCA review uncertainty), where imperfect customer cost pass-throughs can compress operating margins and distort working capital timing.",
+    "Component lead-time bottlenecks and working capital strain from scaling $21B+ annual revenue run-rates and $40B 2027 targets across complex liquid-cooled AI racks and 1.6T optical/switching hardware.",
+    "Competitive encroachment from branded networking leaders (NVDA, ANET) and tier-one EMS/ODM peers (JBL, FLEX, FN) competing for hyperscaler AI infrastructure programs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:43:50",
+    "seconds": 93
+  }
+}

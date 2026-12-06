@@ -1,0 +1,206 @@
+{
+  "ticker": "SONY",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Sony supplies high-end stacked CMOS image sensors for flagship iPhone cameras, anchoring its high-margin Imaging & Sensing Solutions segment.",
+      "revenue_exposure": "~6% to 8% of SONY consolidated revenue (~35% to 45% of I&SS segment revenue per analyst estimates; below 10% Form 20-F threshold)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts a flagship iPhone rear-camera sensor socket to a secondary supplier such as Samsung, then Sony I&SS segment operating margins will compress by at least 200 bps within 2 quarters of the iPhone launch.",
+      "source": "Sony Group Form 20-F (filed June 18, 2026) & Counterpoint/Electronics World 2025-2026 CIS reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures logic wafers for Sony stacked CMOS image sensors and partners with Sony in Kumamoto fabs (JASM and the 2026 Advanced Vision Semiconductor Manufacturing JV).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC delays ramp or capacity allocation at its Kumamoto JASM/AVSM fabs, then Sony I&SS mobile and automotive sensor shipment growth will decelerate within 2 quarters.",
+      "source": "TSMC & Sony Form 20-F (June 18, 2026); TSMC/Sony 2026 Kumamoto JV announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AMD designs the custom Zen/RDNA APUs powering PS5 and PS5 Pro consoles and is co-developing next-generation PS6 silicon with Sony under Project Amethyst.",
+      "revenue_exposure": "unknown (material share of AMD Gaming segment; not separately quantified in filings)",
+      "strength": "critical",
+      "hypothesis": "If AMD experiences a tape-out or Zen 6/RDNA 5 silicon delay on custom console APUs, then Sony will postpone its next-generation PlayStation hardware launch window by 2 or more quarters.",
+      "source": "Sony & AMD Project Amethyst announcements and 2025-2026 earnings/roadmap reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Sony uses AWS (Amazon EKS, Bedrock, and SageMaker) as its primary cloud infrastructure for PlayStation Network's 120M+ monthly active users and group-wide AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major multi-region outage or raises EKS/AI compute pricing materially, then Sony G&NS network service uptime or operating expenses will be negatively impacted within 1 quarter.",
+      "source": "AWS re:Invent / About Amazon Sony case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony PlayStation competes directly against Microsoft Xbox in gaming hardware, subscriptions, and software, even as Microsoft supplies Call of Duty to PlayStation under a 10-year commitment.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft expands day-one exclusive or Game Pass bundling advantages on major Activision Blizzard titles, then Sony PlayStation Store third-party software attach rates will decline within 2 quarters.",
+      "source": "Sony Form 20-F (June 18, 2026) & Microsoft/Activision 2025-2026 gaming reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Sony integrates Google TV / Android TV OS across its BRAVIA smart television lineup and licenses Sony Music and Pictures content on YouTube.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google restricts Android TV / Google TV licensing terms or shifts YouTube music royalty structures unfavorably, then Sony Electronics & Music digital distribution margins will decline within 2 quarters.",
+      "source": "Sony BRAVIA Google TV documentation & YouTube licensing updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies DRAM/GDDR6 memory and NAND flash components for PlayStation consoles as well as Crucial M.2 NVMe expansion SSDs for PS5 users.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron reallocates wafer capacity further toward AI HBM and tightens GDDR6/DRAM supply, then Sony PS5 bill-of-materials costs will rise and hardware gross margins will compress within 1 to 2 quarters.",
+      "source": "Sony CFO Lin Tao memory supply commentary (2025-2026) & PS5 storage ecosystem reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital supplies flash storage and officially licensed WD_BLACK SN850P M.2 NVMe expansion SSDs for the PlayStation 5 ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NAND flash contract prices surge due to AI data center demand, then Sony console storage BOM costs and retail PS5 expansion accessory prices will increase within 1 to 2 quarters.",
+      "source": "Western Digital / PlayStation licensed storage announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Seagate manufactures officially licensed PlayStation Game Drive NVMe SSDs and external storage accessories for PS5 and PS4 consoles.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PlayStation 5 console install base growth slows below expectations, then Seagate consumer gaming storage unit shipments will decline within 2 quarters.",
+      "source": "Seagate PlayStation Game Drive product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony PlayStation VR2 competes with Meta Quest 3/3S headsets for virtual reality hardware adoption and third-party VR developer mindshare.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "weak",
+      "hypothesis": "If Meta captures over 75% of standalone VR developer releases with Quest 3S pricing, then Sony PS VR2 hardware sell-through and VR software attach rates will stagnate within 2 quarters.",
+      "source": "Road to VR & MonarchXR 2025-2026 VR market reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASML supplies DUV/immersion lithography systems required to pattern 300mm wafers in Sony Semiconductor Solutions' Japanese CMOS image sensor fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML lithography tool lead times extend beyond 18 months, then Sony's planned capacity expansion for next-generation automotive and mobile image sensors will be delayed by at least 1 to 2 quarters.",
+      "source": "2025-2026 Semiconductor WFE & Sony Semiconductor Solutions fab capex reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Lam Research supplies plasma etch and deposition equipment used in fabricating Sony's stacked CMOS image sensor wafers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lam Research experiences delivery bottlenecks for advanced etch systems in Japan, then Sony I&SS wafer capacity ramp timelines will slip by 1 quarter.",
+      "source": "2025-2026 Semiconductor WFE industry reports",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NTDOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nintendo Switch 2 (launched June 2025, 26M+ units shipped by late 2026) competes directly with Sony PlayStation 5 for global console hardware share and consumer gaming spend.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Nintendo Switch 2 sustains leading hardware unit share in the US and Japan through holiday 2026, then Sony PS5 hardware unit sales will fall short of full-year guidance within 2 quarters.",
+      "source": "2025-2026 console market share tracking (VGChartz/NoobFeed/GamingBolt)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Sony Pictures Entertainment signed a landmark multi-year global Pay-1 theatrical streaming licensing deal with Netflix in January 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony Pictures theatrical box-office output underperforms or is delayed, then Sony Pictures licensing revenue recognition from Netflix will shift into subsequent quarters within 2 quarters.",
+      "source": "Sony Pictures Entertainment & Netflix Global Pay-1 Agreement announcement (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Sony Music Group signed an expanded multi-year global recorded music and direct US publishing licensing partnership with Spotify in September 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Spotify grows paid subscriber ARPU under its bundled and enhanced audio tiers, then Sony Music Group streaming royalty revenue will accelerate within 1 to 2 quarters.",
+      "source": "Sony Music Group & Spotify global partnership announcement (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies Snapdragon Digital Chassis, Cockpit Platforms, and Ride Flex SoCs for Sony Honda Mobility Afeela vehicles as well as mobile/audio silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sony Honda Mobility scales back or restructures Afeela EV production volumes in 2026, then Qualcomm automotive digital chassis revenue contribution from SHM will be deferred beyond 2026.",
+      "source": "Qualcomm & Sony Honda Mobility CES 2025/2026 announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HMC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Honda is Sony's 50/50 joint venture partner in Sony Honda Mobility (SHM), manufacturing Afeela electric vehicle prototypes at its Ohio plant while navigating 2026 EV strategy shifts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda further curtails North American EV production commitments in 2026, then Sony Honda Mobility's commercial Afeela delivery timeline will slip by 2 or more quarters.",
+      "source": "Sony Honda Mobility & Honda 2025-2026 press releases",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Sony Group Corporation's Form 20-F for the fiscal year ended March 31, 2026 (filed June 18, 2026), no single external customer accounted for 10% or more of consolidated continuing revenues (12,479,620 million yen). However, within the Imaging & Sensing Solutions (I&SS) segment (2,059,020 million yen in external sales), industry analysts estimate Apple accounts for roughly 35% to 45% of segment revenue (~6% to 8% of total Sony consolidated revenue).",
+  "key_risks": [
+    "High customer concentration within the I&SS segment on Apple iPhone camera cycles, with potential secondary sourcing risk from Samsung starting around 2027.",
+    "Memory semiconductor (DRAM/GDDR6/NAND) supply tightness and cost inflation driven by AI data center demand, pressuring PlayStation hardware margins.",
+    "Evolving U.S. tariff policies, semiconductor export controls, and foreign exchange volatility across Sony's global electronics and gaming supply chain.",
+    "Intensifying console and gaming ecosystem competition from Nintendo Switch 2 (launched June 2025) and Microsoft's multiplatform/Game Pass strategy.",
+    "Capital expenditure and execution risks in next-generation PlayStation (PS6) R&D and Kumamoto semiconductor joint ventures with TSMC."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:00:31",
+    "seconds": 110
+  }
+}

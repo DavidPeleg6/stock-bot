@@ -1,0 +1,28 @@
+{
+  "ticker": "SIMO",
+  "classical_view": "fairly valued",
+  "confidence": 0.3,
+  "summary": "Silicon Motion is a profitable, financially sound NAND controller designer: TTM revenue $1.63B, operating margin 21.3%, net margin 19.4% and ROIC 19.6% with an F-score of 6. It trades at 11.7x EV/EBITDA, 17.0x P/E and 7.3x forward P/E, below the 22.8x peer median EV/EBITDA, but TTM FCF is -$0.41B and the DCF shows -96%. The numbers conflict (TTM revenue far above FY25's $0.89B), so confidence is low.",
+  "business_model": "Silicon Motion designs NAND flash controllers for SSDs, eMMC and UFS used in PCs, smartphones and data centers, plus MobiLink/Ferri embedded storage and a growing enterprise SSD controller business. It sells chips to NAND makers and module manufacturers and earns revenue on product sales.",
+  "profitability": "TTM gross margin is 50.5% and operating margin 21.3%, up from 10.5% in FY25 and 6.4% in 2023, with net margin of 19.4% (net income $0.32B). ROIC of 19.6% (65.5th percentile) is above the 11.94% WACC. DuPont shows 0.59x turnover and 2.44x leverage. TTM looks near a cyclical high.",
+  "growth": "Revenue went from $0.95B (2022) to $0.64B (2023), $0.8B (2024), $0.89B (2025) and a TTM $1.63B, a near doubling in one period that is unusually large and should be checked against filings. The 3y CAGR is -2.2% and the business is highly cyclical with NAND demand. Operating income rose from $0.09B to $0.35B.",
+  "balance_sheet": "Cash is $0.85B against debt of $1.13B, so net debt/EBITDA is 0.58x with a current ratio of 5.68x and an Altman Z of 4.1. Total equity is $1.13B. The balance sheet is sound, but debt is notable for a chip designer and interest coverage is not reported.",
+  "cash_flow_quality": "TTM FCF is -$0.41B despite $0.32B net income (conversion -1.29x), with capex of 3.5% of revenue and SBC 2.8%. This sharp divergence likely reflects working-capital build or timing, or a data artefact of the TTM construction (flagged). The F-score of 6 is average.",
+  "valuation": "EV/EBITDA is 11.7x versus a 22.8x peer median, forward P/E 7.3x versus 15.7x, EV/sales 3.46x versus 7.63x, but FCF yield is -7.6%. The DCF of $7.01 (-95.6%) is unreliable here, as it starts from poor TTM FCF and growth of 2.5%, and the reverse DCF at 37% implied FCF growth is distorted by the negative base. Earnings multiples suggest cheapness while cash flow suggests caution, so we place it in the middle.",
+  "moat": "The company has deep controller IP and firmware, qualified relationships with NAND makers and module vendors, and leadership in SATA/PCIe client SSD controllers. Customer concentration and competition from Phison, Marvell and in-house NAND vendor controllers limit durability. The moat is moderate.",
+  "risks": [
+    "NAND cycle swings and customer concentration",
+    "Negative TTM FCF (-$0.41B) and working-capital volatility",
+    "TTM data inconsistencies versus annual figures",
+    "Competition from Phison, Marvell and captive controllers",
+    "Tariff and geopolitical exposure (Hong Kong/Taiwan operations)"
+  ],
+  "bull_case": "Enterprise SSD controllers and AI-driven storage demand could sustain high operating margins above 20%, making a 7.3x forward P/E look cheap. A net-cash-like balance sheet gives room to invest.",
+  "bear_case": "If the NAND cycle turns, TTM profit would fall back toward the 6-10% operating margins of 2023-2025 and the negative FCF would be a real warning. The DCF shows 96% downside on current inputs.",
+  "verdict": "Classical analysis puts Silicon Motion at fairly valued with low confidence: cheap earnings multiples are offset by negative FCF and unexplained TTM jumps that need verification. This ignores momentum and supply-chain signals.",
+  "as_of": "2026-12-05T00:50:19",
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "written_at": "2026-12-05T11:51:05"
+  }
+}

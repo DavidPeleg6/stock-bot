@@ -1,0 +1,206 @@
+{
+  "ticker": "GFS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Manufactures wireless connectivity and power management chips at Malta, NY under an expanded multi-year U.S. reshoring partnership.",
+      "revenue_exposure": "unknown (not separately broken out in GFS FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If AAPL shifts a greater share of iPhone RF and power management IC production to U.S. fabs, then GFS Malta, NY utilization and smart mobile/connectivity revenue will increase within 2-4 quarters.",
+      "source": "GlobalFoundries Press Releases (June 2025 and August 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies Silicon Germanium (SiGe) wafers from Burlington, VT for high-speed AI data center optical transceivers, NPO, and CPO under an expanded Sept 2026 agreement.",
+      "revenue_exposure": "unknown (part of GFS communications infrastructure & data center segment)",
+      "strength": "strong",
+      "hypothesis": "If MRVL accelerates 200G/lane optical transceiver and CPO shipments for AI clusters, then GFS SiGe and communications infrastructure revenue will grow faster than corporate average within 2-3 quarters.",
+      "source": "GlobalFoundries Press Release (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Five-year, $2B agreement (Oct 2026) for GFS to supply U.S.-made silicon interposers with embedded deep trench capacitors for TSM's CoWoS AI packaging ecosystem, while also competing in broader foundry services.",
+      "revenue_exposure": "~$2B total over 5 years (~$400M annualized run-rate once ramped in 1H 2028, ~5-6% of GFS FY2025 revenue of $6.791B)",
+      "strength": "strong",
+      "hypothesis": "If GFS completes Malta, NY interposer qualification on schedule for 1H 2028, then TSM CoWoS U.S. packaging bottlenecks will ease and GFS packaging revenue will step up within 2 quarters of ramp.",
+      "source": "GlobalFoundries Press Release & Tom's Hardware (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplied 12nm/14nm wafers for Ryzen/EPYC I/O dies and chipsets under a $2.1B Wafer Supply Agreement that ran through December 31, 2025, transitioning to standard commercial orders in 2026.",
+      "revenue_exposure": "unknown post-2025 (prior $2.1B WSA commitment spanned 2022-2025, averaging ~$525M/year or ~7-8% of GFS FY2025 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If AMD migrates next-generation client and server I/O dies off 12nm/14nm nodes following the Dec 2025 WSA expiration, then GFS legacy compute wafer shipments to AMD will decline within 2-4 quarters.",
+      "source": "GlobalFoundries / AMD 2021 WSA Amendment filings & industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Strategic collaboration (Dec 2025) to develop and manufacture 200mm eMode GaN-on-silicon power devices starting at 650V for AI data centers, EVs, and industrial markets.",
+      "revenue_exposure": "unknown (customer sampling began early 2026)",
+      "strength": "moderate",
+      "hypothesis": "If ON secures qualified customer design wins for 650V GaN power ICs in AI server PSUs, then GFS 200mm GaN wafer volume will scale meaningfully within 3-5 quarters.",
+      "source": "GlobalFoundries Press Release (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Provides specialty 22FDX (FD-SOI) and RF/power management foundry capacity for automotive and edge IoT chips, reinforced by GFS's June 2025 U.S. reshoring coalition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NXPI experiences a rebound in automotive MCU and radar demand, then GFS automotive wafer utilization and revenue will expand within 1-2 quarters.",
+      "source": "GlobalFoundries Press Release (June 2025) & NXP disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies specialty RF-SOI and silicon photonics (GF Fotonix) wafers used in Broadcom's data center optical networking and connectivity products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO ramps next-generation co-packaged optics and AI networking switches, then GFS silicon photonics wafer demand will increase within 2-3 quarters.",
+      "source": "GlobalFoundries FY2025 Form 20-F & GF Fotonix disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies RF-SOI and specialty CMOS wafers for Skyworks' mobile and wireless RF front-end modules (further consolidated by Skyworks' late-2026 merger with Qorvo).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SWKS consolidates RF wafer sourcing across its post-merger Qorvo portfolio toward U.S. fabs, then GFS RF-SOI utilization will shift within 2-4 quarters.",
+      "source": "Industry reports & Skyworks announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Strategic European OSAT partnership at Amkor's Porto, Portugal plant using 300mm bump and sort lines transferred from GFS Dresden to serve automotive and industrial customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If European automotive OEMs increase orders for locally packaged IATF-16949 chips, then GFS-to-AMKR Porto bump and sort throughput will rise within 2 quarters.",
+      "source": "Amkor Technology & GlobalFoundries Press Releases (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in U.S. and European foundry capacity, CHIPS Act government incentives, and attracting major fabless customers such as Apple and Broadcom.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If INTC achieves high yields and secures additional U.S. foundry commitments from fabless customers on mature/specialty or packaging nodes, then GFS pricing power and U.S. fab share gains could face pressure within 4-6 quarters.",
+      "source": "Industry & KeyBanc analyst reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates on Process Design Kits (PDKs), 3D-IC packaging flows, and physical verification (PVS/Pegasus) to enable customer tape-outs on GFS nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GFS expands its 3D hybrid bonding and silicon photonics PDK offerings with CDNS, then customer tape-out velocity on GF Fotonix and SCALE will accelerate within 2-4 quarters.",
+      "source": "Cadence Design Systems disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Purchases DUV lithography systems essential for operating and expanding 200mm and 300mm wafer fabrication lines in Malta, NY, Dresden, and Singapore.",
+      "revenue_exposure": "unknown (fraction of ASML revenue; GFS is a non-EUV mature/specialty buyer)",
+      "strength": "critical",
+      "hypothesis": "If ASML experiences delivery delays on DUV immersion or dry lithography tools, then GFS Malta, NY 300mm expansion timelines will slip within 2-4 quarters.",
+      "source": "ASML & GlobalFoundries manufacturing disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Purchases wafer etch and deposition equipment, including tools for through-silicon vias (TSVs) and 3D advanced packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GFS accelerates CapEx for silicon interposers and 3D hybrid bonding at Malta, NY, then GFS equipment orders from LRCX will increase within 1-3 quarters.",
+      "source": "Lam Research & GlobalFoundries disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Key long-term fabless customer for 5G RF transceivers, Wi-Fi, automotive, and IoT wafers, and a core participant in GFS's June 2025 U.S. reshoring coalition.",
+      "revenue_exposure": "unknown (among GFS's top 10 customers per FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If QCOM smartphone handset shipments weaken or inventory corrections occur, then GFS smart mobile device wafer revenue will decline within 1-2 quarters.",
+      "source": "GlobalFoundries FY2025 Form 20-F & June 2025 Press Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Expanded multi-billion-dollar agreement (Feb 2026) for FDX, BCD, and CMOS+NVM automotive/MCU wafers, anchored by the Oct 2026 $21B U.S.-Japan Malta, NY fab initiative.",
+      "revenue_exposure": "unknown (multi-billion-dollar framework; tape-outs began mid-2026)",
+      "strength": "strong",
+      "hypothesis": "If RNECY ramps automotive SoC and MCU production across the new U.S.-Japan Malta, NY fabs, then GFS management/technology fees and automotive revenue will grow within 3-6 quarters.",
+      "source": "GlobalFoundries Press Releases (February 2026 and October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct tier-one pure-play competitor in mature and specialty nodes (22nm/28nm and above) for automotive, IoT, and communications ICs, despite 2025 merger rumors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC aggressively discounts 22nm/28nm wafer pricing amid mature-node oversupply, then GFS gross margins on non-differentiated nodes will compress within 2-3 quarters.",
+      "source": "GlobalFoundries Form 20-F & Taiwan News / UMC statements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Joint venture partner on the EUR 7.5B Crolles, France 300mm FD-SOI fab project, which stalled/faced suspension in 2025-2026 amid market headwinds and EU subsidy scrutiny.",
+      "revenue_exposure": "unknown (minimal revenue contribution due to project stall)",
+      "strength": "weak",
+      "hypothesis": "If European automotive and industrial demand fails to justify matching private CapEx, then the GFS-STM Crolles joint fab will remain suspended or formally cancelled within 2-4 quarters.",
+      "source": "France Court of Auditors report & TrendForce (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per GlobalFoundries' FY2025 Form 20-F (total revenue $6.791B: $6.02B wafer, $769M non-wafer), its ten largest customers accounted for ~63% of total wafer shipment volume in 2025 (down from 65% in 2024). While GFS has diversified away from smart mobile devices (>60% of revenue non-mobile by late 2025/2026), loss or volume reductions from top LTA accounts such as Qualcomm, Apple, AMD, Broadcom, or NXP could materially impact fab utilization and margins.",
+  "key_risks": [
+    "High customer concentration (~63% of 2025 wafer volume from top 10 customers) and expiration of the formal AMD Wafer Supply Agreement at year-end 2025.",
+    "Elevated multi-billion-dollar CapEx and execution risk across Malta, NY expansions (including the $2B TSMC interposer deal and $21B U.S.-Japan fab initiative) pressuring near-term free cash flow conversion.",
+    "Intermittent demand volatility, inventory corrections, and mature-node pricing pressure from Asian foundries (UMC, SMIC) in smart mobile and consumer IoT.",
+    "European joint-venture and subsidy friction, evidenced by the 2025-2026 stall of the Crolles, France 300mm fab with STMicroelectronics.",
+    "Geopolitical, tariff, and multi-region operating cost pressures across U.S., European, and Singapore manufacturing footprints."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:58:04",
+    "seconds": 94
+  }
+}

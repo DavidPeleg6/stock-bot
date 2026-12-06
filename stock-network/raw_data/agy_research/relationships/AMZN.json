@@ -1,0 +1,293 @@
+{
+  "ticker": "AMZN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AWS procures large volumes of NVIDIA H100 and Blackwell GPUs to power generative AI cloud instances alongside its custom Trainium silicon.",
+      "revenue_exposure": "unknown (NVDA FY2026 10-K reports Direct Customer A at 22% and a second direct customer at 14% of revenue, widely associated with hyperscalers including AWS)",
+      "strength": "critical",
+      "hypothesis": "If AMZN accelerates migration of frontier AI workloads from NVIDIA GPUs to Trainium3/Trainium4 UltraServers, then NVDA data center revenue growth from hyperscalers will decelerate within 4 quarters.",
+      "source": "NVDA FY2026 Form 10-K (Feb 2026); AMZN FY2025 Form 10-K (Feb 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates AWS Annapurna Labs custom silicon, including Graviton CPUs and the 3nm Trainium3 AI accelerator unveiled in December 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSM experiences 3nm or CoWoS advanced packaging capacity bottlenecks, then AWS Trainium3 UltraServer deployment timelines will slip within 2 quarters.",
+      "source": "AWS re:Invent Trainium3 announcement (Dec 2025); IO Fund / SemiAnalysis industry reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell co-designs custom AI accelerators (Trainium2/Trainium3) and supplies optical DSPs and data center connectivity under a multi-year strategic partnership with AWS.",
+      "revenue_exposure": "unknown (MRVL FY2026 total revenue was $8.195B, +42% YoY driven by data center custom silicon and optical)",
+      "strength": "strong",
+      "hypothesis": "If AMZN expands external and internal rack-scale deployments of Trainium3/Trainium4, then MRVL data center custom silicon revenue will grow faster than consensus within 2-4 quarters.",
+      "source": "Marvell Technology FY2026 earnings release & AWS partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Fabrinet manufactures high-speed optical transceivers and networking components for AWS under a March 2025 strategic Transaction Agreement.",
+      "revenue_exposure": "10.5% of FN revenue (FN FY2026 Form 10-K, filed Aug 2026)",
+      "strength": "strong",
+      "hypothesis": "If AMZN increases AWS AI cluster capex above $130B annually, then FN optical communications revenue from Amazon will grow sequentially within 2 quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (Aug 2026) & March 2025 warrant filing (SEC.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AWS Annapurna Labs runs Cadence's cloud-qualified EDA tool suite natively on AWS Graviton processors to design and verify Trainium and Graviton chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN increases custom silicon tape-outs at Annapurna Labs, then CDNS cloud-based EDA license and compute consumption will increase within 4 quarters.",
+      "source": "Cadence Design Systems & AWS Annapurna Labs case study disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AWS purchases Intel Xeon server CPUs for x86 EC2 cloud instances, though internal Graviton ARM chips have steadily eroded Intel's share.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN shifts a higher share of general-purpose EC2 workloads to custom Graviton processors, then INTC data center CPU shipments to hyperscalers will decline within 4 quarters.",
+      "source": "AMZN FY2025 Form 10-K & AWS silicon disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AWS procures AMD EPYC server CPUs for x86 EC2 instances while competing with AMD's Instinct accelerators via AWS Trainium.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS expands EPYC-based EC2 instance families to offset Intel share loss, then AMD data center CPU revenue from cloud providers will rise within 2-4 quarters.",
+      "source": "AMZN FY2025 Form 10-K & industry server CPU reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "AWS data centers and custom Trainium3 chips (144 GB HBM3e per chip) drive demand for Micron HBM3E/HBM4 and server DRAM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN ramps volume production of Trainium3 UltraServers in 2026, then MU high-bandwidth memory and data center DRAM pricing will remain tight within 2-3 quarters.",
+      "source": "AWS Trainium3 technical specs (Dec 2025) & Micron 2025-2026 HBM demand commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AWS S3 and cloud archival storage infrastructure rely on high-capacity enterprise nearline hard disk drives from Seagate.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS S3 storage exabyte growth accelerates due to AI data lakes, then STX nearline enterprise HDD shipments will increase within 2 quarters.",
+      "source": "Industry cloud storage & Seagate 2025-2026 enterprise HDD demand commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AWS procures high-capacity enterprise HDDs and SSDs from Western Digital to support cloud object and block storage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN raises AWS data center storage capex, then WDC cloud-segment revenue will expand within 2 quarters.",
+      "source": "Western Digital 2025-2026 data center storage reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Celestica manufactures high-speed 400G/800G Ethernet switches and AI/ML compute hardware for top hyperscalers in its CCS segment.",
+      "revenue_exposure": "unknown (CLS 2025 Form 10-K reports top three hyperscale customers at 32%, 14%, and 12% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If AMZN expands 800G data center switching deployments for AWS AI clusters, then CLS Connectivity & Cloud Solutions revenue will beat consensus within 2 quarters.",
+      "source": "Celestica 2025 Form 10-K (filed Feb 27, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Arista supplies high-bandwidth 800G/3.2T Ethernet switching platforms used across hyperscale cloud and AI data center fabrics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers including AWS standardize back-end AI cluster fabrics on Ethernet over InfiniBand, then ANET AI networking revenue will accelerate within 2-4 quarters.",
+      "source": "Arista Networks 2025-2026 Etherlink & hyperscale networking commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol supplies high-density copper and fiber-optic interconnects and cable assemblies for hyperscale AI server racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN increases rack power and interconnect density for Trainium3 and Blackwell clusters, then APH IT datacom segment revenue will grow within 2 quarters.",
+      "source": "Amphenol 2025-2026 datacom interconnect reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv supplies uninterruptible power supplies, 800 VDC power architectures, and liquid cooling systems for high-density AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS deploys higher-density 350kW+ AI server racks requiring liquid cooling, then VRT thermal management orders will rise within 2-3 quarters.",
+      "source": "Vertiv 2025-2026 data center power & liquid cooling disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies switchgear, transformers, and power distribution units required to energize expanding AWS data center campuses.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If utility grid and switchgear lead times lengthen for ETN, then AWS data center commissioning schedules will face delays within 3-4 quarters.",
+      "source": "Eaton 2025-2026 electrical backlog & data center infrastructure reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Broadcom supplies merchant Ethernet switching silicon and connectivity components to hyperscalers while competing in custom AI ASICs via Google and OpenAI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN shifts more AWS switching toward custom or Marvell/Astera-based fabrics, then AVGO merchant switching share at AWS will face pressure within 4 quarters.",
+      "source": "Broadcom & hyperscale custom ASIC industry reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Apple uses AWS as a major cloud infrastructure vendor for iCloud storage and services under a multi-cloud strategy alongside GCP and Azure.",
+      "revenue_exposure": "unknown (Apple historically reported among AWS's largest enterprise cloud spenders)",
+      "strength": "strong",
+      "hypothesis": "If AAPL shifts more iCloud or Apple Intelligence workloads onto its proprietary Private Cloud Compute or GCP, then AWS enterprise growth from AAPL will moderate within 4 quarters.",
+      "source": "Apple multi-cloud & AWS customer disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS (~28% cloud market share) competes directly against Microsoft Azure (~20-21% share) for enterprise cloud and generative AI workloads.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If MSFT Azure captures higher enterprise AI backlog growth via OpenAI integration, then AWS cloud market share will compress within 4 quarters.",
+      "source": "CloudZero / industry cloud market share reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS competes directly with Google Cloud (~14-15% share) in cloud infrastructure and custom AI accelerators (Trainium vs. TPU) as well as digital advertising.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If GOOGL GCP sustains faster YoY growth via TPU AI workloads, then AWS will face increased pricing and margin pressure on AI compute within 4 quarters.",
+      "source": "Industry cloud market share & hyperscaler capex reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon's fast-growing digital advertising business competes directly with Meta for performance and brand ad budgets while hosting Meta's Llama models on AWS Bedrock.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If AMZN expands Prime Video and retail media ad load faster than expected, then META North America ad pricing growth will slow within 2-4 quarters.",
+      "source": "AMZN FY2025 Form 10-K & digital advertising market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALAB",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Astera Labs supplies PCIe/CXL smart fabric switches and signal conditioning hardware to Amazon under a warrant agreement tied to up to $6.5B in purchases through 2033.",
+      "revenue_exposure": ">70% of ALAB revenue (ALAB Form 10-K discloses one major end customer >70% of revenue, linked to the Amazon $6.5B warrant)",
+      "strength": "critical",
+      "hypothesis": "If AMZN pauses or slows Trainium and AI server rack deployments, then ALAB quarterly revenue will miss consensus sharply within 1-2 quarters.",
+      "source": "Astera Labs Form 10-K & Amazon $6.5B warrant SEC filing (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Credo supplies Active Electrical Cables (AECs) to Amazon under a warrant agreement tied to $201M in purchases that fully vested and exercised by early 2026.",
+      "revenue_exposure": "~53% of CRDO accounts receivable in FY2026 (CRDO FY2026 Form 10-K, Customer A)",
+      "strength": "critical",
+      "hypothesis": "If AMZN transitions short-reach rack interconnects from copper AECs to optical solutions faster than expected, then CRDO revenue growth will decelerate within 2-4 quarters.",
+      "source": "Credo Technology FY2025 & FY2026 Form 10-K filings (SEC.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RIVN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Amazon holds a major equity stake in Rivian and is its anchor commercial customer under a 100,000-unit custom electric delivery vehicle (EDV) order.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RIVN experiences EDV production delays or liquidity constraints, then AMZN last-mile fleet electrification targets and non-operating equity valuation will be negatively impacted within 2-4 quarters.",
+      "source": "AMZN FY2025 Form 10-K (filed Feb 6, 2026, noting $1.4B valuation adjustment)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Netflix runs the vast majority of its core computing, storage, and backend operations on AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NFLX experiences a prolonged AWS regional outage or commercial pricing dispute, then NFLX backend operations will face material disruption within days.",
+      "source": "Netflix Form 10-K vendor lock-in risk disclosures (SEC.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart is Amazon's primary North American retail and e-commerce competitor across groceries, general merchandise, and retail media.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If WMT expands same-day grocery and Walmart+ fulfillment penetration, then AMZN North America retail gross margin growth will face competitive pressure within 4 quarters.",
+      "source": "AMZN & WMT 2025-2026 retail competition disclosures",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "AMZN's FY2025 Form 10-K (filed Feb 6, 2026) reports that no single customer accounts for 10% or more of consolidated net sales, reflecting extreme diversification across retail consumers, third-party sellers, advertisers, and enterprise AWS clients. Conversely, AMZN is a critical concentration risk for several hardware and connectivity suppliers, including Astera Labs (>70% top end-customer concentration), Credo (53% of FY2026 accounts receivable), Fabrinet (10.5% of FY2026 revenue), and Celestica's hyperscaler-heavy CCS segment.",
+  "key_risks": [
+    "Hyperscale CapEx execution and ROI risk: AMZN spent $128.3B in CapEx in 2025 to scale AWS AI infrastructure, creating depreciation and margin pressure if enterprise AI monetization lags.",
+    "Supplier concentration and silicon bottlenecks: Heavy reliance on TSMC 3nm/CoWoS capacity and NVIDIA GPU allocations could constrain AWS compute supply until Trainium3/Trainium4 scale.",
+    "Power and electrical grid constraints: Multi-year utility interconnection delays and shortages in switchgear (Eaton) and high-density cooling (Vertiv) threaten data center commissioning timelines.",
+    "Intensifying cloud and retail competition: Accelerating AI cloud growth at Microsoft Azure and Google Cloud, alongside Walmart's e-commerce and grocery expansion, pressures both AWS and North America retail margins."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:38:28",
+    "seconds": 124
+  }
+}

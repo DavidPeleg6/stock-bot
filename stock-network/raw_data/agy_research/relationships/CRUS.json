@@ -1,0 +1,183 @@
+{
+  "ticker": "CRUS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CRUS supplies custom and general-purpose audio codecs, boosted smart amplifiers, haptic drivers, and high-performance mixed-signal ICs for iPhones, iPads, Macs, and wearables via Apple's contract manufacturers.",
+      "revenue_exposure": "~91% of CRUS revenue (FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts any major mixed-signal or audio IC socket in a flagship iPhone generation to in-house silicon or a rival vendor, then CRUS quarterly revenue will decline by >10% YoY within 2 quarters of product launch.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures the substantial majority of CRUS's silicon wafers in Taiwan across specialty analog and mixed-signal process nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC raises mixed-signal wafer pricing by >5% or experiences a Taiwan fab disruption lasting >2 weeks, then CRUS gross margins will compress by >150 bps or product shipments will be delayed within 1-2 quarters.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology provides outsourced semiconductor assembly, packaging, and final testing (OSAT) services in Asia for CRUS's fabricated wafers on a fixed-cost-per-unit basis.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE experiences OSAT capacity bottlenecks or raises unit packaging prices in Asia, then CRUS cost of goods sold will increase and lead times will lengthen within 1-2 quarters.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides third-party semiconductor assembly, packaging, and testing services for CRUS's integrated circuits.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor faces operational disruptions or raises advanced packaging pricing for mobile mixed-signal ICs, then CRUS fulfillment lead times or unit packaging costs will worsen within 2 quarters.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "CRUS co-develops PC reference designs with Intel (Lunar Lake and Panther Lake) integrating CRUS SmartHIFI codecs, smart amplifiers, and high-efficiency power converters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Core Ultra notebook shipments with MIPI SoundWire adoption grow >15% YoY, then CRUS non-Apple PC revenue will increase sequentially within 2 quarters.",
+      "source": "Cirrus Logic & Intel PC reference design announcements and 2025-2026 earnings commentary (cirrus.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CRUS collaborates with Microsoft and Intel on Windows Copilot+ PC reference architectures to optimize SoundWire audio, AI voice clarity, and laptop battery efficiency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Copilot+ PC standards drive >25% penetration of MIPI SoundWire audio in Windows laptops, then CRUS PC codec attach rates will expand measurably within 3 quarters.",
+      "source": "Cirrus Logic, Intel, and Microsoft Copilot+ PC reference design announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CRUS supplies smart boosted Class-D audio amplifiers (such as the CS35L41 family) for Google Pixel smartphones.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google increases Pixel smartphone unit shipments by >20% YoY while retaining CRUS smart amplifiers, then CRUS Android revenue will show a measurable seasonal lift within 2 quarters.",
+      "source": "Hardware teardowns and Android/Pixel firmware disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "CRUS smart codecs and SoundWire audio amplifiers are integrated into select AMD-powered commercial and consumer laptops through OEM platform and Linux/Windows driver ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMD Ryzen AI laptop platforms adopt MIPI SoundWire audio across major tier-1 PC OEMs, then CRUS PC audio design wins will diversify beyond Intel platforms within 3 quarters.",
+      "source": "Linux kernel SoundWire driver commits and PC OEM platform disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP Semiconductors competes with CRUS in smart audio amplifiers and mixed-signal ICs for mobile and consumer devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP wins smart speaker-amplifier sockets at major Android smartphone or PC OEMs, then CRUS non-Apple audio revenue growth will decelerate within 2-3 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Skyworks Solutions is an analog and mixed-signal peer heavily exposed to Apple's flagship smartphone supply chain, competing for mobile board space and analog design wins.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple consolidates analog and mixed-signal sockets among fewer tier-1 mobile vendors, then CRUS and SWKS will experience inversely correlated socket-win announcements within 2 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries is a critical wafer foundry supplier for CRUS under a long-term Capacity Reservation and Wafer Supply Commitment Agreement extended through calendar years 2027-2028.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CRUS wafer demand falls below quarterly minimum purchase commitments under the GlobalFoundries agreement, then CRUS will incur shortfall payments that compress gross margin within 1-2 quarters.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualcomm competes with CRUS in mobile audio codecs, smart amplifiers, and integrated Snapdragon audio and voice processing solutions for Android smartphones and wireless headsets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm bundles integrated Snapdragon audio codecs and amplifiers at lower system cost for Android OEMs, then CRUS Android audio revenue will face share or pricing pressure within 2-3 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments competes with CRUS across Class-D audio amplifiers, high-performance data converters, and power management ICs in consumer, PC, and industrial markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Texas Instruments aggressively discounts catalog Class-D audio amplifiers and power converters for AI PCs, then CRUS PC gross margin expansion will slow within 2-4 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Analog Devices competes with CRUS in high-performance mixed-signal processing, precision data converters, and prosumer/automotive audio signal chains.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Analog Devices expands low-power mixed-signal audio and power-management wins in portable consumer electronics, then CRUS non-Apple HPMS diversification will face headwinds within 3 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics competes with CRUS in mixed-signal ICs, audio amplifiers, and haptic/sensing solutions for consumer electronics and mobile devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics captures mixed-signal or haptic driver sockets at tier-1 smartphone OEMs, then CRUS HPMS socket content growth will moderate within 2-3 quarters.",
+      "source": "Cirrus Logic Form 10-K competitive landscape disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme single-customer concentration: Apple accounted for ~91% of CRUS net sales in FY2026 (up from 89% in FY2025 and 87% in FY2024), and CRUS's top ten customers combined accounted for ~96% of net sales in FY2026. No other individual customer exceeded 10% of revenue.",
+  "key_risks": [
+    "Extreme customer concentration with Apple (~91% of FY2026 revenue) creates acute vulnerability to socket losses, pricing pressure, or iPhone unit demand swings.",
+    "Fabless manufacturing concentration in Taiwan and Asia (primarily TSMC for wafer fabrication and OSATs such as ASE and Amkor for packaging/testing) exposes CRUS to geopolitical disruptions and supply bottlenecks.",
+    "Take-or-pay wafer purchase commitments under the GlobalFoundries capacity reservation agreement (extended through CY2027-2028) risk shortfall penalties and margin compression if end-market demand softens.",
+    "Execution risk in diversifying into AI PCs, Android, and automotive mixed-signal markets against larger competitors such as Qualcomm, Texas Instruments, and Analog Devices."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:00:25",
+    "seconds": 80
+  }
+}

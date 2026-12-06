@@ -1,0 +1,272 @@
+{
+  "ticker": "META",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Meta purchases large-scale NVIDIA Hopper, Blackwell, and Vera Rubin GPUs and networking to train and serve its Llama and recommendation AI models.",
+      "revenue_exposure": "unknown (NVDA FY2026 10-K discloses top two direct customers at 22% and 14% of revenue without naming Meta; analysts widely attribute a material share to Meta)",
+      "strength": "critical",
+      "hypothesis": "If Meta shifts >25% of its AI training and inference compute from NVIDIA GPUs to custom MTIA ASICs and AMD/Google TPU capacity, then NVIDIA's hyperscale data center revenue growth from Meta will decelerate within 2-4 quarters.",
+      "source": "NVIDIA Form 10-K for FY2026 (ended Jan 25, 2026) and Meta FY2025 Form 10-K (filed Jan 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom co-develops Meta's custom MTIA AI accelerators (XPU platform) and supplies high-bandwidth Ethernet and PCIe switches under a multi-year partnership through 2029.",
+      "revenue_exposure": "unknown (multi-year >1 GW initial commitment scaling to multi-GW)",
+      "strength": "critical",
+      "hypothesis": "If Meta accelerates MTIA 450/500 production ramps across its 2026-2027 data center builds, then Broadcom's custom AI ASIC and Ethernet switching revenue will expand materially within 2-3 quarters.",
+      "source": "Broadcom press release and Meta MTIA roadmap disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Meta deploys AMD Instinct MI300X/MI350X GPUs, EPYC CPUs, and Pensando NICs, and committed as a lead customer to deploy 6 GW of AMD GPUs on the OCP-aligned Helios rack-scale platform.",
+      "revenue_exposure": "unknown (6 GW multi-year deployment ramping 2H 2026-2027)",
+      "strength": "critical",
+      "hypothesis": "If AMD meets 2H 2026-2027 delivery and software-stack milestones on its Helios rack-scale platform, then AMD's Data Center GPU revenue will gain share from NVIDIA within Meta's $135B-$145B FY2026 CapEx budget over the next 4 quarters.",
+      "source": "AMD and Meta Helios 6 GW partnership announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Arista Networks supplies high-speed 400G/800G data center Ethernet switches connecting Meta's AI training and inference clusters.",
+      "revenue_exposure": "16% of ANET revenue (FY2025 Form 10-K, filed Feb 2026)",
+      "strength": "critical",
+      "hypothesis": "If Meta trims its FY2027 AI data center CapEx growth below 10%, then Arista Networks' year-over-year revenue growth will slow within 1-2 quarters.",
+      "source": "Arista Networks Form 10-K for FY2025 (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures Meta's custom MTIA AI silicon on leading-edge 3nm/2nm nodes with CoWoS advanced packaging, as well as the merchant GPUs and CPUs Meta buys from NVIDIA, AMD, and Broadcom.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences CoWoS advanced packaging bottlenecks or 2nm yield delays, then Meta's MTIA 450/500 and GPU cluster deployment timelines will slip within 1-2 quarters.",
+      "source": "Meta MTIA disclosures and TrendForce/industry supply-chain reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies HBM3E/HBM4, enterprise SSDs, and co-developed data-center-native LPDDR6/SOCAM memory for Meta's power-constrained AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta's Q3 2026-Q4 2026 AI server deployments ($34.91B Q3 CapEx) continue at pace, then Micron's data center HBM and LPDDR6 bit shipments will remain supply-constrained through the next 2-4 quarters.",
+      "source": "Micron and Meta memory architecture disclosures and Nasdaq/Finviz reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Seagate supplies high-capacity nearline HAMR Mozaic hard disk drives (24TB-28TB+) to store Meta's exabyte-scale AI training datasets and BLOB/Tectonic storage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta expands multimodal AI training dataset retention across its mega-campuses, then Seagate's nearline exabyte shipments to hyperscalers will increase within 2 quarters.",
+      "source": "Meta infrastructure disclosures and storage industry reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital supplies high-capacity nearline HDDs and enterprise flash storage supporting Meta's hyperscale cloud and AI data lakes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta slows data center storage capacity additions following peak FY2026 CapEx, then Western Digital's cloud nearline HDD revenue will contract within 2 quarters.",
+      "source": "Meta infrastructure disclosures and Nasdaq/Benzinga storage reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv supplies liquid cooling systems and high-density 800 VDC power distribution equipment required by Meta's dense AI GPU racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta signals a moderation in multi-year AI data center CapEx growth on its earnings call, then Vertiv's hyperscale order growth and valuation multiple will compress within 1 quarter.",
+      "source": "Vertiv 2026 sales/guidance releases and data center infrastructure reporting (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies heavy electrical switchgear, solid-state transformers, and backup power infrastructure for Meta's hyperscale AI data center campuses.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If grid interconnection delays slow Meta's new U.S. data center campus energizations, then Eaton's electrical backlog conversion to revenue will shift right by 1-3 quarters.",
+      "source": "Eaton 2026 electrical backlog disclosures and Utility Dive reporting (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Celestica's Connectivity and Cloud Solutions segment manufactures 400G/800G/1.6T Ethernet switches and custom AI/ML compute systems for leading U.S. hyperscalers including Meta.",
+      "revenue_exposure": "unknown (CLS 10-K/20-F reports top 3 customers >55-60% of revenue without naming Meta)",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers including Meta insource switch assembly or shift JDM allocations, then Celestica's CCS segment operating margins will compress within 2-3 quarters.",
+      "source": "Celestica SEC filings and S&P Global Ratings hyperscaler concentration analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Fabrinet provides precision optical packaging and manufactures 800G/1.6T optical transceivers powering hyperscale AI data center networks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta accelerates 1.6T optical interconnect upgrades across its AI clusters, then Fabrinet's datacom optical revenue will grow sequentially over the next 2 quarters.",
+      "source": "Fabrinet investor disclosures and optical supply-chain reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol supplies high-speed copper, optical, and power interconnect assemblies for hyperscale OCP-compliant AI server racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta transitions next-generation AI racks toward co-packaged optics at the expense of copper backplanes, then Amphenol's copper interconnect content per Meta rack will decline within 3-4 quarters.",
+      "source": "Amphenol product disclosures and hyperscale CapEx reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Intel supplies Xeon server CPUs used in Meta's general-purpose and scale-out data center compute fleets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta shifts additional general-purpose server workloads to AMD EPYC Venice CPUs, then Intel's data center CPU share at Meta will decline over the next 2-4 quarters.",
+      "source": "Intel Xeon 6/6+ announcements and AMD-Meta roadmap disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Meta is pursuing multi-year, multi-billion-dollar leases for Google Cloud TPU capacity directly and ~375 MW via Alphabet/Blackstone-backed Crux AI to diversify AI compute beyond NVIDIA.",
+      "revenue_exposure": "unknown (multi-year deals reported in tens of billions of dollars)",
+      "strength": "strong",
+      "hypothesis": "If Meta finalizes and ramps the ~375 MW Crux AI and direct Google Cloud TPU leases, then Google Cloud's backlog and TPU external monetization will expand materially within 2-4 quarters.",
+      "source": "MLQ.ai and Investing.com reporting on Meta-Google TPU negotiations (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta's Advantage+ AI ad platform competes directly with Google Search, YouTube, and Gemini Ads for global digital advertising budgets, while Llama competes with Gemini and Meta relies on Android distribution.",
+      "revenue_exposure": "unknown (no direct seller-buyer revenue share)",
+      "strength": "critical",
+      "hypothesis": "If Google's native Gemini chatbot ads capture measurable performance-marketing budgets, then Meta's U.S./global ad impression pricing growth will decelerate within 2-3 quarters.",
+      "source": "Meta FY2025 Form 10-K (filed Jan 29, 2026) and Adweek/eMarketer digital ad reporting (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple competes with Meta in spatial computing (Vision Pro vs. Quest/AI glasses) and digital ads, while Meta faces ongoing platform and data-signal dependency on iOS App Tracking Transparency (ATT) policies.",
+      "revenue_exposure": "unknown (no direct seller-buyer revenue share)",
+      "strength": "critical",
+      "hypothesis": "If European antitrust enforcement forces Apple to soften iOS ATT consent prompts across major markets, then Meta's iOS conversion attribution and ad pricing will improve within 1-2 quarters.",
+      "source": "Meta FY2025 Form 10-K (filed Jan 29, 2026) and Bundeskartellamt ATT ruling coverage (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes with Meta for digital advertising dollars and blocked Meta's Muse AI shopping agent from its marketplace while negotiating potential agentic-commerce terms, alongside minor AWS ad-connector integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon and Meta fail to reach an agreement on Muse AI shopping agent access, then Meta's social-commerce conversion rates for Amazon-listed goods will lag Walmart-integrated categories over the next 2 quarters.",
+      "source": "Meta FY2025 Form 10-K (filed Jan 29, 2026) and Fortune/AWS reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as a premier commercial cloud launchpad for Meta's open-weight Llama models via Azure AI Foundry, while also competing in enterprise AI via Microsoft 365 Copilot.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprises increasingly adopt Microsoft's proprietary MAI reasoning models and Copilot over hosted Llama instances on Azure, then Llama's enterprise API mindshare growth will slow within 2-3 quarters.",
+      "source": "Microsoft Azure AI Foundry announcements and Redmondmag reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CoreWeave provides dedicated, distributed AI GPU cloud capacity (including NVIDIA Vera Rubin clusters) under $35B in cumulative multi-year contracts with Meta through December 2032.",
+      "revenue_exposure": "unknown ($14.2B Sept 2025 + $21B Apr 2026 contracts represent a major multi-year share of CoreWeave's contracted backlog)",
+      "strength": "critical",
+      "hypothesis": "If CoreWeave experiences data center power or GPU delivery delays on its $35B Meta commitments, then Meta's external AI inference capacity ramp will tighten within 1-2 quarters.",
+      "source": "CoreWeave press release and Dealroom/TheNextWeb reporting (Sept 2025 - Apr 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies Snapdragon AR1 Gen 1 processors for Ray-Ban/Oakley Meta smart glasses and Snapdragon XR2 Gen 2/XR2+ chips for Meta Quest 3 and 3S headsets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ray-Ban Meta Gen 3 and $299 Meta Glasses unit volumes exceed expectations in 2H 2026-2027, then Qualcomm's IoT/XR chipset revenue will outperform consensus within 2 quarters.",
+      "source": "Qualcomm Snapdragon XR/AR product disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ESLOY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "EssilorLuxottica co-develops, manufactures, and distributes Meta's smart eyewear lineup, including Ray-Ban Meta Gen 3, Oakley Meta, Meta Glasses, and Meta Ray-Ban Display.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If consumer adoption of camera-free Meta Audio and $299 Meta Glasses scales across EssilorLuxottica's retail footprint, then Reality Labs hardware revenue will accelerate within 2-3 quarters.",
+      "source": "EssilorLuxottica and Meta Connect press releases (June-Sept 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snap competes directly with Instagram and Facebook Reels for youth user engagement, creator time, and performance social advertising budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta's Advantage+ AI creative automation continues lowering advertiser CPA relative to Snap, then Snap will lose incremental SMB ad share to Meta over the next 2 quarters.",
+      "source": "Meta FY2025 Form 10-K (filed Jan 29, 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Meta Platforms' FY2025 Form 10-K and Q3 2026 Form 10-Q, Meta has no single customer representing 10% or more of consolidated revenue; $196.60B of FY2025's $200.97B revenue ($63.06B of Q3 2026's $64.60B) came from millions of globally dispersed advertisers buying impressions dynamically via auctions without long-term commitments, though Meta notes aggregate exposure to a small number of ad resellers serving China-based advertisers.",
+  "key_risks": [
+    "Extreme AI CapEx escalation ($72.22B in FY2025; $34.91B in Q3 2026 alone; $135B-$145B FY2026 guidance) risking negative free cash flow if generative AI and Reality Labs monetization lags.",
+    "Heavy concentration in specialized semiconductor, foundry, and advanced packaging suppliers (NVIDIA, Broadcom, AMD, TSMC CoWoS, Micron HBM) where delivery or geopolitical disruptions could delay compute scaling.",
+    "Ongoing platform and data-signal vulnerability to third-party mobile OS and app store policies (Apple iOS ATT, Google Android) outside Meta's control.",
+    "Intensifying digital advertising and agentic-commerce competition from Google (Gemini Ads), Amazon (blocking Meta's Muse shopping agent), Apple, and TikTok.",
+    "Global antitrust and privacy regulatory scrutiny (EU Digital Markets Act, GDPR) that can impair ad targeting efficiency or product rollouts in key geographies."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:38:24",
+    "seconds": 120
+  }
+}

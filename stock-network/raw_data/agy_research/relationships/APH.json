@@ -1,0 +1,216 @@
+{
+  "ticker": "APH",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies high-speed 224G copper backplane interconnects (Paladin HD2, OverPass), BarKlip power connectors, and UQD liquid-cooling quick-disconnects for Nvidia MGX, Blackwell, and Vera Rubin rack-scale AI systems.",
+      "revenue_exposure": "unknown (no single customer >=10% of APH net sales per FY2025 10-K; AI-related products were ~75% of IT Datacom in Q3 2026, which was 48% of APH's $10.23B quarterly revenue)",
+      "strength": "critical",
+      "hypothesis": "If Nvidia delays or cuts rack-scale Blackwell/Vera Rubin shipments by >15% QoQ, then Amphenol's IT Datacom organic revenue growth will decelerate by at least 20 percentage points within 1-2 quarters.",
+      "source": "Amphenol Q3 2026 Earnings Release (Oct 28, 2026); Amphenol CS MGX Ecosystem Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CLS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Formal co-engineering partnership to develop high-speed cable, connector, and backplane architectures for scale-up AI accelerator clusters and hyperscale switches.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Celestica increases its AI/ML white-box switch and rack-scale server deliveries by >25% YoY, then Amphenol's co-engineered high-speed datacom interconnect orders will grow proportionally within 2 quarters.",
+      "source": "Amphenol CS / Celestica Partnership Announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies electronic connectors, antenna/flex interconnects, and precision hinge modules (including foldable device hinge assemblies) across iPhone, MacBook, and wearable lines.",
+      "revenue_exposure": "unknown (Mobile Devices represented 6% of APH's $23.09B FY2025 net sales)",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts >30% of its next-generation MacBook or foldable iPhone hinge orders away from Amphenol to Shin Zu Shing, then Amphenol's Mobile Devices segment revenue will decline by >10% YoY within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Supply Chain Reports / Yicai Global & The Elec (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-speed copper/optical interconnects, rack power connectors, and OCP-compliant liquid-cooling quick-disconnects for Microsoft Azure AI data centers.",
+      "revenue_exposure": "unknown (part of IT Datacom, 36% of FY2025 net sales and 48% of Q3 2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft cuts Azure AI data center capital expenditures by >15% YoY, then Amphenol's IT Datacom book-to-bill ratio will fall below 1.0x within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Investing.com AI Infrastructure Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies ultra-high-density optical/copper cables, backplane connectors, and liquid-cooling fluid connectors for AWS hyperscale AI server clusters.",
+      "revenue_exposure": "unknown (part of IT Datacom, 36% of FY2025 net sales and 48% of Q3 2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If AWS reduces custom AI server and networking rack deployments by >20% YoY, then Amphenol's IT Datacom organic sales growth will slow by >10 percentage points within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Investing.com AI Infrastructure Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-speed data center interconnects, optical assemblies, and thermal liquid-cooling connectors for Google Cloud TPU and AI infrastructure.",
+      "revenue_exposure": "unknown (part of IT Datacom, 36% of FY2025 net sales and 48% of Q3 2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet lowers Google Cloud server and networking capex guidance by >15% for a fiscal year, then Amphenol's hyperscale IT Datacom order growth will decelerate within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Investing.com AI Infrastructure Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies OCP-compliant high-speed interconnects, BarKlip power connectors, and UQD liquid-cooling quick-disconnects for Meta's AI data center racks.",
+      "revenue_exposure": "unknown (part of IT Datacom, 36% of FY2025 net sales and 48% of Q3 2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If Meta trims its annual AI infrastructure capex by >15%, then Amphenol's OCP-compliant power and liquid-cooling connector shipments will decline sequentially within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Amphenol Industrial OCP UQD Product Releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies 224G OSFP/QSFP connectors, OverPass assemblies, and liquid-cooling connectors used in Arista's 1.6T Ethernet AI switching platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista Networks' 1.6T 7060XE7 switch shipments double YoY, then Amphenol's 224G high-speed I/O and OverPass cable assembly revenue will grow >25% YoY within 2 quarters.",
+      "source": "Amphenol CS 224G Product Briefs (2025-2026); Arista Networks 7060XE7 / Nasdaq Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Ecosystem alignment on 224G SerDes / 1.6T Ethernet (Tomahawk 6) and scale-up AI fabrics where Amphenol's copper and cable assemblies bridge Broadcom switching silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom accelerates Tomahawk 6 1.6T switch silicon volume ramps by >30% QoQ, then Amphenol's 224G passive/active copper cable demand will increase measurably within 1-2 quarters.",
+      "source": "Broadcom Tomahawk 6 / OCP Summit Disclosures (2025-2026); Amphenol CS 224G Portfolio (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies automotive electronic interconnect systems, wiring harnesses, sensors, and high-voltage power distribution components for electric vehicles.",
+      "revenue_exposure": "unknown (Automotive represented 15% of APH's $23.09B FY2025 net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Tesla's global EV deliveries decline by >15% YoY, then Amphenol's North American and European Automotive segment organic growth will turn negative within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); EV Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Complementary rack-scale AI infrastructure alignment where Amphenol's UQD/SHQD liquid-cooling quick-disconnects and BarKlip power connectors interface with Vertiv's CDUs and rack power shelves.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv's liquid-cooling CDU backlog grows >30% YoY, then Amphenol Industrial's OCP liquid-cooling quick-disconnect revenue will expand >25% YoY within 2 quarters.",
+      "source": "Amphenol Industrial OCP Liquid Cooling Releases (2025-2026); AI Data Center Infrastructure Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Complementary data center electrical infrastructure ecosystem where Amphenol's high-current rack power connectors interface with Eaton's switchgear and power distribution equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eaton's data center electrical backlog growth slows by >15 percentage points YoY, then Amphenol's data center power interconnect demand will decelerate within 2-3 quarters.",
+      "source": "AI Data Center Power Infrastructure Analysis (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Ecosystem alignment on open scale-up AI rack interconnects (UALink / UALink-over-Ethernet) and liquid-cooled accelerator trays requiring 224G copper and UQD interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD's MI-series liquid-cooled AI rack deployments using UALink/Ethernet gain >10% market share, then Amphenol's non-Nvidia AI datacom interconnect revenue will grow >20% YoY within 2-3 quarters.",
+      "source": "UALink Consortium & Arista/AMD Rack Design Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "TEL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary global competitor across harsh-environment automotive, industrial, aerospace/defense, and high-speed AI data center connectors and sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TE Connectivity cuts pricing by >5% to win hyperscale 224G AI connector share, then Amphenol's IT Datacom operating margins will compress by >100 bps within 2 quarters.",
+      "source": "Peer Comparison Analysis / GNG Research & Hudson Labs (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GLW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major competitor in data center optical fiber connectivity and enterprise cabling, intensified by Amphenol's $10.5B acquisition of CommScope's CCS business in January 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Corning wins >40% of incremental hyperscale AI optical fiber backbone contracts in 2026-2027, then Amphenol's newly acquired CommScope CCS segment will miss its post-merger organic growth targets within 3 quarters.",
+      "source": "Amphenol CommScope CCS Acquisition Close (Jan 2026); Peer Comparison Analysis (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major global electronics distributor reselling Amphenol interconnects, sensors, and harsh-environment components to automotive, industrial, and aerospace OEMs.",
+      "revenue_exposure": "unknown (electronics distributors collectively represented ~19% of APH net sales in FY2025 per 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Avnet reports >10% YoY IP&E inventory destocking across industrial and automotive channels, then Amphenol's Industrial and Automotive distribution sales will decline sequentially within 1-2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Avnet Automotive Ecosystem Summit (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major global IP&E electronics distributor bridging Amphenol connectors and cable assemblies to diversified industrial, aerospace, and commercial OEMs.",
+      "revenue_exposure": "unknown (electronics distributors collectively represented ~19% of APH net sales in FY2025 per 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Arrow Electronics' global components book-to-bill drops below 0.90x for two consecutive quarters, then Amphenol's distribution channel revenue will contract within 1-2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); Arrow Electronics Channel Disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major defense prime contractor procuring Amphenol ruggedized military/aerospace connectors, cables, and sensors for tactical and space platforms.",
+      "revenue_exposure": "unknown (Defense represented 9% of APH's $23.09B FY2025 net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Lockheed Martin's major tactical and aerospace program deliveries are delayed by >10% YoY, then Amphenol's Defense segment organic growth will slow by >5 percentage points within 2-3 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (Feb 2026); A&D Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Amphenol's FY2025 Form 10-K, no single customer accounted for 10% or more of net sales in 2025, 2024, or 2023. Electronics distributors collectively accounted for approximately 19% of net sales in 2025 (up from 18% in 2024), diffused across a broad end-customer base. However, end-market concentration has risen sharply toward IT Datacom (36% of FY2025 sales, surging to 48% of Q3 2026 sales, with ~75% of IT Datacom tied to AI applications).",
+  "key_risks": [
+    "High end-market concentration in AI-driven IT Datacom (48% of Q3 2026 revenue), exposing APH to hyperscaler capex digestion or architectural shifts (e.g., co-packaged optics vs. copper).",
+    "Integration, leverage, and elevated interest expense risks following the $10.5B debt-funded acquisition of CommScope's CCS business (closed Jan 2026) and $2.1B Andrew/OWN/DAS acquisition (2025).",
+    "Commodity price volatility and supply constraints in copper, gold, silver, palladium, aluminum, and plastic resins that could compress margins if not passed through to customers.",
+    "Tariffs, retaliatory trade restrictions, and foreign currency exposure (notably CNY and EUR) affecting APH's global manufacturing footprint and cross-border supply chain."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:44:15",
+    "seconds": 101
+  }
+}

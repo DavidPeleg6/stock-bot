@@ -1,0 +1,183 @@
+{
+  "ticker": "AMAT",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies leading-edge deposition, etch, CMP, ion implant, and metrology systems plus EPIC Center process R&D for sub-2nm logic nodes.",
+      "revenue_exposure": "~15%-20% of AMAT revenue (unnamed top-2 customer in FY2025 10-K at ~19%/15% and Q3 FY2026 10-Q at ~20%/14%, widely attributed to TSM/Samsung)",
+      "strength": "critical",
+      "hypothesis": "If TSM raises annual wafer fab equipment CapEx guidance by more than 10%, then AMAT's Semiconductor Systems foundry-logic orders will increase by at least 8% within two quarters.",
+      "source": "Applied Materials FY2025 Form 10-K (filed Dec 12, 2025), Q3 FY2026 Form 10-Q (ended Jul 26, 2026), and AMAT EPIC Center / TSMC supplier disclosures (2025-2026), https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies wafer fabrication equipment and collaborates across the Silicon Valley EPIC Center and Intel's Oregon R&D fabs on RibbonFET GAA transistors, backside power delivery, and advanced packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If INTC delays or cuts its foundry CapEx for 18A/14A high-volume manufacturing by >$2B, then AMAT's U.S. Semiconductor Systems revenue will underperform consensus estimates within two quarters.",
+      "source": "Applied Materials & Intel EPIC Center / GAA collaboration announcements (2025-2026), https://ir.appliedmaterials.com/sec-filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Supplies DRAM, HBM, and NAND deposition, etch, and planarization systems alongside joint R&D on energy-efficient AI memory architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MU expands HBM and leading-edge DRAM CapEx by >15% year-over-year, then AMAT's DRAM equipment revenue share will expand by at least 200 bps within three quarters.",
+      "source": "Applied Materials FY2026 Q4 Earnings Release (Nov 2026) and Micron memory R&D disclosures (2025-2026), https://ir.appliedmaterials.com/sec-filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Supplies back-end advanced packaging tools (CMP, PVD, ECD, hybrid bonding) and collaborates in the EPIC advanced packaging ecosystem as AMKR builds out its Arizona campus.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMKR accelerates equipment installation at its $7B Arizona advanced packaging campus, then AMAT's advanced packaging segment bookings will grow by >10% sequentially within two quarters.",
+      "source": "Applied Materials EPIC advanced packaging disclosures and Amkor Arizona expansion releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Supplies advanced packaging deposition, planarization, and metrology equipment supporting ASX's 2.5D/3D and fan-out OSAT capacity expansion for AI accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASX increases annual machinery CapEx for 2.5D/3D packaging by >20%, then AMAT's ICAPS and advanced packaging revenue in Taiwan will rise within two quarters.",
+      "source": "Applied Materials advanced packaging disclosures & ASE Technology 2025-2026 CapEx reports",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates NVDA CUDA-X libraries and cuDSS accelerated computing into AMAT's Ginestra atomic-level materials simulation and ACE+ multi-physics suite to speed virtual chamber prototyping up to 10x.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMAT expands CUDA-X accelerated simulation across additional etch and deposition product lines, then AMAT's R&D cycle time for new chamber qualifications will shorten within four quarters.",
+      "source": "Applied Materials & NVIDIA strategic technology collaboration announcement (2025-2026), https://ir.appliedmaterials.com/sec-filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "AVGO participates as an EPIC platform innovation partner with AMAT to co-develop heterogeneous integration and advanced packaging technologies for AI accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO ramps next-generation custom AI XPU co-packaged architectures requiring tighter die-to-wafer interconnects, then AMAT's hybrid bonding tool qualifications will increase within three quarters.",
+      "source": "Applied Materials EPIC platform innovation partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in front-end wafer fabrication equipment—especially deposition and etch systems for Gate-All-Around logic, backside power, and 3D NAND/DRAM.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If LRCX gains >150 bps of global etch and deposition WFE share over a fiscal year, then AMAT's Semiconductor Systems gross margin or revenue growth will trail LRCX over the same period.",
+      "source": "Applied Materials FY2025 Form 10-K (filed Dec 12, 2025) & WFE market disclosures (2025-2026), https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for leading-edge wafer fab equipment CapEx allocation (lithography vs. AMAT's deposition, etch, and pattern-shaping tools) within the front-end WFE oligopoly.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If foundries shift a higher share of sub-2nm CapEx toward High-NA EUV single-exposure over multi-patterning deposition/etch steps, then AMAT's pattern-shaping tool intensity per wafer start will decline within four quarters.",
+      "source": "Applied Materials FY2025 Form 10-K (filed Dec 12, 2025) and WFE industry filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Provides product lifecycle, supply-chain management, and contract manufacturing services for AMAT's semiconductor capital equipment under CLS's Advanced Technology Solutions segment.",
+      "revenue_exposure": "unknown (named as a key ATS segment customer in CLS Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If AMAT increases Semiconductor Systems unit shipments by >15% YoY, then CLS's ATS capital equipment revenue will expand by at least 8% within two quarters.",
+      "source": "Celestica Inc. Form 10-K (2025-2026), https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies critical fluid delivery and gas delivery subsystems integrated into AMAT's deposition and etch wafer processing chambers.",
+      "revenue_exposure": ">10% of ICHR revenue (FY2025 Form 10-K; AMAT and LRCX combined accounted for 76% of ICHR total sales)",
+      "strength": "strong",
+      "hypothesis": "If AMAT cuts Semiconductor Systems wafer fab equipment production by >10% QoQ, then ICHR's quarterly revenue will decline by at least 8% within one quarter.",
+      "source": "Ichor Holdings, Ltd. FY2025 Form 10-K, https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UCTT",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies ultra-high purity gas delivery panels, chamber assemblies, and cleaning/coating services essential to AMAT's semiconductor processing tools.",
+      "revenue_exposure": ">10% of UCTT revenue (FY2025 Form 10-K; AMAT and LRCX combined accounted for 58.7% of UCTT total revenue)",
+      "strength": "strong",
+      "hypothesis": "If AMAT's Semiconductor Systems backlog and quarterly revenue grow >15% YoY, then UCTT's Products segment revenue will grow by at least 10% within two quarters.",
+      "source": "Ultra Clean Holdings, Inc. FY2025 Form 10-K, https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MKSI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies foundational plasma, reactive gas, RF power, and vacuum subsystems embedded in AMAT's thin-film deposition and etch equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMAT ramps shipments of next-generation Gate-All-Around etch and deposition tools, then MKSI's Semiconductor Market revenue will grow sequentially within two quarters.",
+      "source": "MKS Instruments, Inc. Form 10-K (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BESIY",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Co-develops hybrid bonding and die-to-wafer interconnect solutions for AI heterogeneous integration; AMAT increased its equity stake in Besi to ~20% and added Besi as an EPIC Innovation Partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AI chiplet and HBM4 adoption drives hybrid bonding tool orders up >25% YoY, then both BESIY and AMAT's advanced packaging revenue will accelerate together within two quarters.",
+      "source": "Applied Materials & BE Semiconductor Industries strategic partnership and ~20% equity stake disclosures (2025-2026), https://ir.appliedmaterials.com/sec-filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in semiconductor process control, inspection, and metrology systems alongside AMAT's Process Diagnostics and Control (PDC) business.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KLAC expands its market share in leading-edge wafer inspection by >200 bps, then AMAT's Process Diagnostics and Control revenue growth will lag overall Semiconductor Systems growth within three quarters.",
+      "source": "Applied Materials FY2025 Form 10-K (filed Dec 12, 2025) & WFE peer disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Applied Materials does not name individual customers in its 10-K/10-Q concentration footnotes, but disclosed that two unnamed customers accounted for approximately 19% and 15% of net revenue in FY2025 (and ~20% and ~14% in the interim period ended July 26, 2026), up from ~12% and ~11% in FY2024; industry consensus attributes these top-two slots to leading-edge foundry and memory leaders (TSM and Samsung).",
+  "key_risks": [
+    "High customer concentration among a small number of foundry, logic, and memory customers (~34% of revenue from top two customers in FY2025 and Q3 FY2026), making results sensitive to single-customer CapEx deferrals.",
+    "U.S. BIS export controls and licensing restrictions targeting China, which represented ~30.1% ($8.53B) of FY2025 revenue and ~27% ($9.33B) of FY2026 revenue ($34.45B total), alongside regulatory compliance charges such as the $253M export-controls settlement in FY2026 and share loss to non-U.S. WFE peers.",
+    "Semiconductor capital equipment cyclicality and timing shifts in leading-edge node transitions (GAA, backside power, HBM, and advanced packaging).",
+    "Supply-chain concentration in specialized subsystems (gas/fluid delivery, RF power, vacuum) sourced from concentrated suppliers such as ICHR, UCTT, MKSI, and CLS."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:54:25",
+    "seconds": 83
+  }
+}

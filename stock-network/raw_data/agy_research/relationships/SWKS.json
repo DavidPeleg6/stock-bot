@@ -1,0 +1,161 @@
+{
+  "ticker": "SWKS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies custom RF front-end modules, power amplifiers, filters, and wireless connectivity chips for iPhone, iPad, Mac, and Apple Watch, serving as SWKS's primary revenue engine.",
+      "revenue_exposure": "61% of SWKS net revenue (FY2026 Form 10-K, down from 67% in FY2025 and 69% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts an additional 10% of iPhone RF front-end socket share to internal silicon or rivals in the 2027 iPhone cycle, then SWKS standalone mobile revenue will decline by 5-7% YoY within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Manufactures CMOS, RF-SOI, and advanced-node silicon wafers for SWKS's RF front-end and mixed-signal products, supplementing SWKS's internal GaAs and filter fabs.",
+      "revenue_exposure": "unknown (<1% of TSM revenue; SWKS held $68.5M in aggregate foundry capacity deposits as of FY2026)",
+      "strength": "strong",
+      "hypothesis": "If TSM raises mature/RF-SOI wafer pricing by 8-10% or tightens allocation during AI demand spikes, then SWKS gross margins will compress by 100-150 bps within 2-3 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides outsourced semiconductor assembly, packaging, and test (OSAT) services alongside SWKS's internal Singapore and Mexicali facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASX experiences an Asia-Pacific facility disruption or capacity bottleneck during the Q3/Q4 seasonal smartphone ramp, then SWKS product lead times will extend and quarterly revenue will miss consensus by >5% within 1-2 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with SWKS in mobile RF front-end modules, BAW filters, Wi-Fi connectivity, and data-center timing/infrastructure ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO wins back incremental high-band BAW filter sockets at Apple in the 2027 flagship cycle, then SWKS's legacy mobile gross margin will fall by >150 bps within 3 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies low-band and ultra-high-band RF front-end modules and GNSS low-noise amplifiers for Google Pixel smartphones and Pixel Watch wearables.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL's Pixel hardware unit shipments grow >20% YoY while maintaining SWKS socket share, then SWKS Android/Broad Markets mobile revenue will expand by 1-2% within 2 quarters.",
+      "source": "Yole Group / TechInsights / iFixit Pixel 9 & Pixel Watch teardowns (2025-2026), https://www.yolegroup.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with SWKS in automotive wireless connectivity, secure access, and embedded IoT applications as SWKS expands its Broad Markets segment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXPI accelerates bundled UWB/telematics platform wins at top-5 European and US OEMs, then SWKS's automotive connectivity growth rate will decelerate by >300 bps within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Wi-Fi 7/6E front-end modules and wireless connectivity chips for Amazon smart-home, eero router, and IoT hardware ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMZN accelerates Wi-Fi 7 gateway refresh volumes by >25% YoY in 2027, then SWKS Broad Markets Wi-Fi revenue will rise by 2-3% within 3 quarters.",
+      "source": "Skyworks Solutions Broad Markets & Wi-Fi 7 disclosures (2025-2026), https://www.skyworksinc.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies automotive 5G telematics, infotainment RF, and high-voltage isolation/timing components for electric vehicle architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TSLA annual vehicle deliveries grow >20% YoY with higher 5G telematics attach rates, then SWKS automotive revenue will increase by >$25M annually within 4 quarters.",
+      "source": "Skyworks Solutions automotive & Broad Markets disclosures (2025-2026), https://www.skyworksinc.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Direct competitor in 5G RF front-end (RFFE) modules, modems, and Wi-Fi connectivity across Android flagships and Apple modem-RF platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If QCOM bundles RF front-end modules with Snapdragon modems at lower ASPs across Tier-1 Android OEMs, then SWKS Android smartphone revenue will decline by >10% YoY within 3 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Expansion candidate: Specialty silicon foundry supplying RF-SOI and CMOS wafers under multi-year Capacity Reservation and Wafer Supply Commitment Agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SWKS mobile demand underperforms internal forecasts by >15% in FY2027, then SWKS faces underutilization penalties or impairment charges on its GFS wafer commitments within 4 quarters.",
+      "source": "Skyworks Solutions Form 10-K Capacity Reservation Disclosures (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes with SWKS in high-performance analog, mixed-signal, timing, and power isolation ICs for industrial, automotive, and data-center markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ADI gains share in AI server power isolation and ultra-low jitter clock buffers, then SWKS's Broad Markets data-center timing growth will slow by >400 bps within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes with SWKS in analog semiconductors, power management, and embedded processing across automotive and industrial end markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TXN leverages its 300mm fab cost advantage to cut analog/isolation prices by 10%, then SWKS Broad Markets gross margins will compress by 75-125 bps within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Competes with SWKS for mixed-signal and analog dollar-content share within Apple's iPhone and mobile device BOM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CRUS captures additional power/mixed-signal sockets inside next-generation iPhones, then SWKS's dollar content per iPhone will remain flat or decline YoY within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (filed 2026-11-10), https://www.sec.gov",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Apple Inc. accounted for 61% of SWKS net revenue in FY2026 (ended Oct 2, 2026), down from 67% in FY2025 and 69% in FY2024; SWKS's top three customer accounts receivable balances represented ~82% of gross AR in FY2025. The October 5, 2026 closing of the Qorvo (QRVO) merger expands combined quarterly revenue scale to $1.8B-$1.9B (Q1 FY2027 guidance) and modestly diversifies exposure across defense, aerospace, and Broad Markets, though Apple remains the dominant single customer.",
+  "key_risks": [
+    "Extreme single-customer concentration with Apple (61% of FY2026 net revenue) and ongoing risk of Apple insourcing RF or modem-adjacent silicon.",
+    "Post-merger integration execution and realizing the targeted $500M+ in annual cost synergies following the October 5, 2026 acquisition of Qorvo, alongside ~$4B in debt obligations.",
+    "Dependence on external Asia-Pacific foundries (TSMC, GlobalFoundries) and OSAT subcontractors (ASE) exposing SWKS to capacity allocation, geopolitical disruption, and $68.5M in wafer capacity prepayment/impairment risk.",
+    "Intense RF and analog competition from Broadcom, Qualcomm, Analog Devices, and Texas Instruments amid Android smartphone demand cyclicality."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:47:31",
+    "seconds": 79
+  }
+}

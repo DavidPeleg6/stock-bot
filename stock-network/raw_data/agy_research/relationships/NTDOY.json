@@ -1,0 +1,106 @@
+{
+  "ticker": "NTDOY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Custom NVIDIA Tegra T239 SoC powers Switch 2 (die shot/teardown analyses).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA SoC supply to Nintendo is constrained 20%+, then Switch 2 FY2027 shipments fall below the 16.5M guidance within 2 quarters.",
+      "source": "TechInsights/Tom's Hardware Switch 2 teardown; Nintendo FY2026 results (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Switch 2 SoC is fabricated on Samsung's 8N process per die-shot analysis and Bloomberg; Nintendo/Samsung did not confirm.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Samsung 8nm capacity or yield tightens, then Switch 2 production runs below target within 2 quarters.",
+      "source": "Tom's Hardware die shot analysis; Bloomberg report (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "000660.KS",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Tom's Hardware reports 12GB LPDDR5X from SK hynix; DRAM cost to Nintendo reportedly up ~41% (Bloomberg, Jan-Feb 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DRAM contract prices rise another 20%, then Nintendo hardware gross margin falls 100+ bps within 2 quarters.",
+      "source": "Tom's Hardware teardown; Bloomberg 2026-01-29 on memory costs",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron is a possible LPDDR5X source; no confirming source found.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Micron raises LPDDR5X prices 20%, then Nintendo hardware cost rises within 2 quarters.",
+      "source": "None confirming",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PlayStation competes for console share; Switch 2 reportedly outsold PS5 by ~1M units in the latest quarter.",
+      "revenue_exposure": "Nintendo FY2026 net sales +99% to JPY 2.3T; Switch 2 at 19.86M units by March 2026, 23.68M by June 2026",
+      "strength": "strong",
+      "hypothesis": "If Sony cuts PS5 prices 15%+, then Switch 2 sell-through growth slows within 2 quarters.",
+      "source": "Nintendo results Aug 2026; press coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Xbox is a console competitor; Microsoft titles also ship on Nintendo platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft ships major first-party titles on Switch 2, then Nintendo third-party attach rises within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mobile gaming alternative for casual gaming time.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If App Store games revenue grows 15%+ YoY, then Nintendo smart-device segment is unaffected within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMD supplies chips to Sony/Microsoft consoles and Steam Deck rivals; indirect competitive ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMD wins a new handheld console design, then Switch 2 faces new competition within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Nintendo (Japan OTC ADR; files Japanese Annual Securities Report, not SEC). Customers are mainly retailers/distributors; no named 10% customer found. FY ended Mar-2026: Switch 2 19.86M units, FY2027 guide 16.5M, US price rising to $499.99; memory and shipping costs ~JPY100B drag per press.",
+  "key_risks": [
+    "DRAM/NAND cost inflation",
+    "Dependence on a single custom SoC supplier",
+    "Price increases/tariffs",
+    "Thin software pipeline",
+    "Nintendo does not disclose suppliers; Samsung/SK hynix links come from teardowns/press"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

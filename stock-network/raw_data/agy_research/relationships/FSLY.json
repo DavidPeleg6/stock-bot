@@ -1,0 +1,106 @@
+{
+  "ticker": "FSLY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai named as application/API security and CDN/edge-compute competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Akamai wins major media/streaming contracts, then Fastly Network Services growth slows within 2 quarters.",
+      "source": "Fastly 10-K FY2025 (filed 2026-02-25) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare named as security and edge-compute competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cloudflare wins top-10 customer workloads, then Fastly revenue growth falls below 12% YoY within 4 quarters.",
+      "source": "Fastly 10-K FY2025 (filed 2026-02-25) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FFIV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "F5 (outside-universe) named as application delivery/WAF competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If F5 gains share in WAAP, then Fastly security growth slows within 4 quarters.",
+      "source": "Fastly 10-K FY2025 (filed 2026-02-25) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Fastly and Ingram Micro partnered (Sept 2026) on Fastly's first distribution agreement in Singapore.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Singapore distribution deal ramps, then Fastly cites APAC channel bookings within 4 quarters.",
+      "source": "Fastly press release 2026-09-01",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Fastly partnered with Comcast to integrate Fastly software into its network for Xfinity edge content/app delivery and edge AI (disclosed in the Q3 2026 investor supplement).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Comcast deployment scales, then Fastly Network Services revenue growth re-accelerates within 3 quarters.",
+      "source": "Fastly Q3 2026 investor supplement (8-K, Nov 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ATEN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "A10 Networks (outside-universe) integrates Fastly Next-Gen WAF into its ADC appliances for private-data-center customers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If A10 expands the integration, then Fastly adds private-data-center WAF customers within 4 quarters.",
+      "source": "Fastly 10-K FY2025 (filed 2026-02-25) (Business)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CloudFront overlaps with Fastly's CDN; Fastly Object Storage is S3-compatible and integrates with Amazon S3 (competitor and ecosystem partner; not named as a competitor in the extracted text).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS bundles CloudFront into commits, then Fastly CDN price/GB declines within 2 quarters.",
+      "source": "Fastly 10-K FY2025 (product description); industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Cloud CDN overlaps; Fastly integrates with Google Cloud Storage (no partnership announcement found).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google bundles CDN into GCP commits, then Fastly wins in GCP-native accounts slow within 4 quarters.",
+      "source": "Fastly 10-K FY2025; industry coverage",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Verified: 10 largest customers = 32% of trailing-12-month revenue at end 2025 (33% in 2024); affiliated customers that are business units of a single company = 10% of 2025 revenue (not named in the extracted text; ByteDance/TikTok is widely reported but not confirmed here). A 10-K/A filed 2026-11-10 discusses remediation of controls over customer contract information used for billing and revenue (material weakness remediation). Competitors also include Thales (Imperva) and Radware; Skyfire (private) partnership June 2026.",
+  "key_risks": [
+    "Customer concentration (top 10 = 32%; one affiliated group = 10%)",
+    "Control remediation (10-K/A Nov 2026) over contract/billing data",
+    "Hyperscaler and Cloudflare/Akamai competition",
+    "Limited-supplier hardware components and tariffs",
+    "Traffic and pricing volatility"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "ticker": "GLW",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Ceramic Shield and cover glass for iPhones and Apple Watches under a $2.5B Harrodsburg, Kentucky manufacturing partnership.",
+      "revenue_exposure": "unknown (Specialty Materials 2 combined customers = 43% of $2.21B segment sales, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple's global iPhone unit shipments decline by more than 10% YoY in a quarter, then Corning's Glass Innovations segment revenue will fall by at least 4% within two quarters.",
+      "source": "Apple / Corning Harrodsburg $2.5B partnership announcements (2025-2026) & GLW FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies optical fiber, cable, and connectivity solutions for Meta's AI data centers under a multi-year agreement valued up to $6B through 2030.",
+      "revenue_exposure": "unknown (up to ~$1.2B/yr implied average vs. $6.27B FY2025 Optical segment; 2 customers = 28% of segment, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Meta cuts its annual AI data center capex guidance by more than 15%, then Corning's Optical Communications Enterprise Networks revenue growth will decelerate by at least 10 percentage points within two quarters.",
+      "source": "Corning / Meta $6B optical fiber agreement announcement (January 2026) & GLW FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Strategic commercial and technology partnership backed by a $500M NVIDIA commitment to scale US optical connectivity 10x and fiber capacity over 50% for dense GPU clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation optical scale-up cluster deployments by two quarters, then Corning's Optical Communications capacity utilization and incremental margin expansion will miss consensus by at least 100 bps within two quarters.",
+      "source": "NVIDIA / Corning strategic partnership announcement (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-performance optical fiber for AWS U.S. AI cloud data centers under a multi-year, multi-billion-dollar supply agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS reduces U.S. data center construction starts by 20% YoY, then Corning's Optical Communications enterprise order backlog growth will slow measurably within two quarters.",
+      "source": "Corning / Amazon multi-year optical fiber agreement coverage (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Provides high-density and hollow-core optical fiber collaborations for Microsoft's AI data center network infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft shifts AI cluster interconnects toward hollow-core fiber architectures in 2027, then Corning's average selling price per fiber-mile in Optical Communications will rise within three quarters.",
+      "source": "Fierce Network / Corning hyperscaler optical supply coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-density optical fiber and data center connectivity to alleviate network bottlenecks in Google's AI training clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Alphabet increases annual data center capex by more than 20% YoY, then Corning's Optical Communications quarterly revenue will beat seasonal trends within two quarters.",
+      "source": "Fortune / Business Insider Corning hyperscaler optical supply coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Co-Packaged Optics (CPO) supply collaboration providing specialized optical components and high-density fiber routing for Broadcom's Tomahawk switch platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom ramps commercial shipments of Tomahawk 6 CPO switches by 50% QoQ, then Corning's specialized optical interconnect component revenue will accelerate within two quarters.",
+      "source": "Co-Packaged Optics industry reports on Broadcom-Corning collaboration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies Ultra-Low Expansion (ULE) glass for EUV lithography photomask blanks and precision optical assemblies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASML's annual EUV lithography system shipments rise by 20% YoY, then Corning's Advanced Optics ULE glass demand will increase within two quarters.",
+      "source": "Semiconductor lithography and glass substrate industry analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Collaborates on semiconductor-grade glass carriers and glass-core substrates for TSMC's panel-level fan-out (CoPoS) advanced packaging pilot lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC qualifies glass-core substrates for high-volume CoPoS AI packaging in 2027, then Corning's semiconductor glass revenue contribution will inflect upward within four quarters.",
+      "source": "36Kr / semiconductor glass substrate packaging reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Participates in the glass-core substrate ecosystem supporting Intel's next-generation data center and AI advanced packaging roadmap.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel delays commercial adoption of glass-core substrates beyond 2028, then Corning's expected advanced packaging glass TAM ramp will push out by at least four quarters.",
+      "source": "PhotonCap / Meticulous Research glass substrate packaging reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for hyperscale data center optical interconnect spend, with Corning leading in optical fiber/cable media and Amphenol leading in connectors and assemblies.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Amphenol gains share in bundled data center optical cable assemblies, then Corning's passive connectivity attach rate in Enterprise Networks will decline within three quarters.",
+      "source": "Seeking Alpha / Tickeron GLW vs. APH competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes indirectly for AI cluster optical interconnect budgets as active transceivers and lasers (LITE) and passive fiber/connectivity (GLW) vie for data center capex.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers reallocate optical networking budgets from passive fiber expansion to active 1.6T transceivers, then Lumentum's revenue growth will outpace Corning's Optical Communications growth within two quarters.",
+      "source": "GenInnov / Perplexity optical networking competitive analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Gorilla Glass cover panels for HP's OmniBook and EliteBook laptops and mobile workstations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HP's global commercial notebook unit shipments decline by 10% YoY, then Corning's Glass Innovations notebook cover glass volumes will fall within two quarters.",
+      "source": "Corning & HP product specifications for OmniBook/EliteBook (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Gorilla Glass display treatments for Dell XPS laptops/monitors and MPO optical connectivity deployed alongside Dell AI infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell's AI server and enterprise networking shipments grow 25% YoY, then Corning's enterprise MPO optical assembly demand will rise concurrently within two quarters.",
+      "source": "Corning & Dell product and optical infrastructure documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Gorilla Glass Victus for Xperia smartphones and Varioptic liquid lenses paired with Sony CMOS image sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Sony exits or halves Xperia smartphone production, then Corning's Specialty Materials revenue will see a less than 1% impact within two quarters.",
+      "source": "Corning Specialty Materials / Advanced Optics product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies over 80 million miles of high-density optical fiber and Contour Flow Cable from 2027-2032 for Verizon's FTTP and AI backbone.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon accelerates its 2027 fiber passings target by 15%, then Corning's Carrier Networks optical revenue will exceed consensus estimates within two quarters.",
+      "source": "Verizon / Corning multi-billion-dollar fiber supply announcement (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies U.S.-manufactured optical fiber and cable to AT&T under a multi-year agreement valued at more than $3B.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T reduces annual wireline fiber capex by 15%, then Corning's Optical Communications Carrier Networks revenue will decline sequentially within two quarters.",
+      "source": "AT&T / Corning >$3B optical fiber agreement announcement (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUMN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Reserves 10% of Corning's global optical fiber capacity under a multi-year deal to interconnect AI-enabled data centers.",
+      "revenue_exposure": "unknown (~10% of global fiber capacity reserved per joint release)",
+      "strength": "strong",
+      "hypothesis": "If Lumen secures additional hyperscaler Private Connectivity Fabric contracts, then Corning's North American carrier fiber utilization will remain above 90% within two quarters.",
+      "source": "Lumen Technologies / Corning fiber capacity agreement (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for AI data center optical networking budgets at 800G and 1.6T speeds across optical routing and interconnect infrastructure.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If Coherent loses share in 1.6T optical transceivers due to supply constraints, then hyperscalers may delay fiber deployment schedules affecting Corning within two quarters.",
+      "source": "Optical networking competitive landscape reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PRYMY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in global telecommunications optical fiber and cable systems for carrier and infrastructure deployments.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Prysmian undercuts North American optical cable pricing by 10% using domestic capacity, then Corning's Carrier Networks gross margins will compress by at least 50 bps within two quarters.",
+      "source": "Seeking Alpha GLW vs. Prysmian competitive analysis (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (total GAAP net sales $15.63B; core sales $16.41B), Corning discloses segment-level rather than consolidated customer concentration: 2 combined end customers accounted for 28% of Optical Communications ($6.27B segment), 3 accounted for 59% of Display Technologies ($3.70B), 2 accounted for 43% of Specialty Materials ($2.21B), 3 accounted for 61% of Automotive, and 2 accounted for 45% of Life Sciences. In 2026, Display and Specialty Materials were combined into Glass Innovations while multi-year AI fiber deals with Meta ($6B), Amazon, NVIDIA, AT&T (>$3B), Verizon, and Apple ($2.5B) further anchored concentration.",
+  "key_risks": [
+    "Segment-level customer concentration (28% to 61% among top 2-3 customers per segment in FY2025 10-K) gives major hyperscalers, telecom carriers, and Apple significant pricing and contractual leverage.",
+    "Execution risk and heavy capital intensity under the Springboard plan as Corning scales U.S. optical fiber/cable and Kentucky cover-glass capacity to meet 2026-2030 commitments.",
+    "Raw material, energy, and precious-metal (especially platinum used in glass melting) price volatility pressuring gross margins.",
+    "Geopolitical, tariff, and U.S.-China trade tension risks impacting cross-border display glass, optical manufacturing, and solar trade dynamics.",
+    "End-market cyclicality in consumer electronics (smartphones/notebooks), LCD display panels, and telecom carrier capex cycles."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:11:53",
+    "seconds": 94
+  }
+}

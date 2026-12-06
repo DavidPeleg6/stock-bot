@@ -1,0 +1,239 @@
+{
+  "ticker": "DELL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Blackwell, Hopper, and next-generation Vera Rubin GPUs, Spectrum-X/InfiniBand networking, and NVIDIA AI Enterprise software that power Dell's PowerEdge AI servers and Dell AI Factory.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVDA experiences a 1-quarter wafer or packaging allocation delay on Blackwell/Rubin GPUs, then DELL's Infrastructure Solutions Group AI server shipments will miss consensus revenue by >5% within 1-2 quarters.",
+      "source": "Dell Technologies FY2026 Form 10-K (ended Jan 30, 2026) and Dell AI Factory / PowerEdge XE8812 announcements (2025-2026), https://www.dell.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies x86 Xeon server processors and Core client CPUs for Dell's Infrastructure Solutions Group and Client Solutions Group.",
+      "revenue_exposure": "19% of INTC revenue (INTC FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If DELL shifts >5 percentage points of its commercial PC or general-purpose server CPU mix toward AMD within a fiscal year, then INTC's Client Computing or Data Center revenue will decline by >1% within 2 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K and Dell Technologies FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies EPYC server CPUs, Instinct AI accelerators, and Ryzen client processors as a multi-vendor silicon source across Dell PowerEdge servers and commercial PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD gains >300 bps of enterprise server CPU share via EPYC Turin/Venice deployments at Dell, then AMD's Data Center segment revenue will outperform consensus by >3% within 2 quarters.",
+      "source": "Dell Technologies PowerEdge portfolio disclosures and FY2026 Form 10-K (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses Windows client OS and Windows Server OEM software for Dell PCs and PowerEdge servers while integrating Azure Local and Foundry Local into Dell Private Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If global commercial PC refresh demand following Windows 10 end-of-support slows by >5% YoY, then DELL's Client Solutions Group revenue growth will decelerate below 2% YoY within 2 quarters.",
+      "source": "Dell Technologies FY2026 Form 10-K and Microsoft/Dell Azure Local OEM announcements (2025-2026), https://www.microsoft.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies server DRAM, enterprise NAND SSDs, and client memory critical for high-density AI servers, storage arrays, and PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If server DRAM and enterprise NAND contract prices rise >15% QoQ due to HBM capacity crowding out conventional memory, then DELL's ISG and CSG gross margins will compress by >50 bps within 1-2 quarters.",
+      "source": "Dell Technologies Q3 FY2027 earnings call commentary on memory inflation (2026) and Micron FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-capacity enterprise nearline HDDs integrated into Dell PowerScale, PowerStore, and PowerEdge storage infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STX faces a >10% supply shortfall in high-capacity enterprise HDDs, then DELL's traditional storage revenue growth will slow by >3 percentage points within 2 quarters.",
+      "source": "Seagate Technology FY2025 Form 10-K (filed 2026) and Dell storage supply chain disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies enterprise HDDs and storage media for Dell's data center storage arrays and servers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise HDD pricing at WDC increases >10% YoY amid AI data-lake storage demand, then DELL's storage hardware gross margin will face >40 bps of input-cost pressure unless passed through within 2 quarters.",
+      "source": "Western Digital FY2025/FY2026 Form 10-K disclosures and Dell storage portfolio documentation",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies Tomahawk Ethernet switching silicon, PCIe switches, and storage HBAs/RAID controllers used in Dell servers and networking gear.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO delays shipments of next-generation Tomahawk Ethernet switch silicon by >1 quarter, then DELL's high-speed AI data center switch deliveries will slip by 1-2 quarters.",
+      "source": "Broadcom product ecosystem disclosures and Dell PowerEdge/PowerSwitch architecture documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Partners with Dell on liquid cooling, thermal management, and prefabricated modular data centers for high-density AI GPU racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DELL increases liquid-cooled AI server rack shipments by >50% YoY, then VRT's Americas thermal and data-center infrastructure orders will grow >15% YoY within 2 quarters.",
+      "source": "Vertiv and Dell Technologies strategic partnership announcements (2025-2026), https://www.vertiv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Integrates Eaton UPS, PDUs, and Intelligent Power Manager software with Dell VxRail and PowerEdge infrastructure for data center power protection.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise AI rack power density deployments at DELL double over 4 quarters, then ETN's Electrical Americas data center order backlog will rise >10% within 2 quarters.",
+      "source": "Eaton-Dell Technologies alliance documentation (2025-2026), https://www.eaton.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-speed backplane connectors, copper interconnects, and fiber cable assemblies for dense Dell AI server racks and switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DELL's AI-optimized server shipments grow >50% YoY, then APH's IT Datacom segment organic revenue will grow >20% YoY within 2 quarters.",
+      "source": "Amphenol IT Datacom disclosures and AI server supply chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in commercial and consumer personal computers (Mac vs. Dell XPS/Latitude/Pro), where Dell held ~14.4% global PC share vs. Apple's ~9.0% in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AAPL gains >150 bps of global commercial PC market share over 2 quarters, then DELL's Client Solutions Group unit growth will lag total industry PC shipment growth by >2 percentage points.",
+      "source": "IDC Full-Year 2025 Worldwide PC Market Share Report (Jan 2026) and Dell FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Collaborates with Dell to integrate Google AI models and cloud technologies into the Dell AI Factory for enterprise on-premises deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Google models via Dell AI Factory accelerates, then DELL's enterprise AI services attach rate will rise without materially shifting hyperscale ODM procurement within 4 quarters.",
+      "source": "Dell Technologies AI Factory ecosystem announcements (2025-2026), https://www.dell.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates with Dell on optimizing and deploying open-source Llama large language models on-premises via Dell PowerEdge AI servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META's Llama enterprise adoption drives >10% higher enterprise inferencing server orders, then DELL's non-hyperscale AI server bookings will expand >10% within 3 quarters.",
+      "source": "Dell Technologies and Meta Llama enterprise deployment releases (2025-2026), https://www.dell.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes with Dell PowerSwitch in high-speed 800G/1.6T Ethernet data center switching and AI back-end fabrics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ANET captures >50% of neocloud 800G/1.6T Ethernet AI fabric deployments, then DELL's attach rate for proprietary PowerSwitch networking on AI server racks will decline by >5 percentage points within 3 quarters.",
+      "source": "Arista Networks Etherlink 1.6T disclosures and industry AI networking reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major AI neocloud customer procuring liquid-cooled Dell PowerEdge GPU servers and utilizing Dell Financial Services framework lease agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CRWV reduces its quarterly GPU cluster capital expenditure by >20%, then DELL's ISG AI server order intake will decelerate by >10% within 1-2 quarters.",
+      "source": "CoreWeave Form S-1 and Form 10-K SEC filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary head-to-head competitor in AI-optimized servers and liquid-cooled rack-scale systems for neoclouds, enterprises, and sovereign AI customers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If SMCI regains >300 bps of Tier-2/neocloud AI server share through faster Blackwell/Rubin rack time-to-market, then DELL's ISG operating margin will compress by >50 bps due to competitive pricing within 2 quarters.",
+      "source": "Dell Technologies Q3 FY2027 earnings release and industry AI server market share tracking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in enterprise servers, storage, and rack-scale AI infrastructure, intensified by HPE's Juniper Networks integration and large AI server wins.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If HPE wins >$2B in incremental neocloud or sovereign AI server deals at aggressive margins, then DELL's AI server backlog conversion margin will fall by >40 bps within 2 quarters.",
+      "source": "HPE and Dell Technologies FY2026 SEC filings and enterprise server market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct #2 global PC competitor (~20.2% 2025 share vs. Dell's ~14.4%) competing in commercial notebooks, desktops, and AI PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPQ discounts commercial PC ASPs by >3% to defend share during memory inflation, then DELL's Client Solutions Group operating margin will decline by >50 bps within 2 quarters.",
+      "source": "IDC Full-Year 2025 Worldwide PC Market Share Report (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in enterprise data center networking and AI infrastructure, including Cisco's partnership with Supermicro on rack-scale liquid-cooled NVIDIA AI systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Cisco-Supermicro integrated AI rack alliance captures >5% of enterprise AI factory deployments, then DELL's bundled networking attach rate on PowerEdge AI deals will drop within 3 quarters.",
+      "source": "Cisco Systems and Supermicro AI infrastructure partnership announcements (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2026 Form 10-K (ended Jan 30, 2026), Dell disclosed for the first time that a single unnamed customer accounted for 12% of consolidated net revenue ($113.5B), with substantially all revenue from that customer in the Infrastructure Solutions Group (ISG), compared with no customer exceeding 10% in FY2025 or FY2024. By Q3 FY2027 (ended Oct 30, 2026), Dell's AI server revenue reached $22.03B for the quarter and AI backlog hit $132.3B, further concentrating ISG growth in large neocloud (e.g., CoreWeave) and specialized AI deployments (e.g., xAI).",
+  "key_risks": [
+    "Severe single-source and allocation dependency on NVIDIA for flagship AI GPUs (Blackwell/Rubin) and on Intel/AMD for x86 CPUs, as highlighted in Dell's FY2026 Form 10-K risk factors.",
+    "Rising customer concentration in ISG (12% single customer in FY2026) tied to capital-intensive AI neoclouds and specialized AI builders whose capex depends on external financing, land, and power availability.",
+    "Persistent inflation and tight supply in server DRAM, HBM-adjacent memory, and enterprise NAND SSDs squeezing hardware margins and requiring strict contract pricing discipline.",
+    "Intense AI server and enterprise storage competition from Supermicro (SMCI), HPE (post-Juniper integration), and the Cisco-Supermicro alliance pressuring ISG pricing and margins.",
+    "Commercial PC market cyclicality and price competition against Lenovo and HP Inc. (HPQ) as the Windows 10 refresh cycle matures amid higher memory component costs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:55:17",
+    "seconds": 135
+  }
+}

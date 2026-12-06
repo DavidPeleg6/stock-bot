@@ -1,0 +1,217 @@
+{
+  "ticker": "NOK",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "NVIDIA invested $1B in Nokia in Oct 2025 and collaborates on AI-RAN (Nokia anyRAN software on NVIDIA Aerial/CUDA) and AI data center optical networking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If tier-1 carriers expand commercial AI-RAN deployments using Nokia anyRAN on NVIDIA Aerial beyond 2026 trials, then Nokia's Mobile Networks software revenue and NVIDIA's telco GPU sales will accelerate in FY2027.",
+      "source": "Nokia & NVIDIA press releases (Oct 2025, Dec 2026); Nokia Form 20-F for FY2025 (filed March 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Multi-year agreement supplying Microsoft Azure with 7250 IXR-10e data center routers and switches across 30+ countries, alongside Azure SAP ERP migration and Microsoft Fabric integration.",
+      "revenue_exposure": "unknown (<10% of NOK revenue per FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure increases AI data center networking capex in 2027, then Nokia's Network Infrastructure hyperscale routing revenue will outpace its legacy telco segment over the next 2-4 quarters.",
+      "source": "Nokia press releases (2025-2026); Nokia Form 20-F for FY2025 (filed March 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FN",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Fabrinet provides precision optical packaging and electronic manufacturing services (EMS) for Nokia's optical and networking hardware.",
+      "revenue_exposure": "10.7% of FN revenue (Fabrinet FY2026 Form 10-K, filed August 18, 2026)",
+      "strength": "critical",
+      "hypothesis": "If Nokia's post-Infinera optical networking orders grow for AI data center interconnects, then Fabrinet's optical packaging revenue from Nokia will increase proportionally within 1-2 quarters.",
+      "source": "Fabrinet Form 10-K for FY2026 (filed August 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners with AWS to integrate Amazon Bedrock and EKS Hybrid Nodes into Nokia's Autonomous Network Fabric and 5G-Advanced agentic AI network slicing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If telecom operators adopt cloud-native 5G Core and agentic slicing on AWS EKS Hybrid Nodes in 2027, then Nokia's Cloud and Network Services margins will expand within 4 quarters.",
+      "source": "Nokia & AWS collaboration announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners with Google Cloud to embed Gemini models into Nokia Assurance Center and offer six telecom network-operations AI agents on Google Cloud Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud Marketplace adoption of Nokia Assurance Center AI agents scales across tier-1 telcos, then Nokia's Cloud and Network Services SaaS revenue will grow over the next 4 quarters.",
+      "source": "Google Cloud Press Corner & Nokia announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom develops custom ASICs for Nokia's 5G ReefShark chipset portfolio powering AirScale radio access networks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nokia's AirScale 5G/5G-Advanced RAN shipments decline due to muted carrier capex, then Nokia's custom ASIC purchases from Broadcom will soften within 1-2 quarters.",
+      "source": "Nokia & Broadcom ReefShark disclosures; Light Reading / SDxCentral (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Multi-year partnership supplying Marvell OCTEON 5nm DPUs and multi-RAT custom silicon for Nokia's 5G ReefShark and AirScale platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If global 5G Standalone and 5G-Advanced RAN upgrades accelerate, then Marvell's carrier infrastructure DPU/ASIC shipments to Nokia will rebound within 2 quarters.",
+      "source": "Nokia & Marvell partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Intel Xeon 6 processors with Efficient-cores and Intel Infrastructure Power Manager for Nokia's cloud-native 5G Core and Edge UPF infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If operators deploy Nokia's Xeon 6-based 5G Core upgrades at scale in 2026-2027, then Intel's telco server CPU attach rate with Nokia will increase within 2-3 quarters.",
+      "source": "Intel & Nokia MWC 2026 / 2025 announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Multi-year 5G and cellular standard-essential patent cross-license agreement (effective Jan 2024) generating recurring royalty revenue for Nokia Technologies.",
+      "revenue_exposure": "unknown (<10% of NOK revenue per FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If Apple iPhone shipment volumes or SEP royalty rate rulings shift materially, then Nokia Technologies' quarterly licensing revenue run-rate will reflect the change upon reporting or renewal.",
+      "source": "Nokia patent cross-license disclosure; Nokia Form 20-F for FY2025 (filed March 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NXPI",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Definitive agreement (Aug 2026) for Nokia to lease capacity starting early 2027 and acquire NXP's Chandler, Arizona fab by Q1 2029 for Indium Phosphide (InP) optical components.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia faces retooling delays at NXP's Chandler fab for InP production in 2027, then Nokia's optical transceiver supply constraints for AI data centers will persist through 2028.",
+      "source": "Nokia & NXP Chandler fab acquisition announcement (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Collaboration (Nov 2026) deploying Cadence AuraStack agentic AI and Millennium M2000 supercomputer platform to accelerate Nokia's multi-physics electronic system design.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia expands Cadence AuraStack and Millennium M2000 usage across its optical and RAN hardware teams, then Cadence's system design software bookings from telecom OEMs will grow in FY2027.",
+      "source": "Cadence & Nokia announcement (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI data center switching and optical interconnects, where post-Infinera Nokia bundles routing and coherent optics against Arista's disaggregated model.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers prefer bundled IP-over-DWDM routing and coherent optics over disaggregated switching, then Nokia will gain data center interconnect share relative to Arista over the next 4 quarters.",
+      "source": "Industry competitive analysis & Nokia post-Infinera strategy disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Ecosystem collaboration via Open Compute Project (OCP) and Ultra Ethernet Consortium (UEC) on 800G coherent pluggable optics and linear power-optimized (LPO) links for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta accelerates 800G ZR/ZR+ and LPO optical deployments under OCP/UEC specifications in 2027, then Nokia's ICE-X/ICE-D optical transceiver addressable market will expand within 2-4 quarters.",
+      "source": "Nokia OCP/UEC & 800G optical networking disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "ERIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary Western rival in 5G/5G-Advanced RAN and core telecom infrastructure, including North American Open RAN deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Ericsson captures additional tier-1 Western Open RAN awards at Nokia's expense in 2027, then Nokia's Mobile Networks gross margin and revenue share will compress within 2-4 quarters.",
+      "source": "Dell'Oro Group / RCR Wireless / Nokia Form 20-F for FY2025 (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CIEN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary Western pure-play rival in coherent optical networking and AI data center interconnects following Nokia's Feb 2025 Infinera acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nokia successfully integrates Infinera's optical portfolio to win hyperscale DCI contracts, then Ciena's North American webscale optical market share will face pricing and win-rate pressure within 2-4 quarters.",
+      "source": "Nokia Infinera acquisition closing release (Feb 28, 2025) & industry analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in service-provider IP routing, cloud data center switching, and bundled coherent optical networking (via Cisco's Acacia optics).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles Acacia coherent optics with Silicon One routers more aggressively in hyperscale accounts, then Nokia's IP and Optical Networks win rate will face headwinds over the next 3-4 quarters.",
+      "source": "Industry competitive analysis & Nokia Form 20-F for FY2025 (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major US wireless carrier customer under an April 2025 multi-year 5G RAN extension (AirScale/ReefShark) and live commercial AI-RAN trials with NVIDIA.",
+      "revenue_exposure": "unknown (<10% of NOK revenue per FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If T-Mobile expands commercial AI-RAN and 5G-Advanced densification capex in 2027, then Nokia's North American Mobile Networks revenue will stabilize or grow within 2-3 quarters.",
+      "source": "Nokia & T-Mobile press releases (April 2025, Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major US telecom operator procuring Nokia 5G/fiber/IP networking infrastructure amid disciplined post-peak 5G capex spending.",
+      "revenue_exposure": "unknown (<10% of NOK revenue per FY2025 Form 20-F)",
+      "strength": "moderate",
+      "hypothesis": "If Verizon increases fiber-to-the-premise and 5G Standalone capacity capex in 2027, then Nokia's Fixed and IP Networks North American orders will increase within 2 quarters.",
+      "source": "Nokia Form 20-F for FY2025 (filed March 5, 2026); TelecomLead (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Nokia's Form 20-F for FY2025 (filed March 5, 2026), no single customer represented more than 10% of net sales in 2025, 2024, or 2023. Total 2025 net sales were EUR 19,889 million (with the United States as the largest country at EUR 5,871 million), while Nokia purchased over EUR 11 billion in products and services from roughly 9,000 suppliers across more than 100 countries.",
+  "key_risks": [
+    "Execution and integration risk from M&A and strategic transitions, including integrating Infinera (closed Feb 2025) and retooling NXP's Chandler, AZ fab for InP optical production.",
+    "Flat or cyclical global telecom RAN capital expenditure and competitive share losses in North America (e.g., Open RAN shifts favoring Ericsson).",
+    "Uncertainties in timing, renewal values, and FRAND/SEP litigation outcomes for Nokia Technologies' patent licensing agreements.",
+    "Geopolitical conflicts, trade/tariff shifts, and component supply bottlenecks (such as InP optical transceivers) across a 9,000-supplier global footprint.",
+    "Intense competition in AI data center networking and optical interconnects from Ciena, Cisco, and Arista Networks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:00:11",
+    "seconds": 95
+  }
+}

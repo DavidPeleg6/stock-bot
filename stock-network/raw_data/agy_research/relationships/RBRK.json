@@ -1,0 +1,161 @@
+{
+  "ticker": "RBRK",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Enterprise Computing Solutions is one of Rubrik's three largest channel partners (distributor).",
+      "revenue_exposure": "Top-3 channel partners (Arrow, Exclusive, Ingram) ~68% of FY2026 revenue combined",
+      "strength": "critical",
+      "hypothesis": "If Arrow reduces Rubrik allocation or has a credit event, then Rubrik quarterly bookings fall 10%+ within 2 quarters.",
+      "source": "Rubrik 10-K FY2026 (filed 2026-03-19): Arrow, Exclusive Networks and Ingram Micro generated ~68% (FY2026) and 73% (FY2025) of revenue",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro is one of the three largest channel partners (distributor).",
+      "revenue_exposure": "Part of the ~68% top-3 channel share (FY2026)",
+      "strength": "critical",
+      "hypothesis": "If Ingram Micro shifts focus to a competing vendor, then Rubrik US channel bookings fall within 2 quarters.",
+      "source": "Rubrik 10-K FY2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Rubrik protects Microsoft 365/Azure/Entra ID; Microsoft is also a competitor through native backup.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft expands native M365 backup, then Rubrik SaaS ARR growth falls below 30% within 4 quarters.",
+      "source": "Rubrik product announcements; 10-K partner ecosystem",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Rubrik Agent Cloud launched for Google Cloud Gemini Enterprise Agent Platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud agent adoption accelerates, then Rubrik reports Agent Cloud ARR within 4 quarters.",
+      "source": "Rubrik Q1 FY2027 release (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS workload protection and AWS Marketplace sales.",
+      "revenue_exposure": "Cloud ARR $1.48B of ~$1.66B subscription ARR (~89%) per Q2 FY2027 coverage",
+      "strength": "moderate",
+      "hypothesis": "If AWS Marketplace purchases rise, then Rubrik cloud ARR (+39% to $1.48B) outgrows total ARR within 4 quarters.",
+      "source": "Rubrik Q2 FY2027 results coverage (2026-08-27)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle Cloud data protection partnership; scope unverified for 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If OCI database footprint grows, then Rubrik OCI-related ARR rises within 4 quarters.",
+      "source": "Rubrik partner announcements (historical)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dell EMC named among data management/protection competitors; Dell servers are also a Rubrik OEM/commodity server option.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell bundles PowerProtect aggressively, then Rubrik win rate falls below 85% within 4 quarters.",
+      "source": "Rubrik 10-K FY2026 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM named data protection competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM expands cyber resiliency bundles, then Rubrik large-enterprise displacement slows within 4 quarters.",
+      "source": "Rubrik 10-K FY2026 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVLT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Commvault named competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Commvault wins cyber-resilience deals above $1M, then Rubrik net new ARR slows within 2 quarters.",
+      "source": "Rubrik 10-K FY2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NetApp overlaps in ransomware recovery for enterprise storage; not named in the 10-K list.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NetApp attaches cyber-vault to storage, then Rubrik on-prem renewals slip within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NTNX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Nutanix AHV backup integration; both sell hybrid cloud resilience.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nutanix grows AHV install base, then Rubrik virtualization ARR rises within 4 quarters.",
+      "source": "Rubrik partner pages",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Security integration partner; adjacent competitor in data security.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CrowdStrike enters backup, then Rubrik win rate falls within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cortex/XSOAR integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PANW expands data security, then Rubrik integration pipeline shifts within 4 quarters.",
+      "source": "Rubrik integrations",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Channel-concentrated: three largest channel partners (Arrow Enterprise Computing Solutions, Exclusive Networks, Ingram Micro) generated ~68% of FY2026 revenue (73% in FY2025). End-customer concentration: none >10% (10-K). Q2 FY2027 (reported 2026-08-27): subscription ARR $1.66B (+33%), revenue $407M (+37%), FY2027 revenue guide $1.685-1.693B.",
+  "key_risks": [
+    "Distributor concentration (Arrow, Exclusive, Ingram ~68% of revenue)",
+    "Microsoft native-backup competition",
+    "Competition from Cohesity, Veeam, Commvault, Dell, IBM",
+    "Net losses/stock comp",
+    "Dependence on commodity server manufacturers"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "ticker": "ONTO",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies Dragonfly advanced packaging inspection and Atlas/Iris metrology systems critical for yield control on CoWoS and leading-edge foundry nodes.",
+      "revenue_exposure": "unknown (likely one of Customer A/B/C at 14%-19% of ONTO FY2025 revenue per FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If TSM expands CoWoS and advanced packaging wafer capacity capex by 20%+, then ONTO advanced packaging bookings and Dragonfly shipments will rise within 1-2 quarters.",
+      "source": "Onto Innovation FY2025 Form 10-K (filed Feb 24, 2026) & Onto Innovation TSMC Excellent Production Support Award release (https://www.ontoinnovation.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Supplies Dragonfly 2D inspection and 3D bump metrology systems under multi-year volume purchase agreements to support HBM capacity expansion.",
+      "revenue_exposure": "unknown (part of >$240M multi-year HBM volume purchase agreements tracked through 2027)",
+      "strength": "critical",
+      "hypothesis": "If MU accelerates HBM4 capital expenditure or wafer starts, then ONTO will recognize higher Dragonfly G5 revenue and backlog conversion within 2 quarters.",
+      "source": "Onto Innovation Q3 2026 Earnings Release (Nov 9, 2026) & HBM Volume Purchase Agreement announcements (https://www.ontoinnovation.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ASX",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Supplies Dragonfly and Firefly macro-defect inspection and metrology tools used by ASE for 2.5D/3D heterogeneous integration and OSAT packaging lines.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASX increases advanced packaging capex for AI chiplet assembly, then ONTO OSAT-driven inspection tool orders will increase within 1-2 quarters.",
+      "source": "Onto Innovation 2026 Earnings Updates & OSAT Advanced Packaging Industry Coverage (https://www.ontoinnovation.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMKR",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Supplies advanced packaging inspection and 3D metrology systems supporting Amkor's high-density fan-out and 2.5D/3D OSAT capacity buildouts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMKR ramps advanced packaging capex at its US and Asian facilities, then ONTO Dragonfly and Iris tool orders from OSATs will grow within 2 quarters.",
+      "source": "Onto Innovation 2026 Earnings Updates & Semiconductor Packaging Reports (https://www.ontoinnovation.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies process control, OCD metrology, and macro-defect inspection tools supporting Intel's advanced node and EMIB/Foveros packaging lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If INTC cuts or delays foundry and advanced packaging capex, then ONTO advanced node and packaging tool demand will soften within 2 quarters.",
+      "source": "Onto Innovation FY2025 Form 10-K & 2026 Advanced Packaging Market Coverage (https://www.sec.gov)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "KLAC",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Competes directly against ONTO in thin-film metrology, optical critical dimension (OCD), and advanced packaging wafer inspection.",
+      "revenue_exposure": "N/A (competitor; 0% direct revenue)",
+      "strength": "critical",
+      "hypothesis": "If KLAC wins qualification for next-generation HBM4 or CoWoS inspection steps at major foundries, then ONTO's gross margin or Dragonfly G5 market share will face pressure within 2-4 quarters.",
+      "source": "Onto Innovation FY2025 Form 10-K (filed Feb 24, 2026) & CSIMarket Process Control Share Analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMAT",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Competes with ONTO in semiconductor process diagnostics, metrology, and inspection alongside its broader wafer fab equipment portfolio.",
+      "revenue_exposure": "N/A (competitor; 0% direct revenue)",
+      "strength": "strong",
+      "hypothesis": "If AMAT bundles process diagnostics tools with deposition/etch suites at leading foundries, then ONTO's standalone metrology win rate could decline within 3-4 quarters.",
+      "source": "Onto Innovation FY2025 Form 10-K (filed Feb 24, 2026) & Industry Competitive Analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LRCX",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Collaborates with ONTO in the Packaging Applications Center of Excellence (PACE) to co-develop panel-level packaging, glass substrate, and 2.5D/3D chiplet processes.",
+      "revenue_exposure": "unknown (joint R&D ecosystem collaboration)",
+      "strength": "moderate",
+      "hypothesis": "If LRCX and PACE partners commercialize glass-substrate panel-level packaging lines, then ONTO will see incremental Firefly and Dragonfly metrology orders within 4-6 quarters.",
+      "source": "Onto Innovation PACE Launch Press Release (https://www.ontoinnovation.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MKSI",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Collaborates via its Atotech brand in ONTO's PACE facility on plating chemistry and metallization while operating in photonics/laser subsystems used across semi-cap equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MKSI experiences supply constraints in specialized lasers or optics, then ONTO system lead times could lengthen within 1-2 quarters given ONTO's sole-source optics risk.",
+      "source": "Onto Innovation PACE Launch Press Release & FY2025 Form 10-K Item 1A Risk Factors (https://www.ontoinnovation.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CAMT",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Direct pure-play competitor in 2.5D/HBM advanced packaging inspection and 3D bump metrology at foundries, memory makers, and OSATs.",
+      "revenue_exposure": "N/A (competitor; 0% direct revenue)",
+      "strength": "strong",
+      "hypothesis": "If CAMT gains share in HBM4 3D bump inspection at major memory customers, then ONTO's advanced packaging revenue growth rate will decelerate relative to industry capex within 2 quarters.",
+      "source": "2025-2026 Semiconductor Process Control Market Comparisons (Tickeron / CSIMarket)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVMI",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Direct competitor in optical critical dimension (OCD), thin-film, and materials metrology for advanced logic and memory nodes.",
+      "revenue_exposure": "N/A (competitor; 0% direct revenue)",
+      "strength": "strong",
+      "hypothesis": "If NVMI expands OCD and materials metrology share at leading-edge logic foundries, then ONTO's Atlas/Iris metrology growth will underperform WFE spending within 2-3 quarters.",
+      "source": "2025-2026 Semiconductor Metrology Market Comparisons (Tickeron)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GLW",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Collaborating partner in ONTO's Packaging Applications Center of Excellence (PACE) focused on glass substrates for panel-level packaging.",
+      "revenue_exposure": "unknown (joint R&D ecosystem collaboration)",
+      "strength": "moderate",
+      "hypothesis": "If GLW accelerates commercial glass-core substrate adoption for AI packages, then ONTO's panel-level inspection tool orders will increase within 4-6 quarters.",
+      "source": "Onto Innovation PACE Launch Press Release (https://www.ontoinnovation.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VECO",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Overlaps in specialized semiconductor and advanced packaging process equipment benchmarked across front-end and back-end capex cycles.",
+      "revenue_exposure": "N/A (competitor; 0% direct revenue)",
+      "strength": "moderate",
+      "hypothesis": "If VECO's advanced packaging equipment orders slow due to backend capex digestion, then ONTO's specialty and packaging segments may face similar cyclical headwinds within 1-2 quarters.",
+      "source": "2025-2026 Semiconductor Equipment Peer Analysis (Veeco / Danelfin)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Onto Innovation's FY2025 Form 10-K (fiscal year ended January 3, 2026, filed February 24, 2026), three undisclosed customers accounted for 48% of total revenue ($1.005B): Customer A (19%, down from 23% in FY2024), Customer B (15%, down from 17%), and Customer C (14%, up from 12%). In Q3 2026 (ended Nov 2026), ONTO reported $409.7M in revenue (+88% YoY) and record backlog exceeding $1.3B, heavily driven by Dragonfly G5 deployments for CoWoS and HBM (including key collaborations with TSMC, Micron, and SK hynix).",
+  "key_risks": [
+    "High customer concentration with top three customers representing 48% of FY2025 revenue (19%, 15%, 14%), creating lumpy order and revenue volatility tied to foundry/memory capex cycles.",
+    "Reliance on sole-source and single-source suppliers for critical lasers and optics without long-term contracts; lead times exceed 6 months and qualifying new laser/optics vendors can take up to 1 year (FY2025 10-K Item 1A).",
+    "Heavy cyclical dependence on AI infrastructure, CoWoS 2.5D logic, and HBM capacity expansion, where advanced packaging revenue grew >80% in 2026.",
+    "Geopolitical and export control exposure, with China representing ~7.0% ($70.66M) of FY2025 total net revenue and subject to tightening U.S. semiconductor equipment restrictions.",
+    "Integration and execution risk from major 2025-2026 M&A and strategic investments, including the ~$495M-$545M acquisition of Semilab's materials analysis lines and the ~$720M 27% equity stake in Rigaku Holdings."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:17:56",
+    "seconds": 85
+  }
+}

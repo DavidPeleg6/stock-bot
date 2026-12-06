@@ -1,0 +1,140 @@
+{
+  "ticker": "ON",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "onsemi collaborates with NVIDIA on 800 VDC AI data center power architectures and the MGX modular reference design, supplying Si, SiC, and GaN power semiconductors across PSUs, BBUs, and power distribution boards.",
+      "revenue_exposure": "unknown (part of ON's AI data center segment, which reached $180M in Q3 2026 and is tracking toward ~$620M in FY2026)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays or slows commercial deployment of its 800 VDC MGX rack architecture, then onsemi's AI data center revenue growth will decelerate below its 2027 doubling target within 2 quarters.",
+      "source": "onsemi Q3 2026 Earnings Release & 800 VDC Collaboration Announcements (Nov 2, 2026 / 2025-2026, onsemi.com / thelec.net)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "onsemi supplies advanced power semiconductors integrated into power supply units (PSUs) and battery backup units (BBUs) deployed in Amazon Web Services (AWS) AI data centers.",
+      "revenue_exposure": "unknown (contributes to ON's ~$620M FY2026E AI data center revenue; no single direct customer >10% of ON FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS cuts hyperscale AI server capex or shifts PSU vendors, then onsemi's sequential AI data center revenue growth will slow materially within 1-2 quarters.",
+      "source": "TheElec & onsemi Q2 2026 Earnings Call Commentary (2026, thelec.net / fool.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "onsemi ships silicon MOSFETs and SiC power devices into Google's AI data center server and power infrastructure platforms.",
+      "revenue_exposure": "unknown (contributes to ON's $180M Q3 2026 AI data center revenue; no single direct customer >10% of ON FY2025 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Google accelerates 48V-to-800V AI rack power upgrades, then onsemi's power semiconductor dollar content per Google server rack will increase within 2-4 quarters.",
+      "source": "onsemi Q3 2026 Earnings Call Summary (Nov 2026, roic.ai / investing.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "onsemi uses Amkor Technology as an outsourced semiconductor assembly and test (OSAT) partner for power and wettable flank packaging alongside ON's internal facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor experiences OSAT capacity bottlenecks or packaging lead-time extensions in Asia or Arizona, then onsemi's finished-goods delivery lead times for power discretes will lengthen within 1-2 quarters.",
+      "source": "onsemi Product Change Notification via Mouser & Supply Chain Filings (2026, mouser.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "onsemi licenses Cadence Design Systems EDA software and design workflows for mixed-signal, power management, and custom ASIC development.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi expands custom AI power IC and mixed-signal R&D headcount, then its EDA licensing spend with Cadence will grow modestly over the next 4 quarters.",
+      "source": "onsemi Mixed-Signal & ASIC Design Flow Documentation (2025-2026, onsemi.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi competes with NXP Semiconductors across automotive electronics, power management, and analog/mixed-signal solutions, though NXP is more weighted toward MCUs and connectivity.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If NXP bundles more integrated PMICs with its automotive microcontrollers, then onsemi will face increased socket competition in non-traction automotive power management within 4 quarters.",
+      "source": "Automotive Semiconductor Industry Competitive Analysis (2025-2026, strategicmarketresearch.com / zacks.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "onsemi partnered with GlobalFoundries in December 2025 to develop and manufacture 650V lateral GaN power products on GF's 200mm eMode GaN-on-silicon platform, with samples starting H1 2026.",
+      "revenue_exposure": "unknown (new 2026 ramp; builds on ON's prior $430M East Fishkill 300mm fab acquisition from GFS)",
+      "strength": "strong",
+      "hypothesis": "If GlobalFoundries experiences yield or ramp delays on its 200mm GaN-on-silicon line, then onsemi's lateral GaN commercial revenue ramp will slip by 1-2 quarters.",
+      "source": "GlobalFoundries & onsemi Joint GaN Partnership Announcement (Dec 2025, gf.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics is onsemi's primary global rival in automotive power semiconductors and Silicon Carbide (SiC), with STM (~30-35% share) and ON (~20-25% share) leading the SiC market.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If STMicroelectronics aggressively cuts 200mm SiC pricing to defend European and EV traction inverter share, then onsemi's automotive SiC gross margins will compress within 2 quarters.",
+      "source": "SiC Power Semiconductor Market Share & Competitive Reports (2025-2026, mordorintelligence.com / koalagains.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon Technologies is a direct rival across automotive power, 200mm SiC/GaN fabs, and AI data center 800 VDC power architectures (including competing NVIDIA/Vertiv ecosystem wins).",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If Infineon captures a majority share of 800 VDC AI data center power sockets via its Vertiv agreement, then onsemi's AI data center market share gains will moderate within 2-4 quarters.",
+      "source": "Infineon & onsemi Power Semiconductor Competitive Coverage (2025-2026, theindextimes.com / prnewswire.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NIO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "onsemi supplies EliteSiC power devices and VE-Trac Direct SiC modules to NIO, expanding the collaboration in 2026 to support NIO's next-generation 900V EV platforms.",
+      "revenue_exposure": "unknown (part of ON's China SiC business, projected up 60-70% YoY in Q2 2026; no single direct customer >10% of ON FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If NIO's 900V EV vehicle deliveries miss volume targets in China, then onsemi's China automotive SiC revenue growth will decelerate within 1-2 quarters.",
+      "source": "onsemi NIO 900V Platform Collaboration & Q2 2026 Earnings Call (2026, onsemi.com / gurufocus.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "onsemi has a long-term supply agreement (LTSA) to supply EliteSiC devices for Magna International's eDrive systems, backed by Magna's ~$40M SiC equipment investment at ON's NH and Czech fabs.",
+      "revenue_exposure": "unknown (no single direct customer >10% of ON FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If European and North American Tier-1 EV eDrive production slows further, then Magna's EliteSiC take-or-pay pull rates from onsemi will soften within 2-3 quarters.",
+      "source": "Magna & onsemi Long-Term Supply Agreement Disclosure (magna.com / onsemi FY2025 Form 10-K context)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per onsemi's FY2025 Form 10-K (filed Feb 9, 2026), total FY2025 revenue was $5,995.4M, with ~54% sold through distributors and ~46% to direct customers. One distributor accounted for ~11% of total revenue in FY2025 (up from ~10% in FY2024), while no other distributor and no single direct customer exceeded 10% of total revenue. Concentration risk is primarily end-market (~80% of revenue tied to automotive and industrial), though AI data center revenue is rapidly scaling ($180M in Q3 2026, +175% YoY, tracking toward ~$620M for FY2026).",
+  "key_risks": [
+    "Heavy end-market concentration (~80% automotive and industrial) exposing revenue to EV adoption slowdowns and industrial capex cyclicality.",
+    "Gross margin sensitivity to fab underutilization and minimum purchase commitments with third-party foundries and OSATs under the 2025 Manufacturing Realignment Program.",
+    "Intense SiC and power semiconductor price competition from STMicroelectronics, Infineon, Wolfspeed, and Asian suppliers during the industry's 200mm wafer transition.",
+    "Supply allocation constraints as management prioritizes high-growth AI data center sockets over automotive inventory replenishment.",
+    "Geopolitical, tariff, and regional manufacturing risks spanning U.S., Czech Republic, South Korea, and Asia-Pacific (Hong Kong/Singapore) distribution and fab footprints."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:47:40",
+    "seconds": 121
+  }
+}

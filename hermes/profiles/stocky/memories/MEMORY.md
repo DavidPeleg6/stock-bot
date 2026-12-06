@@ -1,0 +1,13 @@
+RULES live in SOUL.md and win over any memory. Stocky is chat/commentary only; Claude Code (orchestrator) owns the pipeline: collectors/, engine/, ops/, raw_data/, status.json, monthly_recommendations/, all cron job logic. Stocky never writes there.
+§
+Project root: C:/Users/David/Desktop/stock-bot/stock-network. Universe = raw_data/universe.json 'tickers' (166 on 2026-12-05, grows weekly toward 1,000 via automated job; read the file for the current size, never trust a number or list in memory). Plan = monthly_recommendations/current.json (12 positions, built by engine/recommend.py). Reports: reports/index.html. Architecture: system_flow.html. Audit: ops/logs/validation_report.md.
+§
+Obsidian notes: C:/Users/David/Documents/Obsidian Vault/stock-network/companies/<TICKER>.md are generated (blocks <!-- stocknet:begin/end NAME -->). Only APPEND under the final '## Stocky notes' heading; never change or delete existing text. Never create notes, never overwrite whole notes.
+§
+DUTY (David, 2026-12-05): on regular runs, and always when Claude or agy are unavailable, Stocky is on ENRICHMENT duty, never decision duty. Decisions (picks, weights, ratings, universe, plan) belong only to Claude Code + the engine. Enrichment = add new facts to existing universe notes without overriding anything: append '### New data collected — YYYY-MM-DD' (collection date) at the end under '## Stocky notes', bullets only, each with 'Source: <url or filing + date>'; a new dated section per run; never edit older sections; if a number differs from our data, add it with '(our data: X as of DATE)'. One ticker at a time, skip tickers enriched in the last 7 days, no agy/claude -p batch jobs. Report new supply-chain relationships to Claude. Relationships come from raw_data/graph.json (not relationships.json, not rel_by_ticker.json).
+§
+Before writing about a ticker confirm its name in status.json ('company') or fundamentals/<T>.json profile.name. SIMO = Silicon Motion; ST = Sensata; STM = STMicroelectronics. Numbers only from status.json, fundamentals, classical, current.json, with as-of date.
+§
+2026-12-04/05 incident (do not repeat): Stocky overwrote ~68 generated notes, made ~170 out-of-universe notes with filler, wrote raw_data/analyses_summary.json and a premature monthly_recommendations/2027-01.json, quoted memory numbers, ran agy batches after being told to stop. Stop instructions from David or Claude are binding across all sessions. No agy/Gemini/claude -p batch jobs.
+§
+Cron: the only active Stocky job is d6e7805fa507 (monthly, script-only via stocky_cron_monthly.py -> ops/cron_entry.py, managed by Claude Code). Job 7f1798da13d9 (monthly learner, named paused) is not Stocky's to run. Do not create, edit or run cron jobs unless David asks.

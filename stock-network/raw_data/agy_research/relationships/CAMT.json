@@ -1,0 +1,51 @@
+{
+  "ticker": "CAMT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ONTO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Onto Innovation competes in advanced-packaging inspection and metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Onto wins CoWoS/HBM inspection share, then Camtek order growth trails within 4 quarters.",
+      "source": "Industry standard competitor; Camtek 20-F filed 2026-03-19 (competition risk, names not listed)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KLA competes in wafer and packaging inspection.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KLA expands packaging inspection share, then Camtek share falls within 4 quarters.",
+      "source": "Industry standard competitor; Camtek 20-F",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nova Ltd (Israel, outside universe) competes in metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nova wins HBM metrology steps, then Camtek HBM revenue lags within 4 quarters.",
+      "source": "Industry standard competitor",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Camtek's 20-F (filed 2026-03-19) does not name customers in the sections reviewed: Asia Pacific was 91% of 2025 revenue and China 49%. Press releases cite unnamed tier-1 OSAT and leading HBM maker orders ($55M and $50M+, delivery 2027). Prior named-customer guesses (TSMC, ASE, Amkor, Micron, SK hynix) were dropped as unsupported. FY2025 revenue $496.1M.",
+  "key_risks": [
+    "China 49% of revenue",
+    "Israel geopolitics",
+    "HBM/AI capex cycle",
+    "Export controls",
+    "Customer names undisclosed"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

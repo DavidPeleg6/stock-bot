@@ -1,0 +1,305 @@
+{
+  "ticker": "INGM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro purchases and distributes Apple devices globally, making Apple its single largest vendor at ~21% of INGM's FY2025 consolidated net sales.",
+      "revenue_exposure": "unknown (~21% of INGM's $52.56B FY2025 net sales; inferred ~2-3% of AAPL revenue)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts an additional 5% of enterprise/commercial Mac and iPad volume to direct fulfillment, then Ingram Micro's consolidated net sales growth will decelerate by >100 bps within 2 quarters.",
+      "source": "Ingram Micro Holding Corporation Form 10-K for FY2025 (filed March 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro distributes HP Inc. commercial PCs, workstations, and printing hardware across global reseller channels, representing ~9% of INGM's FY2025 net sales.",
+      "revenue_exposure": "unknown (~9% of INGM's $52.56B FY2025 net sales)",
+      "strength": "strong",
+      "hypothesis": "If HP Inc. cuts commercial PC channel rebates or experiences a 10% YoY unit decline, then Ingram Micro's gross margin will compress by 15-25 bps within 2 quarters.",
+      "source": "Ingram Micro Holding Corporation Form 10-K for FY2025 (filed March 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "As a Microsoft Frontier Distributor, Ingram Micro distributes Azure, Microsoft 365, and Copilot licenses while migrating direct-bill CSP partners into indirect channel tiers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft tightens direct-bill CSP thresholds further, then Ingram Micro's cloud recurring billings will accelerate by >10% YoY within 3 quarters.",
+      "source": "Ingram Micro Holding Corporation Form 10-K (March 3, 2026) and Ingram Micro Microsoft CSP/AI Enablement announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ingram Micro distributes Cisco and Cisco Meraki networking and security solutions, launching the automated SMB Quick Buy integration on Xvantage in October 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco enterprise networking order growth accelerates by >10% YoY, then Ingram Micro's Advanced Solutions segment revenue will rise by >5% YoY within 2 quarters.",
+      "source": "Ingram Micro & Cisco SMB Quick Buy Press Release (October 2026) and Form 10-K (March 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro distributes Dell Technologies enterprise servers, storage, AI infrastructure, and commercial PCs through its global Xvantage platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell shifts AI server fulfillment toward direct hyperscale deals at the expense of channel partners, then Ingram Micro's North America Advanced Solutions growth will slow by >300 bps within 2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and Ingram Micro AI Infrastructure / Partner Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro distributes Hewlett Packard Enterprise servers, storage, and hybrid cloud infrastructure systems to VARs and MSPs globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPE GreenLake channel adoption increases by >15% YoY, then Ingram Micro's hybrid cloud infrastructure gross profit will expand within 2-3 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and Ingram Micro Regional Vendor Awards (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Ingram Micro distributes NVIDIA-powered AI infrastructure and accelerated compute systems, which helped drive INGM's 20.8% YoY Q3 2026 net sales surge.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA GPU allocation to OEM server partners tightens by >15%, then Ingram Micro's Advanced Solutions revenue growth will decelerate by >400 bps within 1-2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and Q3 2026 Earnings Release (October 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ingram Micro is a four-time AWS Global Distributor Partner of the Year, enabling ISVs and channel resellers to provision and migrate workloads onto AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS reduces distributor marketplace incentives, then Ingram Micro's cloud services gross margin will contract within 2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and AWS Global Distributor Partner Announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ingram Micro partners with Google Cloud Consulting (Gemini, AlloyDB) to power its Xvantage AI platform and distributes Google Cloud and Workspace internationally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands regional channel distribution incentives in APAC and EMEA, then Ingram Micro's cloud software billings will grow faster than hardware sales over the next 4 quarters.",
+      "source": "Google Cloud & Ingram Micro Xvantage Case Study and Ingram Micro India Distribution Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ingram Micro participates in the Oracle Cloud Distribution Program, expanding OCI multi-cloud and AI database distribution into EMEA and Australia in July 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure channel-sourced bookings grow >25% YoY, then Ingram Micro's APAC and EMEA cloud revenue will increase measurably within 3 quarters.",
+      "source": "Oracle & Ingram Micro Cloud Distribution Program Australia Expansion Release (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro distributes Supermicro application-optimized AI and cloud server building-block systems across enterprise and regional reseller channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro experiences supply chain or compliance delays in server shipments, then Ingram Micro will reallocate AI server demand to Dell and HPE within 1-2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and Ingram Micro Regional Supermicro Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Ingram Micro distributes IBM Power systems, FlashSystem storage, and watsonx AI software via Xvantage and IBM Partner Plus.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM shifts more mid-market watsonx and storage sales to Partner Plus distributors, then Ingram Micro's software and services mix will improve within 3 quarters.",
+      "source": "Ingram Micro & IBM Partner Plus Xvantage Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTNX",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Ingram Micro is Nutanix's Global Distributor of the Year, distributing Nutanix Cloud Infrastructure and AHV virtualization software to channel partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise customers accelerate migrations away from VMware toward Nutanix AHV, then Ingram Micro's virtualization software bookings will rise >15% YoY within 2-3 quarters.",
+      "source": "Ingram Micro Nutanix Global Distributor of the Year Announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro distributes NetApp flash data storage and ONTAP/BlueXP hybrid multi-cloud data management solutions globally.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NetApp enterprise storage hardware demand slows by >10% YoY, then Ingram Micro's storage distribution revenue will decline proportionally within 2 quarters.",
+      "source": "NetApp Partner Sphere & Ingram Micro Distribution Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Ingram Micro distributes Palo Alto Networks Zero Trust and cloud security platforms globally, and used PANW GlobalProtect VPN appliances prior to its July 2025 breach.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto Networks consolidates more platformization deals through top-tier distributors, then Ingram Micro's cybersecurity revenue will outpace overall IT distribution growth within 3 quarters.",
+      "source": "Ingram Micro Cybersecurity Portfolio & July 2025 Ransomware Incident Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ingram Micro distributes Fortinet network security appliances and firewall subscriptions across SMB and enterprise channel partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fortinet firewall refresh cycle demand rises >10% YoY, then Ingram Micro's SMB networking and security revenue will accelerate within 2 quarters.",
+      "source": "Ingram Micro Regional Fortinet Distributor Awards (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Ingram Micro distributes CrowdStrike endpoint and XDR cybersecurity solutions through its cybersecurity Centers of Excellence.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike increases channel-led mid-market XDR adoption, then Ingram Micro's security software billings will expand within 2-3 quarters.",
+      "source": "Ingram Micro Cybersecurity Ecosystem Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Ingram Micro distributes Adobe Creative Cloud and enterprise document software, expanding automated Xvantage availability in international markets in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adobe raises enterprise SaaS channel margins or bundles AI features, then Ingram Micro's software subscription renewals on Xvantage will increase within 2 quarters.",
+      "source": "Ingram Micro & Adobe Nordics Xvantage Expansion Release (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Ingram Micro distributes Vertiv Liebert UPS systems, thermal cooling, and Geist rack PDUs for data center and edge deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AI data center rack power density upgrades drive >15% growth at Vertiv, then Ingram Micro's infrastructure power and cooling sales will rise within 2-3 quarters.",
+      "source": "Vertiv & Ingram Micro Distribution Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Ingram Micro distributes Eaton single-phase and three-phase UPS and rack power distribution units integrated into Xvantage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If commercial IT infrastructure deployments slow by >10%, then Ingram Micro's Eaton power attachment rate will decline within 2 quarters.",
+      "source": "Eaton & Ingram Micro Xvantage Integration Materials (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CDW procures hardware, cloud, and software solutions through Ingram Micro's distribution and Xvantage ecosystem, naming INGM CDW Canada Partner of the Year in late 2026.",
+      "revenue_exposure": "unknown (<10% of INGM net sales)",
+      "strength": "moderate",
+      "hypothesis": "If CDW's commercial and public sector IT spending grows >8% YoY, then Ingram Micro's North America reseller order volume will expand within 1-2 quarters.",
+      "source": "Ingram Micro CDW Canada Partner of the Year Announcement (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Ingram Micro partners with Verizon via the Verizon Mobility Co-Sell and INGM Ignite programs to bundle 4G/5G enterprise connectivity for resellers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon accelerates 5G Fixed Wireless Access enterprise adoption via indirect channels, then Ingram Micro's mobility and IoT activations will rise within 2-3 quarters.",
+      "source": "Ingram Micro Ignite & Verizon Mobility Co-Sell Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TD Synnex is Ingram Micro's closest global broad-line IT distribution rival, competing for OEM allocations, vendor rebates, and VAR wallet share.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TD Synnex wins exclusive or preferred distribution terms with a top-5 OEM, then Ingram Micro's market share and gross margin in that product line will compress within 2-4 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026) and TD Synnex Form 10-K (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arrow Electronics competes directly with Ingram Micro in global enterprise computing solutions (ECS) and data center distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arrow Electronics discounts enterprise server and storage financing terms aggressively, then Ingram Micro will face working-capital and margin pressure in Advanced Solutions within 2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Ingram Micro distributes Lenovo PCs and ThinkSystem data center servers globally as a named major OEM vendor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lenovo expands enterprise AI server shipments through global distributors by >15% YoY, then Ingram Micro's server distribution revenue will grow within 2 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCSC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): ScanSource is a publicly traded specialty technology distributor explicitly named as a competitor in INGM's Form 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ScanSource expands its cloud and unified communications marketplace share in North America, then Ingram Micro's SMB communications margin will face pricing pressure within 3 quarters.",
+      "source": "Ingram Micro Form 10-K (March 3, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Low customer concentration: per Ingram Micro's FY2025 Form 10-K (filed March 3, 2026), no single customer accounted for more than 10% of consolidated net sales across any reported period, as revenue is diversified across over 165,000 B2B resellers, VARs, MSPs, and retailers globally. Conversely, vendor concentration is high, with Apple representing ~21% and HP Inc. ~9% of FY2025 consolidated net sales (~30% combined).",
+  "key_risks": [
+    "High vendor concentration with Apple (~21% of FY2025 net sales) and HP Inc. (~9%), exposing INGM to vendor rebate changes, allocation shifts, or direct-sales disintermediation.",
+    "Narrow gross and operating margins inherent to broad-line IT distribution, leaving earnings sensitive to price competition from TD Synnex (SNX) and Arrow Electronics (ARW) and macro IT spending cycles.",
+    "Heavy reliance on vendor trade credit, substantial debt obligations, and customer credit insurance; tighter credit terms or rising reseller defaults would strain working capital.",
+    "Cybersecurity and platform availability risk, demonstrated by the July 2025 SafePay ransomware attack via VPN credentials that temporarily took Xvantage and Impulse offline globally and exposed data for >42,000 individuals.",
+    "Controlled-company governance risk, as Platinum Equity (via Imola JV Holdings, LP) retains majority ownership and influence over strategic and capital allocation decisions."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:36:18",
+    "seconds": 117
+  }
+}

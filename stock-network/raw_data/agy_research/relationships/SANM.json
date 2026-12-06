@@ -1,0 +1,150 @@
+{
+  "ticker": "SANM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Sanmina serves as AMD's preferred non-exclusive New Product Introduction (NPI) manufacturing partner for rack-scale and cluster-scale AI systems, including the AMD Helios platform, following Sanmina's $3B acquisition of ZT Systems' data center infrastructure manufacturing business from AMD.",
+      "revenue_exposure": "unknown (Cloud & AI Systems segment guided to $7.5B-$9.0B in FY2027, including Helios ramp)",
+      "strength": "critical",
+      "hypothesis": "If AMD's Helios rack-scale AI platform experiences customer qualification delays or order pushouts in 1H FY2027, then Sanmina's Cloud & AI Systems revenue will fall short of its $7.5B-$9.0B FY2027 guidance midpoint within 2 quarters.",
+      "source": "Sanmina Q4 & FY2026 Earnings Call (2026-11-09) & ZT Systems Acquisition Closing Press Release (2025-10-27), https://www.sanmina.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Through the acquired ZT Systems manufacturing footprint in New Jersey, Texas, and the Netherlands, Sanmina manufactures custom rack-scale servers and liquid-cooled AI/cloud infrastructure for hyperscalers where AWS has been a primary ZT Systems customer.",
+      "revenue_exposure": "unknown (unnamed hyperscalers; SANM Customer A was 16.7% and Customer B was 10.1% of FY2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If AWS reduces custom rack-scale server capital expenditures or shifts legacy ZT Systems programs to another ODM, then Sanmina's Cloud & AI Systems quarterly revenue run-rate will decelerate within 1-2 quarters.",
+      "source": "Sanmina FY2026 Form 10-K (2026-11-17) & ZT Systems/AMD Transaction Reports (2025), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Via the acquired ZT Systems data center manufacturing operations, Sanmina supplies custom rack-scale compute and liquid-cooled AI server infrastructure to hyperscale cloud providers, with Microsoft Azure recognized as a core ZT Systems customer.",
+      "revenue_exposure": "unknown (unnamed hyperscalers; SANM Customer A was 16.7% and Customer B was 10.1% of FY2026 net sales)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure cuts or delays custom AI rack deployments from ZT Systems/Sanmina manufacturing lines, then Sanmina's Cloud & AI Systems utilization and gross margins will compress within 1-2 quarters.",
+      "source": "Sanmina FY2026 Form 10-K (2026-11-17) & ZT Systems EU Antitrust/Industry Reports (2025), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Through ZT Systems' rack-scale manufacturing business, Sanmina provides high-density AI and Open Compute Project (OCP) server integration for hyperscale data center operators, an ecosystem that includes Meta Platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta accelerates Open Compute Project custom AI rack orders across ZT Systems' legacy manufacturing sites, then Sanmina's Cloud & AI Systems revenue will beat consensus estimates within 2 quarters.",
+      "source": "ZT Systems/Sanmina Hyperscale Coverage & Sanmina Q4 FY2026 Earnings Call (2026-11-09), https://www.investing.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Sanmina's ZT Systems and IMS operations assemble, test, and integrate liquid-cooled, rack-scale AI server systems configured for NVIDIA GPU architectures (including Blackwell platforms) for hyperscalers and neoclouds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA faces Blackwell or next-generation GPU supply bottlenecks that delay rack-level integration, then Sanmina's Cloud & AI Systems shipment ramp will slip within 1-2 quarters.",
+      "source": "Sanmina Q4 FY2026 Earnings Call (2026-11-09) & ZT Systems/Sanmina Multi-Vendor Reports (2025-2026), https://www.investing.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Sanmina manufactures mission-critical automotive electronics and PCB assemblies—including components for On-Board Chargers, DC-DC converters, and Power Distribution Units—for Tesla's EV supply chain from plants in Mexico and China.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla reduces Model Y production volumes or insources power-electronics PCBA manufacturing in North America, then Sanmina's automotive EMS revenue will decline within 1-2 quarters.",
+      "source": "Automotive Supply Chain Disclosures & Gasgoo Tesla Supplier Mapping (2025-2026), https://www.gasgoo.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Celestica is a direct tier-1 EMS/ODM competitor competing head-to-head with Sanmina for complex cloud/AI compute, data center switching, aerospace/defense, and enterprise hardware programs.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Celestica captures incremental hyperscale AI rack-scale integration or custom compute share at Sanmina's expense, then Sanmina's Cloud & AI Systems growth will lag Celestica's CCS segment growth within 2-4 quarters.",
+      "source": "EMS/ODM Competitive Landscape Reports (2025-2026), https://www.tradingview.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fabrinet competes with Sanmina in high-complexity optical communications, photonics, and cleanroom electro-mechanical manufacturing for datacom and telecom OEMs.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If optical networking OEMs consolidate cleanroom transceiver and photonics assembly with Fabrinet, then Sanmina's communications networks end-market growth will underperform Fabrinet's optical communications revenue within 2-4 quarters.",
+      "source": "EMS Peer Group & Optical Manufacturing Analysis (2025-2026), https://www.sanmina.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMAT",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Sanmina manufactures complex sub-systems, Equipment Front End Modules (EFEMs), PCBAs, and precision cleanroom assemblies for Applied Materials' semiconductor fabrication equipment, historically one of Sanmina's largest OEM customers.",
+      "revenue_exposure": "historically ~14% of SANM net sales in prior multi-year 10-K periods; exact FY2026 share undisclosed",
+      "strength": "strong",
+      "hypothesis": "If Applied Materials cuts wafer fab equipment production schedules due to semiconductor capex digestion, then Sanmina's industrial and semiconductor equipment EMS revenue will contract within 1-2 quarters.",
+      "source": "Sanmina & Applied Materials Form 10-K Filings (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NOK",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Sanmina partners with Nokia to manufacture Buy America-compliant optical broadband network electronics at Sanmina's Pleasant Prairie, Wisconsin facility for the U.S. BEAD broadband program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. BEAD broadband funding disbursements accelerate in 2027, then Nokia-related optical network manufacturing volumes at Sanmina's Wisconsin plant will increase within 2-3 quarters.",
+      "source": "Nokia-Sanmina U.S. Broadband Manufacturing Announcement & Industry Coverage (2025-2026), https://www.nokia.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Jabil is a tier-1 global EMS/ODM competitor competing directly with Sanmina across hyperscale cloud infrastructure, networking, industrial, and healthcare manufacturing contracts.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Jabil wins a larger share of hyperscale liquid-cooled AI server rack assembly programs, then Sanmina's Cloud & AI Systems win rate and operating margins will face pricing pressure within 2-4 quarters.",
+      "source": "EMS Industry Competitive Analysis (2025-2026), https://www.tradingview.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FLEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Flex is a global tier-1 EMS competitor with overlapping design-to-manufacture capabilities in cloud/AI data center infrastructure, industrial, automotive, and medical end-markets.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If hyperscalers diversify rack-scale AI manufacturing toward Flex's global footprint to mitigate capacity constraints, then Sanmina's share of new AI platform wins will moderate within 2-4 quarters.",
+      "source": "EMS Industry Competitive Analysis (2025-2026), https://www.sanmina.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Sanmina's FY2026 Form 10-K (for the fiscal year ended October 3, 2026, filed November 17, 2026), Customer A accounted for 16.7% of net sales, Customer B accounted for 10.1% of net sales, and the top 10 customers collectively represented 63% of net sales (up from 52% in FY2025, when one customer accounted for 10.1% of net sales). Customers are anonymized in the 10-K and concentrated in the Integrated Manufacturing Solutions (IMS) segment; supply agreements typically span 3-5 years without minimum volume commitments.",
+  "key_risks": [
+    "High and rising customer concentration: top 10 customers rose to 63% of FY2026 net sales (up from 52% in FY2025), with Customer A at 16.7% and Customer B at 10.1%, and 3-5 year contracts lacking minimum purchase commitments.",
+    "ZT Systems integration and ramp execution: scaling liquid cooling, test cell capacity, automation, and medium-voltage power units to hit $7.5B-$9.0B in FY2027 Cloud & AI Systems revenue while managing working capital and non-exclusive AMD Helios program timing.",
+    "Component and supply-chain constraints: reliance on single- or limited-source specialized components, complex product mix shifts, and potential tariff or trade-policy disruptions across U.S., Mexico, Europe, and Asia facilities.",
+    "Hyperscale capex cyclicality and competitive pressure: potential digestion in AI/cloud data center spending or share loss to tier-1 EMS/ODM rivals (CLS, JBL, FLEX) in thin-margin hardware assembly."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:58:42",
+    "seconds": 96
+  }
+}

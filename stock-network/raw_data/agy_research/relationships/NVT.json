@@ -1,0 +1,61 @@
+{
+  "ticker": "NVT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Collaborating with NVIDIA on liquid cooling at scale for GB200 NVL72 and next-generation platforms; reaffirmed at SC26 (Nov 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA ramps Rubin-class rack shipments, then nVent data center liquid cooling revenue grows 30%+ YoY within 2 quarters.",
+      "source": "nVent press release 2024-11-18 (BusinessWire); nVent SC26 release 2026-11-16",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SC26 materials cite liquid cooling work aligned with the AMD Helios rack platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD Helios racks ship in volume in 2027, then nVent liquid cooling orders tied to Helios appear in backlog within 3 quarters.",
+      "source": "nVent SC26 release 2026-11-16 (via search summary)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Main rival in data center liquid cooling and power distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Vertiv wins a larger share of hyperscaler CDU awards, then nVent data center backlog growth falls below 40% YoY within 2 quarters.",
+      "source": "Zacks/industry coverage 2025-2026; nVent Q4 2025 and Q3 2026 earnings calls",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI data center power and cooling.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton raises data center backlog guidance, then nVent also reports rising power backlog within 2 quarters.",
+      "source": "Zacks 'Can NVT's modular cooling capture AI infrastructure demand' 2025",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "nVent FY2025 data center sales about $1B (up from $0.6B), year-end backlog $2.3B; Q3 2026 sales about $1.5B (+44%), backlog $2.6B, Maverick Power acquired Oct 1 2026. The 10-K (filed 2026-02-17) says solutions are primarily used by hyperscalers, utilities, OEMs, panel builders and contractors, and sold through distributors; no customer is named and none is stated as material.",
+  "key_risks": [
+    "Hyperscaler concentration, unnamed",
+    "Competition from Vertiv, Eaton",
+    "Tariffs and input costs",
+    "AI capex cycle"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ticker": "ITRI",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Itron integrates NVIDIA Jetson/AI Enterprise into its Grid Edge Intelligence platform (Mar 2025); Mar 16, 2026 demo of on-device AI on endpoint waveform data (fault/wildfire detection).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Itron announces commercial utility deployments of NVIDIA Jetson-based edge AI, then Itron Outcomes revenue growth exceeds 15% YoY within 4 quarters.",
+      "source": "Itron press releases Mar 2025 and Mar 16 2026 (investors.itron.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Itron integrates Microsoft Copilot/Azure OpenAI into its Intelligent Edge Operating System for utility operators (Mar 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If utilities adopt Itron-Copilot at scale, then Itron reports software/outcomes ARR growth above 20% within 4 quarters.",
+      "source": "Itron-Microsoft announcement Mar 2025; Renewable Energy World",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XYL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Xylem (Sensus) competes in water and electric metering/AMI; 10-K describes competitors without naming them.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Xylem wins a large US water AMI contract, then Itron water bookings fall within 2 quarters.",
+      "source": "Itron 10-K filed 2026-02-17 (competitive landscape); industry knowledge",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LGYRF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Landis+Gyr (OTC, Swiss-listed) is Itron's main smart electricity meter and AMI competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Landis+Gyr wins a top-20 US utility AMI deployment, then Itron Networked Solutions bookings decline within 2 quarters.",
+      "source": "Itron 10-K filed 2026-02-17 (competitive landscape); industry knowledge",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer exceeded 10% of revenue in 2023-2025; top 10 customers = 32% (2025), 33% (2024), 36% (2023) (10-K filed 2026-02-17). Circuit boards and other components come from limited or sole sources (unnamed); no named supplier verified.",
+  "key_risks": [
+    "Utility capex timing",
+    "Limited/sole-source components and tariffs",
+    "Competition from Landis+Gyr and Xylem",
+    "Backlog conversion"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

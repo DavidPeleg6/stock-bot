@@ -1,0 +1,108 @@
+{
+  "ticker": "TTDKY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TDK's ATL subsidiary supplies small rechargeable (lithium-polymer and silicon-anode) batteries for iPhones and other devices. TDK also supplies sensors, and it joined Apple's American Manufacturing Program for US sensor production.",
+      "revenue_exposure": "Apple is TDK's largest customer, roughly 20-25% of TDK sales (estimate from secondary sources). It is under 1% of AAPL's COGS.",
+      "strength": "critical",
+      "hypothesis": "If Apple's iPhone unit builds fall more than 10% year on year in a quarter, then TDK's Energy Application Products (battery) segment sales will fall year on year in that quarter or the next, within 2 quarters.",
+      "source": "TDK FY2026 (year to March 2026) results release and web search summary; TDK/Apple American Manufacturing Program announcement. Exact Apple share not verified against the filing.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTDKY_peer_6981.T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Murata Manufacturing (ADR: MRAAY) competes with TDK in MLCCs, inductors, and small batteries. Murata is the MLCC market leader.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Murata raises MLCC prices or announces capacity cuts, then TDK will report higher passive-component segment margins within 2 quarters.",
+      "source": "TDK and Murata FY2026 results, and web search summary.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRAAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Murata (MRAAY) is TDK's main competitor in passive components, and both supply AI server and smartphone MLCCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AI-server MLCC demand drives Murata to raise guidance, then TDK's passive components segment will also see year-on-year order growth within 2 quarters.",
+      "source": "Company results releases FY2026 and web search summary.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "TDK supplies HDD heads and suspension assemblies (via Headway, SAE Magnetics and Magnecomp-type units), and its sales are boosted by AI-driven HDD demand.",
+      "revenue_exposure": "unknown. TDK is one of a small number of head suppliers to the HDD makers. The share of WDC's COGS is unknown.",
+      "strength": "strong",
+      "hypothesis": "If WDC or STX raises its exabyte shipment guidance, then TDK's HDD head sales will rise year on year, within 2 quarters.",
+      "source": "TDK FY2026 results (HDD demand cited as a driver, per web search summary). Customer names inferred from industry structure.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "TDK supplies HDD read/write heads and head-gimbal assemblies to Seagate. Seagate is the other major HDD maker besides WDC and Toshiba.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Seagate guides to higher nearline HDD shipments, then TDK's HDD head sales will grow year on year within 2 quarters.",
+      "source": "TDK FY2026 results (HDD demand cited, per web search summary). Customer link inferred from industry structure.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "TDK supplies RF filters and modules and sensors for Android handsets using Qualcomm platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Android flagship shipments fall more than 5% year on year, then TDK's passive-component and sensor segment sales will fall year on year within 2 quarters.",
+      "source": "No direct filing found. Inferred from industry structure.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "TDK's passive components, inductors, and power-supply parts are used in AI server boards and power systems, indirectly serving Nvidia platforms. TDK cites AI data center demand as a growth driver.",
+      "revenue_exposure": "unknown; indirect",
+      "strength": "weak",
+      "hypothesis": "If Nvidia's data center revenue growth slows below 20% year on year, then TDK's data center-related component sales growth will slow within 2 quarters.",
+      "source": "TDK FY2026 results (data center demand cited, per web search summary). No named NVDA relationship found.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "TDK sells sensors and passive components to the automotive market, including EVs. No Tesla-specific contract was found.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If EV production at major OEMs falls more than 10% year on year, then TDK's automotive component sales will fall year on year within 2 quarters.",
+      "source": "No direct source found. Inferred from TDK's automotive segment.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Apple is by far the largest customer, roughly 20-25% of TDK sales according to secondary estimates, and is concentrated in the ATL battery business. I did not verify this against the securities report. Customer exposure to HDD makers (WDC, STX) is also meaningful but was not quantified.",
+  "key_risks": [
+    "Apple concentration and smartphone cycle volatility",
+    "Yen appreciation, which hits translated earnings and export margins",
+    "Murata and Chinese battery competition in small rechargeable batteries (ATL and Chinese battery makers)",
+    "HDD cycle and AI capex slowdown",
+    "Tariffs and geopolitical risk on China-based ATL production",
+    "Evidence quality: several relationships are inferred rather than filing-confirmed, and the search was limited"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:46:42",
+    "seconds": 29
+  }
+}

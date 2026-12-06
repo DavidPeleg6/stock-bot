@@ -1,0 +1,161 @@
+{
+  "ticker": "TSLA",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Tesla purchases tens of thousands of NVIDIA Hopper and Blackwell GPUs for its Cortex AI training supercluster at Giga Texas to train FSD and Optimus neural networks.",
+      "revenue_exposure": "unknown (Musk cited ~$3-4B annual Tesla NVIDIA hardware spend; below NVDA 10% customer disclosure threshold)",
+      "strength": "critical",
+      "hypothesis": "If Tesla accelerates Dojo 3 internal training cluster deployment, then Tesla's incremental quarterly GPU capex directed to NVIDIA will decline within 2-4 quarters.",
+      "source": "TechRadar / AsiaOne reporting on Cortex & Tesla GPU spend (2025-2026), https://www.techradar.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates Tesla's custom AI5 inference chips on 3nm process nodes (dual-sourced with Samsung) to power Optimus robotics and future FSD compute.",
+      "revenue_exposure": "unknown (below TSMC 10% customer disclosure threshold)",
+      "strength": "critical",
+      "hypothesis": "If TSMC 3nm wafer allocations tighten due to hyperscaler AI demand, then Tesla's AI5 mass-production ramp for vehicles will slip beyond mid-2027 within 2 quarters.",
+      "source": "Tom's Hardware / Electrek reporting on Tesla AI5 TSMC 3nm dual-sourcing (2026), https://www.tomshardware.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AMD supplies Ryzen embedded APUs and discrete RDNA2 GPUs for Tesla's MCU3 in-vehicle infotainment and touchscreen systems.",
+      "revenue_exposure": "unknown (not separately disclosed in AMD 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Tesla vehicle delivery volumes fall by more than 15% YoY in a quarter, then AMD's embedded automotive segment revenue will experience measurable sequential headwinds within 1-2 quarters.",
+      "source": "Tesla hardware documentation & industry teardowns (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Industry supply-chain reports indicate Intel's EMIB advanced multi-die packaging is slated for Tesla's revived Dojo 3 training modules, though not formally confirmed by joint announcement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla and Intel formally confirm a binding EMIB packaging contract for Dojo 3, then Intel Foundry Services external packaging backlog will increase materially within 2 quarters.",
+      "source": "TechPowerUp / ZDNet Korea industry supply-chain reports on Dojo 3 EMIB (2026), https://www.techpowerup.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron is a leading automotive and AI memory supplier exposed to Tesla's FSD computer (AI4 GDDR6 / scrapped AI4.5 LPDDR5X) and AI training memory bottlenecks, though Tesla contract share is undisclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DRAM/GDDR6 contract prices rise more than 20% YoY, then Tesla will face higher per-vehicle FSD hardware BOM costs or further defer vehicle AI5 memory upgrades within 2 quarters.",
+      "source": "Electrek / Tom's Hardware reporting on Tesla AI4.5 memory cost constraints (2026), https://electrek.co",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Eaton's AbleEdge smart circuit breakers integrate directly with Tesla Powerwall and the Tesla app for residential smart load management and outage backup optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla Powerwall residential installations grow over 25% YoY in North America, then Eaton's residential AbleEdge smart breaker attach rates and Electrical Americas orders will rise within 2 quarters.",
+      "source": "Eaton official product announcement on Powerwall & AbleEdge integration (2025-2026), https://www.eaton.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alphabet's Waymo subsidiary competes directly with Tesla's Robotaxi and Cybercab autonomous ride-hailing ambitions across major US metropolitan markets.",
+      "revenue_exposure": "unknown (Waymo reported within Alphabet Other Bets)",
+      "strength": "strong",
+      "hypothesis": "If Waymo expands commercial driverless ride-hailing to 10+ US metros before Tesla achieves unsupervised FSD regulatory approval, then Tesla's Robotaxi valuation multiple will compress within 2 quarters.",
+      "source": "The Motley Fool / Investing.com autonomous ride-hailing comparisons (2026), https://www.fool.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon's Zoox autonomous vehicle unit competes with Tesla's Robotaxi/Cybercab roadmap while Amazon's equity stake in Rivian backs a competing EV manufacturer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon's Zoox begins commercial purpose-built robotaxi service in multiple US cities, then competitive pressure on Tesla's urban autonomous ride-hailing launch pricing will increase within 3 quarters.",
+      "source": "Seeking Alpha / ElliotWave-Forecast tech & autonomous updates (2026), https://seekingalpha.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PCRFY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Panasonic manufactures 2170 cylindrical lithium-ion battery cells at Gigafactory Nevada for Tesla EVs and energy storage, anchoring Tesla's North American cell supply.",
+      "revenue_exposure": "unknown (Panasonic In-Vehicle battery segment posted 481.2B JPY sales in FY2025, heavily concentrated in Tesla Gigafactory Nevada)",
+      "strength": "critical",
+      "hypothesis": "If Panasonic experiences production line delays or IRA Section 45X credit changes at Gigafactory Nevada, then Tesla's US Model 3/Y gross margins will compress within 1-2 quarters.",
+      "source": "Panasonic Holdings FY2025/FY2026 Financial Results & Energy briefings (2025-2026), https://holdings.panasonic",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALB",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Albemarle supplies battery-grade lithium hydroxide/carbonate to Tesla under a multi-year ~$1.2B strategic supply agreement to secure EV and Megapack battery feedstocks.",
+      "revenue_exposure": "unknown (multi-year ~$1.2B framework; single-customer share not broken out in ALB 10-K)",
+      "strength": "strong",
+      "hypothesis": "If global lithium carbonate spot prices rebound more than 40% from cycle lows, then Tesla's unhedged battery cell input costs will increase and pressure Automotive and Energy margins within 2-3 quarters.",
+      "source": "Albemarle Corp disclosures & Mining/Lithium supply reporting (2025-2026), https://www.albemarle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "STMicroelectronics is a primary supplier of Silicon Carbide (SiC) power MOSFET modules used in Tesla's EV traction inverters.",
+      "revenue_exposure": "unknown (Tesla is a major automotive SiC customer for STM, though Tesla aims to reduce SiC content per vehicle)",
+      "strength": "strong",
+      "hypothesis": "If Tesla accelerates its next-generation powertrain design reducing SiC usage by up to 75% per vehicle, then STMicroelectronics' automotive SiC revenue growth will decelerate within 3-4 quarters.",
+      "source": "STMicroelectronics SiC disclosures & Yole/IDTechEx EV powertrain reports (2025-2026), https://www.st.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BYDDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BYD competes head-to-head with Tesla globally in battery electric vehicles and stationary energy storage, aggressively expanding exports across Europe and emerging markets.",
+      "revenue_exposure": "unknown (competitor)",
+      "strength": "critical",
+      "hypothesis": "If BYD increases European BEV market share by more than 300 bps YoY, then Tesla will face further vehicle average selling price cuts or volume declines in Europe within 2 quarters.",
+      "source": "Tesla 2025 Form 10-K & global EV export reporting (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Ford partnered with Tesla to adopt the North American Charging Standard (NACS / SAE J3400), granting Ford EV owners access to Tesla's Supercharger network while competing in EVs.",
+      "revenue_exposure": "unknown (third-party Supercharger fees are immaterial to total Tesla revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Ford and other NACS OEMs scale North American EV utilization on Tesla Superchargers, then Tesla's Services and Other segment gross margin will improve within 2-4 quarters.",
+      "source": "Ford Motor Company & Tesla NACS charging rollout announcements (2025-2026), https://www.ford.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Tesla's FY2025 Form 10-K (filed early 2026), Tesla's Automotive segment revenue is broadly dispersed across global retail consumers with no single customer accounting for 10% or more of total revenue; however, its Energy Generation and Storage segment (Megapack) exhibits lumpier B2B utility project concentration.",
+  "key_risks": [
+    "Single-source and limited-source supplier dependencies for battery cells, critical minerals, and custom powertrain/AI components, often without long-term supply agreements (FY2025 Form 10-K).",
+    "Advanced foundry and memory bottlenecks (TSMC 3nm, Samsung 2nm, GDDR6/LPDDR5X/HBM pricing) delaying AI5/AI6, Optimus, and Dojo 3 production ramps.",
+    "Geopolitical, tariff, and trade policy pressures across US, China, and European supply chains and end markets.",
+    "Intensifying global EV price competition (BYD) and commercial autonomous ride-hailing competition (Waymo, Zoox) pressuring automotive margins and FSD monetization."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:40:18",
+    "seconds": 106
+  }
+}

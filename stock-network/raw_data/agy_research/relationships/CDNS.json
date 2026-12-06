@@ -1,0 +1,250 @@
+{
+  "ticker": "CDNS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence co-develops GPU-accelerated EDA, AI factory digital twins (Omniverse DSX), and ChipStack AI SuperAgent workflows on NVIDIA accelerated computing while NVIDIA uses ChipStack to verify its own chips.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation Vera Rubin or Omniverse DSX architecture rollouts by two quarters, then Cadence's System Design & Analysis (SDA) and Millennium M2000 supercomputer bookings growth will decelerate within 2 quarters.",
+      "source": "Cadence & NVIDIA joint announcements and GTC/product releases (2025-2026), https://www.nvidia.com / https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Cadence certifies its digital, custom, 3D-IC, and Foundation/mixed-signal IP flows on TSMC's N3P, N2P, and A14 process nodes as a TSMC OIP Partner of the Year.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a yield or tape-out delay on its N2P or A14 node ramp, then Cadence's advanced-node IP and core EDA expansion renewals from fabless customers will slip by 1-2 quarters.",
+      "source": "Semiconductor Digest / TSMC OIP Partner announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures Cadence's custom processor chips on its 5nm process node for the Palladium Z3 hardware emulation system.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC 5nm wafer allocation tightens or wafer pricing rises >10%, then Cadence's hardware gross margins and Palladium Z3 delivery lead times will face pressure within 2 quarters.",
+      "source": "Cadence Palladium Z3 technical briefings (2025-2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Cadence collaborates with Intel Foundry on Design Technology Co-Optimization (DTCO) and AI-driven digital, custom, and signoff EDA flows tailored for the Intel 14A process node.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry secures major external HPC or mobile tape-outs on Intel 14A, then Cadence's Intel-ecosystem IP and EDA tool seat expansion will accelerate within 2-4 quarters.",
+      "source": "Cadence Intel Foundry 14A collaboration releases (2025-2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cadence's Protium X3 enterprise FPGA prototyping system incorporates high-capacity AMD Versal VP1902 FPGAs for pre-silicon software bring-up and verification.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD faces supply constraints or lead-time extensions on Versal VP1902 FPGAs, then Cadence's Protium X3 hardware revenue recognition will be delayed within 1-2 quarters.",
+      "source": "Cadence Protium X3 product documentation (2025-2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cadence integrates Google Gemini models into its ChipStack AI SuperAgent and deploys cloud-native EDA/Palladium/Protium workloads on Google Cloud, while Google designs custom AI silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google accelerates custom TPU generations and expands cloud-native EDA adoption on GCP, then Cadence's recurring Core EDA and Cloud Passport usage will grow faster than overall semiconductor R&D spend within 2-3 quarters.",
+      "source": "Cadence Q3 2026 Earnings Call (Oct 26, 2026) & Google Cloud ChipStack release (2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Amazon uses Cadence EDA and verification tools for its custom AWS silicon designs while hosting Cadence Cloud Passport and Managed Cloud EDA environments on AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS increases custom Trainium/Inferentia tape-out cadence, then Cadence's hardware emulation (Palladium/Protium) and Core EDA bookings from hyperscalers will increase within 2 quarters.",
+      "source": "Cadence Q3 2026 Earnings Call (Oct 26, 2026) & Cadence Cloud Passport documentation, https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Microsoft designs custom data center silicon using EDA/verification platforms and hosts Cadence Cloud Passport and Virtuoso AI Studio workloads on Microsoft Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft slows internal Maia accelerator tape-outs or reduces Azure capex for custom silicon R&D, then Cadence's hyperscaler system-company growth rate will moderate within 2-3 quarters.",
+      "source": "Cadence Q3 2026 Earnings Call (Oct 26, 2026) & Cadence Cloud documentation, https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Meta is among the hyperscale system companies expanding custom AI silicon (MTIA) and hardware design activity utilizing Cadence's EDA and verification platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta expands its in-house MTIA AI accelerator roadmap across multiple generations, then Cadence's system-company revenue mix (45% in Q3 2026) will continue rising over the next 4 quarters.",
+      "source": "Cadence Q3 2026 Earnings Call transcript (Oct 26, 2026), https://www.investing.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tesla designs custom automotive/AI silicon (FSD/Dojo) and electromechanical systems, cited by Cadence management as a key driver of system-company design demand.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla accelerates next-generation FSD or Dojo custom chip tape-outs, then Cadence's automotive EDA and multiphysics simulation bookings will see incremental upside within 2-3 quarters.",
+      "source": "Cadence Q3 2026 Earnings Call transcript (Oct 26, 2026), https://www.investing.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron uses Cadence GPU-accelerated EDA and verification flows for HBM4/HBM5 memory designs and collaborated on Direct Link ECC Protocol (DLEP) LPDDR5/5X IP and VIP.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron accelerates HBM4/HBM5 design cycles to meet AI server demand, then Cadence's memory interface IP and verification revenue will grow within 2 quarters.",
+      "source": "Cadence & Micron HBM/DLEP announcements (2025-2026), https://www.cadence.com / https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Vertiv uses the Cadence Reality Digital Twin Platform to model and optimize modular data center power and liquid-cooling infrastructure (e.g., MegaMod HDX) for AI factories.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscaler demand for Vertiv liquid-cooled modular AI data centers surges, then Cadence's Reality Digital Twin software adoption in the SDA segment will expand within 2-4 quarters.",
+      "source": "Cadence & Vertiv Digital Twin collaboration releases (2025-2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "NXP licenses Cadence Tensilica DSP IP for automotive radar, audio, and software-defined vehicle cockpits alongside Cadence EDA implementation and verification tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP delays automotive SDV or radar SoC tape-outs due to auto-market inventory weakness, then Cadence's IP royalty and licensing growth in automotive will soften within 2-3 quarters.",
+      "source": "Cadence & NXP Tensilica/automotive announcements (2025-2026), https://www.cadence.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Broadcom designs complex custom AI accelerators (XPUs) and high-speed networking ASICs on leading-edge foundry nodes supported by Cadence EDA, 3D-IC, and SerDes/interface IP.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom wins additional hyperscaler custom XPU programs requiring multi-die 3D-IC designs, then Cadence's advanced-node EDA and Palladium emulation demand will increase within 2 quarters.",
+      "source": "Industry EDA/foundry ecosystem reporting (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple designs custom mobile and desktop processors (A-series and M-series) on leading-edge TSMC nodes where Cadence provides certified verification, signoff, and custom/analog EDA flows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts more in-house modem, RF, or AI server silicon to 2nm/N2P nodes, then Cadence's core EDA and signoff tool utilization at Apple will expand within 2-4 quarters.",
+      "source": "Industry EDA/foundry ecosystem reporting (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Marvell develops custom cloud AI accelerators and high-speed data center interconnect silicon using advanced-node EDA and verification toolchains.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell expands its custom AI silicon and optical DSP tape-out pipeline, then Cadence's high-speed SerDes/verification software demand will benefit within 2-3 quarters.",
+      "source": "Industry EDA/foundry ecosystem reporting (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synopsys is Cadence's primary duopoly rival across core EDA, semiconductor IP, hardware verification, and—following Synopsys's acquisition of Ansys—silicon-to-systems multiphysics simulation and agentic AI.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Synopsys bundles Ansys multiphysics tools aggressively with core EDA renewals, then Cadence's System Design & Analysis (SDA) win rates or pricing power could face pressure within 2-4 quarters.",
+      "source": "Industry analysis & Synopsys/Ansys/Cadence 2025-2026 disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Arm and Cadence co-optimize EDA digital implementation, verification, and Palladium/Protium flows for Arm Neoverse and Cortex architectures on leading-edge foundry nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arm gains share in hyperscale server CPUs via Neoverse custom silicon programs, then Cadence's Arm-optimized EDA and verification flow deployments will rise within 2-3 quarters.",
+      "source": "Cadence & Arm ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens (Siemens EDA / Digital Industries Software) competes directly with Cadence in physical verification (Calibre), PCB design, hardware emulation, and industrial digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens integrates Altair simulation capabilities into its Xpedition/Calibre flows faster than Cadence integrates its acquired multiphysics assets, then Siemens could gain share in automotive/aerospace system design within 4 quarters.",
+      "source": "Industry analysis & Siemens/Altair 2025-2026 disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Dassault Systèmes partners strategically with Cadence to integrate Cadence electronic design and system analysis with the 3DEXPERIENCE platform for unified virtual twins.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If aerospace and automotive OEMs standardize on 3DEXPERIENCE for electromechanical virtual twins, then Cadence's Allegro/SDA cross-selling into mechanical-heavy accounts will accelerate within 3-4 quarters.",
+      "source": "Dassault Systèmes & Cadence strategic partnership disclosures, https://www.3ds.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Qualcomm is an early evaluation partner for Cadence's ChipStack AI SuperAgent for front-end silicon design and verification alongside its broader mobile/AI SoC EDA usage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm converts its ChipStack AI SuperAgent evaluation into enterprise-wide production deployment, then Cadence's agentic AI software attach rate and recurring EDA ARPU will rise within 2-3 quarters.",
+      "source": "Cadence ChipStack AI Super Agent press release (Feb 10, 2026), https://www.cadence.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Cadence Design Systems' FY2025 Form 10-K (filed Feb 19, 2026), no single customer accounted for 10% or more of total revenue in fiscal 2025, 2024, or 2023, and no single customer accounted for 10% or more of total accounts receivable as of Dec 31, 2025 (down from one customer at ~11% of receivables at year-end 2024). By Q3 2026, system companies (including hyperscalers and automotive/industrial OEMs) grew to represent 45% of Cadence's business mix alongside traditional semiconductor customers.",
+  "key_risks": [
+    "U.S. BIS export controls and geopolitical friction with China, which has historically represented a low-double-digit share (~10%-15%) of revenue and faces Entity List restrictions and indigenous Chinese EDA substitution risk.",
+    "Intensifying silicon-to-systems competition from the Synopsys-Ansys combination and Siemens EDA (following its Altair acquisition) across multiphysics simulation and agentic AI EDA workflows.",
+    "Integration and execution risks from Cadence's aggressive M&A in structural and multiphysics simulation (e.g., BETA CAE and Hexagon's Design & Engineering assets).",
+    "Hardware supply chain dependencies on sole/concentrated advanced silicon suppliers—specifically TSMC 5nm for Palladium Z3 custom processors and AMD Versal FPGAs for Protium X3—which could delay hardware revenue recognition if foundry or FPGA capacity tightens.",
+    "Potential cyclical moderation in semiconductor R&D budgets or hyperscaler custom-silicon tape-out cadence if AI infrastructure capex slows."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:49:46",
+    "seconds": 92
+  }
+}

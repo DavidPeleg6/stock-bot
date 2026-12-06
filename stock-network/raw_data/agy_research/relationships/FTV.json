@@ -1,0 +1,25 @@
+{
+  "ticker": "FTV",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "RAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Ralliant was spun off from Fortive on 2025-06-28 (tax-free); transitional/separation agreements remain.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ralliant or Fortive has a tax-free-spin challenge, then indemnity claims arise between the two within 12 months.",
+      "source": "Fortive FY2025 10-K filed 2026-02-25 (Separation Transactions)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration disclosed; no single supplier material. Ralliant (Precision Technologies) separated 2025-06-28. Filing does not name universe customers or suppliers.",
+  "key_risks": [
+    "Industrial/tariff exposure; post-spin portfolio (IOS, Advanced Healthcare Solutions)."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

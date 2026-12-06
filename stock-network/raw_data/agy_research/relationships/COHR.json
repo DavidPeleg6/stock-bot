@@ -1,0 +1,305 @@
+{
+  "ticker": "COHR",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies 800G/1.6T optical transceivers, InP lasers, and co-packaged optics (CPO) components for NVIDIA AI GPU clusters, backed by NVIDIA's March 2026 $2B equity investment and multibillion-dollar purchase commitments.",
+      "revenue_exposure": "unknown (COHR FY2026 10-K discloses an unnamed largest customer at ~20% of revenue; multibillion-dollar NVDA purchase commitment announced Mar 2026)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays its next-generation 1.6T/CPO rack architecture rollout by two quarters, then Coherent's Datacenter & Communications sequential revenue growth will decelerate by at least 500 bps within two quarters.",
+      "source": "NVIDIA & Coherent Strategic Partnership Announcement (March 2026, nvidia.com); COHR FY2026 Form 10-K (filed August 14, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies vertical-cavity surface-emitting lasers (VCSELs) manufactured in Sherman, Texas under a multiyear agreement to power Face ID on iPhones and iPads.",
+      "revenue_exposure": "unknown (multiyear VCSEL supply agreement; not individually broken out in COHR FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts iPhone 3D sensing to under-display architectures that reduce VCSEL array die area or switches to a single rival supplier, then Coherent's Sherman VCSEL utilization and industrial/consumer photonics gross margin will decline within two quarters.",
+      "source": "Apple / Coherent Sherman TX Supply Agreement Coverage (2025-2026, investing.com / apple.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies 800G/1.6T optical transceivers, Optical Circuit Switches (OCS), and DCI optical subsystems for Google's hyperscale AI and TPU data center networks.",
+      "revenue_exposure": "unknown (COHR FY2026 10-K discloses unnamed top two customers at ~20% and ~12% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet cuts annual data center capex guidance by 10% or more, then Coherent's OCS and 1.6T datacom transceiver order backlog will contract within one to two quarters.",
+      "source": "COHR FY2026/FY2027 Earnings Call Transcripts & OCS Industry Reports (2025-2026, seekingalpha.com / coherent.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-speed 800G/1.6T datacom optical transceivers and thermal/optical interconnect solutions for Meta's AI training cluster buildouts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta pauses or slows its AI cluster network fabric upgrades from 800G to 1.6T, then Coherent's Datacenter & Communications revenue will miss consensus expectations within two quarters.",
+      "source": "COHR FY2026 Earnings Call Transcripts (2026, fool.com / seekingalpha.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies 800G/1.6T pluggable optical transceivers and coherent DCI modules supporting AWS cloud and AI infrastructure expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon Web Services shifts a higher share of intra-rack AI interconnects to active electrical copper cables rather than optical modules, then Coherent's short-reach datacom transceiver volume growth will slow within two to three quarters.",
+      "source": "COHR FY2026 Earnings Call Transcripts (2026, fool.com / stockanalysis.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-speed datacom transceivers and DCI optical subsystems for Microsoft Azure's hyperscale AI data center buildouts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft reduces Azure AI infrastructure lease and networking capex sequentially, then Coherent's long-term agreement (LTA) call-off volumes for 800G/1.6T modules will moderate within two quarters.",
+      "source": "COHR FY2026 Earnings Call Transcripts (2026, fool.com / stockanalysis.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Supplies optical components, pump lasers, and transceiver subsystems integrated by Cisco (including Acacia) into cloud and telecom networking gear.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco's networking hardware orders from enterprise and cloud customers decline by more than 10% YoY, then Coherent's telecom and carrier optical component revenue will decline within one to two quarters.",
+      "source": "Optical Networking Ecosystem & COHR Supply Chain Reports (2025-2026, 100gmodules.com / seekingalpha.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Provides interoperable 800G/1.6T pluggable optical transceivers and optical circuit switching gear deployed alongside Arista's high-speed AI Ethernet switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista Networks loses AI back-end Ethernet switch market share to NVIDIA InfiniBand/Spectrum-X, then Coherent's merchant Ethernet-attached 800G/1.6T transceiver mix will shift toward NVIDIA-qualified OSFP modules within two quarters.",
+      "source": "AI Networking & Optics Industry Coverage (2026, seekingalpha.com / spglobal.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Purchases Broadcom high-speed PAM4 DSP chips (such as the Taurus series) for integration into Coherent's 800G and 1.6T optical transceivers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom experiences a packaging or foundry bottleneck on its 200G/lane PAM4 DSPs, then Coherent's 1.6T transceiver shipment ramp will be delayed within one quarter.",
+      "source": "Optical Transceiver & DSP Supply Chain Analysis (2025-2026, mlq.ai / opticaltransceiverlist.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Purchases Marvell 3nm PAM4 DSPs (Ara) and coherent DSPs (COLORZ/Aquila) for 800G/1.6T transceivers, while Marvell's pending $115B acquisition of Lumentum creates a future vertical rival.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell prioritizes internal DSP allocation for Lumentum post-merger or raises merchant DSP pricing, then Coherent's gross margin on DSP-based transceivers will compress unless it shifts share to Broadcom DSPs within two to four quarters.",
+      "source": "Marvell / Lumentum $115B Merger Announcement & DSP Supply Chain Reports (November 2026, marvell.com / tipranks.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary Western competitor in 800G/1.6T optical transceivers, InP lasers, and OCS, with both receiving $2B NVIDIA investments in March 2026 and LITE agreeing to merge with Marvell in November 2026.",
+      "revenue_exposure": "not applicable (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If regulatory scrutiny or integration disruption delays Marvell's acquisition of Lumentum, then independent optical buyers like Cisco and Ciena will shift incremental InP laser and transceiver share to Coherent within two to three quarters.",
+      "source": "NVIDIA March 2026 Investment Releases & Marvell-Lumentum Merger Announcement (November 2026, marvell.com / photonics.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FN",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Uses Fabrinet as a key outsourced contract manufacturing and precision optical packaging partner for high-volume datacom transceivers and optical modules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fabrinet's Thailand optical manufacturing capacity hits >95% utilization without timely cleanroom expansion, then Coherent's near-term 800G/1.6T transceiver unit shipments will face lead-time extensions within one to two quarters.",
+      "source": "Optical Manufacturing & Fabrinet/Coherent Earnings Coverage (2025-2026, tikr.com / seekingalpha.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ASML",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies precision laser optics, laser sources, and engineered optical materials used in ASML's DUV and EUV lithography systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASML reduces annual EUV/DUV system shipment guidance due to foundry capex cuts, then Coherent's semiconductor capital equipment laser and optics revenue will decline within two quarters.",
+      "source": "Coherent Semiconductor Capital Equipment Solutions & WFE Reports (2025-2026, coherent.com / earn-smart.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMAT",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies specialized laser optics, optical sub-systems, and engineered ceramic/SiC materials used in Applied Materials' wafer fabrication equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Applied Materials reports a >10% YoY decline in Semiconductor Systems backlog, then Coherent's industrial/WFE optical materials orders will soften within one to two quarters.",
+      "source": "Coherent Semiconductor Equipment & WFE Industry Reports (2025-2026, coherent.com / 247wallst.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "LRCX",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies precision optical components and engineered materials utilized in Lam Research's semiconductor etch and deposition equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lam Research's etch and deposition tool shipments contract during a memory capex downturn, then Coherent's WFE materials revenue will decline within two quarters.",
+      "source": "Coherent Semiconductor Equipment & WFE Industry Reports (2025-2026, coherent.com / pluang.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "KLAC",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies ultrafast lasers and precision optical sub-systems used in KLA's wafer inspection and metrology tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KLA increases R&D and tool shipments for sub-2nm gate-all-around (GAA) optical inspection, then Coherent's high-precision laser and optics orders will grow sequentially within two quarters.",
+      "source": "Coherent Semiconductor Equipment & WFE Industry Reports (2025-2026, coherent.com / pluang.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Leverages TSMC's silicon photonics and advanced packaging (COUPE/CoWoS) foundry ecosystem alongside COHR's InP lasers for next-generation optical engines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC accelerates commercial volume production of its COUPE silicon photonics platform, then Coherent will experience higher demand for external continuous-wave (CW) InP lasers within two to four quarters.",
+      "source": "TSMC COUPE & Silicon Photonics Foundry Ecosystem Reports (2025-2026, counterpointresearch.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Sources specialty silicon photonics (SiPh) SOI wafer fabrication from GlobalFoundries to integrate with Coherent's optical transceivers and InP lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GlobalFoundries experiences yield or capacity constraints on its 90nm silicon photonics lines, then Coherent's SiPh-based 800G/1.6T transceiver gross margins will face headwinds within one to two quarters.",
+      "source": "GlobalFoundries Silicon Photonics & Optical Foundry Reports (2025-2026, gf.com / counterpointresearch.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in the silicon carbide (SiC) power semiconductor value chain, where ON produces integrated SiC devices while COHR supplies SiC substrates and epitaxy.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If onsemi expands internal 200mm SiC boule and substrate self-sufficiency faster than expected, then merchant SiC wafer pricing for Coherent's SiC subsidiary will face downward pressure within two to four quarters.",
+      "source": "SiC Market & Competitor Analysis (2025-2026, researchandmarkets.com / coherent.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in the wide-bandgap silicon carbide (SiC) power electronics ecosystem across automotive EVs and industrial power.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics gains EV SiC module share in Europe and China over Japanese power device makers, then Coherent's SiC substrate shipments to DENSO and Mitsubishi Electric could soften within two quarters.",
+      "source": "SiC Market & Competitor Analysis (2025-2026, researchandmarkets.com / marketsandmarkets.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CRDO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in high-speed AI data center connectivity, pitting Credo's active electrical cables (AECs) and SerDes against Coherent's short-reach optical transceivers.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Credo's 224G/lane copper AECs extend reach further inside AI server racks, then Coherent's short-reach 800G/1.6T optical transceiver attach rate per GPU will grow more slowly than expected within two to three quarters.",
+      "source": "AI Connectivity & Credo/Coherent Industry Reports (2025-2026, credosemi.com / 100gmodules.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CIEN",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Expansion candidate: Supplies optical components and lasers to Ciena while also competing in pluggable coherent DCI optics (800G ZR/ZR+).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ciena captures greater hyperscale DCI market share with its pluggable coherent optics, then Coherent's component sales will benefit while its own finished coherent transceiver modules face tighter pricing within two quarters.",
+      "source": "Optical Networking & DCI Market Reports (2026, cignal.ai / seekingalpha.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AAOI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Direct US-listed competitor manufacturing 400G, 800G, and 1.6T datacom optical transceivers and laser diodes for hyperscalers.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Applied Optoelectronics qualifies its 800G/1.6T transceivers at a top-two US hyperscaler at lower unit pricing, then Coherent's datacom transceiver gross margin expansion will slow within two quarters.",
+      "source": "Optical Transceiver Competitive Landscape (2025-2026, 100gmodules.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "WOLF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Direct US-listed pure-play competitor in 150mm and 200mm silicon carbide (SiC) substrates and epitaxial wafers.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Wolfspeed ramps its 200mm Mohawk Valley and Siler City SiC wafer output smoothly, then Coherent's merchant 200mm SiC substrate market share and ASPs will face increased competition within two to four quarters.",
+      "source": "SiC Substrate Competitive Landscape (2025-2026, researchandmarkets.com / coherent.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "DNZOY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate: Holds a 12.5% minority stake ($500M investment) in Coherent's SiC subsidiary with long-term supply agreements for 150mm and 200mm SiC wafers for EV inverters.",
+      "revenue_exposure": "unknown (long-term SiC wafer supply agreement with COHR's 75%-owned SiC subsidiary)",
+      "strength": "strong",
+      "hypothesis": "If global EV production volumes at DENSO's automotive OEM customers fall by >15% YoY, then DENSO's SiC wafer take-or-pay call-offs from Coherent's SiC subsidiary will decelerate within two quarters.",
+      "source": "Coherent SiC Subsidiary $1B Investment Filing & Press Releases (SEC Form 8-K / denso.com, 2023-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MIELY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate: Holds a 12.5% minority stake ($500M investment) in Coherent's SiC subsidiary with long-term supply agreements for 150mm/200mm SiC substrates feeding its Shisui SiC plant.",
+      "revenue_exposure": "unknown (long-term SiC wafer supply agreement with COHR's 75%-owned SiC subsidiary)",
+      "strength": "strong",
+      "hypothesis": "If Mitsubishi Electric's Shisui 200mm SiC processing plant scales to full pilot/commercial production in 2026-2027, then Coherent's 200mm SiC substrate shipments to Japan will increase sequentially within two quarters.",
+      "source": "Coherent SiC Subsidiary Filing & Mitsubishi Electric Shisui Plant Updates (2025-2026, sec.gov / mitsubishielectric.com)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Coherent Corp.'s FY2026 Form 10-K (for the fiscal year ended June 30, 2026, filed August 14, 2026; total revenue $7.12B), two unnamed customers each accounted for more than 10% of consolidated revenue: the largest customer represented ~20% and the second-largest represented ~12% (~32% combined), up from ~10% and ~12% in FY2025. Management notes that customer concentration is expected to remain elevated due to hyperscale AI data center demand, creating quarterly revenue volatility risk. Additionally, NVIDIA announced a $2B equity investment and multibillion-dollar purchase commitment with Coherent in March 2026.",
+  "key_risks": [
+    "High customer concentration with top two unnamed customers at ~32% of FY2026 revenue (~20% and ~12%), creating vulnerability to hyperscaler capex pauses or order timing shifts.",
+    "Vertical integration and competitive pressure following Marvell's November 2026 agreement to acquire Lumentum ($115B), potentially tightening merchant DSP supply or creating a larger vertically integrated optical rival.",
+    "Supply chain bottlenecks in 6-inch Indium Phosphide (InP) wafer fabrication, outsourced optical packaging (e.g., Fabrinet), and 200G/lane PAM4 DSP availability during the 1.6T transceiver ramp.",
+    "Intense competition from low-cost Chinese optical transceiver manufacturers (InnoLight, Eoptolink) in hyperscale datacom modules and from Wolfspeed/STM/ON in Silicon Carbide (SiC) substrates.",
+    "Execution and capital intensity risk in scaling the Sherman, Texas InP/VCSEL fab (including CHIPS Act milestones and NVIDIA capacity commitments) and 200mm/300mm SiC expansions amid cyclical EV and industrial demand."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:10:20",
+    "seconds": 117
+  }
+}

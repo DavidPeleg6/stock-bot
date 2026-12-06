@@ -1,0 +1,24 @@
+---
+name: stock-network-user-prefs
+description: "How the user wants work done on the stock bot: Sonnet subagents, agy (Gemini) for reasoning, autonomy"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 21d08a5b-03a9-4f38-8520-3d76a20abab6
+  modified: 2026-12-06T09:28:21.992Z
+---
+
+- Use subagents on Sonnet (never Opus); Claude orchestrates.
+- Offload reasoning/research to agy (Antigravity CLI, `agy -p ... --model gemini-4-hydrogen-medium`), not heavier models; watch Gemini weekly quota (`agy usage`).
+- User grants full autonomy on this project and often steps away; keep going without asking, report honestly (including negative backtest results).
+- Relationships ("correlations" in the user's words) rarely change: maintenance should be small; discovering new links among existing tickers is the bigger recurring job.
+- Goal (2026-12-05): ~1,000 tracked companies; fine to research a couple hundred directly and let the background job finish the rest, starting from companies already in the Obsidian graph.
+- Wants every Obsidian node to carry a supply-chain deep dive plus classical analysis, and Claude to babysit data quality (validate what stocky writes).
+- Stocky (Hermes) is on enrichment duty, never decision duty (always when Claude/agy are unavailable): it appends dated "### New data collected — YYYY-MM-DD" sections with sources under "## Stocky notes" and must never override existing data. build_obsidian.py preserves/rescues these sections; validate_data.py checks date + source.
+- Stocky's enrichment rate stays uncapped (decided 2026-12-06), even if that makes the daily correction run large.
+- David writes his own lines in notes too (e.g. 'my own note about MU' under Stocky notes): never drop plain prose lines when correcting stocky sections (enrichment_audit.py keeps them).
+- Target: 1,000 tracked companies, +100/week via supply-chain discovery only; at 1,000 keep the size and swap weak names via collectors/radar.py.
+- Universe expansion must follow supply-chain links ("common denominators"), not index lists; keep it tech.
+
+**Why:** stated directly by the user on 2026-12-04.
+**How to apply:** default to this split of work in any stock-network session; see [[stock-network-pipeline]].

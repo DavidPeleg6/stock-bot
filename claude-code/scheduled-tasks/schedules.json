@@ -1,0 +1,21 @@
+{
+  "_note": "Claude desktop app scheduled tasks (Code tab > Scheduled). The prompt of each is its SKILL.md in this folder. Times are local to the machine.",
+  "tasks": [
+    {
+      "taskId": "stocknet-daily-enrichment-correction",
+      "title": "Stock network: daily correction of stock bot's data",
+      "cronExpression": "0 6 * * *",
+      "schedule": "Every day at 06:00 (app adds up to ~14 min jitter)",
+      "working_folder": "<STOCKBOT_ROOT>\\stock-network",
+      "model": "Sonnet subagents inside the task (orchestrator: your default model)"
+    },
+    {
+      "taskId": "stocknet-weekly-expansion",
+      "title": "Stock network: weekly expansion wave (+100 companies, radar at 1,000)",
+      "cronExpression": "0 3 * * 3",
+      "schedule": "Wednesday 03:00",
+      "working_folder": "<STOCKBOT_ROOT>\\stock-network",
+      "model": "Sonnet subagents inside the task"
+    }
+  ]
+}

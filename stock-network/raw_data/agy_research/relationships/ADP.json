@@ -1,0 +1,84 @@
+{
+  "ticker": "ADP",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "WDAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Workday competes in HCM and payroll for mid-to-large enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Workday wins large-enterprise payroll displacements, then ADP Employer Services bookings growth slows within 4 quarters.",
+      "source": "ADP 10-K filed 2026-08-05 (competition section) and competitor 10-Ks naming ADP",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle HCM/Fusion competes with ADP for enterprise HR and payroll.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle wins more global-payroll deals, then ADP international ES growth slows within 4 quarters.",
+      "source": "ADP 10-K filed 2026-08-05 (competition); Ultimate/Paycom 10-Ks naming ADP",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP SuccessFactors competes in enterprise HCM and payroll; also an ADP integration partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP gains payroll share, then ADP enterprise win-rate falls within 4 quarters.",
+      "source": "ADP 10-K filed 2026-08-05 (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PAYX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paychex is the closest pure-play payroll/HCM competitor in SMB and mid-market (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Paychex gains SMB share, then ADP small-business new bookings growth slows within 4 quarters.",
+      "source": "ADP 10-K filed 2026-08-05 (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PAYC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paycom competes in single-database HCM for the mid-market (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paycom wins mid-market share, then ADP Workforce Now retention falls within 4 quarters.",
+      "source": "Paycom 10-K names ADP; ADP 10-K competition section",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS named ADP's strategic cloud provider in an expanded partnership (Sep 8, 2026) to power ADP Assist and AI agents on ADP's workforce dataset; financial terms undisclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADP migrates remaining workloads to AWS, then ADP technology cost per client falls within 4 quarters.",
+      "source": "AWS/ADP press release, Sep 2026 (press.aboutamazon.com); ADP press room",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "ADP 10-K filed 2026-08-05: over 1.1 million clients, over 42 million workers paid, moved $3.5T in FY2026; no single client is material. Revenue depends on pays per control and client-fund interest. Counterparty links are mostly competitors plus the AWS cloud relationship.",
+  "key_risks": [
+    "US employment slowdown reduces pays per control",
+    "Falling rates reduce client-fund interest",
+    "AI-native HCM entrants",
+    "Thin set of verifiable universe counterparties"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

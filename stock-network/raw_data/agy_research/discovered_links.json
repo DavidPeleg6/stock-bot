@@ -1,0 +1,58 @@
+[
+  {
+    "ticker": "APH",
+    "counterparty": "FN",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both Amphenol and Fabrinet supply critical high-speed interconnect and optical hardware for NVIDIA's AI server and networking platforms (Fabrinet reports NVIDIA at 16.3% of FY2026 revenue; Amphenol is a primary copper backplane and cable supplier for NVIDIA GB200/GB300 racks).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If NVIDIA reduces or delays Blackwell/Rubin rack-scale GPU shipments by more than 15% in a quarter, then both APH IT Datacom and FN datacom optical revenues will decelerate within 1-2 quarters.",
+    "source": "Fabrinet FY2026 Form 10-K (SEC.gov, 2026); Amphenol FY2025 Form 10-K & 2026 earnings calls / Seeking Alpha GB200 supply chain analysis (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-04",
+    "evidence": {
+      "excess_corr_1y": 0.32,
+      "excess_corr_3m": 0.559,
+      "lead_lag": {
+        "leader": "FN",
+        "lag": 2,
+        "r": -0.1412
+      },
+      "shared_counterparties": [
+        "AAPL",
+        "AMZN",
+        "META",
+        "NVDA"
+      ],
+      "score": 0.7497
+    }
+  },
+  {
+    "ticker": "CLS",
+    "counterparty": "APH",
+    "direction": "partners_with",
+    "type": "components",
+    "what": "Celestica and Amphenol co-engineer high-speed signal, copper/optical interconnect, backplane, and power delivery architectures for hyperscale AI data center systems.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscale AI data center customers delay qualification of next-generation CPO-ready and 224G PAM4 switch architectures, then joint Celestica-Amphenol AI connectivity program ramps will slip within 1-2 quarters.",
+    "source": "Amphenol Communications Solutions article 'Enabling the Next Era of AI Infrastructure: Celestica and Amphenol Co-Engineer AI Connectivity at Scale' (October 12, 2026, amphenol-cs.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-04",
+    "evidence": {
+      "excess_corr_1y": 0.298,
+      "excess_corr_3m": 0.418,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "score": 0.5984
+    }
+  }
+]

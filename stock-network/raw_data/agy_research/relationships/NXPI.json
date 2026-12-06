@@ -1,0 +1,173 @@
+{
+  "ticker": "NXPI",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Primary external foundry supplier for NXPI's hybrid manufacturing model and joint-venture partner across SSMC (Singapore), ESMC (10% NXPI / 70% TSM in Dresden), and VSMC (with TSMC-backed VIS in Singapore, entering risk production Sep 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSM raises mature-node (40nm-130nm) wafer pricing or experiences fab delays at VSMC/SSMC, then NXPI's gross margin will compress or automotive lead times will extend beyond 16 weeks within 2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026) and VSMC Grand Opening Press Release (Sep 28, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "NXPI's largest global distribution partner, reselling NXPI automotive, industrial, IoT, and mobile semiconductors to OEMs and mass-market customers.",
+      "revenue_exposure": "23% of NXPI revenue (FY2025 Form 10-K; up from 22% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If AVT reduces semiconductor channel inventory below 10 weeks, then NXPI's quarterly sell-in revenue will decline sequentially within 1-2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named among NXPI's Top 10 End Customers, procuring NFC controllers, embedded secure elements, and ultra-wideband (UWB) chips for smartphones and digital wallet/key ecosystems.",
+      "revenue_exposure": "unknown (<10% of NXPI revenue per FY2025 10-K; Mobile segment is ~12-13% of NXPI revenue)",
+      "strength": "strong",
+      "hypothesis": "If AAPL unit shipments in flagship smartphones drop by >10% YoY, then NXPI's Mobile segment revenue will underperform consensus within 1 quarter.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Strategic physical AI and humanoid robotics partner integrating the NVIDIA Holoscan Sensor Bridge with NXPI's i.MX 95, i.MX RT1180, and S32J SoCs for low-latency edge-to-GPU sensor streaming.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA Jetson Thor robotics adoption accelerates in 2027, then NXPI's Industrial & IoT segment revenue growth will exceed 15% YoY within 3-4 quarters.",
+      "source": "NXP Semiconductors Press Release at GTC 2026 (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in automotive microcontrollers (Stellar vs. S32), analog, and industrial IoT; STM also acquired NXPI's MEMS sensors business for up to $950M in a deal closed February 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM gains automotive MCU share with its Stellar family in European OEMs, then NXPI's Automotive segment growth will lag global vehicle electronics content growth within 4 quarters.",
+      "source": "STMicroelectronics Press Release (Feb 2026) and NXP FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with NXPI in automotive and industrial analog, mixed-signal ICs, and embedded processors, leveraging large internal 300mm fab scale for aggressive pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TXN cuts pricing on mature-node analog and embedded catalog parts to fill 300mm fab capacity, then NXPI's gross margin will face downward pressure within 2-3 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026) and automotive MCU/analog industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with NXPI in automotive power management, EV electrification peripherals, and industrial power/sensing sockets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ON wins incremental EV power-management and intelligent sensing sockets at Tier-1 OEMs, then NXPI's automotive peripheral attach rate will decelerate within 3-4 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026) and semiconductor peer comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APTV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named among NXPI's Top 10 End Customers, integrating NXPI's S32 automotive processors, gateways, and radar chips into Tier-1 software-defined vehicle and ADAS architectures.",
+      "revenue_exposure": "unknown (<10% of NXPI revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If APTV experiences program delays in OEM zonal architecture rollouts, then NXPI's S32 automotive processor ramp will slip by 1-2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named among NXPI's Top 10 End Customers, incorporating NXPI automotive processors and connectivity silicon into digital cockpit and domain controller modules.",
+      "revenue_exposure": "unknown (<10% of NXPI revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If VC's digital cockpit module shipments decline >10% YoY due to auto production softness, then NXPI's Automotive segment revenue will contract sequentially within 1-2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Outsourced semiconductor assembly and test (OSAT) subcontractor providing supplemental packaging and final test capacity for NXPI's automotive and IoT chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMKR faces capacity bottlenecks or extended lead times in automotive-qualified packaging, then NXPI's back-end fulfillment and revenue recognition will be delayed within 1-2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026) and OSAT industry coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "World's largest OSAT provider supplying outsourced assembly, advanced packaging, and test services to supplement NXPI's internal back-end facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASX raises OSAT packaging and test pricing due to AI/automotive capacity tightness, then NXPI's cost of goods sold will increase within 2 quarters.",
+      "source": "NXP Semiconductors FY2025 Form 10-K (filed Feb 19, 2026) and OSAT industry coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Electronic Design Automation (EDA) software and IP vendor supporting ISO 26262 functional safety verification and complex SoC design for NXPI's S32 and i.MX families.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CDNS delays next-generation automotive verification tool releases or raises licensing fees, then NXPI's R&D opex will rise or new S32 tape-outs will slip within 2-4 quarters.",
+      "source": "NXP S32N7 & EDA automotive ecosystem coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies lithography systems supporting wafer fabrication at NXPI's internal fabs and foundry joint ventures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML faces export-control disruptions or service parts shortages affecting mature-node DUV tools, then NXPI's internal and JV fab capacity expansion will slow within 3-4 quarters.",
+      "source": "Semiconductor WFE & NXP hybrid manufacturing disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies wafer etch and deposition equipment used in front-end semiconductor manufacturing at NXPI's internal fabs and foundry partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If LRCX extends equipment delivery lead times for specialty analog/mixed-signal fab lines, then NXPI's planned capex and internal wafer capacity ramp will be delayed within 2-4 quarters.",
+      "source": "Semiconductor WFE & NXP hybrid manufacturing disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per NXPI's FY2025 Form 10-K (filed Feb 19, 2026), no individual direct customer accounted for more than 10% of total revenue in 2025 or 2024. However, NXPI has material distributor concentration: Avnet (AVT) accounted for 23% of NXPI's total revenue in 2025 (up from 22% in 2024), while no other distributor exceeded 10%. Top 10 end customers (some supplied via distributors) include Apple, Aptiv, Aumovio, Bosch, Denso, Harman Auto, Hyundai, LGE Automotive, Samsung, and Visteon.",
+  "key_risks": [
+    "Distributor concentration with Avnet representing 23% of FY2025 revenue, creating sensitivity to distributor stocking/destocking cycles.",
+    "Macroeconomic and geopolitical/trade exposure in China across automotive and industrial end-markets.",
+    "Mature-node foundry and OSAT supply-chain tightness, with NXPI noting lack of long-term binding capacity commitments from some third-party vendors and extended >16-week order lead times.",
+    "Gross margin pressure from rising foundry/material costs versus annual automotive customer price concessions.",
+    "Execution and timing risk in OEM transitions to Software-Defined Vehicles (SDVs) and centralized zonal architectures anchored by the S32 platform."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:49:25",
+    "seconds": 115
+  }
+}

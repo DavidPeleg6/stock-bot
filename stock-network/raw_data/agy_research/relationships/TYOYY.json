@@ -1,0 +1,39 @@
+{
+  "ticker": "TYOYY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MRAAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Murata is the #1 MLCC maker (~40% share per Murata) and Taiyo Yuden's chief rival in smartphone, automotive and AI-server MLCCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Murata's planned ~JPY1T FY2026-2030 investment lifts MLCC capacity sharply, then MLCC pricing pressure reduces Taiyo Yuden's operating margin within 4 quarters.",
+      "source": "Murata corporate page (capacitor share); eetimes.itmedia.co.jp 2026-05 and Nikkei-derived udn.com report on Murata/Samsung Electro-Mechanics competition",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TDK is a Japanese MLCC peer (~5% global share per third-party estimates) competing in automotive and industrial capacitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TDK expands automotive MLCC capacity, then Taiyo Yuden's automotive MLCC pricing weakens within 4 quarters.",
+      "source": "Third-party MLCC market-share summary (pink-presentations.pages.dev wiki, 2026); not company-confirmed",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Taiyo Yuden is not an SEC filer (OTC ADR TYOYY, Tokyo 6976); no 10-K/20-F available, and customer names are not disclosed by the company. Per web sources, automotive ~29% and smartphones/communication ~27% of 2025 sales (unverified third-party). Company guidance (Aug 2026): FY ending Mar-2027 operating profit raised to JPY45B from JPY30B; AI-server MLCC sales expected +80%. Samsung Electro-Mechanics, Yageo, Kyocera AVX are non-US-listed or non-universe competitors. Upstream bottleneck suppliers (Sakai Chemical barium titanate, Toho Titanium nickel powder) are Tokyo-listed only. Third-party customer lists (Foxconn, Quanta, Bosch, Denso, Sony) are unverified and excluded. Apple is cited by third-party sites as a major customer (10-15% est., unverified); edge omitted as unconfirmed.",
+  "key_risks": [
+    "MLCC price cycle and Chinese/Korean competition",
+    "Dependence on AI-server and automotive demand recovery",
+    "Weak disclosure on customers",
+    "JPY currency exposure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

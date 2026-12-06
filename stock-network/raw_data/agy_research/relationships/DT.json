@@ -1,0 +1,113 @@
+{
+  "ticker": "DT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS: integration partner and marketplace channel; Dynatrace runs on and monitors AWS; Bedrock AgentCore support.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace listings are restricted, then Dynatrace new-logo ACV declines within 2 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Partners); Perform 2026 press release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Azure integration and marketplace; Azure SRE Agent integration (2025).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft promotes Azure Monitor over partners, then Dynatrace Azure-sourced bookings slow within 2 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Partners); Dynatrace-Microsoft press release 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud: expanded collaboration (Dec 2025), Gemini Enterprise A2A integration, marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Gemini Enterprise adoption rises, then Dynatrace GCP marketplace consumption rises within 3 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Partners); Dynatrace press release 2025-12",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow technology alliance partner; expanded integrations at Perform 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow-Dynatrace joint incident automation GA launches, then Dynatrace cross-sell increases within 3 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Technology alliance partners)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "SAP Store marketplace channel for Dynatrace.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP bundles observability in RISE, then Dynatrace SAP-channel deals increase within 3 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Partners: marketplaces)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco (AppDynamics + Splunk) named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles Splunk/AppD into network deals at discount, then Dynatrace win rates fall within 3 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Datadog named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Datadog reports accelerating enterprise net-new logos, then Dynatrace new-logo growth slows within 2 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ESTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Elastic named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Elastic wins observability displacement deals, then Dynatrace log-management attach slows within 3 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks acquired Chronosphere (2026), entering observability.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PANW bundles Chronosphere with security platform, then Dynatrace competitive losses in large accounts increase within 4 quarters.",
+      "source": "Dynatrace FY2026 10-K filed 2026-05-20 (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No end-customer >10% of revenue in FY2026/25/24; one channel partner = 10% of revenue in FY2026 and FY2025 (unnamed). ~4,100 customers.",
+  "key_risks": [
+    "Competition from Cisco/Splunk, Datadog, hyperscaler-native tools and platform consolidation (PANW-Chronosphere); consumption pricing."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

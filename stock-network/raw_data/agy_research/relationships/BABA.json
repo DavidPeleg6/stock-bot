@@ -1,0 +1,72 @@
+{
+  "ticker": "BABA",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "JD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JD.com is suing Alibaba under the PRC Anti-monopoly Law over alleged exclusive arrangements; direct e-commerce rival.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the JD lawsuit yields a damages award against Alibaba, then Alibaba records a litigation charge within 4 quarters.",
+      "source": "Alibaba FY2026 20-F filed 2026-05-20 (Item 8 JD.com Lawsuit)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Alibaba Cloud relies on Nvidia GPUs for advanced AI models while shifting to in-house T-Head chips; H200 access reported easing.",
+      "revenue_exposure": "unknown (capex ~RMB126B FY2026, mostly AI servers/GPUs)",
+      "strength": "strong",
+      "hypothesis": "If US licenses for Nvidia H200 exports to China are restricted again, then Alibaba cloud capacity additions slip within 2 quarters.",
+      "source": "Web reports 2026 (Alibaba capex/chip coverage; rcrwireless 2025-09, caixinglobal 2026-01-29)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BIDU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competitor in cloud, AI models and in-house AI chips (T-Head vs Kunlunxin).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Baidu's Kunlunxin lists and wins large Chinese cloud buyers, then Alibaba Cloud AI-chip share falls within 4 quarters.",
+      "source": "SCMP 2026 (Alibaba, Baidu chip units IPO plans); BABA 20-F competition (AI model developers)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tencent competes in cloud, games, payments and AI against Alibaba (established Chinese internet companies).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tencent cuts cloud/AI API prices, then Alibaba Cloud Intelligence growth slows within 2 quarters.",
+      "source": "Alibaba FY2026 20-F filed 2026-05-20 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Alibaba Qwen models reported as AI partner for iPhones sold in mainland China.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple Intelligence China launch is blocked by regulators, then Alibaba Cloud AI revenue from this partnership is not realized within 4 quarters.",
+      "source": "Apple/Alibaba reports Feb 2025 (Reuters, Apple CEO remarks)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "20-F cites no single customer concentration; Cloud Intelligence, China E-commerce and AIDC drive a substantial majority of revenue. Private: Ant Group (Alipay), Cainiao. Other competitors without US tickers in universe: PDD (PDD), Meituan. SMIC supplies domestic chips (OTC SMICY). T-Head is being restructured toward a possible listing.",
+  "key_risks": [
+    "US export controls on AI chips",
+    "PRC antitrust and platform regulation",
+    "Intense price competition in e-commerce and cloud",
+    "AI capex returns"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

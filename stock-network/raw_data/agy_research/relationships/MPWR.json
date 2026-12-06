@@ -1,0 +1,315 @@
+{
+  "ticker": "MPWR",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies high-current PMICs, smart power stages, and voltage regulators essential for powering Hopper and Blackwell AI GPUs and NVL72 racks.",
+      "revenue_exposure": "unknown (unbroken out in 10-K; Enterprise Data was 25.2% of MPWR FY2025 revenue and 42.1% of Q3 2026 revenue, heavily driven by NVDA platforms)",
+      "strength": "critical",
+      "hypothesis": "If NVDA shifts more than 35% of its next-generation Vera Rubin GPU power sockets to dual-source rivals, then MPWR's Enterprise Data sequential revenue growth will decelerate by at least 10 percentage points within two quarters.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); MPWR Q3 2026 Earnings Release (Oct 29, 2026); Investing.com Blackwell power supplier report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR provides high-density PMICs and voltage regulators for Broadcom's custom AI accelerators (XPUs) and high-speed networking platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO increases custom AI XPU wafer shipments by 30% year-over-year, then MPWR's non-GPU Enterprise Data revenue will grow by at least 15% within two quarters.",
+      "source": "Investing.com AI power management analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SMCI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies point-of-load power management ICs and step-down voltage regulators integrated into Supermicro's AI server and storage motherboards via contract manufacturers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SMCI cuts its quarterly AI server shipment guidance by 15% or more, then MPWR's Storage & Computing and Enterprise Data distributor orders will soften within one quarter.",
+      "source": "Supermicro supplier disclosures (q4cdn.com, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies DDR5 DIMM PMICs (such as MP5431 and MPQ8895) and enterprise SSD power loss protection ICs designed into Micron memory and storage modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MU expands server DDR5 and enterprise SSD bit shipments by 25% sequentially, then MPWR's Storage & Computing segment revenue will increase by at least 5% within two quarters.",
+      "source": "Monolithic Power Systems DDR5 & SSD solutions documentation (monolithicpower.com, 2025-2026); MPWR Q1 2026 Earnings Call (May 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR provides AEC-Q qualified 48V power management ICs, e-fuses, and ADAS/zonal power delivery solutions used in next-generation EV architectures.",
+      "revenue_exposure": "unknown (Automotive was 15.0% of MPWR Q3 2026 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TSLA accelerates 48V low-voltage architecture adoption across high-volume vehicle platforms, then MPWR's Automotive segment revenue growth will exceed 25% year-over-year within three quarters.",
+      "source": "EE Times / Gasgoo interviews with MPWR Automotive VP (2025-2026); MPWR Q3 2026 Form 10-Q (Oct 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies high-density voltage regulators and power delivery ICs supporting AMD Instinct AI accelerators and EPYC server processors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD doubles Instinct GPU rack deployments at hyperscalers over two consecutive quarters, then MPWR will report measurable incremental Enterprise Data share gains within two quarters.",
+      "source": "MPWR Enterprise Data disclosures & server ecosystem analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies high-efficiency DC-DC converters and OCP-aligned power management ICs deployed in Google hyperscale servers and TPU data center infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL raises annual data center CapEx by more than 20%, then MPWR's Enterprise Data and Communications revenue will expand by at least 15% year-over-year within two quarters.",
+      "source": "Seeking Alpha / Monolithic Power Systems OCP data center disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR provides high-density power management ICs used in AWS cloud servers, Graviton CPU platforms, and custom AI accelerator racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN increases AWS custom silicon server deployments by 25% year-over-year, then MPWR's Enterprise Data segment will record incremental revenue upside within two quarters.",
+      "source": "Monolithic Power Systems data center product briefs & Seeking Alpha analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MPWR supplies digital power controllers and point-of-load voltage regulators integrated into Dell PowerEdge enterprise and AI GPU servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DELL's AI-optimized server backlog grows by 20% sequentially, then MPWR's enterprise server power IC bookings will rise within one to two quarters.",
+      "source": "Enterprise server power delivery supply-chain analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics acts as a major authorized global distributor stocking and fulfilling MPWR power management ICs across the Americas and EMEA.",
+      "revenue_exposure": "unknown individually (MPWR's top 3 distributors accounted for 54% of FY2025 revenue: 26%, 18%, and 10%)",
+      "strength": "strong",
+      "hypothesis": "If ARW executes an industry-wide analog inventory destocking cycle reducing semiconductor days-of-inventory by 15%, then MPWR's quarterly revenue will miss consensus by at least 3% within one quarter.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); Monolithic Power Systems distributor portal (monolithicpower.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Avnet serves as an authorized global distributor providing design-chain and fulfillment services for MPWR across the Americas, EMEA, and APAC.",
+      "revenue_exposure": "unknown individually (MPWR's top 3 distributors accounted for 54% of FY2025 revenue: 26%, 18%, and 10%)",
+      "strength": "strong",
+      "hypothesis": "If AVT experiences a 10% or greater sequential decline in Asia-Pacific industrial and automotive component bookings, then MPWR's non-AI segment revenue will contract within one quarter.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); Avnet supplier linecard (avnet.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "MPWR signed a long-term manufacturing partnership with GlobalFoundries to deploy its proprietary process technology in GFS's 300mm Singapore fab starting early 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GFS delays qualification of MPWR's proprietary process at its Singapore 300mm fab beyond Q2 2027, then MPWR's timeline to reach $8B annual revenue capacity in 2H 2027 will slip by at least one quarter.",
+      "source": "GlobalFoundries & MPWR Press Release (Sep 9, 2026, gf.com); MPWR Q3 2026 Earnings Call (Oct 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates silicon wafers for MPWR using MPWR's proprietary BCD process technologies installed on foundry equipment in Taiwan.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSM raises specialty/mature-node wafer pricing by 5% or more, then MPWR's gross margin will face 50 to 100 bps of headwind within two quarters unless offset by product mix.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); semiconductor foundry supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "UMC provides specialty and mature-node wafer fabrication capacity for MPWR's analog and power management integrated circuits.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UMC experiences a major fab utilization disruption in Taiwan or Singapore, then MPWR's lead times on automotive and industrial power ICs will lengthen within one quarter.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); semiconductor foundry ecosystem reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding provides outsourced semiconductor assembly, advanced power module packaging, and final testing (OSAT) services for MPWR.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASX experiences a severe OSAT packaging bottleneck for high-current power modules, then MPWR's Enterprise Data shipments will be supply-constrained within one quarter.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); OSAT industry disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced assembly, thermal packaging, and final testing services for MPWR's analog and power management ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMKR expands advanced power-IC packaging capacity in Southeast Asia or Arizona, then MPWR will gain incremental non-China backend supply resilience within three quarters.",
+      "source": "MPWR FY2025 Form 10-K (Feb 27, 2026); Amkor Technology disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Synopsys provides electronic design automation (EDA) simulation and verification software used by MPWR to design high-efficiency power ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SNPS increases annual EDA licensing renewal rates by more than 10%, then MPWR's R&D operating expenses will rise modestly at its next contract renewal cycle.",
+      "source": "Semiconductor EDA ecosystem disclosures (synopsys.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cadence Design Systems supplies analog and mixed-signal EDA layout and circuit simulation tools utilized in MPWR's chip development.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CDNS launches next-generation AI-assisted analog layout tools adopted by MPWR, then MPWR's new product tape-out cycle times will shorten within four quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures (cadence.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments competes directly with MPWR in DC-DC converters, PMICs, and analog power management across industrial, automotive, and enterprise computing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TXN aggressively discounts analog power management ICs as its new 300mm fabs ramp utilization, then MPWR will face pricing pressure in mature industrial and consumer sockets within two quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Analog Devices competes directly with MPWR in high-performance power management, automotive electrification, and industrial analog ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADI captures meaningful share in next-generation 48V automotive power distribution, then MPWR's Automotive segment growth rate will moderate within three quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi competes directly with MPWR in automotive power electronics, smart power stages for data centers, and industrial power conversion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ON wins additional smart power stage qualifications at major hyperscalers, then MPWR's Enterprise Data gross margins will compress by at least 50 bps within two quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics competes directly with MPWR in power management ICs, motor drivers, and automotive/industrial semiconductor solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STM accelerates 48V zonal architecture wins with European OEMs, then MPWR's European automotive expansion will face increased pricing competition within three quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP Semiconductors competes directly with MPWR in automotive power management, battery management, and mixed-signal ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXPI bundles its automotive PMICs exclusively with its S32 vehicle processors, then MPWR's ADAS and zonal socket win rate at legacy OEMs will slow within three quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip Technology competes directly with MPWR in analog, power management, and embedded control ICs across industrial and computing markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP clears channel inventory and regains share in industrial power conversion, then MPWR's Industrial segment growth will decelerate within two quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon Technologies is a primary competitor to MPWR in AI data center power stages, 800VDC rack architectures, and 48V automotive power.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If IFNNY secures primary supplier status on Nvidia's 800VDC data center power architecture, then MPWR's long-term Enterprise Data dollar-content-per-rack growth will fall below expectations within four quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026); data center power architecture reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas Electronics competes directly with MPWR in AI GPU voltage regulators and digital power controllers, capturing dual-source share on Nvidia Blackwell platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If RNECY expands its share of Nvidia Blackwell and Rubin GPU power sockets above 35%, then MPWR's Enterprise Data revenue growth will underperform AI GPU unit growth within two quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026); Investing.com Blackwell dual-source report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "POWI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Power Integrations competes directly with MPWR in high-voltage AC-DC power conversion ICs for consumer, industrial, and emerging data center power supplies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If POWI's GaN-based high-voltage power ICs gain faster adoption in 800V data center AC-DC stages, then MPWR's newly sampled 800V AC-DC products will see slower ramp-up within four quarters.",
+      "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026); MPWR Q2 2026 Earnings Call (Jul 30, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per MPWR's FY2025 Form 10-K (filed Feb 27, 2026), no single direct customer accounted for more than 10% of total revenue. However, distributor concentration is high: MPWR's top three distributors accounted for 54% of total FY2025 revenue (26%, 18%, and 10%, respectively, vs. 61% across top distributors in FY2024). Geographically, 92% of FY2025 revenue came from customers in Asia (primarily China and Taiwan). Furthermore, by Q3 2026 Enterprise Data surged to 42.1% of total revenue ($506.7M of $1,202.4M), creating material indirect end-market concentration in AI GPU/accelerator ecosystems led by NVDA.",
+  "key_risks": [
+    "Distributor and geographic concentration: 54% of FY2025 revenue flowed through the top three distributors and 92% of revenue originated in Asia, reducing end-demand visibility and elevating tariff/geopolitical exposure.",
+    "Indirect AI/NVDA customer concentration: Enterprise Data reached 42.1% of Q3 2026 revenue, making MPWR's growth trajectory highly sensitive to hyperscaler AI CapEx cycles and Nvidia dual-sourcing shifts.",
+    "Foundry and OSAT dependency: Operating a fabless model with proprietary BCD processes installed at third-party foundries (mostly in Asia) exposes MPWR to capacity bottlenecks, qualification delays (such as the 2027 GlobalFoundries Singapore ramp), and regional disruptions.",
+    "Intensifying competition in AI and 48V power: Well-capitalized rivals including Infineon (IFNNY), Renesas (RNECY), Texas Instruments (TXN), and onsemi (ON) are aggressively targeting high-wattage AI server sockets and 800VDC architectures."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:25:30",
+    "seconds": 140
+  }
+}

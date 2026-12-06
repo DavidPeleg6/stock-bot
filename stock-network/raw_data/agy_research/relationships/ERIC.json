@@ -1,0 +1,152 @@
+{
+  "ticker": "ERIC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AT&T is Ericsson's anchor US RAN customer. The Dec-2023 multi-year Open RAN and 5G deal was about $14B, and AT&T is a key driver of Americas sales (about 35% of group sales).",
+      "revenue_exposure": "~2-4% of ERIC group sales (analyst estimate; Ericsson does not disclose single-customer shares). ERIC is a small share of T capex, so well under 1% of T revenue.",
+      "strength": "critical",
+      "hypothesis": "If AT&T cuts its annual wireless capex guide by 10% or more, then Ericsson's Americas Networks sales fall year over year in the following 2 quarters.",
+      "source": "Ericsson-AT&T Open RAN announcement (Dec 2023); Ericsson Annual Report 2025 (Americas about 35% of sales). Single-customer share is an estimate.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon buys Ericsson RAN gear (including C-band and 5G Advanced) and is one of Ericsson's largest North American operators.",
+      "revenue_exposure": "Unknown. Probably ~1-3% of ERIC sales. Immaterial to VZ revenue.",
+      "strength": "strong",
+      "hypothesis": "If Verizon lowers its 2027 capex guidance by 10% or more, then Ericsson's North America order intake is down year over year within 2 quarters.",
+      "source": "Ericsson annual and quarterly reports 2025; Verizon capex commentary. Share is an estimate.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "T-Mobile US buys Ericsson RAN and gear for its 5G network, alongside Nokia. T-Mobile is also an Nvidia/Nokia AI-RAN partner, which is a share-shift risk for Ericsson.",
+      "revenue_exposure": "Unknown. Probably ~1-2% of ERIC sales. Immaterial to TMUS revenue.",
+      "strength": "strong",
+      "hypothesis": "If T-Mobile announces a large GPU-based AI-RAN rollout that is mostly Nokia, then Ericsson's US RAN share falls within 12 months.",
+      "source": "Ericsson Annual Report 2025; Nokia/Nvidia/T-Mobile AI-RAN announcements (2025). Share is an estimate.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Ericsson announced Intel 18A as a manufacturing route for custom 5G SoCs, and Ericsson's Cloud RAN and vRAN run on Intel Xeon with vRAN Boost.",
+      "revenue_exposure": "Unknown. Probably under 1% of INTC revenue.",
+      "strength": "strong",
+      "hypothesis": "If Intel's 18A yields or schedule slip by 2 or more quarters, then Ericsson delays the next-generation Intel-built RAN silicon or Cloud RAN products within 12 months.",
+      "source": "Ericsson/Intel 18A announcement (2024-25); Intel Xeon 6 vRAN Boost materials; Ericsson newsroom.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ericsson On-Demand with Google Cloud (core network as a service) launched in 2025. Ericsson also integrates Gemini AI agents into its OSS/BSS software and was named a Google Cloud Partner of the Year.",
+      "revenue_exposure": "Unknown. Immaterial to GOOGL revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Ericsson discloses 3 or more new operator contracts for Ericsson On-Demand on Google Cloud, then Ericsson's cloud software and services order growth beats group growth within 4 quarters.",
+      "source": "Ericsson press releases on Google Cloud (2025).",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ericsson works with AWS on cloud-hosted core, OSS/BSS and agentic AI for operators, and AWS hosts some Ericsson cloud-native network workloads.",
+      "revenue_exposure": "Unknown. Immaterial to AMZN revenue.",
+      "strength": "moderate",
+      "hypothesis": "If a Tier-1 operator moves its Ericsson core onto AWS, then Ericsson announces it as a named deal within 2 quarters.",
+      "source": "Ericsson/AWS collaboration announcements (2025). I could not confirm contract specifics.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ericsson has a history of Azure-based core and operator cloud collaboration, and enterprise 5G/private network alliances.",
+      "revenue_exposure": "Unknown. Immaterial.",
+      "strength": "weak",
+      "hypothesis": "If Microsoft widens Azure Operator-type offerings with Ericsson, then Ericsson reports a named Azure-hosted deal within 12 months.",
+      "source": "Ericsson/Microsoft press releases (prior years). Not verified for 2025-26.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Nvidia pushes Aerial GPU AI-RAN. Ericsson has stayed mostly with custom silicon and software, while Nokia took an Nvidia investment and alliance. Nvidia is also a possible Ericsson supplier or ecosystem partner for AI workloads.",
+      "revenue_exposure": "Unknown. Immaterial to NVDA revenue.",
+      "strength": "weak",
+      "hypothesis": "If Ericsson announces a commercial GPU-accelerated RAN product with Nvidia, then Ericsson's stance is no longer 'custom silicon only' within 12 months.",
+      "source": "Light Reading and industry coverage of AI-RAN (2025); Nvidia GTC announcements.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nokia is the other Western RAN vendor. It is pivoting to Nvidia AI-RAN and has a major US presence at AT&T and T-Mobile.",
+      "revenue_exposure": "Not applicable (competitor). RAN is a large share of NOK Mobile Networks revenue.",
+      "strength": "critical",
+      "hypothesis": "If Nokia wins a large share of a US Tier-1 RAN swap, then Ericsson's North American RAN revenue declines within 4 quarters.",
+      "source": "Ericsson and Nokia 2025 reports; Dell'Oro RAN market share data.",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ericsson Enterprise Wireless (Cradlepoint) competes with Cisco in enterprise wireless and WAN. Cisco is also a partner on some network integrations.",
+      "revenue_exposure": "Not applicable. Small slice of CSCO.",
+      "strength": "weak",
+      "hypothesis": "If Ericsson Enterprise Wireless sales fall for 2 straight quarters, then Cisco and HPE enterprise wireless gain share within 4 quarters.",
+      "source": "Ericsson Enterprise Wireless Solutions segment disclosures (2025).",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Qualcomm and Ericsson work together on 5G Advanced/6G standards, device interoperability and FWA ecosystems. Both are 5G patent holders with cross-licensing.",
+      "revenue_exposure": "Unknown. Immaterial.",
+      "strength": "weak",
+      "hypothesis": "If Qualcomm and Ericsson announce a joint 5G Advanced/6G interoperability milestone, then it affects neither company's results within 12 months.",
+      "source": "Ericsson/Qualcomm joint press releases (2024-25).",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Possible link through enterprise wireless and private 5G, and Aruba/Juniper in enterprise networking.",
+      "revenue_exposure": "Unknown.",
+      "strength": "weak",
+      "hypothesis": "If HPE announces a joint private 5G product with Ericsson, then Ericsson names it in a press release within 12 months.",
+      "source": "No filing found. Inferred from the enterprise wireless market; not a confirmed contract.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Ericsson reports sales by region and market area, not by single customer. Americas is about 35% of 2025 group sales (about SEK 83B of about SEK 237B). The US Tier-1 operators (AT&T, Verizon, T-Mobile) are the biggest customers inside that. The AT&T Open RAN contract (about $14B over 5 years) is the best-documented single exposure. Percentage shares above are my estimates, not disclosed figures, and I did not retrieve the primary filings directly.",
+  "key_risks": [
+    "US operator capex cuts, or a rotation of share toward Nokia or Samsung.",
+    "GPU-based AI-RAN (Nvidia/Nokia) displacing Ericsson's custom-silicon approach.",
+    "Dependence on Intel 18A execution for custom 5G silicon and Xeon for Cloud RAN.",
+    "China/Huawei/ZTE pricing pressure and a slowing 5G rollout globally.",
+    "Tariffs and supply chain exposure for RAN hardware.",
+    "Several relationships above (AWS, MSFT, NVDA, QCOM, HPE) are weakly evidenced. Counterparties outside the tracked list worth adding as expansion candidates are Vodafone (VOD), Telstra (TLSYY), Samsung Electronics (SSNLF), ZTE (ZTCOF) and Deutsche Telekom (DTEGY). They were not researched here."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:01",
+    "seconds": 49
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "ticker": "TSM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC fabricates Nvidia's Hopper, Blackwell, and Rubin AI GPUs on advanced N4/N3 nodes and provides CoWoS advanced packaging, making NVDA TSMC's largest customer.",
+      "revenue_exposure": "19% of TSM FY2025 net revenue (TSMC FY2025 Form 20-F, Customer A, up from 12% in FY2024; estimated ~22% in 2026)",
+      "strength": "critical",
+      "hypothesis": "If Nvidia cuts its CoWoS wafer orders at TSMC by more than 15% due to AI accelerator digestion, then TSMC's HPC revenue growth will decelerate by at least 5 percentage points within 2 quarters.",
+      "source": "TSMC FY2025 Form 20-F (filed April 16, 2026) & TechPowerUp / BigGo supply-chain tracking (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC serves as the primary foundry for Apple's iPhone A-series and Mac/iPad M-series processors across N3 and leading-edge N2 nodes.",
+      "revenue_exposure": "17% of TSM FY2025 net revenue (TSMC FY2025 Form 20-F, Customer B, down from 22% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Apple delays its transition to TSMC's N2 node for flagship iPhone SoCs by one product cycle, then TSMC's N2 ramp revenue contribution will fall short of consensus by over 3% of total sales within 2 quarters.",
+      "source": "TSMC FY2025 Form 20-F (filed April 16, 2026) & TSMC investor disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC manufactures Broadcom's custom AI ASICs for hyperscalers and high-speed Tomahawk networking switches on 5nm/3nm nodes with CoWoS packaging.",
+      "revenue_exposure": "~7% to 10% of TSM revenue (2025-2026 institutional estimates)",
+      "strength": "critical",
+      "hypothesis": "If Broadcom's custom AI XPU backlog converts to 20% higher wafer starts, then TSMC's non-Nvidia CoWoS capacity utilization will remain above 95% within 2 quarters.",
+      "source": "SMBOM / TradingView & SemiconductorX custom ASIC supply-chain reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC fabricates AMD's EPYC server CPUs, Ryzen client processors, and Instinct MI300/MI350 AI accelerators using N5/N4/N3 nodes and CoWoS packaging.",
+      "revenue_exposure": "~7% to 8% of TSM revenue (2025-2026 analyst estimates)",
+      "strength": "critical",
+      "hypothesis": "If AMD's Instinct AI accelerator shipments grow by more than 30% year-over-year, then AMD's share of TSMC's advanced-node and CoWoS revenue will expand by at least 1 percentage point within 2 quarters.",
+      "source": "SiliconAnalysts & SMBOM TSMC customer share tracking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASML is the sole supplier of EUV and High-NA EUV lithography systems required by TSMC for sub-7nm, N3, and N2 wafer production.",
+      "revenue_exposure": "23.9% of ASML FY2025 net sales (EUR 7,796.7M, ASML 2025 Form 20-F largest customer, up from 16.6% in 2024)",
+      "strength": "critical",
+      "hypothesis": "If TSMC increases its annual CapEx guidance by more than 10% for N2 and A16 expansion, then ASML's quarterly EUV net bookings will rise by at least 15% within 2 quarters.",
+      "source": "ASML 2025 Annual Report / Form 20-F (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Lam Research supplies critical etch and deposition equipment to TSMC's advanced logic and packaging fabs.",
+      "revenue_exposure": "unknown (TSMC is named a significant customer in LRCX FY2026 10-K; Taiwan accounted for 19% or ~$3.45B of LRCX FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If TSMC slows cleanroom tool installations at its Taiwan and Arizona N2 fabs, then Lam Research's foundry segment system revenue will decline by at least 8% sequentially within 2 quarters.",
+      "source": "Lam Research FY2025 & FY2026 Form 10-K (SEC filings, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Applied Materials provides deposition, etch, and CMP planarization tools essential for TSMC's Gate-All-Around N2 transistors and 3D packaging.",
+      "revenue_exposure": "~11% of AMAT FY2024 net revenue (AMAT Form 10-K; exact FY2025/FY2026 % not separately broken out if near threshold)",
+      "strength": "critical",
+      "hypothesis": "If TSMC accelerates its A16 backside power delivery pilot line spending, then Applied Materials' Semiconductor Systems foundry revenue will beat consensus by at least 4% within 2 quarters.",
+      "source": "Applied Materials Form 10-K (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "KLA supplies wafer inspection, metrology, and process control systems critical for maintaining yield at TSMC's N3, N2, and CoWoS lines.",
+      "revenue_exposure": ">10% of KLAC FY2025 and FY2026 total revenue (KLAC Form 10-K; Taiwan = 26.8% of KLAC FY2026 revenue)",
+      "strength": "critical",
+      "hypothesis": "If TSMC's N2 or CoWoS ramp encounters yield challenges requiring tighter inline inspection, then KLA's Taiwan process control shipments will increase by at least 10% within 2 quarters.",
+      "source": "KLA Corporation FY2025 & FY2026 Form 10-K (SEC filings, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC manufactures Qualcomm's flagship Snapdragon mobile, automotive, and IoT processors on leading-edge 4nm and 3nm nodes.",
+      "revenue_exposure": "~7% to 8% of TSM revenue (2025-2026 industry estimates; TSMC named primary foundry supplier in QCOM 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm shifts more than 20% of its flagship Snapdragon wafer volume from TSMC to Samsung Foundry, then Qualcomm's share of TSMC's smartphone platform revenue will drop by at least 1.5 percentage points within 3 quarters.",
+      "source": "Qualcomm FY2025 & FY2026 Form 10-K & SMBOM estimates",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC fabricates Marvell's custom hyperscaler AI ASICs (including AWS Trainium and Microsoft Maia components) and electro-optics DSPs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell ramps volume production on its next-generation hyperscaler custom XPU programs, then Marvell's wafer purchases from TSMC will drive a measurable uptick in TSMC's 3nm HPC utilization within 2 quarters.",
+      "source": "Tom's Hardware & Fool custom silicon supply-chain analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC manufactures AWS's proprietary Trainium, Inferentia, and Graviton data center processors on advanced nodes and CoWoS packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS increases its Trainium3 deployment targets by 25%, then TSMC's custom AI ASIC wafer and CoWoS allocation to AWS/Marvell will expand meaningfully within 2 quarters.",
+      "source": "SemiconductorX & Tom's Hardware hyperscaler ASIC reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC fabricates Google's proprietary TPU v6/v7 AI accelerators and Axion server CPUs in partnership with Broadcom and Marvell.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google accelerates TPU v7 server rack deployments in Cloud, then TSMC's advanced-node HPC wafer shipments tied to Google/Broadcom will grow by over 15% year-over-year within 2 quarters.",
+      "source": "TradingView & TradingKey hyperscaler TPU/ASIC reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC manufactures Meta's MTIA custom AI training and inference accelerators on advanced nodes alongside Broadcom.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta doubles its MTIA deployment share relative to merchant GPUs in 2027, then TSMC's custom silicon revenue via Broadcom will gain at least 1% of total revenue within 3 quarters.",
+      "source": "SemiconductorX & TradingView AI ASIC reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "TSMC fabricates Microsoft's Maia AI accelerators and Cobalt cloud CPUs, though Microsoft also diversifies selectively with Intel Foundry.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft shifts future Maia generations from TSMC to Intel 18A-P, then TSMC's hyperscaler custom silicon share from Microsoft will decline within 4 quarters.",
+      "source": "Tom's Hardware & SemiconductorX reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "TSMC signed a 10-year agreement with Amkor in June 2026 for turnkey CoWoS/InFO advanced packaging and test at Amkor's Peoria, Arizona campus and overflow in Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC's Arizona Fab 21 ramps wafer output on schedule, then Amkor's U.S. advanced packaging revenue will accelerate by more than 20% year-over-year within 4 quarters.",
+      "source": "Amkor Technology press release & Form 10-K (June 2026 / Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "ASE Technology Holding (via SPIL) absorbs TSMC's CoWoS-like advanced packaging and final test overflow for AI accelerators and networking chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC's internal CoWoS lead times remain above 50 weeks, then ASE's advanced packaging CapEx and CoWoS-like outsourcing revenue will grow by at least 25% within 2 quarters.",
+      "source": "BigGo & MidasAnalytics OSAT overflow reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Micron partnered with TSMC to fabricate advanced base logic dies for HBM4E and custom AI memory integrated into TSMC's CoWoS packages.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron's HBM4E validation with TSMC logic base dies slips by one quarter, then custom HBM4E qualification for next-generation AI accelerators at TSMC will be delayed within 2 quarters.",
+      "source": "Tom's Hardware & TrendForce HBM4/HBM4E reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel Foundry's 18A and 18A-P nodes with PowerVia backside power compete directly against TSMC's N2 and A16, even as Intel selectively buys TSMC wafers for Lunar/Arrow Lake tiles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel Foundry secures two or more Tier-1 fabless customers on 18A-P/14A with yields above 75%, then TSMC's pricing power on N2/A16 wafer contracts will moderate within 4 quarters.",
+      "source": "Intel 18A-P announcements, Tom's Hardware & TechPowerUp (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence certifies its AI-driven EDA and IP flows for TSMC's N3, N2, A16, A14, and 3DFabric advanced packaging architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC accelerates customer tape-outs on N2 and A16, then Cadence's digital design and verification software bookings will expand by at least 10% year-over-year within 2 quarters.",
+      "source": "Cadence Design Systems press releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Synopsys provides certified EDA tools and silicon-proven interface IP (HBM4, PCIe 7.0, UCIe) for TSMC's N2, N2P, A16, A14, and COUPE platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC's A16 Super Power Rail and COUPE photonics ecosystems gain broad AI customer adoption, then Synopsys's Design IP revenue growth will exceed 12% within 2 quarters.",
+      "source": "Synopsys / PR Newswire TSMC OIP partnership releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Arm co-optimizes its Neoverse and Cortex CPU IP and Compute Subsystems with TSMC's N3, N2, and A16 process nodes for cloud and mobile customers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If hyperscalers increase Arm-based custom CPU tape-outs on TSMC N2 by 20%, then Arm's royalty revenue from data center chips will grow by at least 15% within 3 quarters.",
+      "source": "TSMC OIP & industry ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "NXP holds a 10% equity stake ($550M commitment) and 10% capacity rights in TSMC's 70%-owned ESMC 300mm automotive/industrial fab JV in Dresden, Germany.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC's ESMC Dresden fab delays its late-2027 commercial ramp, then NXP's European automotive wafer localization timeline will slip by an equivalent period within 4 quarters.",
+      "source": "NXP Semiconductors Form 10-K & SemiconProjects Dresden topping-out report (Sept 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Tesla dual-sources its AI5 autonomous driving inference processor across TSMC and Samsung while utilizing advanced foundry/packaging capacity for Dojo.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla shifts a majority of AI5 production volume to Samsung Foundry due to pricing or capacity, then TSMC's automotive AI silicon upside from Tesla will be capped within 3 quarters.",
+      "source": "TechPowerUp Tesla AI5 & Dojo 3 supply-chain report (2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per TSMC's FY2025 Form 20-F (filed April 16, 2026), TSMC's top two unnamed customers accounted for 36% of total net revenue: Customer A (widely identified as Nvidia) rose to 19% (NT$727.0B, up from 12% in FY2024), overtaking Customer B (widely identified as Apple) at 17% (NT$645.2B, down from 22% in FY2024). Adding Broadcom (~7-10%), AMD (~7-8%), Qualcomm (~7-8%), and MediaTek (~7-9%), TSMC's top six fabless clients represent roughly two-thirds of net revenue, with AI/HPC demand increasingly driving leading-edge N3/N2 and CoWoS concentration.",
+  "key_risks": [
+    "Geopolitical and cross-strait concentration risk, with the vast majority of TSMC's leading-edge wafer fabrication and CoWoS capacity located in Taiwan.",
+    "Tightening U.S. export controls, Section 232 semiconductor tariffs, and annual licensing requirements (e.g., for Nanjing operations) restricting advanced AI chip shipments.",
+    "Overseas fab execution and margin dilution (estimated 2-4% gross margin headwind) from higher labor, construction, and operating costs in Arizona, Japan, and Germany (ESMC).",
+    "Cyclicality in AI infrastructure CapEx and high customer concentration (top two customers at 36% of FY2025 revenue), creating utilization sensitivity if hyperscaler spending slows.",
+    "NTD/USD foreign exchange volatility, as TSMC reports in NT$ while generating the majority of its revenue in USD."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:40:40",
+    "seconds": 125
+  }
+}

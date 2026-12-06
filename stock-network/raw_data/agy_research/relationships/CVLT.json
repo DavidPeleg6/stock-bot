@@ -1,0 +1,83 @@
+{
+  "ticker": "CVLT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Commvault states it relies on Microsoft products and services including Azure to support its products and SaaS (Commvault Cloud runs on Azure).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Azure suffers a multi-day regional outage, then Commvault Cloud/Metallic SaaS availability degrades within the same week.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11 (Risk factors: technology partners)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RBRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rubrik named as primary competitor in data protection and cyber resilience.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rubrik reports accelerating net-new ARR above Commvault's, then Commvault SaaS ARR growth decelerates within 2 quarters.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Distribution partner 'Partner A' accounted for ~32% of FY2026 revenue (35% FY2025, 36% FY2024) under non-exclusive distribution agreement; filing does not name it. Arrow Electronics has historically been Commvault's largest distributor per earlier filings and industry reports, so identity is likely but not confirmed in the latest 10-K.",
+      "revenue_exposure": "~32% of CVLT revenue FY2026 (Partner A, unnamed in filing)",
+      "strength": "critical",
+      "hypothesis": "If Partner A reduces Commvault resale volume, then Commvault total revenue declines mid-single digits percent within 2 quarters.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11 (Concentration note; identity inferred from prior-year filings)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS named among hyperscalers competing in cloud-native data protection; also Commvault protects S3/DynamoDB and sells via AWS marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS bundles native backup/cyber-recovery features, then Commvault cloud-workload wins slow within 4 quarters.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft also competes via native Azure backup and security while being a core platform partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft expands native Azure Backup cyber features, then Commvault Azure-workload attach declines within 4 quarters.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Cloud supported in Clumio Backtrack; hyperscalers named as competitors in cloud-native use cases.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud adds native cyber-recovery, then Commvault GCP workload demand weakens within 4 quarters.",
+      "source": "Commvault FY2026 10-K filed 2026-05-11",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Indirect channels ~90% of FY2026 revenue (direct ~10%). Partner A ~32% of revenue FY2026 (35% FY2025, 36% FY2024); Partner B ~11% of FY2026 revenue (<10% prior). Neither named in the 10-K; Partner A is believed to be Arrow Electronics (not confirmed in the latest filing; web search could not confirm). No end customer disclosed as >10%.",
+  "key_risks": [
+    "Dependence on one distributor at ~32% of revenue",
+    "Reliance on Microsoft Azure for SaaS delivery",
+    "Competition from Rubrik, Cohesity, Veeam and hyperscalers",
+    "Resellers also sell competing products"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:52:37"
+  }
+}

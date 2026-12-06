@@ -1,0 +1,83 @@
+{
+  "ticker": "HUBS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts the substantial majority of HubSpot's products and platform (US and Europe); hosting is a significant operating cost and the 10-K flags AWS interruptions as a risk.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS prices rise or a major AWS outage occurs, then HubSpot reports cost-of-revenue pressure or service interruption within 2 quarters.",
+      "source": "HubSpot 10-K FY2025 (filed 2026-02-11) (Properties/Risk Factors: 'AWS... hosts the substantial majority of our products and platform')",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "HubSpot uses Cloudflare Global CDN to optimize content delivery across its locations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cloudflare has a major outage, then HubSpot customer sites/portals show degraded availability within the same quarter.",
+      "source": "HubSpot 10-K FY2025 (filed 2026-02-11) (Properties)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce is the main CRM competitor and is pushing into HubSpot's mid-market; the 10-K warns that sales-force-automation/CRM vendors may bundle front-office applications at little or no extra cost (Salesforce not named in the excerpted text).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Salesforce intensifies mid-market bundling, then HubSpot net new customer adds fall at least 5% YoY within 2 quarters.",
+      "source": "HubSpot 10-K FY2025 (filed 2026-02-11) (competition risk factor); investing.com SWOT 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft Copilot is among AI assistants with HubSpot connectors (ChatGPT, Claude, Gemini, Copilot); Microsoft also sells Dynamics CRM.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AI-assistant connector usage keeps rising, then HubSpot reports AI-connector-driven usage growth within 2 quarters.",
+      "source": "HubSpot AI tools page; HubSpot Q4 2025 call",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Gemini connector brings HubSpot CRM context into Google's assistant.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Gemini connector gains adoption, then HubSpot lists Gemini among top AI channels within 4 quarters.",
+      "source": "HubSpot AI tools page (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe (Marketo/Experience Cloud) competes in marketing automation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Adobe discounts Marketo for mid-market, then HubSpot Marketing Hub win rates decline within 4 quarters.",
+      "source": "Industry knowledge; not named in excerpted 10-K text",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "288,706 customers at end of 2025 with no concentration; Solutions Partners (agencies) referred or served ~25% of customers and ~49% of 2025 revenue. OpenAI (private) announced an expanded partnership on 2026-09-16 (ChatGPT CRM connector, ChatGPT Ads management inside HubSpot, AI Growth Bundle); Anthropic (private) connector also live.",
+  "key_risks": [
+    "AI disruption of seat-based SaaS",
+    "Salesforce/Microsoft mid-market bundling",
+    "AWS dependence",
+    "Solutions Partner (agency) concentration ~49% of revenue"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

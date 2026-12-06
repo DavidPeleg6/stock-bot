@@ -1,0 +1,50 @@
+{
+  "ticker": "MOD",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Peer benchmark in data center thermal management; coverage compares Modine to Vertiv.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vertiv raises data center cooling backlog guidance 20%+, then Modine's data center bookings growth also exceeds 50% YoY within 2 quarters.",
+      "source": "Nasdaq.com 'Why Modine's $4B AI cooling deal...' 2026-05",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric is named as a data center infrastructure peer in the same coverage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Schneider expands chiller/CDU capacity, then Modine data center margin falls below 19% within 4 quarters.",
+      "source": "Nasdaq.com 2026-05",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "THRM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Gentherm merger/spin-off with Modine's Performance Technologies business completed 2026-10-01 (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Gentherm combination completes integration, then Modine's remaining revenue mix shifts to data center, with data center above 50% of sales within 4 quarters.",
+      "source": "Modine FY2027 Q2 8-K exhibit 99.2 (Dec 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Modine FY2026 data center sales were $1.1B (+73%); Q2 FY27 data center net sales $439.7M vs $225.0M. May 2026 agreement guarantees capacity for more than $4B of Airedale data center cooling products in calendar 2027-2029 with an unnamed strategic hyperscale customer, with a $165M upfront payment. Crypto/leak outlets attribute it to Google, but this is unconfirmed by Modine or Google and not used as an edge. Modine also has unnamed long-term supplier agreements. Customers are described only as hyperscalers, neoclouds and colocation providers.",
+  "key_risks": [
+    "Single hyperscaler concentration, unnamed",
+    "Chiller capacity ramp (13 lines to 20 targeted)",
+    "Data center leader departure",
+    "Leak-only attribution to Google"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

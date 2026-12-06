@@ -1,0 +1,261 @@
+{
+  "ticker": "QCOM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Snapdragon 5G modem-RF systems under a 2024-2026 iPhone supply pact and licenses cellular SEPs under a renewed QTL agreement effective April 1, 2027.",
+      "revenue_exposure": "10% or more of QCOM consolidated revenue (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts more than 80% of its 2027 iPhone lineup to in-house C-series modems, then QCOM QCT handset revenue will decline by at least $3B year-over-year within 4 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026); Channel Insider / TradingKey (Sept 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Primary advanced-node wafer foundry manufacturing flagship Snapdragon 8 Elite, Snapdragon X, and Dragonfly processors on 3nm/4nm nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC increases leading-edge 3nm/2nm wafer pricing by 10% or experiences fab capacity delays, then QCOM QCT gross margins will compress by 100-150 bps within 2 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "September 2026 multi-generational AWS agreement to supply custom AI inference silicon and 1.6T optical connectivity, backed by warrants for up to 25M QCOM shares tied to a $60B 10-year purchase cap.",
+      "revenue_exposure": "unknown (early ramp; up to $60B 10-year cap)",
+      "strength": "strong",
+      "hypothesis": "If AWS deploys QCOM custom inference silicon across at least two cloud regions by late 2027, then QCOM data center revenue will exceed $1B annualized within 4 quarters of commercial ramp.",
+      "source": "Qualcomm & AWS Press Release / Manufacturing Dive (Sept 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Snapdragon AR1/XR chips for Ray-Ban Meta smart glasses and Quest headsets, plus a 2026 multi-generation deal for Dragonfly C1000 data center CPUs starting H2 2028.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta delays its H2 2028 server fleet transition to Dragonfly C1000 CPUs, then QCOM consensus FY2029 data center revenue estimates will be revised down by at least 15% within 2 quarters.",
+      "source": "Qualcomm Press Release / Counterpoint Research (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Co-develops the Windows-on-Arm Copilot+ AI PC ecosystem powered by QCOM Snapdragon X-series Oryon processors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Copilot+ Windows-on-Arm PC shipments surpass 15% global notebook share in 2027, then QCOM IoT/PC segment revenue will grow by at least 20% year-over-year within 4 quarters.",
+      "source": "ABI Research / Qualcomm Snapdragon Summit (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Snapdragon Digital Chassis with Google Android Automotive OS and cloud AI for software-defined vehicles, alongside Android mobile and XR ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Android Automotive OS adoption accelerates among top-10 global OEMs in 2027, then QCOM automotive revenue will sustain >25% year-over-year growth over the next 4 quarters.",
+      "source": "Qualcomm & Google Automotive AI Partnership Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding (including ASE and SPIL) is named in QCOM's 10-K as a primary semiconductor assembly, packaging, and test supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ASE experiences advanced packaging bottlenecks in Asia-Pacific, then QCOM QCT shipment lead times will lengthen and handset/IoT revenue will miss guidance within 1-2 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology is named in QCOM's 10-K as a primary outsourced semiconductor assembly and test (OSAT) supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor expands advanced mobile/automotive packaging capacity for QCOM, then QCOM will mitigate Asia-Pacific OSAT concentration risk and support automotive revenue ramp within 3 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Validates Micron LPDDR5X and UFS 4.0 memory/storage on Snapdragon 8 Elite and Digital Chassis reference designs; tight memory supply weighed on FY2026 QCT handset volumes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron LPDDR5X mobile DRAM supply remains constrained or prices rise >15% in 2027, then QCOM QCT handset unit shipments will decline year-over-year within 2 quarters.",
+      "source": "Micron / Qualcomm FY2026 Earnings Commentary (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI data center inference via QCOM Dragonfly AI200/AI250/C1000 rack-scale systems (768GB LPDDR per card) targeting lower TCO against NVDA HBM/NVLink architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If QCOM Dragonfly AI200 wins two hyperscale inference deployments beyond AWS in 2027, then QCOM will capture measurable inference share and prompt NVDA to emphasize lower-TCO inference SKUs within 4 quarters.",
+      "source": "Qualcomm Dragonfly Launch / BigGo / Futurum Group (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes across RF front-end filters, Wi-Fi connectivity, and now hyperscale custom AI silicon and 1.6T optical/SerDes data center interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom retains >60% share of hyperscaler custom AI ASICs and 1.6T DSPs in 2027, then QCOM data center networking/custom silicon ramp will remain below $500M quarterly within 4 quarters.",
+      "source": "Industry / Qualcomm AWS Optical & Custom Silicon Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in AI PCs (AMD Ryzen AI vs QCOM Snapdragon X) and increasingly in energy-efficient data center CPUs and inference accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD Ryzen AI gains >500 bps of commercial thin-and-light laptop share against Arm-based PCs in 2027, then QCOM AI PC revenue growth will decelerate below 15% within 3 quarters.",
+      "source": "CRN / SemiAnalysis / Qualcomm AI PC Updates (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI PC processors (Intel Core Ultra vs Snapdragon X) and server CPUs as QCOM expands its Oryon architecture into laptops and data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Core Ultra laptops match Snapdragon X battery life at lower OEM price points in 2027, then QCOM Windows-on-Arm PC design wins will stall within 3 quarters.",
+      "source": "CRN / Qualcomm Snapdragon X Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in cloud custom AI silicon, high-speed SerDes/1.6T optical DSPs, and data center connectivity infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell wins next-generation 1.6T optical DSP sockets at AWS ahead of QCOM, then QCOM optical connectivity revenue contribution will lag expectations within 4 quarters.",
+      "source": "Qualcomm AWS 1.6T Optical Announcement / Investing.com (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in automotive semiconductors as QCOM Snapdragon Digital Chassis scales in digital cockpits and ADAS against NXP's automotive MCU and networking franchise.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP loses Tier-1 central-compute cockpit sockets to QCOM Snapdragon Ride/Cockpit Elite in 2027 model-year awards, then QCOM automotive revenue will outgrow NXP automotive by >20 percentage points within 4 quarters.",
+      "source": "Dealroom / Qualcomm Automotive Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in smartphone RF front-end (RFFE) modules, where QCOM's integrated modem-RF strategy pressures pure-play RF suppliers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple accelerates internal modem and RF integration in 2027, then both QCOM and SWKS will face RF content headwinds at Apple within 3 quarters.",
+      "source": "TechInsights / Skyworks & Qualcomm RFFE Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides advanced EDA software and verification tools essential for QCOM's 3nm/2nm Snapdragon and custom Oryon SoC design flows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cadence EDA tool pricing increases >10% or 2nm GAA verification cycles lengthen, then QCOM R&D expense as a percentage of revenue will rise by >50 bps within 4 quarters.",
+      "source": "Moor Insights & Strategy / Qualcomm 2nm Design Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung Electronics is both a >10% customer for Snapdragon SoCs (e.g., Galaxy S25/S26 Ultra, foldables) and a primary foundry supplier and Exynos competitor.",
+      "revenue_exposure": "10% or more of QCOM consolidated revenue (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Samsung expands in-house Exynos 2600/2700 share in flagship Galaxy S-series units above 50% in 2027, then QCOM QCT handset revenue from Samsung will decline by >15% within 4 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026); Korea Herald / The Elec (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Xiaomi was a >10% QCOM customer in FY2025 (below 10% in FY2026) and signed a May 2025 multi-year Snapdragon 8-series and EV cooperation pact despite launching in-house Xring chips.",
+      "revenue_exposure": "<10% of QCOM revenue in FY2026 (down from >=10% in FY2025, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Xiaomi scales its in-house Xring SoC beyond niche flagships to >30% of premium smartphone volume in 2027, then QCOM handset revenue from China OEMs will face mid-single-digit headwinds within 4 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026); TrendForce / 9to5Google (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses foundational CPU architecture (ALA/TLA) to QCOM; following an Oct 2026 Delaware jury verdict finding Arm breached the ALA, QCOM is seeking to suspend ~$300M/yr in royalties while Arm appeals the Nuvia verdict.",
+      "revenue_exposure": "unknown (~$300M/yr QCOM royalty payments at stake, ~7% of ARM revenue)",
+      "strength": "critical",
+      "hypothesis": "If the Delaware court upholds QCOM's right to suspend Arm royalty payments for up to 5 years, then QCOM operating income will increase by ~$300M annually while ARM faces a material licensing revenue shortfall within 2 quarters.",
+      "source": "Futurum Group / Computerworld Delaware Verdict Report (Oct 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MDTKF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MediaTek is QCOM's primary direct competitor in Android smartphone SoCs, Wi-Fi, and emerging Windows-on-Arm AI PCs (via MediaTek's NVIDIA alliance).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MediaTek gains >500 bps of global flagship Android smartphone SoC share in 2027, then QCOM QCT handset gross margins will compress by >100 bps within 3 quarters.",
+      "source": "TrendForce / NVIDIA-MediaTek AI PC & SoC Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries is explicitly named in QCOM's Form 10-K as one of its three primary foundry suppliers (alongside TSMC and Samsung) for mature-node RF and connectivity silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GlobalFoundries experiences capacity or pricing disruptions on RF/connectivity nodes, then QCOM RFFE and IoT supply costs will rise within 2 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (filed Nov 4, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Qualcomm's FY2026 Form 10-K (fiscal year ended September 27, 2026, filed November 4, 2026), Apple and Samsung each comprised 10% or more of consolidated revenues ($43.12B GAAP), whereas Xiaomi fell below the 10% threshold in FY2026 after being >=10% in FY2025.",
+  "key_risks": [
+    "Customer insourcing of silicon: Apple's transition to in-house C1/C2 modems reduces QCT chip revenue despite the Sept 2026 QTL patent renewal effective April 2027, while Samsung (Exynos) and Xiaomi (Xring) also deploy internal SoCs.",
+    "Foundry and OSAT geographic concentration: QCOM relies heavily on TSMC, Samsung, ASE/SPIL, and Amkor in the Asia-Pacific region, exposing QCT to wafer pricing, yield, capacity, and geopolitical risks.",
+    "Memory supply constraints: Tight LPDDR5X/mobile DRAM supply and rising memory prices weighed on FY2026 QCT handset volumes and could further pressure smartphone OEM demand.",
+    "IP and licensing litigation: Ongoing Third Circuit appeal and post-verdict royalty-suspension proceedings with Arm (ARM) create architectural and financial uncertainty around Oryon CPUs.",
+    "Execution risk in data center diversification: Scaling Dragonfly AI200/C1000 and fulfilling the landmark AWS custom silicon/1.6T optical agreement requires competing against entrenched incumbents like NVDA, AVGO, and MRVL."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:54:52",
+    "seconds": 110
+  }
+}

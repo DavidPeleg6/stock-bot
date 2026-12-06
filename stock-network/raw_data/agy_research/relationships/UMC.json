@@ -1,0 +1,216 @@
+{
+  "ticker": "UMC",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Co-developing a 12nm FinFET process platform manufactured at Intel's Ocotillo, Arizona fabs (Fabs 12, 22, 32), with PDK rollout and process certification underway in 2026 ahead of 2027 volume production.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel and UMC delay 12nm FinFET PDK qualification beyond H1 2027, then UMC's North American customer tape-outs and 2027-2028 revenue ramp from the Arizona partnership will slip by at least two quarters.",
+      "source": "UMC / Intel 12nm Collaboration Updates & DigiTimes / AnySilicon (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies RF-SOI, PMICs, and custom 2.5D silicon interposers with high-density capacitors for Qualcomm's HPC, AI PC, and automotive platforms, scaling into volume production in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm's AI PC and automotive custom silicon shipments decelerate by more than 15% YoY in 2027, then UMC's advanced packaging interposer utilization and 12-inch specialty wafer ASPs will face downward pressure within two quarters.",
+      "source": "TrendForce (2025-2026) & BigGo Finance UMC Foundry Pricing Reports (H2 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Provides pure-play mature and specialty foundry capacity for STMicroelectronics' automotive MCUs and power management ICs to supplement STM's internal IDM fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If European and global automotive MCU demand contracts for two consecutive quarters, then STMicroelectronics will pull outsourced wafer starts back into its internal fabs, reducing UMC's 8-inch and 12-inch automotive utilization within one to two quarters.",
+      "source": "UMC 2025 Form 20-F & Industry Foundry Supply-Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies mature-node and specialty foundry wafers for NXP's automotive, industrial, and IoT microcontrollers and mixed-signal ICs alongside NXP's internal manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP's automotive and industrial channel inventory days rise above seasonal norms for two quarters, then NXP will trim outsourced mature-node wafer orders at UMC within the following quarter.",
+      "source": "Industry Foundry Supply-Chain Reports & UMC 2025 Form 20-F Context (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Serves as a Tier-1 OSAT partner (ASE Technology Holding) in UMC's Open Ecosystem TSI 2.5D interposer flow, handling wafer bumping, probing, and advanced package assembly.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE's advanced packaging and CoWoS-equivalent overflow capacity tightens further in 2027, then lead times for UMC's Open Ecosystem 2.5D interposer customer shipments will lengthen within one quarter.",
+      "source": "UMC Open Ecosystem TSI Solution Documentation & DNN-Tech / AtlasPCB Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Serves as a Tier-1 OSAT partner (Amkor Technology) in UMC's Open Ecosystem 2.5D interposer and advanced packaging supply chain, providing flip-chip, test, and SiP assembly.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor experiences qualification delays on fine-pitch interposer lines, then joint UMC-Amkor heterogeneous integration tape-outs will see delayed commercial revenue recognition by one to two quarters.",
+      "source": "UMC Open Ecosystem TSI Solution Documentation & Amkor Packaging Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies DUV lithography systems essential to UMC's 22nm/28nm 12-inch fabs and capacity expansions, backed by UMC's $2.0B 2026 baseline capex and $3.2B expansion budget.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ASML DUV lithography tool delivery lead times extend beyond 12 months or export restrictions tighten, then UMC's Singapore Fab 12i and Tainan capacity ramp schedules will slip by at least two quarters.",
+      "source": "UMC Q3 2026 Capex Disclosures (Oct 2026) & Semiconductor WFE Supply Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies deposition, etch, and CMP wafer fabrication equipment used across UMC's mature and specialty-node fabs in Taiwan, Singapore, and Japan.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC accelerates drawdowns on its October 2026 $3.2B additional capital budget for advanced packaging and silicon photonics, then Applied Materials' Taiwan/Singapore foundry bookings will increase within two quarters.",
+      "source": "UMC Board Capex Approval (Oct 28, 2026) & WFE Supply Chain Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies plasma etch and deposition tools required for UMC's 22nm/28nm logic, RF-SOI, and specialty-node wafer capacity expansions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC raises its 2027 cash capex above the $2.0B 2026 baseline to fund 12-inch specialty capacity, then Lam Research will see higher mature-node etch tool shipments to UMC within two quarters.",
+      "source": "UMC 2026 Capex Outlook & WFE Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies wafer inspection, metrology, and process control systems needed to sustain yields as UMC runs 12-inch fabs at 92% overall utilization in Q3 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC scales 1.6T silicon photonics and 2.5D interposer wafer volumes in 2027, then UMC's spending on KLA advanced packaging and wafer inspection tools will rise within two quarters.",
+      "source": "UMC Q3 2026 Earnings Release (Oct 2026) & WFE Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates with UMC to provide EDA tools, Process Design Kits (PDKs), logic libraries, embedded memories, and interface IP across 65nm down to 14nm FinFET nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Synopsys delays certification of updated PDKs or interface IP for UMC's 22nm specialty or 12nm FinFET platforms, then mutual fabless customer tape-outs at UMC will slip by one to two quarters.",
+      "source": "Synopsys Foundry Collaboration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides EDA tool flows, PDKs, and physical foundation IP (including Arm's acquired Artisan Foundation IP business) enabling customer designs on UMC's mainstream and specialty nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cadence integrates Artisan Foundation IP optimizations tightly into UMC's 22nm/28nm and silicon photonics flows, then UMC's new customer design-win velocity will increase over the next two to four quarters.",
+      "source": "Cadence Artisan IP Acquisition Announcement & EDA Ecosystem Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant pure-play foundry rival; while TSM leads in sub-3nm AI/HPC, both compete in 28nm/22nm mature and specialty nodes, silicon photonics, and automotive ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC aggressively discounts 28nm/22nm mature-node wafer pricing during a consumer or automotive downturn, then UMC's 22nm/28nm gross margins and utilization will compress within one to two quarters.",
+      "source": "UMC 2025 Form 20-F (filed April 30, 2026) & Counterpoint Foundry Share Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct pure-play specialty foundry peer competing head-to-head with UMC in RF-SOI, automotive ICs, power management, and differentiated mature nodes rather than sub-14nm logic.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GlobalFoundries wins a higher share of U.S. CHIPS-backed automotive and RF-SOI long-term agreements, then UMC's non-Taiwanese fab utilization growth will slow until its Arizona 12nm line ramps in 2027.",
+      "source": "UMC 2025 Form 20-F (filed April 30, 2026) & Counterpoint Foundry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Long-term strategic foundry customer (Infineon Technologies) for automotive MCUs using 40nm eNVM at UMC's Fab 12i in Singapore and 300mm smart power (SPT9) semiconductors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon cuts its FY2027 automotive semiconductor revenue guidance due to EV demand weakness, then UMC's Singapore Fab 12i 40nm eNVM utilization will decline within one to two quarters.",
+      "source": "UMC / Infineon Press Releases & Power Electronics Magazine (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Hybrid IDM customer (Texas Instruments) utilizing UMC's mature-node foundry capacity to supplement internal 300mm fabs for analog, mixed-signal, and embedded processing ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Texas Instruments brings additional internal 300mm capacity online at Lehi and RFAB ahead of demand recovery, then TI will reduce outsourced mature-node wafer orders from UMC within two quarters.",
+      "source": "Semiconductor IDM-Foundry Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HIMX",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Long-standing fabless customer (Himax Technologies) relying on UMC's mature and 22nm/28nm specialty nodes for automotive and consumer display driver ICs (DDICs) and timing controllers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Himax reports a sequential drop in automotive and OLED DDIC shipments, then UMC's 22nm/28nm DDIC wafer sales mix will soften within one quarter.",
+      "source": "TelecomLead / Nasdaq HIMX Disclosures & UMC Q3 2026 Earnings Call (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSEM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct specialty-foundry competitor (Tower Semiconductor) competing in 200mm/300mm analog, RF-SOI, power management, and 300mm silicon photonics for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tower Semiconductor's $4B Japan 300mm silicon photonics expansion captures key 1.6T optical transceiver customers, then UMC's Singapore silicon photonics market share gains will face pricing and share headwinds in 2027-2028.",
+      "source": "Seeking Alpha / Photonics.com Tower Semiconductor & UMC Q3 2026 Reports (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per UMC's 2025 Form 20-F (filed April 30, 2026), UMC's largest single wafer-fabrication customer accounted for 11.8% of operating revenues in 2025 (up from 10.4% in 2024, vs. 13.1% in 2023), and its top ten customers together represented 57.0% of operating revenues (vs. 55.6% in 2024 and 62.0% in 2023). Individual customer names are not disclosed in the Form 20-F.",
+  "key_risks": [
+    "Customer concentration and cyclicality: Top 10 customers account for 57.0% of 2025 operating revenue (NT$237.55B), leaving utilization sensitive to inventory corrections in display drivers, consumer electronics, and automotive MCUs.",
+    "Mature-node pricing and capacity competition: Aggressive mature-node expansion by Chinese foundries such as SMIC and competition from TSMC, Samsung, GlobalFoundries, and Tower Semiconductor threaten wafer ASPs during non-peak cycles.",
+    "Execution and capex intensity risk: UMC's $2.0B 2026 baseline capex plus the October 2026 $3.2B additional expansion budget (targeting advanced packaging, silicon photonics, and Fab 12i/Tainan ramps) and the 2027 Intel 12nm Arizona ramp carry yield, depreciation, and qualification risks.",
+    "Geopolitical and supply-chain concentration: Most manufacturing remains concentrated in Taiwan, alongside reliance on concentrated silicon wafer suppliers (Shin-Etsu, SUMCO, GlobalWafers) and specialized WFE vendors (ASML, AMAT, LRCX, KLAC) exposed to export controls."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:17:42",
+    "seconds": 115
+  }
+}

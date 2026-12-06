@@ -1,0 +1,271 @@
+{
+  "ticker": "NOW",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow integrates NVIDIA accelerated computing, Nemotron open models, and Agent Toolkit with its AI Platform and Arc enterprise AI agent.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays next-generation Blackwell/enterprise NIM software releases, then ServiceNow's enterprise agentic AI adoption and Pro Plus/Arc upsell velocity will slow within 2 quarters.",
+      "source": "ServiceNow & NVIDIA Knowledge/GTC announcements and Arc GA release (Oct 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ServiceNow integrates its AI Control Tower with Microsoft Agent 365 and Foundry/Copilot and utilizes Azure for regulated public-cloud hosting.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft restricts cross-platform governance APIs in Agent 365, then ServiceNow's multi-cloud AI Control Tower adoption among joint enterprise accounts will decelerate within 2 quarters.",
+      "source": "ServiceNow FY2025 Form 10-K (filed Jan 29, 2026) and Microsoft Ignite integration announcement (Nov 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ServiceNow connects its Control Tower with Amazon Bedrock AgentCore for real-time AI agent governance and uses AWS for selective public-cloud hosting.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If enterprise adoption of Amazon Bedrock AgentCore accelerates at AWS re:Invent, then ServiceNow AI Control Tower attach rates in AWS-centric accounts will rise within 2 quarters.",
+      "source": "ServiceNow FY2025 Form 10-K (filed Jan 29, 2026) and AWS re:Invent expanded partnership release (Dec 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ServiceNow integrates its AI Platform and Action Fabric with Google Cloud Gemini Enterprise and distributes industry workflows via Google Cloud Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands Gemini Enterprise seat penetration in telecom and retail, then ServiceNow's marketplace-sourced workflow ACV will increase within 2 quarters.",
+      "source": "ServiceNow FY2025 Form 10-K (filed Jan 29, 2026) and Knowledge 2026 Google Cloud partnership update (May 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow AI Control Tower provides discovery and governance connectors across Oracle enterprise applications and cloud workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle restricts third-party metadata discovery hooks in its cloud ERP/AI suite, then ServiceNow's AI Control Tower cross-platform visibility win rate in Oracle shops will decline within 2 quarters.",
+      "source": "ServiceNow Knowledge 2026 AI Control Tower ecosystem announcements (May 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "HPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HPE signed a 5-year strategic agreement to run its Cloud & AI business support, CSM, FSM, and AI agent governance on the ServiceNow AI Platform.",
+      "revenue_exposure": "unknown (<10% of NOW revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If HPE accelerates AI server and GreenLake cloud deployments, then ServiceNow's seat and workflow consumption under the 5-year HPE contract will expand within 2-4 quarters.",
+      "source": "ServiceNow & HPE 5-year strategic agreement press release (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco is a founding member of ServiceNow's Control Tower Alliance, integrating Cisco AI Defense with ServiceNow SecOps for AI threat remediation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco AI Defense enterprise deployments grow, then ServiceNow Security Operations (SecOps) module attach rates will increase within 2 quarters.",
+      "source": "ServiceNow & Cisco Control Tower Alliance announcement (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Palo Alto Networks integrates Panorama and threat intelligence External Dynamic Lists directly into ServiceNow SecOps orchestration workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto Networks shifts customers toward closed autonomous SOC tooling, then ServiceNow SecOps co-sell pipeline from PANW accounts will soften within 2-3 quarters.",
+      "source": "Palo Alto Networks and ServiceNow integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DELL",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Dell OpenManage Integration with ServiceNow automatically syncs PowerEdge server inventories and hardware incidents into the ServiceNow CMDB.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell PowerEdge AI server shipments surge in enterprise data centers, then demand for ServiceNow ITOM and CMDB asset-tracking modules will rise within 2-3 quarters.",
+      "source": "Dell OpenManage Integration with ServiceNow product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce competes directly with ServiceNow in IT and customer service workflows via Agentforce IT Service, while ServiceNow acquired Sweep to migrate customers off Salesforce.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Salesforce's Agentforce IT Service wins material Fortune 500 ITSM displacements, then ServiceNow's net new ACV growth and renewal pricing power will face pressure within 2-3 quarters.",
+      "source": "CustomerThink and enterprise software competitive reporting on Agentforce IT Service and ServiceNow Sweep acquisition (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow IntegrationHub connects to SAP S/4HANA and ECC to orchestrate approval and service workflows above core ERP transactions, alongside adjacent workflow competition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP restricts IntegrationHub OData/RFC connector access in favor of SAP BTP native workflows, then ServiceNow's Creator/ERP-adjacent workflow expansion will slow within 2-3 quarters.",
+      "source": "ServiceNow IntegrationHub SAP documentation and enterprise workflow analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "PLTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palantir AIP competes with the ServiceNow AI Platform for enterprise and federal AI orchestration budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir AIP captures a higher share of US federal agency AI transformation budgets, then ServiceNow's federal net new ACV growth will decelerate within 2-4 quarters.",
+      "source": "CloudWars and Washington Technology enterprise AI competitive analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta's Enterprise Platform and agentic tools such as Muse target enterprise AI workflows, creating emerging competition with ServiceNow's agentic platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta gains meaningful enterprise adoption for its Muse agentic platform, then ServiceNow's mid-market AI agent pricing power will face headwinds within 4 quarters.",
+      "source": "TradingView enterprise AI competitive coverage (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "NET",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cloudflare One integrates with ServiceNow to automate security findings, DLP alerts, and incident management workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cloudflare One enterprise SASE adoption grows, then automated incident-routing integrations into ServiceNow SecOps will see higher usage within 2-3 quarters.",
+      "source": "Cloudflare One ServiceNow integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "NOK",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Service Graph Connector for Nokia Altiplano feeds real-time telecom access network inventory into the ServiceNow CMDB.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If telecom operators accelerate Nokia Altiplano SDN rollouts, then ServiceNow Telecommunications Service Management adoption will increase within 3-4 quarters.",
+      "source": "ServiceNow Service Graph Connector for Nokia Altiplano documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SONY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Sony and Sony Interactive Entertainment use ServiceNow HR Service Delivery and ITSM to automate internal employee and IT operations.",
+      "revenue_exposure": "unknown (<10% of NOW revenue per FY2025 10-K)",
+      "strength": "weak",
+      "hypothesis": "If Sony expands global headcount and gaming cloud operations, then its ServiceNow HRSD and ITSM license footprint will expand within 2-4 quarters.",
+      "source": "Public job postings and enterprise deployment records for Sony Interactive Entertainment (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow ITOM, ITAM, and CMDB track Broadcom/VMware Cloud Foundation private-cloud licensing footprints and infrastructure workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom's VMware per-core subscription pricing drives enterprises to audit or migrate private-cloud workloads, then ServiceNow ITAM and ITOM demand will increase within 2 quarters.",
+      "source": "Enterprise ITAM/VMware VCF ecosystem reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow integrates with Apple App Store Connect and Apple Messages for Business for mobile app portfolio tracking and customer service messaging.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple deprecates enterprise messaging or App Store Connect APIs without backward compatibility, then ServiceNow's mobile CSM integration usage will decline within 2 quarters.",
+      "source": "ServiceNow Apple App Store Connect and Messages for Business documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture is a premier global systems integrator for ServiceNow (launching the Knowledge 2026 Forward Deployed Engineering program) and an internal customer across ~800,000 employees.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Accenture slows hiring or reduces bench capacity in its ServiceNow AI practice, then ServiceNow's enterprise agentic AI deployment velocity and ACV conversion will decelerate within 2 quarters.",
+      "source": "Accenture & ServiceNow Knowledge 2026 Forward Deployed Engineering announcement (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow and IBM have a mid-2026 multi-year collaboration integrating watsonx.data, Red Hat Ansible, Instana, and HashiCorp with the ServiceNow AI Platform, while also competing in legacy IT ops.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IBM accelerates enterprise legacy-code refactoring engagements using watsonx and ServiceNow Workflow Data Fabric, then ServiceNow's large-enterprise platform expansion will rise within 2-3 quarters.",
+      "source": "Futurum Group and The Fast Mode coverage of IBM-ServiceNow expanded collaboration (mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Atlassian Jira Service Management competes directly with ServiceNow ITSM in mid-market and developer-centric enterprise accounts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Atlassian Jira Service Management wins larger enterprise displacements on lower total cost of ownership, then ServiceNow's mid-market ITSM net new ACV growth will slow within 2-3 quarters.",
+      "source": "Enterprise ITSM competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WDAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Workday competes adjacently with ServiceNow in employee experience portals, HR workflows, and enterprise process automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Workday bundles native AI employee-service agents into HCM renewals at low incremental cost, then ServiceNow HRSD attach rates will decline within 2-3 quarters.",
+      "source": "ServiceNow FY2025 Form 10-K competitive landscape and enterprise SaaS reporting (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "EQIX",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "ServiceNow primarily hosts its SaaS infrastructure on company-managed hardware co-located in third-party data centers such as Equinix, alongside Equinix Fabric multicloud integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If third-party colocation providers like Equinix experience power capacity constraints or pricing hikes, then ServiceNow's cloud hosting cost of revenue and gross margin will face pressure within 2-3 quarters.",
+      "source": "ServiceNow FY2025 Form 10-K (filed Jan 29, 2026) and Equinix-ServiceNow documentation",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per ServiceNow's FY2025 Form 10-K (filed Jan 29, 2026, total revenue $13,278M; subscription revenue $12,883M), revenue is broadly diversified across enterprise and public-sector customers globally, with no single end-customer accounting for 10% or more of total revenues.",
+  "key_risks": [
+    "Intense and escalating competition in enterprise agentic AI and ITSM from CRM (Agentforce IT Service), TEAM (Jira Service Management), and hyperscalers (MSFT, AMZN, GOOGL) bundling native AI agents.",
+    "Reliance on third-party colocation data center facilities and selective public-cloud providers (AWS, Azure, GCP), exposing ServiceNow to capacity constraints, power outages, security breaches, or hosting margin pressure.",
+    "Execution and integration risks from aggressive AI M&A (including Moveworks and Sweep) and multi-model orchestration dependencies on external frontier model providers (OpenAI, Anthropic).",
+    "Pricing and renewal margin pressure if enterprise IT budgets shift toward core AI compute/data infrastructure over workflow SaaS seat expansion."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:24:32",
+    "seconds": 90
+  }
+}

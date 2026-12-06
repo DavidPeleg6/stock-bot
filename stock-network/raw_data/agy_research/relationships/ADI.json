@@ -1,0 +1,261 @@
+{
+  "ticker": "ADI",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is ADI's primary external wafer foundry, manufacturing more than half of ADI's outsourced chip wafers under its hybrid manufacturing model.",
+      "revenue_exposure": "unknown (ADI sources >50% of annual wafer requirements externally, led by TSMC, per FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a >15% wafer capacity disruption or raises mature/specialty node pricing by >10%, then ADI's gross margins will compress by 100-200 bps or lead times will extend within 1-2 quarters.",
+      "source": "Analog Devices FY2026 Form 10-K (filed Nov 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding acquired ADI's Penang, Malaysia manufacturing facility in mid-2026 and entered a multi-year supply agreement to provide IC packaging and testing services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE encounters utilization bottlenecks or operational disruptions at its Penang facility, then ADI's backend assembly and test delivery timelines will lengthen within 1-2 quarters.",
+      "source": "Analog Devices & ASE Technology Holding Press Release (Oct 2025 / mid-2026 completion)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced semiconductor assembly and test (OSAT) services supporting ADI's high-demand analog and power IC packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor expands automotive and industrial OSAT capacity utilization above 90%, then ADI will face tighter packaging allocation or higher backend unit costs within 2 quarters.",
+      "source": "Industry supply-chain reporting and Futurum Group / Trefis semiconductor analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ADI supplies high-performance analog, mixed-signal, and power management ICs used across Apple's iPhone, iPad, Apple Watch, and Vision Pro hardware.",
+      "revenue_exposure": "unknown (<10% of ADI revenue; no direct end-customer exceeded 10% in FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Apple's annual hardware unit shipments fall by >10% YoY or Apple insources additional mixed-signal PMICs, then ADI's Consumer segment revenue ($1.63B in FY2026) will decline by mid-single digits within 2 quarters.",
+      "source": "Apple Supplier Clean Energy Program disclosures & Apple supplier list filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ADI supplies automotive battery management system (BMS), power management, and sensor signal conditioning ICs for Tesla's electric vehicle platforms.",
+      "revenue_exposure": "unknown (<10% of ADI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Tesla's EV production volumes grow >20% YoY without displacing ADI's BMS architecture, then ADI's Automotive segment revenue ($3.72B in FY2026) will outperform global auto SAAR growth by 300+ bps within 2 quarters.",
+      "source": "TechInsights automotive semiconductor supply-chain mapping & ADI automotive BMS disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "ADI collaborates with NVIDIA on physical intelligence/robotics simulation frameworks (showcased at GTC 2026) and supplies high-density power delivery for AI GPU rack architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA accelerates hyperscale GPU rack and humanoid robotics deployments in 2027, then ADI's Communications and Data Center revenue ($2.37B in FY2026) will sustain >20% YoY growth within 2-3 quarters.",
+      "source": "Analog Devices NVIDIA GTC 2026 showcase & S&P Global / ADI FY2026 earnings commentary (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ADI supplies precision RF, high-speed data converter, and power management semiconductors to Nokia for 5G base stations and telecom infrastructure.",
+      "revenue_exposure": "unknown (<10% of ADI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Nokia's Mobile Networks and AI-RAN capital spending declines by >10% YoY, then ADI's non-data-center Communications revenue will experience sequential headwinds within 2 quarters.",
+      "source": "TelecomLead & Futurum Group telecom infrastructure supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ADI supplies optical connectivity, timing, and precision power management ICs to Cisco for enterprise networking and AI data center switching.",
+      "revenue_exposure": "unknown (<10% of ADI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Cisco's AI networking and optical hardware orders increase >15% YoY, then ADI's Communications segment bookings will rise sequentially within 1-2 quarters.",
+      "source": "TelecomLead & Futurum Group communications semiconductor reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "ADI licenses electronic design automation (EDA) tools and custom mixed-signal IC design/verification software from Cadence Design Systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADI increases R&D headcount and complex multi-die power/signal-chain tape-outs by >10%, then ADI's annual EDA licensing spend with Cadence will grow at renewal within 4 quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "ADI licenses EDA verification platforms and semiconductor IP from Synopsys to design mixed-signal, data converter, and power management ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADI accelerates custom mixed-signal and edge-AI microcontroller integration following its Alif Semiconductor acquisition, then ADI's Synopsys EDA tool consumption will expand within 2-4 quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ADI purchases front-end wafer deposition, planarization, and etch equipment from Applied Materials for its internal fabs in the US and Ireland.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ADI reduces annual capital expenditures by >20% after completing its CHIPS Act-supported US fab expansions, then Applied Materials' specialty/mature-node orders from ADI will decline within 2-3 quarters.",
+      "source": "Semiconductor equipment supply-chain filings & ADI US CHIPS Act expansion disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ADI purchases wafer etch and deposition systems from Lam Research to support internal analog and BCDMOS fab capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ADI shifts >10% additional wafer volume from internal fabs to external foundries under its Fab-Lite transition, then ADI's direct wafer fab equipment purchases from Lam Research will decline within 3-4 quarters.",
+      "source": "Lam Research & semiconductor fab equipment industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP Semiconductors competes directly with ADI in automotive electronics, battery management systems, radar/sensor signal processing, and industrial mixed-signal ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NXP gains >200 bps of automotive BMS or in-vehicle networking market share, then ADI's Automotive segment growth will trail NXP's automotive revenue growth within 2-4 quarters.",
+      "source": "ADI and NXP Semiconductors Form 10-K filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics competes directly with ADI across industrial and automotive analog ICs, power management, and MEMS motion sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STMicroelectronics cuts pricing by >5% on general-purpose industrial analog and MEMS products to fill internal fab utilization, then ADI will face gross margin pressure in overlapping Industrial lines within 2 quarters.",
+      "source": "ADI Form 10-K & STMicroelectronics Form 20-F (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi competes with ADI in automotive and industrial intelligent power management, sensing, and interface integrated circuits.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi wins major EV powertrain and intelligent sensing sockets at tier-1 OEMs, then ADI's share of automotive power and sensor content per vehicle will stagnate within 3-4 quarters.",
+      "source": "ADI and onsemi Form 10-K filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cirrus Logic competes with ADI in low-power mixed-signal, audio, and interface ICs for smartphones and portable consumer devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cirrus Logic captures additional mixed-signal socket content at top smartphone OEMs, then ADI's Consumer segment revenue growth will lag overall smartphone unit recovery within 2-3 quarters.",
+      "source": "Cirrus Logic Form 10-K competitor disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes with ADI in high-speed wired/optical communications ICs, RF components, and data center connectivity infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom bundles more integrated optical/SerDes and power solutions for hyperscalers, then ADI's Communications optical connectivity attach rate will face headwinds within 2-4 quarters.",
+      "source": "Semiconductor competitive landscape & communications IC disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments is the world's largest analog chipmaker and ADI's primary rival across industrial and automotive analog, leveraging 300mm internal wafer fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Texas Instruments aggressively uses its 300mm fab cost advantage to lower analog IC prices by >5% in industrial/auto catalog parts, then ADI's Industrial and Automotive operating margins will compress by 100+ bps within 2-4 quarters.",
+      "source": "ADI and Texas Instruments Form 10-K filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is ADI's primary strategic global authorized distributor, managing fulfillment and design-in logistics for ADI's fragmented industrial and commercial customer base.",
+      "revenue_exposure": "~25% of ADI revenue (FY2026 Form 10-K, Distributor 1; Arrow is ADI's flagship global distributor)",
+      "strength": "critical",
+      "hypothesis": "If Arrow Electronics reduces semiconductor inventory days by >10 days due to industrial macro weakness, then ADI's sell-in revenue will drop by 3-5% sequentially within 1-2 quarters.",
+      "source": "ADI FY2026 Form 10-K (filed Nov 24, 2026) & ADI/Arrow global distribution disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MPWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Monolithic Power Systems competes fiercely with ADI in high-density power management and integrated voltage regulators for AI data centers, automotive, and industrial systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MPS captures >50% share of next-generation AI GPU vertical power delivery despite ADI's $1.5B Empower Semiconductor acquisition, then ADI's Data Center power growth will decelerate within 2-4 quarters.",
+      "source": "ADI Empower Semiconductor acquisition release (mid-2026) & Hudson Labs competitor analysis (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip Technology competes with ADI across industrial, automotive, and aerospace/defense mixed-signal, analog, and embedded control solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microchip's Total System Solutions bundling strategy wins share in industrial automation, then ADI's non-AI Industrial catalog revenue growth will trail peers within 2-3 quarters.",
+      "source": "ADI and Microchip Technology Form 10-K filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon Technologies is a top-two global analog and power semiconductor rival competing directly with ADI in automotive electrification, industrial power, and sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon expands automotive power and sensor share in European and Chinese EVs, then ADI's Automotive segment growth in EMEA and Asia will decelerate within 2-4 quarters.",
+      "source": "VLSI / global analog power semiconductor market rankings & company filings (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per ADI's FY2026 Form 10-K (filed Nov 24, 2026, for the fiscal year ended Oct 31, 2026; total revenue $15.18B), ADI has high channel concentration through third-party distributors rather than direct end-customers: Distributor 1 accounted for 25% of total revenue (up from 24% in FY2025 and FY2024) and Distributor 2 accounted for 17% (up from 13% in FY2025 and 12% in FY2024), while Distributor 3 fell below 10% (from 12% in FY2024). No single direct end-customer accounted for 10% or more of total revenue, as ADI serves a highly diversified base across Industrial (49%), Automotive (25%), Communications (16%), and Consumer (11%).",
+  "key_risks": [
+    "Foundry concentration: ADI relies on external foundries—led by TSMC—for more than 50% of its annual wafer requirements, creating exposure to capacity allocation, wafer pricing inflation, and Taiwan Strait geopolitical risks.",
+    "Channel concentration: Two unnamed distributors (led globally by Arrow Electronics) represent 42% of ADI's FY2026 net revenue (25% and 17%), magnifying sell-in volatility during distributor inventory destocking cycles.",
+    "Fab-Lite transition & OSAT execution: Following the 2025-2026 sale of its Penang, Malaysia backend facility to ASE (ASX), ADI faces multi-year reliance on outsourced OSAT partners (ASE, Amkor) for assembly and test continuity.",
+    "Aggressive 300mm & AI power competition: Texas Instruments' 300mm fab cost advantage and Monolithic Power Systems' rapid scaling in AI GPU power delivery threaten ADI's margins and share, necessitating heavy capex and M&A (e.g., $1.5B Empower Semiconductor deal).",
+    "Cyclicality in Industrial and Automotive end-markets: Industrial (49% of FY2026 revenue) and Automotive (25%) account for ~74% of ADI's top line, exposing earnings to manufacturing PMI slowdowns and EV production swings."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:13:36",
+    "seconds": 102
+  }
+}

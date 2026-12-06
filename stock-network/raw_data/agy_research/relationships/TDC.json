@@ -1,0 +1,160 @@
+{
+  "ticker": "TDC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SNOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snowflake (with Databricks, AWS, Google Cloud, Microsoft Azure) named as a main competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Snowflake keeps product revenue growth above 25%, then Teradata total ARR growth stays at or below 3% within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS is one of the top three cloud partners where VantageCloud is deployed; AWS also competes (Redshift).",
+      "revenue_exposure": "Public cloud ARR $701M (+15%) at end of 2025",
+      "strength": "strong",
+      "hypothesis": "If AWS marketplace and co-sell stay strong, then Teradata public cloud ARR grows 10%+ YoY within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Business: Cloud Service Providers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS named among competitors; CSPs maintain relationships with Teradata's competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS discounts Redshift for migrations, then Teradata cloud conversions slow within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Azure is a VantageCloud platform; Teradata launched an Analyst Agent on Microsoft Marketplace in April 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Azure marketplace sales grow, then Teradata Azure-sourced ARR rises within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27); Teradata press release April 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Azure named among competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Fabric gains enterprise data-warehouse share, then Teradata cloud ARR growth slows within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud is a partner platform; Teradata's Data Analyst AI agent launched on Google Cloud Marketplace (Feb 2026) and a sovereign cloud on Google Distributed Cloud air-gapped is in private preview.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Google Cloud Marketplace agent gains traction, then Teradata reports Google Cloud-sourced ARR growth within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27); Teradata press releases Feb and Oct 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Cloud (BigQuery) named among competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BigQuery wins large migrations, then Teradata cloud ARR growth drops to 10% or less within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Teradata buys GPUs from NVIDIA; Teradata AI Factory integrates NVIDIA NIM services and GPUs for on-prem AI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA GPU supply tightens, then Teradata AI Factory on-prem deployments delay within 2 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Business; third-party vendors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Teradata buys servers from Dell Technologies for on-premises hardware offerings (single-source for some components).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell server lead times lengthen, then Teradata on-prem refresh revenue slips within 2 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Risk factors: third-party vendors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Teradata buys storage disk systems from NetApp.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NetApp storage supply is disrupted, then Teradata on-prem deliveries delay within 2 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLEX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Flex is Teradata's key contract manufacturer; hardware components are assembled primarily by Flex (disclosed concentration).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Flex has a production disruption, then Teradata hardware deliveries slip within 2 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Concentrations; third-party vendors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "New alliance partnership added in 2025 (ServiceNow).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the ServiceNow integration launches, then Teradata cites joint wins within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Alliance Partners: 'In 2025, we added new partnerships with ServiceNow and Salesforce')",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "New alliance partnership added in 2025 (Salesforce).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Salesforce integration launches, then Teradata cites joint wins within 4 quarters.",
+      "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Alliance Partners)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer above 10% of revenue; no country outside the US above 10%; hardware components are assembled primarily by Flex. 2025 public cloud ARR $701M (+15%), total ARR +3%, cloud ~46% of ARR. Databricks (private) is a named competitor.",
+  "key_risks": [
+    "On-prem to Snowflake/Databricks/hyperscaler migrations (cancellations not yet material)",
+    "Hyperscalers are both partners and competitors",
+    "Single-source hardware (Flex, Dell, NetApp, NVIDIA) with 180-day termination rights",
+    "Slow total ARR growth"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

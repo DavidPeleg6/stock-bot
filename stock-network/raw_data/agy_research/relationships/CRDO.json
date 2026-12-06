@@ -1,0 +1,228 @@
+{
+  "ticker": "CRDO",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is Credo's exclusive wafer foundry partner manufacturing all silicon for its high-speed SerDes, AEC DSPs, and optical chips.",
+      "revenue_exposure": "<1% of TSM revenue (CRDO FY2026 revenue was $1.34B vs. TSMC scale); 100% of CRDO wafer supply",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a wafer fab disruption or allocation cut in Taiwan, then Credo's AEC and IC shipments and quarterly revenue will decline materially within 1-2 quarters.",
+      "source": "Credo Technology Group Form 10-K for FY2026 ended May 2, 2026 (filed June 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced IC packaging, assembly, and testing services for Credo's high-speed connectivity chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor faces packaging capacity bottlenecks or yield issues on advanced substrates, then Credo's product lead times will lengthen and gross margins will compress within 1-2 quarters.",
+      "source": "Credo Technology Group Form 10-K for FY2026 ended May 2, 2026 (filed June 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding provides outsourced semiconductor packaging, assembly, and test services for Credo's integrated circuits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE raises advanced packaging pricing or experiences facility downtime, then Credo's cost of revenue will increase and unit deliveries will be delayed within 1-2 quarters.",
+      "source": "Credo Technology Group Form 10-K for FY2026 ended May 2, 2026 (filed June 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Microsoft deploys Credo's Active Electrical Cables (AECs) and ZeroFlap connectivity solutions across hyperscale AI GPU clusters.",
+      "revenue_exposure": "unknown (CRDO anonymizes top buyers: Customer A was 49% of FY2026 revenue / 51% of Q2 FY2027 revenue, and Customer B was 32% of FY2026 revenue / 21% of Q2 FY2027 revenue; analysts identify MSFT as a primary top-two buyer)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft pauses or shifts AI data center rack architecture away from copper AECs, then Credo's quarterly revenue will miss consensus by >15% within 1-2 quarters.",
+      "source": "Credo FY2026 Form 10-K (June 2026), Q2 FY2027 Form 10-Q (late 2026), and SemiAnalysis / Seeking Alpha analyst coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon Web Services (AWS) purchases Credo's high-speed connectivity solutions and previously held a commercial stock warrant for 4.08M CRDO shares tied to volume purchases.",
+      "revenue_exposure": "unknown (warrant for 4.08M shares vested/completed by FY2025-FY2026 tied to purchase commitments; analysts identify AMZN among CRDO's top hyperscale customers)",
+      "strength": "critical",
+      "hypothesis": "If AWS accelerates 800G/1.6T AI cluster buildouts using Credo AECs and ZeroFlap optics, then Credo's hyperscaler revenue will grow >20% sequentially within 2 quarters.",
+      "source": "Credo Form 10-K / SEC filings on Amazon.com NV Investment Holdings LLC warrant (2025-2026) and Q2 FY2027 earnings commentary (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Meta Platforms is part of Credo's expanding roster of hyperscalers qualifying and deploying AECs and optical interconnects for large AI training clusters.",
+      "revenue_exposure": "unknown (part of CRDO's ~5 active/qualifying hyperscale customers)",
+      "strength": "moderate",
+      "hypothesis": "If Meta scales next-generation AI clusters with copper AECs over passive DACs, then Credo's non-top-two customer revenue share will expand within 2-3 quarters.",
+      "source": "Credo Q1/Q2 FY2027 earnings calls (Sept/Dec 2026) and Seeking Alpha hyperscaler coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Google Cloud evaluates and deploys high-speed data center interconnects, including AECs and optical DSPs, across its AI and cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud increases adoption of Credo's 1.6T optical DSPs or AECs in TPU/GPU pods, then Credo's optical revenue will exceed its >$600M FY2027 target within 2-4 quarters.",
+      "source": "Credo Q1/Q2 FY2027 earnings commentary (Sept/Dec 2026) and Seeking Alpha analyst reports (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Arista Networks integrates Credo's AECs and retimers into cloud and AI Ethernet switching deployments linking hyperscale GPU clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arista Networks' AI Ethernet switching revenue grows >30% YoY, then Credo's AEC and retimer attach demand will rise correspondingly within 1-2 quarters.",
+      "source": "Industry and equity research tracking AI networking ecosystems (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Credo demonstrates interoperability of its PCIe Gen5/Gen6 retimers and OSFP-XD AECs with Nvidia GPU server platforms at GTC showcases.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nvidia shifts rack-scale GPU interconnects toward proprietary optical or co-packaged solutions that bypass external AECs, then Credo's addressable content per GPU rack will decline within 3-4 quarters.",
+      "source": "Credo Technology press releases / Nvidia GTC 2025-2026 demonstrations, https://www.credosemi.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell competes directly with Credo in 800G/1.6T optical DSPs, AECs, and memory expansion gearboxes (Structera vs. Weaver) and settled AEC patent disputes with Credo in late 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell wins primary 1.6T optical DSP or AEC sockets at a top-two Credo hyperscaler, then Credo's gross margin or revenue growth will decelerate within 2-3 quarters.",
+      "source": "Credo Technology press release on Marvell patent settlement (late 2026) and Seeking Alpha competitive analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes with Credo in high-speed SerDes, Ethernet switching silicon, and optical/copper interconnect solutions across hyperscale data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom bundles Tomahawk switches with proprietary optical or copper interconnect silicon at discounted pricing, then Credo's standalone DSP and retimer win rate will decline within 2-4 quarters.",
+      "source": "Industry competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amphenol competes with Credo in high-speed data center copper cable interconnects and previously settled patent litigation with Credo over AEC technology.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amphenol gains share with passive or active copper interconnects at major hyperscalers, then Credo's AEC unit growth will slow within 2-3 quarters.",
+      "source": "Credo Technology patent settlement disclosures and TIKR / industry reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cadence provides electronic design automation (EDA) software and verification IP used by Credo to design high-speed mixed-signal SerDes and DSP chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cadence delays next-generation 224G SerDes EDA tool support, then Credo's tape-out schedule for 1.6T/3.2T silicon will slip by 1-2 quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Celestica manufactures hyperscale white-box AI switches and server trays in which Credo's retimers, DSPs, and AECs are designed in.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Celestica's hyperscale AI switch ODM shipments accelerate >25% YoY, then Credo's retimer and AEC component orders will increase within 1-2 quarters.",
+      "source": "AI data center ODM supply-chain tracking (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ALAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Astera Labs (expansion candidate) is a pure-play AI connectivity rival competing with Credo in smart retimers, active cables, and PCIe/CXL interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Astera Labs captures primary PCIe Gen6 retimer or active cable sockets in next-gen hyperscale AI servers, then Credo's retimer and AEC market share will face pressure within 2-3 quarters.",
+      "source": "Nasdaq / Seeking Alpha competitive peer analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Semtech (expansion candidate) competes with Credo in high-speed optical and copper signal integrity ICs for 800G and 1.6T data center links.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Semtech wins major 800G/1.6T linear pluggable optics (LPO) or ACC sockets at hyperscalers, then Credo's DSP and AEC attach rate will soften within 2-3 quarters.",
+      "source": "High-speed interconnect industry analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent (expansion candidate) competes with Credo in datacom optical transceivers and silicon photonics as Credo ramps ZeroFlap optics following its 2026 DustPhotonics acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent cuts 800G/1.6T optical transceiver pricing aggressively, then Credo's ZeroFlap optical ramp will experience lower gross margins within 2 quarters.",
+      "source": "Credo DustPhotonics acquisition announcements (2026) and optical networking research (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lumentum (expansion candidate) competes with Credo in high-speed optical transceivers and datacom photonics as Credo expands beyond copper AECs into 1.6T optics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum secures dominant 1.6T optical module share at tier-one cloud providers, then Credo's optical revenue growth will trail its >$600M FY2027 forecast within 2-4 quarters.",
+      "source": "Optical networking sector reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Cisco Systems (expansion candidate) deploys high-speed switching architectures that utilize ecosystem connectivity components such as retimers, optical DSPs, and AECs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cisco's AI Ethernet switch orders from hyperscalers accelerate, then Credo's enterprise and cloud networking IC demand will rise modestly within 2-3 quarters.",
+      "source": "Data center networking industry coverage (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Extreme customer concentration is Credo's defining financial characteristic: in FY2026 (ended May 2, 2026), Customer A accounted for 49% of total revenue ($1,335.0M) and Customer B accounted for 32%, totaling 81% of revenue (versus Customer A at 67% in FY2025). In Q2 FY2027 (ended October 31, 2026), Customer A represented 51% and Customer B represented 21% of quarterly revenue, while Customer A, B, and C represented 53%, 20%, and 19% of accounts receivable respectively as of May 2, 2026. Credo does not name Customer A/B/C in SEC filings due to NDAs, though industry consensus links top buyers to Microsoft, Amazon/AWS, and newer AI cluster builders such as xAI.",
+  "key_risks": [
+    "Extreme customer concentration: top two hyperscale customers represented 81% of FY2026 revenue (49% and 32%) and 72% of Q2 FY2027 revenue (51% and 21%), creating severe quarterly lumpiness if any single deployment pauses.",
+    "Single-source foundry reliance: Credo exclusively uses TSMC in Taiwan for wafer fabrication, exposing supply to geopolitical, capacity allocation, and pricing risks.",
+    "Packaging and assembly bottlenecks: heavy dependence on OSATs Amkor and ASE (plus Taiwan-based testers KYEC and Sigurd) and AEC cable assembler BizLink.",
+    "Technology transition and margin dilution: shifting from high-margin copper AECs toward 1.6T/3.2T optical interconnects (e.g., ZeroFlap optics) creates near-term gross margin headwinds (guided 65%-67% in Q3 FY2027 vs. 67.6% in Q2 FY2027) and pits Credo against entrenched optical incumbents (Marvell, Broadcom, Coherent, Lumentum).",
+    "Competitive and architectural displacement: passive copper DACs, linear pluggable optics (LPO), or co-packaged optics (CPO) adopted by Nvidia or hyperscalers could shrink Credo's AEC addressable market."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:01:38",
+    "seconds": 91
+  }
+}

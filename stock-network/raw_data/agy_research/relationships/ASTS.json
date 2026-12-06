@@ -1,0 +1,96 @@
+{
+  "ticker": "ASTS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "T",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "AT&T is a commercial partner and investor; AT&T and Verizon are among ~60 MNO partners with over $1.2B contracted revenue; AT&T completed a first terrestrial-satellite handoff with AST, Ericsson and Nokia.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AST delays commercial US service beyond end 2026, then AT&T satellite coverage launch slips within 2 quarters.",
+      "source": "AST SpaceMobile 10-K filed 2026-03-02; Q4 2025 earnings (2026-03-02) and Yahoo Finance: AT&T/Verizon back $1.2B",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Verizon is a commercial partner and investor in AST.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AST delays satellite deployment, then Verizon D2D coverage launch slips within 2 quarters.",
+      "source": "AST SpaceMobile 10-K filed 2026-03-02; Q4 2025 earnings call summary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Nokia participated in AT&T/AST handoff test.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If integration issues arise, then AST service testing slips within 2 quarters.",
+      "source": "Search results on AT&T/AST test",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Ericsson participated in AT&T/AST handoff test.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If handoff tests succeed, then commercial roaming starts within 2 quarters.",
+      "source": "Search results on AT&T/AST test",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Vodafone and AST formed the SatCo JV, which formally launched as Satellite Connect Europe on Feb 27, 2026 as the exclusive channel for AST service to European MNOs; Germany satellite operations centre selected.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SatCo Europe milestones slip, then AST European service start slips within 4 quarters.",
+      "source": "Vodafone releases 30 Jun 2025, 7 Nov 2025 and 27 Feb 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RKUNY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Rakuten Mobile partner and investor in Japan (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rakuten launch delays, then AST Japan revenue slips within 4 quarters.",
+      "source": "Named among ~60 MNO partners in AST coverage (Yahoo Finance 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "T-Mobile partners with SpaceX Starlink for T-Satellite, the main direct-to-cell rival to AST's AT&T and Verizon-backed service.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If T-Satellite adds subscribers, then pressure on AT&T/Verizon to launch AST service rises within 2 quarters.",
+      "source": "AST 10-K filed 2026-03-02 (competition: SpaceX Starlink direct-to-cell); Light Reading 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "AST 10-K filed 2026-03-02: 2025 revenue $70.9M (MNO partners and US Government); contracted backlog over $1.2B minimum commercial revenue including a $175M prepayment from STC Group (Saudi, no US ticker); 2025 capex about $407M and 2026 capex guided $350-425M; targets 45-60 satellites by end 2026. Competitor SpaceX Starlink (private) also launches AST satellites on Falcon 9; Blue Origin New Glenn is another launch provider. About 95% of Block 2 BB subsystem IP owned; some components from sole-source suppliers.",
+  "key_risks": [
+    "Launch delays or failure (New Glenn mis-orbit loss)",
+    "FCC modification approval",
+    "Funding and dilution",
+    "Starlink D2C competition",
+    "Sole-source component suppliers"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

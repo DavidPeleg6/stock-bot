@@ -1,0 +1,98 @@
+{
+  "ticker": "CORZ",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CoreWeave leases CORZ's high-density colocation capacity for GPU clusters. It was 100% of colocation revenue in FY2025, and billing capacity reached 485 MW by Q3 2026.",
+      "revenue_exposure": "~100% of CORZ colocation revenue (FY2025 10-K: $65.4M, about 20% of $319.0M total revenue). CRWV is likely a small share of its own cost base, so CORZ is only a small part of CRWV's spend; the CRWV share is unknown.",
+      "strength": "critical",
+      "hypothesis": "If CRWV delays or cuts GPU deployments at CORZ-hosted sites, then CORZ quarterly colocation revenue growth will fall below guidance within 2 quarters.",
+      "source": "CORZ FY2025 10-K; CORZ Q3 2026 earnings release (Nov 2026); CORZ merger termination 8-K (2025-10-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CRWV's all-stock acquisition of CORZ (about $9B, July 2025) was rejected by CORZ shareholders and terminated on 2025-10-30. The commercial leasing relationship continues.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CRWV's credit spreads widen sharply, then CORZ's cost of financing for CRWV-dedicated builds will rise within 1 quarter.",
+      "source": "CORZ 8-K, 2025-10-30; press coverage of the shareholder vote",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Reported AMD partnership for up to 2.5 GW of capacity. The first phase is 15-year leases on about 529 MW of critical IT load, including about 377 MW taken directly by AMD (Pecos and Hunt County, TX; Muskogee, OK) and a separate cloud partner. The reported contracted base revenue is over $14B.",
+      "revenue_exposure": "Immaterial to AMD revenue (<1%). Large for CORZ's future revenue, but I could not confirm the share from a filing.",
+      "strength": "strong",
+      "hypothesis": "If AMD's MI-series accelerator deployments slip, then CORZ's AMD-contracted MW will convert to billing later than scheduled within 2 quarters.",
+      "source": "Secondary press and aggregator coverage (Seeking Alpha, Quartz, W.Media), Nov 2026. I did not verify this against CORZ's 8-K.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Likely supplier of cooling and power infrastructure for the data center conversions. This is an inference from industry practice, not a documented contract.",
+      "revenue_exposure": "unknown, likely well under 1% of VRT revenue",
+      "strength": "weak",
+      "hypothesis": "If VRT lead times for liquid cooling and power gear lengthen, then CORZ conversion milestones will slip within 2 quarters.",
+      "source": "Generic industry coverage; no CORZ filing identified",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Likely supplier of switchgear and transformers for the site builds. This is an inference, not a documented contract.",
+      "revenue_exposure": "unknown, likely well under 1% of ETN revenue",
+      "strength": "weak",
+      "hypothesis": "If ETN switchgear delivery times extend, then CORZ capacity energization will be delayed within 2 quarters.",
+      "source": "Generic industry coverage; no CORZ filing identified",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Indirect link. CORZ hosts NVIDIA GPU clusters owned by CRWV, so NVDA supply and demand drives its tenant's build pace. CORZ does not purchase NVDA hardware directly.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA GPU supply to CRWV tightens, then CORZ's colocation MW ramp will slow within 2 quarters.",
+      "source": "CORZ 10-K description of CRWV GPU hosting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Morgan Stanley is administrative and collateral agent on a $1.125B delayed-draw bridge facility from late Nov 2026, with Goldman Sachs and TD Securities as joint lead arrangers. It funds conversion capex.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If credit markets tighten, then CORZ's further drawdowns will be delayed or repriced within 1 quarter.",
+      "source": "CORZ press release, Nov 2026 (via aggregator summary)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "CRWV was 100% of colocation revenue and about 20% of total FY2025 revenue ($65.4M of $319.0M). Q3 2026 colocation revenue was $215.4M, up from $136.7M in Q2, and was becoming the dominant segment. The reported AMD and cloud-partner leases could diversify the tenant base, but concentration remains high. The remaining revenue is bitcoin self-mining and legacy hosting.",
+  "key_risks": [
+    "Tenant concentration in CRWV, which is itself highly leveraged",
+    "Execution risk on converting sites and bringing power online, with capex of about $985M in Q3 2026",
+    "Heavy debt financing, including the $1.125B bridge facility",
+    "Unverified AMD deal terms, which come only from secondary sources",
+    "Supply-chain lead times for electrical and cooling gear",
+    "Bitcoin price exposure in the legacy mining business",
+    "Q3 2026 net income of $1.2B was driven by non-cash warrant fair-value gains and is not operating income"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:54",
+    "seconds": 33
+  }
+}

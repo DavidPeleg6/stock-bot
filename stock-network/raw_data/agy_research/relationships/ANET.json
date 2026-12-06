@@ -1,0 +1,173 @@
+{
+  "ticker": "ANET",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies high-speed data-center Ethernet switches and EOS software powering Azure cloud and AI training/inference clusters.",
+      "revenue_exposure": "~26% of ANET revenue (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If MSFT slows Azure AI data-center capex growth or shifts meaningfully to white-box switches, then ANET's year-over-year product revenue growth will decelerate by at least 5 percentage points within 2 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies 400G/800G and 1.6T Etherlink Ethernet switches and EOS software for Meta's AI clusters and data centers.",
+      "revenue_exposure": "~16% of ANET revenue (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If META shifts its next-generation AI backend fabric away from branded Arista switches toward ODM white-box designs, then ANET's share of META revenue will decline below 12% within 4 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Broadcom merchant switching silicon (Tomahawk 5/6 and Jericho ASICs) that forms the core hardware engine of ANET's switches; ANET also acquired VeloCloud SD-WAN from AVGO for $300M in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AVGO delays volume shipments of Tomahawk 6 100Tbps switching silicon or raises ASIC pricing, then ANET's 1.6T switch ramp will slip or gross margin will compress below 62% within 2 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026); Arista VeloCloud acquisition release (July 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes in AI data-center backend fabrics, pitting NVDA's InfiniBand and Spectrum-X Ethernet stacks against ANET's open Etherlink 1.6T switches and Ultra Ethernet Consortium standards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVDA Spectrum-X Ethernet adoption outpaces open Ultra Ethernet deployments at tier-2 cloud and enterprise AI clusters, then ANET's AI networking market share will lag consensus targets within 4 quarters.",
+      "source": "Network World & Arista Networks AI Networking Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies high-speed Ethernet switches and EOS Cluster Load Balancing software for Oracle Cloud Infrastructure (OCI) AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ORCL accelerates OCI AI data-center buildouts using multi-vendor GPU/TPU clusters, then ANET's non-MSFT/META cloud titan revenue will grow faster than 20% year-over-year within 2 quarters.",
+      "source": "Arista Networks Customer Case Disclosures & Q2-Q3 2026 Earnings Commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes directly across enterprise campus, data-center switching, and AI networking (Cisco Silicon One and Nexus vs. ANET EOS and Etherlink).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CSCO gains share in hyperscale AI data centers with Silicon One Nexus platforms, then ANET's data-center Ethernet switching share will flatten or decline within 4 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026); Enterprise Networking Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes in data-center and campus networking following HPE's $14B acquisition of Juniper Networks in 2025, combining Juniper QFX/Apstra with HPE Aruba.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPE successfully cross-sells Juniper data-center switching into its enterprise server installed base, then ANET's enterprise/campus revenue growth will slow within 4 quarters.",
+      "source": "SDxCentral & Industry Reports on HPE-Juniper Merger (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Serves as a primary third-party electronics contract manufacturer assembling and testing ANET switching hardware across facilities in Malaysia, Vietnam, and Mexico.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JBL experiences capacity bottlenecks or tariff-related disruptions at its Southeast Asian or Mexican plants, then ANET's product lead times will lengthen and deferred revenue conversion will slow within 1-2 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Serves as a primary third-party contract manufacturer procuring components, assembling, and testing ANET hardware systems prior to EOS software loading.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SANM faces component shortages or factory utilization constraints on high-layer PCBs, then ANET's hardware shipments will face delivery delays within 1-2 quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (filed February 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes indirectly as a leading ODM/EMS builder of 400G/800G/1.6T white-box Ethernet switches and custom AI racks sold directly to hyperscalers like Google and Meta.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers shift a larger share of 800G/1.6T AI leaf-spine deployments to CLS white-box switches, then ANET's hyperscale hardware gross margins will face pricing pressure within 3 quarters.",
+      "source": "Celestica OCP Disclosures & Hyperscale Hardware Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Collaborates with ANET through the Ultra Ethernet Consortium (UEC v1.0) and OCP ESUN rack-scale initiatives to connect AMD Instinct AI accelerators over open Ethernet fabrics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD Instinct GPU deployments gain meaningful share at cloud and neocloud providers, then ANET's open-Ethernet AI backend switch orders will increase within 2-3 quarters.",
+      "source": "Arista Networks & AMD UEC/ESUN Ecosystem Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners on CloudEOS integration with Google Cloud Network Connectivity Center, CloudVision/NDR Packet Mirroring, and frontier AI-enabled software security pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of multi-cloud workloads on Google Cloud accelerates, then ANET's CloudEOS and software/subscription attach rates will expand within 3 quarters.",
+      "source": "Arista Networks Q3 2026 Earnings Call (November 3, 2026); Arista-Google Cloud Solution Briefs",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners to offer Arista CloudEOS and vEOS Router on AWS Marketplace with native AWS Transit Gateway Connect and AWS Cloud WAN Tunnel-less Connect integration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises standardize on AWS Cloud WAN for hybrid-cloud routing, then ANET's virtual CloudEOS licensing revenue will grow alongside enterprise WAN deployments within 3 quarters.",
+      "source": "Arista Networks & AWS Marketplace Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-speed optical DSPs (800G/1.6T) and PAM4 PHYs into the optical transceiver and switching ecosystem used with ANET's high-radix AI switches.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRVL experiences supply constraints on 3nm 1.6T optical DSPs, then hyperscale customer deployments of ANET's 1.6T Ethernet switches will be delayed within 2 quarters.",
+      "source": "OFC Conference & Optical Ecosystem Disclosures (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "ANET exhibits high customer concentration: Microsoft (26%) and Meta Platforms (16%) together accounted for 42% of FY2025 total revenue ($9.006B), up from lower combined shares in prior years, making ANET's growth and order timing highly sensitive to hyperscale AI capex cycles and potential shifts toward white-box networking.",
+  "key_risks": [
+    "Extreme customer concentration with MSFT (26%) and META (16%) representing 42% of FY2025 revenue.",
+    "Single-source/concentrated merchant silicon dependence on Broadcom (Tomahawk/Jericho) for core switching ASICs.",
+    "Gross margin compression from memory and silicon component cost inflation (2026 gross margin guidance held at 62%-64% amid cost pressures) and $6.8B in non-cancellable purchase commitments as of December 31, 2025.",
+    "Intense competition in AI fabrics from Nvidia (InfiniBand and Spectrum-X), white-box ODMs (e.g., Celestica), Cisco, and the combined HPE-Juniper entity.",
+    "Supply chain and geopolitical concentration across outsourced contract manufacturers (Jabil, Sanmina, Foxconn) operating in Malaysia, Vietnam, and Mexico."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:46:45",
+    "seconds": 91
+  }
+}

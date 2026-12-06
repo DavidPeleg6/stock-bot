@@ -1,0 +1,183 @@
+{
+  "ticker": "MKSI",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMAT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MKSI supplies vacuum products, RF power generators, and plasma/reactive gas delivery subsystems essential for AMAT's semiconductor deposition and etch tools.",
+      "revenue_exposure": "<10% of MKSI revenue individually (FY2025 10-K notes no single customer >10%; top 10 customers were 35% of FY2025 revenue, down from ~24% combined AMAT+LRCX in FY2022 prior to Atotech diversification)",
+      "strength": "critical",
+      "hypothesis": "If AMAT's Semiconductor Systems orders decline by >10% YoY in a quarter, then MKSI's Semiconductor end-market revenue will contract by at least 8% YoY within 1-2 quarters.",
+      "source": "MKS Inc. FY2025 Form 10-K (filed February 24, 2026), https://www.sec.gov/edgar/browse/CIK?q=0001049502",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MKSI supplies RF power systems, vacuum pressure measurement, and reactive gas subsystems used inside LRCX's wafer etch and deposition chambers.",
+      "revenue_exposure": "<10% of MKSI revenue individually (FY2025 10-K; top 10 customers totaled 35% of FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If LRCX's NAND and DRAM etch equipment shipments rise by >15% YoY, then MKSI's Semiconductor segment revenue will grow by >10% YoY within 1-2 quarters.",
+      "source": "MKS Inc. FY2025 Form 10-K (filed February 24, 2026), https://www.sec.gov/edgar/browse/CIK?q=0001049502",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MKSI provides vacuum gauges, precision pressure controllers, and optical/photonics components used in semiconductor lithography and patterning tool ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML increases annual EUV and immersion DUV system unit shipments by >15% YoY, then MKSI's vacuum and photonics subsystem orders will increase sequentially within 2 quarters.",
+      "source": "MKS Inc. FY2025 Form 10-K (filed February 24, 2026) & MarketSentiment WFE Ecosystem Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MKSI (via Newport, Spectra-Physics, and Ophir) supplies precision optics, motion control, vibration isolation, and laser subsystems for wafer and PCB inspection tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KLAC's Semiconductor Process Control and PCB Inspection bookings grow >15% YoY, then MKSI's Photonics Solutions revenue will expand by >8% YoY within 2 quarters.",
+      "source": "MKS Inc. FY2025 Form 10-K (filed February 24, 2026) & KLA 2025-2026 ecosystem filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "MKSI supplies Atotech plating chemistries and ESI laser processing tools for advanced packaging (e.g., CoWoS/RDL) and indirectly supplies WFE subsystems into TSMC fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSM increases its CoWoS advanced packaging capacity and annual CapEx by >20% YoY, then MKSI's Electronics & Packaging revenue will grow >15% YoY within 2-3 quarters.",
+      "source": "MKS Inc. Q3 2026 Earnings Call (November 5, 2026) & TrendForce CoWoS Capacity Report (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "MKSI supplies advanced packaging plating chemistries and laser systems, plus indirect WFE chamber subsystems, supporting Intel's leading-edge logic and foundry buildouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If INTC cuts annual foundry CapEx by >15% YoY, then MKSI's Semiconductor and E&P order backlog will soften within 2 quarters.",
+      "source": "MKS Inc. FY2025 Form 10-K (filed February 24, 2026) & Intel 2025-2026 filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "MKSI's Semiconductor and E&P segments supply WFE subsystems for DRAM/NAND upgrades and packaging chemistries/lasers for high-bandwidth memory (HBM) production.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MU accelerates DRAM and HBM CapEx by >20% YoY, then MKSI's Semiconductor revenue will post >10% YoY growth within 2 quarters.",
+      "source": "MKS Inc. Q3 2026 Earnings Release (November 5, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "MKSI (via Atotech) supplies metallization processes, plating chemistries, and surface-finishing equipment used by OSATs like Amkor for RDL and advanced IC substrates.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMKR expands advanced packaging CapEx for its Arizona and Asia facilities by >15% YoY, then MKSI's Electronics & Packaging chemistry equipment sales will rise within 2-3 quarters.",
+      "source": "MKS Inc. Q2/Q3 2026 Earnings Commentary (2026) & Amkor-TSMC Arizona Alliance Announcements (June 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "MKSI (via Atotech) supplies plating chemistries and metallization equipment used in ASE/SPIL's advanced packaging and high-density IC substrate lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASX increases advanced packaging CapEx by >20% YoY, then MKSI's Electronics & Packaging recurring chemistry consumable revenue will increase within 2-4 quarters post-tool install.",
+      "source": "MKS Inc. Q3 2025 & Q3 2026 Earnings Calls (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MKSI (via Spectra-Physics/Newport) and LITE compete in adjacent commercial and industrial laser and photonics markets, though LITE is more focused on optical transceivers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If LITE cuts prices on industrial laser subsystems by >10%, then MKSI's Photonics Solutions gross margin will compress by >50 bps within 2 quarters.",
+      "source": "Hudson Labs & MarketBeat Laser/Photonics Peer Analysis (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AEIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AEIS is MKSI's primary direct competitor in RF power delivery, plasma power, and process control subsystems for semiconductor etch and deposition chambers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AEIS wins a major next-generation RF power design-in at AMAT or LRCX, then MKSI's Semiconductor segment market share and revenue growth will lag AEIS by >300 bps over the following 2-4 quarters.",
+      "source": "MarketBeat Semiconductor Subsystems Peer Comparison (2025-2026) & AEIS/MKSI Form 10-K Filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "COHR competes directly with MKSI's Photonics Solutions division in ultrafast lasers, precision optics, and laser systems for semiconductor and industrial manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If COHR expands industrial laser capacity and cuts lead times by >20%, then MKSI's Photonics Solutions order growth will decelerate within 2 quarters.",
+      "source": "KoalaGains & MarketBeat Photonics Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VATTF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "VAT Group competes alongside MKSI in high-precision vacuum chamber infrastructure (vacuum valves vs. MKSI's vacuum measurement and pressure control) for WFE OEMs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VATTF bundles vacuum valves with integrated pressure-control sensors for WFE OEMs, then MKSI's vacuum subsystem attach rate will face margin pressure within 3-4 quarters.",
+      "source": "Comparably & FinancialContent Semiconductor Vacuum Peer Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ENTG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ENTG overlaps with MKSI in specialty chemicals, advanced materials, and process solutions for semiconductor fabrication and advanced packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ENTG gains share in advanced packaging wet chemistries at major Asian fabs, then MKSI's Electronics & Packaging chemistry growth will slow within 2-3 quarters.",
+      "source": "MarketBeat Semiconductor Materials & Subsystems Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TOELY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tokyo Electron is a major global WFE OEM alongside AMAT and LRCX that procures vacuum, gas delivery, and RF subsystems from MKSI for etch and deposition tools.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TOELY raises its fiscal-year WFE sales guidance by >15%, then MKSI's Semiconductor segment bookings will increase by >10% within 1-2 quarters.",
+      "source": "MKS Inc. Investor & Semiconductor Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per MKS Inc.'s FY2025 Form 10-K (filed February 24, 2026), its top ten customers accounted for 35% of net revenues in FY2025 (up from 32% in FY2024 and 30% in FY2023), while no single customer accounted for greater than 10% of net revenues in 2023, 2024, or 2025—reflecting revenue diversification following the Atotech acquisition despite continued reliance on major WFE OEMs like Applied Materials and Lam Research.",
+  "key_risks": [
+    "Substantial consolidated indebtedness and debt-service obligations stemming from the Atotech acquisition, limiting financial flexibility and creating refinancing/interest-rate exposure.",
+    "Heavy exposure to cyclical semiconductor WFE spending and concentrated OEM customer order patterns (top 10 customers represent 35% of FY2025 revenue).",
+    "Geopolitical, tariff, and export-control risks affecting China and broader Asia operations, including U.S.-China trade restrictions and retaliatory tariffs on equipment and component sourcing.",
+    "Sole-source and limited-source supplier dependencies for specialized components and raw materials, risking production bottlenecks and margin compression during demand surges."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:08:02",
+    "seconds": 121
+  }
+}

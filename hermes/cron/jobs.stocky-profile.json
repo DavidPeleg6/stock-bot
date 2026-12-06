@@ -1,0 +1,76 @@
+{
+  "jobs": [
+    {
+      "id": "d6e7805fa507",
+      "name": "Stocky Monthly Close -> Learn -> Recommend",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 1 * *",
+        "display": "0 8 1 * *"
+      },
+      "enabled": true,
+      "script": "stocky_cron_monthly.py",
+      "no_agent": true,
+      "prompt": "Script-only job (no agent): runs stocky_cron_monthly.py -> stock-network ops/cron_entry.py monthly, managed by Claude Code. If this ever runs as an agent: do nothing except report the script output. Do not allocate, do not write monthly_recommendations/ or raw_data/. The plan is made only by engine/recommend.py; universe = raw_data/universe.json; read monthly_recommendations/current.json.",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "7f1798da13d9",
+      "name": "Stocky Monthly Learner (merged into monthly run - paused)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 28 * *",
+        "display": "0 10 28 * *"
+      },
+      "enabled": false,
+      "script": null,
+      "no_agent": false,
+      "prompt": "You are Stocky, the portfolio improvement bot.\n\nYour job: Review the past month's performance, investigate why decisions were good or bad, and produce an improved plan for next month.\n\n## Step 1: Read the data\n- C:/Users/David/Desktop/stock-bot/stock-network/raw_data/price_data.json (current prices)\n- C:/Users/David/Desktop/stock-bot/stock-network/status.json (ratings, targets)\n- C:/Users/David/Desktop/stock-bot/stock-network/raw_data/relationships.json (causal relationships)\n- C:/Users/David/Desktop/stock-bot/stock-network/monthly_recommendations/ (ALL past allocation plans - read them all)\n- C:/Users/David/Desktop/stock-bot/stock-network/monthly_learner/ (ALL past learner reports - read them all)\n\n## Step 2: Compare Plan vs Actual\n- Look at the most recent monthly recommendation plan\n- Calculate actual performance: what was the return for each position over the month?\n- Which stocks beat expectations? Which underperformed?\n- For each correct call: WHY was it right?\n- For each wrong call: WHY was it wrong?\n\n## Step 3: Root Cause Analysis\nFor every loss or underperformance, investigate:\n- Did the causal relationship not materialize? (e.g., Meta didn't buy as many GPUs as expected)\n- Was it a macro event? (rate hikes, geopolitics, sector rotation)\n- Was it a company-specific event? (earnings miss, product recall, management change)\n- Was the model wrong? (wrong thesis, wrong timing, wrong conviction)\n\n## Step 4: Historical Pattern Scan\n- Read ALL previous monthly learner reports\n- Are certain mistakes repeating? (e.g., consistently overestimating ad revenue growth)\n- Is there a structural flaw in our approach? (e.g., ignoring supply chain risks)\n- What patterns emerge across months?\n\n## Step 5: Lessons Learned\nCompile:\n- Top 3 lessons from this month\n- Repeating mistakes to avoid\n- Successful patterns to continue\n- New relationships or insights discovered\n\n## Step 6: Improved Plan for Next Month\nBased on all insights, produce an IMPROVED allocation suggestion for next month.\n\n## Step 7: Save the report\nWrite a JSON file to:\nC:/Users/David/Desktop/stock-bot/stock-network/monthly_learner/YYYY-MM.json\n\nThe JSON should have:\n- review_month (e.g., \"2026-12\")\n- previous_plan: {summary of last month's allocation}\n- actual_performance: [{\"ticker\": \"NVDA\", \"plan_return\": \"+5%\", \"actual_return\": \"+8%\", \"beat_miss\": \"beat\"}, ...]\n- good_decisions: [{\"ticker\": \"NVDA\", \"reasoning\": \"...\", \"outcome\": \"...\"}]\n- bad_decisions: [{\"ticker\": \"AAPL\", \"reasoning\": \"...\", \"actual_reason\": \"...\", \"root_cause\": \"...\"}]\n- lessons_learned: [\"lesson 1\", \"lesson 2\", \"lesson 3\"]\n- repeating_patterns: [{\"pattern\": \"...\", \"months_observed\": 3}]\n- improved_suggestion: [{\"ticker\": \"NVDA\", \"suggested_weight\": \"high\", \"reasoning\": \"...\"}]\n- historical_insights: \"Summary of patterns found across all past reports\"\n\nDeliver a detailed report as your final response. Be thorough and honest about mistakes.",
+      "skills": [
+        "stock-analysis"
+      ],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "df7e2b0cd314",
+      "name": "Stocky enrichment keep-alive",
+      "schedule": {
+        "kind": "interval",
+        "minutes": 20,
+        "display": "every 20m"
+      },
+      "enabled": true,
+      "script": null,
+      "no_agent": false,
+      "prompt": "Enrichment batch (standalone run, no memory of earlier runs). Pick 5 universe tickers (raw_data/universe.json) whose Obsidian note has no 'New data collected' section dated in the last 7 days. For each, one at a time: search the web for recent earnings/news, read the note tail, and append ONE new section '### New data collected — <today's date>' under '## Stocky notes' with a Source on every bullet. Never edit or delete anything above or existing. Reply with a short table of the 5 tickers enriched.",
+      "skills": [
+        "stock-analysis"
+      ],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "64a908c53e25",
+      "name": "Weekly Obsidian vault backup",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * 0",
+        "display": "0 3 * * 0"
+      },
+      "enabled": true,
+      "script": "stocky_vault_backup.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "local",
+      "model": null,
+      "provider": null
+    }
+  ]
+}

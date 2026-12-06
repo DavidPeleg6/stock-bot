@@ -1,0 +1,127 @@
+{
+  "ticker": "PTC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "SBGSY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Schneider Electric agreed (Oct 2026) to acquire PTC for $205/share cash (~$22.6B equity, EV ~$23.7B, 42% premium); close expected by Q3 2027 subject to PTC shareholder and regulatory approvals.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If PTC shareholders and regulators approve the deal, then PTC delists and trades at $205 by Q3 2027; if antitrust review extends beyond Q3 2027, the spread widens.",
+      "source": "Schneider Electric/PTC announcement 2026-10-05 (evertiq, robotics247, verdict.co.uk); PTC FY2026 10-K filed 2026-11-20",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Autodesk named as competitor in enterprise CAD and PLM; Autodesk dropped a 2025 pursuit of PTC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Autodesk Fusion/Vault win large manufacturing accounts from Creo/Windchill, then PTC ARR growth falls below 7% within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition); Digital Engineering 24/7 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dassault Systemes named as competitor in enterprise CAD and PLM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dassault's 3DEXPERIENCE wins large OEM PLM migrations, then PTC Windchill new bookings decline within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens AG named as competitor in CAD/PLM and ALM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens Xcelerator wins large PLM replacements, then PTC Windchill bookings fall within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM named as ALM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM bundles Engineering Lifecycle Management at lower prices, then PTC Codebeamer/ALM growth slows within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP named as service lifecycle management (SLM) competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP bundles field-service management into S/4HANA deals, then PTC ServiceMax new bookings slow within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named as SLM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle wins large service-management deals, then PTC ServiceMax new bookings slow within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft (Dynamics field service) named as SLM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft bundles Dynamics 365 Field Service with Copilot, then PTC ServiceMax growth slows within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce named as SLM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce Field Service wins manufacturers' service transformations, then PTC ServiceMax bookings fall within 4 quarters.",
+      "source": "PTC FY2026 10-K filed 2026-11-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "PTC connected Onshape to NVIDIA Isaac Sim (announced at GTC March 2026) for design-to-robotics simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Isaac Sim integration drives Onshape adoption in robotics, then Onshape ARR growth exceeds company average within 4 quarters.",
+      "source": "PTC press release via Nasdaq 2026-03 (GTC)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "10-K excerpts show no named customer concentration; revenue is diversified across industrial/manufacturing customers and channel partners. FY2026 (Sep 30, 2026) revenue was flat (-2% constant currency) after divesting Kepware and ThingWorx (to TPG, private) in Q2 FY26; ~50% of revenue in non-USD currencies. Also named competitors: IFS (non-US), Jama Software (private).",
+  "key_risks": [
+    "Pending Schneider Electric acquisition (regulatory/shareholder approval, deal break)",
+    "Large-contract renewal timing lumpiness in license revenue",
+    "SaaS transition",
+    "Competition from Siemens, Dassault, Autodesk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

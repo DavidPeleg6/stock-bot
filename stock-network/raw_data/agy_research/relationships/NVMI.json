@@ -1,0 +1,72 @@
+{
+  "ticker": "NVMI",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "KLAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KLA named as primary competitor in CD, thin films and chemical metrology/process control.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KLA launches a competing integrated-metrology tool and wins a GAA CMP slot, then Nova's logic metrology orders fall within 4 quarters.",
+      "source": "Nova 2025 Form 20-F filed 2026-02-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ONTO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Onto Innovation named as primary competitor in metrology, including advanced packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Onto wins a leading foundry's advanced-packaging metrology qualification over Nova WMC, then Nova's advanced-packaging revenue growth slows within 4 quarters.",
+      "source": "Nova 2025 Form 20-F filed 2026-02-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ASML named as process-equipment maker that develops or acquires in-situ sensors and metrology (e.g., Berliner Glas, HMI).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ASML expands in-line metrology bundling with litho tools, then Nova's overlay-adjacent metrology share is pressured within 8 quarters.",
+      "source": "Nova 2025 Form 20-F filed 2026-02-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lam Research named as process-equipment maker that may develop or acquire in-situ sensors and metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lam integrates in-chamber metrology widely, then demand for Nova's stand-alone etch/CMP metrology softens within 8 quarters.",
+      "source": "Nova 2025 Form 20-F filed 2026-02-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied Materials named as process-equipment maker that may develop or acquire in-situ metrology; also a PEM partner/channel for integrated metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Applied expands integrated-metrology offerings in CMP/deposition, then Nova's integrated-metrology share declines within 8 quarters.",
+      "source": "Nova 2025 Form 20-F filed 2026-02-17 (Competition; PEM agreements risk factor)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Nova Ltd (Israel) 2025 Form 20-F filed 2026-02-17: five largest customers = 52% / 53% / 51% of revenue in 2023 / 2024 / 2025, individual range 6-23% in 2025. Q4 2025 call: 3 customers and 4 territories each >=10% of product revenue (4 customers at Q2 2025; 4 customers and 5 regions in Q1 2026). 2025 revenue $880.6M (+31%); management expects >$1B in 2026; Q3 2026 revenue $287.8M. Product revenue ~75% logic/foundry, ~25% memory. The 20-F does not name customers; TSM/INTC edges are inference-grade (low confidence) and Samsung (not US-listed ordinary) and SK Hynix/Micron were not confirmed. Q3 2026 call cited a significant order from an unnamed major memory customer for 2027. TSMC/Intel edges removed as inference: customers are unnamed in the 20-F (leading foundry/logic/memory customers only); Intel is cited as an early client/investor by an aggregator only.",
+  "key_risks": [
+    "Customer concentration (top 5 = ~51%)",
+    "China export-control exposure",
+    "Semiconductor capex cyclicality",
+    "PEM competition (ASML/Lam/AMAT) and KLA/Onto in advanced packaging"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

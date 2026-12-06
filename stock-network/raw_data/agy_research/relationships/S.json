@@ -1,0 +1,116 @@
+{
+  "ticker": "S",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named primary endpoint security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CrowdStrike's net new ARR growth stays above 20% while SentinelOne's falls below 15%, then SentinelOne loses share in the next 2 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in endpoint/XDR and SIEM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto bundles Cortex XSIAM into platform deals, then SentinelOne Singularity AI SIEM win rate declines within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Defender named as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft E5 bundling expands, then SentinelOne mid-market net new ARR slows within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Carbon Black and Symantec (Broadcom) are named legacy competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom reduces Carbon Black support, then SentinelOne displacement wins rise within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco (with Splunk) named competitor in SIEM/XDR.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Splunk-Cisco XDR bundles expand, then SentinelOne AI SIEM deals slow within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wiz (acquired by Google Cloud) named cloud security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud bundles Wiz with commits, then SentinelOne cloud security wins decline within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Google Threat Intelligence is used in SentinelOne's Wayfinder MDR; Google Cloud can host the platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud Marketplace listings expand, then SentinelOne marketplace bookings rise within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ESTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Elastic named in SIEM/security analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Elastic security wins grow, then SentinelOne Data Lake adoption slows within 4 quarters.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS (including GovCloud) is the primary hosting provider for the Singularity platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a multi-hour regional outage, then SentinelOne discloses service degradation within the same quarter.",
+      "source": "SentinelOne FY2026 10-K filed 2026-03-19 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "SentinelOne FY2026 (Jan 31 2026) revenue $1,001.3M (+22%). The 10-K says it does not depend on any single end customer; XBRL tags show Channel Partners A, B, C above 10% of revenue or receivables, unnamed. 39% of revenue is outside the US. Acquired Prompt Security and Observo AI (Sep 2025; private).",
+  "key_risks": [
+    "Competition from CrowdStrike, Microsoft, Palo Alto",
+    "Channel partner concentration (unnamed)",
+    "AWS dependence",
+    "Net losses"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

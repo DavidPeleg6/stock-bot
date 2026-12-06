@@ -1,0 +1,217 @@
+{
+  "ticker": "ALAB",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Astera Labs supplies Scorpio fabric switches, Aries/Taurus signal conditioning, and optical solutions to AWS under a commercial warrant agreement.",
+      "revenue_exposure": "unknown (part of >70% top end-customer or ~86% top-3 end-customers in FY2025 10-K; warrant vests up to $6.5B cumulative purchases through Feb 2033)",
+      "strength": "critical",
+      "hypothesis": "If Amazon accelerates AWS Trainium and custom AI rack deployments, then Astera Labs quarterly Scorpio and Aries revenue and warrant-vesting volume will increase within 1-2 quarters.",
+      "source": "Astera Labs FY2025 Form 10-K (filed Feb 20, 2026) and Amazon Warrant Disclosures (https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Astera Labs supplies Aries PCIe/CXL retimers and Scorpio fabric switches for Nvidia Hopper/Blackwell platforms and serves as an inaugural NVLink Fusion partner for custom rack-scale connectivity.",
+      "revenue_exposure": "unknown (major contributor within ~86% top-3 end-customer concentration in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Nvidia shifts a higher share of next-generation Rubin rack architectures exclusively to proprietary NVLink without third-party retimers, then Astera Labs PCIe retimer attach rates per GPU will decline within 2-4 quarters.",
+      "source": "Nvidia NVLink Fusion Announcement (May 2025) & Astera Labs Custom Connectivity Release (Dec 2025) (https://www.nvidia.com, https://www.asteralabs.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Astera Labs supplies Aries retimers, Scorpio X-Series fabric switches, and Leo CXL memory controllers for Microsoft Azure AI clusters and M-Series memory-expanded VMs.",
+      "revenue_exposure": "unknown (analyst-cited hyperscaler end-customer within top-tier revenue concentration)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases Azure AI capex and M-Series CXL VM deployments, then Astera Labs Leo and Scorpio revenue will expand sequentially within 2 quarters.",
+      "source": "Astera Labs Azure CXL Deployment & Q3 2026 Earnings Commentary (Nov 2026) (https://www.asteralabs.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Astera Labs supplies PCIe retimers and AI fabric switches to Meta for dense GPU clusters and collaborates on the UALink board for open scale-up interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta expands open-standards UALink and PCIe Gen 6 AI cluster deployments, then Astera Labs Scorpio switch adoption at Meta will rise within 2-3 quarters.",
+      "source": "Astera Labs UALink Consortium & Hyperscaler Coverage (2025-2026) (https://www.asteralabs.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Astera Labs collaborates with Google as fellow UALink board members to standardize low-latency AI accelerator scale-up interconnects alongside potential hyperscaler connectivity deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google adopts UALink-compliant third-party fabric switches in future TPU or GPU pods, then Astera Labs addressable switch TAM at Google will expand within 4 quarters.",
+      "source": "UALink Consortium Board Announcements & Astera Labs Press Releases (2025-2026) (https://www.asteralabs.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates all of Astera Labs' integrated circuits as its sole-source wafer foundry partner under a fabless model.",
+      "revenue_exposure": "unknown (<1% of TSM revenue; 100% of ALAB wafer fabrication)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences advanced-node wafer capacity constraints or price hikes, then Astera Labs gross margins or product lead times will compress within 1-2 quarters.",
+      "source": "Astera Labs FY2025 Form 10-K (filed Feb 20, 2026) (https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides IC assembly, advanced packaging, and final testing services for Astera Labs connectivity silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor faces advanced packaging bottlenecks for high-pin-count switches, then Astera Labs Scorpio X-Series shipment volumes will be delayed within 1-2 quarters.",
+      "source": "Astera Labs FY2025 Form 10-K (filed Feb 20, 2026) (https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding provides IC assembly, packaging, and testing services alongside Amkor for Astera Labs products.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE expands advanced packaging capacity in Taiwan for AI networking ICs, then Astera Labs will be able to scale Scorpio and Aries 7 unit deliveries with shorter lead times within 2 quarters.",
+      "source": "Astera Labs FY2025 Form 10-K (filed Feb 20, 2026) (https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Astera Labs partners with AMD to validate Scorpio fabric switches and Leo CXL memory controllers with AMD Instinct GPUs and EPYC CPUs and co-develops UALink standards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD gains data center GPU market share with Instinct accelerators in 2026-2027, then Astera Labs non-Nvidia Scorpio and Leo attach revenue will grow within 2-3 quarters.",
+      "source": "Astera Labs AMD Advancing AI Interoperability Showcase (2025-2026) (https://www.asteralabs.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Astera Labs collaborates with Intel on Xeon platform interoperability for Aries PCIe retimers and Leo CXL memory controllers and aligns on CXL/UALink standards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel accelerates enterprise Xeon server upgrades supporting CXL 3.x memory pooling, then Astera Labs Leo E-Series and P-Series controller sales will increase within 2-4 quarters.",
+      "source": "Astera Labs Leo CXL & UALink Ecosystem Releases (2025-2026) (https://www.asteralabs.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Astera Labs validates Micron DDR5 RDIMMs and CXL memory modules for interoperability with Astera Labs Leo CXL Smart Memory Controllers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron ramps high-capacity CXL-attached memory modules for AI inference servers, then Astera Labs Leo controller attach demand will rise within 2-3 quarters.",
+      "source": "Micron & Astera Labs CXL/DDR5 Interoperability Validation Releases (2025-2026) (https://www.micron.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Celestica acts as a contract manufacturing partner assembling rack-scale AI systems for hyperscalers that incorporate Astera Labs connectivity chips.",
+      "revenue_exposure": "unknown (ALAB invoices manufacturing partners/ODMs directly; top direct customer was 53% of Q3 2026 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers shift AI rack assembly orders toward Celestica, then Astera Labs direct invoiced revenue through ODM/EMS channels will reflect that allocation shift within 1 quarter.",
+      "source": "Astera Labs Q3 2026 Form 10-Q (filed Nov 3, 2026) & FY2025 Form 10-K (https://www.sec.gov)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes directly against Astera Labs in PCIe Gen 5/6/7 retimers, PCIe fabric switches (ExpressFabric vs. Scorpio), and hyperscale AI rack connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom wins a major hyperscaler PCIe Gen 6 switch socket over Scorpio, then Astera Labs sequential switch revenue growth and gross margin will decelerate within 2-3 quarters.",
+      "source": "Broadcom ExpressFabric & Astera Labs Competitive Filings/Analysis (2025-2026) (https://www.broadcom.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell competes with Astera Labs in high-lane-count PCIe 6.0 switches (Structera vs. Scorpio), signal conditioning, and custom hyperscaler connectivity silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell scales Structera PCIe 6.0 switch production at shared hyperscalers, then Astera Labs will face pricing pressure and lower Scorpio gross margins within 2-4 quarters.",
+      "source": "Industry Competitive Reports & Astera Labs 10-K Risk Factors (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Credo Technology Group competes directly with Astera Labs in PCIe retimers, Active Electrical Cables (AECs vs. Taurus), and optical data center connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Credo reports accelerating AEC or PCIe retimer market share at hyperscalers, then Astera Labs Taurus and Aries revenue growth will moderate within 1-2 quarters.",
+      "source": "Credo & Astera Labs Connectivity Market Coverage (2025-2026) (https://www.investing.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RMBS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rambus competes with Astera Labs in CXL memory controllers and high-speed server memory interface silicon (vs. Leo).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rambus captures leading design wins for CXL 3.x memory expansion controllers at major server OEMs, then Astera Labs Leo market share will be constrained within 3-4 quarters.",
+      "source": "CXL Memory Interface Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Synopsys supplies EDA design tools and interface verification IP supporting Astera Labs' cloud-based PCIe, CXL, and UALink silicon tapeouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Synopsys delays next-generation PCIe 7.0 or UCIe verification IP updates, then Astera Labs Aries 7 tapeout timelines could slip by 1-2 quarters.",
+      "source": "Synopsys Cloud EDA Case Study & Industry Reporting (2025-2026) (https://www.synopsys.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Astera Labs joined Arm Total Design in October 2025 to pair its PCIe, CXL, Ethernet, and UALink connectivity with Arm Neoverse Compute Subsystems for custom AI SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers accelerate custom Arm Neoverse CSS chiplet deployments in 2026-2027, then Astera Labs custom connectivity design wins will increase within 2-4 quarters.",
+      "source": "Astera Labs Joins Arm Total Design Press Release (Oct 2025) (https://www.asteralabs.com)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Astera Labs exhibits extreme customer concentration on both an end-customer and direct-invoiced basis. Per its FY2025 Form 10-K (filed Feb 20, 2026, full-year revenue $852.5M), one end customer accounted for >70% of FY2025 revenue and the top three end customers combined represented ~86% of total revenue. On a direct-invoiced basis (which includes hyperscalers and their ODM/EMS manufacturing partners), the Q3 2026 Form 10-Q (filed Nov 3, 2026, record quarterly revenue $584.9M) disclosed that the largest direct customer accounted for 53% of Q3 2026 revenue, up from 27% in Q3 2025. Additionally, Amazon holds performance-based warrants for 3,262,299 shares tied to up to $6.5B in cumulative purchases through Feb 2033, creating a ~200 bps quarterly gross margin accounting headwind as tranches vest.",
+  "key_risks": [
+    "Extreme customer concentration: >70% of FY2025 revenue from a single end customer and 53% of Q3 2026 revenue from a single direct customer creates severe revenue vulnerability if an anchor hyperscaler insources connectivity or shifts architecture.",
+    "Proprietary scale-up displacement: Nvidia's NVLink or hyperscaler custom interconnects could bypass standards-based PCIe/CXL/UALink retimers and switches in future rack-scale AI generations.",
+    "Intensifying competition in switches and retimers: Broadcom (ExpressFabric), Marvell (Structera), and Credo (AECs/retimers) are aggressively targeting Astera Labs' Scorpio fabric switch and Aries retimer margins.",
+    "Sole-source foundry and concentrated OSAT dependence: Relying 100% on TSMC for wafer fabrication and primarily on Amkor and ASE for packaging/testing exposes Astera Labs to geopolitical, capacity, and pricing risks in Taiwan and Asia.",
+    "Warrant-related gross margin dilution: Vesting of Amazon's $6.5B purchase-linked warrant reduces recognized transaction prices and creates ongoing gross margin headwinds."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:02:07",
+    "seconds": 102
+  }
+}

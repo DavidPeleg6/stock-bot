@@ -1,0 +1,217 @@
+{
+  "ticker": "STM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies custom optical and 3D-sensing components, imaging, analog, and power ICs for Apple devices, with active discussions to become a second-source iPhone LiDAR supplier.",
+      "revenue_exposure": "17.7% of STM revenue (FY2025 Form 20-F, up from 14.5% in 2024)",
+      "strength": "critical",
+      "hypothesis": "If Apple qualifies STM as a second-source LiDAR supplier for the next iPhone cycle, then STM Personal Electronics revenue will grow at least 10% year-over-year within 4 quarters of mass production.",
+      "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026); Investing.com LiDAR supply chain reports (early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies high-bandwidth connectivity, mixed-signal, MCU, and power ICs for AWS cloud and AI data center infrastructure under a multi-year commercial agreement backed by warrants for up to 24.8M STM shares.",
+      "revenue_exposure": "~5-9% of STM revenue implied as AI data center revenue scales toward ~$1.3B in 2026 (exact AWS share undisclosed; unknown)",
+      "strength": "strong",
+      "hypothesis": "If AWS accelerates AI data center rack deployments using STM power and connectivity silicon, then STM Communications Equipment and Computer Peripherals (CECP) revenue will expand by over $300M within 4 quarters.",
+      "source": "STMicroelectronics Press Release & AWS Commercial Agreement Announcement (Feb 2026); Q3 2026 Earnings Release (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Silicon Carbide (SiC) power MOSFETs/dies and automotive ICs for EV traction inverters, though 2025 volumes were pressured by a Tesla SiC reset and shift from modules to lower-ASP dies.",
+      "revenue_exposure": "unknown (disclosed as Top-10 customer in FY2025 Form 20-F; individual % not broken out)",
+      "strength": "strong",
+      "hypothesis": "If Tesla increases EV deliveries by more than 15% year-over-year while transitioning back toward higher-content SiC modules, then STM Automotive segment gross margin will expand by at least 100 bps within 2 quarters.",
+      "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026); Market analysis on Tesla SiC volume reset (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Co-develops 800 VDC-to-12V/6V GaN and SiC power conversion reference architectures, gate drivers, and STM32 controllers for NVIDIA gigawatt-scale AI data center racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA's 800 VDC rack architecture reaches volume deployment in hyperscale AI clusters, then STM data center power IC bookings will increase by at least 25% within 4 quarters.",
+      "source": "STMicroelectronics 800 VDC Power Portfolio Press Release (Mar 2026); NVIDIA 800 VDC Ecosystem Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Purchases external wafer foundry capacity on advanced embedded non-volatile memory (eNVM) and FinFET nodes to supplement internal fabs for STM32 microcontrollers and mixed-signal ICs.",
+      "revenue_exposure": "unknown (immaterial share of TSM total revenue)",
+      "strength": "strong",
+      "hypothesis": "If STM shifts a higher mix of high-performance 18nm-class and eNVM STM32 MCUs to external foundries during the 2026-2027 recovery, then STM wafer outsourcing costs will rise and capex intensity will decline within 3 quarters.",
+      "source": "STMicroelectronics STM32 Unified Platform & Foundry Strategy Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in automotive microcontrollers, radar, and analog/power ICs while also acquiring NXP's automotive and industrial MEMS sensor business for up to $950M in a deal closed February 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM successfully cross-sells the acquired NXP automotive safety MEMS sensors alongside its Stellar MCUs, then STM Analog, MEMS & Sensors (AM&S) automotive revenue share will increase by at least 150 bps within 6 quarters.",
+      "source": "STMicroelectronics & NXP MEMS Acquisition Closing Press Releases (Feb 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head in automotive Silicon Carbide (SiC) power semiconductors (STM vs. onsemi EliteSiC) and the 150mm-to-200mm SiC wafer manufacturing transition for EV traction inverters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If onsemi achieves 200mm SiC wafer cost parity ahead of STM's Catania campus ramp, then STM SiC gross margins will underperform management targets by 100-200 bps within 4 quarters.",
+      "source": "Yole Group SiC Market Reports & Industry Competitive Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Purchases critical lithography systems and services from ASML to equip European 200mm and 300mm wafer fabs (including Crolles) for FD-SOI, analog, and power semiconductor production.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM accelerates 300mm fab expansion or capacity reshaping capex above $2.5B annually, then ASML's European mainstream lithography order intake will see a measurable uptick within 2 quarters.",
+      "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026); European Chips Act & ASML Ecosystem Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Procures wafer fabrication etch, deposition, and cleaning equipment from Lam Research for STM's front-end automotive, industrial, and power-discrete manufacturing lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STM cuts annual capital expenditure by more than 20% due to fab underutilization, then Lam Research's European IDM equipment shipments will soften sequentially within 2 quarters.",
+      "source": "STMicroelectronics Manufacturing Disclosures & Semiconductor Equipment Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Uses Amkor Technology for outsourced semiconductor assembly and test (OSAT) services to support complex packaging across automotive, industrial, and consumer ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STM's quarterly net revenues rebound above $4.1B as guided for Q4 2026, then Amkor's automotive and industrial packaging utilization will improve sequentially within 1-2 quarters.",
+      "source": "STMicroelectronics Q3/Q4 2026 Outlook (Oct 2026); OSAT Industry Packaging Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Relies on ASE Technology Holding as a key OSAT partner for backend assembly, advanced packaging, and testing capacity supplementing STM's internal backend plants.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STM experiences backend capacity bottlenecks during the 2026-2027 industrial and automotive restocking cycle, then ASE's European-customer OSAT revenue will grow faster than its corporate average within 2 quarters.",
+      "source": "ASE Group Expansion & OSAT Industry Reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Licenses Cadence electronic design automation (EDA) software and IP to design and verify advanced STM32 microcontrollers, automotive SoCs, and mixed-signal ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STM expands R&D headcount and accelerates next-generation 18nm FD-SOI and AI-enabled MCU tape-outs, then Cadence's European EDA recurring contract renewals will grow within 4 quarters.",
+      "source": "Design-Reuse & Cadence EDA Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partners on integrating STM32 microcontrollers and hardware security elements with Microsoft Azure IoT and Azure RTOS for connected industrial and consumer edge devices.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If enterprise adoption of Microsoft Azure IoT edge architectures stalls, then STM's wireless and connected STM32 MCU design-win velocity will face minor headwinds within 4 quarters.",
+      "source": "STMicroelectronics & Microsoft Azure IoT Ecosystem Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MBLY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serves as Mobileye's long-standing strategic manufacturing and co-development partner for the EyeQ ADAS SoC family (including EyeQ5 and EyeQ6) across 230M+ vehicles.",
+      "revenue_exposure": "unknown (disclosed as Top-10 customer in FY2025 Form 20-F; individual % not broken out)",
+      "strength": "strong",
+      "hypothesis": "If Mobileye's EyeQ6 High and SuperVision ADAS shipments miss full-year guidance by more than 15%, then STM's Microcontrollers & Digital ICs segment revenue will experience a 2-4% drag within 2 quarters.",
+      "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026); Mobileye SEC Filings & EyeQ6 Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Joint venture partner on the stalled €7.5B Crolles, France 300mm FD-SOI 'Liberty Project' fab, where GF scaled back participation in 2025-2026 and drew French Cour des comptes scrutiny in April 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If French and EU regulators claw back or restructure the €2.9B Crolles state aid package due to GF's scale-back, then STM will face higher net capex or impairment charges on Crolles Phase 2 within 4 quarters.",
+      "source": "French Cour des comptes Audit Report & Industry Coverage (Apr 2026); GlobalFoundries/STM Crolles Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary European IDM rival across automotive semiconductors (#1 global share at ~12.8%), microcontrollers (#1 overall at 23.2% share), and SiC/GaN power semiconductors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon gains over 100 bps of automotive MCU or SiC share in China and Europe, then STM's Automotive revenue growth will lag Infineon's ATV segment growth over the subsequent 4 quarters.",
+      "source": "Infineon TechInsights/Omdia Market Share Disclosures (2025-2026); STM Competitive Filings (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major global competitor in analog, power management, and embedded processing/MCUs, where TI's 300mm analog fab cost structure pressures STM's industrial and automotive margins.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Texas Instruments aggressively cuts analog and general-purpose MCU pricing to fill new 300mm fab capacity, then STM's gross margin recovery toward 39-40% will stall within 3 quarters.",
+      "source": "Omdia Analog & MCU Market Share Reports; TI & STM 2025-2026 Investor Presentations",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Long-standing Top-10 customer for custom silicon ASICs and MEMS-based thermal inkjet printhead components.",
+      "revenue_exposure": "unknown (disclosed as Top-10 customer in FY2025 Form 20-F; individual % not broken out)",
+      "strength": "moderate",
+      "hypothesis": "If HP Inc. Printing segment hardware and supplies volumes decline by more than 5% year-over-year, then STM's legacy MEMS and custom ASIC printhead revenue will contract within 2 quarters.",
+      "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "High customer concentration: per STM's FY2025 Form 20-F (filed Feb 26, 2026), its top 10 customers accounted for approximately 81% of total net revenues (up from ~79% in 2024), led by Apple at 17.7% (up from 14.5% in 2024 and 12.3% in 2023), plus two distributor customers each exceeding 10% of revenue. Other disclosed Top-10 OEM customers include Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla, and Vitesco.",
+  "key_risks": [
+    "Severe customer concentration with Apple at 17.7% of FY2025 revenue and top 10 customers at ~81%, creating vulnerability to single-OEM product transitions or second-sourcing.",
+    "Automotive EV/SiC demand volatility and ASP compression, exemplified by the 2025 Tesla SiC volume reset and shift from modules to dies amid intense competition from onsemi and Infineon.",
+    "Execution and subsidy risk on European manufacturing footprint reshaping, including the stalled Crolles JV with GlobalFoundries scrutinized by the French Cour des comptes in April 2026 and ongoing restructuring/phase-out charges ($184M in 9M 2026).",
+    "Cyclical underutilization charges and gross margin pressure from legacy 150mm/200mm fabs during industrial/automotive inventory corrections, alongside pricing competition from TI's 300mm analog capacity.",
+    "Geopolitical, trade tariff, and export control risks affecting cross-border semiconductor supply chains and demand in China, Europe, and North America."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:59:05",
+    "seconds": 117
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "ticker": "SNDK",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "KXIAY",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Sandisk sources 100% of its NAND flash memory wafers from Flash Ventures, its manufacturing joint ventures with Kioxia in Japan extended through December 31, 2034.",
+      "revenue_exposure": "unknown (50% of Flash Ventures wafer output and 50% fixed cost / 49.9%-50.0% capex share; FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Kioxia experiences a fab disruption at Yokkaichi or Kitakami, then Sandisk's bit shipments and gross margins will decline materially within 1-2 quarters.",
+      "source": "Sandisk Corporation FY2026 Form 10-K (filed August 17, 2026) and Kioxia JV extension announcement (January 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WDC",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Former parent Western Digital spun off Sandisk on February 21, 2025 and governs ongoing separation via IP cross-licenses and a 15-month Transition Services Agreement.",
+      "revenue_exposure": "<0.1% of WDC revenue ($5M in FY2025 and $2M in FY2026 under TSA; FY2026 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Sandisk completes migration off all remaining Western Digital IT and back-office systems, then TSA-related transition expenses will drop to zero within 2 quarters.",
+      "source": "Sandisk Corporation FY2026 Form 10-K (filed August 17, 2026) and WDC separation filings (February 21, 2025), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "competes_with",
+      "type": "memory",
+      "what": "Micron directly competes with Sandisk in enterprise and client NAND flash and SSDs during the 2025-2026 AI data center storage cycle.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron aggressively expands NAND wafer starts and enterprise QLC SSD capacity, then Sandisk's enterprise SSD ASPs and gross margins will compress within 2-3 quarters.",
+      "source": "Moomoo / Nasdaq / ClearThesis industry analyses (2025-2026), https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "STX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Seagate competes with Sandisk for hyperscale data center storage budgets, pitting high-capacity nearline HDDs against Sandisk's enterprise QLC SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Seagate delays high-capacity HAMR HDD ramps or raises nearline HDD prices, then hyperscalers will accelerate substitution toward Sandisk enterprise QLC SSDs within 2 quarters.",
+      "source": "MarketWise / Finviz storage sector comparisons (2025-2026), https://finviz.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Sandisk's PCIe Gen5 SN861 NVMe SSDs are certified for NVIDIA GB200 NVL72 rack-scale architectures and tested in GPU-extended flash memory proofs-of-concept.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's Vera Rubin rack-scale architecture mandates higher per-rack NVMe SSD attach rates for AI inference caching, then Sandisk's data center bit shipments will accelerate within 2-3 quarters.",
+      "source": "Seeking Alpha / Western Digital & Sandisk press releases (2025-2026), https://seekingalpha.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Meta named Sandisk its exclusive flash storage partner in October 2026 for upcoming standalone VR glasses and Made for Meta Quest microSD Express/USB-C drives, alongside hyperscale SSD demand.",
+      "revenue_exposure": "<10% of SNDK revenue (no single customer >10% of $20.25B FY2026 revenue; FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Meta's Spring 2027 standalone VR glasses launch achieves strong unit sell-through, then Sandisk's consumer/edge microSD Express revenue will show measurable sequential growth within 2 quarters of launch.",
+      "source": "Sandisk press release and UploadVR (October 2026), https://www.sandisk.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Microsoft is a tier-1 US hyperscale cloud customer procuring enterprise NVMe SSDs under multi-year long-term supply agreements with minimum commitments for Azure AI data centers.",
+      "revenue_exposure": "<10% of SNDK revenue (part of top 10 customers at 44% of FY2026 revenue; FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft reduces Azure AI infrastructure capex growth, then Sandisk's enterprise SSD bit demand and LTA renewal pricing will soften within 2-3 quarters.",
+      "source": "Sandisk FY2026 Form 10-K (August 17, 2026) and Investing.com / TradingView hyperscale LTA reports (2026), https://www.investing.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon (AWS) procures enterprise SSDs under multi-year supply agreements for cloud AI workloads while Amazon Retail serves as a key consumer flash distribution channel.",
+      "revenue_exposure": "<10% of SNDK revenue (part of top 10 customers at 44% of FY2026 revenue; FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If AWS increases data center server deployments for AI inference and vector databases, then Sandisk's data center revenue mix will expand further within 2 quarters.",
+      "source": "TradingView / Forbes AI storage demand analyses (2025-2026), https://www.forbes.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Alphabet (Google Cloud) procures enterprise SSDs for AI data lakes and participates in the Open Compute Project (OCP) High Bandwidth Flash (HBF) ecosystem alongside Sandisk.",
+      "revenue_exposure": "<10% of SNDK revenue (part of top 10 customers at 44% of FY2026 revenue; FY2026 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Google adopts OCP-standardized High Bandwidth Flash in next-generation TPU servers, then Sandisk's HBF qualification pipeline will convert to commercial revenue by 2027-2028.",
+      "source": "Tom's Hardware / SK hynix & Sandisk HBF OCP announcements (2026), https://www.tomshardware.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple is a major consumer device ecosystem customer for mobile/embedded flash and compatible external USB-C/Lightning storage accessories.",
+      "revenue_exposure": "<10% of SNDK revenue (FY2026 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Apple increases baseline NAND storage tiers across flagship iPhone and Mac models, then Sandisk's client and consumer bit demand will rise within 1-2 quarters.",
+      "source": "TradingView / Apple App Store & Sandisk product disclosures (2025-2026), https://www.sandisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SIMO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Silicon Motion supplies the SM2508 PCIe Gen5 SSD controller used in Sandisk's flagship WD_BLACK SN8100 NVMe SSD, marking a shift from purely in-house controllers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Silicon Motion faces controller supply bottlenecks or raises SM2508 pricing, then Sandisk's flagship PCIe Gen5 consumer SSD shipments or margins will be constrained within 1-2 quarters.",
+      "source": "TechPowerUp / StorageReview / Tom's Hardware SN8100 teardowns (2025-2026), https://www.techpowerup.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures the 6nm Silicon Motion SM2508 controller and advanced logic nodes embedded in Sandisk's latest high-efficiency PCIe Gen5 SSDs.",
+      "revenue_exposure": "<1% of TSM revenue (indirect via SSD controller foundry wafers)",
+      "strength": "moderate",
+      "hypothesis": "If TSMC increases 6nm wafer pricing or allocates capacity away from storage controllers toward AI accelerators, then Sandisk's Gen5 SSD controller BOM costs will rise within 2 quarters.",
+      "source": "Silicon Motion / StorageReview SM2508 specifications (2025-2026), https://www.storagereview.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Lam Research supplies critical 3D NAND etch and deposition wafer fab equipment to Flash Ventures, for which Sandisk funds 49.9%-50.0% of capital investments.",
+      "revenue_exposure": "unknown (indirect via Flash Ventures JV capex; FY2026 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Lam Research experiences delivery delays on cryogenic etch tools for BiCS8/BiCS9 NAND upgrades, then Sandisk's node transition timeline at Flash Ventures will slip by 1-2 quarters.",
+      "source": "Sandisk FY2026 Form 10-K (August 17, 2026) and 24/7 Wall St. / Investing.com WFE reports (2026), https://www.investing.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Sandisk relies on third-party OSAT subcontractors such as Amkor for backend assembly and testing of a portion of its memory products without guaranteed long-term contracts.",
+      "revenue_exposure": "unknown (OSATs not individually named in FY2026 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If OSAT packaging capacity tightens due to AI GPU/HBM overflow, then Sandisk's backend assembly lead times and unit packaging costs will increase within 1-2 quarters.",
+      "source": "Sandisk FY2026 Form 10-K risk factors (August 17, 2026), https://www.sandisk.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Intel collaborates on PCIe Gen5 platform validation, pairing Intel Core Ultra and Xeon server architectures with Sandisk high-throughput NVMe SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intel accelerates enterprise server and AI PC platform refresh cycles, then Sandisk's PCIe Gen5 client and enterprise SSD attach rates will improve within 2 quarters.",
+      "source": "Sandisk product validation announcements (2025-2026), https://www.sandisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "AMD validates its Ryzen and EPYC PCIe Gen5 platforms with Sandisk NVMe SSDs to optimize DirectStorage and AI workstation throughput.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AMD gains further server CPU market share in AI-adjacent hyperscale nodes, then Sandisk's qualified enterprise Gen5 SSD deployments on EPYC platforms will grow within 2 quarters.",
+      "source": "Sandisk product validation announcements (2025-2026), https://www.sandisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SSNLF",
+      "direction": "competes_with",
+      "type": "memory",
+      "what": "Samsung Electronics is the largest global NAND flash and enterprise SSD competitor, capable of dictating industry bit supply and pricing cycles.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Samsung aggressively increases NAND fab utilization and capex in 2027, then industry NAND contract prices and Sandisk's gross margins will decline within 2-3 quarters.",
+      "source": "ClearThesis / Moomoo NAND market analyses (2025-2026), https://www.moomoo.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HXSCL",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "SK hynix co-developed the High Bandwidth Flash (HBF) open standard via OCP with Sandisk while also competing directly in enterprise NAND SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sandisk and SK hynix's joint HBF standard achieves commercial GPU integration in 2027, then both companies will capture a new AI inference memory tier without cannibalizing core HBM.",
+      "source": "SK hynix / Sandisk HBF OCP standardization announcements (2026), https://www.skhynix.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Sandisk's FY2026 Form 10-K (filed August 17, 2026), no single customer accounted for more than 10% of net revenue ($20.25B in FY2026), while the top 10 customers collectively represented 44% of net revenue in FY2026 (up from 40% in FY2025 and 41% in FY2024).",
+  "key_risks": [
+    "Single-source wafer dependency on Flash Ventures (Kioxia JV) for 100% of NAND flash wafers, coupled with 50% fixed-cost and 49.9%-50.0% capital commitment obligations through 2034.",
+    "Extreme NAND cyclicality and competitive oversupply risk from larger diversified rivals (Samsung, SK hynix, Micron) expanding wafer output.",
+    "Reliance on third-party assembly/test subcontractors without long-term contracts, creating yield, quality, and capacity bottleneck exposure.",
+    "Customer concentration among top 10 hyperscale and OEM accounts (44% of FY2026 revenue) and sensitivity to AI data center capex deceleration."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:02:20",
+    "seconds": 130
+  }
+}

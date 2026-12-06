@@ -1,0 +1,120 @@
+{
+  "ticker": "SBGSY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-develops AI-factory reference designs for power, cooling and control (GB300 NVL72, Vera Rubin). Backs NVIDIA's 800 VDC architecture and links AVEVA/ETAP digital twins to NVIDIA Omniverse.",
+      "revenue_exposure": "unknown (no disclosed revenue; NVDA is a partner, not a reported SBGSY customer)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA starts volume shipments of Vera Rubin racks that use 800 VDC, then Schneider will announce or ship 800 VDC-compatible power or cooling products for those racks within 12 months.",
+      "source": "Schneider Electric press releases on NVIDIA AI-factory collaboration, 2025 (se.com), via web search summary. I did not read the primary filing.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Both sell data-center power distribution, UPS and liquid cooling to hyperscalers and colocation operators. Vertiv competes directly with Schneider's Motivair-based cooling.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Vertiv reports data-center orders growing faster than 30% year over year, then Schneider's data-center and networks segment will report double-digit organic growth in the same or next quarter.",
+      "source": "Industry coverage of the power and cooling 'triumvirate' for AI data centers, 2025, via web search summary (no primary filing read).",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton is a direct rival in electrical distribution and data-center power. It also has its own NVIDIA 800 VDC reference designs, with data-center sales reportedly up about 65% in key quarters.",
+      "revenue_exposure": "unknown (data center is a minority of ETN revenue)",
+      "strength": "strong",
+      "hypothesis": "If Eaton raises its electrical backlog above $20B again, then Schneider will cite continued data-center order strength in its next quarterly update.",
+      "source": "Eaton NVIDIA collaboration announcements and 2025-26 earnings coverage, via web search summary (no primary filing read).",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Vernova competes in grid and electrification equipment, including switchgear and transformers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Vernova's electrification backlog grows by more than 20% year over year, then Schneider's energy management lead times will stay extended over the next two quarters.",
+      "source": "My general industry knowledge. I did not search for or verify a source.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB competes across electrification, low-voltage distribution and industrial automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABB reports electrification orders growing by high single digits or more, then Schneider will report comparable organic order growth in the same quarter.",
+      "source": "My general industry knowledge. I did not search for or verify a source.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscalers such as AWS buy Schneider power, cooling and software for data centers, usually through colocation operators and EPCs. I have no filing that names this relationship.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS raises its capex guidance by more than 10%, then Schneider's data-center order intake will rise within two quarters.",
+      "source": "Inferred from Schneider's hyperscaler and colocation exposure. No named-customer disclosure found.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscalers such as Microsoft buy Schneider power, cooling and software for data centers, usually through colocation operators and EPCs. I have no filing that names this relationship.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft raises its capex guidance by more than 10%, then Schneider's data-center order intake will rise within two quarters.",
+      "source": "Inferred from Schneider's hyperscaler and colocation exposure. No named-customer disclosure found.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Colocation operators like Equinix buy Schneider UPS, switchgear, cooling and DCIM. Schneider has long supplied this segment, but I did not verify the Equinix link.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equinix raises its annual capex guidance, then Schneider's data-center and networks segment will show higher orders within two quarters.",
+      "source": "My general industry knowledge. I did not search for or verify a source.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Digital Realty is a major colocation customer for power and cooling equipment. I did not verify the Schneider link.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty raises its development pipeline, then Schneider's data-center orders will rise within two quarters.",
+      "source": "My general industry knowledge. I did not search for or verify a source.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Schneider Electric reports under IFRS, and SBGSY is its OTC ADR. It has a very diversified base of more than 100k customers and mostly sells through distributors and channel partners. It does not disclose any customer above 10% of revenue. Data centers and networks are a rising share of revenue (roughly 20-25%, my recollection, not verified here). Hyperscaler exposure is mostly indirect, through colocation operators, EPCs and distributors. Only the NVIDIA, Motivair and competitor items were grounded in a web search, and that search returned summaries, not primary filings. All other relationships are low-confidence inference. I did not review the Universal Registration Document or earnings call transcripts.",
+  "key_risks": [
+    "Data-center capex cycle reversal or AI power-demand digestion",
+    "Competition from Vertiv, Eaton, ABB and GE Vernova on pricing and lead times",
+    "Tariffs, supply constraints and component availability",
+    "Execution and integration risk on the Motivair acquisition and the liquid-cooling ramp",
+    "Architecture shifts such as 800 VDC could make parts of the current product portfolio obsolete",
+    "Currency exposure to USD and CNY, and weak China demand",
+    "Thin evidence base in this analysis: most counterparty links are inferred and need primary-source verification"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:31",
+    "seconds": 29
+  }
+}

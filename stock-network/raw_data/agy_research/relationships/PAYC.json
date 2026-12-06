@@ -1,0 +1,105 @@
+{
+  "ticker": "PAYC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ADP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Automatic Data Processing named as HCM/payroll competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADP gains mid-market share with price cuts, then Paycom new-client bookings decline within 2 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PAYX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paychex named as competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paychex bundles HCM at lower prices, then Paycom small-business new-client wins fall within 2 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Workday named as competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Workday expands into the sub-5,000-employee market, then Paycom larger-client win rates decline within 4 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named as HCM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle cuts HCM prices, then Paycom enterprise win rates decline within 4 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP SE named as HCM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP SuccessFactors gains mid-market share, then Paycom large-client wins decline within 4 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow named as competitor (HR service delivery).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow expands HR workflow bundles, then Paycom HR-module attach rates decline within 4 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PCTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paylocity (US-listed) named as the closest like-for-like single-platform HCM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Paylocity's recurring revenue growth exceeds Paycom's by 5+ points for two quarters, then Paycom's share of new mid-market HCM clients is declining.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intuit named as competitor (small-business payroll).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intuit pushes payroll bundling aggressively, then Paycom small-client wins fall within 4 quarters.",
+      "source": "Paycom FY2025 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration: Paycom serves a large base of small and mid-sized employers; no client is disclosed as material. Apple Pay, Google Pay, Samsung Pay and Visa appear only as trademark/payment-card references (Vault Visa payroll card issued by The Bancorp Bank, N.A. under Visa license), not material commercial relationships. Ultimate Kronos Group (UKG) is private. The 2026 securities class action concerns Beti disclosure. Dayforce was also named as a competitor but was subject to a take-private agreement (Thoma Bravo, announced 2025), so it is excluded as an edge.",
+  "key_risks": [
+    "Competition and pricing pressure from ADP, Paylocity, Paychex, Dayforce, Workday",
+    "Beti-related revenue cannibalization and securities class action",
+    "Interest-rate sensitivity of client-funds float",
+    "Single-platform dependence"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

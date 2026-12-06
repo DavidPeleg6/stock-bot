@@ -1,0 +1,52 @@
+{
+  "ticker": "WIX",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal integrated directly into Wix Payments for US merchants (Jul 2025); Wix is a strategic partner for PayPal's agentic commerce offering (Oct 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal's agentic commerce catalog feature scales, then Wix payments GPV growth accelerates within 4 quarters.",
+      "source": "Wix 20-F filed 2026-03-05 (payments partners); Wix/PayPal press releases Jul and Oct 2025 (GlobeNewswire)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GDDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in website building, domains and small-business web presence.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GoDaddy's AI builder wins share, then Wix self-creator bookings growth slows within 3 quarters.",
+      "source": "Wix 20-F filed 2026-03-05 (competition: website builders and domain/hosting providers)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in small-business e-commerce storefronts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shopify gains SMB merchants faster than Wix, then Wix eCommerce GPV growth falls below Shopify's within 2 quarters.",
+      "source": "Wix 20-F filed 2026-03-05 (competition: e-commerce platforms)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Wix 20-F (filed 2026-03-05): millions of SMB subscribers, no customer above 10% of revenue. Wix says it licenses third-party AI technologies it cannot control on price or availability (providers not named in the excerpt reviewed). Stripe (private) powers Wix Payments in North America and 11 European countries (Dec 2025) and is excluded as it has no ticker. Gross payment volume was $14.3B in 2025 (+11%); Base44 ARR near $250M by Q3 2026 with AI inference costs pressuring gross margin. Most counterparty revenue exposure is undisclosed.",
+  "key_risks": [
+    "Third-party AI model cost and availability",
+    "Generative-AI search reducing organic traffic to sites",
+    "AI site builders commoditizing site creation",
+    "Payment processor dependence (Stripe, PayPal)",
+    "Few listed counterparties are verifiable, so graph links are sparse"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

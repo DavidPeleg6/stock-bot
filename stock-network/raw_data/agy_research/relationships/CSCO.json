@@ -1,0 +1,261 @@
+{
+  "ticker": "CSCO",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Fabrinet manufactures optical communications modules and subsystems critical to Cisco's high-speed data center and AI networking hardware.",
+      "revenue_exposure": "19.9% of FN revenue (Fabrinet FY2026 Form 10-K, ended June 26, 2026; up from 18.2% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Cisco's hyperscaler AI optical and switching orders decline by more than 20% YoY in any quarter, then Fabrinet's optical communications revenue growth will decelerate by at least 400 bps within two quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (ended June 26, 2026), SEC EDGAR",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates advanced logic ICs, including Cisco Silicon One ASICs directly or via fabless partners, enabling Cisco's 51.2T and 102.4T AI switching platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC faces leading-edge wafer allocation bottlenecks or Taiwan geopolitical export disruptions, then Cisco's Silicon One 8000/Nexus AI switch lead times will extend by more than 8 weeks within two quarters.",
+      "source": "Cisco Official Top-Tier Supplier Disclosures (FY2025/FY2026, cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies DRAM and NAND memory components embedded across Cisco's enterprise switches, routers, and UCS servers, backed by large-scale purchase commitments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron DRAM contract prices rise by more than 20% YoY due to AI HBM capacity crowding out standard DRAM, then Cisco's product gross margin will compress by at least 50 bps within two quarters.",
+      "source": "Cisco FY2026 Form 10-K (filed September 2, 2026) & Cisco Supplier Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom supplies merchant switching/networking silicon and semiconductor components for Cisco's portfolio while collaborating on open AI interconnect standards like UALink.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom increases merchant Ethernet ASIC pricing or prioritizes hyperscaler white-box customers during tight foundry supply, then Cisco's non-Silicon One switching hardware gross margins will decline within two quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026) & Tom's Hardware UALink coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell supplies high-speed optical DSPs and networking/interconnect silicon used in Cisco's 400G/800G data center and carrier networking systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell delays next-generation 1.6T optical DSP volume ramps by more than one quarter, then Cisco's high-speed AI optical transceiver shipments will experience a corresponding revenue pushout within two quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026, cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Intel supplies x86 server processors and networking components powering Cisco's UCS compute platforms and enterprise networking appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel delays Xeon server CPU generational launches by more than two quarters, then Cisco's UCS server refresh revenue will underperform consensus estimates within two quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026, cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AMD supplies EPYC processors for Cisco UCS servers and collaborates with Cisco on open AI accelerator networking initiatives such as UALink.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD gains more than 500 bps of enterprise server CPU share from Intel, then AMD-based Cisco UCS configurations will grow to represent a larger share of Cisco compute bookings within three quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026) & Tom's Hardware UALink coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Celestica provides electronics manufacturing services (EMS) and hardware assembly for Cisco's networking, communications, and data center infrastructure.",
+      "revenue_exposure": "unknown (Celestica 2025 Form 10-K reports top 3 unnamed customers at 32%, 14%, and 12% of revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Cisco shifts more than 10% of its data center switch assembly volume to alternative EMS partners, then Celestica's Connectivity & Cloud Solutions (CCS) segment growth will slow within two quarters.",
+      "source": "Cisco Supplier Disclosures & Celestica FY2025 Form 10-K (ended December 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol supplies high-speed electrical and optical connectors and interconnect assemblies required for Cisco's high-density switching and routing chassis.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amphenol experiences copper/high-speed backplane cable supply constraints, then Cisco's 800G Nexus and 8000 series rack-scale shipments will face delivery delays within one to two quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026, cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco and NVIDIA integrate Cisco Silicon One and Nexus HyperFabric with NVIDIA Spectrum-X Ethernet, SuperNICs/DPUs, and Tensor Core GPUs to deliver turnkey enterprise AI factories.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of NVIDIA Spectrum-X Ethernet accelerates over InfiniBand in non-hyperscale AI clusters, then Cisco's enterprise AI networking orders (Nexus/HyperFabric) will grow by at least 20% YoY within three quarters.",
+      "source": "Cisco & NVIDIA Partnership Announcements (2025-2026, cisco.com & nvidia.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Cisco supplies Silicon One P200/8000 networking systems for Microsoft production environments and co-sells software/Splunk via Azure Marketplace (862% YoY billed sales growth in FY26) alongside MDEP/CCI integrations.",
+      "revenue_exposure": "part of ~6% of CSCO FY2026 revenue (~$3.8B) from hyperscaler AI infrastructure (CSCO FY2026 10-K); exact MSFT share undisclosed",
+      "strength": "strong",
+      "hypothesis": "If Microsoft reduces Azure AI data center networking capex by more than 15% YoY, then Cisco's hyperscaler AI order book will fall sequentially within two quarters.",
+      "source": "Cisco FY2026 Form 10-K, Cisco Microsoft Partner of the Year 2026 Release & Microsoft Ignite 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Meta deploys OCP-inspired Cisco 8501 systems powered by Cisco Silicon One for open, disaggregated AI/ML training and inference clusters.",
+      "revenue_exposure": "part of ~6% of CSCO FY2026 revenue (~$3.8B) from hyperscaler AI infrastructure (CSCO FY2026 10-K); exact META share undisclosed",
+      "strength": "strong",
+      "hypothesis": "If Meta shifts its next-generation AI cluster backend switching entirely to in-house white-box ASICs away from Silicon One, then Cisco's webscale AI order growth will decelerate sharply within two quarters.",
+      "source": "Cisco OCP & Silicon One Announcements (2025-2026, cisco.com) & Cisco FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cisco and AWS partner on Splunk SecOps on AWS (built on Amazon Bedrock), AWS Marketplace software procurement, and hyperscaler cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS customers increase cloud security commit drawdowns via AWS Marketplace, then Cisco's cloud-delivered Splunk and AI Defense ARR will accelerate by at least 300 bps within two quarters.",
+      "source": "AWS re:Invent 2026 Splunk SecOps Announcement (cisco.com & channelinsider.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cisco expanded Cisco AI Defense natively to Google Cloud in April 2026 and sells security/networking software through the Google Cloud Marketplace alongside webscale AI deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud enterprise AI workload adoption accelerates, then Cisco AI Defense attach rates on Google Cloud Marketplace will drive incremental software subscription growth within three quarters.",
+      "source": "Cisco AI Defense Multi-Cloud Announcement (April 2026, cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Vertiv collaborates with Cisco on high-density power distribution and liquid cooling reference architectures tailored for AI data center clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise AI rack power densities exceed 100kW and require liquid cooling, then joint Cisco-Vertiv validated AI infrastructure designs will shorten enterprise deployment cycles and lift Cisco Nexus AI bundle win rates within three quarters.",
+      "source": "Cisco Live 2025/2026 Joint Infrastructure Showcases (cisco.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Eaton is a Cisco Solution Partner integrating its Intelligent Power Manager (IPM) software and UPS hardware with Cisco UCS and data center platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If grid power constraints force enterprises to adopt automated workload-shedding power management, then Eaton-Cisco UCS joint deployments will see higher attach rates within three quarters.",
+      "source": "Eaton Cisco Power Management Alliance Documentation (eaton.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Apple and Cisco maintain a joint engineering partnership optimizing iOS/macOS roaming, Fastlane+ traffic prioritization, Webex native calling, and security on Cisco enterprise wireless networks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise Mac and iPhone corporate fleet refresh cycles accelerate, then Cisco Catalyst/Meraki Wi-Fi 7 upgrade demand will strengthen within two to three quarters.",
+      "source": "Apple & Cisco Enterprise Partnership Documentation (cisco.com & apple.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arista Networks is Cisco's primary pure-play rival in high-speed data center and hyperscale AI Ethernet switching (EOS/CloudVision vs. Cisco Nexus/Silicon One).",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Arista loses 200+ bps of hyperscale 800G Ethernet AI switching share to Cisco Silicon One systems, then Cisco's AI infrastructure revenue will exceed 8% of total revenue within four quarters.",
+      "source": "Industry Competitive Analyses & Cisco FY2026 Earnings/10-K Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Following HPE's acquisition of Juniper Networks, HPE combines Aruba campus networking with Juniper's QFX, Mist AI, and routing portfolio as a full-stack rival to Cisco.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If HPE successfully integrates Juniper Mist AI with Aruba Central to win large enterprise campus/branch RFPs, then Cisco's enterprise campus switching market share will face pricing and win-rate pressure within three quarters.",
+      "source": "HPE-Juniper Acquisition & Networking Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes directly against Cisco's security and Splunk portfolio via its Prisma SASE, Cortex, and NGFW platformization strategy.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks' platformization discounting wins enterprise firewall and SASE consolidation deals away from Cisco, then Cisco's Security segment organic growth will trail peers within two quarters.",
+      "source": "Cybersecurity Competitive Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLEX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Flex serves as a major electronics manufacturing services (EMS) partner providing design and manufacturing scale for Cisco's networking and telecommunications hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Flex faces labor or tariff-related disruptions at its regional manufacturing hubs, then Cisco will incur higher expedited freight costs and product margin headwinds within one to two quarters.",
+      "source": "Cisco Top-Tier Supplier Disclosures (FY2025/FY2026) & Manufacturing Digital",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Jabil provides contract manufacturing services for Cisco's networking and cloud hardware ecosystem on an as-needed purchase-order basis.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco's $9.3B FY26 hyperscaler AI order book converts to shipments faster than forecast, then Jabil's networking/cloud EMS capacity utilization will rise measurably within two quarters.",
+      "source": "Cisco FY2026 Form 10-K (Contract Manufacturers) & Supplier Ecosystem Reports",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Cisco's FY2025 (ended July 26, 2025) and FY2026 (ended July 25, 2026) Form 10-K filings, no single customer accounted for 10% or more of Cisco's total revenue ($63.3B in FY2026). However, Cisco's FY2026 10-K explicitly notes rising concentration in AI infrastructure sales to a limited number of large hyperscalers, which grew from <2% of total revenue in FY2025 to ~6% (~$3.8B) in FY2026, with FY2026 hyperscaler AI orders reaching $9.3B. Conversely, Cisco represents a major single-customer concentration for optical manufacturer Fabrinet (19.9% of FN's FY2026 revenue).",
+  "key_risks": [
+    "Hyperscaler AI order lumpiness and customer concentration: ~6% of FY2026 revenue and $9.3B in FY2026 AI orders come from a small number of cloud giants whose capex pauses or white-box shifts could cause sharp revenue volatility.",
+    "Memory and Silicon One purchase commitments: Cisco's FY2026 10-K highlights expanded noncancelable purchase commitments and inventory prepayments for memory components and Silicon One manufacturing ($387M in inventory/commitment provisions in FY26), creating gross margin and obsolescence risk if demand softens.",
+    "Foundry and EMS concentration: Heavy reliance on TSMC for advanced ASICs and on contract manufacturers (Fabrinet, Celestica, Flex, Jabil) operating without long-term volume commitments exposes Cisco to lead-time and geopolitical supply disruptions.",
+    "Tariffs and trade policy shifts: Global hardware manufacturing across international EMS and component footprints leaves Cisco's product gross margins vulnerable to new tariffs and export controls.",
+    "Intensifying full-stack competition: HPE's integration of Juniper Networks (Aruba + Mist AI/QFX), Arista Networks in hyperscale 800G AI Ethernet, and Palo Alto Networks in SASE/security platformization threaten Cisco's core switching and security margins."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:57:06",
+    "seconds": 95
+  }
+}

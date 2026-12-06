@@ -1,0 +1,51 @@
+{
+  "ticker": "SIMO",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Micron was a 10%+ customer in 2023, 2024 and 2025; buys SSD/mobile controllers.",
+      "revenue_exposure": "10%+ of SIMO revenue each year 2023-2025 (20-F); top customers combined 58% in 2025",
+      "strength": "critical",
+      "hypothesis": "If Micron shifts SSD controller sourcing in-house or to a rival, then SIMO net sales fall at least 10% YoY within 4 quarters.",
+      "source": "Silicon Motion 20-F filed 2026-04-30 (significant customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is SIMO's primary wafer foundry (SMIC secondary).",
+      "revenue_exposure": "unknown (SIMO is a small TSMC customer)",
+      "strength": "critical",
+      "hypothesis": "If TSMC raises mature-node wafer prices by 10%, then SIMO gross margin falls at least 100 bps within 2 quarters.",
+      "source": "Silicon Motion 20-F filed 2026-04-30 (foundries: TSMC primary, SMIC secondary)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell competes in enterprise/data center SSD controllers; competitor not named in retrieved 20-F excerpts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell wins a hyperscale SSD controller socket, then SIMO enterprise controller growth slows within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "SIMO 20-F: five largest customers = 61%, 66%, 66% of net revenue (2023-2025); 10%+ customers in aggregate 45%, 57%, 58%. 10%+ customers: Micron, SK Hynix, AFASTOR (2023); Micron, Kioxia, PHISEMI, AFASTOR (2024); PHISEMI, Kioxia, AFASTOR, Micron (2025). PHISEMI (Phison-affiliated, assumed), AFASTOR and SMIC have no verified US-listed ticker, so are omitted as links. 99% of 2025 revenue outside US. Kioxia (10%+ customer in 2024 and 2025; Tokyo 285A, no verified US ticker) is omitted as a link for the same reason.",
+  "key_risks": [
+    "Extreme customer concentration",
+    "NAND makers developing in-house controllers",
+    "TSMC and SMIC dependence; China/Taiwan geopolitics",
+    "NAND cycle",
+    "T-Glass substrate shortages"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

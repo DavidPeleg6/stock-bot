@@ -1,0 +1,139 @@
+{
+  "ticker": "DDOG",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS native monitoring (CloudWatch) is named by Datadog as a competitor in cloud monitoring; AWS is also Datadog's largest cloud ecosystem and marketplace channel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS bundles observability at lower price, then Datadog net retention falls below 115% within 4 quarters.",
+      "source": "Datadog 10-K FY2025 (filed 2026-02-18), Competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Azure Monitor and Microsoft systems management are named competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Azure Monitor discounts bundles, then Datadog Azure-sourced ARR growth slows within 4 quarters.",
+      "source": "Datadog 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GCP native operations tools named as competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GCP bundles observability free, then Datadog GCP-sourced growth slows within 4 quarters.",
+      "source": "Datadog 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco (Splunk, AppDynamics) named in APM and log management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles Splunk observability with networking, then Datadog log growth slows within 4 quarters.",
+      "source": "Datadog 10-K FY2025 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM named in on-premise infrastructure monitoring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM expands observability (Instana), then Datadog infra monitoring share in large enterprises falls within 4 quarters.",
+      "source": "Datadog 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ESTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Elastic named competitor in log management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Elastic wins a large log migration, then Datadog log revenue growth slows within 4 quarters.",
+      "source": "Datadog 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dynatrace named in APM (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dynatrace gains APM share, then Datadog APM growth slows within 4 quarters.",
+      "source": "Datadog 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Datadog markets via AWS and sponsors AWS re:Invent; AWS Marketplace transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS Marketplace spend grows 30%+, then Datadog marketplace-sourced bookings rise within 4 quarters.",
+      "source": "Datadog Q3 2026 call (marketing around re:Invent)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AI-native workloads (GPU monitoring) drive Datadog demand; no partnership named in the Q3 2026 call.",
+      "revenue_exposure": "AI-native cohort ~80% of ARR per Q4 2025 call summary (not verified)",
+      "strength": "weak",
+      "hypothesis": "If AI-native customers cut cloud spend 20%, then Datadog usage revenue growth falls below 25% within 2 quarters.",
+      "source": "Datadog Q3 2026 call (850+ AI customers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snowflake adjacent to observability data; weak overlap.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Snowflake observability gains traction, then Datadog log growth slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow overlaps in IT ops/incident management.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow bundles observability, then Datadog incident management attach slows within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer >10% disclosed in sources reviewed. Largest customer is an unnamed AI provider that cut usage in Q3 2026; Q4 guide assumes its contractual minimum (ex-customer growth low-to-mid 30s%). OpenAI/Anthropic are marketplace partners (private). 850+ AI customers, 39 customers >$1M; ~32,700 customers, NRR ~120% (10-K FY2025).",
+  "key_risks": [
+    "Largest-customer (AI provider) usage volatility",
+    "Cloud-provider bundling (AWS/Azure/GCP)",
+    "Usage-based revenue",
+    "Competition from Cisco/Splunk, Dynatrace, Elastic",
+    "OpenAI/Anthropic links involve private companies, not graph nodes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "ticker": "AMKR",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor provides advanced semiconductor packaging and test services for Apple silicon and mobile/wearable modules, and Apple is the anchor customer for Amkor's Peoria, Arizona campus.",
+      "revenue_exposure": "29.8% of AMKR net sales in FY2025 (~$2.00B of $6.71B, AMKR FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts a flagship iPhone SiP or M-series packaging program to an in-house or competing OSAT supplier, then Amkor's Communications segment revenue will decline by more than 10% year-over-year within two quarters.",
+      "source": "Amkor Technology FY2025 Form 10-K (filed Feb 20, 2026) and Peoria Arizona Phase 2 Expansion Press Release (Sep 2026), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor supplies advanced mobile processor, RF, and System-in-Package (SiP) assembly and test services to Qualcomm.",
+      "revenue_exposure": "11.1% of AMKR net sales in FY2025 (~$0.74B of $6.71B, AMKR FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Qualcomm's Snapdragon handset chipset shipments fall by 15% year-over-year due to smartphone demand weakness, then Amkor's Communications revenue will contract by at least 5% within one quarter.",
+      "source": "Amkor Technology FY2025 Form 10-K (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor provides advanced 2.5D/AI packaging, interposer wafer capacity, and test services for NVIDIA's data center platforms backed by $3B in multi-year commitments and customer prepayments.",
+      "revenue_exposure": "unknown (backed by $3B multi-year commitments including $1.5B July 2026 Arizona prepayment and $1.3B Oct 2026 South Korea expansion)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA's data center GPU/accelerator unit demand or TSMC wafer supply slows by 15% in 2027, then Amkor's Computing segment sequential revenue growth will decelerate below 5% within two quarters.",
+      "source": "Amkor Technology Press Releases on NVIDIA Partnership & South Korea/Arizona Expansions (Jul & Oct 2026), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Amkor and TSMC signed a 10-year strategic agreement in June 2026 for TSMC to procure advanced packaging and test services from Amkor in Arizona, linking TSMC's Phoenix fabs with Amkor's Peoria campus while also competing in turnkey CoWoS/InFO packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC's Phoenix fab ramp is delayed by more than two quarters, then Amkor's initial Arizona Phase 1 volume production ramp targeted for early 2028 will slip by at least one quarter.",
+      "source": "Amkor Technology & TSMC 10-Year Arizona Strategic Agreement Press Release (Jun 2026) and FY2025 Form 10-K, https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ASE Technology Holding is the world's largest OSAT provider and Amkor's primary direct competitor across advanced packaging, SiP, and semiconductor testing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ASE Technology cuts advanced packaging pricing or aggressively expands LEAP capacity ahead of demand, then Amkor's gross margin will compress by at least 100 bps within two quarters.",
+      "source": "Amkor Technology FY2025 Form 10-K (filed Feb 20, 2026) and ASE Technology FY2025 Form 20-F (filed Apr 1, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Intel partnered with Amkor to outsource Embedded Multi-Die Interconnect Bridge (EMIB) advanced packaging assembly at Amkor's Songdo K5 facility in South Korea and global sites, while Intel Foundry also competes in packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel Foundry secures major hyperscaler ASIC wins requiring outsourced EMIB capacity, then Amkor's Computing segment revenue from South Korea will grow by over 10% year-over-year within three quarters.",
+      "source": "Amkor Technology & Intel EMIB Collaboration Disclosures and TrendForce/Supply Chain Reports (2025-2026), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor was confirmed at its May 2026 Investor Day as a strategic advanced packaging partner for AMD's chiplet and AI/HPC processors, tied to its expanding Arizona campus.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD's data center Instinct accelerator and EPYC chiplet shipments grow by 25% year-over-year in 2027, then Amkor's Computing segment will maintain record quarterly revenue run-rates within two quarters.",
+      "source": "Amkor Technology Investor Day (May 21, 2026), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "partners_with",
+      "type": "packaging",
+      "what": "Amkor and Infineon operate a dedicated joint packaging and test center at Amkor's Porto, Portugal facility (launched H1 2025) supporting European automotive and power semiconductors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If European automotive and SiC power semiconductor demand recovers by 10% year-over-year, then Amkor's Automotive & Industrial revenue will expand by at least 5% within two quarters.",
+      "source": "Amkor Technology & Infineon Porto Partnership Announcements (Apr 2024 - H1 2025 launch), https://www.amkor.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor serves as a key OSAT subcontractor providing semiconductor assembly, packaging, and test services for onsemi's automotive and industrial power/analog chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi shifts a greater share of its power module packaging in-house or cuts fab utilization by 10%, then Amkor's Automotive & Industrial segment will see a low-single-digit revenue headwind within two quarters.",
+      "source": "onsemi Form 10-K Subcontractor Disclosures (SEC EDGAR), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor provides outsourced packaging and assembly services for NXP Semiconductors' automotive microcontrollers and mixed-signal products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP experiences an automotive inventory correction reducing wafer starts by 10%, then Amkor's Automotive & Industrial utilization will decline within one to two quarters.",
+      "source": "NXP Semiconductors Top Supplier & Sustainability Disclosures (2025-2026), https://www.nxp.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor provides RF and System-in-Package (SiP) assembly and test services for Skyworks Solutions' mobile handset front-end modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Skyworks loses RF front-end content in flagship smartphones, then Amkor's Communications SiP packaging volumes will decline within two quarters.",
+      "source": "SEC Filings & OSAT Supply Chain Disclosures (2025-2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence and Amkor co-develop Package Assembly Design Kits (PADKs) using Cadence's Physical Verification System (PVS) for Amkor's SLIM and SWIFT high-density fan-out technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cadence Multi-Die 3D-IC adoption accelerates among fabless AI designers, then Amkor's HDFO customer design-ins and qualification cycle times will improve within two to four quarters.",
+      "source": "Amkor Technology & Cadence Design Systems PADK Collaboration Documentation, https://www.amkor.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLIC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Amkor purchases wire bonding, thermo-compression, and advanced packaging assembly equipment from Kulicke & Soffa for its OSAT manufacturing lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor executes its $2.5B FY2026 CapEx plan toward Arizona and Korea assembly lines, then Kulicke & Soffa's OSAT equipment orders will rise sequentially within two quarters.",
+      "source": "Amkor Q3 2026 Earnings Release ($2.5B CapEx) & Semiconductor Packaging Equipment Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TER",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Amkor purchases automated test equipment (ATE) systems from Teradyne to perform final semiconductor testing for its customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor expands AI/HPC final test capacity in Arizona and Korea in 2027, then Teradyne's SoC test system shipments to OSATs will increase within two quarters.",
+      "source": "Semiconductor ATE & OSAT Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Amkor's advanced packaging lines increasingly utilize wafer-level etch, deposition, and clean tools for TSV and 3D interconnect steps supplied by front-end equipment vendors like Lam Research.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amkor scales 2.5D interposer and TSV wafer-level packaging capacity in South Korea and Arizona, then Lam Research's advanced packaging tool revenue will grow within two to three quarters.",
+      "source": "Semiconductor Advanced Packaging Equipment Industry Analysis (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Amkor represents a deployment target for Applied Materials' advanced packaging deposition and hybrid-bonding systems as OSATs adopt wafer-level heterogeneous integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amkor adopts die-based hybrid bonding for next-generation AI packages by 2028, then Applied Materials' advanced packaging equipment orders from OSATs will increase within three quarters.",
+      "source": "Applied Materials Hybrid Bonding & Advanced Packaging Releases (2025-2026), https://www.appliedmaterials.com",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per Amkor's FY2025 Form 10-K, direct sales to Apple (29.8%) and Qualcomm (11.1%) accounted for 40.9% of net sales ($6.71B total), while its top 10 customers combined represented 72% of net sales. Multi-billion-dollar 2026 commitments from NVIDIA ($3B) and a 10-year TSMC Arizona agreement are shifting mix toward Computing/AI while maintaining high top-customer concentration.",
+  "key_risks": [
+    "High customer concentration with top 10 customers at 72% of FY2025 net sales and Apple alone at 29.8%.",
+    "Execution, cost, and timing risks on the ~$12B Peoria, Arizona greenfield campus expansion, where $553.3M was incurred through Q3 2026 with $407M CHIPS Act grant disbursements still pending milestones.",
+    "Heavy manufacturing concentration in Asia (South Korea, China, Japan, Philippines, Vietnam, Malaysia, Taiwan), exposing operations to U.S.-China export controls, tariffs, geopolitical tensions, and natural disasters (such as the July 2026 Kumamoto earthquake).",
+    "Turnkey competition from leading foundries (TSMC, Samsung, Intel Foundry) expanding captive advanced packaging capacity alongside OSAT rival ASE Technology (ASX).",
+    "Cyclicality and seasonal softness in mobile Communications (37% of Q3 2026 net sales vs. 51% a year earlier) offset by capital-intensive ($2.5B FY2026 CapEx) Computing/AI ramps."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:43:51",
+    "seconds": 112
+  }
+}

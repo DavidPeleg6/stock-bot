@@ -1,0 +1,206 @@
+{
+  "ticker": "AKAM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Akamai deploys NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs, BlueField-3 DPUs, HGX B300 systems, and NVIDIA AI Enterprise software to power Akamai Inference Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays Blackwell server GPU or BlueField-3 DPU shipments by more than one quarter, then Akamai's Cloud Infrastructure Services (CIS) revenue growth will decelerate by at least 300 bps within two quarters.",
+      "source": "Akamai Press Release, 'Akamai Inference Cloud Transforms AI from Core to Edge with NVIDIA' (October 28, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Akamai powers its distributed cloud computing and edge infrastructure with AMD EPYC server processors for performance-per-watt and CPU-based compute scaling.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Akamai accelerates its $5.5B CapEx build-out for CPU-based AI workloads in Q4 2026 and 2027, then AMD's data center EPYC server CPU shipments to distributed cloud providers will increase measurably within two quarters.",
+      "source": "AMD Customer Case Study / Akamai Connected Cloud Infrastructure Disclosures (2025-2026); Akamai Q3 2026 Earnings Release (November 5, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Intel supplies server-grade x86 processors used across Akamai's standard edge delivery nodes and enterprise data center infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel loses server CPU price-performance parity in Akamai's refresh cycles, then Akamai will shift a larger share of its 2026-2027 CPU CapEx toward AMD EPYC within four quarters.",
+      "source": "Akamai Hardware & Infrastructure Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Akamai integrates its Workforce Protector security into Microsoft Edge for Business and holds Microsoft AI Cloud Partner certified software status for API Security, while also competing with Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft deepens native security bundling inside Microsoft Edge for Business and Azure without third-party APIs, then Akamai's enterprise security attach rate through Microsoft channels will decline within four quarters.",
+      "source": "Akamai Press Releases (June 2026 & November 2026); Akamai FY2025 Form 10-K (filed February 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) and CloudFront compete directly with Akamai across cloud computing, AI infrastructure, and content delivery with greater scale and bundling power.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS cuts CloudFront egress or edge compute pricing by 15% or more, then Akamai's Delivery revenue decline will steepen beyond -5% YoY within two quarters.",
+      "source": "Akamai FY2025 Form 10-K, Item 1 & Item 1A Risk Factors (filed February 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud Platform competes directly with Akamai Connected Cloud, edge security, and distributed AI inference offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands low-latency edge inference zones at aggressive bundle pricing, then Akamai's Cloud Infrastructure Services net new bookings will face pricing compression within three quarters.",
+      "source": "Akamai FY2025 Form 10-K, Item 1 & Item 1A Risk Factors (filed February 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare competes head-to-head with Akamai across CDN, Web Application Firewalls (WAF), DDoS mitigation, bot management, API security, and serverless edge compute.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cloudflare's enterprise security and Workers edge compute win rates accelerate among Fortune 500 accounts, then Akamai's Security segment YoY growth will slow below 7% within three quarters.",
+      "source": "Akamai FY2025 Form 10-K (filed February 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes directly with Akamai's enterprise security portfolio in Zero Trust Network Access (ZTNA), SASE, and cloud security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks increases SASE and Zero Trust platform consolidation discounts, then Akamai's Guardicore and enterprise security ARR growth will decelerate within two quarters.",
+      "source": "Akamai FY2025 Form 10-K & Competitive Landscape Disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple uses Akamai's global CDN capacity alongside its own multi-CDN infrastructure for large-scale software updates and digital downloads.",
+      "revenue_exposure": "<10% of AKAM revenue (FY2025 10-K: no customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Apple shifts an additional 20% of iOS/macOS update traffic onto its proprietary in-house CDN, then Akamai's Delivery segment revenue will experience a 100-200 bps headwind within two quarters.",
+      "source": "Akamai FY2025 Form 10-K (filed February 20, 2026); Industry Multi-CDN Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SAP standardizes traffic delivery via Akamai for SuccessFactors applications, while enterprise customers use Akamai Guardicore Segmentation for SAP RISE cloud migrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise SAP RISE migration velocity slows due to IT budget tightening, then Akamai Guardicore microsegmentation pipeline tied to ERP migrations will soften within two quarters.",
+      "source": "SAP Platform Security Notices & Akamai Guardicore Case Studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Spotify utilizes Akamai as part of its multi-CDN architecture to distribute high-volume, low-latency audio streaming globally.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Spotify consolidates more audio delivery onto hyperscaler CDNs or internal caching, then Akamai's media delivery traffic volume growth will slow within two quarters.",
+      "source": "Spotify Developer & Data Processor Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Akamai integrates with Cisco XDR to automate threat-response actions across Akamai network lists and relies on data center switching infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cisco bundles native cloud WAF/DDoS more tightly into Cisco XDR, then joint Cisco-Akamai security deployments will decline within four quarters.",
+      "source": "Cisco XDR Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Akamai leases colocation space and uses Equinix Fabric across Platform Equinix to host core cloud compute, caching, and Prolexic DDoS scrubbing nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix raises AI-ready data center colocation and power pricing by >10% upon renewal, then Akamai's cost of revenue will face gross margin compression within two quarters.",
+      "source": "Akamai FY2025 Form 10-K (filed February 20, 2026); Equinix Partner Ecosystem Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Akamai Connected Cloud utilizes Digital Realty's global PlatformDIGITAL data center footprint to deploy distributed compute and edge workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty faces power or capacity constraints in Tier-1 metro hubs, then Akamai's deployment timeline for new Cloud Infrastructure Services regions will slip by at least one quarter.",
+      "source": "Akamai FY2025 Form 10-K (filed February 20, 2026); Digital Realty PlatformDIGITAL Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FSLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fastly directly competes with Akamai in high-throughput CDN, Next-Gen WAF/API security, and serverless edge compute.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fastly wins back major streaming or e-commerce multi-CDN traffic share through aggressive pricing, then Akamai's Delivery revenue erosion will worsen within two quarters.",
+      "source": "Fastly Form 10-K & Akamai FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zscaler competes directly with Akamai's enterprise security business in Zero Trust Network Access (ZTNA) and SASE.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zscaler captures a higher share of enterprise ZTNA replacements, then Akamai's enterprise access security growth will trail overall Security segment growth within three quarters.",
+      "source": "Akamai FY2025 Form 10-K & Security Market Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adobe utilizes Akamai CDN and traffic-routing infrastructure for Adobe-managed hosts and Adobe Experience Platform digital experiences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adobe migrates managed cloud hosting traffic away from third-party CDNs toward hyperscaler-native delivery, then Akamai's enterprise delivery revenue will face incremental attrition within three quarters.",
+      "source": "Adobe Experience Cloud & Akamai Partner Documentation (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Akamai's FY2025 Form 10-K (filed February 20, 2026), no single customer accounted for 10% or more of total revenue or accounts receivable in 2025, 2024, or 2023. However, in September 2026 Akamai signed a landmark 7-year, $11.6 billion (expandable to ~$20B) distributed CPU cloud infrastructure agreement with private AI lab Anthropic (with warrants for up to 7.7M shares), which will materially increase single-customer revenue concentration in Cloud Infrastructure Services as deployments ramp in 2027-2028.",
+  "key_risks": [
+    "Unprecedented CapEx shock and free cash flow pressure: Q4 2026 CapEx guided to $2.445B-$2.645B (FY2026 CapEx of $3.462B-$3.662B), including ~$1.7B in pre-purchased memory and hardware components for the $5.5B Anthropic build-out, which led S&P Global Ratings to downgrade Akamai to BB+.",
+    "Secular decline in legacy Delivery revenue (-3% YoY in Q3 2026 to $391M) driven by DIY CDN build-outs at large tech customers and hyperscaler bundling.",
+    "Intense competition across both hyperscalers (AMZN, GOOGL, MSFT) in cloud/AI infrastructure and pure-play security/edge rivals (NET, PANW, FSLY, ZS).",
+    "Rising co-location, bandwidth, and energy costs due to tight global data center supply, directly pressuring gross margins as Akamai scales compute locations.",
+    "Execution and counterparty risk on the Anthropic contract, where heavy upfront debt-funded CapEx precedes multi-year revenue recognition."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:27:01",
+    "seconds": 109
+  }
+}

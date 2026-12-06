@@ -1,0 +1,182 @@
+{
+  "ticker": "MDB",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Atlas is available on AWS; MongoDB has expanded joint marketing and technology partnerships with it, and its cloud hosting underpins Atlas.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a major regional outage, then MongoDB Atlas availability degrades for affected clusters within the same day.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: Atlas, partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Atlas is available on Microsoft Azure; MongoDB has expanded joint marketing and technology partnerships with it, and its cloud hosting underpins Atlas.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure experiences a major regional outage, then MongoDB Atlas availability degrades for affected clusters within the same day.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: Atlas, partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Atlas is available on Google Cloud; MongoDB has expanded joint marketing and technology partnerships with it, and its cloud hosting underpins Atlas.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud experiences a major regional outage, then MongoDB Atlas availability degrades for affected clusters within the same day.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: Atlas, partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS offers native database services that compete with MongoDB (also named as public cloud database competitors).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS launches a Mongo-compatible managed service at lower prices, then Atlas new-workload growth slows within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Azure offers native database services that compete with MongoDB (also named as public cloud database competitors).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Azure launches a Mongo-compatible managed service at lower prices, then Atlas new-workload growth slows within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Cloud offers native database services that compete with MongoDB (also named as public cloud database competitors).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud launches a Mongo-compatible managed service at lower prices, then Atlas new-workload growth slows within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named as legacy database competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle wins AI-vector workloads with converged DB, then MongoDB large-enterprise expansion slows within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM named as legacy database competitor (and also an SI/ISV partner).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM shifts customers to Db2/watsonx data stack, then MongoDB mainframe-modernization wins decline within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM listed among expanded ISV/SI partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM deepens watsonx integration with Atlas, then MongoDB pipeline from IBM consulting rises within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture is a named SI partner and MAAP (AI Applications Program) member.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture expands legacy-to-MongoDB migration practice, then MongoDB large-deal count increases within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem, MAAP)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Alibaba Cloud is authorized to offer MongoDB-as-a-Service in China (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Alibaba Cloud pushes native alternative to MongoDB in China, then MongoDB China revenue declines within 4 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Tencent Cloud is authorized to offer MongoDB-as-a-Service in China.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tencent Cloud promotes rival database, then MongoDB China revenue declines within 4 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Infosys named as global SI partner (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Infosys steers modernization to rival DBs, then MongoDB migration deals slip within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Cognizant named as global SI partner (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cognizant scales a MongoDB practice, then MongoDB mid-market wins rise within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WIT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Wipro named as global SI partner (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Wipro reduces MongoDB certifications/staffing, then MongoDB migration pipeline softens within 3 quarters.",
+      "source": "MongoDB FY2026 10-K (FYE 2026-01-31) (Business: partner ecosystem)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No single customer exceeded 10% of FY2026 revenue; 65,200+ customers in 100+ countries; net ARR expansion rate 121% in Q4 FY2026. Atlas hosted on AWS, GCP and Azure (hosting costs flow to those hyperscalers). Private partners (Anthropic, Voyage AI acquired 2025, Databricks) not edges.",
+  "key_risks": [
+    "Hyperscaler dependence for Atlas hosting and distribution",
+    "Hyperscalers competing with native databases",
+    "Consumption-model volatility",
+    "AI workload competition from Postgres/vector databases"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:54:12"
+  }
+}

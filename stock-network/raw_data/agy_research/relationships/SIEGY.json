@@ -1,0 +1,113 @@
+{
+  "ticker": "SIEGY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expanded Jan 2026 partnership to build an Industrial AI operating system; Erlangen Electronics Factory as first blueprint; Vera Rubin AI data center reference design; agentic EDA workflows (Jul 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens-NVIDIA Industrial AI OS reaches GA, then Siemens Digital Industries Software bookings grow faster within 4 quarters.",
+      "source": "NVIDIA newsroom 2026-01; Siemens CES 2026 release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Industrial Copilot built on Azure OpenAI Service; Teamcenter for Teams (partnership Oct 2023).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Industrial Copilot adoption scales, then Azure OpenAI consumption from Siemens customers rises within 4 quarters.",
+      "source": "Microsoft/Siemens releases 2023-10-31",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB competes in electrification and automation/motion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABB gains share in factory automation, then Siemens Digital Industries automation orders soften within 2 quarters.",
+      "source": "Industry; Siemens annual report competition",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric competes in smart infrastructure and industrial automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider raises data-center electrification backlog, then Siemens Smart Infrastructure faces share pressure within 3 quarters.",
+      "source": "Industry; Siemens annual report competition",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EMR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerson (AspenTech) competes in industrial software/automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Emerson wins process automation awards, then Siemens process-automation share dips within 3 quarters.",
+      "source": "Industry; Siemens annual report competition",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dassault Systemes competes with Siemens PLM/Xcelerator.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dassault wins a major OEM PLM, then Siemens Teamcenter new-logo wins slow within 3 quarters.",
+      "source": "Industry; Siemens annual report competition",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PTC competes in CAD/PLM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PTC Windchill/Onshape gains, then Siemens NX/Teamcenter share dips within 3 quarters.",
+      "source": "Industry",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cadence competes with Siemens EDA.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cadence takes Siemens EDA share, then Siemens EDA revenue slips within 4 quarters.",
+      "source": "Industry",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synopsys competes with Siemens EDA.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Synopsys-Ansys bundling pushes Siemens out, then Siemens EDA revenue slips within 4 quarters.",
+      "source": "Industry",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Non-SEC filer (20-F not filed; Siemens AG reports under IFRS in Germany). No customer >10%. Altair Engineering acquired for ~USD 10B (closed 2025-03-26; no longer listed). Siemens Healthineers (SMMNY ADR) is a majority-owned listed subsidiary.",
+  "key_risks": [
+    "Digital Industries cyclicality (China, auto, factory automation); Smart Infrastructure/data-center electrification upside; Healthineers carve-out."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

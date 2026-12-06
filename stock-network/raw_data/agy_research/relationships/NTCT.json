@@ -1,0 +1,83 @@
+{
+  "ticker": "NTCT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Cisco and Splunk (a Cisco business) as competitors in service provider assurance and observability.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles Splunk/ThousandEyes with network renewals, then NETSCOUT enterprise renewal rates fall within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Ericsson as a service assurance competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ericsson wins carrier assurance consolidations, then NETSCOUT service provider revenue declines within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Nokia as a service assurance competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia bundles assurance with RAN/core deals, then NETSCOUT carrier bookings fall within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names IBM among service-provider market competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM wins carrier analytics deals, then NETSCOUT analytics revenue is affected within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIAV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Viavi as a service assurance/test competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Viavi gains share in carrier visibility, then NETSCOUT product revenue falls within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "10-K states NETSCOUT data is streamed to partners such as Splunk and ServiceNow.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow integration usage rises, then NETSCOUT enterprise subscription revenue grows within 4 quarters.",
+      "source": "NETSCOUT 10-K filed 2026-05-14 (FY ended Mar 31, 2026) (analytics/partners)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No direct customers or channel partners exceeded 10% of revenue in FY2024-FY2026 (10-K filed 2026-05-14). Revenue FY2026 $859.5M; 45% outside the US. Hardware components are sole/limited-sourced (unnamed). No carrier customer (Verizon/AT&T) named in filing, so those links were dropped.",
+  "key_risks": [
+    "Carrier spending cyclicality",
+    "Sole-source hardware components",
+    "Competition from Cisco, Datadog and network vendors",
+    "AI-driven observability disruption"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

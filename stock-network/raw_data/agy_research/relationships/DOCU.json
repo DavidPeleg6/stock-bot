@@ -1,0 +1,127 @@
+{
+  "ticker": "DOCU",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe Acrobat Sign is the primary global eSignature competitor named in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Adobe bundles Acrobat Sign into Creative Cloud/Acrobat at lower price points, then DocuSign eSignature billings growth falls below 5% YoY within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce is a global technology partner and strategic partner with co-selling; IAM launched natively across Salesforce and DocuSign was named a Salesforce partner of the year.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce deprecates native DocuSign flows or reprices AppExchange, then DocuSign IAM bookings via Salesforce decline 10%+ within 2 quarters.",
+      "source": "DocuSign FY2026 10-K (global/strategic technology partners); DocuSign news center 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic technology partner with product integrations and co-selling (Teams, M365, Copilot Studio).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft ships native agreement management in M365 Copilot, then DocuSign IAM seat growth slows within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "DocuSign is migrating production services from co-location data centers to Microsoft Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the Azure migration slips by 2+ quarters, then DocuSign cost of revenue stays above its FY2026 gross margin trend within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18 (hosting)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic technology partner; Docusign IAM sold as SAP Solution Extensions embedding in sales and HR workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP Solution Extension sales scale, then DocuSign IAM share of ARR rises above 12% within 4 quarters (10.8% at Jan 31 2026).",
+      "source": "DocuSign FY2026 10-K; Docusign FY2027 results releases 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Global technology partner; Gemini Enterprise integration listed among AI/MCP integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Gemini Enterprise adoption rises, then DocuSign IAM agent usage via Gemini grows within 3 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Global technology partner (ServiceNow workflow integration).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow expands integrated agreement workflows, then DocuSign enterprise attach rises within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Global technology partner (Workday HR agreements integration).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Workday HR deployments grow, then DocuSign HR agreement volumes rise within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro is a named distributor/reseller of Docusign products.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ingram Micro expands its Docusign programme, then DocuSign channel-sourced bookings rise within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18 (distributors)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Deutsche Telekom is a named distributor/reseller (outside universe, ADR).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Deutsche Telekom resells Docusign in more EU markets, then DocuSign EMEA bookings rise within 4 quarters.",
+      "source": "DocuSign FY2026 10-K filed 2026-03-18 (distributors)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "DocuSign FY2026 (Jan 31 2026) revenue $3.22B (+8%); IAM 10.8% of ARR. 10-K states no single customer exceeded 10% of revenue in any period. OpenAI, Anthropic and Mistral integrations (private) were announced in 2026; they are not edges.",
+  "key_risks": [
+    "AI/LLM and hyperscaler competition",
+    "Adobe Sign bundling",
+    "Migration to Azure",
+    "Slowing seat growth"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

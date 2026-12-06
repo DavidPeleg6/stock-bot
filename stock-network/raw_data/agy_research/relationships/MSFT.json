@@ -1,0 +1,272 @@
+{
+  "ticker": "MSFT",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Microsoft purchases NVIDIA AI GPUs and InfiniBand/Spectrum-X networking hardware to power Azure AI training and inference clusters.",
+      "revenue_exposure": "Up to ~22% of NVDA revenue (unconfirmed; NVDA FY2026 Form 10-K discloses a 22% direct customer and a 14% direct customer without naming them)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation GPU rack shipments by more than one quarter, then Microsoft's Azure AI capacity-constrained revenue growth will decelerate within two quarters.",
+      "source": "NVIDIA FY2026 Form 10-K (ended Jan 25, 2026) & Microsoft FY2026 Form 10-K (ended Jun 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Microsoft buys Arista high-speed Ethernet data center switches and EOS software to interconnect Azure cloud and AI clusters.",
+      "revenue_exposure": "~26% of ANET revenue (Arista FY2025 Form 10-K 10%+ customer identified as Microsoft by equity research)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft slows Azure data center capital expenditures by 15% year-over-year, then Arista Networks' quarterly revenue growth will decelerate by at least 5 percentage points within two quarters.",
+      "source": "Arista Networks FY2025 Form 10-K (ended Dec 31, 2025) & BofA 10-K review via Seeking Alpha/TradingView (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates Microsoft's first-party custom Azure silicon, including Maia AI accelerators and Cobalt Arm server CPUs, on leading-edge N3P/N2P nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a CoWoS or leading-edge wafer allocation bottleneck, then Microsoft's internal Maia accelerator deployment schedule will slip by at least one quarter within the following 6 months.",
+      "source": "Microsoft Ignite / Azure Custom Silicon disclosures & industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Microsoft buys Intel Xeon server CPUs and signed a November 2026 long-term agreement as the first announced external customer for Intel Foundry's EMIB advanced packaging for custom Azure silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel Foundry misses yield or delivery milestones on EMIB packaging in 2027, then Microsoft will shift a greater share of custom chiplet packaging back to TSMC/OSATs within two quarters.",
+      "source": "Microsoft-Intel Foundry EMIB & Xeon supply announcement (Nov 2026, microsoft.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Microsoft deploys AMD Instinct AI accelerators and EPYC processors across Azure AI and HPC cloud instances to diversify compute supply.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases internal Maia and AMD Instinct deployment share on Azure inference workloads, then NVIDIA's share of Microsoft's incremental AI compute spend will decline within four quarters.",
+      "source": "Microsoft Azure AI & HPC infrastructure disclosures (2025-2026, microsoft.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Broadcom supplies Ethernet switching silicon, is in reported talks on future Microsoft custom AI ASICs, and overhauled VMware licensing affecting Azure VMware Solution customers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft formally awards its next-generation custom AI ASIC design contract to Broadcom, then Broadcom's hyperscaler custom silicon backlog will expand materially within two quarters.",
+      "source": "Industry reports on Microsoft custom ASIC evaluation & Azure VMware Solution BYOL transition notices (late 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell has supplied custom data center ASIC and optical connectivity silicon for Microsoft cloud infrastructure, though faces competitive pressure from Broadcom for future custom designs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft shifts its next-generation custom ASIC pipeline from Marvell to Broadcom, then Marvell's cloud data center custom silicon growth expectations will be revised downward within two quarters.",
+      "source": "Industry reporting on Microsoft custom ASIC design pipeline shifts (late 2025, techstrong.it)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies HBM3E/HBM4 high-bandwidth memory and high-capacity server DRAM embedded in AI accelerators and servers deployed across Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron's HBM4 qualification or ramp faces delays, then Azure AI server OEMs will face memory-constrained system lead times within two quarters.",
+      "source": "Micron FY2025/FY2026 data center HBM disclosures & cloud supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Vertiv supplies critical power management, high-density power shelves, and liquid cooling systems for Microsoft's dense Azure AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft raises its FY2027 data center capex guidance, then Vertiv's hyperscale order backlog will grow sequentially within one quarter.",
+      "source": "Vertiv Azure Belgium Central & 800 VDC AI data center infrastructure disclosures (2025-2026, vertiv.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies electrical distribution, UPS backup power, and grid-integration hardware essential to overcoming power bottlenecks at Azure data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If utility grid interconnection delays slow Microsoft's data center energizing timelines, then Eaton's hyperscale electrical backlog conversion will extend by one to two quarters.",
+      "source": "Eaton AI-first data center & hyperscale power disclosures (2025-2026, eaton.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol supplies high-speed copper, optical, and power interconnects used to link dense GPU clusters inside hyperscale AI data centers such as Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft decelerates GPU cluster rack deployments, then Amphenol's IT datacom segment sequential growth will slow within two quarters.",
+      "source": "Amphenol hyperscale AI datacom disclosures & industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CLS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Celestica designs and manufactures hyperscale compute, AI/ML server, and networking hardware platforms for cloud providers including Microsoft.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft shifts custom AI server assembly volumes toward internal or alternative ODMs, then Celestica's Connectivity & Cloud Solutions revenue growth will moderate within two quarters.",
+      "source": "Celestica FY2025/2026 earnings & hyperscale hardware disclosures (celestica.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Seagate supplies high-capacity nearline hard disk drives used in hyperscale cloud storage tiers such as Azure Blob storage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Azure storage data volume growth accelerates above 30% year-over-year, then Seagate's nearline exabyte shipments will increase sequentially within two quarters.",
+      "source": "Seagate FY2025/FY2026 hyperscale cloud storage reports (seagate.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital supplies enterprise nearline HDDs supporting massive data lakes and AI training storage infrastructure for hyperscalers including Microsoft.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft slows cold-tier cloud storage expansion, then Western Digital's cloud HDD average capacity shipments will soften within two quarters.",
+      "source": "Western Digital FY2025/FY2026 SEC filings & hyperscale storage reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Amazon Web Services (~28-31% cloud share) is Microsoft Azure's (~21-25% share) largest global IaaS/PaaS rival and launched agentic AI workspace apps in late 2026 competing with Microsoft 365 Copilot.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS captures enterprise productivity share with its late-2026 agentic workspace suite, then Microsoft's Productivity and Business Processes seat-expansion or Copilot attach rate will slow within four quarters.",
+      "source": "Synergy Research Group cloud share data & AWS Quick Docs/Sheets/Slides launch coverage (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud (~11-15% share) and Gemini Enterprise compete directly with Microsoft Azure, Microsoft 365 Copilot, and Bing across cloud AI infrastructure and enterprise productivity.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud sustains faster AI infrastructure growth via custom TPUs, then Microsoft Azure's constant-currency market share gains will face pricing or margin pressure within four quarters.",
+      "source": "Synergy Research Group / Canalys cloud market share reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft is a primary commercial cloud partner hosting Meta's open-weight Llama models on Azure AI and Windows, while both compete in enterprise and consumer AI assistants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta restricts commercial Azure hosting terms for future Llama releases, then Microsoft will accelerate enterprise migration toward its in-house MAI and OpenAI model offerings within two quarters.",
+      "source": "Microsoft Azure Llama partnership documentation & TechTarget/Business Standard AI model reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft develops and distributes native Microsoft 365 and Copilot apps across macOS, iOS, iPadOS, and Apple Vision Pro, including App Store subscription billing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple bundles deeper native Apple Intelligence productivity tools into macOS and iOS at no extra fee, then Microsoft 365 Consumer/Copilot Pro net additions on Apple devices will slow within four quarters.",
+      "source": "Microsoft 365 for Mac/iOS/visionOS documentation (2025-2026, microsoft.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRWV",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft rents dedicated GPU-accelerated AI cloud compute capacity from CoreWeave to supplement Azure AI infrastructure.",
+      "revenue_exposure": "~67% of CRWV revenue (CoreWeave FY2025 Form 10-K, filed March 2026)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft brings enough owned Azure data center capacity online to non-renew CoreWeave GPU leases, then CoreWeave's revenue growth and utilization will drop sharply within two quarters.",
+      "source": "CoreWeave FY2025 Form 10-K (filed March 2026) & S-1 registration statement",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NBIS",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft signed a 5-year, $17.4B (up to $19.4B) agreement in September 2025 to procure dedicated GPU AI infrastructure capacity from Nebius's Vineland, New Jersey facility.",
+      "revenue_exposure": "unknown (multi-year $17.4B-$19.4B contract starting late 2025)",
+      "strength": "strong",
+      "hypothesis": "If Nebius misses Vineland GPU cluster delivery tranches in 2026-2027, then Microsoft will reallocate internal AI workloads to owned facilities or competing neoclouds within two quarters.",
+      "source": "Nebius Group & Microsoft $17.4B-$19.4B AI infrastructure agreement announcement (Sep 2025, nebius.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CEG",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Microsoft signed a 20-year, $16B Power Purchase Agreement with Constellation Energy for 835 MW of carbon-free nuclear power from the Crane Clean Energy Center (Three Mile Island Unit 1 restart).",
+      "revenue_exposure": "unknown (20-year $16B PPA)",
+      "strength": "strong",
+      "hypothesis": "If regulatory or refurbishment delays push the Crane Clean Energy Center restart past 2028, then Microsoft will face higher regional PJM power procurement costs or delayed AI data center expansion in Pennsylvania within four quarters.",
+      "source": "Microsoft-Constellation Energy Three Mile Island Unit 1 PPA coverage (S&P Global / MarketScale, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft and Oracle collaborate on Oracle AI Database@Azure across dozens of regions for low-latency enterprise AI workloads, even as Microsoft wound down a 2023 raw AI compute rental deal in late 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Oracle AI Database@Azure accelerates across Microsoft Copilot workflows, then both companies will expand joint multi-cloud region deployments within three quarters.",
+      "source": "Microsoft Ignite 2026 Oracle AI Database@Azure announcement & late-2026 compute wind-down reports (microsoft.com / MarketScale)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "In November 2026 at Microsoft Ignite, Microsoft and Salesforce launched Copilotforce with bidirectional zero-copy data integration between Salesforce Data 360 and Microsoft Fabric OneLake.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If mutual enterprise customers adopt Copilotforce and zero-copy Fabric-Data 360 integration at scale, then Microsoft 365 Copilot seat expansion in sales organizations will accelerate within three quarters.",
+      "source": "Microsoft Ignite / Salesforce Copilotforce announcement (Nov 2026, salesforce.com)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Microsoft's FY2026 Form 10-K ($331.84B total revenue) reflects a highly diversified global enterprise and consumer customer base with no single customer accounting for 10% or more of Microsoft's revenue; conversely, Microsoft represents a critical concentration risk for key AI infrastructure suppliers including CoreWeave (~67% of FY2025 revenue), Arista Networks (~26% of FY2025 revenue), and NVIDIA (unconfirmed by name, up to ~22% direct customer in FY2026 10-K).",
+  "key_risks": [
+    "Capital expenditure surge ($115.9B in FY2026, up 79.6% YoY) compressing Microsoft Cloud gross margins if AI monetization lags depreciation and infrastructure commitments.",
+    "Physical power grid interconnection and thermal cooling bottlenecks delaying Azure GPU cluster energization and backlog conversion.",
+    "Heavy supply-chain reliance on TSMC (leading-edge wafer foundry), NVIDIA (AI GPUs), and Intel (EMIB packaging/Xeon CPUs) for cloud compute scaling.",
+    "Geopolitical trade restrictions, tariffs, and AI chip export controls impacting global data center hardware availability and cost-competitiveness.",
+    "Intensifying cloud and agentic AI competition from Amazon AWS, Google Cloud, and emerging AI neoclouds."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:40:08",
+    "seconds": 104
+  }
+}

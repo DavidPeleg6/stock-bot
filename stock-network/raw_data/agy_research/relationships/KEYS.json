@@ -1,0 +1,261 @@
+{
+  "ticker": "KEYS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight co-develops AI-RAN and 6G digital twin validation workflows with NVIDIA Omniverse/Aerial, supports NVIDIA NVQLink for hybrid quantum-AI computing, and runs joint 800G/1.6T AI cluster fabric interoperability demos.",
+      "revenue_exposure": "unknown (bundled within CSG AI ecosystem; no single customer >10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays next-generation Rubin/NVLink or AI-RAN commercial platform rollouts by two quarters, then Keysight CSG commercial communications order growth will decelerate by at least 500 bps within 1-2 quarters.",
+      "source": "Keysight / Business Wire Press Releases (MWC 2025, late 2025 NVQLink, MWC 2026, June 2026 6G Digital Twin)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight collaborates with Broadcom on multi-vendor 800GE and 1.6T Ethernet scale-up interoperability (LLR and CBFC) to validate AI cluster fabrics built on Broadcom Tomahawk switches and Thor AI NICs.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Broadcom ramps Tomahawk 6 and 1.6T AI Ethernet switch shipments faster than expected, then Keysight's 1.6T interconnect test and AI workload emulation bookings will grow >15% YoY within 2 quarters.",
+      "source": "Keysight Q3/Q4 FY2026 Earnings Calls & OCP Global Summit / AI Infra Summit Demonstrations (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight partners with Cisco on next-generation scale-across AI data center networking fabrics and 800GE/1.6T Ethernet interoperability around Cisco Silicon One architectures.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Cisco accelerates Silicon One G300/G302 1.6T AI routing deployments at hyperscalers, then Keysight CSG wireline orders will beat consensus estimates over the next 2 quarters.",
+      "source": "Keysight Q3/Q4 FY2026 Earnings Call Transcripts & OCP Global Summit Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Keysight EDA collaborates strategically with Intel Foundry, supporting EMIB-T advanced packaging and Intel 18A via Chiplet PHY Designer and certifying RFPro EM simulation for Intel 14A and 18A-P nodes.",
+      "revenue_exposure": "unknown (EISG/EDA software segment)",
+      "strength": "strong",
+      "hypothesis": "If Intel Foundry delays external customer tape-outs on Intel 18A-P or 14A by more than two quarters, then Keysight EDA software license renewals and expansion with foundry ecosystem customers will slow within 2-3 quarters.",
+      "source": "Keysight Press Releases (April 2025 EMIB-T/18A; August 2026 14A/18A-P RFPro certification)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Keysight acquired Synopsys' Optical Solutions Group and Ansys' PowerArtist in October 2025 as antitrust remedies, and partners with Synopsys and TSMC on AI-powered RFIC design migration workflows.",
+      "revenue_exposure": "unknown (M&A asset purchase + EDA workflow ecosystem)",
+      "strength": "strong",
+      "hypothesis": "If Synopsys integrates Ansys multiphysics deeper into custom RF/photonic flows competing with Keysight's acquired OSG and PowerArtist tools, then Keysight's software revenue growth will lag management targets within 4 quarters.",
+      "source": "Keysight Press Release (October 2025 OSG & PowerArtist acquisition) & TSMC/Synopsys RF migration release (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight and Qualcomm co-develop high-fidelity RF digital twins (Channel Studio RaySim) and AI-driven RAN channel datasets to validate 5G-Advanced massive MIMO and early 6G deployments.",
+      "revenue_exposure": "unknown (CSG wireless R&D ecosystem)",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm pulls forward commercial 6G/5G-Advanced modem and RAN R&D spending, then Keysight CSG wireless test and channel emulation orders will inflect upward within 2 quarters.",
+      "source": "Keysight / Business Wire Press Releases at MWC 2025 and MWC 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Keysight co-developed an AI-powered RF design migration flow with TSMC and Synopsys enabling circuit designers to migrate RFICs across TSMC N6RF+ and N4P process nodes.",
+      "revenue_exposure": "unknown (EDA software ecosystem)",
+      "strength": "moderate",
+      "hypothesis": "If TSMC increases RFIC design starts on N4P and successor RF nodes, then Keysight ADS and RFPro EDA seat adoption will increase within 2-4 quarters.",
+      "source": "Keysight Press Release on AI-Powered RF Design Migration with TSMC and Synopsys (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Keysight integrates its engineering data management and RF simulation tools (SOS, ADS/RFPro) natively with Cadence Virtuoso Studio while competing adjacently in electromagnetic and system simulation.",
+      "revenue_exposure": "unknown (EDA interoperability)",
+      "strength": "moderate",
+      "hypothesis": "If Cadence bundles competing EM/RF simulation modules more aggressively inside Virtuoso Studio, then Keysight EDA attach rates among RFIC customers could compress within 3-4 quarters.",
+      "source": "Keysight EDA Documentation & Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Keysight supplies high-performance 64 GBaud BERTs, 59 GHz UXR oscilloscopes, and beta compliance software to validate PCIe 6.0 (64 GT/s) electrical compliance on pre-production AMD server CPUs.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If AMD accelerates EPYC server platform transitions to PCIe 6.0 and 7.0, then Keysight's high-speed digital oscilloscope and BERT demand will grow within 1-2 quarters.",
+      "source": "Keysight Press Release on AMD PCIe 6.0 Compliance Collaboration (Mid-2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight collaborates with Marvell to validate Teralynx Ethernet switch silicon for AI clusters using KAI Data Center Builder and AresONE-M 800GE platforms (packet trimming, ALB, UET).",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Marvell wins greater hyperscaler share with Teralynx AI switches and optical DSPs, then Keysight's wireline AI fabric validation orders will expand within 2 quarters.",
+      "source": "Marvell & Keysight OFC / OCP Global Summit Press Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight and Arista conduct joint multi-vendor interoperability testing at EANTC (2025 and 2026) and 800GE/1.6T Ethernet Alliance/OCP showcases to validate AI and cloud switching fabrics.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Arista's 800G and 1.6T Etherlink AI spine switch deployments accelerate, then Keysight's high-speed Ethernet conformance and traffic-generator sales will rise within 1-2 quarters.",
+      "source": "Arista EANTC Multi-Vendor Interoperability Releases (2025, 2026) & Ethernet Alliance/OCP Showcases",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Keysight partnered with Arm and SynaXG to benchmark Open RAN energy efficiency on Arm Neoverse (30% power savings) and added native ARM architecture support across Keysight simulation software.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arm Neoverse gains share in 5G/6G Open RAN base station silicon, then Keysight's KORA Open RAN test suite bookings will increase within 2-4 quarters.",
+      "source": "Keysight / SynaXG MWC Barcelona 2025 Release & Keysight Software Release Notes (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Keysight and Lumentum (with NTT) demonstrated 448 Gbps/lane (224 Gbaud PAM4) optical transmission at OFC using Keysight lightwave test instruments to enable 3.2 Tbps AI data center links.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum accelerates production ramps of 200G/lane and 400G/lane optical modulators for AI datacenters, then Keysight's optical and digital communication analyzer shipments will grow within 1-2 quarters.",
+      "source": "Keysight OFC Press Release on 448 Gbps PAM4 Demonstration with Lumentum (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Keysight collaborates with Coherent to characterize and validate 200G/lane multimode VCSEL optical interconnects required for high-density AI data center links.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Coherent expands 800G/1.6T optical transceiver manufacturing capacity, then Keysight's high-frequency optical test equipment orders will see sustained backlog growth over the next 2 quarters.",
+      "source": "Keysight Press Release on 200G/lane Multimode VCSEL Collaboration with Coherent (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Nokia uses Keysight test and emulation tools in Nokia's AI Networking Innovation Lab to validate multivendor AI data center fabrics and optical/IP networking stacks.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Nokia scales its AI data center IP/optical switching wins with cloud providers, then Keysight's network emulation and optical test sales to Nokia will increase within 2 quarters.",
+      "source": "Keysight Press Release on Nokia AI Networking Innovation Lab Collaboration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Jabil utilizes Keysight test and validation platforms for 5G device manufacturing test and has been cited in historical disclosures as a commercial customer.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "weak",
+      "hypothesis": "If Jabil increases capex for high-speed AI server and 5G hardware assembly lines, then Keysight's manufacturing test equipment orders will rise modestly within 2-3 quarters.",
+      "source": "Keysight Customer/Partner Disclosures & SEC Filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teradyne competes adjacently with Keysight in automated board, semiconductor, and silicon photonics test equipment, though Teradyne focuses more on high-volume production ATE while Keysight leads in R&D and communications validation.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If Teradyne expands its silicon photonics and AI board-test offerings into pre-production R&D labs, then Keysight could face pricing pressure in semiconductor and optical test within 3-4 quarters.",
+      "source": "Keysight Form 10-K (FY2025) & Teradyne Product Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIAV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Viavi Solutions competes directly with Keysight in optical, fiber, and network test and assurance, and acquired Spirent's high-speed Ethernet, network security, and channel emulation businesses from Keysight for $425M in October 2025.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Viavi successfully cross-sells the acquired Spirent high-speed Ethernet test lines to hyperscalers, then Keysight's share in 800G/1.6T network protocol test could face intensified competition within 2-4 quarters.",
+      "source": "Keysight & Viavi Solutions Press Releases on Spirent Asset Divestiture (October 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ralliant Corporation (spun off from Fortive on June 30, 2025, housing Tektronix and Keithley) is a primary direct competitor to Keysight in oscilloscopes, signal analyzers, and general-purpose electronic test equipment.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Ralliant/Tektronix launches higher-bandwidth oscilloscopes targeting 224G SerDes validation at lower price points, then Keysight's high-end digital oscilloscope gross margins could face pressure within 3-4 quarters.",
+      "source": "Fortive / Ralliant Spin-Off Filings (June 2025) & Keysight FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EMR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerson Electric (via its National Instruments / NI subsidiary) competes with Keysight in automated test systems, PXI modular instrumentation, and software-defined validation workflows.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If Emerson bundles NI automated test hardware with industrial software across automotive and semiconductor accounts, then Keysight EISG win rates in modular production test could face headwinds within 3-4 quarters.",
+      "source": "Keysight Industry Competitive Landscape & Emerson/NI Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Keysight collaborates with Ericsson on pre-6G centimeter-wave (7-15 GHz) testbeds and pre-6G base station interoperability validation using Keysight WaveJudge Wireless Analyzer solutions.",
+      "revenue_exposure": "unknown (no single customer >10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Ericsson increases R&D and field trial spending on pre-6G cmWave radio hardware, then Keysight CSG wireless test orders will expand within 2-3 quarters.",
+      "source": "Keysight Press Releases with Ericsson (February 28, 2025 & February 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AITUF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Anritsu Corporation is a direct global competitor to Keysight in wireless communications testing, 5G/6G protocol validation, and optical/high-speed data center test instruments.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Anritsu gains design wins in 800G/1.6T optical module production testing in Asia, then Keysight's Asia-Pacific CSG market share growth could moderate within 2-4 quarters.",
+      "source": "Keysight Competitive Landscape & Industry Reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Keysight Technologies' Form 10-K for FY2025 (ended October 31, 2025, filed December 17, 2025), no single customer accounted for more than 10% of total revenue or accounts receivable in FY2025 or FY2024. Revenue is diversified across Communications Solutions Group (CSG, driven by AI data center wireline/optical buildouts and wireless/aerospace-defense) and Electronic Industrial Solutions Group (EISG), with FY2026 total revenue reaching $7.16 billion (+33% YoY).",
+  "key_risks": [
+    "Supply constraints concentrated in AI data center test products where surging 800G/1.6T demand outpaces shipping capacity (Q4 FY2026 earnings commentary).",
+    "Single-source and sole-source component/foundry dependencies for specialized instruments and custom integrated circuits (FY2025 Form 10-K).",
+    "Export controls, trade restrictions, and geopolitical tariffs affecting global supply chains and major accounts, particularly in China (FY2025 Form 10-K).",
+    "Integration and execution risks following major 2025-2026 M&A (Spirent Communications, Synopsys Optical Solutions Group, Ansys PowerArtist, and VPIphotonics).",
+    "Intensified competition in AI/high-speed Ethernet and optical test from Viavi (post-Spirent asset acquisition), Ralliant/Tektronix, Anritsu, and Rohde & Schwarz."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:25:11",
+    "seconds": 132
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ticker": "ESE",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "RAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualitrol (subsidiary of Ralliant Corp) is a named significant competitor of ESCO's Utility Solutions Group (Doble) in grid monitoring/testing.",
+      "revenue_exposure": "unknown; USG = ~30% of FY2026 revenue",
+      "strength": "moderate",
+      "hypothesis": "If Ralliant's Qualitrol grows utility-monitoring orders faster than Doble, then ESCO USG order growth slows within 4 quarters.",
+      "source": "ESCO FY2026 10-K filed 2026-11-30 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "FY2026 (Sep 30, 2026) segment mix: A&D ~49% (44% FY2025), USG ~30% (35%), Test ~21%. Direct and indirect sales to U.S. Government ~25% of revenue (23% FY2025, 20% FY2024), primarily A&D (Navy submarine/surface ship programs after Maritime acquisition: orders included $67M Virginia Class Block V.2/VI and $15M Columbia Class in Q3). Backlog $1.55B at 9/30/2026 (+36.6%). Prime contractor customers are not named in the 10-K. Megger Group (from TBG AG, private) acquired Oct 1 2026, formerly a USG competitor. Other named competitors OMICRON, Vaisala are non-US-listed (Vaisala Helsinki). No customer-level percentages are disclosed beyond U.S. Government.",
+  "key_risks": [
+    "U.S. Government/Navy budget and appropriations dependence (~25% of revenue)",
+    "Megger integration and acquisition leverage",
+    "Sole-source suppliers",
+    "Utility capex cycle"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

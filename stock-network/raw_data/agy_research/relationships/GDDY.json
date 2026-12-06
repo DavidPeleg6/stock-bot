@@ -1,0 +1,118 @@
+{
+  "ticker": "GDDY",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "VRSN",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Verisign operates the authoritative .com and .net registries and supplies wholesale domain registrations and renewals that underpin GoDaddy's Core Platform domain business.",
+      "revenue_exposure": "unknown (Verisign does not disclose individual registrar revenue shares in its Form 10-K; GoDaddy is the largest retail domain registrar globally)",
+      "strength": "critical",
+      "hypothesis": "If Verisign implements its scheduled .com wholesale fee increase to $10.97/year in November 2026 and .net increase to $12.00/year in March 2027, then GoDaddy will raise retail renewal prices or experience Core Platform gross margin compression within 1-2 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K (filed Feb 25, 2026); Verisign FY2025 Form 10-K & 2026 wholesale fee notices",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "GoDaddy acts as a primary strategic reseller and integrated host of Microsoft 365 email, productivity, and Copilot solutions for SMBs, recording revenue on a gross basis within its Applications and Commerce segment.",
+      "revenue_exposure": "unknown (<1% of MSFT total revenue; major contributor to GoDaddy's $1.89B Applications and Commerce segment in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft alters reseller terms or accelerates direct SMB migration ('defederation') off GoDaddy-managed Microsoft 365 tenants, then GoDaddy's Applications and Commerce revenue growth will decelerate within 2 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "GoDaddy runs the majority of its web hosting, containerized microservices (Amazon EKS), analytics (Redshift/S3), and AI workloads (Amazon Bedrock and EC2 GPU instances) on Amazon Web Services.",
+      "revenue_exposure": "unknown (<1% of AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major regional outage or increases compute and Bedrock inference pricing, then GoDaddy will face platform disruptions or gross margin pressure on GoDaddy Airo within 1-2 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K (filed Feb 25, 2026); AWS & GoDaddy infrastructure case studies",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "In April 2026, GoDaddy partnered with Cloudflare to integrate AI Crawl Control into GoDaddy's hosting platform and align GoDaddy's Agent Name Service with Cloudflare's Web Bot Auth, while also competing in domain registration.",
+      "revenue_exposure": "unknown (strategic integration; no revenue split disclosed)",
+      "strength": "strong",
+      "hypothesis": "If the GoDaddy-Cloudflare AI Crawl Control and Agent Name Service integration drives higher paid hosting and Airo tier upgrades, then GoDaddy's hosting ARPU will increase within 2-4 quarters.",
+      "source": "Cloudflare & GoDaddy Strategic Partnership Announcement (April 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "GoDaddy integrates Google Shopping, Search, YouTube, Business Profiles, and Business Messages for SMBs, and collaborated with Google and Cloudflare in 2026 on the 'Chain of Trust' agentic commerce architecture.",
+      "revenue_exposure": "unknown (negligible share of GOOGL revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Google restricts third-party SMB storefront syncing to Google Shopping or alters Business Profile API access, then GoDaddy's commerce attach rates and merchant retention will weaken within 2-3 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K; 'Chain of Trust' agentic commerce announcement (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "GoDaddy integrates Meta's Facebook and Instagram advertising, social marketing, and messaging tools into its Websites + Marketing SMB suite.",
+      "revenue_exposure": "unknown (negligible share of META advertising revenue)",
+      "strength": "weak",
+      "hypothesis": "If Meta restricts third-party SMB ad-management APIs or deprecates storefront social integrations, then GoDaddy's Websites + Marketing engagement and upsell conversion will modestly soften within 2 quarters.",
+      "source": "GoDaddy Websites + Marketing product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wix competes directly with GoDaddy's Applications and Commerce segment in AI-powered DIY website builders, agency design tools, and domain bundling for SMBs.",
+      "revenue_exposure": "unknown (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Wix's AI website builder and Wix Studio offerings capture incremental SMB share via aggressive introductory discounting, then GoDaddy will experience slower A&C net customer additions or higher customer acquisition costs within 2-3 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shopify competes directly with GoDaddy's commerce and payments offerings for SMB online storefronts and acts as an upward graduation path for scaling GoDaddy domain customers.",
+      "revenue_exposure": "unknown (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Shopify expands low-cost starter tiers and Shop Pay adoption among micro-merchants, then GoDaddy's commerce GMV growth and GoDaddy Payments attach rates will decelerate within 2-4 quarters.",
+      "source": "GoDaddy FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "GoDaddy integrates PayPal, PayPal Express, and Venmo as supported checkout options alongside native GoDaddy Payments for SMB online stores.",
+      "revenue_exposure": "unknown (<1% of PYPL total payment volume)",
+      "strength": "moderate",
+      "hypothesis": "If GoDaddy further incentivizes merchants to adopt native GoDaddy Payments over third-party wallets, then PayPal's checkout share across GoDaddy-hosted SMB storefronts will decline within 2-4 quarters.",
+      "source": "GoDaddy Payments and checkout integration documentation (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per GoDaddy's FY2025 Form 10-K (filed Feb 25, 2026), GoDaddy serves over 20 million SMB and entrepreneur customers globally and no single customer accounts for more than 10% of total revenue ($4,951.1M in FY2025). Conversely, GoDaddy has high upstream supplier/partner concentration with Verisign (.com/.net wholesale registry), Microsoft (Microsoft 365 reselling), and AWS (cloud infrastructure and AI compute).",
+  "key_risks": [
+    "Upstream wholesale fee increases from Verisign (.com increasing to $10.97/year in Nov 2026 and .net to $12.00/year in Mar 2027) pressuring registrar margins or retail renewal elasticity.",
+    "Heavy reliance on the Microsoft 365 reseller partnership for Applications and Commerce revenue, with exposure to contract renegotiation or customer 'defederation' to direct Microsoft tenants.",
+    "Gross margin dilution from AI compute and model inference costs as GoDaddy Airo ($100M+ annualized bookings run rate in Q3 2026) replaces higher-margin legacy software.",
+    "Cannibalization risk between GoDaddy Airo and legacy Websites + Marketing products, alongside intense pricing competition from Wix, Shopify, and AI-native site builders.",
+    "Operational dependency on AWS for hosting, microservices, and AI infrastructure, creating single-cloud outage and pricing exposure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:03:14",
+    "seconds": 80
+  }
+}

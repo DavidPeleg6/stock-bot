@@ -1,0 +1,51 @@
+{
+  "ticker": "FSLR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NEE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "NextEra Energy is named in the 10-K as accounting for 10% or more of the modules business net sales in 2025; buys CdTe thin-film modules for US utility-scale solar.",
+      "revenue_exposure": "10%+ of FSLR modules net sales in 2025 (10-K); customers #1/#2 were 11% and 10% of total net sales",
+      "strength": "critical",
+      "hypothesis": "If NextEra cuts or defers its US solar build-out by more than 20%, then FSLR net sales guidance is lowered within 2 quarters.",
+      "source": "First Solar 10-K filed 2026-02-24 (customer concentration; Silicon Ranch and NextEra each 10%+)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names crystalline-silicon module makers linked to China as the primary competition on price per watt; JinkoSolar is the largest of them.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Chinese tier-1 module prices fall more than 10% QoQ, then FSLR cuts its module ASP/bookings outlook within 2 quarters.",
+      "source": "First Solar 10-K filed 2026-02-24 (competition section, unnamed China-linked c-Si makers); JinkoSolar named by me as the largest example",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSIQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Canadian Solar is a crystalline-silicon module maker with expanding US manufacturing that competes for US utility-scale orders.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Canadian Solar's US module output exceeds 5 GW annually, then FSLR new US bookings ASP declines within 4 quarters.",
+      "source": "First Solar 10-K filed 2026-02-24 (competition; company not named in filing); industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FSLR customer concentration: Silicon Ranch Corporation (private) and NextEra Energy each 10%+ of modules net sales in 2025; customers #1 and #2 were 11% and 10% of total net sales (10-K filed 2026-02-24). Majority of modules sold to US projects. Silicon Ranch supply agreements total 6.2 GW through 2027 (PV Tech, Feb 2026). Other 2026-28 deals: Lightsource bp 4 GW, Capital Power 1 GW (PV Tech). No hyperscaler direct module contract found.",
+  "key_risks": [
+    "US policy (FEOC, domestic content, tax credits, tariffs)",
+    "Customer concentration",
+    "Chinese c-Si overcapacity and pricing",
+    "Contract terminations (10-K cites a Sept 30, 2025 filing)",
+    "Single/limited-sourced raw materials"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

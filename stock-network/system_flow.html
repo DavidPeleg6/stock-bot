@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Portfolio Management Bot — System Architecture</title>
+  <style>
+    :root {
+      --bg-page: #090d16;
+      --bg-grid: rgba(148, 163, 184, 0.06);
+      --bg-card: #111827;
+      --bg-card-hover: #161f33;
+      --bg-item: rgba(15, 23, 42, 0.72);
+      --bg-item-border: rgba(148, 163, 184, 0.14);
+      --bg-pill: rgba(15, 23, 42, 0.92);
+      --bg-header: rgba(17, 24, 39, 0.82);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --shadow-card: 0 14px 36px -12px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+      --shadow-glow: 0 20px 44px -10px rgba(0, 0, 0, 0.75);
+
+      --c-s1: #38bdf8;
+      --c-s1-bg: rgba(56, 189, 248, 0.12);
+      --c-s1-bd: rgba(56, 189, 248, 0.34);
+
+      --c-s2: #a78bfa;
+      --c-s2-bg: rgba(167, 139, 250, 0.12);
+      --c-s2-bd: rgba(167, 139, 250, 0.34);
+
+      --c-s3: #34d399;
+      --c-s3-bg: rgba(52, 211, 153, 0.12);
+      --c-s3-bd: rgba(52, 211, 153, 0.34);
+
+      --c-s4: #fbbf24;
+      --c-s4-bg: rgba(251, 191, 36, 0.12);
+      --c-s4-bd: rgba(251, 191, 36, 0.34);
+
+      --c-s5: #fb7185;
+      --c-s5-bg: rgba(251, 113, 133, 0.12);
+      --c-s5-bd: rgba(251, 113, 133, 0.34);
+
+      --c-s6: #60a5fa;
+      --c-s6-bg: rgba(96, 165, 250, 0.12);
+      --c-s6-bd: rgba(96, 165, 250, 0.34);
+
+      --c-loop: #2dd4bf;
+    }
+
+    [data-theme="light"] {
+      --bg-page: #f1f5f9;
+      --bg-grid: rgba(15, 23, 42, 0.05);
+      --bg-card: #ffffff;
+      --bg-card-hover: #fcfdff;
+      --bg-item: #f8fafc;
+      --bg-item-border: rgba(15, 23, 42, 0.09);
+      --bg-pill: #ffffff;
+      --bg-header: rgba(255, 255, 255, 0.88);
+      --border-subtle: rgba(15, 23, 42, 0.1);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --shadow-card: 0 10px 30px -12px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-glow: 0 18px 36px -10px rgba(15, 23, 42, 0.18);
+
+      --c-s1: #0284c7;
+      --c-s1-bg: rgba(2, 132, 199, 0.09);
+      --c-s1-bd: rgba(2, 132, 199, 0.32);
+
+      --c-s2: #7c3aed;
+      --c-s2-bg: rgba(124, 58, 237, 0.09);
+      --c-s2-bd: rgba(124, 58, 237, 0.32);
+
+      --c-s3: #059669;
+      --c-s3-bg: rgba(5, 150, 105, 0.09);
+      --c-s3-bd: rgba(5, 150, 105, 0.32);
+
+      --c-s4: #d97706;
+      --c-s4-bg: rgba(217, 119, 6, 0.09);
+      --c-s4-bd: rgba(217, 119, 6, 0.32);
+
+      --c-s5: #e11d48;
+      --c-s5-bg: rgba(225, 29, 72, 0.09);
+      --c-s5-bd: rgba(225, 29, 72, 0.32);
+
+      --c-s6: #2563eb;
+      --c-s6-bg: rgba(37, 99, 235, 0.09);
+      --c-s6-bd: rgba(37, 99, 235, 0.32);
+
+      --c-loop: #0d9488;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.09), transparent 36%),
+        radial-gradient(circle at 88% 15%, rgba(52, 211, 153, 0.08), transparent 34%),
+        radial-gradient(circle at 50% 92%, rgba(251, 113, 133, 0.07), transparent 40%),
+        linear-gradient(var(--bg-grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .app-shell {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 24px 24px 44px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+      border-radius: 16px;
+      background: var(--bg-header);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(52, 211, 153, 0.22));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--c-s1);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--c-s3-bg);
+      color: var(--c-s3);
+      border: 1px solid var(--c-s3-bd);
+    }
+
+    .brand-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-item);
+      color: var(--text-primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--c-s1);
+      transform: translateY(-1px);
+    }
+
+    .ctrl-btn.active {
+      background: var(--c-s1-bg);
+      border-color: var(--c-s1-bd);
+      color: var(--c-s1);
+    }
+
+    .ctrl-btn svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* Quick Stats / Legend Strip */
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--bg-header);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      padding: 3px 8px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .legend-item:hover {
+      background: var(--bg-item);
+      color: var(--text-primary);
+    }
+
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+
+    .legend-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* Diagram Container */
+    .diagram-scroll {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 8px;
+    }
+
+    .diagram-stage {
+      position: relative;
+      padding: 10px 4px 16px;
+    }
+
+    /* SVG Connector Overlay */
+    .flow-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: visible;
+      z-index: 5;
+    }
+
+    .flow-path {
+      fill: none;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: opacity 0.25s ease, stroke-width 0.25s ease;
+    }
+
+    .flow-path-glow {
+      fill: none;
+      stroke-width: 7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.14;
+      transition: opacity 0.25s ease;
+    }
+
+    .flow-path.animated {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 1.1s linear infinite;
+    }
+
+    .flow-path.loop-path {
+      stroke-width: 2.8;
+      stroke-dasharray: 9 6;
+      animation: dashFlow 1.35s linear infinite;
+    }
+
+    .paused .flow-path.animated,
+    .paused .flow-path.loop-path {
+      animation-play-state: paused;
+    }
+
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -28;
+      }
+    }
+
+    .edge-label-group {
+      transition: opacity 0.25s ease;
+    }
+
+    .edge-label-bg {
+      fill: var(--bg-pill);
+      stroke-width: 1.25;
+      rx: 10;
+      ry: 10;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.28));
+    }
+
+    .edge-label-text {
+      font-size: 11px;
+      font-weight: 600;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      text-anchor: middle;
+      dominant-baseline: central;
+      letter-spacing: 0.01em;
+    }
+
+    /* Grid Layouts */
+    .stages-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(290px, 1fr));
+      column-gap: 108px;
+      row-gap: 118px;
+      align-items: stretch;
+    }
+
+    /* Desktop 3x2 Serpentine U-Flow: Row 1 (1 -> 2 -> 3), Row 2 (6 <- 5 <- 4) */
+    .diagram-stage[data-layout="loop"] .stage-1 { grid-column: 1; grid-row: 1; }
+    .diagram-stage[data-layout="loop"] .stage-2 { grid-column: 2; grid-row: 1; }
+    .diagram-stage[data-layout="loop"] .stage-3 { grid-column: 3; grid-row: 1; }
+    .diagram-stage[data-layout="loop"] .stage-4 { grid-column: 3; grid-row: 2; }
+    .diagram-stage[data-layout="loop"] .stage-5 { grid-column: 2; grid-row: 2; }
+    .diagram-stage[data-layout="loop"] .stage-6 { grid-column: 1; grid-row: 2; }
+
+    /* Optional Horizontal 6-Column Mode */
+    .diagram-stage[data-layout="horizontal"] {
+      min-width: 2380px;
+      padding-bottom: 98px;
+    }
+
+    .diagram-stage[data-layout="horizontal"] .stages-grid {
+      grid-template-columns: repeat(6, 306px);
+      column-gap: 102px;
+      row-gap: 0;
+    }
+
+    .diagram-stage[data-layout="horizontal"] .stage-card {
+      grid-column: auto !important;
+      grid-row: 1 !important;
+    }
+
+    /* Responsive Vertical Flow */
+    @media (max-width: 1120px) {
+      .diagram-stage[data-layout="loop"] {
+        padding-right: 64px;
+      }
+
+      .diagram-stage[data-layout="loop"] .stages-grid {
+        grid-template-columns: 1fr;
+        row-gap: 66px;
+        column-gap: 0;
+      }
+
+      .diagram-stage[data-layout="loop"] .stage-card {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .app-shell {
+        padding: 14px 12px 32px;
+      }
+
+      .diagram-stage[data-layout="loop"] {
+        padding-right: 44px;
+      }
+
+      .topbar {
+        padding: 14px 16px;
+      }
+    }
+
+    /* Stage Cards */
+    .stage-card {
+      --stage-color: var(--c-s1);
+      --stage-bg: var(--c-s1-bg);
+      --stage-bd: var(--c-s1-bd);
+
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+      border-radius: 18px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, opacity 0.25s ease;
+    }
+
+    .stage-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--stage-color);
+    }
+
+    .stage-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--stage-bd);
+      box-shadow: var(--shadow-glow);
+      background: var(--bg-card-hover);
+    }
+
+    .stage-card.is-selected {
+      border-color: var(--stage-color);
+      box-shadow: 0 0 0 2px var(--stage-bd), var(--shadow-glow);
+    }
+
+    .stage-card.is-dimmed {
+      opacity: 0.34;
+    }
+
+    .stage-1 { --stage-color: var(--c-s1); --stage-bg: var(--c-s1-bg); --stage-bd: var(--c-s1-bd); }
+    .stage-2 { --stage-color: var(--c-s2); --stage-bg: var(--c-s2-bg); --stage-bd: var(--c-s2-bd); }
+    .stage-3 { --stage-color: var(--c-s3); --stage-bg: var(--c-s3-bg); --stage-bd: var(--c-s3-bd); }
+    .stage-4 { --stage-color: var(--c-s4); --stage-bg: var(--c-s4-bg); --stage-bd: var(--c-s4-bd); }
+    .stage-5 { --stage-color: var(--c-s5); --stage-bg: var(--c-s5-bg); --stage-bd: var(--c-s5-bd); }
+    .stage-6 { --stage-color: var(--c-s6); --stage-bg: var(--c-s6-bg); --stage-bd: var(--c-s6-bd); }
+
+    .stage-header {
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stage-head-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .stage-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--stage-bg);
+      border: 1px solid var(--stage-bd);
+      color: var(--stage-color);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .stage-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .stage-eyebrow {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--stage-color);
+      margin-bottom: 2px;
+    }
+
+    .stage-title {
+      font-size: 1.03rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .stage-schedule {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--stage-bg);
+      color: var(--stage-color);
+      border: 1px solid var(--stage-bd);
+      white-space: nowrap;
+    }
+
+    .stage-schedule svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    .stage-body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .node-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 11px;
+      border-radius: 11px;
+      background: var(--bg-item);
+      border: 1px solid var(--bg-item-border);
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .stage-card:hover .node-item {
+      border-color: rgba(148, 163, 184, 0.22);
+    }
+
+    .node-ico {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: var(--stage-bg);
+      color: var(--stage-color);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .node-ico svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .node-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .node-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 2px;
+    }
+
+    .node-name {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--stage-color);
+      background: var(--stage-bg);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    .tag-pill {
+      font-size: 0.67rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      white-space: nowrap;
+    }
+
+    .node-desc {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.42;
+    }
+
+    .highlight-box {
+      margin-top: auto;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--stage-bg), transparent);
+      border: 1px dashed var(--stage-bd);
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.78rem;
+      color: var(--text-primary);
+    }
+
+    .highlight-box svg {
+      width: 16px;
+      height: 16px;
+      color: var(--stage-color);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .metric-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .metric-chip {
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--bg-item);
+      border: 1px solid var(--stage-bd);
+      text-align: center;
+    }
+
+    .metric-val {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--stage-color);
+      letter-spacing: -0.02em;
+    }
+
+    .metric-lbl {
+      font-size: 0.68rem;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Footer Summary */
+    .arch-footer {
+      margin-top: 24px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--bg-header);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .flow-summary {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .flow-crumb {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.73rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-item);
+      color: var(--text-primary);
+    }
+
+    .flow-sep {
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .loop-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--c-loop);
+      font-weight: 600;
+    }
+    /* Detail sections */
+    .info-section {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-card);
+    }
+    .info-section h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 4px;
+    }
+    .info-section .section-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+    .table-scroll { overflow-x: auto; }
+    .cron-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.78rem;
+      min-width: 720px;
+    }
+    .cron-table th {
+      text-align: left;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .cron-table td {
+      padding: 10px;
+      vertical-align: top;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--bg-item-border);
+      line-height: 1.42;
+    }
+    .cron-table tr:last-child td { border-bottom: none; }
+    .cron-table td:first-child { color: var(--text-primary); font-weight: 700; }
+    .cron-table .mono { color: var(--c-s1); background: var(--c-s1-bg); }
+    .gap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .gap-card {
+      padding: 12px 13px;
+      border-radius: 12px;
+      background: var(--bg-item);
+      border: 1px solid var(--bg-item-border);
+      font-size: 0.78rem;
+      line-height: 1.42;
+    }
+    .gap-title { font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+    .gap-before { color: var(--c-s5); }
+    .gap-after { color: var(--c-s3); margin-top: 4px; }
+    .gap-before strong, .gap-after strong {
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-right: 4px;
+    }
+    .gap-card span.txt { color: var(--text-secondary); }
+    .insight-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+    .insight-list li {
+      position: relative;
+      padding: 9px 12px 9px 28px;
+      border-radius: 10px;
+      background: var(--bg-item);
+      border: 1px solid var(--bg-item-border);
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+    .insight-list li::before {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 15px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--c-s4);
+    }
+    .insight-list li strong { color: var(--text-primary); }
+    @media (max-width: 600px) {
+      .info-section { padding: 14px 14px; }
+    }
+  </style>
+<!-- flowtools:begin css --><style>
+.app-shell>[hidden]{display:none!important}
+.ft-tabs{display:flex;gap:8px;margin:14px 0 18px;border-bottom:1px solid var(--border-subtle)}
+.ft-tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--text-secondary);
+ font:inherit;font-weight:600;padding:10px 14px;cursor:pointer}
+.ft-tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--c-s1)}
+#ft-panel{color:var(--text-primary);padding-bottom:40px}
+#ft-panel h2{font-size:1.25rem;margin:28px 0 10px}
+#ft-panel p.ft-sub{color:var(--text-secondary);margin:0 0 14px;max-width:70ch}
+.ft-layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.ft-layers div{background:var(--bg-item);border:1px solid var(--bg-item-border);border-radius:10px;padding:10px 12px;
+ color:var(--text-secondary);font-size:.9rem}
+.ft-layers b{display:block;color:var(--text-primary);margin-bottom:4px}
+.ft-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ft-card{background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:12px;padding:14px 16px}
+.ft-card h3{margin:0 0 4px;font-size:1.02rem}
+.ft-card .ft-what{color:var(--text-secondary);margin:0 0 8px;font-size:.9rem}
+.ft-card .ft-brings{margin:0 0 10px;line-height:1.45}
+.ft-card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:.85rem}
+.ft-card dt{color:var(--text-muted)} .ft-card dd{margin:0;color:var(--text-secondary);overflow-wrap:anywhere}
+#ft-panel a{color:var(--c-s1)}
+#ft-panel table{width:100%;border-collapse:collapse;font-size:.9rem}
+#ft-panel th,#ft-panel td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-subtle);vertical-align:top}
+#ft-panel thead th{color:var(--text-muted);font-weight:600}
+</style><!-- flowtools:end css --></head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+            <polyline points="16 7 22 7 22 13"></polyline>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">
+            Stock Portfolio Management Bot
+            <span class="brand-badge">Closed-Loop Architecture</span>
+          </div>
+          <div class="brand-subtitle">
+            Simulated $30,000 portfolio across 12 stocks chosen from a supply-chain graph universe (TECH100 now, growing toward 1,000) with monthly self-learning feedback
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="ctrl-btn active" id="btn-layout-loop" type="button" title="3x2 Serpentine Feedback Loop">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          Loop Grid
+        </button>
+        <button class="ctrl-btn" id="btn-layout-horiz" type="button" title="Left-to-Right Pipeline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+          Linear L→R
+        </button>
+        <button class="ctrl-btn" id="btn-toggle-anim" type="button" title="Pause or Resume Data Flow Animation">
+          <svg id="icon-anim" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <span id="label-anim">Pause Flow</span>
+        </button>
+        <button class="ctrl-btn" id="btn-theme" type="button" title="Switch Light / Dark Theme">
+          <svg id="icon-theme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span id="label-theme">Light</span>
+        </button>
+      </div>
+    </header><!-- flowtools:begin tabs --><nav id="ft-tabs" class="ft-tabs" role="tablist" aria-label="Views"><button type="button" role="tab" data-k="flow">System flow</button><button type="button" role="tab" data-k="tools">Tools &amp; repos</button></nav><!-- flowtools:end tabs -->
+
+    <!-- Legend Strip -->
+    <div class="meta-strip">
+      <div class="legend" role="list">
+        <span class="legend-item" data-focus="1"><span class="legend-dot" style="background:var(--c-s1)"></span>1. Data Collection</span>
+        <span class="legend-item" data-focus="2"><span class="legend-dot" style="background:var(--c-s2)"></span>2. Graph Storage</span>
+        <span class="legend-item" data-focus="3"><span class="legend-dot" style="background:var(--c-s3)"></span>3. Monthly Rec</span>
+        <span class="legend-item" data-focus="4"><span class="legend-dot" style="background:var(--c-s4)"></span>4. Execution</span>
+        <span class="legend-item" data-focus="5"><span class="legend-dot" style="background:var(--c-s5)"></span>5. Monthly Learner</span>
+        <span class="legend-item" data-focus="6"><span class="legend-dot" style="background:var(--c-s6)"></span>6. History Archive</span>
+      </div>
+      <div class="legend-hint">Click any stage to isolate its upstream &amp; downstream data flow</div>
+    </div>
+
+    <!-- Architecture Diagram -->
+    <div class="diagram-scroll">
+      <main class="diagram-stage" id="diagram-stage" data-layout="loop">
+        <svg class="flow-overlay" id="flow-svg" aria-hidden="true"></svg>
+
+        <div class="stages-grid" id="stages-grid">
+          <!-- STAGE 1 -->
+          <section class="stage-card stage-1" data-stage="1" id="stage-1">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 01</div>
+                  <h2 class="stage-title">Data Collection <span class="tag-pill">collectors/</span></h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+                Hermes Cron
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">run_daily.py</span>
+                    <span class="tag-pill">07:00 Tue–Sat</span>
+                  </div>
+                  <p class="node-desc"><span class="mono">refresh_prices</span> (2y daily OHLCV for the universe + SPY/QQQ/SOXX), news, earnings events, <span class="mono">build_graph</span>, <span class="mono">daily_alert</span>.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Intraday alert</span>
+                    <span class="tag-pill">17:30 &amp; 21:30 Mon–Fri</span>
+                  </div>
+                  <p class="node-desc">Hourly bars → <span class="mono">intraday.json</span>. Alerts on <strong>&gt;5%</strong> day move, <strong>&gt;4%</strong> intraday, volume <strong>&gt;2.5×</strong> 20d avg, new 52w high/low. Each alert lists graph neighbors with the causal hypothesis (e.g. META −8% → NVDA, supplier, critical).</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">run_weekly.py</span>
+                    <span class="tag-pill">Mon 08:00</span>
+                  </div>
+                  <p class="node-desc">Correlations + week-over-week shifts; <span class="mono">edge_stats</span> (lead-lag correlation on every supplier→customer edge = empirical test of the causal links); <span class="mono">signals.py</span> → status.json (consensus, fundamentals, momentum, RSI, vol); <span class="mono">sec_events</span> (EDGAR via edgartools: Form 4 insider cluster buys, 10-K ≥10% customers, 8-K).</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">agy_relationships.py</span>
+                    <span class="tag-pill">25th 09:00</span>
+                  </div>
+                  <p class="node-desc">agy (Gemini) web research per ticker: counterparties, direction, revenue exposure, source filing, confidence, one falsifiable hypothesis per edge.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Universe expansion</span>
+                    <span class="tag-pill">100 → 205 → 1,000</span>
+                  </div>
+                  <p class="node-desc">Grows in waves by <strong>common denominator</strong>: counterparties linked to the most existing tickers (<span class="mono">graph.json</span> expansion_candidates), not an index list. Each wave's research surfaces the next wave's candidates. 30 → 100 (Dec 4) → 166 → 205 (Dec 5, three waves incl. foreign ADRs, data-center power/cooling, chip-equipment subsystems, software and IT services); a weekly <span class="mono">expand</span> job adds up to 30 more per wave until 1,000. New names are mapped from their own 10-K/20-F (<span class="mono">filing_excerpts.py</span>) plus web research; agy calls are quota-guarded.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 2 -->
+          <section class="stage-card stage-2" data-stage="2" id="stage-2">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 02</div>
+                  <h2 class="stage-title">Graph Storage</h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                raw_data/
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">graph.json</span>
+                    <span class="tag-pill">Stage 3 input</span>
+                  </div>
+                  <p class="node-desc">Single source for stage 3: nodes + edges + edge stats + expansion candidates.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">universe.json · status.json</span>
+                    <span class="tag-pill">Universe</span>
+                  </div>
+                  <p class="node-desc">Ticker list; analyst consensus, fundamentals, momentum, RSI, volatility (built weekly by <span class="mono">signals.py</span>).</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">price_data · ohlcv · intraday</span>
+                    <span class="tag-pill">Time Series</span>
+                  </div>
+                  <p class="node-desc"><span class="mono">price_data.json</span>, <span class="mono">ohlcv/</span>, <span class="mono">intraday.json</span> market series.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">correlations · edge_stats</span>
+                    <span class="tag-pill">Matrix</span>
+                  </div>
+                  <p class="node-desc"><span class="mono">correlations.json</span>, <span class="mono">corr_matrix.json</span>, <span class="mono">corr_shifts.json</span>, <span class="mono">edge_stats.json</span>.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">sec · events · news · agy</span>
+                    <span class="tag-pill">Context</span>
+                  </div>
+                  <p class="node-desc"><span class="mono">sec_signals.json</span>, <span class="mono">events.json</span>, <span class="mono">news.json</span>, <span class="mono">agy_research/</span>; <span class="mono">relationships.json</span> kept for compatibility.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 3 -->
+          <section class="stage-card stage-3" data-stage="3" id="stage-3">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 03</div>
+                  <h2 class="stage-title">Monthly Recommendation <span class="tag-pill">engine/</span></h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                1st · 08:00 · runs last
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Features (z-scored)</span>
+                    
+                  </div>
+                  <p class="node-desc">Analyst upside, 12-1 momentum, <strong>customer spillover</strong> (Cohen &amp; Frazzini 2008, Economic Links: customers lead suppliers), quality, LLM conviction. Weights in <span class="mono">engine/model_config.json</span> (tuned by the learner).</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Top 15 → one agy call</span>
+                    
+                  </div>
+                  <p class="node-desc">Conviction −1..1, thesis, catalyst, risk, falsifiable hypotheses with a measurable check.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Greedy pick 7</span>
+                    
+                  </div>
+                  <p class="node-desc">Correlation penalty for diversification (correlations are now used).</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Black-Litterman sizing</span>
+                    
+                  </div>
+                  <p class="node-desc">PyPortfolioOpt, Idzorek confidences, Ledoit-Wolf covariance; 5–25% per position, whole shares for $30,000.</p>
+                </div>
+              </div>
+
+              <div class="metric-row">
+                <div class="metric-chip">
+                  <div class="metric-val">$30,000</div>
+                  <div class="metric-lbl">Simulated Capital</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="metric-val">7 Stocks</div>
+                  <div class="metric-lbl">5–25% Each</div>
+                </div>
+              </div>
+
+              <div class="highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div><strong>Output:</strong> <span class="mono">monthly_recommendations/YYYY-MM.json</span> + <span class="mono">current.json</span><br /><span class="mono">engine/recommend.py</span> runs <strong>last</strong> in the monthly run.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 4 -->
+          <section class="stage-card stage-4" data-stage="4" id="stage-4">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 04</div>
+                  <h2 class="stage-title">Portfolio Execution</h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Simulated · Daily
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">engine/track.py</span>
+                    <span class="tag-pill">Daily 07:00 + intraday price</span>
+                  </div>
+                  <p class="node-desc">Mark-to-market, P&amp;L and contribution per position. Simulated, no real trades.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Benchmarks &amp; drawdown</span>
+                    
+                  </div>
+                  <p class="node-desc">Performance vs SPY / QQQ / SOXX and running drawdown.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Hypothesis status</span>
+                    
+                  </div>
+                  <p class="node-desc">Each falsifiable hypothesis from the plan is tracked as pending / supported / falsified.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">--close</span>
+                    <span class="tag-pill">Month end</span>
+                  </div>
+                  <p class="node-desc">Finalizes the month on the last trading day; writes <span class="mono">.tracking.json</span>.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 5 -->
+          <section class="stage-card stage-5" data-stage="5" id="stage-5">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.54Z"></path>
+                    <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.54Z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 05</div>
+                  <h2 class="stage-title">Monthly Learner</h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                1st · before Stage 3
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Deterministic attribution</span>
+                    
+                  </div>
+                  <p class="node-desc">Actual vs plan, and vs SPY.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Per-signal information coefficient</span>
+                    
+                  </div>
+                  <p class="node-desc">IC measured across all universe tickers, not just the 7 picks.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Hypothesis checks</span>
+                    
+                  </div>
+                  <p class="node-desc">Grades each falsifiable hypothesis; falsified links lose weight.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">agy root-cause analysis</span>
+                    
+                  </div>
+                  <p class="node-desc">Causal link failed? Macro? Company-specific? Model wrong? Reads <strong>ALL</strong> past reports.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="node-name">Bounded adjustments only</span>
+                    
+                  </div>
+                  <p class="node-desc">Signal weights ±0.05/month, cautions/vetoes, Black-Litterman views. <strong>Never a competing allocation.</strong></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 6 -->
+          <section class="stage-card stage-6" data-stage="6" id="stage-6">
+            <div class="stage-header">
+              <div class="stage-head-left">
+                <div class="stage-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                    <rect x="1" y="3" width="22" height="5"></rect>
+                    <line x1="10" y1="12" x2="14" y2="12"></line>
+                  </svg>
+                </div>
+                <div>
+                  <div class="stage-eyebrow">Stage 06</div>
+                  <h2 class="stage-title">History Archive</h2>
+                </div>
+              </div>
+              <span class="stage-schedule">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                Long-Term Memory
+              </span>
+            </div>
+
+            <div class="stage-body">
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">monthly_recommendations/</span>
+                    
+                  </div>
+                  <p class="node-desc">Plans <span class="mono">YYYY-MM.json</span> + <span class="mono">.tracking.json</span>.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">monthly_learner/</span>
+                    
+                  </div>
+                  <p class="node-desc">Post-mortem reports + <span class="mono">index.json</span>.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">ledger.json</span>
+                    
+                  </div>
+                  <p class="node-desc">Equity curve vs SPY, alpha.</p>
+                </div>
+              </div>
+              <div class="node-item">
+                <div class="node-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                </div>
+                <div class="node-content">
+                  <div class="node-top">
+                    <span class="mono">engine/model_config_history/</span>
+                    
+                  </div>
+                  <p class="node-desc">Versioned signal weights, one snapshot per month.</p>
+                </div>
+              </div>
+
+              <div class="highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                <div><strong>Continuous Improvement Loop:</strong><br />Full history feeds back into <strong>Stage 3 (Monthly Recommendation)</strong>.</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- Cron schedule -->
+    <section class="info-section" id="cron-schedule">
+      <h2>Cron schedule</h2>
+      <div class="section-sub">Timezone Asia/Jerusalem. All jobs are script-only Hermes jobs (no chat-model context); agy (Gemini) is called inside the scripts for reasoning.</div>
+      <div class="table-scroll">
+        <table class="cron-table">
+          <thead><tr><th>Job</th><th>Schedule (Asia/Jerusalem)</th><th>Runs</th><th>Output</th></tr></thead>
+          <tbody><tr><td>Daily data + alerts + tracking</td><td>07:00 Tue–Sat</td><td><span class="mono">run_daily.py</span> (prices, news, events, graph, alert) → <span class="mono">engine/run_daily.py</span> (track) → <span class="mono">validate_data.py</span> → Obsidian + report rebuild</td><td>prices, alerts/, tracking, validation report, vault notes</td></tr><tr><td>Intraday alert</td><td>17:30 &amp; 21:30 Mon–Fri</td><td>Hourly bars + intraday alert (US market 16:30–23:00 local); silent when nothing fires</td><td><span class="mono">intraday.json</span>, alerts/</td></tr><tr><td>Weekly signals + link discovery</td><td>Mon 08:00</td><td><span class="mono">run_weekly.py</span>: correlations, edge_stats, signals, SEC Form 4/10-K/8-K, news, agy link discovery among existing tickers</td><td>status.json, sec_signals, discovered links, graph.json</td></tr><tr><td>Universe expansion wave</td><td>Wed 03:00</td><td><span class="mono">cron_entry.py expand</span>: next ≤30 best-linked candidates → research → prices, fundamentals, correlations, signals, graph (stops at 1,000)</td><td>universe_additions.json, agy_research/, fundamentals/</td></tr><tr><td>Link maintenance + classical refresh</td><td>25th 09:00</td><td><span class="mono">maintain_links.py</span> (small: what changed), new-ticker research, <span class="mono">fundamentals.py</span>, <span class="mono">classical_narrative.py</span></td><td>relationships, fundamentals/, classical/</td></tr><tr><td>Monthly close → learn → recommend</td><td>1st 08:00</td><td><span class="mono">track.py --close</span> → <span class="mono">learn.py</span> → <span class="mono">archive</span> → <span class="mono">recommend.py</span></td><td>monthly_learner/, monthly_recommendations/</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Plan gaps fixed -->
+    <section class="info-section" id="plan-gaps">
+      <h2>Plan gaps fixed</h2>
+      <div class="section-sub">Five structural problems in the original plan, before and after.</div>
+      <div class="gap-grid"><div class="gap-card"><div class="gap-title">Learner timing</div><div class="gap-before"><strong>Before</strong><span class="txt">Learner ran 30 days after the rec (Feb 1 + 30 days = Mar 3, after Mar 1's rec), so it never informed the next plan.</span></div><div class="gap-after"><strong>After</strong><span class="txt">Single ordered monthly run on the 1st: close → learn → recommend.</span></div></div><div class="gap-card"><div class="gap-title">Correlations unused</div><div class="gap-before"><strong>Before</strong><span class="txt">Correlations were computed but nothing consumed them.</span></div><div class="gap-after"><strong>After</strong><span class="txt">Used as a diversification penalty in the greedy pick and as covariance in sizing.</span></div></div><div class="gap-card"><div class="gap-title">No source for status.json</div><div class="gap-before"><strong>Before</strong><span class="txt">status.json had no producer.</span></div><div class="gap-after"><strong>After</strong><span class="txt"><span class="mono">signals.py</span> builds it weekly.</span></div></div><div class="gap-card"><div class="gap-title">Two competing recommendations</div><div class="gap-before"><strong>Before</strong><span class="txt">Recommender and learner each produced an allocation.</span></div><div class="gap-after"><strong>After</strong><span class="txt">Recommender is the only allocator; learner sends bounded adjustments and views.</span></div></div><div class="gap-card"><div class="gap-title">Intraday claimed, daily only</div><div class="gap-before"><strong>Before</strong><span class="txt">Only daily data existed.</span></div><div class="gap-after"><strong>After</strong><span class="txt">Intraday snapshots + intraday alerts (17:30, 21:30).</span></div></div></div>
+    </section>
+
+    <!-- Insights -->
+    <section class="info-section" id="insights">
+      <h2>Insights &amp; caveats</h2>
+      <div class="section-sub">What the data showed and what to be careful about.</div>
+      <ul class="insight-list"><li><strong>Data bug found:</strong> prices, correlations and status were built from an older 30-ticker list; 19 supply-chain tickers had no prices; status.json covered 6 of 30. Fixed on 2026-12-04 (status.json now covers 30 of 30; 25 of 30 show analyst upside &gt;20%).</li><li><strong>Concentration:</strong> the universe is all tech/semis, mean pairwise correlation <strong>0.39</strong> (30 tickers, excluding SPY/QQQ/SOXX). The 7 picks will draw down together, so benchmark vs SOXX/QQQ, not only SPY.</li><li><strong>Customer-momentum edge</strong> is documented mostly for small/mid-cap suppliers; expect it to be weaker among mega-caps. The learner's IC measurement decides whether it keeps its weight.</li><li><strong>Snapshots vs backtest:</strong> analyst targets and LLM convictions are current snapshots, so a historical backtest can only use price-derived signals. LLM value is proven only forward, month by month.</li><li><strong>Falsifiable by design:</strong> every LLM thesis ships with a hypothesis that the learner grades; falsified links lose weight.</li><li><strong>Quota cost:</strong> expansion to 100 costs agy quota (~2–3 min of Gemini per ticker per refresh), so relationship research refreshes monthly, not daily.</li><li><strong>Dec 5 audit (ops/validate_data.py, runs daily):</strong> an unowned file of LLM ratings was overwriting analyst targets (e.g. NFLX $950 at a $58 price) — removed; impossible DCF values below -100% floored; delisted ROKU/TOELY removed; ~170 out-of-scope stocky notes archived. 0 errors after fixes.</li><li><strong>Expansion economics:</strong> agy research cost ~1.2% of the weekly Claude quota per ticker, so new-company research moved to Claude Code Sonnet subagents reading each 10-K/20-F (<span class="mono">filing_excerpts.py</span>); background agy research is quota-guarded (stops below 30%). 1,000 companies at 30/week is ~6 months.</li><li><strong>December v2 plan (205 companies):</strong> 12 picks, every one with agy conviction ≥ 0.2 (new funding floor: low-conviction diversifiers were taking ~30% of capital); mean pairwise correlation 0.45 across 8 clusters. Memory/storage (MU, SNDK, SIMO) ~27%, AI servers (DELL, HPE) ~18%, distributors (AVT, SNX) ~14%.</li><li><strong>Graph growth is slowing:</strong> newer waves (software, IT services, telecom) mostly link back to tracked names; wave 7 found only 13 eligible companies. Reaching 1,000 needs a frontier pass that maps each company's outside suppliers, customers and competitors.</li><li><strong>Simulation only;</strong> not investment advice.</li></ul>
+    </section>
+
+    <!-- Footer -->
+    <footer class="arch-footer">
+      <div class="flow-summary">
+        <span class="flow-crumb">Monthly run, 1st:</span>
+        <span class="flow-crumb">4 close</span>
+        <span class="flow-sep">→</span>
+        <span class="flow-crumb">5 learn</span>
+        <span class="flow-sep">→</span>
+        <span class="flow-crumb">6 archive</span>
+        <span class="flow-sep">→</span>
+        <span class="flow-crumb">3 recommend</span>
+      </div>
+      <div class="loop-indicator">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="17 1 21 5 17 9"></polyline>
+          <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+          <polyline points="7 23 3 19 7 15"></polyline>
+          <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+        </svg>
+        Monthly order on the 1st: 4 close → 5 learn → 6 archive → 3 recommend ↺
+      </div>
+    </footer>
+  <!-- flowtools:begin panel --><section id="ft-panel" role="tabpanel" hidden><h2>Tools and repos</h2><p class="ft-sub">Every open-source library, data source and off-the-shelf tool the pipeline runs on, what each one adds to the analysis, where it is used, and what was considered and left out.</p><div class="ft-layers"><div><b>Data</b>Prices, filings, events and news for every tracked company (166, growing toward 1,000).</div><div><b>Graph</b>Supply-chain links, their evidence and lead-lag statistics.</div><div><b>Signals</b>Momentum, analyst upside, quality, customer spillover.</div><div><b>Reasoning</b>LLM review with web search; falsifiable hypotheses.</div><div><b>Sizing</b>Correlation-aware picks, Black-Litterman weights, whole shares.</div><div><b>Learning</b>Monthly attribution and bounded weight changes.</div></div><h2>Data</h2><div class="ft-cards"><article class="ft-card"><h3>yfinance</h3><p class="ft-what">Python client for Yahoo Finance market data.</p><p class="ft-brings">Supplies every price, intraday quote, statement, analyst consensus, earnings date and news item without a paid feed.</p><dl><dt>Used in</dt><dd>collectors/refresh_prices, signals, fundamentals, sec_events --events, news</dd><dt>License</dt><dd>Apache-2.0</dd><dt>Installed</dt><dd>yfinance 1.8.0</dd><dt>Link</dt><dd><a href="https://github.com/ranaroussi/yfinance" rel="noopener" target="_blank">github.com/ranaroussi/yfinance</a></dd></dl></article><article class="ft-card"><h3>SEC EDGAR via edgartools</h3><p class="ft-what">Python library that parses SEC EDGAR filings.</p><p class="ft-brings">Form 4 insider cluster buys, 10-K disclosures of customers above 10% of revenue (which validate supply-chain edges), 8-K officer or material-agreement flags, and the customer/supplier/competition passages of each new company&#x27;s 10-K or 20-F that researchers cite when mapping its links.</p><dl><dt>Used in</dt><dd>collectors/sec_events, collectors/filing_excerpts</dd><dt>License</dt><dd>MIT</dd><dt>Installed</dt><dd>edgartools 6.5.0</dd><dt>Link</dt><dd><a href="https://github.com/dgunning/edgartools" rel="noopener" target="_blank">github.com/dgunning/edgartools</a></dd></dl></article></div><h2>Analytics</h2><div class="ft-cards"><article class="ft-card"><h3>pandas and numpy</h3><p class="ft-what">Tabular and numerical computing for Python.</p><p class="ft-brings">Carry returns, features, z-scores and the equal-weight TECH100 index; everything in the pipeline passes through them.</p><dl><dt>Used in</dt><dd>All collectors and the engine</dd><dt>License</dt><dd>BSD-3-Clause</dd><dt>Installed</dt><dd>pandas 2.2.3 / numpy 2.5.5</dd><dt>Link</dt><dd><a href="https://pandas.pydata.org" rel="noopener" target="_blank">pandas.pydata.org</a></dd></dl></article><article class="ft-card"><h3>SciPy</h3><p class="ft-what">Scientific computing library.</p><p class="ft-brings">Hierarchical clustering of the correlation matrix, so the picks cannot all come from one crowded cluster.</p><dl><dt>Used in</dt><dd>engine/recommend (scipy.cluster)</dd><dt>License</dt><dd>BSD-3-Clause</dd><dt>Installed</dt><dd>scipy 1.18.1</dd><dt>Link</dt><dd><a href="https://scipy.org" rel="noopener" target="_blank">scipy.org</a></dd></dl></article><article class="ft-card"><h3>PyPortfolioOpt</h3><p class="ft-what">Portfolio optimisation library.</p><p class="ft-brings">Black-Litterman with Idzorek confidences, Ledoit-Wolf covariance, an efficient frontier with cluster caps, and discrete share allocation.</p><dl><dt>Used in</dt><dd>engine/sizing</dd><dt>License</dt><dd>MIT</dd><dt>Installed</dt><dd>PyPortfolioOpt 1.6.0</dd><dt>Link</dt><dd><a href="https://github.com/robertmartin8/PyPortfolioOpt" rel="noopener" target="_blank">github.com/robertmartin8/PyPortfolioOpt</a></dd></dl></article><article class="ft-card"><h3>NetworkX</h3><p class="ft-what">Graph data structures and algorithms.</p><p class="ft-brings">Holds the company graph so neighbours, paths and clusters can be queried.</p><dl><dt>Used in</dt><dd>collectors/build_graph, engine</dd><dt>License</dt><dd>BSD-3-Clause</dd><dt>Installed</dt><dd>networkx 3.4.2</dd><dt>Link</dt><dd><a href="https://networkx.org" rel="noopener" target="_blank">networkx.org</a></dd></dl></article><article class="ft-card"><h3>Cohen and Frazzini (2008), Economic Links and Predictable Returns</h3><p class="ft-what">Journal of Finance paper showing returns of customers predict returns of their suppliers.</p><p class="ft-brings">The basis of the customer-spillover feature; our backtest found it weak here, so its weight sits at the floor.</p><dl><dt>Used in</dt><dd>engine/features</dd><dt>License</dt><dd>Academic paper</dd><dt>Link</dt><dd><a href="https://doi.org/10.1111/j.1540-6261.2008.01379.x" rel="noopener" target="_blank">doi.org/10.1111/j.1540-6261.2008.01379.x</a></dd></dl></article><article class="ft-card"><h3>Classical fundamentals</h3><p class="ft-what">DuPont, Piotroski F-score, Altman Z, a 2-stage DCF and a reverse DCF.</p><p class="ft-brings">Quality scores and a cross-check on what each price already assumes.</p><dl><dt>Used in</dt><dd>collectors/fundamentals</dd><dt>License</dt><dd>Textbook methods, no package</dd><dt>Link</dt><dd><a href="https://en.wikipedia.org/wiki/Piotroski_F-score" rel="noopener" target="_blank">en.wikipedia.org/wiki/Piotroski_F-score</a></dd></dl></article></div><h2>Reasoning</h2><div class="ft-cards"><article class="ft-card"><h3>agy (Google Antigravity CLI)</h3><p class="ft-what">Command-line agent running Gemini 4 Hydrogen (Medium) with web search.</p><p class="ft-brings">Researches each ticker&#x27;s relationships, discovers links weekly, maintains them monthly, reviews candidates with falsifiable hypotheses, runs the learner&#x27;s root-cause analysis and writes the classical-analysis narratives.</p><dl><dt>Used in</dt><dd>collectors/agy_relationships, discover_links, maintain_links; engine/recommend, learn</dd><dt>License</dt><dd>Proprietary</dd><dt>Link</dt><dd><a href="https://antigravity.google" rel="noopener" target="_blank">antigravity.google</a></dd></dl></article><article class="ft-card"><h3>Claude Code</h3><p class="ft-what">Anthropic&#x27;s coding agent.</p><p class="ft-brings">Orchestrates the work; Sonnet subagents built the collectors, engine, report and Obsidian generator.</p><dl><dt>Used in</dt><dd>Development and orchestration</dd><dt>License</dt><dd>Proprietary</dd><dt>Link</dt><dd><a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">claude.com/product/claude-code</a></dd></dl></article></div><h2>Operations</h2><div class="ft-cards"><article class="ft-card"><h3>Hermes Agent (Nous Research)</h3><p class="ft-what">Agent runtime with a cron scheduler.</p><p class="ft-brings">Runs the five script-only jobs on schedule and delivers the reports.</p><dl><dt>Used in</dt><dd>Scheduling and delivery</dd><dt>License</dt><dd>See repository</dd><dt>Link</dt><dd><a href="https://github.com/NousResearch/hermes-agent" rel="noopener" target="_blank">github.com/NousResearch/hermes-agent</a></dd></dl></article><article class="ft-card"><h3>The stocky profile agent</h3><p class="ft-what">A Hermes profile for chat.</p><p class="ft-brings">Answers questions about the plan and writes Obsidian commentary.</p><dl><dt>Used in</dt><dd>Chat and Obsidian notes</dd><dt>License</dt><dd>Local configuration</dd><dt>Link</dt><dd><a href="https://github.com/NousResearch/hermes-agent" rel="noopener" target="_blank">github.com/NousResearch/hermes-agent</a></dd></dl></article><article class="ft-card"><h3>Obsidian</h3><p class="ft-what">Markdown knowledge-base app.</p><p class="ft-brings">Shows every tracked company and its linked companies as a browsable knowledge graph, each with a supply-chain deep dive and a classical analysis.</p><dl><dt>Used in</dt><dd>ops/build_obsidian.py</dd><dt>License</dt><dd>Proprietary, free for personal use</dd><dt>Link</dt><dd><a href="https://obsidian.md" rel="noopener" target="_blank">obsidian.md</a></dd></dl></article></div><h2>Considered and not used</h2><div style="overflow-x:auto"><table><thead><tr><th>Tool</th><th>Why not</th><th>Link</th></tr></thead><tbody><tr><th scope="row">Riskfolio-Lib</th><td>Heavier than needed for seven positions.</td><td><a href="https://github.com/dcajasn/Riskfolio-Lib" rel="noopener" target="_blank">github.com/dcajasn/Riskfolio-Lib</a></td></tr><tr><th scope="row">skfolio</th><td>Cardinality constraints need a MIP solver; Windows install risk.</td><td><a href="https://github.com/skfolio/skfolio" rel="noopener" target="_blank">github.com/skfolio/skfolio</a></td></tr><tr><th scope="row">vectorbt</th><td>Commons Clause license and heavy.</td><td><a href="https://github.com/polakowo/vectorbt" rel="noopener" target="_blank">github.com/polakowo/vectorbt</a></td></tr><tr><th scope="row">backtesting.py</th><td>Single-asset and AGPL.</td><td><a href="https://github.com/kernc/backtesting.py" rel="noopener" target="_blank">github.com/kernc/backtesting.py</a></td></tr><tr><th scope="row">bt</th><td>pandas was enough.</td><td><a href="https://github.com/pmorissette/bt" rel="noopener" target="_blank">github.com/pmorissette/bt</a></td></tr><tr><th scope="row">FRED / fredapi</th><td>A macro regime filter; a candidate for later.</td><td><a href="https://fred.stlouisfed.org" rel="noopener" target="_blank">fred.stlouisfed.org</a></td></tr></tbody></table></div></section><!-- flowtools:end panel --></div>
+
+  <script>
+    (function () {
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const stageEl = document.getElementById("diagram-stage");
+      const svgEl = document.getElementById("flow-svg");
+      const cards = Array.from(document.querySelectorAll(".stage-card"));
+      const legendItems = Array.from(document.querySelectorAll(".legend-item"));
+
+      const btnLoop = document.getElementById("btn-layout-loop");
+      const btnHoriz = document.getElementById("btn-layout-horiz");
+      const btnAnim = document.getElementById("btn-toggle-anim");
+      const labelAnim = document.getElementById("label-anim");
+      const iconAnim = document.getElementById("icon-anim");
+      const btnTheme = document.getElementById("btn-theme");
+      const labelTheme = document.getElementById("label-theme");
+
+      let selectedStage = null;
+      let isPaused = false;
+
+      const EDGES = [
+        { id: "e12", from: 1, to: 2, label: "Raw data", colorVar: "--c-s1", kind: "primary" },
+        { id: "e23", from: 2, to: 3, label: "graph.json", colorVar: "--c-s2", kind: "primary" },
+        { id: "e34", from: 3, to: 4, label: "YYYY-MM.json", colorVar: "--c-s3", kind: "primary" },
+        { id: "e45", from: 4, to: 5, label: "Actual P&L", colorVar: "--c-s4", kind: "primary" },
+        { id: "e56", from: 5, to: 6, label: "Review Reports", colorVar: "--c-s5", kind: "primary" },
+        { id: "e63", from: 6, to: 3, label: "Full history (all past reports)", colorVar: "--c-loop", kind: "loop" },
+        { id: "e53", from: 5, to: 3, label: "Adjustments + views (same run)", colorVar: "--c-s5", kind: "feedback" }
+      ];
+
+      function cssVar(name) {
+        return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      }
+
+      function createSvg(tag, attrs = {}) {
+        const el = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          el.setAttribute(k, String(v));
+        }
+        return el;
+      }
+
+      function getRect(stageNum, containerRect) {
+        const el = document.getElementById("stage-" + stageNum);
+        const r = el.getBoundingClientRect();
+        return {
+          left: r.left - containerRect.left,
+          right: r.right - containerRect.left,
+          top: r.top - containerRect.top,
+          bottom: r.bottom - containerRect.top,
+          width: r.width,
+          height: r.height,
+          cx: r.left - containerRect.left + r.width / 2,
+          cy: r.top - containerRect.top + r.height / 2
+        };
+      }
+
+      function roundedOrthPath(points, radius = 14) {
+        if (points.length < 2) return "";
+        if (points.length === 2) {
+          return `M ${points[0].x} ${points[0].y} L ${points[1].x} ${points[1].y}`;
+        }
+        let d = `M ${points[0].x} ${points[0].y}`;
+        for (let i = 1; i < points.length - 1; i++) {
+          const prev = points[i - 1];
+          const curr = points[i];
+          const next = points[i + 1];
+
+          const dx1 = curr.x - prev.x;
+          const dy1 = curr.y - prev.y;
+          const len1 = Math.hypot(dx1, dy1);
+
+          const dx2 = next.x - curr.x;
+          const dy2 = next.y - curr.y;
+          const len2 = Math.hypot(dx2, dy2);
+
+          const r = Math.min(radius, len1 / 2, len2 / 2);
+          const p1x = curr.x - (dx1 / len1) * r;
+          const p1y = curr.y - (dy1 / len1) * r;
+          const p2x = curr.x + (dx2 / len2) * r;
+          const p2y = curr.y + (dy2 / len2) * r;
+
+          d += ` L ${p1x} ${p1y} Q ${curr.x} ${curr.y} ${p2x} ${p2y}`;
+        }
+        const last = points[points.length - 1];
+        d += ` L ${last.x} ${last.y}`;
+        return d;
+      }
+
+      function computeEdgeGeometry(edge, rects, mode, containerWidth) {
+        const A = rects[edge.from];
+        const B = rects[edge.to];
+        const pad = 7;
+
+        if (mode === "loop-desktop") {
+          if (edge.id === "e12" || edge.id === "e23") {
+            const y = Math.min(A.cy, B.cy);
+            const pts = [{ x: A.right + pad, y }, { x: B.left - pad, y }];
+            return { d: roundedOrthPath(pts), lx: (A.right + B.left) / 2, ly: y };
+          }
+          if (edge.id === "e34") {
+            const x = A.left + A.width * 0.74;
+            const pts = [{ x, y: A.bottom + pad }, { x, y: B.top - pad }];
+            return { d: roundedOrthPath(pts), lx: x, ly: (A.bottom + B.top) / 2 };
+          }
+          if (edge.id === "e45" || edge.id === "e56") {
+            const y = Math.min(A.cy, B.cy);
+            const pts = [{ x: A.left - pad, y }, { x: B.right + pad, y }];
+            return { d: roundedOrthPath(pts), lx: (A.left + B.right) / 2, ly: y };
+          }
+          if (edge.id === "e63") {
+            const row1Bottom = Math.max(rects[1].bottom, rects[2].bottom, rects[3].bottom);
+            const row2Top = Math.min(rects[4].top, rects[5].top, rects[6].top);
+            const midY = row1Bottom + (row2Top - row1Bottom) * 0.34;
+            const targetX = B.left + B.width * 0.26;
+            const pts = [
+              { x: A.cx, y: A.top - pad },
+              { x: A.cx, y: midY },
+              { x: targetX, y: midY },
+              { x: targetX, y: B.bottom + pad }
+            ];
+            return { d: roundedOrthPath(pts, 18), lx: (A.cx + rects[2].cx) / 2, ly: midY };
+          }
+          if (edge.id === "e53") {
+            const row1Bottom = Math.max(rects[1].bottom, rects[2].bottom, rects[3].bottom);
+            const row2Top = Math.min(rects[4].top, rects[5].top, rects[6].top);
+            const midY = row1Bottom + (row2Top - row1Bottom) * 0.68;
+            const targetX = B.left + B.width * 0.44;
+            const pts = [
+              { x: A.cx, y: A.top - pad },
+              { x: A.cx, y: midY },
+              { x: targetX, y: midY },
+              { x: targetX, y: B.bottom + pad }
+            ];
+            return { d: roundedOrthPath(pts, 16), lx: (A.cx + targetX) / 2, ly: midY };
+          }
+        }
+
+        if (mode === "horizontal") {
+          if (edge.kind === "primary") {
+            const y = Math.min(A.cy, B.cy);
+            const pts = [{ x: A.right + pad, y }, { x: B.left - pad, y }];
+            return { d: roundedOrthPath(pts), lx: (A.right + B.left) / 2, ly: y };
+          }
+          const maxBottom = Math.max(...Object.values(rects).map(r => r.bottom));
+          if (edge.id === "e63") {
+            const busY = maxBottom + 60;
+            const targetX = B.cx - 28;
+            const pts = [
+              { x: A.cx, y: A.bottom + pad },
+              { x: A.cx, y: busY },
+              { x: targetX, y: busY },
+              { x: targetX, y: B.bottom + pad }
+            ];
+            return { d: roundedOrthPath(pts, 18), lx: (A.cx + targetX) / 2, ly: busY };
+          }
+          if (edge.id === "e53") {
+            const busY = maxBottom + 28;
+            const targetX = B.cx + 28;
+            const pts = [
+              { x: A.cx, y: A.bottom + pad },
+              { x: A.cx, y: busY },
+              { x: targetX, y: busY },
+              { x: targetX, y: B.bottom + pad }
+            ];
+            return { d: roundedOrthPath(pts, 14), lx: (A.cx + targetX) / 2, ly: busY };
+          }
+        }
+
+        // Vertical responsive stack
+        if (edge.kind === "primary") {
+          const x = A.cx;
+          const pts = [{ x, y: A.bottom + pad }, { x, y: B.top - pad }];
+          return { d: roundedOrthPath(pts), lx: x, ly: (A.bottom + B.top) / 2 };
+        }
+        const railOuter = Math.max(...Object.values(rects).map(r => r.right)) + 36;
+        const railInner = Math.max(...Object.values(rects).map(r => r.right)) + 18;
+        if (edge.id === "e63") {
+          const pts = [
+            { x: A.right + pad, y: A.cy },
+            { x: Math.min(railOuter, containerWidth - 8), y: A.cy },
+            { x: Math.min(railOuter, containerWidth - 8), y: B.cy - 18 },
+            { x: B.right + pad, y: B.cy - 18 }
+          ];
+          return { d: roundedOrthPath(pts, 16), lx: null, ly: null };
+        }
+        if (edge.id === "e53") {
+          const pts = [
+            { x: A.right + pad, y: A.cy },
+            { x: Math.min(railInner, containerWidth - 22), y: A.cy },
+            { x: Math.min(railInner, containerWidth - 22), y: B.cy + 18 },
+            { x: B.right + pad, y: B.cy + 18 }
+          ];
+          return { d: roundedOrthPath(pts, 12), lx: null, ly: null };
+        }
+        return { d: "", lx: null, ly: null };
+      }
+
+      function drawConnectors() {
+        const containerRect = stageEl.getBoundingClientRect();
+        const layoutAttr = stageEl.getAttribute("data-layout");
+        const isMobileStack = layoutAttr === "loop" && window.innerWidth <= 1120;
+        const mode = layoutAttr === "horizontal" ? "horizontal" : (isMobileStack ? "vertical" : "loop-desktop");
+
+        const rects = {};
+        for (let i = 1; i <= 6; i++) {
+          rects[i] = getRect(i, containerRect);
+        }
+
+        svgEl.innerHTML = "";
+        svgEl.setAttribute("viewBox", `0 0 ${containerRect.width} ${containerRect.height}`);
+
+        const defs = createSvg("defs");
+        const colorsUsed = new Set(EDGES.map(e => e.colorVar));
+        colorsUsed.forEach(cVar => {
+          const color = cssVar(cVar);
+          const markerId = "arrow-" + cVar.replace("--", "");
+          const marker = createSvg("marker", {
+            id: markerId,
+            viewBox: "0 0 12 12",
+            refX: "9.5",
+            refY: "6",
+            markerWidth: "8",
+            markerHeight: "8",
+            orient: "auto-start-reverse"
+          });
+          marker.appendChild(createSvg("path", {
+            d: "M 1.5 1.5 L 10.5 6 L 1.5 10.5 L 3.8 6 Z",
+            fill: color
+          }));
+          defs.appendChild(marker);
+        });
+        svgEl.appendChild(defs);
+
+        const pathsLayer = createSvg("g");
+        const particlesLayer = createSvg("g");
+        const labelsLayer = createSvg("g");
+
+        EDGES.forEach((edge, idx) => {
+          const geom = computeEdgeGeometry(edge, rects, mode, containerRect.width);
+          if (!geom.d) return;
+
+          const color = cssVar(edge.colorVar);
+          const markerId = "url(#arrow-" + edge.colorVar.replace("--", "") + ")";
+          const isRelated = selectedStage === null || edge.from === selectedStage || edge.to === selectedStage;
+          const opacity = isRelated ? 1 : 0.16;
+
+          const glow = createSvg("path", {
+            d: geom.d,
+            class: "flow-path-glow",
+            stroke: color,
+            opacity: isRelated ? 0.16 : 0.03
+          });
+          pathsLayer.appendChild(glow);
+
+          const path = createSvg("path", {
+            d: geom.d,
+            class: "flow-path " + (edge.kind === "loop" ? "loop-path" : "animated"),
+            stroke: color,
+            "marker-end": markerId,
+            opacity: opacity
+          });
+          pathsLayer.appendChild(path);
+
+          if (!isPaused && isRelated) {
+            const dot = createSvg("circle", {
+              r: edge.kind === "loop" ? 4.2 : 3.4,
+              fill: color,
+              opacity: "0.95"
+            });
+            const anim = createSvg("animateMotion", {
+              dur: edge.kind === "loop" ? "3.8s" : (edge.kind === "feedback" ? "3.2s" : "2.1s"),
+              repeatCount: "indefinite",
+              begin: (idx * 0.25).toFixed(2) + "s",
+              path: geom.d
+            });
+            dot.appendChild(anim);
+            particlesLayer.appendChild(dot);
+          }
+
+          if (geom.lx !== null && geom.ly !== null) {
+            const g = createSvg("g", { class: "edge-label-group", opacity: opacity });
+            const charWidth = 6.35;
+            const pillW = Math.max(76, edge.label.length * charWidth + 20);
+            const pillH = 22;
+
+            g.appendChild(createSvg("rect", {
+              x: geom.lx - pillW / 2,
+              y: geom.ly - pillH / 2,
+              width: pillW,
+              height: pillH,
+              class: "edge-label-bg",
+              stroke: color
+            }));
+
+            const text = createSvg("text", {
+              x: geom.lx,
+              y: geom.ly + 0.5,
+              class: "edge-label-text",
+              fill: color
+            });
+            text.textContent = edge.label;
+            g.appendChild(text);
+            labelsLayer.appendChild(g);
+          }
+        });
+
+        svgEl.appendChild(pathsLayer);
+        svgEl.appendChild(particlesLayer);
+        svgEl.appendChild(labelsLayer);
+      }
+
+      function applySelection(stageNum) {
+        selectedStage = selectedStage === stageNum ? null : stageNum;
+
+        const connected = new Set();
+        if (selectedStage !== null) {
+          connected.add(selectedStage);
+          EDGES.forEach(e => {
+            if (e.from === selectedStage) connected.add(e.to);
+            if (e.to === selectedStage) connected.add(e.from);
+          });
+        }
+
+        cards.forEach(card => {
+          const num = Number(card.dataset.stage);
+          card.classList.toggle("is-selected", num === selectedStage);
+          card.classList.toggle("is-dimmed", selectedStage !== null && !connected.has(num));
+        });
+
+        drawConnectors();
+      }
+
+      cards.forEach(card => {
+        card.addEventListener("click", () => applySelection(Number(card.dataset.stage)));
+      });
+
+      legendItems.forEach(item => {
+        item.addEventListener("click", () => applySelection(Number(item.dataset.focus)));
+      });
+
+      btnLoop.addEventListener("click", () => {
+        stageEl.setAttribute("data-layout", "loop");
+        btnLoop.classList.add("active");
+        btnHoriz.classList.remove("active");
+        requestAnimationFrame(drawConnectors);
+      });
+
+      btnHoriz.addEventListener("click", () => {
+        stageEl.setAttribute("data-layout", "horizontal");
+        btnHoriz.classList.add("active");
+        btnLoop.classList.remove("active");
+        requestAnimationFrame(drawConnectors);
+      });
+
+      btnAnim.addEventListener("click", () => {
+        isPaused = !isPaused;
+        stageEl.classList.toggle("paused", isPaused);
+        labelAnim.textContent = isPaused ? "Play Flow" : "Pause Flow";
+        iconAnim.innerHTML = isPaused
+          ? '<polygon points="5 3 19 12 5 21 5 3"></polygon>'
+          : '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>';
+        drawConnectors();
+      });
+
+      btnTheme.addEventListener("click", () => {
+        const html = document.documentElement;
+        const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        html.setAttribute("data-theme", next);
+        labelTheme.textContent = next === "dark" ? "Light" : "Dark";
+        requestAnimationFrame(drawConnectors);
+      });
+
+      const ro = new ResizeObserver(() => requestAnimationFrame(drawConnectors));
+      ro.observe(stageEl);
+      window.addEventListener("resize", () => requestAnimationFrame(drawConnectors));
+      window.addEventListener("load", () => requestAnimationFrame(drawConnectors));
+      requestAnimationFrame(drawConnectors);
+    })();
+  </script>
+<!-- flowtools:begin js --><script>
+(function(){
+  var shell=document.querySelector('.app-shell'); if(!shell) return;
+  var tabs=document.getElementById('ft-tabs'), panel=document.getElementById('ft-panel');
+  function show(k){
+    Array.prototype.forEach.call(shell.children,function(c){
+      if(c.tagName==='HEADER'||c===tabs||c.tagName==='SCRIPT'||c.tagName==='STYLE') return;
+      if(c===panel) c.hidden=(k!=='tools'); else c.hidden=(k==='tools');
+    });
+    tabs.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k?'true':'false');});
+  }
+  tabs.addEventListener('click',function(ev){var b=ev.target.closest('button'); if(!b) return;
+    history.replaceState(null,'',b.dataset.k==='tools'?'#tools':'#flow'); show(b.dataset.k);});
+  show(location.hash==='#tools'?'tools':'flow');
+})();
+</script><!-- flowtools:end js --></body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "ticker": "DTEGY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Majority-owned (~52.8%) US subsidiary, consolidated; largest contributor to group revenue/EBITDA. DT sold shares in 2025 but plans no sale in 2026.",
+      "revenue_exposure": "TMUS is the majority of DTEGY consolidated revenue (exact share not retrieved)",
+      "strength": "critical",
+      "hypothesis": "If TMUS cuts or increases buybacks/dividends, then DTEGY consolidated cash flow and share price move in the same direction within 2 quarters.",
+      "source": "DT Annual Report 2025; DT release 2026-02 (no TMUS share sales in 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Industrial AI Cloud in Munich: up to 10,000 Blackwell GPUs (EUR ~1B), operational Q1 2026; plans to double to 20,000.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DT doubles Industrial AI Cloud capacity to 20k GPUs, then Nvidia European sovereign-AI revenue rises within 4 quarters.",
+      "source": "DT release 2025-11; NVIDIA blog 2025-11",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "SAP provides software stack for the Industrial AI Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Industrial AI Cloud reaches target enterprise tenants, then SAP cloud sovereign-AI revenue grows within 4 quarters.",
+      "source": "Reuters via Telekom/NVIDIA releases 2025-11",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ericsson is a main RAN supplier for DT in Germany (2020 multi-year 5G RAN deal).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DT shifts Germany RAN share from Ericsson to Nokia/Open RAN, then Ericsson Germany revenue declines within 4 quarters.",
+      "source": "Light Reading 2018; RCR Wireless 2020-07-22",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia won Open RAN deal replacing Huawei at 3,000+ DT sites in Germany.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DT accelerates Huawei replacement, then Nokia Germany Open RAN revenue rises within 4 quarters.",
+      "source": "Telecoms.com / Light Reading reports 2023-2024",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Verizon competes with T-Mobile US (DT's largest subsidiary).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon launches aggressive pricing, then TMUS postpaid phone net adds decline within 1-2 quarters.",
+      "source": "DT Annual Report 2025 (segment competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T competes with T-Mobile US.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T fiber/wireless convergence bundles gain, then TMUS postpaid net adds slow within 2 quarters.",
+      "source": "DT Annual Report 2025 (segment competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Non-SEC filer. T-Mobile US is the largest segment; DT held ~52.8% of TMUS capital in Feb 2026 (54.38% per principal-subsidiaries table at 2025-12-31). SoftBank holds purchase options for 10M TMUS shares through 2029. Private/non-US: SAP (SAP US ADR exists), Perplexity, Agile Robots are Industrial AI Cloud users.",
+  "key_risks": [
+    "Dependence on TMUS (consolidated majority); EU regulation; Huawei phase-out; capex for Industrial AI Cloud."
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00Z"
+  }
+}

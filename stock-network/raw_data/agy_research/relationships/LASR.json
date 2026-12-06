@@ -1,0 +1,83 @@
+{
+  "ticker": "LASR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "RTX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Raytheon Technologies named as a top customer (high-energy laser / defense subsystems).",
+      "revenue_exposure": "unknown; top ten customers = ~75% of 2025 revenue",
+      "strength": "strong",
+      "hypothesis": "If RTX raises directed-energy / laser weapon production rates, then nLIGHT A&D revenue rises within 4 quarters.",
+      "source": "nLIGHT FY2025 10-K filed 2026-02-27 (Customers: top customers include BAE Systems, KORD, Mazak, Northrop Grumman, QinetiQ, Raytheon Technologies, U.S. Government)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Northrop Grumman named as a top customer.",
+      "revenue_exposure": "unknown; top ten customers = ~75% of 2025 revenue",
+      "strength": "strong",
+      "hypothesis": "If Northrop Grumman cuts directed-energy or related program funding, then nLIGHT A&D revenue falls within 4 quarters.",
+      "source": "nLIGHT FY2025 10-K filed 2026-02-27 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BAE Systems (ADR BAESY) named as a top customer.",
+      "revenue_exposure": "unknown; top ten customers = ~75% of 2025 revenue",
+      "strength": "moderate",
+      "hypothesis": "If BAE Systems increases laser-based defense program spending, then nLIGHT A&D revenue rises within 4 quarters.",
+      "source": "nLIGHT FY2025 10-K filed 2026-02-27 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "nLIGHT and Lockheed Martin were both selected under the Joint Laser Weapon System (JLWS) program for cruise missile defense; initial nLIGHT award $44M, up to $627M.",
+      "revenue_exposure": "unknown (nLIGHT 2025 revenue $261.3M; A&D = 67%)",
+      "strength": "moderate",
+      "hypothesis": "If JLWS follow-on options are exercised, then nLIGHT's A&D revenue grows more than 25% YoY within 4 quarters.",
+      "source": "nLIGHT press release (BusinessWire) 2026-07-09; Axios 2026-07-15",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IPGP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IPG Photonics named competitor in fiber lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IPG Photonics cuts fiber-laser prices materially, then nLIGHT Industrial/Microfabrication gross margin declines within 2 quarters.",
+      "source": "nLIGHT FY2025 10-K filed 2026-02-27 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent named competitor in semiconductor/fiber lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent expands industrial/defense laser share, then nLIGHT Laser Products revenue falls short within 4 quarters.",
+      "source": "nLIGHT FY2025 10-K filed 2026-02-27 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Top ten customers ~75% of 2025 revenue (72% 2024, 66% 2023); >300 customers. No single customer >=10% of receivables at 12/31/2025 (two customers = 24% at 12/31/2024). 2025 revenue $261.3M: Aerospace & Defense 67.0%, Microfabrication 18.1%, Industrial 14.9%. U.S. Government (Dept. of War) and QinetiQ, KORD Technologies, Mazak are named but are non-tradable/private/non-universe. Competitors Trumpf, BWT, Raycus are not US-listed. Suppliers (semiconductor wafer substrates, fiber laser chip packages, optics) are single/limited-source but unnamed.",
+  "key_risks": [
+    "High customer concentration in defense primes and U.S. Government",
+    "Lumpy directed-energy program funding",
+    "Single/limited-source suppliers, no guaranteed supply",
+    "Chinese fiber-laser price competition (Raycus)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

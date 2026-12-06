@@ -1,0 +1,250 @@
+{
+  "ticker": "AAPL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures Apple's custom A-series and M-series processors on leading-edge 3nm and 2nm nodes as its primary single-source foundry.",
+      "revenue_exposure": "17% of TSM revenue (FY2025 Form 20-F, Customer B)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a 2-week fabrication halt in Taiwan, then Apple's quarterly iPhone and Mac unit shipments will decline by at least 10% within 1 quarter.",
+      "source": "TSMC FY2025 Form 20-F (2026) and Apple FY2026 Form 10-K (filed November 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom supplies 5G radio-frequency components, Wi-Fi/Bluetooth connectivity chips, and co-developed custom AI server silicon under multi-year agreements.",
+      "revenue_exposure": "~20% of AVGO revenue (analyst consensus based on FY2025 Form 10-K top-five customer concentration)",
+      "strength": "critical",
+      "hypothesis": "If Apple replaces Broadcom's Wi-Fi/Bluetooth combo chips with in-house silicon across flagship iPhones, then Broadcom's wireless revenue will fall by more than 15% within 4 quarters of launch.",
+      "source": "Broadcom FY2025 Form 10-K (filed December 18, 2025) and supply-chain reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Skyworks Solutions supplies custom RF front-end modules and wireless connectivity components critical to iPhone cellular performance.",
+      "revenue_exposure": "61% of SWKS net revenue (FY2026 Form 10-K, down from 67% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Apple reduces Skyworks' RF socket content by 20% in the next iPhone generation, then Skyworks' annual net revenue will drop by more than 10% within 4 quarters.",
+      "source": "Skyworks Solutions FY2026 Form 10-K (fiscal year ended October 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced semiconductor assembly, packaging, and test (OSAT) services for Apple's custom silicon and modules.",
+      "revenue_exposure": "29.8% of AMKR net sales (FY2025 Form 10-K, filed early 2026)",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts 15% of its OSAT packaging volume from Amkor to competing Asian or U.S. packagers, then Amkor's total revenue will decline by at least 4% within 2 quarters.",
+      "source": "Amkor Technology FY2025 Form 10-K (filed early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology provides advanced semiconductor packaging, system-in-package (SiP), and testing services for iPhone, Apple Watch, and AirPods modules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE's Taiwan or China OSAT facilities face a 3-week utilization disruption, then Apple's wearables and iPhone module assembly lead times will extend by at least 2 weeks within 1 quarter.",
+      "source": "ASE Technology Form 20-F and OSAT supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies mobile LPDDR5X DRAM and NAND flash for iPhones and Macs, though Apple leaned more on Samsung as AI HBM demand tightened Micron's mobile DRAM capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron reallocates wafer capacity from HBM back to LPDDR5X, then Apple's per-gigabyte mobile DRAM procurement costs will stabilize or decline within 2 quarters.",
+      "source": "Micron Form 10-K and TrendForce memory supply reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NXP Semiconductors supplies NFC controllers and Secure Element chips that enable Apple Pay, transit cards, and contactless digital keys on iPhones.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple transitions NFC and Secure Element functions to an internally designed chip, then NXP's mobile revenue segment will contract by at least 5% within 4 quarters.",
+      "source": "Apple NFC developer documentation and teardown/supply-chain disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Amphenol manufactures precision interconnects, cables, and antenna components across Apple's hardware lineup.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amphenol's Thailand or China connector plants suffer a production stoppage, then Apple's Mac and iPhone final assembly yields will face component bottlenecks within 1 quarter.",
+      "source": "Apple Supplier List and Clean Energy disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cadence provides electronic design automation (EDA) software and verification tools used to design and tape out Apple's custom A-series and M-series SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cadence releases an AI-driven EDA flow adopted for Apple's 2nm SoC tape-outs, then Apple's silicon design-to-tape-out cycle time will shorten by at least 10% over 4 quarters.",
+      "source": "Cadence Design Systems industry disclosures and semiconductor EDA reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Google pays Apple a 36% revenue share (~$20B/yr) for Safari default search placement and entered a multi-year partnership to power revamped Siri with Gemini models and cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If U.S. courts or regulators prohibit Google's Safari default search revenue-sharing payments, then Apple's Services gross profit will drop by more than $15B annualized within 4 quarters.",
+      "source": "U.S. v. Google antitrust remedies filings and Apple-Google Gemini partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides public cloud object storage and compute capacity supporting Apple's iCloud, App Store, and digital services backend.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple accelerates migration of iCloud storage workloads onto its own data centers, then Apple's annual AWS infrastructure spend will decline by more than 15% within 4 quarters.",
+      "source": "Public cloud infrastructure and iCloud architecture reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta competes directly with Apple in AI-powered smart glasses, spatial computing, and agentic AI ecosystems while relying on iOS App Store distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta's smart glasses unit shipments exceed 10 million annually before Apple launches lightweight AI glasses, then Apple's wearables revenue growth will decelerate by at least 2 percentage points within 4 quarters.",
+      "source": "Meta and Apple wearable/AI market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft competes with Apple in desktop operating systems and local AI PCs (Windows/Copilot vs. macOS/Apple Silicon) while distributing M365 across iOS and Mac.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Copilot+ PC enterprise adoption grows above 25% of commercial refreshes, then Mac commercial unit share gains will stall within 4 quarters.",
+      "source": "Microsoft and Apple desktop AI and M365 announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nvidia dominates data-center AI compute and competes with Apple's edge-first AI narrative, though Apple has used Nvidia GPUs for heavy external model workloads and explored NVLink networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple scales custom Broadcom-designed AI server silicon in Private Cloud Compute, then Apple's reliance on third-party Nvidia GPU capacity for Siri/AI overflow will decline within 4 quarters.",
+      "source": "Apple AI infrastructure and MacRumors/industry server reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Apple and Intel reached preliminary exploratory discussions for Intel Foundry's future 18A-P/14A nodes to diversify U.S. chip manufacturing away from TSMC.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intel achieves commercial yield targets on 18A-P/14A and signs a binding Apple wafer agreement, then Intel Foundry's external backlog will expand materially within 4 quarters.",
+      "source": "EE Times and KeyBanc/analyst semiconductor foundry reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASML supplies extreme ultraviolet (EUV) lithography systems indirectly to Apple via TSMC, enabling the 3nm and 2nm process nodes used in Apple Silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML's High-NA EUV tool deliveries to TSMC slip by 2 quarters, then Apple's transition to sub-2nm A-series processors will be delayed by at least 1 product cycle.",
+      "source": "Semiconductor equipment and TSMC/Apple node roadmap reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRUS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cirrus Logic supplies custom audio codecs, amplifiers, and mixed-signal chips used across iPhone, iPad, and Mac product lines.",
+      "revenue_exposure": "~91% of CRUS net sales (FY2026 Form 10-K, up from 89% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Apple designs out a Cirrus Logic mixed-signal socket in an upcoming iPhone cycle, then Cirrus Logic's total net sales will decline by more than 15% within 4 quarters.",
+      "source": "Cirrus Logic FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QRVO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qorvo supplies custom RF filters, power amplifiers, and front-end modules for Apple's iPhones and cellular devices.",
+      "revenue_exposure": "~50% of QRVO total revenue (FY2026 Form 10-K, up from 47% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Apple's in-house cellular modem transition alters RF front-end architecture and cuts Qorvo content by 15%, then Qorvo's annual revenue will drop by at least 7% within 4 quarters.",
+      "source": "Qorvo FY2026 Form 10-K (fiscal year ended March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies 5G baseband modems and licenses essential wireless patents to Apple, though Apple is actively transitioning toward in-house modems.",
+      "revenue_exposure": ">=10% of QCOM consolidated revenue (FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple completes its shift to internal 5G modems across 80% of new iPhones, then Qualcomm's QCT chipset revenue from Apple will fall by more than 50% within 4 quarters.",
+      "source": "Qualcomm FY2026 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Corning manufactures 100% of the cover glass for iPhones and Apple Watches globally at its Harrodsburg, Kentucky facility under a $2.5B Apple commitment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Corning's Harrodsburg cover-glass expansion experiences yield issues during a flagship iPhone ramp, then Apple's iPhone final assembly schedules will slip within 1 quarter.",
+      "source": "Apple and Corning $2.5B American Manufacturing Program announcement (August 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sony supplies stacked CMOS image sensors (such as the IMX905) for iPhone Pro camera systems, though Apple is evaluating Samsung to diversify sensor sourcing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple awards ultra-wide or secondary iPhone camera sensor volume to Samsung, then Sony's I&SS mobile sensor revenue growth will slow by at least 5 percentage points within 4 quarters.",
+      "source": "TechInsights iPhone teardowns and CMOS image sensor supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Apple's FY2026 Form 10-K (for the fiscal year ended September 26, 2026, filed November 3, 2026), no single customer accounted for more than 10% of Apple's total net sales, reflecting a highly fragmented global consumer and enterprise customer base, though individual carrier/channel partners can exceed 10% of trade receivables at specific balance-sheet dates. Conversely, Apple creates extreme customer concentration risk across its semiconductor and component supply chain, representing ~91% of Cirrus Logic's FY2026 net sales, 61% of Skyworks' FY2026 net revenue, ~50% of Qorvo's FY2026 revenue, 29.8% of Amkor's FY2025 net sales, ~20% of Broadcom's estimated revenue, 17% of TSMC's FY2025 revenue, and >=10% of Qualcomm's FY2026 revenue.",
+  "key_risks": [
+    "Single- and limited-source dependency on TSMC for leading-edge 3nm/2nm Apple Silicon and on concentrated Asia-based assembly/OSAT hubs (Amkor, ASE) exposes hardware launches to Taiwan/China geopolitical tensions, tariffs, and natural disasters.",
+    "Antitrust and regulatory scrutiny—including EU Digital Markets Act (DMA) enforcement carrying potential fines up to 10% of annual worldwide net sales and U.S. remedies targeting Google's ~$20B/year Safari search revenue-sharing payments—threatens high-margin Services revenue.",
+    "AI-driven capacity reallocation by memory suppliers (Micron, SK Hynix) toward HBM has tightened mobile LPDDR5X DRAM supply and raised component costs as Apple Intelligence requires higher on-device RAM.",
+    "Upstream material bottlenecks (such as specialized glass cloth for advanced PCB/chip substrates) and bottlenecks in scaling Private Cloud Compute silicon for external models like Gemini create execution risk for AI feature rollouts.",
+    "Multi-year transition risk in replacing third-party RF, modem (Qualcomm), and wireless (Broadcom) components with in-house silicon without degrading cellular performance or fracturing key supplier economics."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:38:33",
+    "seconds": 128
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ticker": "AEIS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MKSI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in plasma power and precision power for semiconductor equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MKS wins a major etch OEM socket, then AEIS Semiconductor Equipment revenue falls 10%+ within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Flex Ltd is a named competitor in the power product columns (data center/industrial; table layout unclear).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Flex wins hyperscaler power shelf awards, then AEIS Data Center Computing growth falls below 30% within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TDK-Lambda is a named competitor in standard/custom power supplies.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TDK-Lambda gains industrial/medical share, then AEIS Industrial and Medical growth lags within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "2308.TW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Delta Electronics is a named competitor in data center and industrial power (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Delta wins incremental hyperscaler power shelf volume, then AEIS Data Center Computing growth falls below 30% YoY within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COTN.SW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "COMET Holding is a named competitor in plasma power (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If COMET gains share in RF power, then AEIS semiconductor equipment revenue growth lags WFE within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "6622.T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Daihen Corp. is a named competitor in RF power (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Daihen wins Chinese OEM sockets, then AEIS China semiconductor revenue falls within 4 quarters.",
+      "source": "AEIS FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "AEIS 10-K (filed 2026-02-13): three unnamed customers were 23%, 19% and 12% of 2025 revenue (2024: 26% and 11%). Customers are not named in the 10-K or on calls; no sourced link to Applied Materials, Lam or NVIDIA. Calls cite two significant hyperscale customers in Data Center Computing, and 'second-wave' data center customers (>$300M yearly opportunity by 2029). Q3 2026 revenue was $696M, Data Center Computing +49% YoY.",
+  "key_risks": [
+    "Customer concentration (three unnamed customers = 54% of revenue)",
+    "Semicap cyclicality and China export controls",
+    "Hyperscaler dependence",
+    "Competition from Delta, MKS"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

@@ -1,0 +1,17 @@
+# secrets
+.env
+*.env
+!.env.example
+auth.json
+**/auth.json
+*.pem
+*.key
+
+# runtime state that must never be committed
+*.db
+*.db-*
+*.lock
+__pycache__/
+*.pyc
+logs/
+*.log

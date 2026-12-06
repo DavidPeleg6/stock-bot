@@ -1,0 +1,238 @@
+{
+  "ticker": "MU",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies HBM3E, certified 36GB 12-hi HBM4 for Vera Rubin, SOCAMM2 LPDDR5X modules for Vera CPU, and is co-developing custom NV-HBM (HBM4E) for NVIDIA AI platforms.",
+      "revenue_exposure": "unknown in FY2026 (<10% of MU revenue per FY2026 10-K); previously associated with MU's 17% single-customer concentration in FY2025 10-K",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays Vera Rubin NVL72 rack-scale shipments by two quarters, then Micron's Cloud Memory Business Unit sequential revenue growth will decelerate by at least 10 percentage points within one to two quarters.",
+      "source": "Micron Q4 FY2026 Earnings Call (Sep 2026) & Micron HBM4 Press Release (2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies 36GB 12-high HBM3E stacks for AMD Instinct MI350 series AI accelerators alongside server DDR5 and enterprise SSDs for EPYC platforms.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If AMD Instinct MI350/MI400 accelerator unit shipments exceed consensus by 20% in a fiscal year, then Micron's non-NVIDIA HBM revenue share will expand measurably within two quarters.",
+      "source": "Micron Instinct MI350 HBM3E Announcement (2025-2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies and qualifies HBM3E/HBM4 memory for Broadcom-designed custom AI XPUs and validates PCIe Gen6 ecosystems with Micron 9650 NVMe SSDs.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Broadcom increases custom AI ASIC wafer starts for hyperscalers by 25% year-over-year, then Micron's multi-year HBM supply agreements will tighten further with higher HBM ASP realization within two quarters.",
+      "source": "Silicon Analysts & TechInsights HBM4/Broadcom Coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies HBM3E/HBM4, server DDR5, and high-capacity data center SSDs to support Google Cloud AI infrastructure and custom TPU clusters.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet raises annual data center capex guidance by 15% or more, then Micron's Cloud Memory and Core Data Center Business Unit bookings will strengthen within one to two quarters.",
+      "source": "Micron FY2026 Form 10-K (Oct 9, 2026) & UncoverAlpha HBM Supply Chain Analysis (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies data center HBM, server DRAM, and collaborates with Meta on LPDDR5X/SOCAMM2 server memory testing and Llama edge-AI memory optimization.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Meta expands its AI cluster capex and adopts SOCAMM2 LPDDR5X modules at scale, then Micron's 1-gamma LPDDR5X data center revenue contribution will accelerate within two to three quarters.",
+      "source": "Micron Newsroom & FY2026 10-K (2025-2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies HBM, high-density server DRAM, and enterprise NVMe SSDs for Microsoft Azure AI clusters and custom Maia accelerator deployments.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft slows Azure AI server provisioning due to power or GPU bottlenecks, then Micron's Core Data Center Business Unit SSD and RDIMM shipments will soften within one to two quarters.",
+      "source": "Micron FY2026 Form 10-K (Oct 9, 2026) & InvestReport AI Infrastructure Analysis (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies server DRAM, enterprise SSDs, and HBM supporting AWS cloud infrastructure and custom AI silicon deployments.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If AWS accelerates custom Trainium/Inferentia server deployments by 20% year-over-year, then Micron's Cloud Memory and Core Data Center NAND/DRAM bit shipments will increase within two quarters.",
+      "source": "Micron FY2026 Form 10-K (Oct 9, 2026) & InvestReport AI Infrastructure Analysis (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies LPDDR5X mobile DRAM and NAND flash for Apple devices, though Micron shifted some wafer capacity away from mobile toward higher-margin HBM in 2025-2026.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Apple's on-device AI features drive iPhone DRAM content per box up by 50% while mobile DRAM supply remains constrained, then Micron's Mobile and Client Business Unit gross margins will expand within two quarters.",
+      "source": "TrendForce & BigGo Mobile DRAM/Apple Supply Chain Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron supplies and validates high-capacity DDR5 RDIMMs and PCIe Gen5/Gen6 NVMe SSDs for Intel Xeon 6 enterprise server platforms.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Intel Xeon 6 server CPU shipments miss enterprise refresh expectations by 15%, then Micron's enterprise DDR5 RDIMM bit growth in CDBU will underperform within two quarters.",
+      "source": "Micron & Supermicro Xeon 6 Benchmark Release (2025-2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Micron partners with TSMC to fabricate advanced foundry logic base dies for Micron's upcoming HBM4E and custom NV-HBM stacks and integrate with TSMC CoWoS packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC experiences a one-quarter yield or capacity delay on advanced logic base-die or CoWoS lines, then Micron's HBM4E commercial ramp schedule will slip by at least one quarter.",
+      "source": "Tom's Hardware & TrendForce HBM4/HBM4E Base Die Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Micron purchases EUV lithography systems from ASML for its 1-gamma and 1-delta DRAM nodes and plans High-NA EUV adoption for future sub-10nm DRAM scaling.",
+      "revenue_exposure": "unknown (MU is a top-tier global memory WFE buyer)",
+      "strength": "critical",
+      "hypothesis": "If ASML delays EUV tool deliveries by two quarters due to supply chain bottlenecks, then Micron's 1-gamma/1-delta DRAM node cost-reduction and bit-supply ramp will be delayed within two to four quarters.",
+      "source": "Micron Form 10-K & Tom's Hardware / ASML High-NA EUV Roadmap Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Micron buys critical deposition and high-aspect-ratio etch wafer fabrication equipment from Lam Research for 3D NAND, DRAM, and HBM TSV manufacturing.",
+      "revenue_exposure": "unknown (memory WFE historically represents a major share of LRCX revenue)",
+      "strength": "critical",
+      "hypothesis": "If Micron cuts annual capital expenditures by 20% or more, then Lam Research's memory-related systems revenue will decline materially within one to two quarters.",
+      "source": "Lam Research & Micron WFE Supply Chain Coverage (2025-2026), https://www.lamresearch.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Micron competes with Western Digital in data center storage as Micron's high-capacity enterprise QLC SSDs displace WDC's mass-capacity enterprise HDDs (following WDC's Feb 2025 SanDisk spin-off).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise QLC SSD pricing per terabyte narrows within 2x of nearline HDDs, then Micron's Core Data Center NAND revenue will take share from WDC's enterprise HDD bit shipments within three quarters.",
+      "source": "Moomoo & Precedence Research Storage Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Micron's ultra-dense 245TB-class QLC enterprise SSDs compete against Seagate's mass-capacity nearline HDDs for AI data-lake and inference storage budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers accelerate HDD-to-QLC SSD displacement for AI inference KV-cache and RAG storage, then Micron's CDBU NAND growth will outpace Seagate's exabyte shipment growth within two to three quarters.",
+      "source": "Micron 6600 ION Launch & StorageReview Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence is an official Micron Verification IP partner providing HBM4/HBM4E simulation VIP and memory models to validate mutual customers' AI SoC designs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cadence delays silicon-validated HBM4E controller/PHY IP sign-off, then fabless customer adoption of Micron's custom HBM4E solutions could face design-in delays of one to two quarters.",
+      "source": "Micron Verification IP Partner Page & Cadence HBM4 IP Release (2025-2026), https://www.micron.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Applied Materials supplies deposition, etch, and CMP tools to Micron and partnered with Micron as a founding member of the $5B EPIC Center for 3D DRAM and HBM4 hybrid bonding.",
+      "revenue_exposure": "unknown (memory WFE is a core revenue pillar for AMAT)",
+      "strength": "critical",
+      "hypothesis": "If Applied Materials' EPIC Center joint R&D hits a 6-month delay on HBM4/HBM4E hybrid bonding tools, then Micron's next-generation 16-high HBM stacking yield ramp will slow within two to three quarters.",
+      "source": "Applied Materials EPIC Center & TrendForce Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "KLA supplies wafer inspection, metrology, and process-control systems critical for detecting microscopic defects in Micron's HBM TSVs and sub-10nm-class DRAM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HBM4 TSV and 1-gamma DRAM defect-inspection intensity rises by 15%, then KLA's memory process-control orders from Micron will grow faster than Micron's overall wafer capacity growth within two quarters.",
+      "source": "Substack & Silicon Analysts WFE Supply Chain Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNDK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sandisk (spun off from WDC in Feb 2025) competes directly against Micron in pure-play NAND flash wafers and high-performance enterprise SSDs for AI inference.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sandisk aggressively expands G9/BiCS8 enterprise SSD wafer supply faster than demand, then Micron's Core Data Center NAND gross margins will compress by at least 200 bps within two quarters.",
+      "source": "Moomoo & Midgard Finance NAND/Enterprise SSD Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Synopsys is a Micron Verification IP partner providing HBM4/HBM3E VIP and DesignWare controllers for end-to-end interoperability validation with Micron memory.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Synopsys HBM4 IP test-chip interoperability fails timing closure at 11+ Gb/s with Micron HBM4 silicon, then joint hyperscaler ASIC tape-outs using Micron HBM4 will be delayed within one to two quarters.",
+      "source": "Synopsys HBM4 IP Press Release & Micron VIP Partner Program (2025-2026), https://www.synopsys.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Dell Technologies integrates Micron DDR5 server DRAM and PCIe Gen5/Gen6 enterprise NVMe SSDs into Dell PowerEdge AI and HPC server systems.",
+      "revenue_exposure": "unknown (<10% of MU revenue, FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Dell's AI-optimized PowerEdge server backlog grows by 25% quarter-over-quarter, then Micron's Core Data Center enterprise DRAM and SSD shipments will rise within one to two quarters.",
+      "source": "Micron & Dell PowerEdge Joint HPC/Database Announcements (2025-2026), https://www.micron.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Micron's FY2026 Form 10-K (filed October 9, 2026, for the fiscal year ended September 3, 2026), no single customer accounted for 10% or more of Micron's $133,188 million total revenue. By contrast, in FY2025 (Form 10-K filed October 3, 2025), one customer accounted for 17% of total revenue (primarily within the Cloud Memory Business Unit), and in FY2024 one customer accounted for 10% of total revenue, reflecting broader hyperscaler and AI accelerator customer diversification in FY2026.",
+  "key_risks": [
+    "Volatility in DRAM and NAND average selling prices (ASPs) and cyclical memory oversupply if AI infrastructure capex decelerates (FY2026 Form 10-K Item 1A).",
+    "Intense HBM3E/HBM4 competition and yield execution risk against SK hynix and Samsung Electronics, alongside TSMC foundry base-die dependencies for HBM4E.",
+    "Geopolitical tensions, export controls, and trade restrictions impacting global manufacturing footprints and customer access.",
+    "Multi-billion-dollar fab construction and equipment lead-time execution risks, including reliance on government incentives such as U.S. CHIPS Act funding."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:42:34",
+    "seconds": 114
+  }
+}

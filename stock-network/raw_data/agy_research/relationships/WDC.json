@@ -1,0 +1,172 @@
+{
+  "ticker": "WDC",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "WDC supplies high-capacity enterprise nearline HDDs (ePMR and UltraSMR) to AWS data centers for exabyte-scale cloud and AI data lakes, while also utilizing AWS EC2 HPC clusters for HDD head design simulations.",
+      "revenue_exposure": "unknown (unnamed hyperscale customer; WDC's top 3 customers accounted for 16%, 15%, and 13% of FY2026 net revenue)",
+      "strength": "critical",
+      "hypothesis": "If AMZN (AWS) slows data-center storage capex or shifts cold-tier archiving away from nearline HDDs, then WDC's Cloud segment revenue (89% of FY2026 total) and exabyte shipments will decelerate within 1-2 quarters.",
+      "source": "WDC FY2026 Form 10-K (filed Aug 14, 2026); WDC Q4 FY2026 & Q1 FY2027 earnings transcripts (2026); AWS HPC Case Study",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "WDC supplies high-capacity enterprise nearline HDDs to Microsoft Azure for cloud infrastructure, AI training datasets, and archival storage under multi-year supply commitments.",
+      "revenue_exposure": "unknown (unnamed hyperscale customer; WDC's top 3 customers accounted for 16%, 15%, and 13% of FY2026 net revenue)",
+      "strength": "critical",
+      "hypothesis": "If MSFT reduces Azure storage expansion or delays qualification of WDC's 44TB HAMR drives in H1 CY2027, then WDC's nearline exabyte shipment growth and gross margins will miss consensus within 1-2 quarters.",
+      "source": "WDC FY2026 Form 10-K (filed Aug 14, 2026); WDC Q1 FY2027 earnings call & UBS Global Technology and AI Conference (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "WDC supplies high-capacity enterprise nearline HDDs, including UltraSMR platforms, to Google Cloud to support hyperscale data storage and AI data pipelines.",
+      "revenue_exposure": "unknown (unnamed hyperscale customer; Cloud represented 89% of WDC FY2026 net revenue)",
+      "strength": "strong",
+      "hypothesis": "If GOOGL increases Google Cloud capex for AI data infrastructure, then WDC's UltraSMR nearline HDD ASPs and long-term agreement backlog will remain elevated over the next 2-4 quarters.",
+      "source": "WDC FY2026 Form 10-K (filed Aug 14, 2026); WDC Q4 FY2026 earnings call & investor disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "WDC supplies high-capacity nearline HDDs to Meta's hyperscale data centers for AI training datasets, inference logs, and large-scale content storage.",
+      "revenue_exposure": "unknown (unnamed hyperscale customer; WDC's top 10 customers accounted for 73% of FY2026 net revenue)",
+      "strength": "strong",
+      "hypothesis": "If META cuts its 2027 AI data-center infrastructure capex guidance, then WDC's forward LTA order visibility and nearline capacity utilization will soften within 2 quarters.",
+      "source": "WDC FY2026 Form 10-K (filed Aug 14, 2026); WDC investor disclosures & industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STX is WDC's primary duopoly rival in enterprise nearline HDDs, competing directly on areal density (WDC ePMR/UltraSMR and upcoming 44TB HAMR vs. STX HAMR) and hyperscale LTAs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If STX accelerates HAMR yield and volume shipments ahead of WDC's H1 CY2027 44TB HAMR ramp, then WDC will face share loss or pricing pressure in top-tier hyperscale qualifications within 2-3 quarters.",
+      "source": "WDC Q4 FY2026 earnings transcript & industry analysis (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "WDC buys custom HDD controller SoCs, read channels, and preamplifiers (Bravera storage silicon) from MRVL to enable signal processing in ultra-high-density enterprise HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MRVL experiences foundry allocation bottlenecks for storage controller SoCs, then WDC's nearline HDD production ramp and delivery lead times will tighten within 1-2 quarters.",
+      "source": "Marvell Bravera product disclosures & semiconductor supply chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "WDC sources enterprise HDD SoCs, read-channel silicon, and storage connectivity/HBA ecosystem components (TrueStore) from AVGO for data-center drive integration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO shifts wafer capacity or raises pricing on enterprise storage controller ASICs, then WDC's HDD bill-of-materials cost will increase within 2 quarters.",
+      "source": "Broadcom TrueStore & WDC partnership disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "WDC collaborates within the AI data-center ecosystem (such as showcasing storage platforms at NVIDIA GTC) where NVDA GPU clusters generate persistent data-lake storage demand fulfilled by WDC nearline HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA's data-center GPU shipments decelerate sharply, then hyperscaler demand for WDC's AI data-lake nearline HDDs will soften with a 1-2 quarter lag.",
+      "source": "WDC GTC & AI infrastructure ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "APH provides high-speed interconnects and cabling alongside WDC's disaggregated storage and OpenFlex/NVMe-oF data-center rack deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscalers delay disaggregated storage rack buildouts requiring high-speed interconnects from APH, then WDC's enterprise storage platform adoption will slow within 2-3 quarters.",
+      "source": "WDC OpenFlex & data-center ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNDK",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Spun off from WDC in February 2025 into an independent NAND flash/SSD company; WDC maintains IP cross-license and transition service agreements with SNDK, while enterprise SSDs compete with nearline HDDs at the performance-capacity boundary.",
+      "revenue_exposure": "unknown (TSA/licensing immaterial to WDC core HDD revenue; WDC initially retained a ~19.9% equity stake in SNDK post-spin)",
+      "strength": "moderate",
+      "hypothesis": "If NAND flash and enterprise SSD prices at SNDK fall sharply relative to HDD $/TB, then hyperscalers will shift warm-tier storage workloads from WDC nearline HDDs to eSSDs within 2-4 quarters.",
+      "source": "WDC Separation and Distribution Agreement / Form 8-K (Feb 2025) & SEC filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NJDCY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NJDCY (Nidec) is the dominant global merchant supplier of precision spindle motors required for WDC's high-capacity enterprise HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NJDCY experiences spindle-motor manufacturing disruptions or capacity constraints, then WDC's nearline HDD unit shipments will be constrained within 1 quarter.",
+      "source": "Nidec FY2026 earnings disclosures & HDD supply chain reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TTDKY (TDK) supplies magnetic recording heads and suspension assemblies that complement WDC's internal head wafer fabrication for high-capacity HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TTDKY's magnetic head capacity tightens or undergoes M&A consolidation, then WDC's non-captive head sourcing costs and supply flexibility will be impacted within 2 quarters.",
+      "source": "TDK FY2026 disclosures & HDD component supply chain reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOCPY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "HOCPY (Hoya) is the leading supplier of specialized glass disk substrates required for WDC's next-generation high-capacity and HAMR HDD platters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HOCPY fails to expand glass substrate capacity for HAMR drives, then WDC's 44TB HAMR ramp in H1 CY2027 will face component bottlenecks within 2-3 quarters.",
+      "source": "Hoya FY2026 IT segment disclosures & industry supply chain analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHWDY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "SHWDY (Resonac) is a primary merchant supplier of magnetic recording media platters used in WDC's enterprise and data-center HDDs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SHWDY experiences yield or capacity shortfalls on next-generation ePMR/HAMR media platters, then WDC's exabyte shipment growth will lag hyperscale demand within 1-2 quarters.",
+      "source": "Resonac FY2025-2026 disclosures & HDD supply chain reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per WDC's FY2026 Form 10-K (for the fiscal year ended July 3, 2026, filed August 14, 2026), three unnamed customers accounted for 16%, 15%, and 13%, respectively, of net revenue, the top 10 customers collectively accounted for 73% of net revenue (up from 68% in FY2025), and the Cloud end market represented 89% of total net revenue.",
+  "key_risks": [
+    "Extreme hyperscale customer and end-market concentration (89% Cloud revenue; top 3 customers 16%/15%/13% and top 10 customers 73% of FY2026 net revenue), leaving WDC exposed to any pause in AI/cloud data-center capex.",
+    "Execution and yield risk on the H1 CY2027 volume ramp of 44TB HAMR drives against rival Seagate's competing HAMR roadmap.",
+    "Sole/concentrated merchant component dependencies for spindle motors (Nidec), glass substrates (Hoya), media platters (Resonac), magnetic heads (TDK), and controller ASICs (Marvell/Broadcom).",
+    "Long-term secular substitution risk at the warm-storage tier if enterprise NAND/SSD pricing (including former subsidiary SanDisk) compresses relative to nearline HDD $/TB."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:46:48",
+    "seconds": 97
+  }
+}

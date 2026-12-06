@@ -1,0 +1,193 @@
+{
+  "ticker": "CIEN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena supplies WaveLogic 6 Extreme coherent optical systems and subsea/DCI transport gear powering Meta's high-capacity transoceanic and AI data center interconnects.",
+      "revenue_exposure": "unknown (SEC filings do not name Meta, though an unnamed Cloud Provider A represented ~17.9% / $851.6M of CIEN FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If Meta accelerates capex on transoceanic subsea cables and distributed AI cluster interconnects, then Ciena's direct cloud provider revenue will grow >20% YoY within 2 quarters.",
+      "source": "Ciena & Meta Bifrost 800G Subsea Record Press Release (March 2026), https://www.ciena.com; Ciena FY2025 Form 10-K (Dec 12, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena supplies optical networking, routing, and software/services across all operating segments to support AT&T's nationwide fiber and core transport backbone.",
+      "revenue_exposure": "~10.5% of CIEN revenue ($500.7M of $4.77B in FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AT&T slows core optical transport capex following its mass-market fiber expansion and Lumen asset integration, then Ciena's service provider segment revenue will decline >5% YoY within 2-3 quarters.",
+      "source": "Ciena FY2025 Form 10-K (filed Dec 12, 2025), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ciena's Blue Planet division partners with AWS to offer Blue Planet Inventory on AWS Marketplace and agentic AI network automation for telecom OSS modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS expands telco OSS modernization workloads via AWS Marketplace, then Ciena's Blue Planet software and automation bookings will increase >10% YoY within 3 quarters.",
+      "source": "Blue Planet MWC 2026 & AWS Marketplace Announcements (2026), https://www.blueplanet.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena provides high-speed WaveLogic coherent pluggables and open line systems used by major hyperscalers like Microsoft for regional AI data center interconnect.",
+      "revenue_exposure": "unknown (aggregated within CIEN's direct cloud provider mix, which reached ~53% of revenue in Q3 FY2026)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases internal AI data center buildouts and regional scale-across clustering, then Ciena's direct cloud provider order backlog will expand within 1-2 quarters.",
+      "source": "Ciena Q3 FY2026 Earnings Release & Transcript (Sept 2026), https://www.ciena.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena supplies coherent optical modems and line systems supporting Google's long-haul dark fiber and hyperscale data center interconnect infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google accelerates dark-fiber and metro DCI deployments for distributed TPU/AI clusters, then Ciena's Waveserver and WaveLogic 6 product revenue will rise within 2 quarters.",
+      "source": "Seeking Alpha / Industry Analyst Reports on Ciena-Google Dark Fiber Linkages (2025-2026), https://seekingalpha.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates Ciena's custom WaveLogic coherent DSP ASICs, including the flagship WaveLogic 6 Extreme 1.6 Tb/s DSP on TSMC's 3nm process node.",
+      "revenue_exposure": "unknown (<1% of TSM revenue)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences 3nm wafer allocation bottlenecks or yield delays, then Ciena's WaveLogic 6 Extreme system shipments and gross margins will face headwinds within 2 quarters.",
+      "source": "Ciena WaveLogic 6 Technical Disclosures & Industry Reports (2025-2026), https://www.ciena.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Fabrinet provides precision optical packaging and contract manufacturing services for Ciena's optical networking and data center interconnect assemblies.",
+      "revenue_exposure": "<10% of FN revenue (disclosed as a key customer in FN FY2025/FY2026 10-Ks, below the 10% threshold)",
+      "strength": "strong",
+      "hypothesis": "If Fabrinet expands optical packaging capacity in Thailand ahead of schedule, then Ciena's optical system lead times will shorten and quarterly revenue conversion will accelerate within 1-2 quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (filed Aug 18, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sanmina serves as an electronics manufacturing services partner providing PCBA and complex optical systems assembly for Ciena's networking hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sanmina faces component shortages or facility disruptions in North America/Mexico, then Ciena's hardware delivery schedules will slip within 1-2 quarters.",
+      "source": "Ciena FY2025 Form 10-K Contract Manufacturing Disclosures (Dec 12, 2025) & Industry EMS Reports, https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Lumentum supplies high-performance optical components and narrow-linewidth lasers across the coherent optical ecosystem in which Ciena operates.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum faces capacity constraints on coherent lasers due to competing hyperscale transceiver demand, then Ciena's optical component lead times and COGS will increase within 2 quarters.",
+      "source": "ECOC Industry Panel & Optical Supply Chain Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Coherent supplies photonic components, lasers, and optical sub-assemblies critical to high-speed coherent optical transport systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent prioritizes laser capacity for AI transceiver customers over transport OEMs, then Ciena will face tighter component supply and higher input costs within 2 quarters.",
+      "source": "ECOC Optical Supply Chain Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Following its acquisition of Infinera, Nokia is Ciena's largest direct rival in coherent optical transport, open line systems, and hyperscale AI DCI.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Nokia-Infinera wins major North American hyperscale DCI or tier-1 carrier optical refresh contracts, then Ciena's optical market share and pricing power will compress within 2-4 quarters.",
+      "source": "ABI Research & SDxCentral Optical Competitive Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco competes directly with Ciena in hyperscale scale-across DCI and coherent pluggable optics via Acacia, though Cisco pluggables also interoperate on Ciena line systems.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Cisco's Acacia 800G/1.6T coherent pluggables gain share in routed-optical-networking deployments, then Ciena's standalone optical transponder sales will face margin pressure within 2-3 quarters.",
+      "source": "ABI Research Open Line Systems Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arista competes with Ciena in hyperscale AI scale-across networking by offering disaggregated routing and switching paired with merchant coherent optics.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If hyperscalers shift AI scale-across architectures from dedicated optical transport to Arista IP-over-DWDM routing, then Ciena's RLS and transponder attach rates will slow within 3-4 quarters.",
+      "source": "Optical & Cloud Networking Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell supplies merchant coherent DSP silicon and ZR/Coherent-Lite modules that compete directly against Ciena's WaveLogic 6 Nano pluggables in DCI.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Marvell captures >40% share of hyperscale 800ZR/1.6T coherent pluggable DSPs, then Ciena's merchant/pluggable growth expectations will be revised downward within 2-3 quarters.",
+      "source": "Ciena & Marvell Optical Pluggables Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena supplies WaveLogic 6 Extreme optical transport equipment to upgrade Verizon's metro and long-haul backbone for dense AI and ML traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon accelerates commercial rollout of 1.6 Tb/s metro optical wavelengths following its Boston WL6e trial, then Ciena's North American telco orders will rebound within 2 quarters.",
+      "source": "Verizon & Ciena 1.6 Tb/s Live Metro Trial Press Release (2025-2026), https://www.verizon.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUMN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ciena supplies WaveLogic 6 Extreme, Waveserver, and 6500 photonic line systems for Lumen's AI-focused enterprise and hyperscale long-haul fiber network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lumen deploys additional AI-ready long-haul routes using proceeds from its mass-market fiber divestiture, then Ciena's carrier optical shipments to Lumen will grow within 2 quarters.",
+      "source": "Lumen & Ciena 1.2 Tb/s Long-Haul Trial Press Release (2025-2026), https://www.lumen.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (10-K ended Nov 1, 2025), two customers exceeded 10% of Ciena's $4.77B revenue: AT&T at $500.7M (~10.5%) and an unnamed Cloud Provider at $851.6M (~17.9%). By Q3 FY2026 (10-Q ended Aug 1, 2026), two unnamed >10% customers combined for 41.7% of quarterly revenue as direct cloud provider revenue surged 82% YoY to 53% of total sales.",
+  "key_risks": [
+    "High customer concentration among a small number of hyperscalers and tier-1 telcos (two customers represented 41.7% of Q3 FY2026 revenue), creating lumpiness if AI capex moderates.",
+    "Reliance on single-source or limited-source optical/laser components and TSMC 3nm foundry capacity for WaveLogic 6 DSPs without long-term capacity guarantees from contract manufacturers.",
+    "Intensifying competition in AI scale-across DCI and coherent pluggables from the combined Nokia-Infinera entity, Cisco (Acacia), Arista's disaggregated routing, and Marvell's merchant DSPs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:10:10",
+    "seconds": 107
+  }
+}

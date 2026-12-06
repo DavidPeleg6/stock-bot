@@ -1,0 +1,195 @@
+{
+  "ticker": "ASML",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies 0.33 NA EUV, DUV immersion, and R&D High-NA EUV lithography systems and co-develops 12-inch photomask technology for sub-2nm logic nodes.",
+      "revenue_exposure": "~23.9% of ASML net sales (€7,796.7M of €32,667M, FY2025 Form 20-F, Largest Customer)",
+      "strength": "critical",
+      "hypothesis": "If TSMC delays its 2027-2028 A14 node CapEx or defers High-NA EUV adoption beyond A14P, then ASML's logic EUV system bookings will decline sequentially within 2 quarters.",
+      "source": "ASML FY2025 Form 20-F (2026) and ASML Q3 2026 Earnings Release (Oct 14, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies DUV, 0.33 NA EUV, and commercial High-NA EUV (TWINSCAN EXE:5000 and EXE:5200B) systems used on Intel 18A and 14A nodes.",
+      "revenue_exposure": "unknown (part of top-3 customer tier; top 2 customers = 38.0% of ASML FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Intel Foundry cuts 14A fab expansion CapEx or slows EXE:5200B acceptance, then ASML's near-term High-NA EUV revenue recognition will miss consensus within 2-4 quarters.",
+      "source": "ASML FY2025 Form 20-F (2026) and ASML/Intel 18A High-NA Milestone Reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Supplies Low-NA EUV and DUV immersion lithography systems enabling Micron's 1-gamma DRAM node and HBM capacity expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron accelerates 1-gamma DRAM and HBM wafer capacity additions in 2027, then ASML's memory lithography system orders will rise within 1-2 quarters.",
+      "source": "ASML Q3 2026 Earnings Release (Oct 14, 2026) and Semiconductor Memory EUV Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates NVIDIA cuLitho GPU-accelerated computing into ASML Brion computational lithography software to accelerate OPC and 2nm/High-NA mask simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GPU-accelerated cuLitho adoption cuts optical proximity correction cycle times by >50% at leading foundries, then ASML Brion software attach rates on High-NA deployments will increase within 4 quarters.",
+      "source": "NVIDIA and ASML Computational Lithography / cuLitho Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LRCX",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Co-develops dry resist EUV patterning workflows (integrating Lam's Aether dry resist with ASML High-NA EUV and imec) for sub-20nm pitch interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lam's Aether dry resist fails to meet defectivity targets for single-exposure High-NA EUV, then logic customers will delay High-NA HVM adoption by at least 2 quarters.",
+      "source": "Lam Research / ASML / imec 2026 Symposium on VLSI Technology and Circuits Disclosure (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uses Google Cloud Platform (GKE, BigQuery) to run internal software engineering, parallel testing, and data analytics workloads.",
+      "revenue_exposure": "unknown (<1% of GOOGL cloud revenue)",
+      "strength": "weak",
+      "hypothesis": "If ASML migrates more Brion simulation workloads to public cloud infrastructure, then its Google Cloud consumption will grow modestly over 4 quarters.",
+      "source": "Google Cloud ASML Customer Case Study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Uses Microsoft HoloLens 2, Dynamics 365 Remote Assist, and Teams for remote installation and maintenance of fab lithography tools.",
+      "revenue_exposure": "unknown (<1% of MSFT revenue)",
+      "strength": "weak",
+      "hypothesis": "If global fab travel restrictions or engineer shortages intensify, then ASML's usage of Microsoft remote-assist software licenses will increase within 2 quarters.",
+      "source": "Microsoft ASML Mixed Reality Case Study",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "NXPI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies DUV lithography systems to NXP's mature-to-mid-node fabs and its joint European foundry venture (ESMC in Dresden).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If European automotive semiconductor demand recovers sharply, then NXP and ESMC DUV tool orders from ASML will increase within 2-3 quarters.",
+      "source": "ESMC Dresden Foundry Joint Venture Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "ON",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies and services legacy/DUV lithography equipment (such as PAS 5500 and DUV systems) across ON Semiconductor's internal wafer fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ON Semiconductor expands internal silicon carbide or analog fab capacity, then ASML's Installed Base Management service revenue from ON will increase within 3 quarters.",
+      "source": "ON Semiconductor Fab Operations & Job/Equipment Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "SWKS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies and services legacy/DUV lithography systems used in Skyworks Solutions' internal RF wafer fabrication facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Skyworks increases internal RF filter wafer capacity, then ASML's Installed Base Management revenue from SWKS will tick up modestly within 3 quarters.",
+      "source": "Skyworks Solutions Fab Equipment Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Maintains ecosystem DFM and lithography simulation data-file compatibility between Cadence EDA layout tools and ASML patterning models.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If High-NA EUV anamorphic reticle rules require tighter EDA-to-scanner co-optimization, then Cadence and ASML will announce updated joint DFM sign-off flows within 4 quarters.",
+      "source": "Cadence / ASML EDA-DFM Ecosystem Documentation",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "SSNLF",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supplies EUV and High-NA EUV systems to Samsung Electronics; expanded partnership in Sept 2026 for High-NA DRAM HVM by 2028 and 300mm photomasks.",
+      "revenue_exposure": "unknown (part of top-3 customer tier; top 2 customers = 38.0% of ASML FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Samsung Electronics' 2nm foundry yields or HBM4/DRAM High-NA qualification slip in 2027, then Samsung's High-NA EUV delivery schedule from ASML will be pushed out within 2 quarters.",
+      "source": "Samsung Electronics & ASML Expanded Strategic Collaboration Press Release (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HXSCL",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Supplies EUV and High-NA EUV systems (including the industry's first commercial EXE:5200B installed at M16 fab in 2025) for HBM and advanced DRAM.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AI HBM4/HBM5 demand sustains tight DRAM supply through 2027, then SK Hynix will exercise additional Low-NA and High-NA EUV options from ASML within 2 quarters.",
+      "source": "SK Hynix M16 High-NA EUV Installation Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NINOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with ASML in mature-node DUV and ArF immersion (ArFi) lithography scanners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nikon wins meaningful ArFi share at Japanese or mature-node foundries, then ASML's non-EUV DUV immersion market share will face modest pricing pressure within 4 quarters.",
+      "source": "Semiconductor Lithography Equipment Market Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CAJPY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with ASML in i-line/KrF mature-node steppers, nanoimprint lithography (NIL), and advanced packaging lithography.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Canon's nanoimprint lithography gains commercial adoption in cost-sensitive NAND or logic layers, then ASML's incremental DUV/EUV share in those layers could face niche competition within 4-6 quarters.",
+      "source": "Semiconductor Lithography & Advanced Packaging Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SNPS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Co-develops computational lithography and OPC workflows (Proteus OPC + NVIDIA cuLitho ecosystem) alongside ASML Brion for 2nm and High-NA EUV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If leading-edge foundries standardize on GPU-accelerated OPC for 2nm/A14 tape-outs, then joint ASML Brion and Synopsys Proteus workflow adoption will accelerate within 3 quarters.",
+      "source": "Synopsys Computational Lithography & cuLitho Announcements (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In ASML's FY2025 Form 20-F, total net sales were €32,667 million, with the largest customer accounting for €7,796.7 million (23.9% of net sales, up from 16.6% in 2024) and the two largest customers combined accounting for 38.0% of net sales. While ASML does not name them in the 20-F footnote, TSMC, Samsung Electronics, and Intel represent the overwhelming majority of EUV and High-NA EUV demand.",
+  "key_risks": [
+    "Extreme customer concentration among TSMC, Samsung, and Intel, where CapEx push-outs or High-NA EUV adoption delays materially impact quarterly bookings and revenue.",
+    "Single-source and limited-source supplier bottlenecks, notably Carl Zeiss SMT (optics/mirrors) and Trumpf (CO2 lasers), which constrain EUV and High-NA EUV production capacity.",
+    "Geopolitical export controls, U.S./Dutch licensing restrictions, and tariff uncertainty affecting DUV and service shipments to China.",
+    "Cyclicality of semiconductor wafer fab equipment (WFE) spending across logic and memory (DRAM/HBM) end-markets.",
+    "High-NA EUV (~$380M-$400M/tool) cost-of-ownership hurdles and 12-inch photomask ecosystem readiness delaying broad foundry adoption beyond Intel."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:48:30",
+    "seconds": 102
+  }
+}

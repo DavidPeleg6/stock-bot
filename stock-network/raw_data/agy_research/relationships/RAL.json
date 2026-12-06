@@ -1,0 +1,72 @@
+{
+  "ticker": "RAL",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "KEYS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Keysight is the principal named Test & Measurement competitor to Tektronix.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Keysight oscilloscope share gains continue, then Ralliant T&M organic growth lags the market by 3+ pts within 4 quarters.",
+      "source": "Ralliant FY2025 10-K filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AME",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ametek named T&M competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ametek wins power-test/instrumentation share, then Ralliant T&M growth lags within 4 quarters.",
+      "source": "Ralliant FY2025 10-K filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teledyne named T&M competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Teledyne gains defense/space T&M share, then Ralliant A&D T&M revenue lags within 4 quarters.",
+      "source": "Ralliant FY2025 10-K filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ESE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Esco Technologies named in Sensors & Safety Systems (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Esco wins utility monitoring contracts, then Qualitrol revenue growth falls below 8% within 4 quarters.",
+      "source": "Ralliant FY2025 10-K filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTV",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Former parent Fortive: Separation completed 2025-06-28; $1.15B cash payment to Fortive; tax matters and two-year restrictions; Fortive named as possible future competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ralliant is acquired or restructured within two years of the spin, then a tax indemnity claim by Fortive is disclosed within 4 quarters.",
+      "source": "Ralliant FY2025 10-K filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Ralliant (spun from Fortive 2025-06-28): FY2025 Q4 revenue $555M; 2026 outlook $2.1-2.2B; over 90,000 customers in 90+ countries. 10-K names no customers; the substantial majority of revenue is from non-government customers. Qualitrol was selected by one of the world's largest cloud providers (unnamed) as a global standard for data center assets (Q4 2025 call 2026-02-05) - not an edge. T&M decline reflected a large prior semiconductor project.",
+  "key_risks": [
+    "Semiconductor project lumpiness",
+    "Tariffs",
+    "Post-spin execution and tax restrictions",
+    "Customer identities undisclosed"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}

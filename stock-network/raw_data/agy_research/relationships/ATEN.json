@@ -1,0 +1,94 @@
+{
+  "ticker": "ATEN",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "FFIV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "F5 named as primary traditional ADC competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If F5 raises ADC/security pricing or loses share, then A10 ADC win rates improve within 2-3 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco named as competitor in carrier-grade NAT/network security (edge routers, firewalls).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco bundles CGN/security into service-provider deals, then A10 CGN bookings decline within 2 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HPE (Juniper Networks division) named as competitor in CGN/edge routing and security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE-Juniper integration disrupts its service-provider roadmap, then A10 CGN wins rise within 3 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet named as firewall/CGN competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fortinet expands carrier firewall share, then A10 security revenue growth slows within 2 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai named among cloud WAAP/application-protection competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Akamai bundles WAAP aggressively, then A10 enterprise security bookings soften within 2 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare named among cloud WAAP competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cloudflare gains enterprise app-delivery share, then A10 ADC renewals face pricing pressure within 4 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS named as cloud competitor in WAAP; 10-K also notes large cloud providers can supply their own ADC.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS expands native ADC/WAF features, then A10 cloud-provider customer purchases slow within 4 quarters.",
+      "source": "A10 Networks FY2025 10-K filed 2026-02-25 (Business: competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Revenue through distribution channels was 96% of 2025 revenue (94% 2024, 95% 2023); distributors not named in the 10-K. Ten largest end-customers were ~40% of 2025 revenue (38% 2024, 33% 2023), often service providers and enterprises; some largest customers are cloud providers. Individual end-customers are not named in the filing. A June 2026 press release says A10 acquired TrojAI (private). A secondary source (briefglance, undated) claims a Microsoft agreement; unverified so not included as an edge.",
+  "key_risks": [
+    "Top-10 end-customer concentration rising to ~40%",
+    "Sole-sourced components and no long-term supplier contracts",
+    "Larger rivals (F5, Cisco, HPE/Juniper, Fortinet) with broader portfolios",
+    "Hyperscalers building native ADC/WAAP"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:52:37"
+  }
+}

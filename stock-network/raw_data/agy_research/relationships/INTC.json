@@ -1,0 +1,262 @@
+{
+  "ticker": "INTC",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Purchases Intel client and server x86 processors for commercial PCs and PowerEdge data center servers.",
+      "revenue_exposure": "~19% of INTC revenue (FY2025 Form 10-K, Customer A)",
+      "strength": "critical",
+      "hypothesis": "If Dell shifts >15% of its commercial PC and server CPU mix toward AMD or Arm-based processors, then Intel Products revenue will decline by >2.5% within 2 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K (filed January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Purchases Intel client and data center x86 CPUs for ThinkPad, consumer PCs, and enterprise servers.",
+      "revenue_exposure": "~12% of INTC revenue (FY2025 Form 10-K, Customer B)",
+      "strength": "critical",
+      "hypothesis": "If Lenovo experiences a >10% year-over-year drop in global PC shipments, then Intel Client Computing Group revenue will miss consensus by >2% within 1 quarter.",
+      "source": "Intel Corporation FY2025 Form 10-K (filed January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Purchases Intel x86 processors and platform components for commercial and consumer PCs.",
+      "revenue_exposure": "~12% of INTC revenue (FY2025 Form 10-K, Customer C)",
+      "strength": "critical",
+      "hypothesis": "If HP Inc. increases adoption of Qualcomm Snapdragon X or AMD Ryzen AI chips by 10 percentage points in its commercial notebook lineup, then Intel client unit volumes will fall by >3% within 3 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K (filed January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Manufactures leading-edge compute, GPU, and SoC tiles for Intel's flagship client and server processors while Intel transitions to 18A.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC raises leading-edge 3nm/2nm wafer pricing by >10% or allocates capacity away from Intel to AI accelerator customers, then Intel's product gross margins will compress by >150 bps within 2 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K (Item 1A Risk Factors, filed January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "competes_with",
+      "type": "foundry",
+      "what": "Competes directly with Intel Foundry for external fabless wafer and advanced packaging contracts at sub-2nm nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC's N2/A16 yields exceed expectations and capture >85% of hyperscaler custom ASIC tape-outs, then Intel Foundry will fail to hit its breakeven external revenue targets within 6 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K & Semiconductor Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Sole global supplier of EUV and High-NA EUV (EXE series) lithography systems required for Intel 4, 18A, and 14A nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ASML delays High-NA EUV tool deliveries or field service support by >6 months, then Intel's 14A node ramp and external foundry qualification will slip by at least 2 quarters.",
+      "source": "Intel Corporation FY2025 Form 10-K (Item 1A Sole-Source Suppliers, filed January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Invested $5B (~4% stake) in Intel in Sept 2025 to co-develop custom NVLink-enabled Xeon CPUs for AI racks and x86 SoCs with RTX GPU chiplets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's next-generation AI rack architectures achieve >30% attach rate for custom NVLink-enabled Intel Xeon host CPUs, then Intel Data Center and AI revenue will accelerate by >8% year-over-year within 4 quarters.",
+      "source": "NVIDIA & Intel Joint Announcement (September 18, 2025) & FTC Clearance (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Intel in data center AI compute and enterprise server CPUs via NVIDIA GPUs and Arm-based Grace/Vera processors.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA's Arm-based server CPUs capture >20% of AI data center host-CPU sockets outside the NVLink x86 partnership, then Intel's Xeon server market share will contract by >300 bps within 4 quarters.",
+      "source": "NVIDIA FY2026 Form 10-K & Intel FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Purchases Xeon server CPUs, anchors the Windows x86 PC ecosystem, and committed in late 2026 to Intel Foundry EMIB packaging and 18A for Azure silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft scales commercial volume of its EMIB-packaged Azure custom silicon on Intel Foundry, then Intel Foundry external revenue will grow by >$500M annualized within 4 quarters.",
+      "source": "Microsoft & Intel Foundry EMIB/18A Partnership Reports (Late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Expanded multi-year, multi-billion-dollar AWS framework for custom AI fabric chips on Intel 18A and EMIB packaging alongside Xeon server CPU purchases.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS cancels or delays tape-outs of its custom AI fabric chips on Intel 18A due to yield shortfalls, then Intel Foundry's credibility with external hyperscalers will deteriorate and capex will be cut within 2 quarters.",
+      "source": "Intel-AWS Foundry Framework Disclosures & Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Reached a preliminary mid-2026 foundry agreement for test/risk production of entry-level Apple Silicon M-series chips on Intel 18A/18A-P.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple's 18A/18A-P test runs meet yield and power-efficiency gates for entry-level M-series chips, then Intel Foundry will book a multi-year commercial wafer commitment for 2027-2028 within 3 quarters.",
+      "source": "WSJ / Bloomberg / Supply-Chain Reports on Apple-Intel Preliminary Foundry Agreement (Mid-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary competitor in x86 client and EPYC data center CPUs as well as AI accelerators, while co-leading the x86 Ecosystem Advisory Group.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AMD's EPYC server CPU revenue share rises above 40% in cloud and enterprise workloads, then Intel Data Center and AI operating margins will fall below breakeven within 2 quarters.",
+      "source": "AMD FY2025 Form 10-K & Intel FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies critical plasma etch and thin-film deposition tools required for Intel's RibbonFET gate-all-around transistors and PowerVia backside power.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel cuts 2027 wafer fab equipment capex by >20% due to 14A customer delays, then Lam Research's logic/foundry system bookings will decline by >5% within 2 quarters.",
+      "source": "Semiconductor WFE Industry Reports & Intel Foundry Roadmap Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies wafer deposition, materials engineering, and advanced packaging equipment, and collaborates with Intel at its Silicon Valley EPIC Center.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Applied Materials experiences >15% lead-time extensions on 2nm deposition systems, then Intel's 18A-P and 14A pilot line schedules will slip by >1 quarter.",
+      "source": "Applied Materials & Intel EPIC Center R&D Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Strategic OSAT partner providing commercial EMIB advanced packaging capacity for Intel in South Korea and planned U.S. Arizona facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor's Songdo EMIB packaging line suffers a >20% utilization bottleneck, then Intel's AI and server CPU multi-die delivery lead times will extend by >4 weeks within 1 quarter.",
+      "source": "Amkor Technology & Intel EMIB Packaging Partnership Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expanded multi-year collaboration in June 2026 to deliver agentic AI EDA tools, Design IP, and production PDKs for Intel 14A.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cadence fails to deliver certified 14A Process Design Kits on schedule, then external fabless customer tape-outs on Intel 14A will be delayed by >2 quarters.",
+      "source": "Cadence Design Systems & Intel Foundry Collaboration Release (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Co-validates DDR5, MRDIMM, and NVMe SSDs on Intel Xeon platforms and jointly drives U.S. semiconductor supply-chain localization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron faces severe DDR5/MRDIMM supply constraints or >25% price spikes, then enterprise server OEMs will defer Xeon platform upgrades within 2 quarters.",
+      "source": "Micron Xeon Platform Validation & U.S. Supply Chain Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major hyperscale buyer of Intel Xeon server processors and x86 Ecosystem Advisory Group member, though increasingly deploying custom Axion Arm CPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud shifts >25% of its internal general-purpose compute fleet to custom Axion Arm CPUs, then Intel's hyperscale Xeon unit growth will turn negative within 3 quarters.",
+      "source": "Intel FY2025 Form 10-K & x86 Ecosystem Advisory Group Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscale data center customer for Intel Xeon CPUs and x86 Ecosystem Advisory Group member, alongside internal custom MTIA silicon efforts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta accelerates AI inference migration from x86 Xeon hosts to custom MTIA accelerators by >20%, then Intel's hyperscale CPU attach rate at Meta will drop within 3 quarters.",
+      "source": "x86 Ecosystem Advisory Group & Hyperscale Capex Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Supply-chain checks indicate Broadcom is evaluating Intel Foundry's 14A process and EMIB advanced packaging for networking and custom silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom formally qualifies Intel EMIB or 14A for a high-volume networking switch ASIC, then Intel Foundry shares and external backlog will re-rate higher within 2 quarters.",
+      "source": "KeyBanc Supply-Chain Checks & Semiconductor Industry Reports (Late 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Engaged in exploratory discussions with Intel Foundry to use Intel 14A as a backup for custom AI chips amid Tesla Terafab equipment delays.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla's internal Terafab lithography tool deliveries slip past 2027 without alternative TSMC capacity, then Tesla will sign a binding 14A wafer agreement with Intel within 3 quarters.",
+      "source": "Industry Reports on Tesla Terafab & Intel 14A Discussions (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Intel in Windows AI PCs via Snapdragon X Arm processors, challenging x86 dominance in thin-and-light notebooks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm's Snapdragon X series captures >15% of the Windows commercial and consumer notebook market, then Intel Client Computing Group ASPs will compress by >5% within 3 quarters.",
+      "source": "Qualcomm & Intel FY2025 Form 10-K Filings (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Intel's FY2025 Form 10-K (filed January 2026), its top three OEM customers—Dell (19%), Lenovo (12%), and HP Inc. (12%)—collectively accounted for 43% of Intel's $52.9B net revenue (down slightly from 45% in FY2024), concentrated almost entirely in Intel Products (CCG and DCAI).",
+  "key_risks": [
+    "Failure to secure firm, high-volume external customer commitments for Intel 14A could force Intel to pause or impair multi-billion-dollar fab investments (e.g., Ohio) as disclosed in FY2025 10-K Item 1A.",
+    "Heavy reliance on third-party foundry TSMC for leading-edge compute and GPU tiles exposes Intel to wafer pricing pressure, capacity allocation risk, and Asian geopolitical concentration.",
+    "Single-source dependence on ASML for EUV and High-NA EUV lithography systems creates severe execution and schedule vulnerability for 18A-P and 14A ramps.",
+    "Structural erosion of x86 architecture share from Arm-based processors (Apple Silicon, Qualcomm Snapdragon X, hyperscaler custom CPUs like AWS Graviton and Google Axion) and custom AI ASICs.",
+    "High customer concentration (43% of revenue from Dell, Lenovo, and HP) leaves Intel Products exposed to PC/enterprise refresh cycles and OEM multi-sourcing toward AMD.",
+    "Execution, governance, and export-control risks across partial divestitures/spin-outs (Altera 51% stake sale to Silver Lake and Mobileye) and U.S.-China semiconductor trade restrictions."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:41:59",
+    "seconds": 93
+  }
+}

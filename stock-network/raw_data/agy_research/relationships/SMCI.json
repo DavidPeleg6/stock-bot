@@ -1,0 +1,338 @@
+{
+  "ticker": "SMCI",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies flagship AI GPUs and rack-scale platforms (HGX, GB200/GB300 NVL72, Rubin) that power the majority of SMCI's AI server revenue.",
+      "revenue_exposure": "unknown (Supplier A represented 64.4% of SMCI total purchases in FY2025 per SMCI 10-K)",
+      "strength": "critical",
+      "hypothesis": "If NVDA shifts Blackwell or Rubin GPU rack allocations toward competing OEMs or ODMs, then SMCI's quarterly AI server revenue growth will decelerate within 1-2 quarters.",
+      "source": "Super Micro Computer Form 10-K (FY2025/FY2026); SMCI Q1 FY2027 Earnings Call (Nov 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies EPYC server CPUs and Instinct AI accelerators integrated into SMCI's enterprise and AI server lines.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD experiences delays or supply constraints on next-generation EPYC or Instinct ramps, then SMCI's non-NVIDIA AI and general-purpose server shipments will slip within 1-2 quarters.",
+      "source": "Super Micro Computer Form 10-K (FY2025/FY2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Xeon 6 processors and accelerators used across SMCI's enterprise, storage, and Petascale server platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If INTC loses enterprise Xeon server CPU share faster than expected, then SMCI will experience mix shifts toward AMD and Arm platforms without necessarily losing total unit demand within 2-4 quarters.",
+      "source": "Super Micro Computer Form 10-K (FY2025/FY2026); Supermicro-Intel-Micron STAC-M3 Benchmark Release (Oct 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Collaborates with SMCI on Data Center Building Block Solutions (DCBBS) integrating Arm AGI CPUs (Neoverse CSS V3) for energy-efficient Agentic AI racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscale and enterprise adoption of Arm-based Agentic AI racks accelerates, then SMCI's DCBBS non-x86 server revenue share will expand within 2-4 quarters.",
+      "source": "Supermicro & Arm Strategic Collaboration Announcement (mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Indirect critical foundry dependency manufacturing the advanced-node GPUs and CPUs supplied to SMCI by NVDA, AMD, and INTC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSM faces CoWoS advanced packaging or leading-edge wafer bottlenecks, then SMCI's GPU server lead times and days of inventory will lengthen within 1-2 quarters.",
+      "source": "Super Micro Computer Form 10-K Supply Chain Risk Disclosures (FY2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies enterprise DDR5 DRAM and PCIe Gen5/Gen6 NVMe SSDs (such as Micron 9550) validated in SMCI AI and high-frequency trading servers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MU tightens enterprise DDR5 or NVMe SSD supply or raises contract pricing, then SMCI's server bill-of-materials costs will rise and compress gross margins within 1-2 quarters unless passed through.",
+      "source": "Supermicro-Micron-Intel STAC-M3 Benchmark Release (Oct 2025); Super Micro Computer Form 10-K (FY2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies high-capacity enterprise HDDs and storage subsystems showcased in SMCI's Open Storage Summit multi-tiered AI data platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise AI inference deployments drive higher nearline HDD demand for warm data lakes, then SMCI's storage server attach rates with STX drives will increase within 2-3 quarters.",
+      "source": "Supermicro Open Storage Summit Ecosystem Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies high-capacity enterprise HDDs and storage components integrated into SMCI's software-defined and multi-tiered AI storage servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WDC faces enterprise nearline HDD capacity constraints, then SMCI's multi-tiered AI storage server lead times will extend within 1-2 quarters.",
+      "source": "Supermicro Open Storage Summit Ecosystem Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies PCIe Gen5/Gen6 switches and high-speed Ethernet/NIC silicon (Tomahawk/ExpressFabric) deployed inside dense AI server nodes and racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO delays next-generation PCIe Gen6 or high-radix Ethernet switch silicon shipments, then SMCI's next-generation scale-up AI rack deployments will face component bottlenecks within 1-2 quarters.",
+      "source": "Industry AI Infrastructure & PCIe Gen6 Ecosystem Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies high-radix PCIe 6.0 switches (Structera) and optical/networking DSPs used to alleviate multi-GPU scale-up bottlenecks in AI servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRVL's Structera PCIe 6.0 switch ramps gain share in non-NVLink AI clusters, then SMCI's modular AI server configurations will see higher MRVL content per rack within 2-4 quarters.",
+      "source": "Marvell Structera S 60260 & AI Scale-up Fabric Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ALAB",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies PCIe Gen5/6/7 retimers (Aries) and Scorpio smart fabric switches used for high-speed GPU-to-GPU and CPU-to-GPU signal conditioning in AI servers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If hyperscaler server architectures transition rapidly to PCIe Gen6/7, then SMCI's bill-of-materials spend on ALAB retimers and fabric switches will increase within 2-3 quarters.",
+      "source": "Astera Labs Aries 7 / Scorpio Product Releases & AI Server Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Active Electrical Cables (AECs) and PCIe Gen6/7 retimers (Toucan/Magpie) used in high-density rack-scale AI interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If rack-level copper-to-AEC transitions accelerate in neocloud deployments, then SMCI's rack-integration orders will drive higher CRDO AEC attach rates within 1-3 quarters.",
+      "source": "Credo Technology Toucan/Magpie & AI Interconnect Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-speed backplane connectors, power interconnects, and leak-proof liquid-cooling quick-disconnects (UQD/UQDB/BMQC) critical to SMCI DLC-2 racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If APH experiences manufacturing bottlenecks in blind-mate liquid-cooling quick-disconnects, then SMCI's monthly liquid-cooled rack output will fall below its 4,000+ rack capacity target within 1-2 quarters.",
+      "source": "Amphenol Liquid Cooling & Data Center Interconnect Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Provides high-speed Ethernet switching fabrics deployed alongside SMCI rack-scale AI compute clusters for scale-out backend networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise and neocloud AI clusters shift further from InfiniBand toward Ethernet backends, then joint ANET-SMCI rack deployments will gain share within 2-4 quarters.",
+      "source": "AI Data Center Networking & Server Ecosystem Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Supplies data center electrical backbone equipment (switchgear, UPS, PDUs) required to power SMCI's megawatt-scale liquid-cooled AI rack deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If grid-to-rack electrical switchgear lead times from ETN lengthen, then customer data center readiness delays will defer SMCI's rack revenue recognition within 1-2 quarters.",
+      "source": "Data Center Power & Liquid Cooling Ecosystem Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in data center thermal management and liquid cooling (CDUs, heat exchangers) as SMCI aggressively expands its internal DCBBS and DLC-2 cooling stack.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SMCI's integrated DCBBS liquid-cooling solutions win higher attach rates in turnkey AI data centers, then VRT's standalone CDU growth rate in those accounts will moderate within 2-4 quarters.",
+      "source": "Vertiv & Supermicro Liquid Cooling Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Neocloud GPU compute provider procuring high-density, liquid-cooled NVIDIA GPU server racks from SMCI.",
+      "revenue_exposure": "unknown (among unnamed neocloud/hyperscale buyers; SMCI top customer was 28.1% of FY2026 revenue)",
+      "strength": "strong",
+      "hypothesis": "If CRWV secures additional multi-billion-dollar AI cloud contracts and debt/equity financing, then SMCI's neocloud rack order backlog will expand within 1-2 quarters.",
+      "source": "CoreWeave SEC Filings (2025-2026); Super Micro Computer FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler procuring high-density liquid-cooled GPU server clusters from SMCI alongside direct ODM builds.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META raises annual AI infrastructure CapEx guidance, then SMCI's hyperscale AI server order pipeline will strengthen within 1-2 quarters.",
+      "source": "AI Hyperscaler Procurement & Server Market Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler procuring rapid-deployment GPU server racks for Azure AI data centers alongside direct ODM sourcing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT shifts a larger share of Azure GPU cluster assembly to direct Taiwan ODMs, then SMCI's hyperscale margin and volume share at MSFT will face pressure within 2-4 quarters.",
+      "source": "AI Hyperscaler Procurement & Server Market Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cloud infrastructure provider procuring high-density NVIDIA-based AI server racks for OCI data center buildouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ORCL accelerates OCI AI data center capacity expansion, then SMCI's enterprise and cloud rack shipments will benefit within 1-3 quarters.",
+      "source": "AI Infrastructure & Cloud CapEx Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Procures high-density liquid-cooled NVIDIA GPU server infrastructure for its Cortex AI training superclusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSLA pivots training spend back from NVIDIA GPU clusters toward custom Dojo silicon, then SMCI's addressable hardware demand from TSLA will decline within 2-4 quarters.",
+      "source": "Tesla Cortex / AI Infrastructure Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary branded OEM rival in AI servers ('Dell AI Factory with NVIDIA'), holding ~40-46% OEM AI server share and competing directly on liquid-cooled Blackwell/Rubin racks.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DELL aggressively discounts liquid-cooled AI server bundles using enterprise financing to win hyperscale deals, then SMCI's non-GAAP gross margins will compress below 12% within 1-2 quarters.",
+      "source": "AI Server OEM Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Branded enterprise OEM rival competing via ProLiant, Cray HPC, and Private Cloud AI systems for enterprise and sovereign AI deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPE wins major sovereign AI and HPC supercomputing contracts with bundled GreenLake services, then SMCI's enterprise and public-sector AI win rates will face headwinds within 2-4 quarters.",
+      "source": "Enterprise Server Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in enterprise data centers via Cisco UCS servers and Nexus HyperFabric integrated compute-networking bundles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise buyers favor integrated networking-and-compute UCS bundles over modular open-standard racks, then SMCI's enterprise channel share will lag CSCO within 2-4 quarters.",
+      "source": "Data Center Server Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hyperscale JDM/EMS rival building custom AI/ML servers and high-speed switches directly for cloud titans, competing with SMCI's hyperscale rack business.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If mega-hyperscalers shift more custom AI server assembly from branded OEMs to JDM partners like CLS, then SMCI's hyperscale revenue share will erode within 2-4 quarters.",
+      "source": "Hyperscale EMS/ODM Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EMS/ODM rival manufacturing cloud data center infrastructure, server racks, and storage subsystems for hyperscalers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JBL expands its liquid-cooled rack-scale integration capacity for hyperscalers, then SMCI will face heightened pricing competition in cloud rack tenders within 2-4 quarters.",
+      "source": "Hyperscale EMS/ODM Competitive Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EMS rival manufacturing high-complexity enterprise storage and communications computing hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SANM scales up high-complexity AI server sub-assembly wins, then SMCI will see modest incremental competition in specialized enterprise hardware within 3-4 quarters.",
+      "source": "EMS Industry Competitive Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTNX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic enterprise AI software partner jointly engineering full-stack private AI infrastructure combining Nutanix Agentic AI with SMCI servers and NVIDIA GPUs/Spectrum-X.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the joint NTNX-SMCI Agentic AI solution commercializes on schedule in early 2027, then SMCI's higher-margin enterprise software-attached server mix will improve within 2-4 quarters.",
+      "source": "Nutanix & Supermicro Press Release (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APLD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AI data center and GPU-hosting provider deploying SMCI high-performance AI servers in its accelerated compute facilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If APLD secures additional multi-gigawatt hyperscale leases and data center financing, then SMCI will capture incremental neocloud server orders within 1-3 quarters.",
+      "source": "Supermicro & Applied Digital Disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme and recurring customer concentration: per SMCI's FY2026 Form 10-K ($39.06B net sales, +77.8% YoY), one customer accounted for 28.1% of total net sales (vs. four 10%+ customers in FY2025 at 20.9%, 11.5%, 11.3%, and 11.1%). While nine customers exceeded $1B in FY2026, concentration spiked again in Q1 FY2027 (ended Sep 30, 2026), where one unnamed data center customer represented 44% of $19.9B quarterly net sales (~$8.8B), widely attributed by analysts to xAI/SpaceX.",
+  "key_risks": [
+    "Extreme single-customer concentration (28.1% in FY2026; 44% in Q1 FY2027), creating severe quarterly revenue and margin volatility if a major AI builder delays readiness or diversifies vendors.",
+    "Severe supplier concentration on NVDA (Supplier A represented 64.4% of total purchases in FY2025), exposing SMCI to GPU allocation shifts and lead-time bottlenecks.",
+    "Gross margin pressure from hyperscale AI mix (12.8% non-GAAP in Q1 FY2027 vs. 17.6% in Q4 FY2026) and aggressive OEM pricing competition from Dell and HPE.",
+    "Working capital intensity and inventory risk during rapid rack-scale expansion (though DOI improved to 74 days and CCC to 97 days in Q1 FY2027).",
+    "Related-party supplier concentration and governance scrutiny involving Taiwan-based contract manufacturers Ablecom and Compuware (2.1% of FY2026 cost of sales)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:08:23",
+    "seconds": 142
+  }
+}

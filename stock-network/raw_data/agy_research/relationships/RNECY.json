@@ -1,0 +1,117 @@
+{
+  "ticker": "RNECY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Toyota widely adopts Renesas ADAS SoCs, MCUs and power devices; R-Car V4H selected for new RAV4 TSS/LSS unit (Feb 2026, via Denso).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toyota raises ADAS-equipped RAV4 volumes, then Renesas auto SoC revenue rises within 4 quarters.",
+      "source": "Renesas press release 2026-02-24 (R-Car V4H for Toyota RAV4, BusinessWire)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DNZOY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Denso is the Tier-1 building the RAV4 control unit around the R-Car V4H.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Denso ADAS ECU volumes fall, then Renesas R-Car shipments fall within 2 quarters.",
+      "source": "Renesas press release 2026-02-24 (BusinessWire)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Closest competitor in automotive MCUs and SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NXP takes ADAS SoC share, then Renesas auto segment growth slows within 4 quarters.",
+      "source": "Company filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in auto MCUs, power and analog.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM price cuts intensify, then Renesas auto margin falls within 2 quarters.",
+      "source": "Industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in analog, power and embedded processing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TI undercuts analog pricing, then Renesas analog revenue weakens within 2 quarters.",
+      "source": "Industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in power and auto semiconductors including SiC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi cuts SiC prices, then Renesas SiC plans slip within 4 quarters.",
+      "source": "Industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in MCUs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microchip inventory correction ends sooner, then Renesas MCU pricing weakens within 2 quarters.",
+      "source": "Industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon competes in auto MCUs (AURIX) and power.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon gains auto MCU share, then Renesas auto MCU share falls within 4 quarters.",
+      "source": "Industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WOLF",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Renesas converted its $2.062B Wolfspeed SiC wafer deposit into convertible notes, 38.7% of common stock (17.9% fully diluted) and warrants in Wolfspeed's 2025 restructuring, booking an impairment of up to JPY250B; Renesas gets a board seat and has exited SiC production plans.",
+      "revenue_exposure": "unknown (Renesas supplier/investor; Wolfspeed is a SiC wafer supplier)",
+      "strength": "strong",
+      "hypothesis": "If Wolfspeed shares fall another 50%, then Renesas books further equity-method or fair-value losses within 2 quarters.",
+      "source": "Renesas press release on Wolfspeed restructuring support agreement (June 2025); Wolfspeed release Jan 2026",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Renesas (TSE 6723, ADR RNECY) is not an SEC filer; sources are press releases and results. FY2025 non-GAAP revenue JPY1,318.5B (-2.2%); automotive about half of revenue (H1 2025 auto JPY317.1B). Toyota and Denso are named in the Feb 2026 R-Car V4H win; no top-customer percentages found. Foundry partners (TSMC etc.) were not verified and were dropped.",
+  "key_risks": [
+    "Automotive demand softness",
+    "Wolfspeed equity exposure and SiC retreat",
+    "China competition",
+    "Industrial recovery lag"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

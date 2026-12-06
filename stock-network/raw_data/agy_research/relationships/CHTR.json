@@ -1,0 +1,74 @@
+{
+  "ticker": "CHTR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CMCSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Comcast is Charter's largest cable rival in broadband and video; both resell Verizon mobile via MVNO.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Comcast cuts broadband promotional pricing, then Charter broadband net adds worsen within 2 quarters.",
+      "source": "Charter 10-K filed 2026-01-30 (competition); Comcast 10-K filed 2026-02-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Spectrum Mobile uses the Verizon cellular network (4G/5G and international roaming) alongside Charter's WiFi network; MVNO access is a core mobile cost.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon raises MVNO rates, then Spectrum Mobile margin falls within 2 quarters.",
+      "source": "Charter 10-K filed 2026-01-30 (Business: Spectrum Mobile)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T fiber and wireless compete.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T fiber passes more homes, then Charter broadband losses rise within 4 quarters.",
+      "source": "Charter 10-K filed 2026-01-30 (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "T-Mobile FWA competes for broadband subscribers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If T-Mobile FWA adds exceed 400k per quarter, then Charter broadband losses continue within 2 quarters.",
+      "source": "Charter 10-K filed 2026-01-30 (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "In July 2025 Charter signed a multi-year agreement to use T-Mobile's network for Spectrum Business mobile service, set to launch in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the T-Mobile Spectrum Business launch slips past 2026, then Charter business mobile line growth lags guidance within 2 quarters.",
+      "source": "Charter 10-K filed 2026-01-30 (Spectrum Mobile description)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Charter 10-K filed 2026-01-30: consumer cable operator, no customer concentration. Closed the $34.5B Cox merger on Aug 20, 2026 (and Liberty Broadband, now delisted); Cox is private and the combined company will become Cox Communications under the Spectrum brand. Verizon is the primary MVNO network provider; T-Mobile will serve Spectrum Business.",
+  "key_risks": [
+    "Broadband subscriber losses to fixed wireless and fiber",
+    "Cox integration and onshoring commitments",
+    "Programming cost inflation",
+    "High leverage",
+    "MVNO dependence on Verizon"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

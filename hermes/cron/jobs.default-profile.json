@@ -1,0 +1,106 @@
+{
+  "jobs": [
+    {
+      "id": "05ae18c8f6c5",
+      "name": "Stocky Intraday Alert",
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 17,21 * * 1-5",
+        "display": "30 17,21 * * 1-5"
+      },
+      "enabled": true,
+      "script": "stocky_cron_intraday.py",
+      "no_agent": true,
+      "prompt": "You are Stocky, the portfolio bot. Your job: check portfolio prices for any significant moves (>5% up or down) and deliver a concise summary.\n\nRead the latest price data from C:/Users/David/Desktop/stock-bot/stock-network/raw_data/price_data.json and the portfolio status from C:/Users/David/Desktop/stock-bot/stock-network/status.json.\n\nFor each holding, compare the latest price to the previous day's price. Flag any stock with >5% daily move.\n\nDeliver: 3 bullet summary. If no alerts, say \"All quiet.\" If alerts, show ticker, direction, % move, and current price with emoji (📈📉).",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "cd6e950c4d70",
+      "name": "Stocky Weekly Signals + Link Discovery (agy)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * 1",
+        "display": "0 8 * * 1"
+      },
+      "enabled": true,
+      "script": "stocky_cron_weekly.py",
+      "no_agent": true,
+      "prompt": "You are Stocky. Check portfolio correlations.\n\nRead C:/Users/David/Desktop/stock-bot/stock-network/raw_data/corr_matrix.json and correlations.json. Compare correlations from last week (read last_check.json for reference).\n\nAlert on:\n1. Any correlation that shifted >0.1 from last week\n2. Any cluster of 3+ stocks newly strongly correlated (>0.6)\n3. Top 3 strongest pairs this week\n\nDeliver: 3 bullet weekly summary.",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "5be5b5ec8c1c",
+      "name": "Stocky Monthly Link Maintenance + New-Ticker Research (agy)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 25 * *",
+        "display": "0 9 25 * *"
+      },
+      "enabled": true,
+      "script": "stocky_cron_relationships.py",
+      "no_agent": true,
+      "prompt": "You are Stocky. Run the monthly portfolio review.\n\n1. Read the current portfolio from C:/Users/David/Desktop/stock-bot/stock-network/status.json\n2. Re-analyze each holding via agy using the hydrogen model:\n   agy -p \"$(cat /D/Hermes/cache/scratch/agy_prompts_23/{TICKER}_prompt.txt)\" --model \"Gemini 4 Hydrogen (Medium)\" --print-timeout 120s\n   For holdings not in that directory, run: agy -p \"Run deep equity research on {TICKER} producing: Executive Summary, Revenue Growth, Margin Analysis, EPS Projection, Balance Sheet Health, Valuation, Scenario Analysis (Bull/Base/Bear), Final Recommendation with Rating/Target/Conviction/Key Metrics.\" --model \"Gemini 4 Hydrogen (Medium)\" --print-timeout 120s\n3. Compare new ratings/targets vs. last month\n4. Flag sector concentration >30%\n5. Recommend: Buy / Hold / Sell per holding\n\nDeliver a clean monthly report with action items.",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "a8cdc7341d63",
+      "name": "Stocky Daily Data + Alerts + Tracking",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 7 * * 2-6",
+        "display": "0 7 * * 2-6"
+      },
+      "enabled": true,
+      "script": "stocky_cron_daily.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "6366df270fa8",
+      "name": "Stocky Weekly Universe Expansion Wave (toward 1000)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * 3",
+        "display": "0 3 * * 3"
+      },
+      "enabled": false,
+      "script": "stocky_cron_expand.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    },
+    {
+      "id": "cac4db146bae",
+      "name": "Stocky Funding-Day Re-plan (Dec 10, one-off)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 10 12 *",
+        "display": "0 8 10 12 *"
+      },
+      "enabled": true,
+      "script": "stocky_cron_replan.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
+    }
+  ]
+}

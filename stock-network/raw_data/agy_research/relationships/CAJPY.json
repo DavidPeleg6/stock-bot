@@ -1,0 +1,119 @@
+{
+  "ticker": "CAJPY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "ticker": "INTC",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Canon sells i-line/KrF steppers and scanners to logic and legacy fabs, and Intel is a member of the Texas Institute for Electronics (TIE) ecosystem that received Canon's nanoimprint (NIL) tool. The Intel link is indirect and unverified as a direct sale.",
+      "revenue_exposure": "unknown (Canon's share of INTC capex is immaterial)",
+      "strength": "weak",
+      "hypothesis": "If Intel announces a capex cut of 15% or more, then Canon's semiconductor lithography equipment orders will show no material change within 2 quarters, because Intel is not a disclosed Canon customer.",
+      "source": "Search summary of Canon global newsroom and press coverage on the TIE NIL shipment, 2025. No filing confirms a direct Intel relationship.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "ASML",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ASML leads in EUV and DUV lithography. Canon competes in i-line/KrF/ArF-dry steppers and positions nanoimprint (NIL) as a lower-cost alternative to EUV.",
+      "revenue_exposure": "Canon's litho competition affects <5% of ASML revenue (est.)",
+      "strength": "moderate",
+      "hypothesis": "If a major memory maker orders Canon NIL tools for volume production, then ASML's commentary on mature-node/DUV demand will not weaken within 4 quarters, because NIL targets only a narrow set of layers.",
+      "source": "Canon global newsroom on the FPA-1200NZ2C NIL system, 2025 (via search summary); general industry knowledge.",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Canon's semiconductor equipment portfolio (litho, bonders, back-end tools) overlaps with Applied Materials only partially, mainly in back-end and advanced packaging process steps.",
+      "revenue_exposure": "unknown (<2% of AMAT revenue, est.)",
+      "strength": "weak",
+      "hypothesis": "If Canon's back-end lithography for advanced packaging gains share, then AMAT's advanced packaging revenue will not decline within 4 quarters.",
+      "source": "Canon investor materials on back-end lithography demand for AI data centers, 2025 (via search summary).",
+      "confidence": "low"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Indirect: AI GPU packaging and HBM demand is driving Canon's back-end lithography demand, through OSATs and memory makers. Canon does not disclose NVDA as a customer.",
+      "revenue_exposure": "unknown (indirect, via TSM/OSATs)",
+      "strength": "weak",
+      "hypothesis": "If NVDA guides data center revenue up 10% or more QoQ, then Canon's Industrial Group semiconductor equipment orders will rise within 2 to 3 quarters.",
+      "source": "Canon global newsroom on semiconductor equipment demand tied to AI data centers, 2025-2026 (via search summary).",
+      "confidence": "low"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Canon's lithography and packaging-related tools are used by foundries and OSATs, including advanced packaging lines. TSM is a plausible but undisclosed customer.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TSM raises its advanced packaging (CoWoS) capacity target, then Canon's back-end litho orders will rise within 3 quarters.",
+      "source": "Inferred from Canon commentary on back-end litho demand, 2025. No named-customer disclosure found.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "MU",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Canon's NIL and KrF/i-line tools are aimed at memory fabs (3D NAND and DRAM). Micron is a plausible but unconfirmed evaluator.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Micron announces NIL adoption or evaluation with Canon, then Canon's semiconductor equipment backlog will increase within 4 quarters.",
+      "source": "Canon global newsroom and industry press on NIL memory applications, 2025 (via search summary). No Micron confirmation found.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony competes directly with Canon in mirrorless/cinema cameras and in CMOS image sensors, which Canon makes mainly for its own use.",
+      "revenue_exposure": "Imaging is ~20-25% of SONY revenue (est.)",
+      "strength": "strong",
+      "hypothesis": "If Sony cuts mirrorless prices by 10% or more, then Canon's Imaging Group operating margin will fall by 50bp or more within 2 quarters.",
+      "source": "Canon Imaging Group results and industry press (canonrumors), 2025-2026 (via search summary); general knowledge.",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "HPQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HP and Canon are the two largest printer and imaging competitors, in office and home printing and in supplies.",
+      "revenue_exposure": "Printing is ~35-40% of HPQ revenue (est.)",
+      "strength": "strong",
+      "hypothesis": "If HP raises printer supplies prices or expands Instant Ink-style subscriptions, then Canon's printing unit volumes will fall within 2 quarters.",
+      "source": "General industry knowledge; no specific 2025-2026 filing retrieved.",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SONY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Canon and Sony are rivals, but both rely on the same mirrorless/cinema ecosystem standards, so the evidence for a partnership is weak. Listed as a rival only.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If a joint Canon-Sony standard announcement occurs, then both firms' camera unit shares will not change within 12 months.",
+      "source": "No source found.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Canon is highly diversified. No customer is disclosed as 10% or more of revenue in its filings, and sales are split across printing, imaging, medical (Canon Medical) and industrial/semiconductor equipment. I found no disclosed named relationships with the tracked universe. Most links above are indirect or inferred from industry position, and this research pass was limited (one search, no filing retrieval).",
+  "key_risks": [
+    "Cyclical semiconductor capex and the slow adoption of nanoimprint lithography (NIL) beyond a few memory customers",
+    "Secular decline of printing volumes, and tariff and FX exposure (yen strength)",
+    "Camera market competition from Sony and mirrorless commoditization, plus smartphone cannibalization",
+    "Axis (network cameras) faces regulatory and China-related security restrictions",
+    "Pending Kioxia and other NIL volume adoption is unproven; Canon does not disclose customer-level data",
+    "Weak evidence base: most relationships are low confidence and need verification against Canon's 20-F/securities report and earnings calls"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:51",
+    "seconds": 32
+  }
+}

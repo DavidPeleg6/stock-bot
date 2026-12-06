@@ -1,0 +1,161 @@
+{
+  "ticker": "PLTR",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Palantir relies heavily on Amazon Web Services (AWS) to host Palantir Cloud and core backend systems under minimum usage commitments, making AWS critical infrastructure for service delivery.",
+      "revenue_exposure": "unknown (less than 1% of AMZN AWS revenue; material hosting cost for PLTR)",
+      "strength": "critical",
+      "hypothesis": "If AWS raises cloud compute pricing or experiences a multi-region outage, then Palantir's gross margins or cloud SLA compliance will deteriorate within 1-2 quarters.",
+      "source": "Palantir Technologies FY2025 Form 10-K (filed Feb 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Palantir depends on Microsoft Azure to host Palantir Cloud for commercial and government clients alongside Azure Marketplace and IoT integrations.",
+      "revenue_exposure": "unknown (less than 1% of MSFT Intelligent Cloud revenue; material hosting cost for PLTR)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft restricts Palantir's Azure Marketplace distribution or changes hosting terms, then Palantir's enterprise cloud customer onboarding will slow within 2 quarters.",
+      "source": "Palantir Technologies FY2025 Form 10-K (filed Feb 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA and Palantir co-developed a Sovereign AI OS reference architecture combining Blackwell Ultra hardware and Nemotron models with Foundry/AIP, and NVIDIA deployed Foundry/AIP across its own supply chain.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's Blackwell and Vera Rubin supply chain complexity increases or AI factory deployments accelerate, then Palantir's industrial AIP adoption and deal pipeline will expand within 2-4 quarters.",
+      "source": "Palantir & NVIDIA Joint Press Release (Sep 10, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Palantir integrates Foundry and AIP with Google Cloud BigQuery and Gemini models via Google Cloud Marketplace to support joint enterprise analytics and generative AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Google Cloud BigQuery and Gemini accelerates among regulated clients, then Palantir's multi-cloud commercial bookings via Google Cloud Marketplace will increase within 2-3 quarters.",
+      "source": "Palantir Google Cloud Partnership Documentation (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Palantir deploys Foundry, Gotham, and AIP across Oracle Cloud Infrastructure (OCI), including the EU Sovereign Cloud and air-gapped defense environments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If sovereign and defense cloud demand in the US and EU shifts toward OCI air-gapped regions, then Palantir's government and regulated commercial deployments on OCI will grow within 2-4 quarters.",
+      "source": "Palantir & Oracle Cloud Infrastructure Partnership Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Dell and Palantir launched an on-premises AI Operating System combining Dell PowerEdge AI Factory servers and storage with Palantir Foundry and Ontology for defense and banking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If regulated defense and financial enterprises accelerate on-premises AI infrastructure spending, then joint Dell AI Factory and Palantir Foundry deployments will rise within 2-4 quarters.",
+      "source": "Dell Technologies World Joint Press Release (May 2026) and Sovereign AI OS Update (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco integrated Palantir's Ontology for Cybersecurity into Cisco's Secure AI Factory with NVIDIA as a foundation for Palantir's Sovereign AI OS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise cybersecurity spending on Sovereign AI Factory deployments increases, then Palantir's joint cybersecurity and sovereign AI contract wins will grow within 2-4 quarters.",
+      "source": "Cisco & Palantir Joint Announcement at AIPCon 11 (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eaton uses Palantir Foundry and AIP across its global operations for supply chain resilience, ERP modernization, and shop-floor digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eaton expands its global ERP modernization and manufacturing digital twin rollout, then Palantir's recurring commercial expansion revenue from industrial customers will increase within 2-3 quarters.",
+      "source": "Eaton Press Release (May 29, 2024) and Snowflake-Palantir Launch Customer Release (Oct 16, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake and Palantir established bidirectional zero-copy interoperability between Snowflake AI Data Cloud (Iceberg Tables) and Palantir Foundry/AIP, while still overlapping in enterprise data platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If joint enterprise customers adopt zero-copy Iceberg Table interoperability between Snowflake and Foundry, then Palantir's enterprise AIP conversion velocity will improve within 2-3 quarters.",
+      "source": "Snowflake & Palantir Strategic Partnership Press Release (Oct 16, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture formed a dedicated Accenture Palantir Business Group training over 2,000 consultants and serves as a preferred federal and EMEA sovereign AI implementation partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture scales its dedicated Palantir Business Group headcount and federal delivery pipeline, then Palantir's enterprise and public-sector net dollar retention will rise within 2-4 quarters.",
+      "source": "Accenture & Palantir Press Releases (Jun 2025, Dec 2025, Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "L3Harris uses Palantir Foundry/AIP internally across 30+ ERPs and manufacturing lines and partners with Palantir on the U.S. Army TITAN tactical intelligence program.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the U.S. Army expands TITAN Phase IV full-rate production and tactical edge AI funding, then Palantir's defense hardware-software integration revenue will increase within 2-4 quarters.",
+      "source": "L3Harris & Palantir Partnership Updates and U.S. Army TITAN Phase IV Contract Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "C3.ai competes directly with Palantir AIP and Foundry in providing enterprise and industrial operational AI applications for manufacturing, energy, and defense.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If C3.ai wins major industrial or defense predictive-maintenance contracts on lower upfront pricing, then Palantir's commercial win rates in heavy industry will face pricing pressure within 2-3 quarters.",
+      "source": "Enterprise AI Competitive Landscape Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Booz Allen Hamilton competes with Palantir Gotham and AIP for U.S. defense and intelligence AI/analytics budgets while occasionally serving as a federal systems integrator.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If the U.S. Department of Defense shifts procurement budgets from custom consulting integration toward commercial off-the-shelf software platforms, then Palantir will gain share at Booz Allen Hamilton's expense within 2-4 quarters.",
+      "source": "Federal Defense & Intelligence Competitive Landscape Analysis (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Palantir's FY2025 Form 10-K (filed Feb 17, 2026) and H1 2026 disclosures, total FY2025 revenue was $4.475B (54% government / $2.40B, 46% commercial / $2.07B). Palantir's top three customers accounted for 16% of total revenue in FY2025 (down slightly from 17% in FY2024) and remained at 16% for the six months ended June 30, 2026, with those top three customers having an average tenure of 10 years.",
+  "key_risks": [
+    "Heavy dependency on third-party cloud hyperscalers (AWS and Microsoft Azure) with no long-term renewal guarantees and minimum usage commitment penalties.",
+    "Customer concentration among a small number of large government and enterprise 'whale' accounts (top 3 customers = 16% of revenue), creating lumpiness if contracts are delayed or cancelled.",
+    "Exposure to U.S. and allied government budget cycles, defense procurement delays, and continuing resolutions (54% of FY2025 revenue from government).",
+    "Intense competition across the enterprise data and AI stack from cloud hyperscalers (AWS, Azure, GCP), data platforms (Snowflake, Databricks), and federal integrators (Booz Allen Hamilton)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:14:51",
+    "seconds": 77
+  }
+}

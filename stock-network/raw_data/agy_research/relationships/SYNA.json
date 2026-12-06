@@ -1,0 +1,73 @@
+{
+  "ticker": "SYNA",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ON",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "onsemi agreed on 2026-06-25 to acquire Synaptics in an all-stock merger at 1.350 onsemi shares per SYNA share (~$7B enterprise value per press release); close expected mid-2027 (end date 2027-06-25, extendable); SYNA termination fee $235M, onsemi regulatory fee $320M. Subject to SYNA stockholder vote, HSR and other approvals.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If the merger closes by mid-2027, then SYNA is delisted and trades as 1.350 ON shares; if regulators block it by the end date, onsemi pays a $320M regulatory termination fee.",
+      "source": "Synaptics 10-K FY2026 (filed 2026-08-10) (Note: Merger Agreement); onsemi press release 2026-06-25",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "In Jan 2025 Synaptics acquired Broadcom's Wi-Fi IoT assets and non-exclusive licenses (three developed products plus rights to eight roadmap technologies through May 2028) for $200.3M cash, with a one-year transition supply agreement; Core IoT FY2026 revenue +43% includes this.",
+      "revenue_exposure": "Core IoT = $389.7M of $1,197.2M FY2026 revenue (~33%)",
+      "strength": "strong",
+      "hypothesis": "If Broadcom roadmap IP deliveries slip beyond May 2028, then Synaptics Core IoT connectivity launches are delayed within 4 quarters.",
+      "source": "Synaptics 10-K FY2026 (filed 2026-08-10) (Note: Broadcom transaction, filed 2026-08-10)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Synaptics Astra SL2610 with Torq NPU is the first production implementation of Google's open-source Coral NPU; Synaptics Coral Dev Board launched with Google Research on 2026-03-10.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Coral NPU gains ecosystem adoption, then Astra design-wins citing Coral NPU rise within 4 quarters.",
+      "source": "Synaptics investor materials Oct 2025 / Mar 2026; developers.google.com/coral/partners/synaptics",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K lists competitor categories (MPU/MCU makers, wireless connectivity providers, touch IC makers) without naming companies; NXP is a typical edge-AI MCU/connectivity rival.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NXP wins more edge-AI MCU designs, then Astra design-win growth slows within 4 quarters.",
+      "source": "Synaptics 10-K FY2026 (filed 2026-08-10) (competition categories only)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SLAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Silicon Labs is a typical wireless-IoT SoC rival (categories only in 10-K).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Silicon Labs takes Matter/Wi-Fi IoT sockets, then Core IoT growth slows within 4 quarters.",
+      "source": "Synaptics 10-K FY2026 (filed 2026-08-10) (competition categories only)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2026 (ended 2026-06-27) revenue $1,197.2M (+11.4%): Core IoT $389.7M (+43.1%), Enterprise and Automotive $641.1M, Mobile $166.4M (-13.2%). The 10-K shows Customer B 17% (15% FY2025), Customer A 11%, Customer C 11% in FY2025/12% FY2024, all unnamed; sales are through OEMs' contract manufacturers/ODMs and distributors. Foundries and OSATs are not named in the 10-K (fabless, predominantly Asia-based), so TSM/GFS/UMC/AMKR links from the earlier draft were dropped as unverified.",
+  "key_risks": [
+    "Pending onsemi merger (stockholder vote, antitrust, onsemi share price decline lowers deal value)",
+    "Customer concentration (two customers >=11%)",
+    "Asia-based foundry/OSAT dependence without long-term capacity guarantees",
+    "Memory-shortage-driven order timing",
+    "Tariffs (25% on certain imported chips from Jan 2026)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

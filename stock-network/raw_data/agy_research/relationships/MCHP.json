@@ -1,0 +1,294 @@
+{
+  "ticker": "MCHP",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is Microchip's largest global authorized distributor, reselling MCUs, analog, and connectivity ICs to industrial and enterprise OEMs.",
+      "revenue_exposure": "12% of MCHP net sales in FY2026 (up from 10% in FY2025, FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Arrow Electronics reduces semiconductor channel inventory days by >10% in a quarter, then MCHP's distribution sell-in revenue will decline sequentially within 1-2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures a significant portion of MCHP's external wafers, including 40nm MCUs/analog at JASM in Japan and 3nm Switchtec PCIe Gen 6 switches.",
+      "revenue_exposure": "unknown (<2% of TSM revenue; external foundries produced ~65% of MCHP FY2026 net sales)",
+      "strength": "critical",
+      "hypothesis": "If TSMC raises 40nm or 3nm wafer pricing or tightens allocation, then MCHP's gross margin or Data Center Solutions ramp will compress within 2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) and TSMC/JASM 40nm & Switchtec 3nm announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "MCHP subsidiary SST licenses 28nm SuperFlash Gen 4 (ESF4) embedded NVM to UMC (Automotive Grade 1 qualified Jan 2026 on 28HPC+) alongside mature-node foundry sourcing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If automotive MCU demand on UMC's 28HPC+ platform accelerates, then MCHP's SST licensing royalty revenue will grow year-over-year within 2-4 quarters.",
+      "source": "Microchip/SST & UMC 28nm SuperFlash Gen 4 Qualification Release (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor Technology provides outsourced semiconductor assembly and test (OSAT) services; MCHP outsourced ~33% of assembly and ~31% of test in FY2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor experiences OSAT capacity bottlenecks or substrate shortages in Southeast Asia, then MCHP's lead times for packaged MCUs will lengthen within 1-2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) and Amkor OSAT disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE Technology Holding provides outsourced semiconductor assembly and test (OSAT) services for MCHP's packaged microcontrollers and analog devices.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE raises mature-node wirebond or flip-chip packaging fees, then MCHP's cost of sales for externally packaged products will increase within 1-2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) and OSAT industry disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries supplies mature and specialty-node wafer foundry capacity supporting MCHP's ~65% external wafer production mix.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GlobalFoundries shifts fab capacity away from trailing-edge automotive/industrial nodes, then MCHP will face higher qualification costs or supply constraints within 2-4 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) and foundry ecosystem disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Arm Holdings licenses Cortex-M, Cortex-R, and Cortex-A CPU IP cores that power MCHP's 32-bit SAM and PIC32C microcontroller and microprocessor families.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arm increases per-unit royalty rates on Cortex-M/A cores in new licensing renewals, then MCHP's R&D and licensing costs on next-gen SAM MCUs will rise within 2-4 quarters.",
+      "source": "Microchip Technology 32-bit Arm Cortex SAM/PIC32C Product Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "MCHP collaborates with NVIDIA on the PolarFire FPGA 10GbE Holoscan Sensor Bridge (Rev 2.0 launched Aug 2026) and dual-SoC PCIe Gen 6/Ethernet edge AI architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA Jetson/IGX and Holoscan edge AI deployments accelerate in medical and industrial robotics, then MCHP's PolarFire FPGA sensor-bridge attach revenue will increase within 2-3 quarters.",
+      "source": "Microchip PolarFire FPGA Ethernet Sensor Bridge Rev 2.0 Release (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "MCHP and Micron jointly validate end-to-end PCIe Gen 6 AI storage architectures pairing MCHP's Switchtec PCIe 6.0 switches with Micron's 9650 NVMe SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers qualify Micron 9650 PCIe Gen 6 NVMe SSDs for AI training clusters, then MCHP's Switchtec Gen 6 switch shipments will ramp concurrently within 1-2 quarters.",
+      "source": "Microchip & Micron PCIe Gen 6 Storage Architecture Collaboration (FMS 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MCHP supplies Ethernet PHY, OTN processors, timing, and embedded control components into Cisco Systems' networking and optical routing hardware.",
+      "revenue_exposure": "unknown (<10% of MCHP net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Cisco's enterprise networking and optical routing orders rebound by >10% YoY, then MCHP's communications/networking end-market revenue will expand within 1-2 quarters.",
+      "source": "Cisco FY2025 Global Supplier List and OTN/Ethernet Interoperability Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "MCHP supplies microcontrollers and mixed-signal/interface components into Apple's hardware manufacturing supply chain.",
+      "revenue_exposure": "unknown (<10% of MCHP net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Apple shifts consumer device interface controllers to in-house silicon, then MCHP's consumer end-market revenue will experience a headwind within 2-4 quarters.",
+      "source": "Apple Supplier Responsibility Disclosures (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Avnet is a major global authorized distributor selling MCHP's microcontrollers, analog ICs, and development tools across Americas, EMEA, and Asia.",
+      "revenue_exposure": "unknown (<10% of MCHP net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Avnet reports book-to-bill >1.05x in industrial and embedded components, then MCHP's distribution channel orders will strengthen within 1-2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) and Avnet Authorized Linecard",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Synopsys supplies EDA design, simulation, and verification software used by MCHP to develop mixed-signal, FPGA, and PCIe Gen 6 switch silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP spins out PMC Solutions (DCS) as a standalone entity in 2027, then MCHP/PMCS combined EDA license renewals with Synopsys will expand within 2-4 quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures and MCHP FY2026 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cadence Design Systems supplies EDA verification and physical implementation tools used in MCHP's semiconductor development flows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP accelerates 3nm and sub-5nm data center switch tapeouts, then its EDA software spend with Cadence will increase within 2-4 quarters.",
+      "source": "Semiconductor EDA ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Applied Materials supplies deposition, etch, and CMP wafer fabrication equipment for MCHP's internal fabs in Arizona, Oregon, and Colorado.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP increases internal fab utilization and capex above FY2026 trough levels, then its equipment and spares purchases from Applied Materials will rise within 2-4 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) internal fab disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Lam Research supplies etch and deposition wafer fabrication tools supporting MCHP's ~35% internal wafer manufacturing footprint.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP restarts deferred internal fab capacity expansions in Oregon or Colorado, then Lam Research tool deliveries to MCHP will increase within 2-4 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "KLA Corporation supplies wafer inspection and metrology process-control systems for MCHP's internal semiconductor fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCHP transitions internal fabs to tighter automotive-grade defectivity targets, then KLA inspection tool and service spend will rise within 2-4 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom (PLX/PEX PCIe switch portfolio) is MCHP's primary incumbent rival in data center PCIe Gen 5/Gen 6 switching and AI server connectivity.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Broadcom discounts PEX PCIe Gen 6 switches to defend hyperscale share, then MCHP's planned PMC Solutions (DCS) gross margins will face pricing pressure within 2 quarters.",
+      "source": "MCHP Earnings Calls & PCIe Gen 6 Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Astera Labs (Aries retimers, Scorpio smart fabric switches) competes directly with MCHP's Switchtec PCIe Gen 6 switches and XpressConnect retimers in AI clusters.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Astera Labs wins primary PCIe Gen 6/7 switch and retimer sockets at top-4 hyperscalers, then MCHP's DCS revenue growth toward $1B will decelerate within 2-3 quarters.",
+      "source": "MCHP Earnings Calls & ServeTheHome/Futurum PCIe Gen 6/7 Reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell Technology (Alaska P PCIe retimers, CXL/PCIe switching, storage silicon) competes directly with MCHP's Data Center Solutions unit.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Marvell integrates XConn CXL/PCIe switch IP into its hyperscale connectivity platform, then MCHP will face heightened competition for AI fabric design wins within 2-4 quarters.",
+      "source": "Data Center Connectivity Competitive Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments is a primary competitor across broad-market analog, power management, and embedded microcontrollers.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Texas Instruments aggressively utilizes its new 300mm analog fabs to cut pricing, then MCHP's analog gross margins will compress within 2-3 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K (May 21, 2026) & Analog/MCU Competitive Analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP Semiconductors competes directly with MCHP in automotive and industrial microcontrollers, analog/mixed-signal ICs, and secure edge connectivity.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If NXP gains share in software-defined vehicle zonal controllers, then MCHP's automotive MCU growth will lag peer averages within 2-4 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K & Automotive MCU Market Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics (STM32 MCUs) competes head-to-head with MCHP's PIC, AVR, and SAM microcontroller families and power/analog ICs.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If STMicroelectronics accelerates STM32 price promotions in industrial/IoT channels, then MCHP's 32-bit MCU market share will face pressure within 2 quarters.",
+      "source": "Microchip Technology FY2026 Form 10-K & MCU Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon Technologies competes directly with MCHP in automotive microcontrollers, industrial embedded control, and power semiconductors.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Infineon expands AURIX automotive MCU capacity in Europe and Asia, then MCHP's European automotive design-win conversion will slow within 2-4 quarters.",
+      "source": "Automotive & Industrial Semiconductor Competitive Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi competes with MCHP in automotive and industrial power management, analog, and mixed-signal semiconductor solutions.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If onsemi bundles power and analog ICs aggressively with Tier-1 automotive OEMs, then MCHP's automotive attach rates will face headwinds within 2-4 quarters.",
+      "source": "Automotive & Industrial Power/Analog Market Disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Microchip serves over 120,000 end-customer accounts (~50% direct, ~47% distribution). Per the FY2026 Form 10-K (filed May 21, 2026), Arrow Electronics (ARW) was the only distributor or customer exceeding 10% of net sales, accounting for 12% in FY2026 (up from 10% in FY2025); no single end customer accounts for >2% of net sales, and distributor agreements carry no long-term purchase commitments.",
+  "key_risks": [
+    "High reliance on external wafer foundries (~65% of FY2026 net sales, led by TSMC) and third-party OSATs (~33% of assembly, ~31% of test in FY2026) largely on purchase-order terms without guaranteed long-term capacity.",
+    "Trailing-edge process obsolescence risk if external foundries shift capacity away from mature/specialty nodes used by MCHP's legacy MCU and analog portfolio.",
+    "Cyclical inventory digestion, abrupt customer order cancellations/rescheduling, and internal fab underutilization swings across Arizona, Oregon, and Colorado facilities.",
+    "Intense data-center connectivity competition from AVGO, ALAB, and MRVL ahead of the planned April 2027 carve-out and IPO of the Data Center Solutions unit (PMC Solutions Inc.).",
+    "Macroeconomic, tariff, and geopolitical trade risks (notably China and Europe) alongside a ~$5.5B-$5.7B debt load and execution risks around M&A integrations (e.g., Hailo, Vorago) and CHIPS Act/government incentive dependencies."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:13:46",
+    "seconds": 133
+  }
+}

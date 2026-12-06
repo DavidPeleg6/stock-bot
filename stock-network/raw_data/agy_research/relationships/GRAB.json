@@ -1,0 +1,62 @@
+{
+  "ticker": "GRAB",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber is a major shareholder from the 2018 SE Asia merger and has a non-compete in SE Asia that lasts until one year after it exits; Uber's CEO sits on Grab's board.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber sells its Grab stake, then GRAB falls within 1 month and the non-compete clock starts.",
+      "source": "Grab 20-F (FY2025) (competition and history sections)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WRD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Strategic equity investment in WeRide (outside universe) to deploy robotaxis and shuttles in SE Asia; closing expected H1 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the WeRide stake closes, then first Grab-platform robotaxi pilots launch in SE Asia within 4 quarters.",
+      "source": "Grab/WeRide press release (2025); S&P Global AutoTechInsight",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Pay named as a digital payments competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Pay expands in Indonesia, then GrabPay take rate pressure appears within 4 quarters.",
+      "source": "Grab 20-F (FY2025) (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sea Ltd (ShopeePay, ShopeeFood; outside universe) is the main regional competitor in payments and delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sea lifts food delivery share in Indonesia, then Grab deliveries growth slows within 2 quarters.",
+      "source": "Grab 20-F (FY2025) (names ShopeePay)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (consumer platform). GoTo merger talks reported in 2025, paused June 2025; GoTo has no US listing. Grab also invested in Momenta (Dec 2025) and May Mobility (private, no US tickers).",
+  "key_risks": [
+    "GoTo merger regulatory risk",
+    "SE Asia competition",
+    "Gig-worker regulation",
+    "Fintech credit risk",
+    "Limited tracked-universe linkage"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

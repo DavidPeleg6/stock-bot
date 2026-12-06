@@ -1,0 +1,294 @@
+{
+  "ticker": "FTNT",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD SYNNEX is a primary two-tier technology distributor for Fortinet and was named an exclusive global distribution tier partner in July 2026 for multinational deployments.",
+      "revenue_exposure": "unknown individually (one of three unnamed distributors accounting for 28%, 15%, and 12% of FTNT FY2025 revenue, FY2025 10-K Note 15)",
+      "strength": "critical",
+      "hypothesis": "If TD SYNNEX experiences a major working-capital tightening or ERP disruption, then Fortinet's quarterly billings and product revenue growth will decelerate by at least 200 bps within 1 quarter.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026) and TD SYNNEX Global Distribution announcement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is a named direct-buying two-tier distributor through which Fortinet sells its hardware appliances and security subscriptions to resellers.",
+      "revenue_exposure": "unknown (part of six distributors representing 67% of FTNT net accounts receivable at YE2025, FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Arrow Electronics reduces cybersecurity hardware inventory days in response to enterprise IT budget slowdowns, then Fortinet's product revenue growth will miss consensus by more than 3% within 1-2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro is a named global technology distributor and Engaged Preferred Services Partner for Fortinet's firewalls and security fabric.",
+      "revenue_exposure": "unknown (part of six distributors representing 67% of FTNT net accounts receivable at YE2025, FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ingram Micro expands Fortinet SASE and services attach rates across its North American reseller base, then Fortinet's service revenue growth will accelerate by 100+ bps within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC manufactures semiconductor wafers in Taiwan for Fortinet's proprietary FortiASICs (including the 7nm SP5) via specialized ASIC contract manufacturers.",
+      "revenue_exposure": "unknown (less than 1% of TSM revenue given FTNT total revenue of $6.80B in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If TSMC faces wafer allocation constraints or Taiwan Strait shipping disruptions, then Fortinet's FortiGate appliance lead times will lengthen and product gross margins will compress by at least 150 bps within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Intel supplies x86 CPUs and network chips for FortiGate appliances and serves as the Intel 4 / EMIB foundry partner for Fortinet's next-generation SP6 security ASIC.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Intel Foundry delays Intel 4 yield ramp or EMIB packaging for the SP6 ASIC, then Fortinet's next-generation FortiGate hardware refresh cycle will slip by 1-2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026) and Intel Foundry / Fortinet SP6 announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "AMD is a named supplier of central processing units (CPUs) used in Fortinet's FortiGate security appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD raises server and embedded CPU pricing or faces supply constraints, then Fortinet's hardware bill-of-materials costs will rise and compress product gross margin within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom is a named limited-source supplier of network and wireless switching chips integrated into Fortinet's networking and security appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom extends lead times or increases pricing on merchant networking silicon, then Fortinet's FortiSwitch and FortiAP shipment volumes will decline within 1-2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell Technology is a named supplier of network and wireless chips used in Fortinet's hardware appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell experiences fab or substrate bottlenecks for its networking PHYs and processors, then Fortinet's high-end appliance fulfillment backlog will increase within 1-2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm is a named supplier of wireless and connectivity chips used in Fortinet's enterprise Wi-Fi and branch security products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm delays next-generation Wi-Fi chipset shipments, then Fortinet's FortiAP wireless product refresh revenue will underperform expectations within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron Technology is a named supplier of DRAM and flash memory devices required for Fortinet's firewall and networking appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Micron DRAM contract prices surge by more than 20% due to AI HBM capacity reallocation, then Fortinet's hardware product gross margins will compress by 100+ bps within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Western Digital is a named supplier of storage and memory devices used in Fortinet's security appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Western Digital NAND/storage supply tightens sharply, then Fortinet's appliance manufacturing lead times will lengthen within 1-2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Arm provides the CPU core architecture embedded inside Fortinet's custom FortiSP5 System-on-Chip security processor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arm increases royalty rates for networking SoC designs, then Fortinet's R&D and silicon unit costs for future FortiSP generations will rise within 4 quarters.",
+      "source": "Fortinet FortiSP5 technical disclosures and Arm ecosystem announcements",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Fortinet integrates FortiGate VM natively onto NVIDIA BlueField-3 DPUs and pairs FortiAIGate with NVIDIA Hopper/Blackwell GPUs and Dynamo for AI runtime security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise deployments of NVIDIA BlueField-3 AI factories accelerate faster than expected, then Fortinet's virtual firewall and FortiAIGate software billings will outperform guidance within 2-3 quarters.",
+      "source": "Fortinet and NVIDIA AI security & BlueField-3 integration announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Fortinet is an AWS Marketplace seller and launch partner for Amazon VPC SSE Connect, delivering FortiSASE, FortiAIGate-as-a-Service, and FortiAppSec Cloud on AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS customers adopt Amazon VPC SSE Connect at scale, then Fortinet's cloud-delivered SASE and security subscription ARR will accelerate within 2-3 quarters.",
+      "source": "Fortinet AWS re:Invent announcements (Nov-Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Fortinet won the 2026 Google Cloud Partner of the Year Award for Workload Security (FortiCNAPP) and integrates AI security telemetry with Google Unified Security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud enterprise AI workload adoption accelerates, then Fortinet's FortiCNAPP and cloud security bookings through GCP Marketplace will grow faster than core firewall billings within 2-3 quarters.",
+      "source": "Fortinet Google Cloud Partner of the Year & AI security expansion releases (Apr & Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Fortinet sells Co-Sell Ready virtual firewalls and security tools via Azure Marketplace (eligible for MACC drawdowns) while also competing with Microsoft's native Azure Firewall, Sentinel, and Entra.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles Entra and Azure Firewall more aggressively into E5 enterprise renewals, then Fortinet's standalone cloud firewall attach rate on Azure will decelerate within 2-4 quarters.",
+      "source": "Microsoft Azure Marketplace listings and Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Fortinet partnered with Oracle in October 2026 to deploy FortiAIGate on Oracle Cloud Infrastructure (OCI) for AI workload governance and guardrails.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OCI AI infrastructure revenue grows above 50% YoY, then Fortinet's FortiAIGate attach rate on OCI will contribute incremental cloud security billings within 3-4 quarters.",
+      "source": "Fortinet and Oracle OCI FortiAIGate partnership announcement (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Fortinet and Arista Networks jointly deliver a validated Secure AI Data Center architecture combining FortiGate ASIC-accelerated TLS/zero-trust inspection with Arista low-latency switching.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista wins major enterprise AI data center switching deployments outside hyperscalers, then Fortinet's high-end data center firewall sales will see a pull-through lift within 2-3 quarters.",
+      "source": "Fortinet and Arista Networks Secure AI Data Center press release (Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Fortinet certifies and integrates virtualized FortiGate NGFW and Secure SD-WAN onto Dell XR8000 and XR5610 ruggedized enterprise edge platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Dell XR edge server deployments expand among telecom and retail customers, then Fortinet's virtualized SD-WAN edge licenses will see modest attach growth within 3-4 quarters.",
+      "source": "Dell Technologies / Fortinet Edge platform solution briefs",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks is Fortinet's primary named rival across next-generation firewalls, SASE, and consolidated SecOps platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Palo Alto Networks expands platformization discounting on SASE and NGFW hardware refreshes, then Fortinet's enterprise win rates or product gross margins will compress within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco Systems is a primary named competitor across enterprise firewalls, SD-WAN, and integrated secure networking.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cisco accelerates cross-selling of refreshed firewall and Splunk-integrated security bundles to its switching installed base, then Fortinet's campus and branch firewall market share growth will slow within 2-3 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare competes directly with Fortinet's FortiSASE, Zero Trust Network Access, and FortiAppSec Cloud web/API security offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cloudflare wins large distributed-enterprise SASE migrations away from hardware-centric architectures, then Fortinet's FortiSASE net new ARR growth will decelerate within 2-3 quarters.",
+      "source": "Fortinet FY2025 Form 10-K and industry competitive disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CrowdStrike is a named competitor in Fortinet's 10-K across endpoint, XDR, cloud workload protection (CNAPP), and SecOps.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CrowdStrike increases Falcon Next-Gen SIEM and CNAPP bundle adoption among mid-market enterprises, then Fortinet's SecOps and FortiCNAPP attach rates will face pricing pressure within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zscaler is a named competitor in Fortinet's 10-K for cloud-delivered Secure Access Service Edge (SASE) and Zero Trust Network Access.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Zscaler captures a larger share of firewall-replacement SASE projects in the Fortune 2000, then Fortinet's high-end branch firewall refresh demand will soften within 2-4 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CHKP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Check Point Software is a named competitor in Fortinet's 10-K across enterprise network firewalls and hybrid mesh security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Check Point gains share in European or financial-services firewall refreshes, then Fortinet's EMEA product billings growth will moderate within 2 quarters.",
+      "source": "Fortinet FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Fortinet relies on a two-tier channel distribution model for substantially all revenue. Per Note 15 of the FY2025 Form 10-K (total revenue $6.80B), three unnamed distributor customers each accounted for 10% or more of total revenue: Distributor A (28%), Distributor B (15%), and Distributor C (12%), totaling 55% of total revenue. Six distributor customers accounted for 67% of net accounts receivable as of December 31, 2025 (with one distributor representing 32%). Named key distributors include TD SYNNEX (SNX), Arrow Electronics (ARW), Ingram Micro (INGM), and privately held Exclusive Networks (delisted March 2025).",
+  "key_risks": [
+    "High channel and distributor concentration: 55% of FY2025 revenue came from three distributors and 67% of net accounts receivable from six distributors, creating credit and inventory-destocking risk.",
+    "Lack of long-term supply contracts and sole/limited-source silicon dependencies: Fortinet has no long-term capacity or pricing guarantees for its proprietary FortiASICs (manufactured via Toshiba America, Renesas, TSMC, and Intel Foundry) or third-party CPUs, network chips, and memory (Intel, AMD, Broadcom, Marvell, Qualcomm, Micron, Western Digital).",
+    "Geopolitical and tariff exposure: Heavy reliance on wafer foundries in Taiwan (TSMC) and contract manufacturers in Asia exposes hardware margins and lead times to U.S.-China/Taiwan trade friction and tariffs.",
+    "Execution risk on foundry diversification: Transitioning flagship SP6 ASIC production to Intel Foundry (Intel 4 / EMIB) introduces yield, packaging, and schedule risk.",
+    "Intense competitive bundling: Aggressive platformization and bundling from Palo Alto Networks (PANW), Cisco (CSCO), CrowdStrike (CRWD), Zscaler (ZS), and cloud-native tools from Microsoft (MSFT) could pressure SASE and SecOps attach rates."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:28:26",
+    "seconds": 85
+  }
+}

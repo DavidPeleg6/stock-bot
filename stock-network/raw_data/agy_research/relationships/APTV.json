@@ -1,0 +1,139 @@
+{
+  "ticker": "APTV",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GM named among Aptiv's largest OEM customers; GM restructured China operations in 2025.",
+      "revenue_exposure": "unknown (top-5 customers = ~42% of 2025 net sales; one OEM ~10%)",
+      "strength": "critical",
+      "hypothesis": "If GM cuts North America or China vehicle production 10%+, then Aptiv's quarterly revenue falls by 1-3% within 2 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ford named among Aptiv's largest OEM customers (2023 UAW strike hit Aptiv).",
+      "revenue_exposure": "unknown (top-5 customers ~42% of sales)",
+      "strength": "strong",
+      "hypothesis": "If Ford production schedules fall 10%+, then Aptiv EDS segment revenue falls within 2 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Stellantis named among Aptiv's largest OEM customers.",
+      "revenue_exposure": "unknown (top-5 customers ~42% of sales)",
+      "strength": "strong",
+      "hypothesis": "If Stellantis cuts build rates 10%+, then Aptiv revenue falls within 2 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expanded collaboration on automated-driving stacks using NVIDIA Thor compute, Hyperion and Halos safety system with Aptiv system-level optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If an OEM awards a Thor-based Aptiv ADAS program in 2027, then Aptiv ASUX/Intelligent Systems backlog rises within 4 quarters.",
+      "source": "Aptiv press release 'Aptiv Expands Collaboration with NVIDIA' (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MBLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mobileye named as Advanced Safety and UX segment competitor (ADAS vision/compute).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mobileye wins a major OEM ADAS program Aptiv bid on, then Aptiv ASUX bookings fall short of plan within 4 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTNX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nutanix named as competitor to Aptiv's software (Wind River) business in the ASUX segment.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nutanix gains edge/virtualization wins, then Wind River revenue growth lags within 4 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Red Hat (IBM subsidiary) named as ASUX/Wind River software competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Red Hat in-vehicle Linux wins share, then Wind River auto software bookings fall within 4 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amphenol named as Engineered Components Group competitor (connectors).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amphenol raises auto connector share, then Aptiv ECG margin compresses within 4 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TE Connectivity named as Engineered Components Group competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TE wins an OEM connector platform, then Aptiv ECG revenue falls within 4 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LEA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lear named as Electrical Distribution Systems competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lear wins EDS wiring-harness awards, then Aptiv EDS revenue falls within 6 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GNTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Gentex named as ASUX competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Gentex wins cabin-sensing programs, then Aptiv ASUX revenue falls within 6 quarters.",
+      "source": "Aptiv FY2025 10-K filed 2026-02-06 (Business: customers/competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "10-K: ten largest customers ~56% of 2025 net sales, five largest ~42%, one global OEM ~10% (unnamed); GM, Ford, Stellantis named among largest. Other named competitors without US tickers: Bosch (private), Denso, Valeo, Aumovio, Harman (Samsung), Yazaki, Sumitomo Electric, Furukawa, Molex. Nov GigaDevice (China) auto-memory cooperation and Volvo Gen 8 radar award (May 2026) are non-universe/OTC. Semiconductor suppliers (NXP/ON/STM/Infineon) are not named in the filing or found in releases, so no edges were added.",
+  "key_risks": [
+    "OEM concentration and China share loss",
+    "Annual price step-downs of 1-3%",
+    "Semiconductor supply",
+    "Copper and commodity costs",
+    "EDS spin-off execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

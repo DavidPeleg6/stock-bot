@@ -1,0 +1,2 @@
+- [Stock-network pipeline](stock-network-pipeline.md) — layout, ownership, key design decisions of the recommender
+- [Stock-network user prefs](stock-network-user-prefs.md) — Sonnet subagents, agy for reasoning, autonomy, link-discovery focus

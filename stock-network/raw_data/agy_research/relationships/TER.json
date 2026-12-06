@@ -1,0 +1,239 @@
+{
+  "ticker": "TER",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Teradyne supplies UltraFLEXplus ATE and 3DFabric multi-die/CoWoS test solutions into TSMC's advanced packaging and foundry ecosystem, earning 2025 TSMC OIP Partner of the Year.",
+      "revenue_exposure": "unknown (TER FY2025 10-K discloses an unnamed 19% direct Semi-Test customer and 12%/10% specifying customers)",
+      "strength": "critical",
+      "hypothesis": "If TSMC increases CoWoS and 3DFabric advanced packaging capex by more than 20% YoY, then Teradyne's Semiconductor Test SoC revenue will grow sequentially within 2 quarters.",
+      "source": "Teradyne TSMC 2025 OIP Partner of the Year press release (2025) & Teradyne FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple is a foundational specifying customer whose custom A/M-series SoCs and wireless devices drive high-volume demand for Teradyne's UltraFLEX and LitePoint wireless test systems via OSATs and ODMs.",
+      "revenue_exposure": "unknown (widely linked to TER's unnamed 12% or 10% specifying customer disclosures in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts a major next-generation iPhone or Mac SoC to a more complex multi-die package, then Teradyne's mobile SoC and Product Test orders will rise within 1 to 2 quarters prior to launch.",
+      "source": "Teradyne FY2025 Form 10-K (filed Feb 19, 2026) & CSIMarket/industry supply-chain disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ASX",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE Technology Holding, the world's largest OSAT, purchases fleets of Teradyne UltraFLEX/UltraFLEXplus testers to perform wafer sort and final electrical test for fabless clients.",
+      "revenue_exposure": "unknown (OSATs represent major direct purchasers within TER's $1.89B-$2.5B Semi-Test base)",
+      "strength": "strong",
+      "hypothesis": "If ASE raises its annual backend test capital expenditure budget by 15% or more, then Teradyne's Semiconductor Test bookings will accelerate within 1 quarter.",
+      "source": "Teradyne Q2 2026 earnings commentary & OSAT industry capex reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMKR",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "Amkor Technology buys Teradyne ATE platforms for outsourced advanced packaging and final test, including capacity supporting its June 2026 10-year Arizona packaging partnership with TSMC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor accelerates equipment installation at its Arizona advanced packaging campus, then Teradyne's U.S.-shipped Semi-Test orders will increase within 2 to 3 quarters.",
+      "source": "Amkor-TSMC 10-year strategic agreement announcement (June 2026) & Teradyne product disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Micron utilizes high-speed memory test systems such as Teradyne's Magnum 7H and Magnum E2 to validate HBM3e, HBM4, and advanced DRAM dies for AI servers.",
+      "revenue_exposure": "unknown (TER Memory test revenue exceeded $212M in Q2 2026 alone)",
+      "strength": "strong",
+      "hypothesis": "If Micron expands HBM wafer starts and stack heights beyond 12-high, then Teradyne's Memory test revenue will exceed $220M per quarter within 2 quarters.",
+      "source": "Teradyne Q2 & Q3 2026 earnings transcripts (2026) & Magnum 7H/E2 product releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Broadcom's custom hyperscaler AI ASICs and Wi-Fi/connectivity chipsets rely on Teradyne's UltraFLEXplus/Titan HP ATE and LitePoint turnkey wireless test platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom's custom AI XPU revenue grows more than 30% YoY, then Teradyne's VIP Compute and networking test revenue will expand within 1 to 2 quarters.",
+      "source": "Teradyne Q1-Q3 2026 earnings transcripts & LitePoint-Broadcom wireless test ecosystem disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "QCOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Qualcomm partners with Teradyne's LitePoint subsidiary (IQxel-MX) for physical-layer validation of next-generation Wi-Fi 8 platforms and uses Teradyne ATE for mobile/RF SoCs.",
+      "revenue_exposure": "unknown (part of TER's $358.0M FY2025 Product Test segment and Semi-Test mobile base)",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm ramps commercial shipments of Wi-Fi 8 chipsets to OEMs, then Teradyne's LitePoint wireless test sales will increase within 1 to 2 quarters.",
+      "source": "LitePoint/Qualcomm Wi-Fi 8 PHY validation press release (2025-2026) & Teradyne FY2025 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Teradyne Robotics (Universal Robots) integrates NVIDIA Jetson AGX Orin and NVIDIA Isaac cuMotion/Sim into its PolyScope X AI Accelerator toolkit, while TER also won initial merchant GPU production test orders in Q1 2026.",
+      "revenue_exposure": "unknown (Robotics segment totaled $308.3M in FY2025; merchant GPU test orders ramping toward 2027)",
+      "strength": "strong",
+      "hypothesis": "If Teradyne's fast-follower merchant GPU test customer transitions from qualification to full-volume next-generation GPU production, then Teradyne's Semi-Test compute revenue will step up meaningfully within 2 to 4 quarters.",
+      "source": "Teradyne/NVIDIA GTC announcements (2025-2026) & Teradyne Q1/Q3 2026 earnings calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Alphabet's custom TPU silicon ('VIP Compute' hyperscaler ASICs) drives high-intensity wafer and package test demand on Teradyne's UltraFLEXplus and Titan HP platforms.",
+      "revenue_exposure": "unknown (hyperscaler VIP Compute and AI accounted for ~60-70% of TER revenue in Q4 2025-Q1 2026)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet increases TPU production volumes and next-gen die complexity, then Teradyne's compute SoC test revenue will remain above 50% of Semi-Test sales within 1 to 2 quarters.",
+      "source": "Teradyne Q1-Q3 2026 earnings transcripts & Futurum/Seeking Alpha VIP Compute analysis (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Amazon drives demand for Teradyne ATE via custom AWS Trainium/Inferentia ASICs and deploys Universal Robots cobot arms in warehouse automation systems such as Amazon Vulcan.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS cuts custom AI silicon capex or pauses Trainium volume ramps, then Teradyne's hyperscaler ASIC test orders will decelerate within 2 quarters.",
+      "source": "Teradyne Q1-Q3 2026 earnings calls & The Robot Report Amazon Vulcan/UR coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Meta's custom MTIA AI training and inference accelerators contribute to Teradyne's vertically integrated hyperscaler ('VIP Compute') custom silicon test pipeline.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta expands custom MTIA silicon deployment across its AI data centers, then Teradyne's VIP Compute ATE qualification and production volume will rise within 2 to 3 quarters.",
+      "source": "Teradyne Q3 2026 earnings transcript & hyperscaler ASIC market reports (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "MRVL",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Marvell's custom AI XPUs, high-speed optical/networking DSPs, and storage controllers require high-pin-count ATE, silicon photonics (Photon 100), and burn-in (Titan HP) test capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell's custom AI and optical interconnect shipments grow over 25% YoY, then Teradyne's networking and Photon 100 test demand will increase within 1 to 2 quarters.",
+      "source": "Teradyne Q1-Q3 2026 earnings calls & Marvell custom silicon disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AMD's chiplet-based AI accelerators and server CPUs require advanced multi-die wafer and package testing across the ATE ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD scales rack-level AI accelerator shipments using multi-die CoWoS packaging, then overall ATE test intensity and Teradyne's compute test TAM will expand within 2 quarters.",
+      "source": "SemiEngineering & Teradyne Q1-Q3 2026 AI test commentary (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Intel's 18A foundry node and advanced packaging programs intersect with Teradyne's high-performance SoC and burn-in test equipment ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry secures external high-volume 18A customer tape-outs, then Teradyne's foundry-linked ATE orders will see incremental upside within 3 to 4 quarters.",
+      "source": "Techstrong/SemiEngineering Intel 18A & Teradyne 2025-2026 coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "WDC",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Western Digital's enterprise HDD and flash storage production aligns with Teradyne's Integrated Storage Test (IST) and Magnum 7 NAND/SSD test product lines.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Western Digital increases enterprise storage capex for AI data-lake capacity, then Teradyne's storage test revenue will grow modestly within 2 quarters.",
+      "source": "Teradyne FY2025 Form 10-K (IST/Magnum 7 product lines) & storage sector reports (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "ATEYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Advantest (OTC ADR: ATEYY / TSE: 6857) forms a ~95% global ATE duopoly with Teradyne, holding ~55-65% share via its V93000 platform in AI GPU and HBM test.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Advantest loses share in next-generation merchant GPU or HBM4 test qualifications, then Teradyne's Semiconductor Test market share will expand within 2 to 4 quarters.",
+      "source": "Teradyne Q1-Q3 2026 earnings transcripts & semiconductor ATE market analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COHU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cohu competes and co-exists with Teradyne in downstream semiconductor test cell hardware, including test handlers, thermal subsystems, and contactors.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Cohu gains share in high-power HPC thermal handlers, then Teradyne may face pricing or test-cell integration pressure in final test within 2 to 3 quarters.",
+      "source": "Cohu & Teradyne competitive landscape filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FLEX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Flex Ltd. is a primary contract manufacturer (EMS) disclosed in Teradyne's 10-K, building and testing TER's FLEX, J750, and Teradyne Robotics hardware in Malaysia and China.",
+      "revenue_exposure": "unknown (TER relies on Flex as a core outsourced manufacturing partner)",
+      "strength": "critical",
+      "hypothesis": "If Flex experiences a major production disruption at its Malaysia or China manufacturing hubs, then Teradyne's ATE and Robotics hardware deliveries will be delayed within 1 quarter.",
+      "source": "Teradyne FY2025 Form 10-K (filed Feb 19, 2026) & Flex-Teradyne Robotics partnership release",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PLXS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Plexus Corp. is a primary contract manufacturer (EMS) disclosed in Teradyne's 10-K, manufacturing and testing TER's FLEX, Magnum, and ETS product lines in Malaysia and Thailand.",
+      "revenue_exposure": "unknown (TER relies on Plexus for key Semi-Test product families)",
+      "strength": "strong",
+      "hypothesis": "If Plexus faces component shortages or capacity bottlenecks in Malaysia/Thailand, then Teradyne's Magnum memory and ETS tester lead times will lengthen within 1 to 2 quarters.",
+      "source": "Teradyne FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ROK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rockwell Automation (via its Clearpath Robotics acquisition) competes directly against Teradyne's Mobile Industrial Robots (MiR) in industrial autonomous mobile robots (AMRs).",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Rockwell Automation bundles Clearpath AMRs aggressively with factory automation software, then Teradyne's Robotics (MiR) revenue growth will face margin headwinds within 2 to 4 quarters.",
+      "source": "Industrial robotics competitive analyses (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Feb 19, 2026, total revenue $3,190.0M), Teradyne disclosed one direct Semiconductor Test customer accounting for 19% of consolidated revenue (including certain revenues specified by other customers) and two specifying customers (across Semiconductor Test and Product Test) accounting for 12% and 10% of consolidated revenue, respectively. Specific customer names are not disclosed in the 10-K footnote, though AI-related demand surged to ~60% of revenue in Q4 2025 and ~70% in Q1 2026.",
+  "key_risks": [
+    "High customer concentration: top 3 disclosed direct/specifying customers represent ~41% of FY2025 consolidated revenue (19%, 12%, 10%), creating vulnerability to capex pauses by a single hyperscaler, foundry, or smartphone OEM.",
+    "AI capex cyclicality: with AI-related demand reaching ~60-70% of total revenue in late 2025 and 2026, any slowdown in hyperscaler custom ASIC, GPU, or HBM spending would trigger sharp ATE order contractions.",
+    "Duopoly competition from Advantest (ATEYY): Advantest holds leading share (~55-65%) in AI SoC/GPU and HBM testing; failing to convert merchant GPU 'fast follower' qualifications into 2027 volume production could cap market-share gains.",
+    "Outsourced EMS concentration: heavy reliance on Flex Ltd. (FLEX) and Plexus Corp. (PLXS) in Malaysia, China, and Thailand exposes Teradyne's hardware supply chain to geopolitical, tariff, and regional manufacturing disruptions.",
+    "Robotics segment margin and growth drag: Universal Robots and MiR (~10% of FY2025 revenue at $308.3M) face intense competition from industrial incumbents (FANUC, ABB, Rockwell Automation/Clearpath) and slower factory automation recovery."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:15:47",
+    "seconds": 112
+  }
+}

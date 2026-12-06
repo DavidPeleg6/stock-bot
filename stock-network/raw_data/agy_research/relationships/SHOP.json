@@ -1,0 +1,151 @@
+{
+  "ticker": "SHOP",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud Platform provides Shopify's primary multi-tenant cloud compute, storage, and AI infrastructure, while also partnering on Google Cloud Marketplace and the Universal Commerce Protocol (UCP) for Gemini agentic shopping.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud experiences a prolonged multi-region outage during Peak Black Friday/Cyber Monday or raises enterprise compute pricing materially, then Shopify will experience either measurable GMV disruption or gross margin compression within 1-2 quarters.",
+      "source": "Shopify Inc. FY2025 Form 10-K (filed February 11, 2026); Google Cloud & Shopify UCP announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes directly with Shopify's independent merchant ecosystem via its marketplace, while simultaneously offering the native Amazon MCF and Buy with Prime app for US Shopify storefronts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon meaningfully lowers Multi-Channel Fulfillment fees or expands Buy with Prime incentives for off-Amazon checkouts, then Shopify's Shop Pay share of US merchant checkout GMV will face measurable deceleration within 2-4 quarters.",
+      "source": "Shopify Inc. FY2025 Form 10-K (filed February 11, 2026); Amazon MCF and Buy with Prime for Shopify documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Meta integrates Shopify merchant catalogs into Facebook/Instagram Shops and Meta Ads, and expanded in 2026 to embed Shop Pay and agentic checkout inside Meta AI assistants such as Muse.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta expands in-chat Shop Pay agentic checkout across all US Instagram and Meta AI ad surfaces, then Shopify's Merchant Solutions GMV take-rate and Shop Pay penetration will increase measurably within 2-3 quarters.",
+      "source": "Shopify Agentic Storefronts & Meta partnership reports (2026); Shopify Inc. FY2025 Form 10-K (filed February 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple enables Apple Pay as an accelerated checkout option within Shopify Payments and Shop Pay and powers contactless Tap to Pay on iPhone across Shopify POS globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple restricts third-party wallet prominence in Safari or raises Tap to Pay on iPhone platform fees, then Shopify's mobile checkout conversion or POS hardware/payments attach rate will soften within 2-4 quarters.",
+      "source": "Shopify POS Tap to Pay on iPhone & Apple Pay documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft integrates Shopify merchant product catalogs into Microsoft Copilot and Bing shopping and connects back-office financials and inventory via Dynamics 365 Business Central.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft increases commercial adoption of Copilot shopping checkout among enterprise retail users, then Shopify Plus merchant discovery traffic from Copilot/Bing will rise measurably within 2-4 quarters.",
+      "source": "Microsoft Dynamics 365 & Shopify Copilot connector documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Oracle NetSuite serves as a foundational partner in Shopify's Global ERP Program via an official NetSuite ERP Connector that syncs enterprise orders, inventory, and financials.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle NetSuite deepens native B2B and multi-subsidiary sync features in its Shopify connector, then Shopify Plus enterprise win rates among mid-market ERP users will accelerate within 2-4 quarters.",
+      "source": "Shopify Global ERP Program & NetSuite ERP Connector App Store documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GDDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GoDaddy competes with Shopify in SMB website and AI-assisted storefront creation (GoDaddy Airo) while also acting as a third-party domain registrar pointing merchant DNS to Shopify.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GoDaddy Airo gains significant share among micro-merchant e-commerce startups via bundled domain-and-storefront pricing, then Shopify's gross new SMB merchant additions will moderate within 2-4 quarters.",
+      "source": "Shopify Inc. FY2025 Form 10-K (filed February 11, 2026); GoDaddy Airo & Shopify DNS documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal is one of the core payment service partners supporting Shopify Payments—which drives the majority of Shopify's $8,804M FY2025 Merchant Solutions revenue—and acts as a US card processor via PayPal Complete Payments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If PayPal experiences a material processing outage or renegotiates card-acquiring economics under its automatically renewing 12-month Shopify Payments agreement, then Shopify's Merchant Solutions gross margin will shift measurably within 1-2 quarters.",
+      "source": "Shopify Inc. FY2025 Form 10-K (filed February 11, 2026); PayPal & Shopify expanded US processing agreement (2024-2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AFRM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Affirm is Shopify's exclusive pay-over-time BNPL provider for Shop Pay Installments in the US and Canada with international expansion provisions.",
+      "revenue_exposure": "unknown (<10% of AFRM total revenue per FY2025 and FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Affirm tightens consumer credit underwriting standards on Shop Pay Installments, then Shopify's BNPL-enabled checkout GMV growth will decelerate within 1-2 quarters.",
+      "source": "Affirm Holdings Inc. FY2025 & FY2026 Form 10-K; Affirm-Shopify multi-year partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GLBE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Global-e serves as the exclusive Merchant of Record (MoR) provider for Shopify's first-party Managed Markets cross-border solution under a multi-year agreement.",
+      "revenue_exposure": "unknown (material partner concentration disclosed in GLBE FY2025 Form 20-F on $962.2M total revenue)",
+      "strength": "strong",
+      "hypothesis": "If Shopify shifts Managed Markets volume toward alternative or in-house tax/compliance tooling at contract renewal, then Global-e's cross-border GMV and revenue growth will decelerate sharply within 1-2 quarters.",
+      "source": "Global-e Online Ltd. FY2025 Form 20-F (filed March 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NET",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cloudflare provides edge CDN, DDoS mitigation, Web Application Firewall, and Orange-to-Orange traffic routing underpinning Shopify's global storefront and checkout availability.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cloudflare suffers a widespread edge network outage or major routing degradation, then Shopify storefront uptime and real-time checkout completion rates will drop measurably within the affected quarter.",
+      "source": "Cloudflare for Platforms / Shopify Orange-to-Orange architecture documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wix competes directly with Shopify for small-business online stores and AI-generated websites, targeting early-stage merchants and service-plus-commerce sellers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wix's AI commerce builder captures higher-GMV retail cohorts through lower entry subscription pricing, then Shopify's net SMB subscription additions will face headwinds within 2-4 quarters.",
+      "source": "Shopify Inc. FY2025 Form 10-K (filed February 11, 2026); industry platform comparisons (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Shopify's FY2025 Form 10-K (filed February 11, 2026), Shopify serves millions of merchants across over 175 countries and no single merchant accounted for 5% or more (nor 10% or more) of total revenue in any reporting period, resulting in negligible single-customer concentration risk.",
+  "key_risks": [
+    "Heavy infrastructure concentration on a single primary cloud provider (Google Cloud Platform) and edge network provider (Cloudflare), where migration would require substantial time and expense.",
+    "Reliance on a small number of acquiring and payment service partners—specifically Stripe and PayPal—to operate Shopify Payments, which underpins a substantial portion of $8,804M FY2025 Merchant Solutions revenue.",
+    "Intense competitive pressure from Amazon (including Buy with Prime and Amazon Marketplace) as well as SMB and AI-native storefront rivals such as Wix and GoDaddy.",
+    "Macroeconomic sensitivity to consumer discretionary spending, cross-border tariffs/compliance, and merchant GMV growth rates.",
+    "Execution and disintermediation risks as AI shopping agents (Google Gemini, Meta AI, Microsoft Copilot, OpenAI ChatGPT) reshape product discovery and checkout flows."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:17:06",
+    "seconds": 91
+  }
+}

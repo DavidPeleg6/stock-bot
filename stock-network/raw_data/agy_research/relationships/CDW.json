@@ -1,0 +1,316 @@
+{
+  "ticker": "CDW",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW procures and resells Apple Mac, iPad, and enterprise endpoint hardware, which is one of CDW's six named core vendor lines.",
+      "revenue_exposure": "unknown (Apple is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales; <10% of AAPL revenue)",
+      "strength": "critical",
+      "hypothesis": "If Apple experiences a major Mac/iPad supply shortage or alters enterprise channel rebates, then CDW's Commercial client-device net sales growth will decelerate within 1-2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "CDW is a Cisco Preferred Partner reselling enterprise networking, security, collaboration, and AI infrastructure hardware and software.",
+      "revenue_exposure": "unknown (Cisco is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Cisco enterprise campus networking and security order growth accelerates by >10% YoY, then CDW's networking hardware and services gross profit will expand within 1-2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026); Cisco Partner Summit 2026 awards",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW resells Dell Technologies servers, enterprise storage, and commercial client PCs across corporate and public-sector accounts.",
+      "revenue_exposure": "unknown (Dell is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Dell shifts a larger share of enterprise AI server deals to direct sales rather than channel partners, then CDW's enterprise server gross margin will compress within 2-3 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW procures and resells HP Inc. commercial PCs, workstations, and printing solutions, anchored to corporate Windows 11 and AI PC refresh cycles.",
+      "revenue_exposure": "unknown (HP Inc. is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If HP Inc. commercial PC average selling prices rise due to AI PC mix shift, then CDW's client device revenue will grow faster than unit shipments within 1-2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026); CDW Q3 2026 Earnings Call (Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "CDW is a core reseller and deployment partner for Microsoft M365, Windows 11, Azure cloud subscriptions, and Surface hardware.",
+      "revenue_exposure": "unknown (Microsoft is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales; <5% of MSFT revenue)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft reduces enterprise channel incentives on cloud and M365 renewals, then CDW's netted-down software and cloud gross profit growth will slow within 2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026); CDW Q4 2025 & Q3 2026 Earnings Calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TD SYNNEX serves as one of CDW's two primary wholesale IT distributors supplying multi-vendor hardware and software inventory.",
+      "revenue_exposure": "unknown (TD SYNNEX and Ingram Micro together represent >25% of CDW's total product purchases in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If TD SYNNEX tightens credit terms or experiences fulfillment disruptions, then CDW's inventory days and working capital requirements will increase within 1 quarter.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Through its Mission Cloud subsidiary (acquired Dec 2024), CDW operates as an AWS Premier Tier Services Partner delivering cloud migration, security, and agentic AI solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS enterprise generative AI and cloud consumption spending accelerates, then CDW's netted-down cloud gross profit contribution will increase within 1-2 quarters.",
+      "source": "CDW / Mission Cloud press releases & AWS Partner of the Year announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CDW partners with Google Cloud to deploy Google Workspace, data modernization, and Gemini-powered enterprise and public-sector AI agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud expands public-sector Gemini AI adoption, then CDW's Government and Education cloud services bookings will grow within 2-3 quarters.",
+      "source": "CDW & Google Cloud partner announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW collaborates with NVIDIA as an AI infrastructure provider, deploying enterprise AI factories and securing HGX/GB300 capacity via OEM and distribution partners.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA eases enterprise GPU server lead times for HGX and GB300 systems, then CDW's data center server and storage revenue will accelerate within 1-2 quarters.",
+      "source": "CDW NVIDIA GTC & AI for IT announcements (2025-2026); CDW Q3 2026 Earnings Call (Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW resells and manages Palo Alto Networks Strata, Cortex, SASE, and XSIAM cybersecurity platforms across SMB and enterprise clients.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks accelerates platformization deals in the SMB and mid-market segments, then CDW's security software and managed services billings will rise within 1-2 quarters.",
+      "source": "CDW / Palo Alto Networks 2026 Partner Awards (SMB Partner of the Year & Platformisation Partner of the Year)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW is a VMware Pinnacle Partner under Broadcom, migrating and managing enterprise workloads on VMware Cloud Foundation (VCF).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom's VCF subscription pricing changes push mid-market clients to seek alternative hypervisors, then CDW's virtualization migration services revenue will increase within 2-4 quarters.",
+      "source": "Broadcom VMware Pinnacle Partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW resells Hewlett Packard Enterprise servers, storage, networking, and GreenLake hybrid cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPE increases enterprise AI and GreenLake channel allocations, then CDW's commercial data center hardware sales will grow within 1-2 quarters.",
+      "source": "HPE Global Channel Awards 2026 (HPE IT Sustainability Partner of the Year)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW resells and integrates Supermicro high-density, GPU-accelerated servers for enterprise AI infrastructure deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro faces supply or compliance headwinds in enterprise accounts, then CDW will shift AI server order fulfillment toward Dell and HPE within 1-2 quarters.",
+      "source": "CDW solution partner pages and AI infrastructure disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "CDW distributes Vertiv data center power, UPS, racks, and thermal cooling systems required for high-density AI deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise data center liquid-cooling retrofits accelerate, then CDW's infrastructure power and cooling attachment rate will rise within 2 quarters.",
+      "source": "CDW data center solutions catalog & partner listings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "CDW resells Eaton uninterruptible power supplies (UPS) and data center power management equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If commercial data center buildouts slow, then CDW's Eaton power-equipment attach sales will decline within 2 quarters.",
+      "source": "CDW partner solutions catalog (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "CDW is an authorized Arista Networks partner delivering client-to-cloud and AI data center switching architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise AI cluster deployments broaden beyond hyperscalers to Fortune 500 enterprises, then CDW's Arista data center networking sales will grow within 2 quarters.",
+      "source": "CDW Arista partner solutions pages (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "CDW partners with Cloudflare to deliver Connectivity Cloud, Zero Trust SASE, and application security services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise SASE adoption shifts toward cloud-native zero-trust architectures, then CDW's Cloudflare security services attach rate will increase within 2 quarters.",
+      "source": "CDW Cloudflare partnership announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "As an Intel Prestige Partner, CDW collaborates with Intel on Xeon data center infrastructure and AI-ready commercial PCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel commercial AI PC processor adoption accelerates in corporate refresh cycles, then CDW's client device gross profit will expand within 1-2 quarters.",
+      "source": "CDW Intel Prestige Partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "CDW supplies AMD Ryzen AI client devices and its Mission Cloud unit teams with AMD to optimize AWS EC2 workloads on EPYC CPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises adopt AMD EPYC-based cloud instances for cost optimization, then CDW Mission Cloud's cloud optimization engagements will grow within 2 quarters.",
+      "source": "CDW & Mission Cloud / AMD partnership announcement (late 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW acts as a 14+ year Oracle partner for software/hardware resale, Oracle Cloud Infrastructure support, and ERP e-procurement integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure enterprise database migrations accelerate, then CDW's Oracle integration and licensing services revenue will increase within 2 quarters.",
+      "source": "CDW Oracle partner solutions pages (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW operates a dedicated Salesforce integration and managed services practice (SalesforceFlex) covering CRM, Data Cloud, and AI features.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise demand for Salesforce Agentforce and Data Cloud implementations rises, then CDW's professional services revenue will grow within 2 quarters.",
+      "source": "Salesforce & CDW partner directory (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW is an SAP Ariba Ready supplier and SAP Business Network partner (16+ years) enabling automated B2B IT e-procurement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If large enterprises consolidate IT procurement onto SAP Ariba, then CDW's automated e-procurement transaction share will increase within 2-3 quarters.",
+      "source": "CDW & SAP Ariba partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "CDW is a Platinum Plus partner for Lenovo, reselling ThinkPad AI PCs and data center infrastructure as one of CDW's six key named vendors.",
+      "revenue_exposure": "unknown (Lenovo is one of 6 key vendors driving a significant portion of CDW's $22.42B FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Lenovo gains commercial PC market share during corporate refresh cycles, then CDW's Lenovo hardware sales volume will increase within 1-2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026); CDW Lenovo 360 Circle Awards 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro is one of CDW's two primary wholesale IT distributors supplying inventory across hardware and software lines.",
+      "revenue_exposure": "unknown (Ingram Micro and TD SYNNEX together represent >25% of CDW's total product purchases in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Ingram Micro raises distribution fulfillment fees or experiences warehouse disruptions, then CDW's cost of goods sold will increase within 1 quarter.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NSIT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Insight Enterprises (~$8.2B revenue) is a direct multi-brand IT solutions integrator and CDW benchmarking peer competing for enterprise and public-sector IT spend.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Insight Enterprises aggressively discounts cloud and hardware bundles to win Fortune 1000 contracts, then CDW's Commercial segment gross margin will face pressure within 1-2 quarters.",
+      "source": "CDW Corp. FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PC Connection (~$2.8B-$2.9B revenue) competes directly with CDW as a national IT value-added reseller across SMB, commercial, and public-sector markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Connection gains share in US federal or healthcare IT procurement, then CDW's Public segment growth rate will moderate within 2 quarters.",
+      "source": "CDW & Connection Form 10-K competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CDW resells and deploys CrowdStrike's Falcon cybersecurity platform, earning 2025 Resell Partner of the Year and 2026 Regional New Logo Value Partner honors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CrowdStrike accelerates mid-market endpoint and cloud security consolidation, then CDW's cybersecurity software bookings will grow within 1-2 quarters.",
+      "source": "CrowdStrike Fal.Con 2026 Circle of Excellence & 2025 Americas Partner Symposium announcements",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per CDW's FY2025 Form 10-K (filed Feb 20, 2026), CDW operates a highly diversified customer base across Commercial, Government, Education, Healthcare, and International (UK/Canada) channels, with no single customer accounting for 10% or more of consolidated net sales ($22,424.1M in FY2025). However, its Public segment (Government $912.8M and Education $982.2M in Q3 2026) creates aggregate exposure to federal and state budget cycles.",
+  "key_risks": [
+    "Vendor concentration: Six key partners (Apple, Cisco, Dell, HP Inc., Lenovo, Microsoft) drive a significant portion of CDW's $22.42B FY2025 net sales, exposing CDW to OEM supply backlogs, rebate/incentive cuts, and direct-to-enterprise competition.",
+    "Wholesale distributor concentration: Ingram Micro (INGM) and TD SYNNEX (SNX) together account for over 25% of CDW's total product purchases (FY2025 10-K), creating fulfillment and credit-line dependency.",
+    "Cloud and OEM disintermediation: Major software and cloud vendors (Microsoft, Cisco, Dell, AWS, Google) increasingly sell SaaS, IaaS, and configured hardware directly to enterprises, pressuring VAR hardware margins.",
+    "Public-sector funding volatility: Government and education sales are vulnerable to US federal shutdowns, continuing resolutions, and state/local budget delays.",
+    "Hardware cyclicality: Hardware represented ~71.6% ($16.07B) of FY2025 net sales; any slowdown in corporate PC refresh cycles or AI infrastructure ROI could weigh on revenue growth."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:26:20",
+    "seconds": 108
+  }
+}

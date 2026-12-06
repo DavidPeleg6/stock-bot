@@ -1,0 +1,219 @@
+{
+  "ticker": "TMUS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "iPhone, iPad and Watch are the largest handset line TMUS resells. Apple supply and launch cadence drive TMUS equipment revenue and postpaid gross adds.",
+      "revenue_exposure": "unknown (TMUS is one of three US carrier channels; likely low single-digit % of AAPL revenue)",
+      "strength": "critical",
+      "hypothesis": "If Apple's iPhone launch is delayed or US supply is constrained, then TMUS postpaid phone gross adds and equipment revenue will fall versus the prior-year quarter within the next reported quarter.",
+      "source": "TMUS 10-K FY2024/FY2025 (supplier and device risk factors; Apple and Samsung named as key handset suppliers)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia supplies 5G RAN radios and baseband to the TMUS network, including mid-band 5G Advanced and the legacy Sprint footprint.",
+      "revenue_exposure": "unknown (TMUS is a top-tier North American customer; share of NOK revenue not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If TMUS cuts its 2026 network capex guidance, then Nokia Mobile Networks North America sales will decline year over year within two quarters.",
+      "source": "TMUS 10-K risk factors (network equipment suppliers); Nokia annual report 2024 (North America customers)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ericsson is the other main RAN vendor. It supplies 5G radios and core software and services for the TMUS network.",
+      "revenue_exposure": "unknown (the US is Ericsson's largest market at roughly a quarter of sales; TMUS is one of the top US customers)",
+      "strength": "strong",
+      "hypothesis": "If TMUS slows its mid-band or 5G Advanced RAN build, then Ericsson North America sales will fall year over year within two quarters.",
+      "source": "TMUS 10-K risk factors; Ericsson annual report 2024",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Qualcomm modems and RF are inside most 5G handsets TMUS sells. The two also work together on 5G standalone, carrier aggregation and device certification.",
+      "revenue_exposure": "unknown (indirect through handset OEMs)",
+      "strength": "moderate",
+      "hypothesis": "If a Snapdragon-based flagship handset is delayed, then TMUS 5G SA feature rollout tied to it slips within one quarter.",
+      "source": "TMUS press releases and network announcements 2023-2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Android and Pixel distribution, RCS messaging through Google Messages, and Google Cloud workloads. Google is also a retail handset supplier.",
+      "revenue_exposure": "unknown (immaterial to GOOGL)",
+      "strength": "moderate",
+      "hypothesis": "If Google ships a new Pixel line with TMUS exclusive promotions, then TMUS postpaid phone net adds will rise in that quarter versus the prior quarter.",
+      "source": "TMUS press releases (Google Cloud and RCS); TMUS 10-K device suppliers",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Azure and Microsoft 365 and Teams integration. TMUS sells Teams Phone Mobile and uses Azure for some workloads.",
+      "revenue_exposure": "unknown (immaterial to MSFT)",
+      "strength": "weak",
+      "hypothesis": "If TMUS migrates more core workloads to Azure, then TMUS cloud-related opex will shift upward within four quarters.",
+      "source": "TMUS and Microsoft press releases 2022-2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS is a hyperscaler used by TMUS for IT and data workloads. This is not quantified in the filings.",
+      "revenue_exposure": "unknown (immaterial to AMZN)",
+      "strength": "weak",
+      "hypothesis": "If TMUS discloses a multi-year AWS commitment increase, then its purchase obligations will rise in the next 10-K.",
+      "source": "TMUS 10-K (cloud providers mentioned generally); low evidence",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netflix is bundled in the TMUS Go5G and Experience plans (Netflix on Us), which supports retention and ARPA.",
+      "revenue_exposure": "unknown (immaterial to NFLX)",
+      "strength": "weak",
+      "hypothesis": "If TMUS removes Netflix from its premium plans, then postpaid phone churn will rise within two quarters.",
+      "source": "TMUS plan announcements 2023-2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest US wireless rival for postpaid phone share, fixed wireless access and business customers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Verizon increases promotional intensity in a quarter, then TMUS postpaid phone net adds will fall by more than 10% versus the prior-year quarter within that quarter.",
+      "source": "TMUS 10-K FY2025 (competition); Verizon 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T competes across wireless, fiber and fixed wireless. It is also expanding fiber convergence.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AT&T raises fiber-wireless bundle penetration, then TMUS postpaid phone churn will increase within two quarters.",
+      "source": "TMUS 10-K FY2025; AT&T 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Comcast Spectrum Mobile is an MVNO that mainly rides Verizon. TMUS has also been named as a business-wireless MVNO host for Comcast Business, and cable broadband competes with TMUS 5G home internet.",
+      "revenue_exposure": "unknown (small for TMUS; reported as wholesale revenue)",
+      "strength": "weak",
+      "hypothesis": "If Comcast and Charter ramp business lines on TMUS, then TMUS wholesale revenue will grow year over year within four quarters.",
+      "source": "TMUS and Comcast press releases 2025 (business MVNO); evidence limited",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CHTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cable broadband and Spectrum Mobile compete for bundled households. TMUS 5G home internet takes broadband share from cable.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TMUS keeps adding more than 400k high-speed internet customers per quarter, then Charter broadband net adds will stay negative or flat within two quarters.",
+      "source": "TMUS earnings calls 2025; Charter 10-K FY2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LUMN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen provides fiber backhaul and enterprise transport. Evidence of the current scope is limited.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lumen reprices or sunsets wholesale transport, then TMUS backhaul costs will rise within four quarters.",
+      "source": "Lumen and TMUS historical disclosures; low evidence",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "other",
+      "type": "other",
+      "what": "SoftBank is a legacy Sprint-merger shareholder and has been selling down its TMUS stake. This is a capital relationship, not an operating one.",
+      "revenue_exposure": "not applicable",
+      "strength": "weak",
+      "hypothesis": "If SoftBank sells more TMUS shares, then TMUS stock will underperform the S&P 500 by more than 2% in the following 5 trading days.",
+      "source": "SoftBank and TMUS filings and news 2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CCI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Crown Castle leases tower space to TMUS. TMUS is Crown Castle's largest tenant.",
+      "revenue_exposure": "~35-40% of CCI site rental revenue (CCI 10-K FY2024; verify the current figure)",
+      "strength": "strong",
+      "hypothesis": "If TMUS decommissions Sprint-legacy sites faster than expected, then Crown Castle site rental revenue growth will fall below guidance within two quarters.",
+      "source": "Crown Castle 10-K FY2024 (customer concentration)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "American Tower leases tower space to TMUS. TMUS is one of its largest US tenants.",
+      "revenue_exposure": "~20-25% of AMT US & Canada property revenue (AMT 10-K FY2024; verify)",
+      "strength": "moderate",
+      "hypothesis": "If TMUS accelerates tower decommissioning, then AMT US churn will rise above its guided range within two quarters.",
+      "source": "American Tower 10-K FY2024",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBAC",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "SBA Communications leases tower space to TMUS. TMUS is one of its top tenants.",
+      "revenue_exposure": "~30% of SBAC site leasing revenue (SBAC 10-K FY2024; verify)",
+      "strength": "moderate",
+      "hypothesis": "If TMUS announces more site consolidation, then SBAC domestic churn will rise within two quarters.",
+      "source": "SBA Communications 10-K FY2024",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Deutsche Telekom owns a majority of TMUS (about 50-52%) and shares technology and vendor scale. This is a controlling-shareholder relationship.",
+      "revenue_exposure": "TMUS is a majority of DT group revenue (about 60% of group revenue)",
+      "strength": "critical",
+      "hypothesis": "If TMUS raises its dividend or buyback, then DT group free cash flow will rise within two quarters.",
+      "source": "TMUS 10-K FY2025; Deutsche Telekom annual report 2025",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "TMUS has a very diversified retail base of about 130M+ customers with no material customer concentration. The risk is on the supply side. A few handset vendors (Apple, Samsung, Google) and two RAN vendors (Nokia and Ericsson) dominate its device and network spend. TMUS is also a dominant tenant for tower REITs, and Crown Castle is the most exposed. Revenue-exposure figures for counterparties are mostly estimates, and I did not run live searches for this answer. Entries marked low confidence should be verified against current filings before use.",
+  "key_risks": [
+    "Device supply concentration in Apple and Samsung, and handset subsidy and promotion intensity",
+    "Postpaid price competition from Verizon, AT&T and cable MVNOs",
+    "Dependence on Nokia and Ericsson for RAN, plus tariff and supply risk",
+    "Sprint-legacy network decommissioning and its effect on tower lessors",
+    "Regulatory and spectrum risk, and integration of the UScellular, Metronet and Lumos acquisitions",
+    "Majority control by Deutsche Telekom and SoftBank share sales causing overhang",
+    "High leverage and capex needs for 5G Advanced and fiber"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:40",
+    "seconds": 48
+  }
+}

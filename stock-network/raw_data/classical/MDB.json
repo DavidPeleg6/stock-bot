@@ -1,0 +1,27 @@
+{
+  "ticker": "MDB",
+  "classical_view": "overvalued",
+  "confidence": 0.6,
+  "summary": "MongoDB is a fast-growing database platform (24.3% 3-year revenue CAGR) that has only just reached breakeven on a GAAP basis, with TTM operating margin of -0.5%. FCF of $0.66B is flattered by $0.56B SBC (20.3% of revenue) and working capital. The reverse DCF needs 18.2% FCF growth for ten years and the DCF shows -38.6%.",
+  "business_model": "MongoDB sells a document database, mainly through its Atlas managed cloud service plus an enterprise self-managed edition. Customers are developers and enterprises building applications; revenue is consumption and subscription based.",
+  "profitability": "Gross margin of 72.7% is below the 72.5%+ software norm and has drifted down from 74.8% in FY2024. Operating margin improved from -27.0% in FY2023 to -0.5% TTM (12.7th percentile) with ROIC of -1.9%, below the 13.2% WACC. DuPont: 2.1% net margin, 0.74x turnover, 1.27x leverage.",
+  "growth": "Revenue grew from $1.28B in FY2023 to $2.46B in FY2026 and $2.78B TTM, a 24.3% 3-year CAGR (85.7th percentile) with the Atlas cloud driver. Growth is decelerating from the pace of FY2023-FY2025 but remains well above the 14.0% peer median.",
+  "balance_sheet": "Cash is $2.41B against $0.03B debt, current ratio 4.87 and Altman Z of 16.57 (not very meaningful for software). Net cash gives ample runway; negative interest coverage reflects operating loss, not leverage.",
+  "cash_flow_quality": "FCF of $0.66B (23.7% margin) exceeds net income of $0.06B by 11x, so the conversion ratio is not informative. SBC is $0.56B, 20.3% of revenue, and consumes about 85% of FCF; FCF less SBC is roughly $0.10B. Piotroski 6.",
+  "valuation": "EV/Sales is 6.67x vs 9.0x peers, forward P/E 31.7x vs 27.5x, EV/EBITDA 160.9x and TTM P/E 355x. The DCF (13.2% WACC, 14.6% growth) gives $159.82 (-38.6%) and the reverse DCF needs 18.2% FCF CAGR for ten years. Because the DCF ignores SBC the true economic hurdle is higher still.",
+  "moat": "Developer mindshare for the document model and high switching costs once data is stored in Atlas. Competition from hyperscaler databases and Postgres-compatible services is intense and the moat is moderate.",
+  "risks": [
+    "Heavy SBC dilution at 20% of revenue",
+    "Hyperscaler and open-source database competition",
+    "Consumption volatility and slowing Atlas growth",
+    "Reverse DCF needs 18% FCF growth"
+  ],
+  "bull_case": "Atlas growth, AI-workload demand and operating leverage could lift margins toward software norms from near zero. Net cash of $2.4B leaves flexibility.",
+  "bear_case": "After SBC, owner earnings are thin and ROIC is negative. Sustaining the implied 18% FCF CAGR needs both continued share gains and large margin expansion.",
+  "verdict": "MongoDB screens as overvalued on classical measures: growth is real but SBC-adjusted profitability is thin against a demanding implied growth path. This is classical fundamental analysis only and ignores momentum and supply-chain signals.",
+  "as_of": "2026-12-05T11:48:48",
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "written_at": "2026-12-05T11:51:45"
+  }
+}

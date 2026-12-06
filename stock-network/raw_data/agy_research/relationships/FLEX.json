@@ -1,0 +1,239 @@
+{
+  "ticker": "FLEX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies data center, cloud, and power infrastructure under a multi-year commercial agreement backed by a 5-year warrant for up to 3,859,851 FLEX shares at $51.29/sh (amended Oct 2026 for the Axiom spin-off).",
+      "revenue_exposure": "<10% of FLEX revenue (FY2026 10-K; no single customer >10%)",
+      "strength": "critical",
+      "hypothesis": "If AWS increases annual data center capex by >15% YoY, then FLEX's Cloud and Power Infrastructure (CPI/Axiom) revenue and AMZN warrant vesting will accelerate within 2-3 quarters.",
+      "source": "Flex Ltd. Form 8-K / Warrant Agreement (Aug 15, 2025) and Warrant Amendment filing (Oct 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies data center power infrastructure, thermal systems, and complex hardware manufacturing under a multi-year contract highlighted as a key CPI growth driver.",
+      "revenue_exposure": "<10% of FLEX revenue (FY2026 10-K; no single customer >10%)",
+      "strength": "strong",
+      "hypothesis": "If Alphabet raises its 2027 data center capex guidance, then FLEX/Axiom will report higher CPI backlog and capital deployment ramp within 1-2 quarters.",
+      "source": "Flex Ltd. Q4 FY2026 Earnings Call Transcript (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Co-develops factory-integrated modular AI data center reference designs (Omniverse DSX Blueprint, Vera Rubin NVL72, GB300) and 800 VDC power shelves, while deploying NVIDIA cuOpt in factories and DRIVE Orin in automotive.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA's GB300 or Vera Rubin NVL72 rack shipments are delayed by >1 quarter, then FLEX's 800 VDC power rack and modular AI data center deployments will experience corresponding revenue push-outs within 1-2 quarters.",
+      "source": "Flex Ltd. press releases and investor updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Serves as a Tier-1 EMS manufacturing partner producing enterprise and telecom networking hardware, including Cisco NCS 540 Series routers in Chennai, India.",
+      "revenue_exposure": "<10% of FLEX revenue (FY2026 10-K; no single customer >10%)",
+      "strength": "strong",
+      "hypothesis": "If Cisco's networking hardware orders decline >10% YoY, then FLEX's Integrated Technology Solutions (ITS) communications revenue will contract within 1-2 quarters.",
+      "source": "Cisco Supplier Disclosures & Chennai Manufacturing Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides production and final assembly manufacturing for HP Inc. personal computers and printing hardware across facilities in Brazil, India, Singapore, and Malaysia.",
+      "revenue_exposure": "<10% of FLEX revenue (FY2026 10-K; no single customer >10%)",
+      "strength": "moderate",
+      "hypothesis": "If HP Inc. PC and printer unit shipments fall >5% YoY, then FLEX's consumer/print assembly utilization in Southeast Asia and Latin America will soften within 1-2 quarters.",
+      "source": "HP Inc. Official Supplier List (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies power conversion, cooling, and rack-scale data center hardware within the hyperscale AI infrastructure ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft moderates Azure data center buildout pace, then FLEX's CPI segment revenue growth will decelerate within 2 quarters.",
+      "source": "Industry & Earnings Analysis of Hyperscale Capex and Flex CPI Segment (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Supplies high-density data center power and thermal management hardware supporting Meta's expanding AI cluster capex.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta trims its annual AI infrastructure capex guidance, then FLEX/Axiom's addressable power and cooling hardware demand will soften within 2 quarters.",
+      "source": "Industry & Earnings Analysis of Hyperscale Capex and Flex CPI Segment (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Partners with Nokia on 5G standalone private wireless and Industry 4.0 smart-factory automation while historically supporting telecom EMS manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia expands private 5G enterprise deployments in Latin America and industrial hubs, then FLEX's smart-factory automation adoption and telecom EMS volumes will see incremental support within 2-4 quarters.",
+      "source": "Nokia & Flex 5G Private Wireless Collaboration Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources STMicroelectronics silicon carbide (SiC) MOSFETs for Flex's automotive high-voltage power conversion units, including on-board chargers and DC/DC converters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics faces SiC wafer or MOSFET supply constraints, then FLEX's automotive EV power electronics production lead times will lengthen within 1-2 quarters.",
+      "source": "Flex Automotive Power Electronics & STMicroelectronics Collaboration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly as a global Tier-1 EMS/ODM provider across cloud/data center infrastructure, healthcare, automotive, and networking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Jabil wins incremental hyperscale AI rack integration share at lower margins, then FLEX's ITS/CPI win rates or operating margins will face pricing pressure within 2-3 quarters.",
+      "source": "Flex Ltd. FY2026 Form 10-K (filed May 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in hyperscale cloud rack integration, high-speed AI networking switches, and enterprise communications hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Celestica captures a greater share of next-generation 1.6TbE AI switching and rack programs from hyperscalers, then FLEX's cloud hardware share will lag peer growth within 2 quarters.",
+      "source": "Flex Ltd. FY2026 Form 10-K (filed May 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SANM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in high-reliability, complex industrial, medical, defense, and communications electronics manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sanmina expands capacity in regulated medical and industrial verticals, then FLEX's Regulated Manufacturing Solutions (RMS) bidding competitiveness will tighten within 2-4 quarters.",
+      "source": "Flex Ltd. FY2026 Form 10-K (filed May 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "Competes in data center critical power (800 VDC racks) and liquid cooling distribution units (CDUs) while both operate inside NVIDIA's AI infrastructure ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv accelerates adoption of its integrated CoolChip CDU and OCP DC power racks among hyperscalers, then FLEX/Axiom will face heightened pricing and share competition in AI data center power/thermal within 2-3 quarters.",
+      "source": "NVIDIA Ecosystem & Data Center Power/Cooling Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "Competes and coexists in grid-to-chip data center electrical power distribution and pre-integrated modular power enclosures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eaton's Fibrebond modular power enclosures gain share with hyperscalers seeking faster time-to-power, then FLEX/Axiom's modular AI power module growth could face headwinds within 2-4 quarters.",
+      "source": "Eaton & Flex Data Center Power Infrastructure Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in rack-scale AI server integration and liquid-cooled data center deployments for enterprise and cloud customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro resolves supply constraints and regains liquid-cooled AI server market share, then FLEX's compute rack-integration growth will face greater competition within 1-2 quarters.",
+      "source": "AI Server & EMS Supply Chain Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Maintained historical specialized manufacturing ties (such as U.S. Mac Pro assembly), though Apple's high-volume assembly is dominated by Foxconn and Pegatron.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple shifts more non-Asian specialized Mac or hardware assembly to North America, then FLEX could see modest incremental U.S. manufacturing orders within 2-4 quarters.",
+      "source": "Industry Supply Chain Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies automotive electronics, power conversion systems, and sustainable manufacturing solutions to Ford, earning Ford's 2025 Sustainability Supplier of the Year award.",
+      "revenue_exposure": "<10% of FLEX revenue (FY2026 10-K; no single customer >10%)",
+      "strength": "strong",
+      "hypothesis": "If Ford cuts North American EV and hybrid production schedules by >10%, then FLEX's Regulated Manufacturing Solutions (RMS) automotive revenue will decline within 1-2 quarters.",
+      "source": "Flex Press Release: Ford 2025 Sustainability Supplier of the Year (June 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BHE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named peer in Flex's 10-K competing in high-reliability complex manufacturing across medical, industrial, and aerospace/defense end markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Benchmark Electronics wins outsized medical and industrial outsourcing contracts, then FLEX's RMS segment margin expansion could face modest pressure within 2-4 quarters.",
+      "source": "Flex Ltd. FY2026 Form 10-K (filed May 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HNHPF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes globally as the world's largest contract manufacturer (Foxconn) across AI data center servers, cloud hardware, and automotive EV components.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Foxconn expands North American AI server and power rack capacity faster than peers, then FLEX's hyperscale hardware market share will face increased competitive pressure within 2-3 quarters.",
+      "source": "Flex Ltd. FY2026 Form 10-K & EMS Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXT",
+      "direction": "other",
+      "type": "power",
+      "what": "Former majority-owned solar tracker subsidiary fully spun off in January 2024 (rebranded Nextpower in late 2025), with remaining Tax Receivable Agreement and separation ties.",
+      "revenue_exposure": "0% (deconsolidated post-Jan 2024 spin-off)",
+      "strength": "weak",
+      "hypothesis": "If Nextpower experiences material tax audit adjustments related to pre-spin periods, then FLEX could incur minor TRA or tax-sharing accounting impacts within 2-4 quarters.",
+      "source": "Flex Ltd. FY2025 & FY2026 Form 10-K Filings",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Flex Ltd.'s FY2026 Form 10-K (filed May 20, 2026; $27.91B net sales), no single customer accounted for more than 10% of total net sales, while the top 10 customers combined represented 45% of net sales. However, the September 2026 Form 10 for the planned Axiom Solutions International (CPI) spin-off highlights high customer concentration within the data center segment and notes that customer agreements typically lack minimum purchase guarantees.",
+  "key_risks": [
+    "Tariffs, export controls, and trade policy volatility impacting Flex's global footprint (44% North America including ~8M sq ft in Mexico, 20% Europe, 16% China), where tariff pass-throughs dilute operating margins and create working-capital timing mismatches.",
+    "High customer concentration and lack of binding minimum take-or-pay purchase commitments in the Cloud and Power Infrastructure (CPI/Axiom) segment, exposing Flex to hyperscaler capex delays or insourcing.",
+    "Execution, separation cost, and tax-free qualification risks surrounding the planned Q1 calendar 2027 spin-off of Axiom Solutions International (ticker: AXM).",
+    "Utility grid interconnection delays, skilled labor shortages, and specialized power/cooling component bottlenecks constraining the pace of AI data center deployments.",
+    "Intense pricing and margin competition from global EMS/ODM rivals (Jabil, Celestica, Sanmina, Foxconn) across regulated and cloud hardware verticals."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:13:56",
+    "seconds": 127
+  }
+}

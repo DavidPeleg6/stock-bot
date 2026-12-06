@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "updated": "2026-12-05T13:00:00",
+  "capital": 30000,
+  "n_positions": 12,
+  "max_weight": 0.15,
+  "min_weight": 0.04,
+  "corr_penalty": 0.5,
+  "signal_weights": {
+    "analyst_upside": 0.22,
+    "momentum_12_1": 0.33,
+    "customer_spillover": 0.05,
+    "quality": 0.1,
+    "llm_conviction": 0.3
+  },
+  "weight_floor": 0.05,
+  "max_weight_change": 0.05,
+  "bl": {
+    "risk_aversion": 2.5,
+    "view_scale": 0.1,
+    "tau": 0.05,
+    "learner_view_scale": 0.1
+  },
+  "cautions": [],
+  "cluster_cut": 0.4,
+  "max_per_cluster": 2,
+  "max_cluster_weight": 0.35,
+  "candidate_pool": 30,
+  "wide_pool": 45,
+  "bl_prior": "equal",
+  "changelog": [
+    {
+      "date": "2026-12-04",
+      "by": "Claude (orchestrator)",
+      "change": "momentum 0.20->0.33, customer_spillover 0.15->0.05 (floor), analyst 0.25->0.22",
+      "why": "5y walk-forward (engine/output/backtest_long.md): out-of-sample momentum-only Sharpe 1.18 vs mom+spillover 0.68; spillover kept at floor so the learner can re-earn it from live IC"
+    },
+    {
+      "date": "2026-12-04",
+      "by": "Claude (orchestrator)",
+      "change": "cluster_cut 0.5->0.4",
+      "why": "at 100 tickers the 0.5 cut merged 50 names into one cluster (all AI hardware), leaving too few eligible names for 7 positions; 0.4 gives 42 clusters, largest 33"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Claude (orchestrator), at the user's request",
+      "change": "n_positions 7->12, max_weight 0.25->0.15, min_weight 0.05->0.04, candidate_pool 20->30, wide_pool 30->45",
+      "why": "picks are highly correlated AI-hardware names (mean pairwise corr ~0.4-0.5); 12 positions of ~$2.5k cut idiosyncratic risk while each stays meaningful; pool widened so 12 reviewed names can pass the cluster rules"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Claude (orchestrator)",
+      "change": "min_conviction_to_fund 0.2 (new)",
+      "why": "with 12 slots and a 0.5 correlation penalty, the greedy pick funded names with conviction 0.10-0.15 (MXL, OKTA, FSLY, MSFT; ~30% of capital) over reviewed names at 0.45-0.55 (ONTO, COHR, CIEN); money now needs positive evidence"
+    }
+  ],
+  "min_conviction_to_fund": 0.2
+}

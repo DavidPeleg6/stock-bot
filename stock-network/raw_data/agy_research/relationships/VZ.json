@@ -1,0 +1,239 @@
+{
+  "ticker": "VZ",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Verizon purchases iPhones and connected devices as its largest handset vendor and bundles Apple One and Apple Music perks into myPlan subscriptions.",
+      "revenue_exposure": "unknown (VZ FY2025 10-K notes substantial majority of devices come from a small group led by Apple and Samsung without numeric breakout)",
+      "strength": "critical",
+      "hypothesis": "If Apple delays a flagship iPhone launch by more than four weeks, then Verizon wireless equipment revenue and quarterly upgrade rates will decline sequentially within the same fiscal quarter.",
+      "source": "Verizon Communications FY2025 Form 10-K (filed Feb 17, 2026) & Verizon myPlan disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Verizon supplies high-capacity dark fiber infrastructure under a $2B+ AI Connect agreement to interconnect AWS AI data centers, while AWS participates in Verizon's 6G Innovation Forum.",
+      "revenue_exposure": "~1.4% of VZ annualized revenue on a multi-year basis ($2B+ total contract value announced Oct 2026)",
+      "strength": "strong",
+      "hypothesis": "If AWS accelerates US AI data center cluster deployments, then Verizon Business fiber and AI Connect backlog will expand within 2-4 quarters.",
+      "source": "Verizon / AWS Dark Fiber Agreement coverage (Oct 2026) & 6G Innovation Forum announcement (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Verizon provides dark fiber data-center interconnectivity to Google under a $1B+ multi-year deal while deploying Google Cloud Gemini Enterprise AI for customer service and selling Pixel devices.",
+      "revenue_exposure": "<1% of VZ annualized revenue ($1B+ multi-year dark fiber contract value announced Jul 2026)",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud expands US AI data center capacity faster than consensus, then Verizon's enterprise fiber bookings will increase within 2 quarters.",
+      "source": "Verizon / Google $1B+ Dark Fiber Deal coverage (Jul 2026) & Google Cloud Press Corner (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Corning supplies over 80 million miles of high-density Contour Flow optical fiber and connectivity solutions to Verizon from 2027 through 2032 for broadband expansion and AI backbone routes.",
+      "revenue_exposure": "unknown (multi-billion-dollar 2027-2032 supply agreement; exact annual dollar minimums undisclosed)",
+      "strength": "critical",
+      "hypothesis": "If Verizon scales its fiber passings toward its 40-50 million target post-Frontier close, then Corning's Optical Communications carrier revenue will grow year-over-year within 2-4 quarters.",
+      "source": "Verizon & Corning Multi-Year Supply Agreement Press Release (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Intel supplies Xeon Scalable and Xeon 6 SoCs with integrated vRAN Boost to power Verizon's virtualized 5G RAN infrastructure alongside Samsung, and joined Verizon's 6G Innovation Forum.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon accelerates single-server vRAN consolidation across its cell sites, then Intel's network and edge Xeon 6 shipments to telecom OEMs will rise within 2-3 quarters.",
+      "source": "Intel & Samsung vRAN / Xeon 6 disclosures (2025-2026) & Verizon 6G Innovation Forum (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ciena supplies packet-optical transport systems and WaveLogic coherent optics (including 1.6 Tb/s WaveLogic 6 Extreme trials) for Verizon's long-haul, metro, and Managed Optical Fiber Networks.",
+      "revenue_exposure": "<10% of CIEN revenue (dropped below 10% threshold in FY2023-FY2025 10-Ks after 11.1% / $402.8M in FY2022)",
+      "strength": "strong",
+      "hypothesis": "If Verizon ramps AI Connect long-haul wavelength deployments for hyperscalers, then Ciena's North American telco optical orders will increase within 1-2 quarters.",
+      "source": "Ciena FY2025 Form 10-K & Verizon WaveLogic 6 Extreme trial announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cisco supplies IP routing, Network Convergence Systems, Acacia coherent optics, managed SD-WAN for Verizon Business, and participates in Verizon's 6G Innovation Forum.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon Business expands managed SD-WAN and IP-over-DWDM core upgrades, then Cisco's service provider routing and optical revenue will benefit within 2-3 quarters.",
+      "source": "Cisco & Verizon enterprise/optical announcements (2025-2026) & 6G Innovation Forum (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia supplies IP routing, optical networking, and private 5G Digital Automation Cloud platforms certified on Verizon spectrum, and is a founding member of Verizon's 6G Innovation Forum.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon Business accelerates private 5G enterprise deployments on licensed spectrum, then Nokia's North American enterprise wireless bookings will increase within 2-4 quarters.",
+      "source": "Nokia DAC certification & Verizon 6G Innovation Forum announcements (Sep 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Palo Alto Networks partners with Verizon Business on Zero Trust and SASE managed security offerings and joined Verizon's 6G Innovation Forum for network security architecture.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Verizon's managed SASE bundles accelerates, then Palo Alto Networks' carrier-channel NGS ARR will rise within 2-3 quarters.",
+      "source": "Palo Alto Networks & Verizon 6G Innovation Forum expansion announcement (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Nvidia joined Verizon's 6G Innovation Forum in 2026 to collaborate on accelerated computing, AI-native RAN, and edge-AI workloads including real-time smart glasses trials.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon commercializes GPU-accelerated AI-RAN or edge-AI nodes across its network, then Nvidia's telecom AI infrastructure deployments will expand within 4-6 quarters.",
+      "source": "Verizon 6G Innovation Forum expansion announcement (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Meta is a founding member of Verizon's 6G Innovation Forum defining edge-AI and spatial wearable requirements and an early tester of Verizon AI Connect solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta scales untethered AI smart glasses requiring low-latency cellular edge compute, then Verizon's edge-AI traffic and premium unlimited plan uptake will rise within 4-8 quarters.",
+      "source": "Verizon 6G Innovation Forum (Sep 2025) & Verizon AI Connect reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Qualcomm supplies 5G modem-RF platforms embedded in smartphones sold by Verizon and is a founding member of Verizon's 6G Innovation Forum.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm's next-generation 5G-Advanced modems drive a consumer upgrade cycle, then Verizon's postpaid device upgrade rate will increase within 1-2 quarters of flagship launches.",
+      "source": "Verizon 6G Innovation Forum founding announcement (Sep 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Verizon targets Microsoft Azure and hyperscale ecosystems through Verizon AI Connect for low-latency metro/long-haul fiber and private multi-access edge computing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Azure expands enterprise private edge computing deployments in US metros, then Verizon's enterprise MEC and fiber connectivity revenue will grow within 2-4 quarters.",
+      "source": "Verizon AI Connect strategic disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "HPE (including Juniper Networks post-acquisition) supplies enterprise servers, edge infrastructure, and carrier routing/switching used across Verizon's network and business solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon consolidates core routing or enterprise edge workloads onto HPE/Juniper platforms, then HPE's service provider networking orders will increase within 2-3 quarters.",
+      "source": "HPE / Juniper Networks integration & telecom ecosystem reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Verizon distributes discounted Netflix streaming subscriptions bundled with HBO Max as a monthly add-on perk inside Verizon myPlan and +Play.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Verizon increases promotional subsidies on its Netflix myPlan perk, then Verizon's consumer postpaid wireless churn will decline within 1-2 quarters.",
+      "source": "Verizon myPlan Perks product disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Ericsson is a primary strategic supplier of Verizon's 5G RAN infrastructure and rolled out the Ericsson Intelligent Controller for AI-native RAN automation nationwide in 2026.",
+      "revenue_exposure": "unknown (North America is ~35% of ERIC group sales, with Verizon, AT&T, and T-Mobile as top regional accounts)",
+      "strength": "critical",
+      "hypothesis": "If Verizon trims annual wireless RAN capital expenditures by more than 10%, then Ericsson's North America Networks segment sales will decline within 1-2 quarters.",
+      "source": "Ericsson Form 20-F & Verizon-Ericsson EIC nationwide rollout press release (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "T-Mobile is Verizon's primary nationwide rival in 5G postpaid wireless and Fixed Wireless Access broadband, and struck a 2025 business MVNO deal with Comcast and Charter.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If T-Mobile intensifies postpaid phone promotional subsidies or FWA pricing discounts, then Verizon's quarterly consumer postpaid phone net additions will slow within 1-2 quarters.",
+      "source": "Verizon FY2025 Form 10-K (filed Feb 17, 2026) & Light Reading (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T competes directly with Verizon across nationwide postpaid wireless, enterprise telecom services, and consumer/business fiber broadband deployments.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If AT&T accelerates fiber-to-the-home overbuilds in overlapping territories, then Verizon's broadband net additions or ARPU in those markets will face pressure within 2-4 quarters.",
+      "source": "Verizon FY2025 Form 10-K (filed Feb 17, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon provides nationwide wholesale wireless network capacity to Comcast's Xfinity Mobile under a modernized MVNO agreement while competing against Comcast in broadband and wireless bundles.",
+      "revenue_exposure": "unknown (estimated multi-billion-dollar combined wholesale MVNO stream with Charter)",
+      "strength": "strong",
+      "hypothesis": "If Comcast shifts additional consumer or SMB mobile traffic away from Verizon onto alternative wholesale partners, then Verizon's wholesale wireless service revenue growth will decelerate within 2-4 quarters.",
+      "source": "Verizon MVNO update disclosures & Broadband Breakfast / Light Reading (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CHTR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon supplies nationwide wholesale 4G/5G network access to Charter's Spectrum Mobile under an amended MVNO contract while competing with Charter in converged broadband-mobile bundles.",
+      "revenue_exposure": "unknown (estimated multi-billion-dollar combined wholesale MVNO stream with Comcast)",
+      "strength": "strong",
+      "hypothesis": "If Charter's Spectrum Mobile net line additions slow sharply due to broadband maturity, then Verizon's wholesale MVNO revenue trajectory will moderate within 2 quarters.",
+      "source": "Verizon MVNO update disclosures & Broadband Breakfast / Fierce Network (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K ($138.2B total revenue: $106.8B Consumer, $29.1B Business), Verizon reports no single-customer revenue concentration given its ~116M consumer wireless connections and broad enterprise base; however, wholesale MVNO agreements with Comcast and Charter represent a multi-billion-dollar service revenue stream, and Verizon faces notable supplier concentration in handsets (led by Apple and Samsung) and RAN/fiber infrastructure (Ericsson, Samsung, Corning).",
+  "key_risks": [
+    "Intense wireless, FWA, and cable-MVNO bundling competition from T-Mobile, AT&T, Comcast, and Charter pressuring ARPU and subscriber retention.",
+    "High total debt load (expanded by the ~$20B Frontier Communications acquisition closed Jan 2026) creating sensitivity to interest rates and refinancing costs.",
+    "Supplier concentration and tariff/geopolitical exposure across a small group of handset OEMs (Apple, Samsung) and network/fiber vendors (Ericsson, Corning).",
+    "Wholesale MVNO diversification risk after Comcast and Charter signed a secondary business MVNO agreement with T-Mobile in 2025.",
+    "Execution and capital-return risk on multi-year fiber expansion (40-50M passings target) and AI Connect hyperscaler infrastructure builds."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:22:40",
+    "seconds": 117
+  }
+}

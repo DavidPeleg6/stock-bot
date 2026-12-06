@@ -1,0 +1,83 @@
+{
+  "ticker": "TME",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Tencent is controlling shareholder (57.2% economic, 93.6% voting) and provides traffic, advertising, IT infrastructure and payments.",
+      "revenue_exposure": "unknown (Tencent a related party)",
+      "strength": "critical",
+      "hypothesis": "If Tencent reduces WeChat/QQ traffic support, then TME online music MAUs fall within 2 quarters.",
+      "source": "Tencent Music FY2025 20-F filed 2026-04-17 (Risk factors; principal shareholders)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "2017 cross-shareholding: Spotify holds ~9.0% of TME (voting proxy to Tencent); TME holds ~2.5% stake in Spotify at inception.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify sells its TME stake, then TME shares face overhang within 1 quarter.",
+      "source": "Tencent Music FY2025 20-F filed 2026-04-17 (Principal shareholders; Spotify investor agreement)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Sony Music licenses recorded-music catalog to TME; contract renewed in 2025.",
+      "revenue_exposure": "unknown (content costs are TME's largest cost item)",
+      "strength": "strong",
+      "hypothesis": "If Sony Music fails to renew its TME license, then TME content library and subscriber retention weaken within 2 quarters.",
+      "source": "Tencent Music FY2025 20-F filed 2026-04-17 (Content licensing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMG",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Warner Music Group licenses catalog to TME; renewed in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WMG shifts to exclusive deals with a rival, then TME paying-user growth slows within 2 quarters.",
+      "source": "Tencent Music FY2025 20-F filed 2026-04-17 (Content licensing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMGNF",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Universal Music Group multi-year license extension and a joint label with TME (UMGNF trades OTC).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMG terms tighten on AI usage, then TME royalty cost rises within 4 quarters.",
+      "source": "Music Business Worldwide / UMG-TME announcements (2025-26)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTES",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NetEase Cloud Music competitor sued TME in June 2024 for abuse of dominance in music licensing; renewed all three majors in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the Zhejiang court rules against TME, then TME faces damages and sublicensing remedies within 4 quarters.",
+      "source": "Tencent Music FY2025 20-F filed 2026-04-17 (Legal proceedings); MBW 2026",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration disclosed (consumer subscriptions, advertising, karaoke). Tencent is controlling shareholder and key distribution channel. Private competitors: ByteDance Douyin/Soda Music, Kuaishou (HK-listed). Other labels named: Bin-music, Emperor Entertainment, Rock Records, Dream Music Group.",
+  "key_risks": [
+    "Dependence on Tencent",
+    "Regulatory limits on exclusive licensing",
+    "Label licensing renewal costs",
+    "NetEase litigation"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

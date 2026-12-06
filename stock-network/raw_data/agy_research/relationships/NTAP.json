@@ -1,0 +1,195 @@
+{
+  "ticker": "NTAP",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD SYNNEX serves as NetApp's largest indirect channel distributor, reselling NetApp enterprise storage hardware and software to resellers and end customers.",
+      "revenue_exposure": "~24% of NTAP net revenues (NetApp Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If TD SYNNEX experiences a major enterprise IT distribution slowdown or shifts share toward competing storage vendors, then NetApp's quarterly product billings will decelerate within 1-2 quarters.",
+      "source": "NetApp Form 10-K (FY2025/FY2026, filed June 5, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics acts as a tier-one global distributor for NetApp's hybrid cloud and all-flash storage systems through its Enterprise Computing Solutions segment.",
+      "revenue_exposure": "~21% of NTAP net revenues (NetApp Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Arrow Electronics' Enterprise Computing Solutions storage bookings grow >15% YoY, then NetApp's Hybrid Cloud segment product revenue will beat consensus estimates within 1 quarter.",
+      "source": "NetApp Form 10-K (filed June 5, 2026) and Arrow Electronics 2026 North America Distributor of the Year release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS operates Amazon FSx for NetApp ONTAP as a native first-party managed cloud storage service integrated with AWS AI/ML and analytics tools.",
+      "revenue_exposure": "Part of NTAP's $688M FY2026 Public Cloud segment (~10% of NTAP revenue across all hyperscalers); <1% of AMZN AWS revenue",
+      "strength": "strong",
+      "hypothesis": "If AWS expands S3 Access Points and third-generation FSx for ONTAP adoption for enterprise AI workloads, then NetApp's Public Cloud segment ARR and net revenue retention will accelerate within 2-4 quarters.",
+      "source": "NetApp FY2026 Q4 Earnings Release (April 24, 2026) and AWS FSx for ONTAP product updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft delivers Azure NetApp Files (ANF) as a first-party enterprise file storage service supporting mission-critical workloads and Red Hat OpenShift Virtualization on Azure.",
+      "revenue_exposure": "Part of NTAP's $688M FY2026 Public Cloud segment (~10% of NTAP revenue across all hyperscalers); <1% of MSFT Intelligent Cloud revenue",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure enterprise VM and OpenShift migrations accelerate using Azure NetApp Files, then NetApp's Public Cloud segment gross margin and revenue growth will expand within 2-3 quarters.",
+      "source": "NetApp FY2026 Financial Results and NetApp/Azure product announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud offers Google Cloud NetApp Volumes as a first-party managed storage service with cyber resilience and public-sector compliance certifications.",
+      "revenue_exposure": "Part of NTAP's $688M FY2026 Public Cloud segment (~10% of NTAP revenue across all hyperscalers); <1% of GOOGL Cloud revenue",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud wins regulated public-sector and enterprise AI workloads requiring ONTAP data management, then NetApp's Public Cloud revenue growth will exceed 10% YoY within 3-4 quarters.",
+      "source": "NetApp FY2026 Financial Results and BusinessWire Google Cloud NetApp Volumes announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "NetApp and Oracle partnered to launch a fully managed, OCI-native cloud storage service for enterprise workloads and AI data pipelines on Oracle Cloud Infrastructure.",
+      "revenue_exposure": "unknown (newly announced at NetApp INSIGHT Sept 2026)",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud Infrastructure customers adopt the OCI-native NetApp storage service at scale, then NetApp's Public Cloud segment will show incremental net new ARR acceleration within 3-4 quarters.",
+      "source": "NetApp INSIGHT 2026 announcement (September 2026), https://www.netapp.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NetApp and SAP expanded their cloud-native collaboration to support SAP Cloud Infrastructure with NetApp block, file, and validated StorageGRID object storage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise migrations to SAP Cloud Infrastructure accelerate in FY2027, then NetApp's Hybrid and Public Cloud attach rates on SAP enterprise workloads will increase within 2-4 quarters.",
+      "source": "NetApp INSIGHT 2026 announcement (September 2026), https://www.netapp.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NetApp co-engineers its AI Data Engine (AIDE) and AIPod architectures with NVIDIA's AI Data Platform reference design and accelerated computing stack to power enterprise RAG and agentic AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of NVIDIA AI Data Platform and accelerated AI factories grows >30% YoY, then NetApp's All-Flash Array and AI storage bookings will outperform broader enterprise storage growth within 2-3 quarters.",
+      "source": "NetApp AIPod and AI Data Engine announcements (2025-2026), https://www.netapp.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "NetApp and Cisco co-sell FlexPod and Cisco AI PODs, combining Cisco UCS servers and Nexus 400G networking with NetApp AFF/AFX all-flash storage for enterprise and AI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco's enterprise AI PODs and UCS server orders slow due to IT budget constraints, then NetApp's converged infrastructure product revenue will soften within 1-2 quarters.",
+      "source": "Cisco and NetApp FlexPod AI / Cisco AI PODs joint solution briefs (2025-2026), https://www.cisco.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NetApp incorporates Intel Xeon processors with integrated Intel QuickAssist Technology (QAT) into its AFF A-Series and ASA A-Series all-flash arrays for inline compression and deduplication.",
+      "revenue_exposure": "unknown (<1% of INTC Data Center & AI revenue)",
+      "strength": "strong",
+      "hypothesis": "If Intel experiences server CPU supply constraints or platform delays on next-generation Xeon processors, then NetApp's new all-flash array hardware shipments and product lead times will face delays within 1-2 quarters.",
+      "source": "NetApp AFF A-Series and ASA A-Series technical documentation (2025-2026), https://www.netapp.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NetApp validates ONTAP storage for Broadcom's VMware Cloud Foundation 9.1 private cloud environments while relying on Broadcom's Brocade Fibre Channel SAN switching ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom's VMware Cloud Foundation pricing changes accelerate enterprise workload repatriation or hypervisor shifts, then NetApp's SAN/NAS refresh demand will fluctuate within 2-4 quarters.",
+      "source": "NetApp VMware Cloud Foundation 9.1 validation announcements (2025-2026), https://www.netapp.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dell Technologies is NetApp's largest competitor in enterprise external and midrange storage systems, holding ~34% midrange share versus NetApp's ~11.3%.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Dell Technologies aggressively discounts PowerStore and PowerMax all-flash arrays to defend share, then NetApp's product gross margins or midrange market share will compress within 1-2 quarters.",
+      "source": "NetApp Form 10-K (2026) and IDC Worldwide Quarterly Enterprise Storage Systems Tracker (Q2 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hewlett Packard Enterprise competes directly against NetApp in enterprise storage arrays and hybrid cloud consumption models via HPE Alletra and HPE GreenLake.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If HPE gains enterprise hybrid-cloud storage share through GreenLake bundles, then NetApp's Keystone Storage-as-a-Service and Hybrid Cloud win rates will face headwinds within 2-4 quarters.",
+      "source": "NetApp Form 10-K (2026) and HPE Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron is a leading enterprise NAND flash and DRAM manufacturer in the memory supply chain that directly drives component costs for NetApp's all-flash and hybrid storage arrays.",
+      "revenue_exposure": "unknown (NetApp Form 10-K does not name individual NAND/DRAM suppliers)",
+      "strength": "moderate",
+      "hypothesis": "If Micron and peer NAND/DRAM suppliers sustain >15% sequential contract price increases, then NetApp's product gross margin will remain compressed below 55% unless offset by array price hikes within 1-2 quarters.",
+      "source": "NetApp Q1/Q2 FY2027 Earnings Calls (2026) citing NAND/DRAM inflation; Micron enterprise SSD portfolio disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PSTG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pure Storage (expansion candidate) is NetApp's closest pure-play all-flash rival in midrange and high-end enterprise storage, holding ~10.4% midrange share versus NetApp's ~11.3%.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Pure Storage wins hyperscale or AI-factory all-flash deployments at a faster pace than NetApp's AFF/AFX lineup, then NetApp's All-Flash Array revenue growth will lag Pure Storage's product growth within 2 quarters.",
+      "source": "NetApp Form 10-K (2026) and IDC Worldwide Quarterly Enterprise Storage Systems Tracker (Q2 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM (expansion candidate) competes directly with NetApp in enterprise storage platforms (IBM Storage Scale/FlashSystem) while its Red Hat unit partners with NetApp on OpenShift Virtualization.",
+      "revenue_exposure": "N/A (competitor; secondary Red Hat OpenShift software partnership)",
+      "strength": "strong",
+      "hypothesis": "If IBM's Red Hat OpenShift Virtualization wins significant VMware migration workloads, then NetApp's joint OpenShift storage attach rate will rise even as it competes with IBM Storage Scale within 2-4 quarters.",
+      "source": "NetApp Form 10-K (2026) and Red Hat / NetApp OpenShift Virtualization announcements (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Indirect channel sales accounted for ~78% of NetApp's net revenues, with two distributors representing 45% of total net revenues: TD SYNNEX (SNX) at 24% and Arrow Electronics (ARW) at 21% per NetApp's Form 10-K disclosures.",
+  "key_risks": [
+    "Memory and NAND flash cost inflation: Tightening DRAM and NAND supply pushed NetApp's Q2 FY2027 product gross margin down to 52.7% and non-GAAP gross margin to 66.5% (down from 72.6% YoY), prompting a lowered full-year FY2027 gross margin outlook.",
+    "High distributor concentration: Two distributors (TD SYNNEX at 24% and Arrow Electronics at 21%) account for 45% of NetApp's net revenues, creating channel execution and working-capital risk.",
+    "Contract manufacturer and purchase-commitment exposure: NetApp relies on unnamed third-party contract manufacturers and held $1.4 billion in off-balance-sheet purchase commitments ($1.0 billion non-cancelable inventory commitments) as of April 24, 2026, risking excess inventory or margin pressure if demand slows.",
+    "Intense enterprise storage and hyperscaler competition: NetApp faces aggressive pricing and AI-infrastructure competition from Dell (~34% midrange share), Pure Storage (~10.4%), HPE, and IBM, as well as potential disintermediation by hyperscale cloud providers (AWS, Microsoft, Google).",
+    "Macro, tariff, and VMware migration uncertainty: Global trade/tariff fluctuations and enterprise IT budget shifts around Broadcom's VMware restructuring can delay hardware refresh cycles."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:25:47",
+    "seconds": 94
+  }
+}

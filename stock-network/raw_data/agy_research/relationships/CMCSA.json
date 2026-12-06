@@ -1,0 +1,96 @@
+{
+  "ticker": "CMCSA",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "CHTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charter is Comcast's largest cable rival in broadband and video; Charter closed its $34.5B Cox acquisition on Aug 20, 2026, creating a larger rival (about 37-38M customers).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If the Charter-Cox combined company accelerates pricing and cost cuts, then Comcast domestic broadband net adds stay negative for 2+ quarters.",
+      "source": "Comcast 10-K filed 2026-02-03; Light Reading and TheWrap on Charter-Cox close, Aug 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Xfinity Mobile runs as a Verizon MVNO; Verizon network access is a core Comcast Mobile cost.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon changes MVNO terms, then Comcast mobile line adds slow within 2 quarters.",
+      "source": "Comcast 10-K filed 2026-02-03 (wireless via Verizon MVNO; limited device and CPE suppliers); Charter 10-K filed 2026-01-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T fiber and wireless compete with Comcast broadband and mobile.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AT&T fiber passes more homes, then Comcast broadband losses rise within 4 quarters.",
+      "source": "Comcast 10-K filed 2026-02-03 (competition section)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "T-Mobile fixed wireless competes for broadband subscribers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If T-Mobile FWA adds stay above 400k per quarter, then Comcast broadband sub losses continue within 2 quarters.",
+      "source": "Comcast 10-K filed 2026-02-03 (competition section)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Netflix competes with Peacock for streaming subscribers and ad dollars.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix raises prices, then Peacock net adds improve within 2 quarters.",
+      "source": "Comcast 10-K filed 2026-02-03 (streaming competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Disney competes in streaming and theme parks (Epic Universe) (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Epic Universe attendance exceeds plan, then Disney parks growth slows within 2 quarters.",
+      "source": "Comcast 10-K filed 2026-02-03 (theme parks and streaming competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VSNT",
+      "direction": "other",
+      "type": "other",
+      "what": "Comcast completed the spin-off of Versant Media Group (USA Network, CNBC, MSNBC, Golf Channel, Fandango) on Jan 5, 2026; Versant now trades on Nasdaq as VSNT. Comcast retains NBC, Telemundo, Peacock and Sky.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Versant carriage renewals with distributors fail, then linear cable network revenue falls at Versant while Comcast media retains NBC/Peacock within 2 quarters.",
+      "source": "Comcast press release via BusinessWire, Jan 5, 2026",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Comcast 10-K filed 2026-02-03: no customer above 10% of revenue. It buys customer premise equipment (gateways, set-tops) and wireless devices from a limited number of suppliers (not named in the filing) and relies on Verizon's network for Xfinity Mobile. Versant cable networks were spun off Jan 2026. Chipset suppliers (Broadcom, Qualcomm) removed because they are not named.",
+  "key_risks": [
+    "Broadband sub losses to fixed wireless and fiber",
+    "Larger Charter-Cox rival",
+    "Peacock losses and sports rights costs",
+    "Linear TV decline",
+    "Limited-supplier CPE dependence and Verizon MVNO dependence"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

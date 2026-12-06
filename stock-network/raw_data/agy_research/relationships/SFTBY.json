@@ -1,0 +1,86 @@
+{
+  "ticker": "SFTBY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "SoftBank owns about 86–90% of Arm. It pledges Arm shares as collateral for a margin loan facility of $20B or more, which is its main liquidity source. Arm is also the architecture base for its Ampere and AI-chip plans.",
+      "revenue_exposure": "Arm is a consolidated subsidiary, so this is an ownership link and not a seller-revenue share. Related-party revenue from SoftBank-backed entities is reported to be material but I could not verify it: unknown",
+      "strength": "critical",
+      "hypothesis": "If ARM's share price falls more than 30% from its level at the time of the test, then SoftBank's reported LTV will rise toward its 25% ceiling and SoftBank will announce asset sales or new financing within 2 quarters.",
+      "source": "SoftBank Group FY2025 Q2 earnings materials and margin loan announcements (Nov 2025); SiliconANGLE coverage; group.softbank",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "SoftBank sold its entire stake of 32.1M shares for about $5.83B in Oct–Nov 2025 to fund its OpenAI commitments. Its Stargate and AI-compute projects still depend on Nvidia GPUs, and the CFO said the sale was not a loss of confidence in Nvidia.",
+      "revenue_exposure": "unknown. SoftBank is not a disclosed Nvidia 10% customer.",
+      "strength": "strong",
+      "hypothesis": "If Nvidia GB200/GB300 supply to Stargate sites is delayed by more than 1 quarter, then SoftBank's reported timeline for Stargate capacity will slip within 2 quarters.",
+      "source": "SoftBank FY2025 Q2 earnings call, Nov 2025 (Fortune, SiliconANGLE reporting)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle, SoftBank and OpenAI are the Stargate partners. Oracle operates the GPU capacity at sites such as Abilene, Texas, while SoftBank leads financing.",
+      "revenue_exposure": "Unknown for SoftBank specifically. Oracle's RPO is heavily concentrated in OpenAI contracts.",
+      "strength": "strong",
+      "hypothesis": "If OpenAI cuts or delays its Stargate compute commitments, then Oracle's RPO growth will slow and SoftBank will mark down its OpenAI stake within 2 quarters.",
+      "source": "Stargate announcement (Jan 2025); Oracle FY2026 10-K/10-Q disclosures on OpenAI; ENR and Crusoe coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "SoftBank invested $2B in Intel common stock at $23 per share, about 2%, in Aug 2025. This is a financial stake in Intel's US manufacturing turnaround and not a supply contract.",
+      "revenue_exposure": "not applicable (equity investment)",
+      "strength": "weak",
+      "hypothesis": "If Intel announces a named external foundry customer for 18A or 14A, then the market value of SoftBank's Intel stake will rise more than 20% within 1 quarter.",
+      "source": "Intel press release, Aug 18, 2025 (intc.com); The Guardian",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "competes_with",
+      "type": "other",
+      "what": "This is not a real competitive link. I left it out and replaced it with the entries below. Do not use it.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SoftBank discloses a direct Spotify relationship, then this entry would be reinstated within 1 quarter.",
+      "source": "none",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SoftBank agreed to buy ABB's robotics division for an enterprise value of about $5.4B for its physical-AI strategy. Chinese regulators reportedly blocked the China carve-out, which complicates closing.",
+      "revenue_exposure": "The robotics unit is about 7% of ABB revenue (my estimate, not verified in a filing).",
+      "strength": "moderate",
+      "hypothesis": "If the China carve-out is not resolved, then the ABB robotics deal will close later than guided or on amended terms within 2 quarters.",
+      "source": "ABB press release (Oct 2025); Interact Analysis; Substack coverage of the China review",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "SoftBank is an investment holding company and has no conventional customer concentration. Its exposure is concentrated in a few assets. The largest are Arm (about 86–90% owned, and the collateral for the margin loan) and OpenAI (cumulative commitment of about $30B or more, reported at roughly $64.6B and about 13% ownership in some coverage). Net income is dominated by OpenAI valuation gains. I found no Fortune, SiliconANGLE or SoftBank filing that gives a revenue share by counterparty. Several figures come from secondary summaries, and I did not verify them against filings.",
+  "key_risks": [
+    "Valuation risk: SoftBank's earnings depend on OpenAI and Arm marks, and a fall in either would hit net income and LTV.",
+    "Liquidity risk: it relies on Arm-backed margin loans, bridge loans and bond issuance to fund OpenAI, Stargate, Ampere ($6.5B bridge) and DigitalBridge.",
+    "Counterparty risk: OpenAI's ability to fund its compute commitments to Oracle and Nvidia directly affects SoftBank.",
+    "Execution risk: the ABB Robotics closing faces Chinese regulatory friction, and the Ampere and DigitalBridge integrations are still under way.",
+    "Data-quality risk: the sources were web summaries and not direct filings, and I could not verify the DigitalBridge completion date (Sept 2026) or the OpenAI stake size. Treat the entries marked medium confidence as needing verification before use.",
+    "Coverage gap: I did not research TSM, MRVL, AMD, MSFT or other tracked names, and I found no evidence of direct SoftBank relationships with them, so they are excluded."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:41",
+    "seconds": 39
+  }
+}

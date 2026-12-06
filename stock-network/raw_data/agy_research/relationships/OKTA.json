@@ -1,0 +1,130 @@
+{
+  "ticker": "OKTA",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts the core infrastructure of Okta's Workforce Identity Cloud and Auth0 (Customer Identity Cloud), so AWS outages can hit Okta availability.",
+      "revenue_exposure": "unknown; Okta spend is immaterial relative to AWS revenue (<<1% of AMZN revenue, estimate)",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a multi-hour regional outage in a core US region, then Okta discloses or has a publicly reported service degradation within 48 hours.",
+      "source": "Okta Form 10-K risk factors (fiscal years ending Jan 31; wording reported via search summary, not verified against the filing text)",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Multi-year strategic collaboration with AWS. Okta reports more than $2B of cumulative sales through AWS Marketplace, with dozens of technical integrations and agentic-AI security work.",
+      "revenue_exposure": "unknown; Okta is a small AWS Marketplace seller relative to AMZN revenue",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace spend-commitment drawdown programs expand, then Okta's disclosed Marketplace TCV grows faster than its total RPO over the next 2 quarters.",
+      "source": "Okta press release on the expanded AWS strategic collaboration, 2025-2026 (okta.com; exact date not verified)",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Entra ID is bundled with M365 and Azure and is Okta's most formidable workforce identity competitor. Okta positions itself as the neutral identity layer.",
+      "revenue_exposure": "unknown; Entra is not broken out in MSFT revenue and is a small share of it",
+      "strength": "critical",
+      "hypothesis": "If Microsoft raises the Entra/M365 E5 security bundle's feature scope or cuts its price, then Okta's workforce net revenue retention or new-customer growth falls in the next 2 quarters.",
+      "source": "Okta Form 10-K competition section; industry commentary (startwithidentity.com)",
+      "confidence": "medium"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Okta integrates with Azure and Microsoft 365 to serve mixed Microsoft and non-Microsoft customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Okta's integrations with Microsoft products are broken or restricted, then Okta reports customer escalations or churn within 2 quarters.",
+      "source": "CRN and industry coverage 2025-2026 (secondary; details not verified)",
+      "confidence": "low"
+    },
+    {
+      "ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud integrations extend Okta identity to AI agents and cloud workloads. Both are co-founders of the Blueprint Alliance for agentic AI governance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud-Okta agent identity integrations reach general availability, then Okta announces joint GCP Marketplace offerings within 2 quarters.",
+      "source": "Okta press release; comparethecloud.net coverage of the Blueprint Alliance, 2026",
+      "confidence": "low"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CrowdStrike integrates with Okta for identity threat detection and response and is a Blueprint Alliance co-founder.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike completes its announced Zscaler acquisition, then Okta expands or reprices its joint integrations with the combined entity within 12 months.",
+      "source": "comparethecloud.net; infosecurity-magazine.com, 2026 (secondary)",
+      "confidence": "low"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zscaler is a Zero Trust partner and Blueprint Alliance co-founder. A CrowdStrike deal for Zscaler was reported in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the CrowdStrike-Zscaler combination closes, then Okta's joint Zscaler go-to-market changes within 2 quarters.",
+      "source": "comparethecloud.net; infosecurity-magazine.com, 2026 (secondary)",
+      "confidence": "low"
+    },
+    {
+      "ticker": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks acquired CyberArk and is pushing a bundled identity and security platform that overlaps with Okta in privileged and identity access.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PANW bundles CyberArk identity into its platform deals, then Okta reports more competitive pressure in security-led deals within 3 quarters.",
+      "source": "channeldive.com, 2025-2026 (secondary)",
+      "confidence": "low"
+    },
+    {
+      "ticker": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce is a Blueprint Alliance co-founder and a major app ecosystem Okta integrates with. Salesforce Ventures was historically an Okta investor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce changes its identity or SSO integration policy, then Okta's Salesforce-linked SSO usage is affected within 2 quarters.",
+      "source": "comparethecloud.net, 2026 (secondary)",
+      "confidence": "low"
+    },
+    {
+      "ticker": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow is a Blueprint Alliance co-founder with Okta on agent identity governance.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow ships agent identity features built on the Blueprint architecture, then Okta announces a co-sell within 2 quarters.",
+      "source": "comparethecloud.net, 2026 (secondary)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer is reported at 10% or more of Okta's revenue (per search summaries of the 10-K). The base is diversified across hundreds of thousands of organizations, and large hyperscaler counterparties are vendors, partners or competitors rather than concentrated customers. I did not verify this against the filing text.",
+  "key_risks": [
+    "Dependence on AWS for hosting and the service-availability and security incident risk that comes with it",
+    "Bundling by Microsoft (Entra) and platform vendors (PANW-CyberArk, CrowdStrike-Zscaler) compressing Okta's neutral-identity niche",
+    "AI-agent identity is a new market with uncertain monetization",
+    "Security breach or supply-chain incident affecting Okta's own systems, which are a high-value target",
+    "The evidence is mostly secondary (search summaries and press releases), so confidence is low to medium. Filings should be checked directly before positioning",
+    "Okta does not report fiscal 2026 10-K customer or supplier specifics that would let me quantify revenue exposure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:21",
+    "seconds": 31
+  }
+}

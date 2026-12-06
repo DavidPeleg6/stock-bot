@@ -1,0 +1,173 @@
+{
+  "ticker": "NFLX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Netflix runs virtually all of its core computing, data processing, storage, and recommendation control plane on Amazon Web Services (AWS), with its 10-K warning it cannot easily switch cloud providers.",
+      "revenue_exposure": "<1% of AMZN AWS revenue (~$1B estimated annual spend vs. ~$184B AWS annualized run-rate; not disclosed in 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a multi-hour regional outage or materially raises EC2/storage pricing at contract renewal, then Netflix will suffer service degradation or a 50–100 bps operating margin headwind within 1–2 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K (filed January 23, 2026) & AWS/cloud spend estimates (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon Prime Video competes directly with Netflix for consumer screen time, live sports rights, and CTV ad budgets, even as Amazon DSP integrates programmatically with Netflix's ad suite.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon Prime Video expands exclusive live sports rights and bundles ad-free tiers more aggressively with Prime, then Netflix's North American net revenue per membership growth will decelerate within 2–4 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K (January 23, 2026) & Amazon Ads/Netflix DSP integration coverage (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alphabet's YouTube is Netflix's largest rival for total daily TV/video viewing hours and digital video advertising dollars.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If YouTube captures an additional 200+ bps of U.S. connected-TV viewing share via creator and sports bundles, then Netflix's engagement hours per member and ad-tier CPMs will face downward pressure within 2–4 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K & 2026 Shareholder Communications",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netflix integrates Google Display & Video 360 (DV360) as a core programmatic DSP for global ad-tier buying while distributing its app across Google Play and Android/Google TV without using Google Play Billing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google tightens privacy/targeting restrictions in DV360 or alters Android TV home-screen placement terms, then Netflix's programmatic ad fill rates or Android subscriber acquisition costs will shift measurably within 1–2 quarters.",
+      "source": "Netflix & Google DV360 programmatic expansion announcements (2025–2026), https://about.netflix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple TV+ competes with Netflix for prestige original series and films, while Apple's iOS and tvOS App Store remain key consumption gateways from which Netflix bypassed Apple's 15%–30% billing fee.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple mandates new external-link or platform fees on iOS streaming apps following EU/US antitrust rulings, then Netflix's mobile sign-up conversion or customer acquisition cost will change within 2 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K (January 23, 2026) & App Store billing coverage (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft Advertising (Xandr) transitioned from Netflix's exclusive launch ad-tech partner to a non-exclusive programmatic DSP/SSP partner as Netflix rolled out its proprietary Netflix Ads Suite.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Advertising loses share of programmatic CTV budgets to The Trade Desk and Google DV360 on Netflix's ad suite, then Microsoft's third-party video ad-tech take rate will decline within 2–3 quarters.",
+      "source": "Netflix Ad-Tech Transition & Netflix Ads Suite rollout reports (2025–2026), https://about.netflix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta Platforms (Facebook, Instagram, Reels) competes with Netflix for consumer leisure time and digital video advertising budgets, as highlighted in Netflix's 10-K competitive disclosures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta increases short-form video monetization and Reels time-spent among 18–34 demographics by >10% YoY, then Netflix's ad-tier impression growth and younger-cohort engagement will soften within 2–4 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K (January 23, 2026) & Meta Platforms FY2025 Form 10-K (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Intel collaborates with Netflix engineering to optimize CPU micro-architecture and container runtime performance on cloud instances supporting Netflix's backend microservices.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Netflix shifts a greater share of its AWS compute workloads to custom ARM-based Graviton or AMD EPYC instances over Intel Xeon, then Intel's hyperscale server CPU share in streaming workloads will edge lower within 3–4 quarters.",
+      "source": "Intel & Netflix Engineering technical collaboration publications (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Netflix is natively integrated into Tesla Theater across Tesla vehicles, expanding Netflix's connected-device footprint for parked in-car video streaming.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla expands native ad-supported video integrations or bundles streaming subscriptions into Tesla Premium Connectivity, then Netflix's in-vehicle engagement hours will rise within 2–4 quarters.",
+      "source": "Tesla Theater / in-car streaming documentation (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "The Trade Desk serves as a major independent programmatic DSP partner for Netflix, integrating Kokai and Sellers and Publishers 500+ in 2026 to enable first- and third-party audience targeting and measurement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Netflix resolves remaining programmatic feature delays on The Trade Desk's Kokai platform, then Netflix's full-year ad revenue growth will re-accelerate above its trimmed $2.7B 2026 target within 2–3 quarters.",
+      "source": "The Trade Desk & Netflix programmatic partnership releases (July & October 2026) & Netflix Q3 2026 earnings (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "DIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The Walt Disney Company (Disney+, Hulu, ESPN+) is a primary legacy-media SVOD and ad-supported streaming rival competing for subscribers, franchise IP, live sports, and CTV ad dollars.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Disney's unified Disney+/Hulu/ESPN+ bundle reduces domestic churn by >100 bps, then Netflix's US/Canada paid net additions and pricing power will face heightened pressure within 2–4 quarters.",
+      "source": "Netflix, Inc. FY2025 Form 10-K & 2026 Streaming Industry Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SONY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Sony Pictures Entertainment signed a landmark global Pay-1 film licensing deal with Netflix in January 2026 (full global rollout by early 2029), making Netflix the exclusive post-theatrical streaming home for Sony films.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony Pictures' major theatrical releases underperform at the box office, then the subscriber acquisition lift Netflix derives from its global Pay-1 exclusivity will weaken within 2–4 quarters of release.",
+      "source": "Netflix & Sony Pictures Global Pay-1 Licensing Announcement (January 2026), https://about.netflix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TKO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "TKO Group Holdings entered a 10-year, $5 billion media rights deal (launched January 2025) making Netflix the exclusive home of WWE Monday Night Raw and international WWE live events.",
+      "revenue_exposure": "~15%–20% of TKO WWE segment annual revenue (~$500M/year average contract value; exact annual pacing varies)",
+      "strength": "strong",
+      "hypothesis": "If WWE Monday Night Raw viewership on Netflix falls >15% YoY or fails to retain ad-tier subscribers, then Netflix could re-evaluate live-sports rights spending or exercise its 5-year opt-out clause.",
+      "source": "TKO Group Holdings & Netflix 10-Year $5B WWE Rights Agreement (launched January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WBD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Warner Bros. Discovery (HBO/Max) is a direct streaming competitor and content licensor that agreed to an ~$82.7B acquisition by Netflix in December 2025 before Netflix walked away in February 2026 following a competing Paramount Skydance bid.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WBD's post-bidding-war owner restricts third-party film and TV licensing to Netflix to bolster its own streaming service, then Netflix's licensed library depth and content amortization costs will tighten within 3–6 quarters.",
+      "source": "Netflix Form 8-K / Press Releases on Warner Bros. Discovery Transaction & Withdrawal (December 2025 – February 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Netflix operates a direct-to-consumer (B2C) subscription model serving hundreds of millions of individual households across more than 190 countries; accordingly, Netflix discloses no material customer concentration risk in its FY2025 Form 10-K (filed January 23, 2026). Concentration risk instead resides on the infrastructure supplier side (deep architectural reliance on Amazon Web Services, where Netflix notes it cannot easily switch providers) and third-party device/OS distribution gatekeepers.",
+  "key_risks": [
+    "Critical cloud infrastructure lock-in with Amazon Web Services (AWS), creating high switching costs and operational vulnerability to AWS outages or pricing changes (FY2025 Form 10-K).",
+    "Intense competition for consumer attention, content rights, and CTV ad budgets against scaled tech and media rivals including YouTube (GOOGL), Amazon Prime Video (AMZN), Disney (DIS), Apple TV+ (AAPL), and Meta (META).",
+    "Ad-tier execution and programmatic monetization risk, evidenced by Netflix trimming its full-year 2026 advertising revenue forecast from ~$3.0B to ~$2.7B in Q3 2026 due to slower ad-product rollout.",
+    "Rising fixed content and live-programming commitments (over $17B annual cash content spend plus multi-year deals such as $5B with TKO/WWE and global Pay-1 rights with SONY) that require sustained subscriber and ARPU growth.",
+    "Third-party distribution platform dependency (iOS, Android/Google TV, smart TVs) and evolving global digital-market and privacy regulations (e.g., EU Digital Markets Act)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:04:51",
+    "seconds": 96
+  }
+}

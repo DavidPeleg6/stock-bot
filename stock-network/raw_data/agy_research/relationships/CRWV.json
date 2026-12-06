@@ -1,0 +1,140 @@
+{
+  "ticker": "CRWV",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CoreWeave supplies dedicated NVIDIA GPU cloud compute capacity to Microsoft to support Azure AI training and inference workloads.",
+      "revenue_exposure": "~67% of CRWV revenue (FY2025 10-K); top two customers were 54% of Q3 2026 revenue (Q3 2026 10-Q)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft reduces external GPU cloud capacity renewals as internal Azure data centers come online, then CoreWeave's quarterly revenue growth will decelerate by more than 1,500 bps within two quarters.",
+      "source": "CoreWeave FY2025 Form 10-K & Q3 2026 Form 10-Q (ended September 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CoreWeave provides long-term take-or-pay AI cloud infrastructure capacity to Meta Platforms through December 2032, including early NVIDIA Vera Rubin deployments.",
+      "revenue_exposure": "~24% to 30% of CRWV Q3 2026 revenue (inferred among top two unnamed customers in Q3 2026 10-Q; ~$35B cumulative contracted backlog)",
+      "strength": "critical",
+      "hypothesis": "If Meta delays or restructures its $21B April 2026 capacity expansion ramp, then CoreWeave's 2027 annualized run-rate revenue guidance will be cut within two quarters.",
+      "source": "CoreWeave Press Release & Q3 2026 Form 10-Q (April 2026 / September 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "CoreWeave procures cutting-edge NVIDIA GPUs (GB200, GB300, Vera Rubin) as its core compute silicon, while NVIDIA holds a ~$2B equity stake (~10-11%) and a $6.3B capacity backstop through April 2032.",
+      "revenue_exposure": "unknown (CRWV guides $37B-$39B FY2026 CapEx heavily weighted to NVDA systems, not broken out as a % of NVDA revenue)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA experiences a one-quarter shipment delay on next-generation Vera Rubin racks, then CoreWeave's revenue recognition from new RPO backlog will slip by at least one quarter.",
+      "source": "CoreWeave SEC Form 8-K & Q3 2026 Form 10-Q (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Vertiv supplies high-density liquid cooling distribution units (CoolChip CDUs) and thermal management systems required for CoreWeave's 140 kW+ per-rack NVIDIA GB200/GB300 deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave raises its FY2027 data center CapEx above $40B, then Vertiv's Americas orders and liquid-cooling backlog will beat consensus expectations within one to two quarters.",
+      "source": "Vertiv Customer Case Study & Partner Announcements (2025-2026), vertiv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CoreWeave and Google Cloud launched CoreWeave Interconnect in April 2026 via Partner Cross-Cloud Interconnect to enable low-latency multi-cloud AI orchestration, while also competing on AI cloud workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of CoreWeave Interconnect and SUNK Anywhere accelerates multi-cloud training workloads, then CoreWeave's non-hyperscaler enterprise customer mix will rise within three quarters.",
+      "source": "CIO Dive / CoreWeave Google Cloud Next Announcement (April 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Amazon Web Services competes directly with CoreWeave for frontier AI lab training/inference contracts and enterprise GPU cloud spend, benefiting from a much lower cost of capital.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS cuts reserved GPU instance pricing by more than 15% on Blackwell-class clusters, then CoreWeave's gross margin on new contract signings will compress within two quarters.",
+      "source": "CoreWeave FY2025 Form 10-K & Industry Competitive Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CORZ",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Core Scientific leases >500 MW of high-density AI data center power and hosting capacity to CoreWeave under long-term contracts exceeding $10B in cumulative value (following a terminated July 2025 $9B merger).",
+      "revenue_exposure": ">70% of CORZ contracted HPC hosting backlog (2025-2026 disclosures)",
+      "strength": "critical",
+      "hypothesis": "If Core Scientific delays energization of its Dalton, GA or Denton, TX data halls by one quarter, then CoreWeave's active MW ramp and quarterly revenue guidance will miss consensus within that same quarter.",
+      "source": "Core Scientific & CoreWeave Press Releases / Merger Termination Filing (October 30, 2025 & late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APLD",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Applied Digital leases 400 MW of 15-year AI data center capacity at its Polaris Forge 1 campus in North Dakota to CoreWeave under agreements signed in May and August 2025.",
+      "revenue_exposure": "~$11B contracted lease revenue for APLD over 15-year base terms (majority of APLD contracted backlog)",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave experiences financing constraints that slow SPV lease drawdowns at Polaris Forge 1, then Applied Digital's project financing and construction milestones will slip within two quarters.",
+      "source": "Applied Digital Form 8-K / 10-K & Press Releases (May-August 2025, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Dell Technologies serves as a primary OEM server integrator, shipping liquid-cooled PowerEdge XE9712 / IR7000 racks populated with NVIDIA GB200/GB300 NVL72 systems to CoreWeave.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave increases FY2026-2027 CapEx guidance by 10% or more, then Dell's Infrastructure Solutions Group (ISG) AI server backlog will expand materially within one quarter.",
+      "source": "CoreWeave & Dell Technologies Strategic Partnership Releases (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NBIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nebius Group is CoreWeave's closest pure-play 'neocloud' competitor, holding matching SemiAnalysis Platinum ratings and vying for multi-billion-dollar GPU cluster contracts with hyperscalers like Meta.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nebius secures additional multi-gigawatt U.S. power commitments at lower debt cost than CoreWeave, then CoreWeave's share of new frontier AI lab RFPs will decline within three quarters.",
+      "source": "Industry Analysis & Nebius/CoreWeave 2026 Earnings Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle Cloud Infrastructure competes directly with CoreWeave as a large-scale provider of bare-metal NVIDIA GPU clusters for frontier AI model training and inference.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle wins major incremental OpenAI or Meta GPU cluster expansions at lower financing spreads, then CoreWeave's RPO net additions will decelerate within two quarters.",
+      "source": "Industry Filings & Cloud Infrastructure Market Reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K, CoreWeave disclosed that Microsoft accounted for ~67% of FY2025 revenue (up from ~62% in FY2024), while its top two customers represented 77% of 2024 revenue. By Q3 2026 (Form 10-Q ended September 30, 2026), concentration moderated slightly as massive contracts with Meta (~$35B cumulative) and OpenAI (~$22.4B cumulative) ramped within a ~$132.5B total revenue backlog: Customer B and Customer A accounted for 30% and 24% of Q3 2026 revenue (54% combined), and 26% and 33% for the first nine months of 2026 (59% combined).",
+  "key_risks": [
+    "Extreme customer concentration among a handful of hyperscalers and AI labs (top two customers represented 54% of Q3 2026 revenue; Microsoft was ~67% in FY2025).",
+    "Heavy financial leverage and interest burden (~$47B+ total debt principal and $846M net interest expense in Q3 2026 driving GAAP net losses of $709M despite $3.66B revenue).",
+    "Data center power and grid-interconnection bottlenecks at third-party landlords (e.g., Core Scientific, Applied Digital) delaying GPU cluster energization and revenue recognition.",
+    "Single-vendor hardware dependency and circular-financing scrutiny with NVIDIA (primary GPU supplier, ~10-11% equity holder, and $6.3B capacity backstop provider).",
+    "Massive capital expenditure intensity ($37B-$39B FY2026 CapEx guidance) requiring continuous access to GPU-backed debt facilities and customer prepayments."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:03:32",
+    "seconds": 115
+  }
+}

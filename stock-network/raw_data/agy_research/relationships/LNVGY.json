@@ -1,0 +1,240 @@
+{
+  "ticker": "LNVGY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Core and Xeon CPUs for ThinkPad/ThinkCentre PCs and ThinkSystem servers; Intel is Lenovo's largest historical x86 CPU supplier.",
+      "revenue_exposure": "unknown (Lenovo is among Intel's top PC OEM customers, likely a low-to-mid teens % of Intel client revenue; not disclosed by Intel)",
+      "strength": "critical",
+      "hypothesis": "If Intel cuts or delays client CPU supply, then Lenovo's IDG PC shipments fall at least 2 percentage points below the market within 2 quarters.",
+      "source": "Lenovo FY2025/26 results (May 2026); Intel 10-K FY2025 (customer concentration discusses top three OEMs, including Lenovo)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Ryzen and EPYC CPUs and Instinct accelerators for ThinkPad, ThinkSystem and ThinkEdge; AMD is a second-source CPU supplier.",
+      "revenue_exposure": "unknown (Lenovo is a top OEM for AMD client and server; no % disclosed)",
+      "strength": "strong",
+      "hypothesis": "If AMD's client or server CPU share at Lenovo rises, then Intel's share of Lenovo's ISG CPU mix falls within 4 quarters.",
+      "source": "Lenovo FY2025/26 results (May 2026); AMD 10-K FY2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "GPUs and GB-series AI platforms are the base of Lenovo's AI server and ISG hyper-growth (ISG revenue US$19.2B in FY25/26).",
+      "revenue_exposure": "unknown (NVDA does not name Lenovo individually; Lenovo is a small share of NVDA revenue, likely under 5%)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays Blackwell or Rubin rack shipments by 1 quarter or more, then Lenovo's ISG revenue growth falls below 20% YoY in the following quarter.",
+      "source": "Lenovo FY2025/26 results, May 2026 (HKEXnews); press coverage via Moomoo",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Windows and Copilot+ PC licensing and co-engineering for Lenovo AI PCs. Microsoft is also a cloud customer for Lenovo servers.",
+      "revenue_exposure": "unknown (Microsoft is not disclosed as a major Lenovo customer)",
+      "strength": "strong",
+      "hypothesis": "If Windows 10 end-of-support PC refresh demand slows, then Lenovo IDG revenue growth drops below 8% YoY within 2 quarters.",
+      "source": "Lenovo FY2025/26 results (May 2026); Lenovo-Microsoft AI PC announcements",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Snapdragon X Arm processors for Copilot+ Windows laptops such as the Yoga Slim 7x.",
+      "revenue_exposure": "unknown (small share of QCOM revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Snapdragon X share of Windows PCs stays below 5%, then Lenovo's Arm laptop volumes remain a low-single-digit % of its notebook shipments through the next 4 quarters.",
+      "source": "Lenovo and Qualcomm product announcements, 2024-2025",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "DRAM and LPDDR for PCs, phones and servers; rising memory prices squeeze Lenovo's component costs.",
+      "revenue_exposure": "unknown (not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If DRAM contract prices rise more than 20% QoQ, then Lenovo's IDG operating margin falls at least 50 bps within 2 quarters.",
+      "source": "Lenovo management commentary on memory cost inflation, 2025-2026 earnings calls",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNDK",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "NAND/SSD for PCs and servers; Lenovo is a major NAND buyer, alongside Samsung, SK Hynix, Kioxia and Micron.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NAND prices rise more than 15% QoQ, then Lenovo raises PC ASPs or cuts its configurations within 2 quarters.",
+      "source": "Industry reports on memory cost inflation, 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "HDDs for ThinkSystem storage and desktops.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If HDD lead times lengthen beyond 6 months, then Lenovo's storage shipments lag within 2 quarters.",
+      "source": "Lenovo product portfolio; no specific filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "HDDs for ThinkSystem storage and desktops.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If HDD lead times lengthen beyond 6 months, then Lenovo's storage shipments lag within 2 quarters.",
+      "source": "Lenovo product portfolio; no specific filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in PCs (#1/#2 globally) and in x86 and AI servers.",
+      "revenue_exposure": "unknown (Dell is approximately 40% PCs; its ISG AI server backlog is a direct comparison)",
+      "strength": "critical",
+      "hypothesis": "If Dell's AI server shipments grow more than 100% YoY, then Lenovo's ISG share of the AI server market falls within 2 quarters.",
+      "source": "IDC/Gartner PC share data 2025-2026; Lenovo and Dell earnings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Main rival in PC share; Lenovo has about 25% global PC share versus about 20% for HP.",
+      "revenue_exposure": "unknown (Personal Systems is about 65% of HPQ revenue)",
+      "strength": "critical",
+      "hypothesis": "If Lenovo gains 1 point or more of global PC share, then HPQ's Personal Systems revenue grows more slowly than the market in the same quarter.",
+      "source": "IDC/Gartner quarterly PC shipments 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in enterprise servers, storage and edge.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HPE gains enterprise server share, then Lenovo's E/SMB server growth slows within 2 quarters.",
+      "source": "IDC server tracker 2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in AI/GPU server and liquid-cooled racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SMCI wins major CSP AI rack deals, then Lenovo's CSP ISG growth slows within 2 quarters.",
+      "source": "Industry reports 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in PCs (Mac versus Windows) and indirectly in phones through Motorola.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple's Mac share gains continue, then Lenovo's premium-notebook growth slows within 4 quarters.",
+      "source": "IDC PC share data 2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Limited overlap, in consumer devices and gaming (Legion Go).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If handheld gaming PC demand slows, then Lenovo Legion Go sales fall within 2 quarters.",
+      "source": "Product positioning only",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Possible server supplier for cloud buildouts. This is not confirmed in a filing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle raises its capex guidance, then Lenovo's CSP server orders rise within 2 quarters.",
+      "source": "No direct source; inferred from CSP segment commentary",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lenovo says its ISG CSP business is led by large cloud providers, with Amazon among those it has historically supplied.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS cuts server capex, then Lenovo CSP server revenue falls within 2 quarters.",
+      "source": "Lenovo ISG commentary (CSP segment), not confirmed by name",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Lenovo is an SAP customer and runs SAP HANA on ThinkSystem.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP certifies new ThinkSystem platforms, then Lenovo's HANA server sales rise within 2 quarters.",
+      "source": "Lenovo and SAP certification pages",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "other",
+      "type": "other",
+      "what": "Placeholder with no confirmed link; omit unless validated.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If a validated link is found, then this relationship can be tested.",
+      "source": "none",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "005930.KS",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Samsung and SK Hynix are the largest DRAM and NAND suppliers to Lenovo. They sit outside the tracked universe and are listed as expansion candidates.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Samsung and SK Hynix raise DRAM contract prices more than 15% QoQ, then Lenovo's IDG gross margin compresses within 2 quarters.",
+      "source": "Industry memory price reports 2025-2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Lenovo FY2025/26 revenue was US$83.1B, with the Intelligent Devices Group the largest segment and ISG at US$19.2B. Lenovo does not disclose any single customer above 10% of revenue. It sells mainly to a diversified base of consumers, enterprises and channel partners. CSP customers in ISG are concentrated but not named. On the supply side, it depends on Intel, AMD, NVIDIA and Microsoft, plus memory vendors.",
+  "key_risks": [
+    "Memory (DRAM/NAND) price inflation and supply tightness compress PC margins",
+    "Dependence on NVIDIA allocation for AI server growth",
+    "Tariffs and US-China geopolitics, because Lenovo is HK-listed with a China base",
+    "Cyclical PC demand after the Windows 10 refresh",
+    "Intense AI server competition from Dell, SMCI and HPE, and ODMs with thin margins",
+    "Most counterparty revenue exposures are undisclosed, so the mapping rests on thin evidence"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:46:53",
+    "seconds": 40
+  }
+}

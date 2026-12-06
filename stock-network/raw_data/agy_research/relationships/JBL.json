@@ -1,0 +1,228 @@
+{
+  "ticker": "JBL",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Jabil manufactures custom cloud and AI data center rack-scale hardware and infrastructure for Amazon/AWS, underpinned by a 2024 warrant agreement tied to qualifying purchases.",
+      "revenue_exposure": "~20% of JBL revenue (FY2026 10-K, Customer A; 33% of accounts receivable; analyst attribution to AMZN/AWS)",
+      "strength": "critical",
+      "hypothesis": "If Amazon/AWS cuts or delays hyperscale AI data center CapEx by >10% YoY, then Jabil's Intelligent Infrastructure revenue growth will decelerate by >15 percentage points within 2 quarters.",
+      "source": "Jabil Inc. FY2026 Form 10-K (filed 2026-10-23, SEC EDGAR CIK 0000898293) & FY2025 Form 10-K (Amazon.com NV Investment Holdings LLC warrant disclosure)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Jabil supplies precision mechanical enclosures and components for Apple devices such as AirPods and Apple Pencil from plants in India, China, and Taiwan.",
+      "revenue_exposure": "<10% of JBL revenue in FY2025-FY2026 (down from 17% in FY2023 and 11% in FY2024 as Customer B following the 2024 BYD Electronic mobility divestiture)",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts AirPods or accessory mechanical enclosure volumes away from India/Pune suppliers, then Jabil's Connected Living segment revenue will decline by >3% YoY within 2 quarters.",
+      "source": "Apple Supplier List & Digitimes (2025-2026); Jabil Inc. FY2025 & FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Following its acquisition of Intel's pluggable optical transceiver product lines, Jabil sources Intel Silicon Photonics engines to build 1.6T OSFP optical transceivers for AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel faces wafer or laser yield bottlenecks in its silicon photonics engine supply, then Jabil's 1.6T OSFP transceiver shipments will be delayed by at least 1 quarter.",
+      "source": "Jabil Press Release: Jabil Launches 1.6T OSFP Optical Transceivers Powered by Intel Silicon Photonics Engine (2025-04)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ANET",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Jabil provides factory-level manufacturing and rack integration for Arista's ultra-dense, liquid-cooled 102.4T AI network switch racks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arista's 800G/1.6T AI Ethernet switch demand grows >25% YoY, then Jabil's networking sub-segment orders will expand within 1-2 quarters.",
+      "source": "OCP Global Summit 2026 joint showcase & SimpleTechTrend report (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Jabil engineers and integrates OCP/DC-MHS liquid-cooled AI server racks and cold-plate thermal subsystems tailored for NVIDIA GB200, GB300, and Vera Rubin architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays volume ramp of its next-generation Rubin liquid-cooled racks by 1 quarter, then Jabil's AI rack integration revenue recognition will shift out by 1-2 quarters.",
+      "source": "Jabil Liquid Cooling & AI Infrastructure Technical Briefs (2025-2026); Jabil Q4 FY2026 Earnings Call (2026-09-30)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Celestica directly competes with Jabil in hyperscale cloud/AI server assembly, high-speed Ethernet switches, and rack-scale data center integration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Celestica wins incremental hyperscaler white-box AI switch/server share at top cloud accounts, then Jabil's Intelligent Infrastructure operating margin expansion will stall within 2 quarters.",
+      "source": "Jabil Inc. FY2026 Form 10-K (competition disclosures) & EMS industry analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SANM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sanmina competes with Jabil in high-reliability medical, defense, industrial, and AI data center server manufacturing (expanded via Sanmina's ZT Systems data center deal).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sanmina successfully integrates ZT Systems' data center manufacturing assets to capture Tier-1 hyperscaler server programs, then Jabil will face tighter pricing in AI server integration within 3 quarters.",
+      "source": "Fortune Business Insights / EMS Competitive Landscape reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fabrinet competes directly with Jabil Photonics as a contract manufacturer of 800G and 1.6T optical transceivers and silicon photonics modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fabrinet expands capacity for 1.6T datacom transceivers faster than peers, then Jabil Photonics' optical transceiver share gains will slow within 2-3 quarters.",
+      "source": "Jabil Photonics 1.6T OSFP announcements (2025-2026) & Optical Networking Industry Reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SMCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Super Micro Computer competes with Jabil in turnkey liquid-cooled, OCP-compliant AI server racks and data center infrastructure deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Super Micro Computer regains hyperscaler share with aggressive rack-scale pricing, then Jabil's cloud and data center infrastructure gross margins will compress by >30 bps within 2 quarters.",
+      "source": "Jabil J-422G OCP server launch (BusinessWire, 2025-2026) & AI Data Center reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Following Jabil's acquisitions of Mikros Technologies and Hanley Energy Group, Jabil competes with Vertiv in data center liquid cooling and critical power management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv locks in multi-year CDU and rack power shelf agreements with top hyperscalers, then Jabil's cross-selling of Hanley Energy and Mikros cooling into AI racks will slow within 2-4 quarters.",
+      "source": "Jabil Hanley Energy Group acquisition release (2026-01-02) & Mikros Technologies acquisition release (2024-10-01)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Jabil's $725M acquisition of Hanley Energy Group places it in competition with Eaton for data center critical power distribution and grid-to-rack energy management.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Eaton's data center electrical equipment lead times remain >26 weeks, then Jabil's Hanley Energy unit will gain share in hyperscale critical power deployments within 2-3 quarters.",
+      "source": "Jabil Hanley Energy Group acquisition announcement (2026-01-02)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CSCO",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Jabil serves as an EMS manufacturing partner for Cisco networking, routing, and enterprise infrastructure hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco's AI networking and campus switch orders rebound by >10% YoY, then Jabil's networking manufacturing volumes will increase within 1-2 quarters.",
+      "source": "Jabil historical customer disclosures & supply-chain tracking (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "HPQ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Jabil provides contract manufacturing and global fulfillment for HP Inc. printing and peripheral hardware lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HP Inc. commercial print hardware shipments decline >5% YoY, then Jabil's Connected Living and Digital Commerce segment will see proportional volume headwinds within 1-2 quarters.",
+      "source": "Jabil historical customer disclosures & supply-chain tracking (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Jabil supplies automotive-grade electronics, power conversion, and ADAS/connectivity assemblies to EV OEMs including Tesla.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tesla's annual vehicle production growth slows below 5%, then Jabil's Regulated Industries automotive sub-segment will experience lower utilization within 2 quarters.",
+      "source": "CSIMarket Jabil customer profile & Jabil Regulated Industries disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "AMAT",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Jabil manufactures complex mechanical sub-assemblies and RF/power subsystems for semiconductor wafer fabrication equipment OEMs such as Applied Materials.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Applied Materials increases WFE shipments by >15% YoY, then Jabil's Intelligent Infrastructure capital equipment revenue will grow within 1-2 quarters.",
+      "source": "Jabil Capital Equipment Solutions & EHT Semi collaboration disclosures (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Jabil sources high-speed interconnects, cables, and connectors from Tier-1 suppliers like Amphenol for AI data center racks and automotive builds.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amphenol experiences severe allocation constraints on high-speed backplane copper cables, then Jabil's AI rack integration cycle times will lengthen within 1-2 quarters.",
+      "source": "Jabil Procurement & Supply Chain Services disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "FLEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Flex Ltd. is Jabil's closest Western Tier-1 EMS/ODM competitor across AI data center power/cooling, automotive, healthcare, and industrial manufacturing (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Flex wins incremental U.S. or Mexico nearshore hyperscaler rack programs, then Jabil's $500M U.S. AI infrastructure capacity ramp will face slower utilization within 2-3 quarters.",
+      "source": "Jabil Inc. FY2026 Form 10-K & EMS competitive benchmarks (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HNHPF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hon Hai Precision Industry (Foxconn) is the largest global EMS/ODM competitor, competing head-on with Jabil in AI server assembly and consumer electronics (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Foxconn expands U.S. and India AI server capacity ahead of schedule, then Jabil's Intelligent Infrastructure market share gains will moderate within 2-4 quarters.",
+      "source": "Global EMS market share & AI server supply-chain reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Coherent supplies precision optical lasers and datacom components used across high-speed 800G/1.6T optical transceivers manufactured by Jabil Photonics (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent faces indium phosphide laser supply constraints, then Jabil Photonics' 1.6T optical transceiver ramp will be constrained within 1-2 quarters.",
+      "source": "Optical networking & silicon photonics supply-chain reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Jabil's FY2026 Form 10-K (period ended Aug 31, 2026, total net revenue $36.0B), its top 5 customers accounted for ~37% of net revenue (up from ~36% in FY2025). Single largest customer ('Customer A', primarily in Intelligent Infrastructure and widely linked by analysts to Amazon/AWS following the Dec 2024 warrant agreement) rose to 20% of net revenue and 33% of trade accounts receivable (up from 16% of revenue and 24% of AR in FY2025). Customer B (historically Apple at 17% in FY2023 and 11% in FY2024) remained below 10% in FY2025-FY2026.",
+  "key_risks": [
+    "High and rising single-customer concentration (Customer A at 20% of FY2026 net revenue and 33% of accounts receivable), exposing Jabil to hyperscaler CapEx pauses or insourcing.",
+    "Execution and integration risk from rapid M&A (Hanley Energy Group for $725M in Jan 2026, Mikros Technologies in Oct 2024) and $500M+ U.S. capacity expansion for AI racks.",
+    "Component allocation bottlenecks in high-speed optical engines/lasers, memory, and power semiconductors impacting turnkey rack-scale delivery timelines.",
+    "Geopolitical and tariff pressures requiring continuous footprint shifts across China, India, Mexico, Southeast Asia, and the U.S.",
+    "Cyclicality in semiconductor capital equipment and softness in Connected Living (-4% YoY in FY2026) and automotive/EV end-markets."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:08:18",
+    "seconds": 137
+  }
+}

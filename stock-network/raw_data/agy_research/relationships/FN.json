@@ -1,0 +1,117 @@
+{
+  "ticker": "FN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet manufactures high-speed 800G and 1.6T optical transceivers, active optical cables, and LinkX optical interconnects for NVIDIA's AI GPU clusters.",
+      "revenue_exposure": "16.3% of FN revenue in FY2026 (down from 27.6% in FY2025; FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays 1.6T optical transceiver deployments or shifts share to competing EMS providers, then Fabrinet's Data Center segment sequential revenue growth will decelerate by at least 500 bps within two quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (filed August 18, 2026) and Q1 FY2027 earnings call (November 2, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet manufactures high-speed datacom optical transceivers and data center interconnect hardware directly for Amazon/AWS under a strategic agreement backed by a 381,922-share warrant.",
+      "revenue_exposure": "10.5% of FN revenue in FY2026 (FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AWS accelerates custom AI cluster deployments and unlocks additional warrant vesting tranches, then Amazon's share of Fabrinet revenue will exceed 13% within four quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (filed August 18, 2026) and Form 8-K warrant agreement disclosure (March 12, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Celestica competes with Fabrinet for hyperscale AI data center hardware, networking switch, and optical interconnect contract manufacturing programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Celestica wins second-source 800G/1.6T optical transceiver assembly share at major hyperscalers, then Fabrinet's Data Center gross margin or market share growth will compress within three quarters.",
+      "source": "Fabrinet FY2026 Form 10-K and EMS AI infrastructure peer comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom supplies 800G and 1.6T PAM4 optical DSPs (such as Taurus) used in transceiver assemblies, while its Co-Packaged Optics (CPO) roadmap shapes long-term pluggable packaging demand.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom accelerates commercial deployment of TH6-Davisson CPO switches with hyperscalers, then Fabrinet's pluggable transceiver growth will moderate unless offset by CPO/NPO assembly wins within four to six quarters.",
+      "source": "Broadcom 2025-2026 optical DSP and CPO announcements and Fabrinet 2026 earnings commentary",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet serves as a primary contract manufacturer for Cisco's optical networking systems, coherent pluggables, and data center interconnect modules.",
+      "revenue_exposure": "19.9% of FN revenue in FY2026 (up from 18.2% in FY2025; FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Cisco's networking and optical order intake slows due to enterprise or carrier digestion, then Fabrinet's Communications Infrastructure revenue will decline sequentially within two quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (filed August 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet manufactures optical networking subsystems and coherent transport hardware for Nokia's communications infrastructure and data center interconnect portfolio.",
+      "revenue_exposure": "10.7% of FN revenue in FY2026 (FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Nokia expands optical transport and DCI shipments to hyperscalers following its optical portfolio integration, then Fabrinet's Communications Infrastructure segment will sustain >20% YoY growth over the next two quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (filed August 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet provides precision optical packaging and contract manufacturing for Lumentum's telecom and datacom optical components and transceivers.",
+      "revenue_exposure": "<10% of FN revenue in FY2026 (not individually broken out in FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Lumentum increases outsourcing of EML-based 800G/1.6T transceiver assembly to meet AI demand, then Fabrinet's non-10%-customer optical revenue will grow faster than overall Telecom revenue within two quarters.",
+      "source": "Fabrinet FY2025-FY2026 Form 10-K filings and 2025-2026 earnings commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet manufactures high-capacity optical networking and DCI subsystems for Ciena's packet-optical transport platforms.",
+      "revenue_exposure": "<10% of FN revenue in FY2026 (not individually broken out in FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ciena's coherent optical and DCI backlog converts faster on improved component supply, then Fabrinet's Communications Infrastructure revenue will beat consensus sequentially within two quarters.",
+      "source": "Fabrinet FY2026 Form 10-K and 2025-2026 optical networking industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent competes in vertically integrated 800G/1.6T optical transceivers and lasers while also operating within the same hyperscale optical supply chain.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent expands internal transceiver assembly capacity in Southeast Asia at competitive yields, then merchant hyperscale optical pricing pressure will weigh on Fabrinet's operating margins within three quarters.",
+      "source": "Industry optical transceiver competitive analyses (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In FY2026 (ended June 26, 2026), four customers each accounted for 10% or more of Fabrinet's $4.641 billion revenue, totaling 57.4%: Cisco Systems (19.9%), NVIDIA (16.3%, down from 27.6% in FY2025), Nokia (10.7%), and Amazon.com (10.5%), reflecting broader hyperscale diversification compared with two 10%+ customers (45.8% combined) in FY2025.",
+  "key_risks": [
+    "High customer concentration with the top four customers representing 57.4% of FY2026 revenue, leaving Fabrinet sensitive to hyperscaler capex pacing and potential second-sourcing.",
+    "Heavy manufacturing concentration in Thailand (Chonburi and Pathum Thani), creating exposure to local political disruptions, USD/THB foreign exchange volatility, and shifting international trade/tariff rules.",
+    "Component supply bottlenecks and sole-source supplier dependencies (such as EML lasers, high-speed DSPs, ASICs, and VCSELs), where lengthy customer requalification slows alternative sourcing.",
+    "Potential architectural shifts from pluggable optical transceivers toward Co-Packaged Optics (CPO) and Near-Packaged Optics (NPO), alongside non-cash revenue/equity dilution from customer warrant agreements such as Amazon's 381,922-share warrant."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:45:11",
+    "seconds": 81
+  }
+}

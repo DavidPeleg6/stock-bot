@@ -1,0 +1,272 @@
+{
+  "ticker": "SNPS",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "CDNS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cadence Design Systems is Synopsys's primary duopoly rival in EDA software, semiconductor IP, and agentic AI chip design workflows, and also competes in system simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CDNS gains >300 bps of annual EDA market share in AI-driven verification via its AuraStack AI Super Agents, then SNPS Design Automation revenue growth will decelerate below 10% YoY within 4 quarters.",
+      "source": "SNPS FY2025 Form 10-K (filed Dec 2025) & Futurum Group DAC 2026 coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA invested $2B in SNPS common stock in Dec 2025 and partnered to accelerate 20+ SNPS/Ansys tools on CUDA-X and Blackwell GPUs while integrating Omniverse and Nemotron AI for verification and digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVDA delays Blackwell/next-gen GPU workstation rollouts or reduces CUDA-X engineering co-investment, then SNPS's GPU-accelerated Ansys simulation and AgentEngineer adoption will slow within 2-3 quarters.",
+      "source": "Synopsys & NVIDIA Strategic Partnership Press Release (Dec 2025) & GTC D.C. 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Under a $1B+ multi-year strategic agreement announced Sept 30, 2026, AMZN/AWS is the lead customer for SNPS application-optimized silicon IP (Graviton, Nitro, Trainium) and EDA/agentic AI tools while SNPS adopts AWS EC2 and Bedrock.",
+      "revenue_exposure": "~2-3% annualized of SNPS FY2026E revenue ($9.69B-$9.74B guidance) over multi-year term; exact annual recognition undisclosed",
+      "strength": "critical",
+      "hypothesis": "If AWS scales Trainium and Graviton custom silicon production volumes by >25% YoY, then SNPS Design IP royalty and license revenue will accelerate sequentially within 2-4 quarters.",
+      "source": "Synopsys-AWS $1B+ Strategic Agreement Press Release (Sept 30, 2026) & SNPS Q3 FY2026 Earnings Release (Aug 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Synopsys is a core TSMC Open Innovation Platform (OIP) partner delivering certified EDA flows, 3DIC Compiler support for CoWoS/3DFabric and COUPE, and silicon-proven 2nm/A16/A14 interface IP (UCIe, 224G SerDes, HBM4, PCIe 7.0).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSM experiences a 2-quarter delay in A16 or A14 volume ramp, then SNPS advanced-node Design IP bookings and tape-out milestones will be pushed out within 2 quarters.",
+      "source": "Synopsys TSMC OIP Partner of the Year Releases (2025 & 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Synopsys provides certified AI-driven EDA flows, EMIB/EMIB-T 3DIC packaging support, and interface IP for Intel Foundry's 18A, 18A-P, and 14A nodes, while also counting Intel as a major foundry/IDM customer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If INTC cancels or significantly scales back external foundry customer onboarding on Intel 14A, then SNPS Design IP revenue growth will face a renewed headwind within 2-3 quarters.",
+      "source": "Synopsys Intel Foundry 14A DAC 2026 Release & SNPS FY2025 Form 10-K (filed Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "AMD evaluates SNPS autonomous agentic AI debug and closure workflows on Microsoft Discovery and uses SNPS multi-die EDA and IP solutions for complex AI accelerators such as the Instinct MI455X GPU.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD expands Instinct AI accelerator tape-outs using multi-die chiplet architectures, then SNPS Design Automation and UCIe/HBM interface IP bookings from AMD will increase within 2-4 quarters.",
+      "source": "Synopsys DAC 2026 Press Release (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft integrates SNPS AgentEngineer autonomous EDA workflows with Microsoft Discovery on Azure and hosts Synopsys Cloud BYOC/FlexEDA workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT enterprise customers adopt Microsoft Discovery for autonomous RTL debug at scale, then SNPS FlexEDA cloud consumption and AgentEngineer attach rates will rise within 3-4 quarters.",
+      "source": "Synopsys & Microsoft DAC 2026 Announcement (July 2026) & Azure EDA documentation",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Vertiv collaborates with Synopsys (Ansys Twin Builder and TwinAI) and NVIDIA Omniverse at Vertiv's ATLAS Lab to build physics-based digital twins for high-density AI data center cooling and power distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VRT accelerates deployment of liquid-cooled AI data center reference designs using Omniverse DSX Blueprints, then SNPS Ansys Twin Builder/TwinAI enterprise licensing in data center infrastructure will grow within 3-4 quarters.",
+      "source": "Synopsys & Vertiv Digital Twin Collaboration Announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Broadcom utilizes SNPS EDA and high-speed interface IP for custom AI ASICs and networking switches, including validated PCIe 6.x IP interoperability with Broadcom's PEX90000 switch series.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO wins additional hyperscaler custom AI XPU/ASIC programs at 3nm/2nm, then SNPS high-speed SerDes and PCIe IP licensing revenue will expand within 2-4 quarters.",
+      "source": "Synopsys PCI-SIG DevCon Press Release (June 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Marvell adopted Synopsys.ai Formal Advisor Copilot for generative-AI formal verification alongside core EDA and interface IP for cloud data center and optical networking silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRVL accelerates custom AI silicon and 1.6T optical DSP tape-outs, then SNPS AI-driven verification tool expansion at MRVL will increase within 2-3 quarters.",
+      "source": "Synopsys Marvell Formal Verification Case Study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud supports Synopsys Cloud BYOC and FlexEDA deployments using elastic compute instance groups for large-scale semiconductor verification and simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL expands custom TPU/Axion silicon verification bursts on Google Cloud, then SNPS FlexEDA cloud-metered software usage will increase within 2-4 quarters.",
+      "source": "Google Cloud & Synopsys Cloud EDA Solution Briefs (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Synopsys's Proteus computational lithography and stitching-aware OPC/ILT software ecosystem aligns with ASML's High-NA EUV (EXE) scanners to enable sub-2nm wafer patterning alongside ASML Brion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML accelerates High-NA EUV EXE tool shipments to TSMC and Samsung earlier than planned, then SNPS Proteus ILT and 3D mask modeling license upgrades will accelerate within 3-4 quarters.",
+      "source": "Synopsys Proteus High-NA EUV Technical Briefs & ASML 2025-2026 Updates",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Synopsys validates its HBM4/4E, LPDDR6, and DDR5 controller and PHY IP against next-generation memory standards commercialized by Micron for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MU ramps HBM4 and data-center LPDDR6 production faster than consensus in 2027, then SNPS HBM4/LPDDR6 Design IP licensing demand from logic SoC customers will rise within 2-3 quarters.",
+      "source": "Synopsys HBM4/LPDDR6 IP Announcements & Micron Roadmap (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Apple designs leading-edge custom M-series and A-series SoCs at TSMC 3nm/2nm nodes that rely on advanced EDA and verification ecosystems, though specific SNPS contract terms are undisclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AAPL increases in-house custom silicon complexity (e.g., server AI chips and 2nm mobile SoCs), then SNPS leading-edge EDA renewal ACV will benefit within 2-4 quarters.",
+      "source": "Industry EDA ecosystem disclosures & Synopsys 2nm TSMC OIP enablement (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Meta's custom MTIA AI accelerator program relies on advanced-node EDA, multi-die compilation, and high-speed interface IP ecosystems, though direct SNPS contract details are undisclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META expands internal MTIA silicon generations to displace third-party GPUs, then SNPS multi-die EDA and interface IP demand from hyperscalers will grow within 2-4 quarters.",
+      "source": "Industry hyperscaler silicon coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Tesla's custom FSD/Dojo silicon and software-defined vehicle development align with SNPS automotive-qualified IP, virtual prototyping, and Ansys thermal/physics simulation ecosystems, though direct terms are undisclosed.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSLA accelerates next-gen AI5/HW5 automotive chip tape-outs, then SNPS automotive EDA and Ansys simulation adoption in EV/autonomy will increase within 2-4 quarters.",
+      "source": "Synopsys CES 2026 Automotive Virtual Prototyping Disclosures (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "NXP uses ISO 26262-compliant EDA verification and multiphysics simulation ecosystems for automotive MCUs and software-defined vehicle platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXPI increases 5nm/16nm automotive MCU design starts, then SNPS automotive-grade EDA and Ansys simulation renewals will expand within 3-4 quarters.",
+      "source": "Synopsys Automotive Functional Safety & SDV Ecosystem Materials (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "onsemi utilizes mixed-signal EDA verification and multiphysics simulation tools for its silicon carbide (SiC) power devices and automotive sensing pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ON cuts SiC R&D capex due to prolonged EV demand softness, then SNPS mixed-signal and Ansys power-device simulation seat expansion at ON will slow within 2-4 quarters.",
+      "source": "Industry automotive/power semiconductor EDA coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Synopsys and Arm expanded their multi-year partnership in 2025-2026 to support Arm Neoverse CSS V3 (AGI CPU) and Arm Zena automotive CSS using ZeBu emulation, virtual prototyping, and QuickStart Implementation Kits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ARM Neoverse CSS adoption among hyperscalers doubles over the next 12 months, then SNPS ZeBu hardware-assisted verification and Arm Total Design IP bookings will rise within 2-4 quarters.",
+      "source": "Synopsys & Arm AGI CPU / Zena CSS Press Releases (June 2025 & March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Qualcomm is a major fabless customer using SNPS VCS Intelligent Coverage Optimization, mixed-signal simulation, and DesignWare IP across Snapdragon mobile and Snapdragon Ride automotive SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If QCOM expands Snapdragon X PC and Snapdragon Ride automotive chip tape-outs, then SNPS verification software and automotive IP licensing revenue from QCOM will grow within 2-4 quarters.",
+      "source": "Synopsys Qualcomm VCS ICO Case Study & Qualcomm Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "GlobalFoundries acquired Synopsys's ARC Processor IP Solutions business in 2026 (integrating it into MIPS) to target physical AI and edge silicon while SNPS refocused on interface/foundation IP and EDA.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GFS successfully cross-sells ARC/MIPS processor IP into automotive and IoT tape-outs, then SNPS will see incremental complementary EDA and interface IP pull-through at GFS within 3-4 quarters.",
+      "source": "GlobalFoundries Acquisition of Synopsys ARC IP Announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KEYS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Keysight acquired SNPS's Optical Solutions Group and Ansys's PowerArtist RTL power analysis business in Oct 2025 as FTC antitrust remedies, making KEYS a direct competitor in optical and RTL power simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KEYS bundles PowerArtist and Optical Solutions with its RF/EM simulation suite to win semiconductor accounts, then SNPS will face heightened pricing pressure in RTL power and photonics design within 3-4 quarters.",
+      "source": "Keysight Technologies Acquisition Completion Press Release (Oct 17, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Digital Industries Software (Siemens EDA + Simcenter + $10B Altair acquisition closed March 2025) competes head-to-head with the combined SNPS + Ansys silicon-to-systems platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SIEGY's integrated Siemens EDA + Altair simulation bundle wins >15% of enterprise automotive/aerospace RFPs against SNPS+Ansys, then SNPS's Ansys cross-selling synergy targets will slip within 4 quarters.",
+      "source": "Siemens Altair Acquisition Closing & Industry Coverage (March 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Synopsys's FY2025 Form 10-K (for the fiscal year ended October 31, 2025; total revenue $7.054B, Design Automation $5.302B, Design IP $1.752B), no single customer accounted for 10% or more of total net revenue or accounts receivable. However, Synopsys notes top-10 customers represent roughly 30% of aggregate revenue and flags concentration sensitivity to leading foundries (TSMC, Intel, Samsung) and hyperscale custom-silicon leaders (highlighted by the Sept 2026 $1B+ multi-year AWS agreement). FY2026 Q4 and full-year results are scheduled for release on Dec 8, 2026, with Q3 FY2026 guidance targeting $9.69B-$9.74B full-year revenue including ~$2.98B from Ansys (closed July 17, 2025).",
+  "key_risks": [
+    "Geopolitical and U.S. export control volatility: BIS China restrictions in May 2025 (later rescinded in July 2025) caused SNPS to suspend FY2025 guidance and contributed to a 22% YoY decline in FY2025 China revenue excluding Ansys.",
+    "Design IP segment headwinds: FY2025 Design IP performance was pressured by China design-start disruptions and weaker-than-expected demand/roadmap shifts at major foundry customers (such as Intel Foundry).",
+    "Ansys ($35B, closed July 2025) integration and competitive response: Realizing silicon-to-systems cross-selling synergies while defending against Siemens + Altair and Cadence's agentic AI suites.",
+    "Business model transition risk in IP and cloud: Shifting hyperscale IP deals (such as the $1B+ AWS agreement) toward license-plus-royalty and cloud-metered FlexEDA models introduces volume and timing variability.",
+    "Customer consolidation and in-house tool development: M&A among top semiconductor customers or hyperscalers building proprietary AI-assisted design flows could compress seat growth."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:55:31",
+    "seconds": 149
+  }
+}

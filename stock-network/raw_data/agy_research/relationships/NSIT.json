@@ -1,0 +1,128 @@
+{
+  "ticker": "NSIT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Microsoft licenses/Azure/M365 resale; sales of Microsoft products were ~17% of 2025 net sales and Microsoft was ~32% of purchases. Insight says it is not dependent on any single partner except Microsoft. Three 2026 Microsoft Partner of the Year awards.",
+      "revenue_exposure": "~17% of NSIT 2025 net sales; ~32% of purchases (Insight 10-K FY2025 (filed 2026-02-12))",
+      "strength": "critical",
+      "hypothesis": "If Microsoft cuts reseller incentives or moves licensing to direct, then Insight's gross margin falls at least 50 bps within 4 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12); Business Wire 2026 Microsoft awards",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TD Synnex (distributor) supplied ~12% of Insight's 2025 purchases; one of the top-five partners.",
+      "revenue_exposure": "~12% of NSIT purchases (2025)",
+      "strength": "strong",
+      "hypothesis": "If TD Synnex tightens allocation or credit terms, then Insight hardware fulfillment lead times lengthen within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ingram Micro (distributor) is one of the top-five purchasing partners (top five = ~63% of purchases).",
+      "revenue_exposure": "Part of ~63% top-5 purchases",
+      "strength": "strong",
+      "hypothesis": "If Ingram Micro supply is disrupted, then Insight hardware sales slip within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google is a top-five purchase partner; Insight owns SADA (Google Cloud services provider) and won the 2026 Google Cloud Partner of the Year award (Global Workplace AI Transformation).",
+      "revenue_exposure": "Part of ~63% top-5 purchases",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud commit/consumption growth outpaces Azure at Insight, then Insight's cloud-services mix shifts toward Google within 4 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12); Insight press release Apr 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cisco is a top-five purchase partner and a top-five manufacturer by sales; the 10-K also notes Insight sometimes competes directly with Cisco's own direct sales.",
+      "revenue_exposure": "Part of ~50% top-5 manufacturer sales; <10% individually",
+      "strength": "strong",
+      "hypothesis": "If Cisco enterprise networking demand slows, then Insight's networking/security product sales fall within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Dell is a top-five manufacturer by sales (below 10% individually); also competes via direct sales.",
+      "revenue_exposure": "Part of ~50% top-5 manufacturer sales",
+      "strength": "strong",
+      "hypothesis": "If Dell raises PC/server prices 10%+, then Insight hardware revenue rises but margin dollars compress within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "HP Inc. is a top-five manufacturer by sales; also sells direct.",
+      "revenue_exposure": "Part of ~50% top-5 manufacturer sales",
+      "strength": "moderate",
+      "hypothesis": "If PC refresh slows, then Insight client-device revenue declines within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Lenovo is a top-five manufacturer by sales.",
+      "revenue_exposure": "Part of ~50% top-5 manufacturer sales",
+      "strength": "moderate",
+      "hypothesis": "If Lenovo raises PC prices on memory costs, then Insight hardware ASPs rise within 2 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Adobe software resold; named as a publisher that also sells direct to enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Adobe shifts enterprise licensing to direct, then Insight software net sales decline within 4 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor (also Presidio, World Wide Technology, SHI, Computacenter).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CDW wins public-sector or SMB share, then Insight's net sales growth lags CDW's by 2+ points within 4 quarters.",
+      "source": "Insight 10-K FY2025 (filed 2026-02-12) (competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No single client above 10% of 2025 net sales. Supply side: Microsoft ~17% of sales and ~32% of purchases; top five manufacturers (Microsoft, Dell, Cisco, HP Inc., Lenovo) ~50% of net sales; top five purchase partners (Microsoft, TD Synnex, Google, Cisco, Ingram Micro) ~63% of purchases. 2025 net sales ~$8.2B (-5%).",
+  "key_risks": [
+    "Microsoft program/incentive changes (cloud incentive changes hurt 2025)",
+    "Hardware cycle and PC refresh",
+    "Public-sector budgets",
+    "Competition from CDW/SHI and vendor direct sales",
+    "Partner incentives volatility"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

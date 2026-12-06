@@ -1,0 +1,161 @@
+{
+  "ticker": "MRAAY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "MLCCs and RF modules for iPhones; Apple has historically been a top customer, but no FY2026 percentage found.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Apple cuts iPhone builds 10%, then Murata Communications segment revenue falls 3%+ QoQ within 2 quarters.",
+      "source": "Murata FY2025 results (Apr 2026); Apple supplier coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "MLCCs and power modules for AI servers; Murata says NVIDIA GB300 uses ~30,000 MLCCs per platform and its 3200W front-end power module fits NVIDIA MGX.",
+      "revenue_exposure": "Data-center-related revenue ~370.6B yen (+110%), ~17.6% of 2.11T yen FY2026 guidance, all customers",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA AI rack shipments slip 1 quarter, then Murata MLCC book-to-bill (1.47 in Q1 FY2026) falls below 1.2 within 2 quarters.",
+      "source": "Murata statements (UDN Dec 2025); Murata Q1 FY2026 results (2026-07)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Custom AI XPU platforms use high-density MLCCs; Broadcom also competes in RF filters. Not named by Murata.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO custom XPU shipments double, then Murata high-end MLCC demand rises within 2 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "TPU server platforms are MLCC/power-module consumers; Murata is coordinating with unnamed cloud providers on power modules (target ~50B yen through FY2027).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google TPU rack output rises 50%, then Murata AI-server MLCC lead times extend beyond 6 months within 2 quarters.",
+      "source": "TrendForce/Nikkei (Dec 2025)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "RF/connectivity modules into Qualcomm platforms and Android handsets; indirect.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Android handset volume drops 5%, then Murata RF module revenue falls within 2 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom competes in RF filters/FBAR for smartphones.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO wins Apple RF content, then Murata module share declines within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Skyworks competes in RF front-end modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Skyworks loses an Apple socket, then Murata RF module gains within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TDK competes in MLCCs, inductors, sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TDK raises MLCC capacity 20%, then Murata MLCC pricing weakens within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "009150.KS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Samsung Electro-Mechanics (SEMCO) is the other top-two MLCC maker; Murata ~40% global share (Nikkei).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SEMCO raises MLCC prices in Q4 2026, then Murata follows with price increases within 1 quarter.",
+      "source": "TrendForce/DigiTimes 2026; Bloomberg 2026-02-17 (Murata exploring MLCC price hikes)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TYOYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Taiyo Yuden competes in MLCCs (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Taiyo Yuden expands AI MLCC output, then Murata utilization falls below 90% within 4 quarters.",
+      "source": "Industry coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AI server OEMs consume MLCCs/power modules indirectly via ODMs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Dell AI server shipments rise 50%, then Murata server MLCC orders rise within 2 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Indirect server MLCC/power module demand.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SMCI AI rack shipments rise, then Murata power module orders rise within 2 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Automotive MLCCs via tier-1s; indirect.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If EV volumes fall 10%, then Murata auto MLCC sales fall within 2 quarters.",
+      "source": "Industry coverage",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Murata (Japan OTC ADR; no SEC filing). FY2025 (Mar 2026) revenue 1.8309T yen (+5.0%), op profit 281.8B yen incl. 43.7B yen SAW impairment; FY2026 guidance raised to 2.11T yen revenue and 430B yen operating profit; Q1 FY2026 revenue +20.7%, MLCC book-to-bill 1.47. Capex plan ~1T yen over FY2026-2030 to double MLCC output. Apple's exact revenue share was not found.",
+  "key_risks": [
+    "Smartphone/Apple cycle",
+    "MLCC pricing cyclicality",
+    "Capacity constraints and capex",
+    "Yen FX",
+    "Customer shares not disclosed; links largely inferred"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

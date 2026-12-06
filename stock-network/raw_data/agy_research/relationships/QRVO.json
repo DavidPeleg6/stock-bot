@@ -1,0 +1,162 @@
+{
+  "ticker": "QRVO",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Qorvo supplies RF front-end modules, filters, switches, and power amplifiers through contract manufacturers for Apple iPhones and mobile devices.",
+      "revenue_exposure": "~50% of QRVO revenue (FY2026 10-K; up from 47% in FY2025 and 46% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts additional RF front-end sockets to in-house designs or competing suppliers in next-generation iPhones, then QRVO (now integrated into SWKS) mobile RF revenue will decline by 10% or more within 4 quarters.",
+      "source": "Qorvo FY2026 Form 10-K (fiscal year ended March 28, 2026, filed May 8, 2026), qorvo.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Former direct mobile RF peer Skyworks Solutions acquired Qorvo in a ~$22B cash-and-stock merger that closed on October 5, 2026, suspending QRVO shares.",
+      "revenue_exposure": "unknown (combined entity; legacy QRVO shareholders own ~37% of SWKS)",
+      "strength": "critical",
+      "hypothesis": "If Skyworks executes its post-close integration of Qorvo's RF and analog operations on schedule, then the combined company will realize $500M+ in annual cost synergies within 24 to 36 months of the October 2026 close.",
+      "source": "Skyworks-Qorvo Merger Closing Announcement & Nasdaq Trader Notice (October 5, 2026), skyworksinc.com / nasdaqtrader.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qorvo competes directly with Broadcom in BAW filters, RF front-end modules, and wireless connectivity sockets at flagship smartphone OEMs including Apple.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom loses BAW filter socket share at Apple following the SWKS-QRVO combination, then legacy Qorvo RF content per flagship iPhone will increase within 2 product cycles.",
+      "source": "Qorvo FY2026 Form 10-K (Item 1 Competition) & S&P Global Ratings commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualcomm's bundled Snapdragon modem-to-antenna RF front-end (RFFE) solutions compete directly against Qorvo across flagship and premium Android smartphones.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm increases RFFE attach rates on flagship Android Snapdragon platforms, then Qorvo's Android mobile RF revenue will decline sequentially within 2 to 3 quarters.",
+      "source": "Qorvo Form 10-K (Competition), Qualcomm Form 10-K, & Yole Group (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qorvo competes with NXP Semiconductors in cellular RF solutions, Ultra-Wideband (UWB) automotive digital keys, and mixed-signal connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP accelerates UWB secure-access adoption across Tier-1 automakers faster than Qorvo, then Qorvo's automotive connectivity revenue growth will lag broader UWB unit growth within 4 quarters.",
+      "source": "Qorvo Form 10-K (Cellular/Connectivity Competition, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "onsemi acquired Qorvo's Silicon Carbide JFET power business (United Silicon Carbide) for $115M cash in January 2025 to expand its AI data center PSU and EV power portfolio.",
+      "revenue_exposure": "$115M one-time divestiture proceeds (January 2025); ongoing QRVO revenue exposure 0%",
+      "strength": "weak",
+      "hypothesis": "If AI data center power supply density transitions from 3kW to 5kW+ faster than expected, then onsemi's acquired SiC JFET business will see accelerated bookings while Qorvo's data center exposure concentrates on enterprise SSD PMICs within 4 quarters.",
+      "source": "onsemi Press Release & Power Electronics News (January 2025), onsemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Qorvo relies on external silicon foundries such as TSMC for bulk CMOS, SOI, and SiGe wafer fabrication alongside Qorvo's internal GaAs and GaN fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC raises specialty/mature node wafer pricing or tightens allocation, then Qorvo's gross margins will compress by 50 to 100 bps within 2 to 3 quarters.",
+      "source": "Qorvo FY2026 Form 10-K (Manufacturing/Foundry disclosures, May 2026) & SemiconductorX (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "GlobalFoundries supplies specialty RF-SOI and 3D IC RF-SOI foundry platforms used in Qorvo switches, low-noise amplifiers, and antenna tuners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qorvo scales adoption of 3D IC RF-SOI integration on GlobalFoundries' platforms, then Qorvo's mobile RF front-end die area and module cost per unit will decrease within 3 to 4 quarters.",
+      "source": "TechInsights 3D IC RF-SOI analysis & GlobalFoundries platform disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSEM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Tower Semiconductor provides specialized BCD (Bipolar-CMOS-DMOS) and RF/SOI foundry manufacturing for Qorvo power management ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise SSD PMIC demand surges on AI inference storage builds, then Qorvo's BCD wafer orders at Tower Semiconductor will increase sequentially within 2 quarters.",
+      "source": "Industry teardown and foundry process documentation (exparte.com, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Cadence participates in Qorvo's DoD-sponsored SHIP-RF Design Center, supplying EDA tools and Assembly Design Kits for heterogeneous 2.5D/3D RF modules.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If U.S. defense heterogeneous RF module programs accelerate under SHIP-RF, then Qorvo's defense and aerospace foundry bookings will outpace corporate revenue growth within 4 quarters.",
+      "source": "Cadence SHIP-RF Design Center documentation, cadence.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRAAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Murata Manufacturing competes directly with Qorvo in RF filters, SAW/BAW duplexers, and front-end modules for flagship mobile devices.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Murata expands BAW/I.H.P. SAW filter capacity for flagship Android and Apple models, then Qorvo's mobile filter pricing and gross margins will face downward pressure within 3 quarters.",
+      "source": "Qorvo Form 10-K (Item 1 Competition, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Qorvo uses outsourced semiconductor assembly and test (OSAT) partners such as Amkor for multi-chip module packaging, bumping, and testing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor experiences backend capacity bottlenecks from competing mobile and AI packaging demand, then Qorvo's RF module lead times will lengthen within 2 quarters.",
+      "source": "Qorvo FY2026 Form 10-K (Assembly & Packaging disclosures, May 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Qorvo utilizes external OSAT providers such as ASE Technology for high-volume miniaturized RF module assembly and test services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE increases system-in-package (SiP) assembly pricing amid tight capacity, then Qorvo's mobile module cost of goods sold will rise within 2 quarters.",
+      "source": "Qorvo FY2026 Form 10-K (Assembly & Packaging disclosures, May 2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Extreme top-two customer concentration: per Qorvo's FY2026 Form 10-K (ended March 28, 2026), Apple Inc. accounted for ~50% of total revenue (up from 47% in FY2025) and Samsung Electronics Co., Ltd. (KRX: 005930 / OTC: SSNLF) accounted for ~10% of total revenue (flat vs. FY2025), totaling ~60% of revenue from just two end customers. Note that Skyworks Solutions (SWKS) completed its acquisition of Qorvo on October 5, 2026, suspending the QRVO ticker.",
+  "key_risks": [
+    "Extreme customer concentration with Apple (~50% of FY2026 revenue) and Samsung (~10%), exposing revenue and gross margins to socket losses, in-house OEM silicon insourcing, and aggressive OEM pricing pressure.",
+    "Post-merger integration and execution risks following the October 5, 2026 closing of the ~$22B Skyworks-Qorvo combination, including realizing $500M+ in targeted synergies and managing combined debt and customer overlap.",
+    "Reliance on external silicon foundries (SOI, SiGe, bulk CMOS) and overseas OSATs alongside internal GaAs/GaN/BAW fabs, creating exposure to capacity bottlenecks, yield issues during footprint shifts, and input cost inflation.",
+    "Intense competition from larger diversified players (Broadcom, Qualcomm) bundling modem-to-antenna platforms and from Murata in filters, alongside Qorvo's strategic exit from lower-margin mass-tier Android lines.",
+    "Geopolitical, tariff, and export control risks (U.S. EAR and DoD compliance) affecting international assembly/test operations and defense/aerospace RF shipments."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:03:53",
+    "seconds": 106
+  }
+}

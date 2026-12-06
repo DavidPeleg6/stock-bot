@@ -1,0 +1,28 @@
+{
+  "ticker": "EQIX",
+  "classical_view": "overvalued",
+  "confidence": 0.6,
+  "summary": "Equinix is a data-center REIT whose TTM revenue of $10.06B and 23.9% operating margin are improving, but a $5.83B TTM capex programme (58% of revenue) pushes FCF to -$1.66B and ROIC (5.8%) sits below the 8.2% WACC. At 26.5x EV/EBITDA, 61x trailing and 49x forward earnings with net debt/EBITDA of 4.9x, the shares price in strong AFFO growth that the numbers do not yet show.",
+  "business_model": "Equinix owns and operates interconnected colocation data centers worldwide, leasing space, power and cross-connects (interconnection) to enterprises, cloud and network providers on recurring contracts. It also builds new xScale hyperscale capacity, often via joint ventures.",
+  "profitability": "Gross margin is 51.6% and operating margin 23.9% TTM versus 16.9% in 2022, a clear expansion trend. ROIC of 5.8% is below WACC of 8.2%, and DuPont shows a 16.4% net margin on very low 0.23x asset turnover with 3.06x leverage, typical of an asset-heavy REIT where GAAP net income is depressed by depreciation.",
+  "growth": "Revenue grew from $7.26B (2022) to $9.22B (2025) and $10.06B TTM, a 8.3% 3-year CAGR, with operating income up from $1.23B to $2.41B TTM. Growth is steady and contract-backed, but it is being bought with heavy development capex, and FCF has fallen from $0.69B in 2022 to -$1.66B TTM.",
+  "balance_sheet": "Total debt is $26.41B against $3.6B cash, net debt/EBITDA 4.91x and interest coverage only 3.98x; current ratio is 1.29x. Altman Z of 2.26 is grey-zone, though Z is of limited meaning for a REIT whose leverage is structurally high and backed by real estate.",
+  "cash_flow_quality": "FCF conversion is -100% because capex ($5.83B) exceeds EBITDA ($4.65B), so GAAP FCF and P/FCF are not meaningful for a REIT; AFFO (adding back depreciation, subtracting only maintenance capex) would be the right lens and is not supplied. SBC is 5.4% of revenue and the Piotroski F-score is a middling 5 (28th percentile).",
+  "valuation": "EV/EBITDA of 26.5x is at the 69th percentile of the tech-heavy universe, with no REIT peer medians available. The DCF is floored at -100% because net debt ($22.8B) swamps a DCF EV that treats growth capex as pure cash drain; that is a crude artefact of ignoring the future cash flows that capex builds, so it should not be read literally. The reverse DCF needs 66.6% FCF growth, an artefact of near-zero FCF, but even on an AFFO-style view a ~49x forward P/E and PEG of 2.0 look rich for ~8% revenue growth with ROIC below WACC.",
+  "moat": "Scale in interconnection (dense ecosystems of networks and clouds) creates network effects and high switching costs, since customers' cross-connects are physically embedded. The moat is real and durable but is capital-intensive and increasingly contested by hyperscale self-build and competitors such as Digital Realty.",
+  "risks": [
+    "Returns on new capital (ROIC 5.8%) below WACC 8.2%",
+    "Leverage of 4.9x net debt/EBITDA with 4.0x interest coverage",
+    "Negative FCF funded by debt and equity issuance",
+    "Power availability and AI-driven build-cost inflation",
+    "Rate sensitivity of REIT valuation"
+  ],
+  "bull_case": "AI and hybrid-cloud demand fill new capacity at rising pricing, lifting AFFO faster than revenue as the 24% operating margin keeps expanding. Interconnection revenue is high-margin and sticky, so current capex could compound returns.",
+  "bear_case": "If new-build yields stay below the 8.2% cost of capital, growth is value-destructive while leverage and a ~49x forward P/E leave little cushion. Higher rates would hit both financing costs and the multiple.",
+  "verdict": "On the supplied numbers the premium multiple, sub-WACC ROIC and negative FCF make Equinix look overvalued, with moderate confidence because the AFFO data that REIT investors use is missing and the DCF is floored by construction. This is classical fundamental analysis only and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-05T10:03:31",
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "written_at": "2026-12-05T11:51:32"
+  }
+}

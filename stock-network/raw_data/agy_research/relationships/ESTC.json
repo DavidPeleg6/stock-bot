@@ -1,0 +1,161 @@
+{
+  "ticker": "ESTC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Elastic Cloud runs on AWS and is sold directly or via AWS Marketplace; 10-K names Amazon as a cloud partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace commit-drawdown rules change adversely, then Elastic cloud net new ACV growth slows below 15% YoY within 2 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (Partners)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K states Amazon offers features Elastic once made open source as part of AWS (OpenSearch fork), i.e. a competitor and partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS OpenSearch Serverless gains share, then Elastic search growth falls below 15% YoY within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (risk factors, open source)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Elastic Cloud on Google Cloud, sold directly or through Google Cloud Marketplace; Elastic won Google Cloud 2026 Partner of the Year (Marketplace, Data Management and AI).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud marketplace purchase commitments grow, then Elastic cloud revenue growth stays above 20% YoY for the next 2 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026); Business Wire 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Google Gemini Enterprise Agent Platform (Vertex AI) and Google SecOps as competing offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google bundles SecOps with Workspace/Cloud commits, then Elastic Security win rates fall within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Elastic Cloud on Azure and Azure Marketplace; 10-K names Microsoft as a cloud partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Azure marketplace sales slow, then Elastic cloud net new ACV falls within 2 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (Partners)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Azure AI Search and Azure Sentinel (Microsoft) as competitors in search and security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sentinel is bundled into Microsoft E5, then Elastic Security new logos drop within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Datadog as a competitor in Elastic Observability.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Datadog's log management grows above 30% YoY, then Elastic observability ACV growth lags within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Splunk and AppDynamics (both owned by Cisco) as competitors in observability and security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco bundles Splunk with networking renewals, then Elastic security displacements slow within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names CrowdStrike as an Elastic Security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike Next-Gen SIEM ARR growth exceeds 100% YoY, then Elastic SIEM win rates decline within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Palo Alto Networks as an Elastic Security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cortex XSIAM adds more than 1,000 customers, then Elastic SIEM replacement pressure rises within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA is listed in the Elastic AI Ecosystem integrations (GPU acceleration for vector search/inference).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Elastic ships GPU-accelerated vector indexing with NVIDIA, then Elastic announces it as GA within 2 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (AI ecosystem)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MDB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names MongoDB Atlas (integrated vector search) as a search competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MongoDB vector search adoption accelerates, then Elastic AI-search deal growth slows within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Dynatrace as an observability competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dynatrace wins consolidations, then Elastic observability expansion slows within 4 quarters.",
+      "source": "Elastic 10-K filed 2026-06-08 (FY ended Apr 30, 2026) (competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "One customer, a channel partner, was 11% of total revenue in FY2026 and FY2024 and 12% in FY2025 (10-K); unnamed. FY26 revenue $1.739B (+17%); 1,720+ customers above $100K ACV. Cloud marketplaces are a major route to market.",
+  "key_risks": [
+    "Hyperscaler dual role (partner and competitor)",
+    "Channel partner concentration (11%)",
+    "Open-source licensing/forking risk",
+    "AI-native search competition",
+    "Consumption volatility"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "ticker": "NVDA",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Manufactures virtually all of NVIDIA's leading-edge AI GPUs and provides CoWoS advanced packaging critical to Blackwell and Vera Rubin supply.",
+      "revenue_exposure": "~19% of TSM 2025 net revenue (TSMC FY2025 Form 20-F, Customer A)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences a >=15% CoWoS or 3nm/2nm wafer capacity disruption at its Taiwan fabs, then NVIDIA's Data Center revenue growth will decelerate by >=10 percentage points within 2 quarters.",
+      "source": "TSMC FY2025 Form 20-F (2026); NVIDIA FY2026 Form 10-K (filed February 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Supplies HBM3E and next-generation HBM4E high-bandwidth memory stacks required for NVIDIA's data center AI accelerators.",
+      "revenue_exposure": "~20% estimated share of NVDA HBM supply (market estimates); exact customer % not disclosed in MU FY2026 10-K",
+      "strength": "strong",
+      "hypothesis": "If Micron misses HBM4E yield or qualification milestones on NVIDIA's Rubin platform, then Micron's Data Center DRAM revenue share will fall by >=500 bps within 2 quarters.",
+      "source": "Micron Technology FY2026 Form 10-K (2026); market disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides outsourced advanced packaging and interposer wafer capacity under multiyear agreements totaling nearly $3 billion across South Korea and Arizona.",
+      "revenue_exposure": "unknown (multiyear ~$3B commitment disclosed; annual % not broken out)",
+      "strength": "strong",
+      "hypothesis": "If Amkor delays its Arizona or South Korea advanced packaging capacity ramp by >=2 quarters, then NVIDIA's non-TSMC packaging diversification share will remain below 15% within 4 quarters.",
+      "source": "NVIDIA / Amkor multiyear packaging announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Through subsidiary SPIL, supplies advanced wafer-level packaging, bumping, and optical-engine assembly under multibillion-dollar multiyear commitments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE/SPIL expands optical-engine and advanced packaging output on schedule, then ASE's advanced packaging revenue will grow >=20% YoY within 4 quarters.",
+      "source": "NVIDIA / ASE SPIL supply chain disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Provides precision optical manufacturing and high-speed optical transceivers supporting NVIDIA's InfiniBand and Spectrum-X networking platforms.",
+      "revenue_exposure": "16.3% of FN FY2026 revenue (down from 27.6% in FY2025, Fabrinet FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's Spectrum-X and InfiniBand networking shipments grow >=30% YoY, then Fabrinet's optical datacom revenue will expand >=15% YoY within 2 quarters.",
+      "source": "Fabrinet FY2026 Form 10-K (period ended June 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-speed backplane connectors and copper/optical cabling essential for dense rack-scale GPU interconnects such as NVL72.",
+      "revenue_exposure": "unknown (not itemized by customer in APH FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's rack-scale NVL72/Rubin system shipments double YoY, then Amphenol's Communications Solutions segment will maintain >=20% YoY revenue growth within 2 quarters.",
+      "source": "Amphenol FY2025 Form 10-K (2026); industry supply chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Serves as a tier-1 JDM/EMS partner assembling complex AI compute racks and high-speed networking switches deployed in hyperscale NVIDIA clusters.",
+      "revenue_exposure": "unknown (CLS 2025 10-K anonymizes top CCS customers)",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers shift >=15% of AI server integration from Celestica to custom ASIC racks or rival ODMs, then Celestica's CCS segment growth will slow by >=10 percentage points within 3 quarters.",
+      "source": "Celestica FY2025 Form 10-K (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Co-develops high-density liquid cooling and power distribution reference architectures required for multi-megawatt NVIDIA GPU racks.",
+      "revenue_exposure": "unknown (not broken out by customer in VRT FY2025 disclosures)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA raises rack thermal design power above 150 kW per rack in next-generation deployments, then Vertiv's liquid-cooling order backlog will increase >=25% within 3 quarters.",
+      "source": "Vertiv FY2025 financial disclosures and NVIDIA reference architecture releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Provides electrical switchgear, UPS, and grid-to-chip power management infrastructure supporting large-scale NVIDIA AI data center builds.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US hyperscale AI data center power capacity additions slow by >=20%, then Eaton's Electrical Americas data center order growth will decelerate within 2 quarters.",
+      "source": "Industry data center power infrastructure reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Major direct and indirect buyer of Hopper/Blackwell GPUs and InfiniBand/Spectrum-X networking for Azure AI clusters, while also developing custom Maia silicon.",
+      "revenue_exposure": "unknown (estimated >=10% indirect/direct customer concentration in NVDA FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft cuts Azure AI capex guidance by >=15%, then NVIDIA's Data Center sequential revenue growth will decelerate by >=5 percentage points within 2 quarters.",
+      "source": "NVIDIA FY2026 Form 10-K (filed February 25, 2026); hyperscaler capex disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "One of the largest buyers of NVIDIA GPU clusters to train Llama models and run ad/recommendation workloads.",
+      "revenue_exposure": "unknown (estimated >=10% indirect/direct customer concentration in NVDA FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Meta shifts >=25% of its AI inference and training workloads to custom MTIA silicon, then Meta's share of NVIDIA Data Center demand will decline measurably within 4 quarters.",
+      "source": "NVIDIA FY2026 Form 10-K (filed February 25, 2026); Meta AI infrastructure disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "AWS purchases large fleets of NVIDIA GPUs for EC2 AI instances while simultaneously scaling in-house Trainium and Inferentia accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS increases internal Trainium deployment share by >=20% across new AI instances, then Amazon's NVIDIA GPU order growth will trail overall hyperscaler capex growth within 3 quarters.",
+      "source": "AWS / NVIDIA partnership and custom silicon disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Google Cloud deploys NVIDIA GPU instances for enterprise and confidential AI computing while competing internally with proprietary TPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud opens external enterprise access to next-generation TPUs at >=30% lower cost per token than NVIDIA GPUs, then GOOGL's NVIDIA GPU procurement growth will slow within 3 quarters.",
+      "source": "Google Cloud / NVIDIA partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Purchases large NVIDIA GPU clusters for Full Self-Driving neural network training and physical AI, while developing custom inference/Dojo silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla achieves full training parity on internal Dojo hardware and halts external GPU cluster expansion, then Tesla's NVIDIA Data Center purchases will drop >=50% within 4 quarters.",
+      "source": "Tesla AI training infrastructure disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Strategic September 2025 pact (FTC-cleared December 2025) where NVIDIA invested $5B (~4% stake) in Intel to build custom NVLink-enabled x86 data center CPUs and x86 RTX client SoCs.",
+      "revenue_exposure": "unknown ($5B equity investment by NVDA; product ramp pending)",
+      "strength": "strong",
+      "hypothesis": "If Intel fails to deliver NVLink-enabled custom Xeon CPUs on schedule, then NVIDIA will shift >=80% of host CPU pairings for Rubin systems to its in-house Arm-based Vera CPU within 4 quarters.",
+      "source": "Intel / NVIDIA Strategic Partnership Press Release (September 2025); FTC clearance reports (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary merchant GPU competitor challenging NVIDIA's Data Center dominance with Instinct MI300/MI350/MI355 accelerators and the ROCm software stack.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD captures >=15% of hyperscaler merchant AI GPU accelerator spending via Instinct MI350/MI355, then NVIDIA's Data Center gross margin will compress by >=200 bps within 4 quarters.",
+      "source": "Industry AI accelerator market share analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly against NVIDIA in custom hyperscaler AI ASICs (XPUs) and high-speed data center Ethernet switching silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom's custom XPU revenue grows >=40% YoY on Google and Meta orders, then NVIDIA's share of total hyperscaler AI compute silicon will decline by >=300 bps within 4 quarters.",
+      "source": "Broadcom AI XPU & networking disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with NVIDIA in custom cloud AI ASICs (AWS/Microsoft programs) and high-speed optical/DSP connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marvell wins >=2 additional hyperscaler custom AI ASIC generations, then custom silicon will erode merchant GPU attach rates at those clouds within 4 quarters.",
+      "source": "Marvell custom silicon and optical connectivity reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "networking",
+      "what": "Competes with NVIDIA's Spectrum-X Ethernet switching in AI data center backends, even as Arista switches also interconnect NVIDIA GPU clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA's Spectrum-X Ethernet attach rate exceeds 50% on Blackwell/Rubin deployments, then Arista's AI backend switching market share will fall by >=500 bps within 4 quarters.",
+      "source": "AI data center networking market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies critical EDA chip-design tools to NVIDIA and partners on GPU-accelerated simulation and Omniverse digital-twin workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA accelerates its annual GPU/CPU architecture cadence, then Cadence's semiconductor IP and verification software bookings from leading AI chipmakers will grow >=15% YoY within 2 quarters.",
+      "source": "NVIDIA / Cadence EDA and Omniverse simulation collaborations (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Integrates NVIDIA cuLitho GPU-accelerated computational lithography into ASML EUV workflows to enable 2nm and sub-2nm manufacturing at TSMC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML and TSMC delay High-NA EUV and cuLitho production readiness at 2nm/A16, then NVIDIA's post-Rubin node transition will slip by >=2 quarters within 6 quarters.",
+      "source": "NVIDIA / ASML cuLitho partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Integrates NVIDIA CUDA-X and OpenVDB/NanoVDB simulation libraries into Lam Research's etch and deposition fab digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lam Research expands AI-defined fab simulation adoption across leading-edge foundries, then Lam's process development cycle times for 2nm/HBM4 nodes will compress within 4 quarters.",
+      "source": "NVIDIA / Lam Research SEMICON West AI-defined fab disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major enterprise OEM direct customer building rack-scale AI servers powered by NVIDIA Blackwell and Vera Rubin architectures (expansion candidate).",
+      "revenue_exposure": "unknown (part of NVDA direct customer concentration; DELL ISG AI server revenue at multi-billion quarterly run rate)",
+      "strength": "strong",
+      "hypothesis": "If Dell's AI-optimized server backlog declines >=20% QoQ due to hyperscaler insourcing, then Dell's Infrastructure Solutions Group revenue growth will decelerate by >=10 percentage points within 2 quarters.",
+      "source": "Dell Technologies FY2026-2027 AI server disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Direct OEM partner specializing in first-to-market liquid-cooled high-density NVIDIA GPU server racks (expansion candidate).",
+      "revenue_exposure": "unknown (core direct OEM channel for NVDA GPUs)",
+      "strength": "strong",
+      "hypothesis": "If Supermicro loses >=10% allocation share of liquid-cooled Blackwell/Rubin racks to Dell and HPE, then Supermicro's gross margins will compress by >=150 bps within 2 quarters.",
+      "source": "AI server OEM channel reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Oracle Cloud Infrastructure (OCI) is a major buyer and cloud host of massive NVIDIA GPU and Vera Rubin supercomputing clusters (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle slows OCI AI data center capex by >=20%, then NVIDIA's neocloud/enterprise cloud GPU order pipeline will soften within 2 quarters.",
+      "source": "Oracle / NVIDIA Vera Rubin and OCI cluster announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Enterprise OEM customer integrating NVIDIA GPUs, Vera CPUs, and networking into sovereign and private-cloud AI server portfolios (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise sovereign AI server demand accelerates, then HPE's AI server revenue will sustain >=25% YoY growth within 3 quarters.",
+      "source": "HPE / NVIDIA Vera CPU and enterprise AI announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses Arm v9/v9.2 ISA and IP powering NVIDIA's Grace and Vera server CPUs; NVIDIA divested its equity stake in 2025-2026 without affecting licensing (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's Vera CPU attach rate exceeds 40% across Rubin server shipments, then Arm's data center royalty revenue will grow >=30% YoY within 4 quarters.",
+      "source": "NVIDIA Vera CPU architecture disclosures and Arm equity divestment reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In NVIDIA's FY2026 Form 10-K (year ended January 25, 2026, total revenue $215.94B), one direct customer represented 22% of total revenue and a second direct customer represented 14% (up from 12%, 11%, and 11% across three customers in FY2025), with several unnamed indirect hyperscaler/CSP customers each estimated at >=10%. In Q3 FY2027 (ended October 25, 2026), three direct customers accounted for 14%, 11%, and 11% (36% combined) of revenue, and four direct customers accounted for 48% over the first nine months of FY2027.",
+  "key_risks": [
+    "Single-foundry and advanced-packaging concentration at TSMC (CoWoS and leading-edge 3nm/2nm nodes), with diversification to Amkor and ASE/SPIL still scaling.",
+    "HBM supply and memory pricing bottlenecks across SK Hynix, Micron, and Samsung impacting system delivery schedules and OEM margins.",
+    "High direct and indirect customer concentration among a handful of hyperscalers (MSFT, META, AMZN, GOOGL, ORCL) and OEMs (DELL, SMCI, HPE) whose AI capex cycles or shifts to custom ASICs (AVGO, MRVL, internal TPUs/Trainium) could curtail merchant GPU growth.",
+    "Geopolitical export controls and tariff restrictions limiting shipments of high-end AI accelerators to restricted regions.",
+    "Data center power, grid, and liquid-cooling infrastructure constraints (VRT, ETN) pacing physical deployment of multi-megawatt NVL72 and Rubin racks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:40:25",
+    "seconds": 117
+  }
+}

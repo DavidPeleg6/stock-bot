@@ -1,0 +1,127 @@
+{
+  "ticker": "PAYX",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ADP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ADP is Paychex's main HCM/payroll competitor (named in FY2025 10-K peer/competitor lists per secondary source).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADP cuts SMB payroll pricing, then Paychex client-count growth slows within 2 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07; secondary source Stratrix",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PAYC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paycom competes in HCM; named by peers as rival.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paycom takes share in 50-1000 employee segment, then Paychex Paycor upmarket cross-sell slows within 3 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Workday named among competitors in the FY2025 10-K per secondary source.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Workday pushes mid-market payroll, then Paycor upmarket wins slow within 4 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named among competitors in the FY2025 10-K per secondary source.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle bundles HCM into ERP deals, then Paychex upmarket wins slow within 4 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP named among competitors in the FY2025 10-K per secondary source.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP's SuccessFactors gains mid-market share, then Paychex upmarket wins slow within 4 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow named among competitors in the FY2025 10-K per secondary source (HR service delivery).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow expands HR workflow into payroll, then Paychex advisory-HR attach slows within 4 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PCTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paylocity (outside universe) named among competitors in the FY2025 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paylocity wins more mid-market HCM share, then Paychex client growth slows within 3 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intuit (outside universe) named among competitors in the FY2025 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intuit bundles payroll with QuickBooks, then Paychex small-business adds slow within 3 quarters.",
+      "source": "Paychex FY2026 10-K (FYE 2026-05-31) and FY2025 10-K filed 2025-07",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Paychex WISE AI engine is available in Microsoft 365 Copilot and Teams (Aug 3, 2026), first ecosystem in a broader channel expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Copilot integration lifts WISE adoption, then Paychex Flex engagement rises within 2 quarters.",
+      "source": "Paychex press release 2026-08-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal added to Paychex Flex Perks for direct-deposit alternatives (Jan 8, 2026; outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PayPal adoption is strong, then Paychex Flex Perks attach rises within 2 quarters.",
+      "source": "Paychex/PayPal press release 2026-01-08",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (small/mid-size businesses). FY2026 revenue $6.5B (+17%); Paycor acquisition (closed 2025-04-14, ~$4.1B cash) contributed ~12 points of growth. Competitor names from FY2025 10-K come via secondary source (Stratrix); FY2026 10-K excerpt did not surface a competitor list.",
+  "key_risks": [
+    "Interest-rate sensitivity of client funds float",
+    "Paycor integration",
+    "SMB employment weakness",
+    "AI-driven competition in HCM"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:54:12"
+  }
+}

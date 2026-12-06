@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-04",
+  "total_tickers": 30,
+  "core_tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSLA"
+  ],
+  "supply_chain_tickers": [
+    "TSM",
+    "AVGO",
+    "AMD",
+    "INTC",
+    "MU",
+    "MRVL",
+    "AMKR",
+    "CLS",
+    "ASX",
+    "APH",
+    "FN",
+    "ETN",
+    "VRT",
+    "STX",
+    "WDC",
+    "ANET",
+    "ON",
+    "SWKS",
+    "LRCX",
+    "ASML",
+    "NXPI",
+    "VRSN",
+    "CDNS"
+  ],
+  "relationships": [
+    {
+      "from": "TSM",
+      "to": "NVDA",
+      "type": "foundry",
+      "role": "Primary GPU chip fabrication (CoWoS packaging)",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "AAPL",
+      "type": "foundry",
+      "role": "Apple Silicon (A-series, M-series, R-series) fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "GOOGL",
+      "type": "foundry",
+      "role": "TPU/ASIC fabrication, Axion CPU manufacturing",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "META",
+      "type": "foundry",
+      "role": "MTIA custom AI chip fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "MSFT",
+      "type": "foundry",
+      "role": "Azure custom chip fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "AMZN",
+      "type": "foundry",
+      "role": "Graviton/Trainium/Inferentia chip fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "AMD",
+      "type": "foundry",
+      "role": "Zen CPU and Instinct GPU fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "TSM",
+      "to": "TSLA",
+      "type": "foundry",
+      "role": "Autopilot AI chip fabrication",
+      "strength": "significant"
+    },
+    {
+      "from": "TSM",
+      "to": "NVDA",
+      "type": "foundry",
+      "role": "GPU manufacturing for all generations",
+      "strength": "critical"
+    },
+    {
+      "from": "ASML",
+      "to": "TSM",
+      "type": "equipment",
+      "role": "EUV lithography machines for advanced node GPU manufacturing",
+      "strength": "critical"
+    },
+    {
+      "from": "ASML",
+      "to": "INTC",
+      "type": "equipment",
+      "role": "EUV lithography for Intel chip fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "ASML",
+      "to": "LRCX",
+      "type": "equipment",
+      "role": "Complementary etch metrology for ASML lithography processes",
+      "strength": "moderate"
+    },
+    {
+      "from": "LRCX",
+      "to": "TSM",
+      "type": "equipment",
+      "role": "Etching and deposition tools for wafer fabrication",
+      "strength": "critical"
+    },
+    {
+      "from": "LRCX",
+      "to": "INTC",
+      "type": "equipment",
+      "role": "Etching and deposition tools for Intel fabs",
+      "strength": "critical"
+    },
+    {
+      "from": "AVGO",
+      "to": "NVDA",
+      "type": "supplier",
+      "role": "Networking/SerDes, optical connectivity ICs, PCIe switches, RF components",
+      "strength": "strong"
+    },
+    {
+      "from": "AVGO",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "Custom TPU ASIC co-design, high-speed networking switches, SerDes",
+      "strength": "strong"
+    },
+    {
+      "from": "AVGO",
+      "to": "META",
+      "type": "supplier",
+      "role": "Custom AI ASIC (MTIA), high-speed Ethernet switching silicon",
+      "strength": "strong"
+    },
+    {
+      "from": "AVGO",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Custom AI chip design, networking silicon for Azure",
+      "strength": "significant"
+    },
+    {
+      "from": "AVGO",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "AWS networking and custom chip silicon",
+      "strength": "significant"
+    },
+    {
+      "from": "AVGO",
+      "to": "AAPL",
+      "type": "supplier",
+      "role": "RF front-end, connectivity components",
+      "strength": "moderate"
+    },
+    {
+      "from": "AMD",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "EPYC server CPUs for AWS EC2 instances",
+      "strength": "strong"
+    },
+    {
+      "from": "AMD",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "EPYC server CPUs for Google Cloud VMs",
+      "strength": "strong"
+    },
+    {
+      "from": "AMD",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "EPYC and Instinct accelerators for Azure",
+      "strength": "strong"
+    },
+    {
+      "from": "AMD",
+      "to": "META",
+      "type": "supplier",
+      "role": "Instinct AI GPUs, EPYC server CPUs",
+      "strength": "significant"
+    },
+    {
+      "from": "INTC",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "Xeon server CPUs for AWS EC2",
+      "strength": "significant"
+    },
+    {
+      "from": "INTC",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "Xeon and custom AI accelerators for Google Cloud",
+      "strength": "moderate"
+    },
+    {
+      "from": "INTC",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Xeon server CPUs for Azure",
+      "strength": "significant"
+    },
+    {
+      "from": "INTC",
+      "to": "META",
+      "type": "supplier",
+      "role": "Xeon server CPUs for Meta data centers",
+      "strength": "significant"
+    },
+    {
+      "from": "MU",
+      "to": "NVDA",
+      "type": "supplier",
+      "role": "HBM and GDDR memory for AI GPUs",
+      "strength": "strong"
+    },
+    {
+      "from": "MU",
+      "to": "AMD",
+      "type": "supplier",
+      "role": "HBM and GDDR memory for Instinct GPUs",
+      "strength": "strong"
+    },
+    {
+      "from": "MU",
+      "to": "MRVL",
+      "type": "supplier",
+      "role": "Memory components for storage controllers",
+      "strength": "moderate"
+    },
+    {
+      "from": "MRVL",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "Optical DSPs, custom data center silicon for AWS",
+      "strength": "strong"
+    },
+    {
+      "from": "MRVL",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "Optical DSPs, custom data center silicon for GCP",
+      "strength": "significant"
+    },
+    {
+      "from": "MRVL",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Optical DSPs, Azure networking silicon",
+      "strength": "significant"
+    },
+    {
+      "from": "MRVL",
+      "to": "META",
+      "type": "supplier",
+      "role": "Optical DSPs, custom data center silicon",
+      "strength": "strong"
+    },
+    {
+      "from": "MRVL",
+      "to": "NVDA",
+      "type": "supplier",
+      "role": "Custom silicon for AI networking",
+      "strength": "moderate"
+    },
+    {
+      "from": "AMKR",
+      "to": "NVDA",
+      "type": "packaging",
+      "role": "Outsourced semiconductor advanced packaging and test",
+      "strength": "strong"
+    },
+    {
+      "from": "ASX",
+      "to": "NVDA",
+      "type": "packaging",
+      "role": "CoWoS support, advanced semiconductor packaging",
+      "strength": "strong"
+    },
+    {
+      "from": "AMKR",
+      "to": "MSFT",
+      "type": "packaging",
+      "role": "Azure chip packaging and test",
+      "strength": "moderate"
+    },
+    {
+      "from": "CLS",
+      "to": "AMZN",
+      "type": "manufacturing",
+      "role": "AWS data center servers and AI rack assembly",
+      "strength": "strong"
+    },
+    {
+      "from": "CLS",
+      "to": "MSFT",
+      "type": "manufacturing",
+      "role": "Azure server assembly, AI rack manufacturing",
+      "strength": "strong"
+    },
+    {
+      "from": "CLS",
+      "to": "GOOGL",
+      "type": "manufacturing",
+      "role": "GCP server manufacturing",
+      "strength": "strong"
+    },
+    {
+      "from": "CLS",
+      "to": "META",
+      "type": "manufacturing",
+      "role": "Meta AI server rack manufacturing",
+      "strength": "significant"
+    },
+    {
+      "from": "ASX",
+      "to": "NVDA",
+      "type": "manufacturing",
+      "role": "GPU baseboards, AI server PCBs",
+      "strength": "moderate"
+    },
+    {
+      "from": "ASX",
+      "to": "AMZN",
+      "type": "manufacturing",
+      "role": "AWS server PCBs and manufacturing",
+      "strength": "significant"
+    },
+    {
+      "from": "APH",
+      "to": "NVDA",
+      "type": "supplier",
+      "role": "High-speed copper backplane, rack-level interconnects, connectors",
+      "strength": "strong"
+    },
+    {
+      "from": "APH",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "Data center connectivity and cable assemblies",
+      "strength": "significant"
+    },
+    {
+      "from": "APH",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Azure interconnects and cable assemblies",
+      "strength": "significant"
+    },
+    {
+      "from": "FN",
+      "to": "NVDA",
+      "type": "supplier",
+      "role": "Optical transceivers, precision optical packaging",
+      "strength": "significant"
+    },
+    {
+      "from": "FN",
+      "to": "MRVL",
+      "type": "supplier",
+      "role": "Optical module manufacturing",
+      "strength": "moderate"
+    },
+    {
+      "from": "FN",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "Optical components for AWS data centers",
+      "strength": "significant"
+    },
+    {
+      "from": "ETN",
+      "to": "AMZN",
+      "type": "infrastructure",
+      "role": "Power infrastructure for AWS data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "ETN",
+      "to": "MSFT",
+      "type": "infrastructure",
+      "role": "Power infrastructure for Azure data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "ETN",
+      "to": "GOOGL",
+      "type": "infrastructure",
+      "role": "Power infrastructure for GCP data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "ETN",
+      "to": "META",
+      "type": "infrastructure",
+      "role": "Power infrastructure for Meta data centers",
+      "strength": "significant"
+    },
+    {
+      "from": "VRT",
+      "to": "AMZN",
+      "type": "infrastructure",
+      "role": "Thermal management, cooling, UPS for AWS data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "VRT",
+      "to": "MSFT",
+      "type": "infrastructure",
+      "role": "Thermal management and cooling for Azure data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "VRT",
+      "to": "GOOGL",
+      "type": "infrastructure",
+      "role": "Cooling systems for GCP data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "VRT",
+      "to": "META",
+      "type": "infrastructure",
+      "role": "Data center cooling and power systems",
+      "strength": "significant"
+    },
+    {
+      "from": "STX",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "HDD storage for AWS S3 and cloud data centers",
+      "strength": "strong"
+    },
+    {
+      "from": "STX",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "HDD storage for Google Cloud storage",
+      "strength": "significant"
+    },
+    {
+      "from": "STX",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "HDD storage for Azure data centers",
+      "strength": "significant"
+    },
+    {
+      "from": "WDC",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "Enterprise HDDs for AWS cloud storage",
+      "strength": "strong"
+    },
+    {
+      "from": "WDC",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "Enterprise HDDs for GCP storage tiers",
+      "strength": "significant"
+    },
+    {
+      "from": "WDC",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Enterprise HDDs for Azure storage",
+      "strength": "significant"
+    },
+    {
+      "from": "ANET",
+      "to": "GOOGL",
+      "type": "supplier",
+      "role": "High-speed Ethernet switches for Google Cloud AI fabric",
+      "strength": "strong"
+    },
+    {
+      "from": "ANET",
+      "to": "META",
+      "type": "supplier",
+      "role": "High-speed Ethernet switches for Meta AI fabric",
+      "strength": "strong"
+    },
+    {
+      "from": "ANET",
+      "to": "AMZN",
+      "type": "supplier",
+      "role": "AWS networking infrastructure",
+      "strength": "significant"
+    },
+    {
+      "from": "ANET",
+      "to": "MSFT",
+      "type": "supplier",
+      "role": "Azure data center switching",
+      "strength": "significant"
+    },
+    {
+      "from": "ON",
+      "to": "TSLA",
+      "type": "supplier",
+      "role": "Power management and automotive semiconductors",
+      "strength": "strong"
+    },
+    {
+      "from": "ON",
+      "to": "AAPL",
+      "type": "supplier",
+      "role": "Power management ICs for consumer electronics",
+      "strength": "moderate"
+    },
+    {
+      "from": "SWKS",
+      "to": "AAPL",
+      "type": "supplier",
+      "role": "RF front-end components for iPhones",
+      "strength": "strong"
+    },
+    {
+      "from": "LRCX",
+      "to": "NVDA",
+      "type": "equipment",
+      "role": "Semiconductor equipment for NVDA chip process development",
+      "strength": "moderate"
+    },
+    {
+      "from": "NXPI",
+      "to": "TSLA",
+      "type": "supplier",
+      "role": "Automotive semiconductor chips (sensors, connectivity)",
+      "strength": "significant"
+    },
+    {
+      "from": "VRSN",
+      "to": "AMZN",
+      "type": "infrastructure",
+      "role": "DNS infrastructure for AWS Route 53",
+      "strength": "moderate"
+    },
+    {
+      "from": "VRSN",
+      "to": "GOOGL",
+      "type": "infrastructure",
+      "role": "DNS infrastructure for Google Cloud",
+      "strength": "moderate"
+    },
+    {
+      "from": "CDNS",
+      "to": "NVDA",
+      "type": "software",
+      "role": "EDA design tools for GPU architecture design",
+      "strength": "moderate"
+    },
+    {
+      "from": "CDNS",
+      "to": "AMD",
+      "type": "software",
+      "role": "EDA design tools for CPU/GPU architecture",
+      "strength": "moderate"
+    },
+    {
+      "from": "CDNS",
+      "to": "AVGO",
+      "type": "software",
+      "role": "EDA design tools for connectivity chip design",
+      "strength": "moderate"
+    },
+    {
+      "from": "CDNS",
+      "to": "MRVL",
+      "type": "software",
+      "role": "EDA design tools for data center silicon",
+      "strength": "moderate"
+    },
+    {
+      "from": "AMKR",
+      "to": "AAPL",
+      "type": "packaging",
+      "role": "Apple Silicon packaging and test",
+      "strength": "moderate"
+    },
+    {
+      "from": "APH",
+      "to": "AAPL",
+      "type": "supplier",
+      "role": "Connectors and interconnects for Mac/iPad products",
+      "strength": "moderate"
+    },
+    {
+      "from": "FN",
+      "to": "AAPL",
+      "type": "supplier",
+      "role": "Optical components for consumer devices",
+      "strength": "moderate"
+    },
+    {
+      "from": "TSM",
+      "to": "TSLA",
+      "type": "foundry",
+      "role": "Tesla Autopilot AI chip fabrication",
+      "strength": "significant"
+    },
+    {
+      "from": "ON",
+      "to": "TSLA",
+      "type": "supplier",
+      "role": "Power management and electric vehicle semiconductors",
+      "strength": "strong"
+    },
+    {
+      "from": "NXPI",
+      "to": "TSLA",
+      "type": "supplier",
+      "role": "Automotive sensors and connectivity chips",
+      "strength": "significant"
+    },
+    {
+      "from": "AMKR",
+      "to": "TSLA",
+      "type": "packaging",
+      "role": "Tesla Autopilot chip packaging",
+      "strength": "moderate"
+    }
+  ]
+}

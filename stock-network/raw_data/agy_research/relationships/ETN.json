@@ -1,0 +1,162 @@
+{
+  "ticker": "ETN",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Collaborates with NVIDIA on 800 VDC grid-to-chip reference architectures and the Eaton Beam Rubin DSX platform for megawatt-scale Rubin and Kyber AI racks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays volume shipments of its 800 VDC Rubin Ultra or Kyber rack-scale systems by two quarters, then Eaton's AI data center order growth in Electrical Americas will decelerate by at least 500 bps within two quarters.",
+      "source": "Eaton Press Releases (July 15, 2025; October 13, 2025; March 2026), https://www.eaton.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies EnergyAware grid-interactive UPS systems, switchgear, and modular power blocks under a strategic framework agreement for Microsoft Azure data centers.",
+      "revenue_exposure": "unknown (part of 6 electrical customers representing 22% of 2025 Electrical segment sales, FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft reduces Azure data center capex guidance by 15% or more in a fiscal year, then Eaton's Electrical Americas backlog growth will decline sequentially within two quarters.",
+      "source": "Eaton Form 10-K for FY2025 (Feb 2026) and Eaton-Microsoft EnergyAware UPS announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies medium- and low-voltage switchgear, UPS systems, and power distribution equipment for AWS hyperscale data center buildouts.",
+      "revenue_exposure": "unknown (no single customer >10% of consolidated net sales, FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Amazon cuts AWS infrastructure capex by more than 10% year-over-year, then Eaton's Electrical Americas organic order intake will slow by at least 300 bps within two quarters.",
+      "source": "Eaton Form 10-K for FY2025 (Feb 2026) and industry data center power disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies data center switchgear, smart breakers, and power quality systems supporting Google Cloud AI campuses and OCP-aligned power architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Alphabet accelerates Google Cloud data center capex by 20% or more year-over-year, then Eaton's Electrical Americas data center revenue will grow faster than 15% year-over-year over the following three quarters.",
+      "source": "Eaton Form 10-K for FY2025 (Feb 2026) and OCP/hyperscaler power infrastructure reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies high-density power distribution and protection equipment for Meta AI data centers, supporting both AC and OCP +/-400 VDC architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta increases its annual AI data center capex guidance by 15% or more, then Eaton's Electrical Americas book-to-bill ratio will remain above 1.1x over the next two quarters.",
+      "source": "Eaton Form 10-K for FY2025 (Feb 2026) and OCP Mt. Diablo / hyperscaler power reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Partners with Tesla in North America to integrate Eaton AbleEdge smart breakers with Tesla Powerwall storage and solar systems for automated load management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla Energy residential Powerwall deployments grow by more than 25% year-over-year in North America, then Eaton's residential smart breaker sales will increase sequentially within two quarters.",
+      "source": "Eaton-Tesla AbleEdge Smart Breaker & Powerwall Collaboration Announcement (2025), https://www.eaton.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Vertiv in data center critical power and liquid cooling following Eaton's $9.5B acquisition of Boyd Thermal and $1.43B acquisition of Fibrebond.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Vertiv wins a majority share of direct-to-chip liquid cooling deployments at top-four US hyperscalers over the next year, then Eaton's Boyd Thermal revenue synergy targets will fall short of plan within four quarters.",
+      "source": "Eaton Boyd Thermal ($9.5B, Nov 2025/Mar 2026) and Fibrebond ($1.43B, 2025) SEC 8-K/10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources power semiconductors such as silicon carbide devices and power ICs from industry suppliers like onsemi for solid-state breakers, UPS, and eMobility systems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If onsemi experiences a prolonged silicon carbide wafer fab disruption lasting more than one quarter, then Eaton's solid-state power electronics and eMobility lead times will lengthen within two quarters.",
+      "source": "Industry power semiconductor and Eaton eMobility/solid-state circuit breaker disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head globally with Schneider Electric in medium- and low-voltage switchgear, UPS, and data center liquid cooling (via Schneider's Motivair).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Schneider Electric expands North American switchgear manufacturing capacity faster than Eaton in 2026, then Eaton's Electrical Americas market share or gross margin will compress by at least 50 bps within four quarters.",
+      "source": "Eaton FY2025 10-K and Schneider Electric 2025-2026 Energy Management reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes globally with ABB in heavy electrification, medium-voltage switchgear, and industrial/utility power distribution equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABB cuts pricing on medium-voltage switchgear in North America to win utility and industrial bids, then Eaton's Electrical Americas operating margins will face 50+ bps of headwind within three quarters.",
+      "source": "Eaton FY2025 10-K and 2025-2026 electrical equipment competitive analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Hubbell in North American utility grid hardening, electrical enclosures, and commercial/industrial distribution components.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US utility transmission and distribution capex slows by 10% year-over-year, then both Eaton's utility electrical sales and Hubbell's Utility Solutions revenue will decelerate within two quarters.",
+      "source": "Eaton FY2025 10-K and North American grid modernization reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "Overlaps with GE Vernova at the utility-to-data-center grid interface, competing in grid solutions while relying on upstream utility generation and transformer capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Vernova's high-voltage transformer and gas turbine delivery bottlenecks delay new US data center grid interconnections by six months, then Eaton's data center switchgear revenue recognition will shift right by one to two quarters.",
+      "source": "Eaton and GE Vernova 2025-2026 grid bottleneck and data center power infrastructure reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Supplies fuel, hydraulic, and electrical power management systems for Boeing commercial and defense aircraft platforms through Eaton's Aerospace segment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Boeing reduces 737 MAX or 787 production rates by 15% or more for two consecutive quarters, then Eaton's Aerospace commercial OE revenue growth will slow by at least 300 bps within two quarters.",
+      "source": "Eaton FY2025 10-K Aerospace segment disclosures (Feb 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Eaton's FY2025 Form 10-K (filed Feb 2026), no single customer accounted for more than 10% of consolidated net sales ($27.4B in FY2025), but six large customers of electrical products and electrical systems and services accounted for 22% of those segments' sales, reflecting meaningful concentration among major distributors, OEMs, and hyperscale data center buyers.",
+  "key_risks": [
+    "Customer concentration and purchasing leverage among six large electrical customers representing 22% of Electrical segment sales, alongside potential capex slowdowns or project delays by hyperscale AI data center operators.",
+    "Grid interconnection queues and upstream utility transformer bottlenecks delaying customer data center energization and shifting Eaton's backlog conversion timelines.",
+    "Raw material cost inflation and supply constraints in copper, steel, aluminum, iron, and specialized electronic components.",
+    "Tariffs and shifting global trade policies (including Section 232 tariffs on steel, aluminum, and copper imports) raising input costs and disrupting cross-border manufacturing.",
+    "M&A execution and integration risks from major recent acquisitions, notably the $9.5B Boyd Thermal deal (closed March 2026) and $1.43B Fibrebond deal (2025)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:45:15",
+    "seconds": 84
+  }
+}

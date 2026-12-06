@@ -1,0 +1,162 @@
+{
+  "ticker": "ASX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE and its EMS subsidiary USI supply System-in-Package (SiP) modules and advanced fan-out packaging/testing for Apple Watch, AirPods, and iPhone connectivity/RF components.",
+      "revenue_exposure": ">10% of ASX operating revenue (FY2025 Form 20-F single >10% customer, widely attributed to Apple/USI OEM services)",
+      "strength": "critical",
+      "hypothesis": "If Apple's wearable and iPhone unit shipments decline by >10% YoY in a fiscal half, then ASE's EMS and non-LEAP SiP revenue growth will decelerate within 1-2 quarters.",
+      "source": "ASE Technology Holding FY2025 Form 20-F (filed April 1, 2026, sec.gov) & Digitimes / USI Global 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE subsidiary SPIL provides wafer bumping, CoWoS-like 2.5D/LEAP advanced packaging, and testing for NVIDIA AI GPUs under a multibillion-dollar multi-year agreement to triple dedicated capacity by mid-2029.",
+      "revenue_exposure": "unknown (major driver of ASX LEAP revenue scaling from ~$1.6B in 2025 to >$4B in 2026)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays next-generation AI GPU architecture ramps or shifts overflow packaging back to TSMC CoWoS, then ASE's LEAP revenue growth rate and ATM gross margin (>30% in Q3 2026) will compress within 2 quarters.",
+      "source": "Digitimes / AnySilicon / ASE Q3 2026 Earnings Call (October 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "TSMC outsources CoWoS-oS overflow bumping, OSAT assembly, and testing to ASE/SPIL and co-leads the 3DIC Advanced Manufacturing Alliance, while also competing with ASE's FOCoS/VIPack in 2.5D/3D packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC expands internal CoWoS capacity faster than AI accelerator demand grows, then spillover advanced packaging orders routed to ASE/SPIL will moderate within 2-3 quarters.",
+      "source": "Digitimes / TrendForce / ASE 2025-2026 Earnings Commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMKR",
+      "direction": "competes_with",
+      "type": "packaging",
+      "what": "Amkor is the #2 global OSAT (~15% share) competing directly against #1 ASE (~27-32% share) for AI advanced packaging overflow, automotive/RF OSAT contracts, and US/Southeast Asia capacity.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Amkor wins major US-based AI packaging allocations at its Arizona campus or TSMC's 10-year US partnership diverts Tier-1 fabless share, then ASE's non-Taiwanese advanced packaging share will face pricing pressure within 4 quarters.",
+      "source": "GM Insights / Market Reports World / TSMC-Amkor 2026 Partnership Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE provides LEAP/FOCoS-Bridge advanced packaging, test, and Co-Packaged Optics (CPO) assembly capabilities supporting Broadcom's custom AI accelerators (XPUs) and high-speed networking silicon.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom accelerates hyperscaler custom AI ASIC and CPO switch deployments in 2027, then ASE's computing-related ATM and CPO packaging revenue will grow sequentially over the following 2-4 quarters.",
+      "source": "ASE 2026 Earnings Call Transcripts / Shattered.io / Seeking Alpha 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE/SPIL supplies advanced chiplet packaging, 2.5D overflow assembly, and test services for AMD's server CPUs and AI accelerators.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD's data center GPU and server CPU unit volumes rise >20% YoY while TSMC CoWoS remains tight, then ASE's computing ATM segment utilization will remain above 90% over the next 2 quarters.",
+      "source": "TrendForce / Investing.com / Seeking Alpha 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "INTC",
+      "direction": "competes_with",
+      "type": "packaging",
+      "what": "Intel Foundry's EMIB and Foveros advanced packaging technologies compete directly with ASE's FOCoS and VIPack platforms as alternative 2.5D/3D packaging sources to TSMC CoWoS.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry secures multiple Tier-1 hyperscaler or fabless AI accelerator EMIB wins in 2027, then ASE's addressable overflow 2.5D packaging TAM and pricing power will face headwinds within 4-6 quarters.",
+      "source": "Viksnewsletter / Halbleiter.org / Substack 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "NXPI",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE provides independent OSAT assembly and testing services for NXP Semiconductors' automotive, industrial, and connectivity ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP experiences an automotive/industrial inventory correction reducing wafer starts by >10%, then ASE's automotive ATM segment revenue will contract within 1-2 quarters.",
+      "source": "Seeking Alpha / TrendForce 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "LRCX",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASE subsidiaries procure etching, deposition, and advanced packaging production equipment from Lam Research International via multi-billion NTD purchase orders to expand LEAP capacity.",
+      "revenue_exposure": "unknown (multi-billion NTD disclosed machinery transactions)",
+      "strength": "strong",
+      "hypothesis": "If ASE cuts its $11.5B 2026 or 2027 CapEx guidance by >15%, then Lam Research's Taiwan advanced-packaging tool orders will decelerate within 1-2 quarters.",
+      "source": "Stockopedia / Bitget Corporate Filings Disclosures 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CDNS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ASE collaborates with EDA leaders like Cadence on 3D-IC and VIPack reference design flows, physical verification, and System Technology Co-Optimization (STCO) for multi-die chiplet packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If adoption of ASE's FOCoS-Bridge and 310mm x 310mm panel-level packaging accelerates in 2027, then joint 3D-IC EDA design-kit certifications with Cadence will expand within 2-4 quarters.",
+      "source": "ASE Global VIPack Press Releases / Siemens & Cadence 3D-IC Ecosystem Coverage 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "QCOM",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "ASE provides OSAT packaging and testing for Qualcomm mobile/edge AI/automotive silicon and partners with Qualcomm on 5G mmWave enterprise private networks for ASE smart factories.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm smartphone and Snapdragon X-series PC chip volumes decline >10% YoY, then ASE's communications ATM revenue will soften within 1-2 quarters.",
+      "source": "ASE Global Press Releases / SimplyWallSt / Qualcomm 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ATEYY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASE and its subsidiaries purchase high-end automated test equipment (ATE) from Advantest—including disclosed ~NT$6.96B (Jan 2026) and ~NT$6.17B orders—to test AI SoCs and HPC devices.",
+      "revenue_exposure": "unknown (multi-billion NTD disclosed tester orders in 2025-2026)",
+      "strength": "strong",
+      "hypothesis": "If AI accelerator test times or ASE's LEAP test capacity expansions slow, then Advantest's SoC tester bookings from Taiwanese OSATs will decline within 1-2 quarters.",
+      "source": "Stockopedia / Taiwan Stock Exchange Filing Disclosures (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CAMT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ASE acquires inspection and metrology equipment from Camtek to support high-density advanced packaging, bumping, and heterogeneous integration lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE slows its 2027 advanced packaging CapEx ramp, then Camtek's OSAT metrology tool deliveries in Taiwan will moderate within 1-2 quarters.",
+      "source": "Stockopedia / Taiwan Filing Disclosures 2025-2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per ASE Technology Holding's FY2025 Form 20-F (filed April 1, 2026), its five largest customers accounted for approximately 46.5% of total operating revenues in 2025 (vs. 48.4% in 2024 and 48.0% in 2023), and one single customer (including OEM services performed on its behalf) accounted for more than 10.0% of operating revenues in 2025.",
+  "key_risks": [
+    "High customer concentration (~46.5% from top 5 customers and >10% from a single customer in FY2025) exposing ASX to order cuts or in-sourcing by major fabless/system clients.",
+    "Execution and overcapacity risk from record capital intensity ($11.5B 2026 CapEx target, scaling higher in 2027) if AI/LEAP packaging demand normalizes or TSMC expands internal CoWoS faster than expected.",
+    "Cross-Strait geopolitical tensions, US-China trade tariffs, and semiconductor export controls impacting manufacturing hubs in Taiwan and mainland China.",
+    "Semiconductor industry cyclicality and inventory corrections across consumer, communications, and automotive end-markets.",
+    "Foreign exchange volatility (consolidated reporting in NTD vs. substantial USD-denominated revenues and CapEx) and rising environmental compliance costs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:44:17",
+    "seconds": 110
+  }
+}

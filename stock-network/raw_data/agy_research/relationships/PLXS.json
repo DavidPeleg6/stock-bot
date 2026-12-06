@@ -1,0 +1,28 @@
+{
+  "ticker": "PLXS",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "EVLV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Evolv Technologies entered a contract-manufacturing partnership with Plexus (security screening hardware).",
+      "revenue_exposure": "unknown (small vs Plexus FY2026 revenue ~$4.97B)",
+      "strength": "weak",
+      "hypothesis": "If Evolv's unit shipments decline 20%+, then Plexus Industrial-sector revenue from that program falls within 2 quarters.",
+      "source": "Evolv/Plexus announcement (2025-2026, via Simply Wall St summary); date unconfirmed",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Plexus FY2026 (ended 2026-10-03): ~180 customers; top 10 customers = 54.3% of net sales (49.1% FY2025); one Industrial-sector customer ~11% of sales in FY2026 (none >10% in FY2025/FY2024) -- unnamed in the 10-K. Revenue ~$4.965B; FY2026 program wins 36 programs, $290M annualized. Q3 FY2026 release cites a new Industrial partnership for data-center battery energy storage (customer unnamed) and a May 2026 partnership with Riverside Research (private). Components are purchased from manufacturers and authorized distributors; no named suppliers in the 10-K, no long-term supply agreements. Competitors (Jabil, Sanmina, Celestica, Flex, Benchmark) are not named in the FY2026 10-K, so no competitor edges are included.",
+  "key_risks": [
+    "Top-10 customer concentration over 54%",
+    "Component shortages and tariff exposure, turnkey working-capital financing",
+    "Program disengagements from major customers",
+    "Low-volume/high-mix margin structure vs. larger EMS peers"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

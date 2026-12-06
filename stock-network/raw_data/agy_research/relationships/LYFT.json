@@ -1,0 +1,95 @@
+{
+  "ticker": "LYFT",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "UBER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Main US/Canada ridesharing competitor; also main rival in Europe with Bolt.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Uber gains 1 point or more of US rideshare share, then Lyft's gross bookings growth falls below 10% YoY within 2 quarters.",
+      "source": "Lyft 10-K FY2025 (filed 2026-02-11): 'Our main ridesharing competitor is Uber'",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Waymo (Alphabet) vehicles went live on the Lyft app in Nashville on 2026-09-09 (single fleet dispatched across both apps); Lyft's Flexdrive runs fleet operations and a Nashville depot. The 10-K also names Waymo as an AV competitor and notes collaborations with competitors may create conflicts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Waymo supply on the Lyft app in Nashville stays limited through Q1 2027, then Lyft reports no AV-related ride growth contribution in Nashville within 2 quarters.",
+      "source": "Lyft announcement 2026-09-09 (Waymo rides now on Lyft app in Nashville); Axios 2026-09-09; Lyft 10-K FY2025 (filed 2026-02-11)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Lyft relies primarily on AWS to deliver its platform under a commercial agreement; the 10-K flags disruption of AWS as a business risk.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS suffers a multi-hour regional outage, then Lyft reports platform downtime or rider/driver impact within the same quarter.",
+      "source": "Lyft 10-K FY2025 (filed 2026-02-11) (Business and Risk Factors; Note 10 commitments)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon's Zoox is named in the 10-K as an AV/TaaS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zoox launches paid robotaxi service in a Lyft top-10 market, then Lyft ride volumes there grow more slowly than Lyft's overall within 4 quarters.",
+      "source": "Lyft 10-K FY2025 (filed 2026-02-11) (competition: 'Alphabet (Waymo), Amazon (Zoox), Baidu, Bolt, and Tesla')",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla is named in the 10-K as an AV/TaaS competitor (robotaxi).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla expands paid driverless service to 5+ US metros, then Lyft's ride growth in those metros lags the rest within 4 quarters.",
+      "source": "Lyft 10-K FY2025 (filed 2026-02-11) (competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BIDU",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Baidu Apollo Go robotaxis planned on Lyft in Germany and UK from 2026 (regulatory approval pending), enabled by FreeNow; Baidu supplies vehicles, Lyft the demand/customer service. Baidu is also named as an AV competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Germany or UK regulators approve driverless Apollo Go operation, then Lyft/FreeNow launches Baidu rides within 2 quarters.",
+      "source": "Lyft/Baidu announcement 2025-08-04 (Lyft blog, TechCrunch); Lyft 10-K FY2025 (filed 2026-02-11)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MBLY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mobileye (with Marubeni in Dallas) to bring AVs to the Lyft network; outside-universe expansion candidate.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Mobileye/Marubeni begin commercial Dallas operations, then Lyft lists them as live AV supply within 4 quarters.",
+      "source": "Lyft Q3 2025 prepared remarks; Robot Report on Nov 2024 Mobileye deal",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Lyft has no single customer above 10% (consumer marketplace). Concentration is on infrastructure (AWS) and on AV supply, where partners (Waymo, Baidu, Mobileye, May Mobility - private) are also potential disintermediators. FreeNow (acquired) extends Lyft to Europe.",
+  "key_risks": [
+    "Uber scale and pricing",
+    "AV disintermediation: Waymo, Tesla, Zoox are both partners and competitors",
+    "Waymo ending Uber exclusivity in some cities and planning its own app (2028) shows partners can go direct",
+    "AWS dependence",
+    "Driver classification/insurance regulation"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:51"
+  }
+}

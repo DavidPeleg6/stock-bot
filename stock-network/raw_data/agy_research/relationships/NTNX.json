@@ -1,0 +1,239 @@
+{
+  "ticker": "NTNX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics serves as one of Nutanix's primary global value-added distributors, reselling Nutanix software subscriptions and support to enterprise channel partners and end customers.",
+      "revenue_exposure": "Part of 39% combined NTNX revenue from top two distributors (FY2026 Form 10-K); individual FY2026 split undisclosed",
+      "strength": "critical",
+      "hypothesis": "If Arrow Electronics experiences a major channel inventory or working-capital disruption in enterprise IT distribution, then Nutanix billings growth will decelerate by at least 200 bps within 1-2 quarters.",
+      "source": "Nutanix, Inc. Form 10-K for the Fiscal Year Ended July 31, 2026 (SEC.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD SYNNEX acts as a top global distributor for Nutanix Cloud Platform subscriptions, handling order fulfillment, credit, and channel enablement.",
+      "revenue_exposure": "Part of 39% combined NTNX revenue from top two distributors (FY2026 Form 10-K); individual FY2026 split undisclosed",
+      "strength": "critical",
+      "hypothesis": "If TD SYNNEX shifts channel rebates or prioritizes competing virtualization stacks over Nutanix, then Nutanix's indirect channel bookings will decline by more than 5% within 2 quarters.",
+      "source": "Nutanix, Inc. Form 10-K for the Fiscal Year Ended July 31, 2026 (SEC.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom's VMware Cloud Foundation (VCF) directly competes with Nutanix Cloud Platform and AHV hypervisor for enterprise virtualization, private cloud, and HCI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Broadcom softens VMware Cloud Foundation renewal pricing or unbundles core virtualization licenses, then Nutanix new-logo customer additions will slow by at least 15% year-over-year within 2-3 quarters.",
+      "source": "Nutanix migration and Broadcom/VMware competitive analyses (2025-2026), Forbes / Nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Cisco and Nutanix co-sell Nutanix Cloud Platform on Cisco UCS servers, FlashStack with Nutanix, and Cisco Unified Edge, with Nutanix software added to Cisco Enterprise Agreements in April 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco Enterprise Agreement (EA) bookings for data center compute grow by more than 10% year-over-year, then Nutanix ACV billings from OEM/strategic alliances will accelerate within 2 quarters.",
+      "source": "Cisco & Nutanix Press Release (April 2026), Cisco.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "AMD and Nutanix formed a multi-year strategic partnership in February 2026, including a $150M AMD equity investment in NTNX and $100M for joint engineering to optimize Nutanix AI and cloud platforms on EPYC CPUs and Instinct GPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of AMD Instinct GPUs and ROCm in on-premises inference lags NVIDIA alternatives over the next 4 quarters, then joint AMD-Nutanix AI platform pipeline conversion will remain immaterial (<5% of NTNX ARR).",
+      "source": "AMD Press Release: AMD and Nutanix Announce Strategic Partnership (February 2026), amd.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Dell Technologies is Nutanix's Global OEM Partner of the Year, selling Dell XC appliances and integrating Dell PowerFlex and PowerStore external storage arrays with Nutanix AHV.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell shifts go-to-market incentives exclusively toward Dell Private Cloud / PowerFlex without Nutanix AHV, then Nutanix's OEM-attached server bookings will contract within 2-3 quarters.",
+      "source": "Dell Technologies / Nutanix .NEXT announcements and SiliconANGLE coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Nutanix Enterprise AI and GPT-in-a-Box 2.0 integrate NVIDIA NIM microservices and NVIDIA AI Enterprise to enable turnkey private GenAI and agentic AI inference on hybrid cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise on-premises NVIDIA NIM inference deployments accelerate across Fortune 500 accounts, then Nutanix Enterprise AI attach rates on new platform deals will rise noticeably within 2-4 quarters.",
+      "source": "Nutanix & NVIDIA GPT-in-a-Box 2.0 / Nutanix Enterprise AI documentation (2025-2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Nutanix Cloud Clusters (NC2) runs natively on AWS bare-metal instances, including AWS European Sovereign Cloud and government clouds, for hybrid cloud bursting and disaster recovery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS increases bare-metal instance pricing or promotes competing VMware-to-EC2 native migration credits, then NC2 on AWS consumption growth will decelerate within 2 quarters.",
+      "source": "Nutanix NC2 on AWS & Sovereign Cloud updates (2025-2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Nutanix partners with Microsoft to run NC2 on Azure (expanded with AN48 instances and Azure reservation exchanges), while also competing against Microsoft Azure Local / Azure Stack HCI on-premises.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft expands Azure reservation exchange eligibility for NC2 commitments, then Nutanix multi-year cloud cluster ACV will increase within 2 quarters.",
+      "source": "Nutanix NC2 on Azure expansion announcements (2025-2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "NC2 on Google Cloud is generally available across 17+ global regions on GCE bare-metal instances, connecting Nutanix workloads directly to BigQuery and Vertex AI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud bare-metal adoption for hybrid enterprise workloads grows faster than 20% YoY, then NC2 on Google Cloud will become a meaningful contributor to Nutanix hybrid cloud ACV within 3-4 quarters.",
+      "source": "Nutanix NC2 on Google Cloud GA announcement (2025-2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "HPE validates and resells Nutanix Cloud Platform software on HPE ProLiant servers as an OEM/reseller partner, while also offering competing virtualization/cloud software like SimpliVity and Morpheus.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE prioritizes its own Morpheus and GreenLake virtualization stack over third-party hypervisors, then HPE ProLiant-attached Nutanix deployments will lose share to Cisco UCS and Dell XC within 2-3 quarters.",
+      "source": "HPE & Nutanix ProLiant validated solutions (2025-2026), hpe.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Supermicro and Nutanix expanded their collaboration in October 2026 to deliver jointly engineered full-stack private AI systems combining Supermicro servers, NVIDIA GPUs/Spectrum-X, and Nutanix Agentic AI software.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro faces server delivery delays or component bottlenecks for NVIDIA GPU systems, then joint Supermicro-Nutanix private AI deployments will slip by 1-2 quarters.",
+      "source": "Nutanix & Supermicro announcement at NVIDIA GTC Berlin (October 2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Intel and Nutanix collaborate on joint engineering and TCO optimization for Nutanix Cloud Platform and NC2 running on Intel Xeon 6 processors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Xeon 6 loses further enterprise server CPU share to AMD EPYC in HCI deployments, then Nutanix will shift engineering and reference-architecture priority further toward AMD-based nodes within 2-3 quarters.",
+      "source": "Intel & Nutanix Xeon 6 / Google Cloud NC2 optimization briefs (2025-2026), intel.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Nutanix Enterprise AI integrates with Palo Alto Networks Prisma AIRS (announced May 2026) to automate AI model security scanning and red teaming before models reach production.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise CISOs mandate automated model scanning before deploying private LLMs, then joint Nutanix Enterprise AI and Prisma AIRS adoption will increase attach rates within 2-4 quarters.",
+      "source": "Nutanix & Palo Alto Networks integration announcement (May 2026), nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle competes with Nutanix in enterprise private/hybrid cloud infrastructure via Exadata and Cloud@Customer while creating migration friction through strict Oracle database licensing audits on Nutanix AHV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle softens its per-core licensing policy for Oracle Database running on Nutanix AHV, then enterprise VMware-to-Nutanix migration velocity in database-heavy accounts will accelerate within 2-3 quarters.",
+      "source": "Enterprise virtualization TCO & Oracle licensing analyses (2025-2026), Nutanix / PAG Technology",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PSTG",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: Pure Storage and Nutanix partnered in May 2025 (GA Dec 2025, FlashStack with Nutanix Jan 2026) to integrate Pure FlashArray over NVMe/TCP with Nutanix Cloud Infrastructure/AHV as a VMware alternative.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Pure Storage FlashArray customers migrating off VMware adopt Nutanix AHV at scale, then Nutanix external-storage-attached enterprise deal sizes will increase measurably within 2-3 quarters.",
+      "source": "Nutanix & Pure Storage partnership / FlashStack GA releases (May 2025 - Jan 2026), nutanix.com & cisco.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: NetApp and Nutanix formed a strategic partnership in April 2026 (GA Autumn 2026) integrating NetApp ONTAP arrays as external NFS storage for Nutanix Cloud Platform and AHV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NetApp ONTAP installed-base customers use the new AHV integration to avoid VCF renewal hikes, then Nutanix will win incremental large-enterprise storage-disaggregated deals within 2-4 quarters.",
+      "source": "NetApp & Nutanix strategic partnership announcement (April-October 2026), netapp.com & nutanix.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: IBM subsidiary Red Hat provides Red Hat Enterprise Linux (RHEL) as the underlying OS foundation for Nutanix Cloud Platform (AOS), though Red Hat OpenShift Virtualization also competes for VMware migrations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Red Hat OpenShift Virtualization captures a rising share of VMware displacement RFPs, then Nutanix win rates in container-first enterprises will face headwinds within 2-3 quarters.",
+      "source": "Red Hat & Nutanix strategic collaboration announcements (2025-2026), redhat.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: Lenovo Group (10-year alliance) is a major OEM partner shipping ThinkAgile HX / VX850 V4 and ThinkSystem Compute Clusters integrated with Nutanix software.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lenovo expands ThinkAgile HX and VX850 V4 shipments across EMEA and APAC enterprise accounts, then Nutanix international OEM billings will grow faster than direct software-only renewals within 2 quarters.",
+      "source": "Lenovo & Nutanix 10-year alliance and ThinkAgile VX850 V4 announcements (2025-2026), lenovo.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RBRK",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: Rubrik integrates Rubrik Security Cloud with Nutanix AHV and NC2 on AWS/Azure to provide immutable backups, ransomware detection, and automated disaster recovery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If cyber-insurance mandates drive higher immutable backup adoption among mid-market AHV adopters, then joint Rubrik-Nutanix NC2 disaster recovery deployments will rise within 2-4 quarters.",
+      "source": "Rubrik & Nutanix NC2 cyber resilience solutions (2025-2026), rubrik.com",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Nutanix sells primarily through an indirect channel model. Per its FY2026 Form 10-K (fiscal year ended July 31, 2026), Nutanix's top two distributors to end customers—historically Arrow Electronics (ARW) and TD SYNNEX (SNX)—together accounted for 39% of total revenue in FY2026, down from 41% in FY2025 and 47% in FY2024, reflecting gradual diversification of channel and direct/OEM routes to market.",
+  "key_risks": [
+    "Heavy channel distributor concentration: 39% of FY2026 total revenue flows through the top two distributors (ARW and SNX), creating credit, working-capital, and channel-prioritization exposure.",
+    "Competitive response from Broadcom (AVGO/VMware), Microsoft (Azure Local), and Red Hat (IBM OpenShift Virtualization) as enterprise VMware migrations settle into dual-vendor or partial-exit patterns.",
+    "Hardware supply chain and AI server component constraints at OEM partners (DELL, CSCO, HPE, SMCI, LNVGY) that can delay customer Nutanix software deployments and ARR recognition.",
+    "Oracle database licensing and auditing friction on non-VMware hypervisors (AHV), which can slow full-estate enterprise migrations.",
+    "Leadership transition risk following the November 2026 announcement that CEO Rajiv Ramaswami will step down once a successor is appointed."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:27:25",
+    "seconds": 98
+  }
+}

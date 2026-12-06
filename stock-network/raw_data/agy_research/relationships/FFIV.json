@@ -1,0 +1,149 @@
+{
+  "ticker": "FFIV",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "FLEX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Flex is F5's primary third-party manufacturer; builds hardware in Guadalajara and Zhuhai and manages material procurement and fulfillment (Memphis).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Flex Guadalajara or Zhuhai lines are disrupted for 4+ weeks, then F5 systems revenue and shipments fall within 1-2 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai named as security and edge competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Akamai gains in app/API security, then F5 security revenue growth slows within 3 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare named as security/edge/CDN competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cloudflare wins large multicloud networking deals, then F5 Distributed Cloud bookings slow within 3 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco named in application security and multicloud networking competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco bundles ADC/security into data-center deals, then F5 hardware refresh orders decline within 2 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet named as security competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Fortinet launches stronger WAF/ADC bundles, then F5 security attach slows within 3 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HPE (Juniper Networks) named as security/networking competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If HPE-Juniper integration yields bundled networking+ADC offers, then F5 enterprise data-center bookings weaken within 4 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks named in app/API and AI security competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto bundles AI guardrails with firewall platform, then F5 AI security attach is delayed within 3 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom named in multicloud networking competition (VMware/Avi offerings).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom pushes VMware load balancing in private cloud renewals, then F5 software renewals face churn within 4 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AWS named as hyperscaler providing native AI workload routing and security tooling.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS adds native app-delivery/AI-gateway capabilities, then F5 cloud-software growth slows within 4 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Azure named as hyperscaler competitor in AI security/routing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Azure expands native AI gateway, then F5 AI-related bookings slow within 4 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Cloud named as hyperscaler competitor in AI security/routing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud bundles native AI inference security, then F5 AI-related bookings slow within 4 quarters.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "F5 sells through three worldwide distributors that were 42.2% of FY2026 revenue; distributor identities are anonymized in the FY2026 10-K. Earlier 10-Ks (FY2015) named Avnet, Ingram Micro and Arrow ECS as 10%+ distributors; current identities unconfirmed.",
+      "revenue_exposure": "~42.2% of F5 revenue from three distributors (FY2026); Customer A 16.7%, B 13.6%, E 11.9%",
+      "strength": "strong",
+      "hypothesis": "If a top-3 distributor cuts inventory, then F5 quarterly product revenue declines high-single digits percent within 1 quarter.",
+      "source": "F5 FY2026 10-K (FYE 2026-09-30) (Concentration note); FY2015 10-K filed 2015-11 named Arrow ECS 10.4%",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Three worldwide distributors = 42.2% of FY2026 net revenue: Customer A 16.7% (15.8% FY25, 16.3% FY24), Customer B 13.6% (17.5% FY25, 15.9% FY24), Customer E 11.9% (new). Receivables: A 11.3%, D 10.8%. Names withheld in the FY2026 10-K; FY2015 10-K named Avnet (13.8%), Ingram Micro (16.1%), Arrow ECS (10.4%), so current ARW edge is low confidence. No end user above 10%.",
+  "key_risks": [
+    "Distributor concentration (42.2% across three)",
+    "Single primary contract manufacturer (Flex)",
+    "Cyber incident history",
+    "Hyperscaler/security-platform competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:52:37"
+  }
+}

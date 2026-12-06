@@ -1,0 +1,49 @@
+{
+  "ticker": "PCTY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ADP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named primary competitor in HCM/payroll.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADP bundles AI features free, then Paylocity new client wins fall within 4 quarters.",
+      "source": "Paylocity FY2026 10-K filed 2026-08-05 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PAYX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paychex named as competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Paychex undercuts on mid-market payroll price, then Paylocity recurring revenue growth slows within 4 quarters.",
+      "source": "Paylocity FY2026 10-K filed 2026-08-05 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PAYC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Paycom named as competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Paycom wins more 100-500 employee clients, then Paylocity client adds fall within 4 quarters.",
+      "source": "Paylocity FY2026 10-K filed 2026-08-05 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No client exceeded 1% of revenue in FY2024-FY2026; about 44,400 clients at June 30, 2026. Dayforce (named competitor) was subject to a take-private and is likely no longer tradable; Ultimate Kronos Group is private. Integrations with unnamed 401(k), benefits and insurance providers.",
+  "key_risks": [
+    "Competitive pricing pressure",
+    "Interest rates on client funds float",
+    "Payroll error and security risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
+}

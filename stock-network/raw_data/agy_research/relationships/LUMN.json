@@ -1,0 +1,240 @@
+{
+  "ticker": "LUMN",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen sells Private Connectivity Fabric (PCF) dedicated fiber and wavelength capacity between AI data centers. Microsoft is publicly linked to the roughly $8.5B of PCF deals and to an AI-connectivity partnership.",
+      "revenue_exposure": "Under 1% of MSFT revenue. Lumen has not disclosed a standalone MSFT contract value.",
+      "strength": "strong",
+      "hypothesis": "If Microsoft cuts its FY27 data-center capex guidance by 10% or more, then Lumen will cite slower PCF installs or a lower PCF backlog conversion rate on its next earnings call, within 2 quarters.",
+      "source": "Lumen Q4 2024 and 2025 earnings releases and calls; CRN coverage of PCF deals (2025). Contract-level detail not verified against the 10-K.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen supplies AWS with PCF dedicated fiber and capacity, and has cloud-connectivity (on-ramp) integrations with AWS. AWS is one of the hyperscalers behind the PCF deals.",
+      "revenue_exposure": "Under 1% of AMZN revenue.",
+      "strength": "strong",
+      "hypothesis": "If AWS announces a pause or delay in new data-center region buildouts, then Lumen will report PCF deal slippage or a lower new-bookings figure, within 2 quarters.",
+      "source": "Lumen earnings calls 2025; CRN and Lightwave coverage of PCF deals (2025). Contract-level detail not verified against the 10-K.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen sells Google Cloud connectivity and PCF-type capacity. Google is among the hyperscalers named in the PCF narrative.",
+      "revenue_exposure": "Under 1% of GOOGL revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Alphabet raises its annual capex guide by 10% or more, then Lumen will announce or cite additional hyperscaler PCF or wave capacity orders, within 3 quarters.",
+      "source": "Lumen 2025 earnings materials; press coverage of PCF deals (2025). Per-counterparty detail not verified.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen provides Meta with high-capacity dedicated fiber and PCF for AI data-center interconnect. Meta is reported among the large AI customers.",
+      "revenue_exposure": "Under 1% of META revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Meta raises its capex guidance, then Lumen will report growth in PCF or large-capacity deals within 3 quarters.",
+      "source": "Press coverage of Lumen PCF deals (2025). Not confirmed against the 10-K.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "T",
+      "direction": "buys_from",
+      "type": "customer",
+      "what": "AT&T bought Lumen's Mass Markets fiber business (Quantum Fiber FTTH, about 1M customers) for $5.75B in cash. Lumen used the proceeds to cut debt and became enterprise-focused. AT&T is also a wholesale and carrier counterparty.",
+      "revenue_exposure": "Under 1% of T revenue. This is a one-time asset sale, not recurring revenue.",
+      "strength": "strong",
+      "hypothesis": "If AT&T completes the Lumen fiber integration and migration, then Lumen will report lower consumer-related revenue and net-debt reduction in line with the $5.75B proceeds, within 2 quarters of closing.",
+      "source": "Lumen and AT&T press releases (May 2025 signing); Lumen 10-Q and 10-K 2025 (SEC). Closing details not independently verified.",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AT&T Business competes with Lumen for enterprise networking, wholesale and fiber. It is also a carrier customer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T Business announces enterprise fiber price cuts of more than 10%, then Lumen's enterprise churn or ARPU will worsen within 2 quarters.",
+      "source": "Lumen 10-K 2024 and 2025 competition section.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Verizon Business competes in enterprise network services and wholesale fiber. It is also a carrier wholesale customer and peer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon's Frontier-enabled fiber footprint expands enterprise offers, then Lumen's business segment revenue declines faster than guidance within 4 quarters.",
+      "source": "Lumen 10-K competition section.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Comcast Business competes with Lumen in SMB and mid-market connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Comcast Business gains mid-market share, then Lumen's mid-market revenue will decline faster than its guidance within 4 quarters.",
+      "source": "Lumen 10-K competition section.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CHTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Spectrum Business competes with Lumen in SMB and mid-market connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Charter's Spectrum Business gains mid-market share, then Lumen's mid-market revenue will decline faster than its guidance within 4 quarters.",
+      "source": "Lumen 10-K competition section.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Lumen buys optical fiber and cable from Corning to expand its PCF and AI backbone. Corning is a major fiber supplier to AI-data-center buildouts.",
+      "revenue_exposure": "Under 1% of GLW revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Corning reports tighter optical fiber supply or allocation, then Lumen's PCF build cadence will slip, shown by delayed route-mile delivery commentary, within 2 quarters.",
+      "source": "Search summary linking Corning to Lumen's fiber builds. No filing or press release confirming a specific Lumen-Corning contract was retrieved.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CIEN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen uses Ciena coherent optical transport equipment (6500 and WaveLogic) across its long-haul and metro networks. It is needed to upgrade wavelengths to 400G and 800G.",
+      "revenue_exposure": "Under 3% of CIEN revenue. Lumen has historically been a mid-sized Ciena customer, and the current share was not verified.",
+      "strength": "strong",
+      "hypothesis": "If Lumen raises its 2026 capex above guidance, then Ciena will cite service-provider orders up from North American Tier-1 carriers, within 2 quarters.",
+      "source": "Lumen disclosures and trade press on optical equipment vendors; Ciena 10-K customer lists. Current-year share not verified.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen buys Nokia (including legacy Infinera) optical and IP transport gear for its backbone.",
+      "revenue_exposure": "Under 2% of NOK revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Lumen announces a large optical transport capex tender, then Nokia will list Lumen as a winner within 3 quarters.",
+      "source": "Search summary on Lumen optical suppliers; no specific contract retrieved.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen buys routing and switching gear and works with Cisco as an enterprise networking partner.",
+      "revenue_exposure": "Under 1% of CSCO revenue.",
+      "strength": "moderate",
+      "hypothesis": "If Lumen raises capex for IP upgrades, then Cisco service-provider orders will grow within 2 quarters.",
+      "source": "Lumen 10-K supplier discussion (general). Specific figures not verified.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen buys Juniper (now part of HPE) routing equipment for its IP backbone.",
+      "revenue_exposure": "Under 1% of HPE revenue.",
+      "strength": "weak",
+      "hypothesis": "If Lumen expands its IP core refresh, then HPE's Juniper networking orders will rise within 3 quarters.",
+      "source": "Inference from industry practice. No source was retrieved.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Lumen and Palantir announced a multi-year partnership on AI-enabled network operations and enterprise AI. Lumen is both a customer and a channel partner.",
+      "revenue_exposure": "Under 1% of PLTR revenue. The contract value (reported at about $200M+) was not verified.",
+      "strength": "moderate",
+      "hypothesis": "If Palantir discloses Lumen as a major commercial customer, then Lumen will report cost-to-serve or operational savings from AI within 4 quarters.",
+      "source": "Lumen and Palantir announcement (2025). Contract value not verified.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Lumen is carrier-neutral in Equinix data centers and provides interconnection and on-net connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equinix opens a new AI-focused campus, then Lumen will add on-net connectivity there within 4 quarters.",
+      "source": "Lumen on-net data-center disclosures (general).",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Lumen is carrier-neutral in Digital Realty facilities, supplying connectivity and interconnection.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Digital Realty announces a large AI campus, then Lumen will add on-net connectivity there within 4 quarters.",
+      "source": "Lumen on-net data-center disclosures (general).",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lumen supplies Oracle Cloud with FastConnect-style connectivity and capacity. This is a cloud on-ramp relationship, not a large PCF deal.",
+      "revenue_exposure": "Under 1% of ORCL revenue.",
+      "strength": "weak",
+      "hypothesis": "If Oracle expands its OCI regions, then Lumen will report new cloud-connectivity orders within 3 quarters.",
+      "source": "Lumen cloud partner ecosystem materials.",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CCOI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cogent Communications competes with Lumen in IP transit and wholesale. Cogent is outside the tracked universe and is a possible expansion candidate.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cogent cuts IP transit prices, then Lumen's IP transit revenue will decline faster within 3 quarters.",
+      "source": "Lumen 10-K competition section.",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZAYO (private)",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zayo is a private competitor in wholesale fiber and in AI and hyperscaler deals. It is not US-listed, so it is a note rather than an expansion candidate.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zayo wins a large hyperscaler long-haul award, then Lumen will cite slower PCF bookings within 2 quarters.",
+      "source": "Industry press.",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Lumen's 10-K historically reports no single customer above 10% of revenue. The roughly $8.5B of PCF deals are spread across several hyperscalers (Microsoft, AWS, Google and Meta are named in coverage) and are recognized over multiple years. The search results were summaries with redirect links, not primary filings. Per-hyperscaler contract values were not confirmed, and the revenue-exposure figures are my estimates.",
+  "key_risks": [
+    "Hyperscaler capex cuts or delays would slow PCF installs and revenue recognition.",
+    "The legacy enterprise and voice business is declining and offsets PCF growth.",
+    "High leverage and interest costs remain after the AT&T proceeds.",
+    "Dependence on a few optical and fiber suppliers (Ciena, Corning) means supply constraints could delay builds.",
+    "Competitors (Zayo, AT&T, Verizon, Cogent) could win hyperscaler awards or cut prices.",
+    "Relationships are mostly medium or low confidence because no primary filing could be verified in this research, so this should be checked against the 2025 10-K before use."
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:47:28",
+    "seconds": 48
+  }
+}

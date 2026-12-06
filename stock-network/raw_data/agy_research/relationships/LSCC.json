@@ -1,0 +1,128 @@
+{
+  "ticker": "LSCC",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is one of Lattice's named wafer foundry partners (with UMC, USJC, Samsung, Epson).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC mature-node capacity tightens, then Lattice shipments are constrained within 2 quarters.",
+      "source": "Lattice 10-K filed 2026-02-13 (FY ended 2026-01-03) (Item 1, manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "UMC is a named foundry partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC raises wafer prices 10%, then Lattice gross margin falls within 2 quarters.",
+      "source": "Lattice 10-K filed 2026-02-13 (FY ended 2026-01-03) (Item 1, manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Samsung is a named foundry partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Samsung foundry yields drop, then Lattice affected product supply slips within 2 quarters.",
+      "source": "Lattice 10-K filed 2026-02-13 (FY ended 2026-01-03) (Item 1, manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE is one of two qualified assembly partners.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASE capacity tightens, then Lattice lead times extend within 2 quarters.",
+      "source": "Lattice 10-K filed 2026-02-13 (FY ended 2026-01-03) (Item 1)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Amkor is one of two qualified assembly partners.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amkor capacity tightens, then Lattice lead times extend within 2 quarters.",
+      "source": "Lattice 10-K filed 2026-02-13 (FY ended 2026-01-03) (Item 1)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Lattice FPGAs (CertusPro-NX) in NVIDIA Holoscan Sensor Bridge designs; joined NVIDIA Halos ecosystem Mar 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Holoscan-based physical-AI designs ramp, then Lattice Communications and Computing revenue growth exceeds 20% YoY within 4 quarters.",
+      "source": "Lattice/NVIDIA Halos release (BusinessWire 2026-03-16)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Lattice/TI joint edge-AI sensor fusion demo (April 2026) using Lattice FPGA with TI mmWave radar.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI promotes the joint reference design, then Lattice industrial design wins rise within 4 quarters.",
+      "source": "Lattice-TI collaboration release (Apr 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMD (Xilinx) competes in FPGAs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD cuts low-end FPGA pricing, then Lattice share erodes within 4 quarters.",
+      "source": "Industry standard competitor",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel/Altera competes in FPGAs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Altera expands low-power FPGA share, then Lattice design wins slow within 4 quarters.",
+      "source": "Industry standard competitor",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip (PolarFire) competes in low-power FPGAs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microchip gains share, then Lattice mid-range growth slows within 4 quarters.",
+      "source": "Industry standard competitor",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Distributors were 84% of FY2025 revenue. Distributor A 30.9%, Distributor B 37.9% (names not disclosed), Distributor C 3.8%. Sales are 83% foreign. Direct customers 16.2%. Fabless; foundries UMC, USJC, Samsung, TSMC, Epson.",
+  "key_risks": [
+    "Two undisclosed distributors ~69% of revenue",
+    "Industrial/auto cyclicality",
+    "Section 232 tariffs",
+    "Foundry/OSAT dependence",
+    "China export controls"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

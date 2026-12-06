@@ -1,0 +1,171 @@
+{
+  "ticker": "MXL",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is a key foundry partner (nodes from 0.25um to 4nm).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC prices rise or capacity tightens at mature/advanced nodes, then MaxLinear gross margin declines within 2 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "UMC (Taiwan and Singapore) is a key foundry partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC mature-node utilization tightens, then MaxLinear supply lead times lengthen within 2 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Certain products are supplied by Intel on a turnkey basis (Intel also named among largest manufacturing partners); Intel QAT is also a competitive reference in data compression.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel curtails the turnkey product line, then MaxLinear affected product shipments decline within 2 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "ASE is named as one of MaxLinear's four largest manufacturing partners (assembly/test).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE packaging/test capacity tightens, then MaxLinear delivery lead times lengthen within 2 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Business: socially responsible supply chain)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom named as primary merchant-semiconductor competitor (broadband, interconnect).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom wins hyperscaler optical DSP sockets, then MaxLinear Keystone ramp slows within 3 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualcomm named as primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Qualcomm gains in broadband/Wi-Fi/networking SoCs, then MaxLinear share shrinks within 4 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Marvell named as primary competitor, esp. optical DSPs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marvell captures more 800G/1.6T DSP sockets, then MaxLinear infrastructure revenue growth slows within 3 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRDO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Credo named as primary competitor in high-speed interconnect.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Credo wins hyperscaler AEC/DSP design-ins, then MaxLinear interconnect revenue falls short within 3 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Skyworks named as primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Skyworks pivots to infrastructure RF, then MaxLinear RF/Wi-Fi pricing pressure rises within 4 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MTSI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MACOM named as primary competitor in optical/broadband.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MACOM wins data-center optical sockets, then MaxLinear Keystone share declines within 3 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments named as primary competitor (power/analog).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI undercuts power-management pricing, then MaxLinear power product margins compress within 3 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Analog Devices named as primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ADI extends into broadband/interface, then MaxLinear faces pricing pressure within 4 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microchip named as primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microchip gains in interface/networking, then MaxLinear share erodes within 4 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas named as primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Renesas gains industrial/interface share, then MaxLinear faces pricing pressure within 4 quarters.",
+      "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "FY2025: two customers = 28% of net revenue (one customer 12% in 2024); top ten customers = 65% (60% in 2024); distributor customers each <10%. Distributors were 37% of revenue in 2025 (44% 2024, 50% 2023). Customers are not named in the 10-K; pay-TV/broadband OEMs cited as key (Vantiva, Hitron, Compal, Humax, Samsung Electronics, all non-universe or non-US-listed). Terminated Silicon Motion merger with ongoing arbitration; Q1 2026 call says hyperscale optical (Keystone 400G/800G) concentrated on a few customers during ramp.",
+  "key_risks": [
+    "Customer concentration (top 10 = 65%)",
+    "Foundry dependence on TSMC and UMC",
+    "Silicon Motion termination arbitration/damages",
+    "Larger competitors in optical DSP (Broadcom, Marvell)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T11:52:37"
+  }
+}

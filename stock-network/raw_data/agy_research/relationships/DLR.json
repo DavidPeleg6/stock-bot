@@ -1,0 +1,119 @@
+{
+  "ticker": "DLR",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscale and colocation capacity across PlatformDIGITAL. Microsoft is widely understood to be among DLR's largest cloud tenants, but the filing does not name it.",
+      "revenue_exposure": "unknown; DLR's top 3 customers are ~26% of DLR ARR (customer names undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft cuts its data-center capex guidance by more than 10%, then DLR's hyperscale net new leasing will fall quarter over quarter within 2 quarters.",
+      "source": "DLR Form 10-K (customer concentration, top 3 ~26% of ARR); secondary web search summary, 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "ticker": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Large-scale hyperscale data-center leases. Meta is cited in secondary sources as a major hyperscale tenant, but DLR does not name it.",
+      "revenue_exposure": "unknown; part of the top 3 at ~26% of DLR ARR (unconfirmed)",
+      "strength": "strong",
+      "hypothesis": "If Meta raises its annual capex guidance, then DLR reports higher hyperscale bookings within 2 quarters.",
+      "source": "DLR Form 10-K concentration disclosure; secondary web search summary",
+      "confidence": "low"
+    },
+    {
+      "ticker": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Colocation and interconnection capacity for Oracle Cloud and AI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle announces a new OCI capacity expansion, then DLR signs or announces additional Oracle-related leases within 3 quarters.",
+      "source": "Secondary web search summary, 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AWS is a typical hyperscale and interconnection tenant, including via cloud on-ramps in DLR facilities. Not confirmed in filings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS slows its leasing of third-party colocation capacity, then DLR's hyperscale backlog growth slows within 2 quarters.",
+      "source": "Industry knowledge; no filing named this relationship in my search",
+      "confidence": "low"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "DLR deploys high-density GPU-ready, liquid-cooled capacity for NVIDIA-based AI workloads, which drives AI-driven leasing demand.",
+      "revenue_exposure": "unknown; DLR is negligible as a share of NVDA revenue",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA's data-center revenue growth decelerates sharply, then DLR's AI-related leasing pipeline weakens within 2-3 quarters.",
+      "source": "dcpulse.com via web search summary, 2025",
+      "confidence": "low"
+    },
+    {
+      "ticker": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Equinix is the primary global competitor in colocation and interconnection, and DLR's 10-K names it as one.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix cuts pricing or raises xScale or retail capacity materially, then DLR's colocation renewal spreads narrow within 4 quarters.",
+      "source": "DLR Form 10-K (competition section)",
+      "confidence": "high"
+    },
+    {
+      "ticker": "VRT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Power and cooling equipment for data centers. This is plausible but not confirmed by a filing I found.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Vertiv's lead times for power and cooling equipment lengthen, then DLR's development delivery schedules slip within 2 quarters.",
+      "source": "Not verified; inferred from industry structure",
+      "confidence": "low"
+    },
+    {
+      "ticker": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Switchgear and electrical equipment for data-center builds. Inferred, not confirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Eaton's electrical backlog lead times grow, then DLR construction delivery timelines extend within 2 quarters.",
+      "source": "Not verified; inferred from industry structure",
+      "confidence": "low"
+    },
+    {
+      "ticker": "GEV",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Electrical and power equipment for data centers. Inferred, not confirmed.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GE Vernova's grid equipment lead times lengthen, then DLR's power delivery timelines for new campuses slip within 4 quarters.",
+      "source": "Not verified; inferred from industry structure",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "DLR's 10-K reports that the top 20 customers are ~51% of ARR and the top 3 are ~26%. Customer names are not disclosed, so the hyperscaler attributions above (MSFT, META, ORCL, AMZN) are inferred from secondary sources and are low confidence. I ran one web search and did not verify them against filings or earnings transcripts.",
+  "key_risks": [
+    "Hyperscale customer concentration (top 3 ~26% of ARR)",
+    "Power availability and grid interconnection constraints delaying deliveries",
+    "Equipment and supply-chain lead times for electrical and cooling gear",
+    "Capital intensity and interest-rate sensitivity of funding development",
+    "AI-demand cyclicality, and customers shifting to self-build",
+    "Competition from Equinix, NTT and others on pricing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet-5-5-medium",
+    "researched_at": "2026-12-05T00:46:39",
+    "seconds": 27
+  }
+}

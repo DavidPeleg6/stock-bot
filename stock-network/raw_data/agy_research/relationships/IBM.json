@@ -1,0 +1,272 @@
+{
+  "ticker": "IBM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "SSNLF",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Samsung Foundry manufactures IBM's custom 5nm Telum II processor and Spyre AI accelerator for the IBM z17 mainframe launched in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Samsung Foundry experiences 5nm yield or capacity disruptions, then IBM z17 mainframe and Spyre accelerator shipments will face delays or margin compression within 1-2 quarters.",
+      "source": "IBM Newsroom & Korea JoongAng Daily, Telum II / z17 coverage (2025); IBM FY2025 Form 10-K (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "IBM procures NVIDIA GPUs for IBM Cloud and integrates NVIDIA cuDF and Nemotron models into watsonx.data and Docling (expanded at GTC 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays next-generation data-center GPU deliveries to cloud partners, then IBM Cloud AI infrastructure bookings and watsonx.data GPU-accelerated adoption will slow within 1-2 quarters.",
+      "source": "Channel Dive & StorageReview, IBM-NVIDIA GTC 2026 partnership coverage (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CoreWeave supplies NVIDIA GB200 Grace Blackwell AI supercomputing clusters to IBM to train IBM's Granite open-source AI models and integrate with IBM Storage Scale.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave faces GB200 cluster deployment delays or power constraints, then IBM's next-generation Granite model training cadence will slip within 1-2 quarters.",
+      "source": "IBM Newsroom, IBM-CoreWeave GB200 collaboration (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "IBM deploys AMD Instinct MI300X GPUs, Pensando NICs, and Ortano DPUs on IBM Cloud and integrates them into watsonx and Red Hat AI, including the Zyphra training cluster.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD's Instinct MI300X or next-gen accelerator supply tightens, then IBM Cloud's non-NVIDIA AI cluster capacity growth will decelerate within 1-2 quarters.",
+      "source": "IBM Newsroom & Futurum Group, IBM-AMD MI300X and Zyphra announcements (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "IBM was the first major cloud provider to deploy Intel Gaudi 3 AI accelerators on IBM Cloud VPC and integrates them with watsonx alongside x86 Xeon servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel discontinues or scales back Gaudi AI accelerator roadmaps, then IBM Cloud will shift enterprise cost-optimized AI inference capacity to AMD or NVIDIA within 2-3 quarters.",
+      "source": "IBM Newsroom & Intel Newsroom, Intel Gaudi 3 on IBM Cloud (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "IBM Research installed ASML High-NA EUV lithography capabilities at its Albany, NY facility to develop sub-2nm logic nodes with ecosystem partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASML High-NA EUV tool delivery or uptime at Albany lags targets, then IBM Research's sub-2nm node licensing roadmap will be delayed by 2-4 quarters.",
+      "source": "IBM Research Newsroom, High-NA EUV Albany deployment (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "TD SYNNEX is IBM's largest global value-added distributor for hybrid cloud, watsonx AI, and automation software, expanding into 20 additional countries in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TD SYNNEX's August 2026 international expansion of IBM Select Blue lags partner onboarding, then IBM's EMEA and APAC software consumption growth will miss expectations within 2 quarters.",
+      "source": "TD SYNNEX Press Release, IBM distribution expansion into 20 countries (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Arrow Electronics' Enterprise Computing Solutions distributes IBM infrastructure, automation, data, and hybrid cloud software across EMEA, adding 7 countries in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arrow Electronics reduces working-capital allocation to enterprise IT distribution in EMEA, then IBM's mid-market infrastructure and software bookings in Central and Eastern Europe will soften within 1-2 quarters.",
+      "source": "Arrow Electronics / Business Wire, IBM EMEA distribution expansion (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "IBM Consulting and IBM Software partner with AWS on mainframe modernization, IBM Ready for SAP Solutions on AWS, and Finova AI finance agents while competing in public cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise IT budgets shift further toward AWS native services over hybrid Red Hat deployments, then IBM Consulting's AWS practice growth will offset some IBM Cloud IaaS share loss within 2-3 quarters.",
+      "source": "IBM Newsroom (AWS Partner of the Year / Finova AI) & IBM FY2025 Form 10-K (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Microsoft Azure and Copilot compete directly with IBM Cloud, Red Hat OpenShift, and watsonx in enterprise cloud and AI, though Red Hat software also runs on Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft aggressively bundles Copilot and Azure AI with Enterprise Agreements, then IBM watsonx and IBM Consulting generative AI win rates will face pricing pressure within 2 quarters.",
+      "source": "IBM FY2025 Form 10-K, Item 1 Competition (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "IBM Consulting and Red Hat partner with Google Cloud on hybrid AI modernization and open-source model interoperability while competing in enterprise AI and cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud accelerates enterprise database and AI migrations away from legacy on-premise stacks, then IBM Consulting's GCP modernization signings will grow while IBM middleware renewals face headwinds within 2-3 quarters.",
+      "source": "IBM Newsroom / PR Newswire & IBM FY2025 Form 10-K (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM and Oracle partner to run Red Hat OpenShift on OCI and integrate Oracle Fusion Cloud ERP with IBM Maximo, while competing in enterprise databases and middleware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Fusion Cloud ERP adoption accelerates among asset-intensive enterprises, then joint IBM Maximo and IBM Consulting ERP integration revenue will increase within 2-3 quarters.",
+      "source": "Procurement Magazine & Technology Magazine, IBM-Oracle partnership expansion (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM is a major SAP Cloud ERP implementation partner (IBM Ready for SAP Solutions and Cognitus acquisition) and runs SAP Commerce Cloud internally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP S/4HANA cloud migration deadlines drive accelerated enterprise ERP upgrades, then IBM Consulting's SAP transformation backlog and signings will expand within 1-2 quarters.",
+      "source": "PR Newswire & CIO Dive, IBM Ready for SAP Solutions & Cognitus integration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM and Salesforce integrate Agentforce with watsonx Orchestrate and offer Zero Copy mainframe/Db2 data access via IBM Data Gate for regulated enterprise AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce enterprise adoption accelerates in banking and healthcare, then IBM watsonx Orchestrate and mainframe Data Gate attach rates will rise within 2 quarters.",
+      "source": "Salesforce & IBM Newsroom, Agentforce + watsonx / Zero Copy integration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Palo Alto Networks is IBM's preferred cybersecurity partner, embedding watsonx LLMs in Cortex XSIAM and collaborating with Red Hat on Project Lightwell (mid-2026) for automated vulnerability remediation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks' Cortex XSIAM and Project Lightwell adoption slows among regulated enterprises, then IBM Consulting's cybersecurity services revenue growth will decelerate within 2 quarters.",
+      "source": "IBM Newsroom & Palo Alto Networks, Project Lightwell & cybersecurity alliance (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM and ServiceNow expanded their alliance in June 2026 to combine IBM data and automation tools with the ServiceNow AI Platform for agentic AI across legacy enterprise systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If joint IBM-ServiceNow agentic AI solutions launching in 2H 2026 gain traction, then IBM's automation software and consulting attach rates on ServiceNow deployments will increase within 2-3 quarters.",
+      "source": "IBM Newsroom & ServiceNow Press Release, Expanded AI Alliance (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "IBM and Cisco announced a strategic quantum networking partnership in November 2025 to link IBM fault-tolerant quantum processors with Cisco quantum entanglement and routing infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco achieves key quantum networking entanglement milestones on schedule, then IBM's distributed quantum-centric supercomputing roadmap will gain enterprise R&D validation within 4-8 quarters.",
+      "source": "IBM Newsroom & Cisco Newsroom, Quantum Networking Partnership (November 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM and Red Hat partner with Meta to optimize and host open-weight Llama models natively across watsonx.ai and Red Hat AI for enterprise deployment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta delays or restricts commercial licensing on future Llama releases, then IBM will shift watsonx enterprise demand toward its proprietary Granite models and Anthropic Claude within 1-2 quarters.",
+      "source": "Meta AI & ARNnet, Red Hat AI / watsonx Llama integration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "IBM and GlobalFoundries reached a complete confidential settlement in January 2025 resolving all legacy foundry and IP litigation, reopening potential future semiconductor collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM and GlobalFoundries sign a new specialty silicon or photonics packaging agreement post-settlement, then IBM will diversify its non-leading-edge hardware supply chain within 3-4 quarters.",
+      "source": "IBM Newsroom, IBM-GlobalFoundries Confidential Settlement (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Accenture is IBM Consulting's primary global rival in IT transformation, systems integration, cloud migration, and enterprise AI consulting contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Accenture reports accelerating GenAI consulting bookings and margin expansion, then IBM Consulting will face heightened competitive pricing pressure on large transformation RFPs within 1-2 quarters.",
+      "source": "IBM FY2025 Form 10-K, Item 1 Competition (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palantir's Foundry and AIP platforms compete with IBM watsonx, DataStax, and Confluent-backed data and AI orchestration in large enterprise and government accounts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir AIP continues winning commercial enterprise AI orchestration mandates over open-stack architectures, then IBM's watsonx.ai and Consulting AI platform expansion in Fortune 500 accounts will face slower seat growth within 2-3 quarters.",
+      "source": "Gartner & enterprise AI market analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CLS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Celestica, a former IBM manufacturing spin-off, provides electronics manufacturing services (EMS) for complex enterprise server and storage hardware ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Celestica shifts EMS capacity away from traditional enterprise servers toward hyperscaler AI switches, then IBM could face higher contract manufacturing lead times or costs for distributed infrastructure within 2-3 quarters.",
+      "source": "Manufacturing Digital & IBM FY2025 Form 10-K distributed infrastructure manufacturing disclosures (filed Feb 24, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies enterprise DRAM and NAND memory into the server and storage supply chain supporting IBM Power, Z systems, and Storage Scale hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron's enterprise DRAM and HBM pricing rises sharply due to AI data-center shortages, then IBM Infrastructure hardware gross margins will face component cost headwinds within 1-2 quarters.",
+      "source": "Enterprise server memory supply chain reports & IBM FY2025 Form 10-K supplier risk disclosures (filed Feb 24, 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per IBM's FY2025 Form 10-K (filed Feb 24, 2026), no single client represented 10% or more of total consolidated revenue in 2025, 2024, or 2023.",
+  "key_risks": [
+    "Single- or sole-source semiconductor and specialized component dependencies, notably Samsung Foundry for 5nm IBM z17 Telum II and Spyre AI chips.",
+    "Intense competition across hybrid cloud, enterprise AI, and consulting from hyperscalers (MSFT, AMZN, GOOGL) and services/software rivals (ACN, ORCL, SAP, PLTR).",
+    "Macroeconomic, tariff, sanctions, and foreign-exchange exposure with roughly 60% of revenue generated outside the United States.",
+    "Cybersecurity, data privacy, and third-party software integration risks across regulated enterprise and hybrid-cloud deployments.",
+    "M&A integration and execution risks following major acquisitions including HashiCorp ($6.4B closed Feb 2025), DataStax (2025), and Confluent ($11B closed Mar 2026)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:21:27",
+    "seconds": 126
+  }
+}

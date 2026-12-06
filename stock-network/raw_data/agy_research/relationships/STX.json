@@ -1,0 +1,162 @@
+{
+  "ticker": "STX",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Seagate supplies high-capacity nearline HDDs, including Mozaic HAMR+SMR drives jointly validated with Broadcom HBAs for Microsoft Azure data centers.",
+      "revenue_exposure": "unknown (one unnamed customer accounted for ~14% of STX FY2026 revenue per FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure accelerates or delays nearline storage cluster deployments for AI data lakes, then Seagate's mass-capacity exabyte shipments and quarterly revenue will move in the same direction within 1-2 quarters.",
+      "source": "Seagate Technology FY2026 Form 10-K (August 2026); Seagate / Techzine Azure HAMR+SMR HBA qualification coverage (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Seagate supplies mass-capacity nearline HDDs (including qualified Mozaic 3+ platforms) to major global cloud service providers including AWS for archival and AI storage tiers.",
+      "revenue_exposure": "unknown (part of ~85-90% cloud nearline exabyte mix; top unnamed customer ~14% of STX FY2026 revenue)",
+      "strength": "critical",
+      "hypothesis": "If AWS reduces its quarterly cloud infrastructure capex growth by more than 10% year-over-year, then Seagate's nearline HDD order backlog and gross margin expansion will decelerate within 2 quarters.",
+      "source": "Seagate Technology FY2026 earnings calls (2026); Quartz / BusinessWire Mozaic platform coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Seagate supplies high-capacity enterprise nearline HDDs to major hyperscale cloud providers including Google Cloud for AI training data repositories and cloud storage.",
+      "revenue_exposure": "unknown (part of ~85-90% cloud nearline exabyte mix; top unnamed customer ~14% of STX FY2026 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud shifts a higher share of warm archival storage from nearline HDDs to high-capacity QLC SSDs, then Seagate's nearline exabyte growth rate will lag cloud storage demand within 3-4 quarters.",
+      "source": "Seagate Technology FY2026 earnings calls (2026); Quartz Mozaic 3+/4+ qualification report (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Seagate supplies ultra-high-capacity nearline HDDs to hyperscale operators including Meta to store unstructured AI training and inference datasets at low cost per terabyte.",
+      "revenue_exposure": "unknown (part of ~85-90% cloud nearline exabyte mix; top unnamed customer ~14% of STX FY2026 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Meta increases its annual data center capex guidance for AI infrastructure, then Seagate's build-to-order nearline drive commitments will extend further into future quarters within 1-2 quarters.",
+      "source": "Seagate Technology FY2026 earnings calls (2026); Tickeron / Seeking Alpha STX earnings analysis (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Western Digital is Seagate's primary pure-play HDD duopoly rival, holding ~45% nearline share and competing with ePMR/UltraSMR drives against Seagate's HAMR Mozaic roadmap.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Western Digital experiences a major manufacturing disruption or delays its next-generation high-capacity HDD ramp, then Seagate's nearline market share and average selling prices will rise within 1-2 quarters.",
+      "source": "The Motley Fool / PortfolioLab / OneBullex HDD market share analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Broadcom supplies HDD preamplifiers (TrueStore) and controller silicon and partners with Seagate on eHBA Approved Vendor List qualifications for hyperscale HAMR+SMR deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadcom experiences supply constraints or delays on HDD preamplifiers or enterprise eHBA firmware validation, then Seagate's Mozaic HAMR+SMR hyperscale ramp will slow within 1-2 quarters.",
+      "source": "Broadcom TrueStore product documentation; StorageReview / Investing.com Azure Broadcom eHBA AVL report (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRVL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Marvell supplies Bravera HDD SoC controllers and preamplifiers used in enterprise mass-capacity hard disk drives alongside Seagate's own in-house 7nm controller designs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Seagate transitions a larger share of its mass-capacity drive portfolio to in-house 7nm custom SoCs, then Marvell's HDD controller revenue per Seagate drive will decline over 4-6 quarters.",
+      "source": "Marvell Bravera HDD platform documentation; Seagate 7nm Mozaic SoC disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Seagate procures NAND flash and DRAM from a limited set of memory suppliers like Micron for enterprise SSDs and HDD drive caches while also competing indirectly at the AI storage tier boundary.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NAND flash contract prices rise sharply due to Micron and peer supply tightness, then Seagate's Nytro SSD gross margins will compress unless passed through to OEM customers within 1-2 quarters.",
+      "source": "Seagate Technology Form 10-K Risk Factors on NAND flash suppliers (2025-2026); MLQ.ai memory cycle coverage (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TDK is the world's sole independent manufacturer of HDD magnetic recording heads and suspension assemblies, serving as an overflow/external head supplier to Seagate and a 2026 M&A target.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Seagate fails to acquire TDK's HDD head unit and Toshiba secures it instead, then Seagate's external overflow head capacity will tighten during peak hyperscale demand within 2-4 quarters.",
+      "source": "Bloomberg / TradingView / TrendForce / StorageReview TDK HDD head bidding war reports (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NJDCY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Nidec is the dominant global supplier of high-precision spindle motors required to spin multi-platter enterprise HDDs inside Seagate's mass-capacity drives.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nidec faces a factory disruption or capacity bottleneck in precision spindle motors, then Seagate's nearline HDD unit shipments will fall below demand within 1-2 quarters.",
+      "source": "Seagate Technology Form 10-K Risk Factors on sole/limited-source spindle motor suppliers (2025-2026); Nidec ADR filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Dell Technologies integrates Seagate Exos enterprise HDDs and Nytro SSDs into PowerEdge servers and PowerScale/PowerStore storage arrays for enterprise customers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell's Infrastructure Solutions Group server and storage revenue grows by double digits year-over-year, then Seagate's enterprise OEM nearline revenue will expand sequentially within 1-2 quarters.",
+      "source": "Seagate Technology FY2025-FY2026 earnings call transcripts (2025-2026); Dell/Seagate enterprise OEM documentation",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hewlett Packard Enterprise incorporates Seagate enterprise HDDs (often with custom firmware) into ProLiant servers and Alletra enterprise storage systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE increases enterprise AI and hybrid-cloud storage array shipments, then Seagate's enterprise OEM drive demand will strengthen within 1-2 quarters.",
+      "source": "Seagate Technology FY2025-FY2026 earnings call transcripts (2025-2026); HPE/Seagate enterprise storage integration coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNDK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SanDisk (spun off from WDC in Feb 2025) competes with Seagate's Nytro SSDs and challenges nearline HDDs at the AI storage tier boundary with high-density QLC enterprise SSDs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SanDisk narrows the cost-per-terabyte gap between high-capacity QLC enterprise SSDs and nearline HDDs by more than 20%, then Seagate's nearline HDD share of warm cloud storage will face erosion within 4-6 quarters.",
+      "source": "SanDisk / Precedence Research / BigGo NAND supercycle & AI storage tiering reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Seagate's FY2026 Form 10-K (fiscal year ended July 3, 2026; consolidated revenue $12.2B), one unnamed customer accounted for approximately 14% of consolidated net revenue, up from ~10% for a single customer in FY2025. Management also notes on FY2025-FY2026 earnings calls that global cloud service providers/hyperscalers represent ~85-90% of mass-capacity nearline exabyte shipments.",
+  "key_risks": [
+    "Customer concentration and hyperscale capex cyclicality: one customer represented ~14% of FY2026 revenue, and loss or deferral of purchases by key cloud customers would materially impact revenue and cash flows.",
+    "Sole-source and limited-source component dependencies: STX relies on external sole or limited-source suppliers for magnetic recording heads/suspensions (e.g., TDK), spindle motors (e.g., Nidec), ASICs/preamplifiers, media substrates, NAND flash, and rare earth elements.",
+    "HAMR (Mozaic 3+/4+) ramp and yield execution: scaling next-generation nanophotonic laser-assisted recording heads and 7nm controllers carries technical yield, scrap, and warranty risks.",
+    "Duopoly pricing discipline and competitive threats: competition with Western Digital in nearline HDDs, potential capacity expansion by Toshiba, and encroachment from high-capacity QLC enterprise SSDs (e.g., SanDisk, Micron).",
+    "Manufacturing footprint concentration and trade/tariff exposure: critical wafer/head and drive assembly operations are concentrated in a limited number of facilities across Asia, the US, and Northern Ireland."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:46:12",
+    "seconds": 115
+  }
+}

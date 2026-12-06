@@ -1,0 +1,95 @@
+{
+  "ticker": "BESIY",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Intel is a named hybrid-bonding adopter for chiplet packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel expands advanced-packaging capex, then Besi hybrid-bonding orders rise within 2 quarters.",
+      "source": "Besi CMD 2025 and Q4 2025 results (filed on Euronext 2026-02-19)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AMD is a hybrid-bonding adopter (3D V-Cache).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD ramps stacked-cache products, then Besi hybrid bonding demand rises within 4 quarters.",
+      "source": "Besi CMD 2025 (Quartr summary)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Broadcom adopts hybrid bonding for AI XPU packaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom ships 3.5D volume, then Besi hybrid bonding orders rise within 4 quarters.",
+      "source": "Besi CMD 2025 (Quartr summary)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple named as a hybrid-bonding adopter in chiplet designs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands chiplet SoCs, then Besi hybrid bonding demand rises within 4 quarters.",
+      "source": "Besi CMD 2025 (Quartr summary)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Applied Materials bought about 9% of Besi in April 2025, runs a joint hybrid bonding Center of Excellence in Singapore (partnership expanded Jan 2026), and in Oct 2026 agreed to raise its stake to about 20% via an accelerated share purchase (subject to HSR); no board seat sought.",
+      "revenue_exposure": "Applied owns about 9%, rising toward about 20% of Besi shares",
+      "strength": "critical",
+      "hypothesis": "If Applied-Besi integrated systems reach production, then Besi orders accelerate within 4 quarters.",
+      "source": "Applied Materials press releases Apr 2025, Jan 2026 and 2026-10-26 (appliedmaterials.com); Bits&Chips",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Memory makers evaluate hybrid bonding for HBM; adoption expected 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HBM adopts hybrid bonding in 2027, then Besi HBM orders begin within 4 quarters.",
+      "source": "Besi Investor Day 2026 (Quartr): HBM hybrid bonding adoption expected 2027",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "KLIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kulicke & Soffa competes in advanced packaging bonders.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If K&S wins HBM TCB share, then Besi share falls within 4 quarters.",
+      "source": "Industry competition for TCB/die attach; no Besi filing citation",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Besi (Euronext BESI, ADR BESIY) files on Euronext, not EDGAR. 2025 revenue EUR591.3M (-2.7%), orders EUR685.0M (+16.8%), AI about 50% of orders; hybrid bonding customers rose from 15 (YE2025) to 21-23 by 2026. Customer percentages not disclosed in sources found; Applied Materials stake going from about 9% to about 20% (Oct 2026).",
+  "key_risks": [
+    "HBM hybrid bonding adoption delayed to 2027",
+    "Order lumpiness and concentration among a few chipmakers/OSATs",
+    "Applied Materials stake and strategic dependence",
+    "Cyclical packaging capex"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:44",
+    "revision": 2
+  }
+}

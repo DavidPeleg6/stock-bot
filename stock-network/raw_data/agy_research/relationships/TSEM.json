@@ -1,0 +1,173 @@
+{
+  "ticker": "TSEM",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "MRVL",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Manufactures Silicon Photonics (SiPho) photonic integrated circuits for Marvell's coherent optical modules, scaling into multi-million unit volume production for AI data center interconnects.",
+      "revenue_exposure": "unknown (part of TSEM SiPho segment targeting $1.1B annualized run rate by Q4 2026)",
+      "strength": "critical",
+      "hypothesis": "If MRVL cuts 800G/1.6T optical DSP and coherent module orders by more than 15%, then TSEM's SiPho wafer revenue growth will decelerate below guidance within 1-2 quarters.",
+      "source": "Tower Semiconductor Q2 2026 Earnings Call Transcript (August 4, 2026) & May 2026 SiPho Contract Announcement, https://ir.towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Collaborates with NVIDIA to scale 1.6T data center optical modules built on TSEM's SiPho platform for NVIDIA networking protocols, doubling per-lane data rates for AI clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVDA accelerates deployment of 1.6T optical interconnects in next-generation Spectrum-X/Quantum switches, then TSEM's 300mm SiPho wafer shipments will beat consensus volume estimates within 2-3 quarters.",
+      "source": "Tower Semiconductor Press Release / SEC Filing (February 2026), https://towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Provides 300mm RFSOI and SiGe foundry manufacturing for Broadcom's Wi-Fi 7 RF front-end modules and high-performance networking/connectivity ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AVGO experiences a 10%+ inventory correction in wireless or broadband RF front-end demand, then TSEM's RF mobile and infrastructure wafer utilization will decline within 1-2 quarters.",
+      "source": "Tower Semiconductor & Broadcom Volume Production Announcement (late 2024) and 2025-2026 industry disclosures, https://towersemi.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Co-operates the Agrate R3 300mm semiconductor fab in Italy with STMicroelectronics, sharing high-volume capacity for analog, smart power (BCD), and mixed-signal chips.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM reduces 300mm automotive and industrial wafer loadings at Agrate due to end-market weakness, then TSEM's European fab fixed-cost absorption and gross margins will face pressure within 1-2 quarters.",
+      "source": "Tower Semiconductor FY2025 Form 20-F (filed April 30, 2026) & Agrate R3 Fab Disclosures, https://towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "Entered a 300mm capacity corridor agreement at Intel's Fab 11X in New Mexico (up to $300M TSEM equipment investment), which entered arbitration in early 2026 after Intel indicated it would not perform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the INTC Fab 11X arbitration concludes without restoring U.S. 300mm capacity access, then TSEM will incur higher capex at Fab 7 in Japan to meet 2027-2028 customer commitments within 2-4 quarters.",
+      "source": "Tower Semiconductor Early 2026 Financial Disclosures / TechTime News & SEC Filings (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Closest pure-play specialty foundry peer competing directly with TSEM in feature-rich RFSOI, SiGe, power management, and automotive/industrial mixed-signal platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GFS aggressively discounts 200mm/300mm RFSOI and SiGe wafer pricing during an analog downturn, then TSEM's non-SiPho foundry ASPs and gross margins will compress within 2 quarters.",
+      "source": "Counterpoint Research & Industry Foundry Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant global pure-play foundry (~70-75% share) that overlaps with TSEM in mature specialty analog, RF, and power nodes despite focusing primarily on leading-edge digital logic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSM expands specialty analog and silicon photonics capacity at aggressive pricing for tier-1 optical customers, then TSEM's SiPho market share and 2027-2029 pricing power will face headwinds within 3-4 quarters.",
+      "source": "Counterpoint Research Global Foundry Share Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDNS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies EDA software and Virtuoso/OpenLight PDK design enablement flows required for TSEM customers to design and tape out RF, analog, and PH18DA SiPho chips.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CDNS delays certification of next-generation 1.6T/3.2T photonic PDKs on TSEM's processes, then TSEM customer tape-out timelines will slip by 1-2 quarters.",
+      "source": "Tower Semiconductor & OpenLight/Cadence PDK Announcement (2025-2026), https://towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNPS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides EDA design tools and physical IP integrated with TSEM's analog, CIS, RF, and PH18 silicon photonics platforms to enable first-pass silicon success.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SNPS raises enterprise EDA and IP licensing fees for specialty foundry flows, then TSEM's R&D and design-enablement operating expenses will increase modestly within 2-4 quarters.",
+      "source": "Synopsys & Tower Semiconductor Design Flow Disclosures (2025-2026), https://www.synopsys.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Signed an expanded multi-year SiGe capacity agreement in October 2026 (building on a 20-year partnership) where Semtech invests for dedicated capacity to scale 800G/1.6T/3.2T AI data center optical ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SMTC's CopperEdge and FiberEdge AI data center optical driver shipments miss 2027 growth targets, then TSEM's dedicated SiGe capacity utilization will underperform expectations within 1-2 quarters.",
+      "source": "Tower Semiconductor & Semtech Press Release (October 2026), https://towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Manufactures silicon photonics chips for Coherent's high-speed optical transceivers, including 400G-per-lane modulator demonstrations for next-generation AI data center networks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If COHR shifts a higher mix of 800G/1.6T transceiver production away from SiPho to EML lasers due to supply or cost shifts, then TSEM's SiPho wafer demand from COHR will soften within 2 quarters.",
+      "source": "Tower Semiconductor & Coherent Collaboration Disclosures (2025-2026), https://towersemi.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KEYS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Certified Keysight's ADS Photonic Designer for TSEM's PH18 SiPho PDK in November 2026, enabling unified electronic-photonic co-simulation for 1600G+ optical links.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KEYS ADS Photonic Designer adoption accelerates among optical transceiver designers, then TSEM will convert more PH18 SiPho design wins into volume wafer orders within 2-4 quarters.",
+      "source": "Keysight Technologies & Tower Semiconductor Press Release (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major Taiwan-based pure-play foundry (~4% market share) competing with TSEM in 28nm+ mature logic, specialty connectivity, and power management wafer manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UMC experiences excess 28nm-65nm capacity and lowers mature-node wafer pricing, then TSEM's non-differentiated legacy analog and power lines will face margin compression within 2 quarters.",
+      "source": "Counterpoint Research & Industry Foundry Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SKYT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "U.S.-based pure-play specialty foundry competing with TSEM in domestic U.S. manufacturing, defense/aerospace contracts, and customized analog/MEMS development.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SKYT wins major U.S. defense or domestic specialty analog foundry awards previously targeted by TSEM's Newport Beach or San Antonio fabs, then TSEM's U.S. aerospace/defense revenue growth will slow within 3-4 quarters.",
+      "source": "Industry Specialty Foundry Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per TSEM's FY2025 Form 20-F (filed April 30, 2026), Nuvoton Technology Corporation Japan (NTCJ, its 49% partner in the TPSCo Japan JV) accounted for 11% of total revenue in FY2025 (down from 13% in FY2024). No other single customer exceeded the 10% disclosure threshold, and geographic revenue was diversified (~42% US, ~39% Asia ex-Japan, ~13% Japan, ~6% Europe). However, growth is increasingly concentrated in AI data center Silicon Photonics (SiPho) and SiGe, with TSEM announcing $1.3B in 2027 SiPho contracts backed by $290M in customer prepayments (May 2026) and targeting a $1.1B annualized SiPho run rate by Q4 2026.",
+  "key_risks": [
+    "Geopolitical and operational exposure in Israel, where corporate HQ, R&D, and major fabs (Migdal Haemek) face regional conflict, logistics disruption, and IDF reserve call-up risks (FY2025 Form 20-F).",
+    "Arbitration and capacity execution risk from the early-2026 dispute over Intel's Fab 11X 300mm capacity corridor in New Mexico, forcing TSEM to shift lines to Fab 7 in Japan.",
+    "Restructuring execution and regulatory approval risk on the March 2026 TPSCo carve-out agreement with Nuvoton (slated to close around April 1, 2027), under which TSEM takes 100% of the 12-inch Uozu fab (Fab 7) and NTCJ takes the 8-inch Tonami fab.",
+    "High capex and single/limited-source wafer fab equipment lead-time bottlenecks (12-18+ months) while scaling to meet $1.3B in 2027 SiPho commitments.",
+    "Semiconductor industry cyclicality and heavy reliance on sustained AI data center optical networking demand (800G/1.6T/3.2T SiPho and SiGe)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T17:16:32",
+    "seconds": 101
+  }
+}

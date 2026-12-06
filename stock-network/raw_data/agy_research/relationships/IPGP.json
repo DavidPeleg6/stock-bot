@@ -1,0 +1,61 @@
+{
+  "ticker": "IPGP",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Coherent as a materials-processing laser competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Coherent gains share in industrial fiber lasers, then IPG materials-processing revenue declines YoY within 4 quarters.",
+      "source": "IPG Photonics FY2025 10-K (accession 0001111928-26-000040; 10-K/A filed 2026-03-06) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names Lumentum as a competitor in high-power lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum expands industrial laser sales, then IPG high-power CW pricing weakens within 4 quarters.",
+      "source": "IPG Photonics FY2025 10-K (accession 0001111928-26-000040; 10-K/A filed 2026-03-06) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MKSI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names MKS Instruments as a competitor (Spectra-Physics/Newport lasers).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MKS gains in precision/ultrafast lasers, then IPG ultrafast revenue growth lags within 4 quarters.",
+      "source": "IPG Photonics FY2025 10-K (accession 0001111928-26-000040; 10-K/A filed 2026-03-06) (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LASR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "10-K names nLight as a competitor in high-power fiber lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If nLight wins industrial fiber share, then IPG CW revenue falls within 4 quarters.",
+      "source": "IPG Photonics FY2025 10-K (accession 0001111928-26-000040; 10-K/A filed 2026-03-06) (competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "IPG sells to thousands of OEMs, integrators and end users; no customer named. China ~29% of sales and local rivals Raycus, Maxphotonics, JPT, Wuhan Raycus pressure pricing (High Power CW segment -7% to $309M in 2025). Trumpf (private) and Laserline are named competitors without US tickers. The filing tool returned only the 10-K/A, so details come from the 10-K via search.",
+  "key_risks": [
+    "China price competition",
+    "Industrial and EV battery capex cycles",
+    "Tariffs",
+    "Patent litigation risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:57:01"
+  }
+}

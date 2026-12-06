@@ -1,0 +1,150 @@
+{
+  "ticker": "KLAC",
+  "as_of": "2026-12-04",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "KLA supplies broadband plasma wafer inspection, e-beam review, and overlay metrology systems essential for yield management on TSMC's leading-edge logic and advanced packaging nodes.",
+      "revenue_exposure": "~19% of KLAC revenue (FY2026 Form 10-K, filed August 6, 2026)",
+      "strength": "critical",
+      "hypothesis": "If TSMC cuts its annual wafer fab equipment capital expenditure guidance by more than 10%, then KLA's Semiconductor Process Control segment revenue will decline sequentially within two quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "KLA provides defect inspection, reticle inspection, and metrology tools required to stabilize yields on Intel Foundry's Intel 18A and upcoming 14A RibbonFET/PowerVia nodes.",
+      "revenue_exposure": "unknown (below 10% KLAC revenue threshold in FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Intel Foundry delays high-volume manufacturing ramp or cancels external fab expansions for Intel 18A/14A, then KLA's foundry/logic process control bookings will decelerate within two to three quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K (filed August 6, 2026); Intel Foundry & industry process control reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "KLA supplies front-end wafer inspection and advanced packaging metrology equipment used by Micron to control defects in DRAM, NAND, and HBM3E/HBM4 production.",
+      "revenue_exposure": "unknown (below 10% KLAC revenue threshold in FY2026 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Micron increases annual HBM and DRAM wafer fab capital expenditures by 15% or more, then KLA's memory process control system shipments will increase within two quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K (filed August 6, 2026); S&P Global & semiconductor industry reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASX",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "KLA supplies wafer-level packaging inspection and IC component inspection systems (such as Kronos and ICOS) to ASE Technology for CoWoS and FOCoS advanced packaging lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ASE Technology increases advanced packaging capital expenditures for fan-out and 2.5D assembly by over 20%, then KLA's advanced packaging process control revenue will grow faster than its core WFE revenue within two to three quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K (filed August 6, 2026); 3DInCites & Yole Group OSAT reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMKR",
+      "direction": "supplies_to",
+      "type": "packaging",
+      "what": "KLA provides backend metrology and wafer-level defect inspection tools supporting Amkor's 2.5D/HDFO packaging lines and greenfield Arizona facility ramp.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amkor accelerates equipment installation at its Arizona advanced packaging facility, then KLA will record higher ICOS and wafer-level packaging tool orders within two quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K (filed August 6, 2026); Amkor Technology & industry reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "ASML competes directly with KLA in optical overlay metrology (YieldStar) and e-beam wafer inspection (HMI) systems for leading-edge lithography process control.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ASML gains share in e-beam inspection and computational metrology bundled with EUV/High-NA EUV scanners, then KLA's metrology and e-beam market share will face margin or share compression within four quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K, Item 1 Competition (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "KLA integrates NVIDIA CUDA-X accelerated computing libraries and GPU kernels into its wafer inspection and defect-review workflows to enable AI-defined fab yield optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA releases next-generation CUDA-X lithography and inspection acceleration libraries adopted by leading foundries, then KLA will shorten software-driven tool qualification cycles for AI chipmakers within two to four quarters.",
+      "source": "NVIDIA & KLA ecosystem announcements at SEMICON West / SEMICON Taiwan (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Applied Materials is KLA's largest diversified competitor in semiconductor process control, competing in e-beam inspection, defect review, and metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Applied Materials introduces a breakthrough cold-field-emission e-beam inspection tool that wins leading-edge foundry qualifications, then KLA's process control market share will decline within four quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K, Item 1 Competition (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ONTO",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Onto Innovation competes directly with KLA in macro-defect inspection, 3D integration metrology, and advanced packaging process control.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Onto Innovation wins primary process-of-record qualification for HBM4 hybrid bonding metrology at major memory makers, then KLA's advanced packaging inspection growth rate will moderate within three quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K, Item 1 Competition (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAMT",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Camtek competes with KLA in 2D and 3D surface inspection and bump metrology for backend advanced packaging and HBM lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Camtek's Eagle/Hawk inspection platforms capture incremental OSAT orders for CoWoS and HBM4, then KLA's share of backend packaging inspection will face pricing pressure within two to three quarters.",
+      "source": "Industry process control market share & OSAT inspection reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MKSI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "MKS Instruments supplies precision vacuum, power delivery, RF/plasma, and photonics subsystems integrated into KLA's semiconductor process control tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MKS Instruments experiences supply constraints or lead-time extensions in precision vacuum and photonics subsystems, then KLA's wafer inspection tool shipment lead times will lengthen within one to two quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K Risk Factors & semiconductor equipment supply chain disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Coherent Corp. supplies specialized industrial lasers, optical assemblies, and photonics components critical to KLA's optical wafer and reticle inspection systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent Corp. faces manufacturing bottlenecks in deep-UV or specialty optical laser components, then KLA's broadband plasma optical inspection tool deliveries will be delayed within one to two quarters.",
+      "source": "KLA Corporation FY2026 Form 10-K Risk Factors & semiconductor equipment supply chain disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per KLA Corporation's FY2026 Form 10-K (fiscal year ended June 30, 2026; total revenue $13.58 billion), Taiwan Semiconductor Manufacturing Company Limited (TSMC) was the only individual customer accounting for more than 10% of total revenues, representing approximately 19% of KLAC total revenue in both FY2026 and FY2025. Geographically, China remained KLA's largest single region at approximately 30% (29.81%) of FY2026 revenue, down from 33% in FY2025 and 43% in FY2024 due to U.S. export controls.",
+  "key_risks": [
+    "High customer concentration with TSMC (~19% of FY2026 revenue) and exposure to leading-edge foundry/memory capex cyclicality.",
+    "Tightening U.S. BIS export controls and trade restrictions targeting China (which fell from 43% of revenue in FY2024 to ~30% in FY2026) and potential acceleration of domestic Chinese process-control competitors.",
+    "Reliance on single-source or limited-source suppliers for proprietary optical, laser, vacuum, and precision sub-assemblies.",
+    "Intensifying competition in advanced packaging inspection and e-beam/optical metrology from Applied Materials, ASML, Onto Innovation, Lasertec, and Camtek."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-04T16:58:36",
+    "seconds": 96
+  }
+}

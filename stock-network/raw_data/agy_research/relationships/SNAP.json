@@ -1,0 +1,95 @@
+{
+  "ticker": "SNAP",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud (with AWS) supplies the vast majority of Snap's computing, storage and bandwidth; Alphabet (YouTube) also competes for users and ad budgets.",
+      "revenue_exposure": "unknown (Snap hosting spend is a cost of revenue; not a disclosed % of Google Cloud revenue)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud has a prolonged outage or reprices, then Snap cost of revenue rises 100+ bps or DAU drops within 1-2 quarters.",
+      "source": "Snap 10-K filed 2026-02-05 (risk factor: reliance on Google Cloud and AWS; competitors list includes Alphabet)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS, alongside Google Cloud, runs the vast majority of Snap's infrastructure; systems not fully redundant across the two.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a major regional outage, then Snapchat availability degrades the same quarter.",
+      "source": "Snap 10-K filed 2026-02-05 (risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Facebook/Instagram/Threads/WhatsApp compete for users, engagement and ad budgets (named in 10-K).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Meta's ad pricing falls 10%+, then Snap ARPU growth slows within 2 quarters.",
+      "source": "Snap 10-K filed 2026-02-05 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple is both a named competitor and the iOS platform whose ATT privacy changes hurt Snap ad measurement and pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Apple tightens ad-tracking or app-store policy, then Snap ad revenue growth falls 3+ points within 2 quarters.",
+      "source": "Snap 10-K filed 2026-02-05 (competition; iOS change risk factor)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pinterest named as a competitor for ad budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pinterest ARPU growth exceeds Snap's by 5+ points, then Snap loses digital ad share within 4 quarters.",
+      "source": "Snap 10-K filed 2026-02-05 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Snapdragon XR platform powers Spectacles/Specs AR glasses (multi-year Snap-Qualcomm collaboration).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Specs consumer launch slips, then Qualcomm XR volume from Snap slips within 2 quarters.",
+      "source": "Snap/Qualcomm announcement (Sep 2024); Snap Q4 2025 release on Specs launch in 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RDDT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Reddit named as a competitor for engagement and ad dollars (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Reddit gains US teen/young adult time share, then Snap NA DAU growth slows within 4 quarters.",
+      "source": "Snap 10-K filed 2026-02-05 (competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No advertiser concentration disclosed. FY2025 revenue $5.93B (+11%). Nov-2025 Perplexity deal: Perplexity (private, not tradable) to pay Snap $400M cash+equity to integrate AI search from 2026 (Bloomberg/TechCrunch 2025-11-05/06). Hosting is Google Cloud plus AWS.",
+  "key_risks": [
+    "Cloud reliance on Google Cloud and AWS",
+    "Apple/Google mobile platform policy",
+    "Ad competition from Meta/Google",
+    "Specs/AR spend",
+    "Regulatory/teen safety"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:55:29"
+  }
+}

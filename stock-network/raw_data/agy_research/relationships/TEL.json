@@ -1,0 +1,172 @@
+{
+  "ticker": "TEL",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Signal and power connectivity for AI data center and AI edge (GPU-to-GPU, rack/backplane); management says AI design wins are mainly with hyperscalers and 'semi players' and does not name NVIDIA, so the link is inferred from DDN scope.",
+      "revenue_exposure": "DDN >$3B (~15% of ~$19.9B FY2026 sales, all customers); AI sales >$900M in FY2025 (~5% of FY2025 $17.3B)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's rack-scale AI shipments slip 1+ quarter, then TEL Digital Data Networks sales growth falls below 30% YoY within 2 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool); TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (DDN described for AI data center ecosystem)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler custom-silicon/AI rack connectivity; hyperscalers are the main AI customers per management, not named individually.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS raises 2027 capex guidance by 15%+, then TEL guides FY2027 DDN growth above its '>$1B' increment within 2 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool) (hyperscaler commentary, no names)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler AI data center connectivity; inferred from 'hyperscaler' commentary, not named.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft cuts data center capex 10%+, then TEL DDN orders growth falls below 20% YoY within 2 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler with custom TPUs; management cites 'hyperscalers that have their custom TPUs and GPUs' as the AI growth driver (unnamed).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google raises TPU deployment plans, then TEL DDN revenue growth exceeds 50% YoY within 3 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hyperscaler AI cluster buyer; inferred, not named by TE.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta guides capex below prior outlook, then TEL DDN guide is trimmed within 2 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Custom-ASIC (XPU) platforms built by Broadcom for hyperscalers use high-speed interconnect; inferred from 'custom TPUs and GPUs' remark.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AVGO custom AI revenue grows 60%+ YoY, then TEL DDN growth stays above 40% within 3 quarters.",
+      "source": "TE FQ4 FY2026 results release (2026-10-28) and FY2025 Q4 earnings call transcript (Motley Fool)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in both TE segments (Transportation and Industrial), and the main rival in AI data center interconnect.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amphenol reports IT datacom revenue growth above 80% YoY while TEL DDN grows slower, then TEL's AI interconnect share is falling, visible within 2 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named Industrial Solutions competitor (energy/utility and electrical connection).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hubbell grows utility T&D sales 10%+ while TEL Energy grows below 5%, then TEL is losing grid share within 4 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sensata is a named Transportation Solutions competitor in sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sensata wins a major EV sensor platform from a top-5 OEM, then TEL Sensors sales growth trails the segment within 4 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Overlap in data center power connection/distribution; not named in TE's list.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ETN data center orders grow >40% YoY, then TEL Industrial Energy/DC power growth remains above 10% (shared AI power tailwind) within 4 quarters.",
+      "source": "Industry coverage; TE FQ4 FY2026 commentary on liquid busbars/power",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Power/thermal connectors and busbars for data center power and cooling vendors; inferred, not named.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscale capex guidance is cut 10%+, then TEL Industrial Solutions growth drops below 10% within 2 quarters.",
+      "source": "TE call commentary on power products (liquid busbars)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Energy segment (19% of Industrial) serves utilities, OEMs and EPCs for the grid; grid-equipment OEMs plausible customers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If grid capex orders at GEV rise 20%+, then TEL Energy segment sales growth exceeds 10% within 4 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (Energy sub-segment description)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Automotive is 41% of FY2025 sales (75% of Transportation); EV OEMs including Tesla plausible but no OEM is named.",
+      "revenue_exposure": "Auto ~41% of FY2025 sales; no single customer significant (10-K)",
+      "strength": "weak",
+      "hypothesis": "If global EV production grows below 5%, then TEL Transportation organic growth falls below 3% within 2 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497) (no single customer significant)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Honeywell is named as a Transportation Solutions competitor (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Honeywell divests sensing assets, then TEL Sensors share rises within 4 quarters.",
+      "source": "TE Connectivity 10-K FY2026 (filed 2026-11-09, SEC acc. 0001104659-26-124497)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "10-K FY2026: no single customer accounted for a significant amount of net sales in FY2026, 2025 or 2024. ~70% direct sales. FY2025: ~41% of sales to automotive and ~13% to digital data networks; DDN is 32% of Industrial Solutions segment sales in FY2026 and >$3B of revenue (AI sales >$900M in FY2025, tripled). Hyperscaler customers are not named.",
+  "key_risks": [
+    "AI/hyperscaler capex concentration in DDN",
+    "Auto production/EV demand and tariffs",
+    "Copper, gold, silver and other metals input costs (10-K)",
+    "Competition from Amphenol in AI interconnect",
+    "Hyperscaler counterparty links are inferred (management names no customers)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:56:47"
+  }
+}

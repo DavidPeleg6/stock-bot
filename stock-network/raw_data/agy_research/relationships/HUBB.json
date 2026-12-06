@@ -1,0 +1,72 @@
+{
+  "ticker": "HUBB",
+  "as_of": "2026-12-05",
+  "relationships": [
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor across electrical products, utility and data center power distribution; named as a primary Hubbell competitor by third-party profiles (the 10-K itself names no competitors).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton raises electrical backlog guidance, then Hubbell Electrical Solutions organic growth is within +/-3 pts of Eaton's Americas electrical growth over the next 2 quarters.",
+      "source": "Hubbell 10-K filed 2026-02-12 (competition is generic); third-party competitor profiles (koalagains, growthsharematrix 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in commercial wiring devices and digital energy platforms (third-party profiles).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Schneider gains North American wiring-device share, then Hubbell Electrical Solutions growth lags the segment peer average by 2+ pts within 4 quarters.",
+      "source": "Third-party competitor profiles 2026 (growthsharematrix); Hubbell 10-K competition section is generic",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Key rival in grid automation and high-voltage/utility equipment (third-party profiles).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABB grid automation orders accelerate faster than Hubbell Utility Solutions orders for 2 quarters, then Hubbell loses utility T&D share within 4 quarters.",
+      "source": "Third-party competitor profiles 2026; Hubbell 10-K Item 1",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Peer in electrical connectors, enclosures and data center power; listed with Hubbell in competitor analyses.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If nVent organic growth exceeds Hubbell Electrical Solutions growth by 10+ pts for 2 quarters, then Hubbell is under-indexed to data center demand.",
+      "source": "Third-party competitor analysis 2026 (koalagains); company 10-Ks",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LGRDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in wiring devices and data center power distribution; named as a primary competitor in third-party profiles (outside universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Legrand organic growth in North America beats Hubbell's for 2 quarters, then Hubbell wiring-device share loss is indicated.",
+      "source": "Third-party competitor profiles 2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Hubbell 2025 net sales were $5.84B; Utility Solutions $3.67B (63%). The 10-K (filed 2026-02-12) says Hubbell is not dependent on a single customer but its top ten customers account for approximately 42% of net sales; they are not named (customers are mainly electrical distributors, wholesalers, electric utilities, OEMs, contractors, telecoms and retail). No named distributor or hyperscaler relationship found. DMC Power was acquired Oct 2025 (private).",
+  "key_risks": [
+    "Top-ten customers about 42% of sales, unnamed",
+    "Utility purchase variability",
+    "Raw material and tariff costs",
+    "Counterparty links rest on third-party profiles, since the 10-K names no competitors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent)",
+    "researched_at": "2026-12-05T00:53:57"
+  }
+}
