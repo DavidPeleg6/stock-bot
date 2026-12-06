@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock bot architecture</title>
+<style>
+  :root{
+    --bg:#f7f6f2; --panel:#ffffff; --ink:#1d1d1b; --muted:#6b6a64; --line:#dcd9cf;
+    --claude:#c96442; --agy:#2f6fb3; --hermes:#5a7d3a; --obs:#7b5ea7; --data:#8a7a55;
+    --claude-bg:#fbeee8; --agy-bg:#e8f0fa; --hermes-bg:#eef4e6; --obs-bg:#f2edf8; --data-bg:#f4f0e6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#181816; --panel:#22221f; --ink:#ecebe6; --muted:#a3a199; --line:#3a3934;
+      --claude-bg:#3a2a22; --agy-bg:#1f2c3d; --hermes-bg:#26301d; --obs-bg:#2e2638; --data-bg:#302b20;
+      --claude:#e08a68; --agy:#79a9e0; --hermes:#9cc46f; --obs:#b69ae0; --data:#cdb98a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+  h1{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+  h2{font-size:19px;margin:44px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  p.lead{color:var(--muted);margin:0 0 8px;max-width:760px}
+  .note{font-size:13px;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;border-top:4px solid var(--c)}
+  .card h3{margin:0 0 4px;font-size:15px}
+  .card .who{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .card ul{margin:0;padding-left:18px}
+  .card li{margin:2px 0}
+  .claude{--c:var(--claude)} .agy{--c:var(--agy)} .hermes{--c:var(--hermes)} .obs{--c:var(--obs)} .data{--c:var(--data)}
+  svg{width:100%;height:auto;display:block}
+  .diagram{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+  svg text{fill:var(--ink);font-family:system-ui,"Segoe UI",sans-serif}
+  svg .sub{fill:var(--muted);font-size:11px}
+  svg .box{stroke-width:1.5}
+  svg .arrow{stroke:var(--muted);stroke-width:1.4;fill:none}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+  th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--c);color:var(--c);white-space:nowrap}
+  code{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:12.5px;background:var(--data-bg);padding:1px 5px;border-radius:4px}
+  .rules li{margin:6px 0}
+  .paused{opacity:.6}
+</style>
+</head>
+<body>
+<main>
+  <h1>Stock bot architecture</h1>
+  <p class="lead">A simulated $30,000, 12-position monthly portfolio picked from a tech supply-chain graph of ~200 companies.
+  Each month it estimates which stocks are most likely to rise over the next month, tracks them daily, then learns from the result.
+  Nothing here places real trades.</p>
+  <p class="note">Snapshot of the live setup on 2026-12-06. Paths are those of the original machine.</p>
+
+  <h2>Who does what</h2>
+  <div class="grid">
+    <div class="card claude"><h3>Claude Code</h3><div class="who">orchestrator, owns code and decisions</div>
+      <ul><li>Writes and maintains <code>collectors/</code>, <code>engine/</code>, <code>ops/</code></li>
+      <li>Daily 06:00 task: verifies and corrects Stocky's note additions</li>
+      <li>Wednesday 03:00 task: +100 supply-chain companies per week toward 1,000</li>
+      <li>Uses Sonnet subagents for research</li></ul></div>
+    <div class="card agy"><h3>agy (Gemini)</h3><div class="who">reasoning inside the pipeline</div>
+      <ul><li>Reviews the top candidates before the plan is sized</li>
+      <li>Monthly learner: why picks won or lost</li>
+      <li>Relationship research, link discovery and maintenance</li>
+      <li>Classical (fundamental) narratives</li></ul></div>
+    <div class="card hermes"><h3>Hermes Agent, profile stocky</h3><div class="who">scheduler and messenger, enrichment only</div>
+      <ul><li>Runs script-only cron jobs that call <code>ops/cron_entry.py</code> and delivers their reports</li>
+      <li>Every 20 min: appends dated, sourced facts to company notes</li>
+      <li>Answers questions about the plan from the files</li>
+      <li>Local model: Qwen3.6-35B-A3B on llama.cpp</li></ul></div>
+    <div class="card obs"><h3>Obsidian vault</h3><div class="who">human-readable output</div>
+      <ul><li>One note per company: supply-chain deep dive, classical analysis, signals</li>
+      <li>Generated blocks between <code>stocknet:begin/end</code> markers</li>
+      <li>Stocky and David write only under <code>## Stocky notes</code></li>
+      <li>Zipped weekly by a Hermes job</li></ul></div>
+  </div>
+
+  <h2>Data flow</h2>
+  <div class="diagram">
+  <svg viewBox="0 0 1000 470" role="img" aria-label="Data flow from sources through collectors, graph, engine, outputs">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+    <!-- column labels -->
+    <text x="80" y="22" text-anchor="middle" class="sub">SOURCES</text>
+    <text x="290" y="22" text-anchor="middle" class="sub">1-2 COLLECTORS</text>
+    <text x="500" y="22" text-anchor="middle" class="sub">3 GRAPH + FEATURES</text>
+    <text x="710" y="22" text-anchor="middle" class="sub">3-6 ENGINE</text>
+    <text x="910" y="22" text-anchor="middle" class="sub">OUTPUTS</text>
+
+    <g><rect class="box" x="10" y="40" width="140" height="50" rx="8" fill="var(--data-bg)" stroke="var(--data)"/><text x="80" y="62" text-anchor="middle" font-size="13">yfinance</text><text x="80" y="78" text-anchor="middle" class="sub">prices, info, news</text></g>
+    <g><rect class="box" x="10" y="105" width="140" height="50" rx="8" fill="var(--data-bg)" stroke="var(--data)"/><text x="80" y="127" text-anchor="middle" font-size="13">SEC EDGAR</text><text x="80" y="143" text-anchor="middle" class="sub">10-K, 8-K, Form 4</text></g>
+    <g><rect class="box" x="10" y="170" width="140" height="50" rx="8" fill="var(--agy-bg)" stroke="var(--agy)"/><text x="80" y="192" text-anchor="middle" font-size="13">agy research</text><text x="80" y="208" text-anchor="middle" class="sub">relationships</text></g>
+    <g><rect class="box" x="10" y="235" width="140" height="50" rx="8" fill="var(--claude-bg)" stroke="var(--claude)"/><text x="80" y="257" text-anchor="middle" font-size="13">Sonnet subagents</text><text x="80" y="273" text-anchor="middle" class="sub">new-company research</text></g>
+
+    <g><rect class="box" x="210" y="40" width="160" height="60" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="290" y="64" text-anchor="middle" font-size="13">prices, correlations</text><text x="290" y="82" text-anchor="middle" class="sub">refresh_prices, correlations</text></g>
+    <g><rect class="box" x="210" y="112" width="160" height="60" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="290" y="136" text-anchor="middle" font-size="13">signals → status.json</text><text x="290" y="154" text-anchor="middle" class="sub">analyst, momentum, events</text></g>
+    <g><rect class="box" x="210" y="184" width="160" height="60" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="290" y="208" text-anchor="middle" font-size="13">fundamentals</text><text x="290" y="226" text-anchor="middle" class="sub">ratios, DCF, classical</text></g>
+    <g><rect class="box" x="210" y="256" width="160" height="60" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="290" y="280" text-anchor="middle" font-size="13">universe</text><text x="290" y="298" text-anchor="middle" class="sub">expand_universe, radar</text></g>
+
+    <g><rect class="box" x="420" y="70" width="160" height="70" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="500" y="98" text-anchor="middle" font-size="13">graph.json</text><text x="500" y="116" text-anchor="middle" class="sub">suppliers, customers,</text><text x="500" y="130" text-anchor="middle" class="sub">competitors, partners</text></g>
+    <g><rect class="box" x="420" y="170" width="160" height="70" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="500" y="198" text-anchor="middle" font-size="13">features</text><text x="500" y="216" text-anchor="middle" class="sub">upside, momentum 12-1,</text><text x="500" y="230" text-anchor="middle" class="sub">customer spillover, quality</text></g>
+
+    <g><rect class="box" x="630" y="40" width="160" height="78" rx="8" fill="var(--claude-bg)" stroke="var(--claude)"/><text x="710" y="64" text-anchor="middle" font-size="13">recommend.py</text><text x="710" y="82" text-anchor="middle" class="sub">top 15 → agy review →</text><text x="710" y="96" text-anchor="middle" class="sub">12 picks, Black-Litterman</text><text x="710" y="110" text-anchor="middle" class="sub">the only allocator</text></g>
+    <g><rect class="box" x="630" y="132" width="160" height="50" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="710" y="154" text-anchor="middle" font-size="13">track.py</text><text x="710" y="170" text-anchor="middle" class="sub">daily mark-to-market</text></g>
+    <g><rect class="box" x="630" y="196" width="160" height="58" rx="8" fill="var(--agy-bg)" stroke="var(--agy)"/><text x="710" y="220" text-anchor="middle" font-size="13">learn.py</text><text x="710" y="238" text-anchor="middle" class="sub">signal IC + agy causes →</text><text x="710" y="250" text-anchor="middle" class="sub">bounded weight changes</text></g>
+    <g><rect class="box" x="630" y="268" width="160" height="48" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="710" y="290" text-anchor="middle" font-size="13">archive.py</text><text x="710" y="306" text-anchor="middle" class="sub">ledger, equity curve</text></g>
+
+    <g><rect class="box" x="840" y="40" width="150" height="58" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="915" y="64" text-anchor="middle" font-size="13">current.json</text><text x="915" y="82" text-anchor="middle" class="sub">monthly plan + .md</text></g>
+    <g><rect class="box" x="840" y="112" width="150" height="58" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="915" y="136" text-anchor="middle" font-size="13">reports/index.html</text><text x="915" y="154" text-anchor="middle" class="sub">dashboard</text></g>
+    <g><rect class="box" x="840" y="184" width="150" height="58" rx="8" fill="var(--obs-bg)" stroke="var(--obs)"/><text x="915" y="208" text-anchor="middle" font-size="13">Obsidian notes</text><text x="915" y="226" text-anchor="middle" class="sub">build_obsidian.py</text></g>
+    <g><rect class="box" x="840" y="256" width="150" height="58" rx="8" fill="var(--hermes-bg)" stroke="var(--hermes)"/><text x="915" y="280" text-anchor="middle" font-size="13">Hermes messages</text><text x="915" y="298" text-anchor="middle" class="sub">alerts, reports</text></g>
+
+    <path class="arrow" d="M150 65 H210" marker-end="url(#ah)"/>
+    <path class="arrow" d="M150 130 H180 V142 H210" marker-end="url(#ah)"/>
+    <path class="arrow" d="M150 195 H180 V105 H420" marker-end="url(#ah)"/>
+    <path class="arrow" d="M150 260 H190 V286 H210" marker-end="url(#ah)"/>
+    <path class="arrow" d="M370 70 H395 V95 H420" marker-end="url(#ah)"/>
+    <path class="arrow" d="M370 142 H395 V200 H420" marker-end="url(#ah)"/>
+    <path class="arrow" d="M370 214 H420" marker-end="url(#ah)"/>
+    <path class="arrow" d="M580 105 H605 V70 H630" marker-end="url(#ah)"/>
+    <path class="arrow" d="M580 205 H605 V90 H630" marker-end="url(#ah)"/>
+    <path class="arrow" d="M710 118 V132" marker-end="url(#ah)"/>
+    <path class="arrow" d="M710 182 V196" marker-end="url(#ah)"/>
+    <path class="arrow" d="M710 254 V268" marker-end="url(#ah)"/>
+    <path class="arrow" d="M790 70 H840" marker-end="url(#ah)"/>
+    <path class="arrow" d="M790 157 H815 V141 H840" marker-end="url(#ah)"/>
+    <path class="arrow" d="M790 157 H815 V213 H840" marker-end="url(#ah)"/>
+    <path class="arrow" d="M790 157 H815 V285 H840" marker-end="url(#ah)"/>
+
+    <!-- feedback loop -->
+    <path class="arrow" d="M630 225 H600 V340 H500 V240" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+    <text x="510" y="358" class="sub">model_config.json weights feed next month's features</text>
+
+    <!-- enrichment loop -->
+    <rect class="box" x="210" y="380" width="580" height="70" rx="8" fill="var(--hermes-bg)" stroke="var(--hermes)"/>
+    <text x="500" y="404" text-anchor="middle" font-size="13">Enrichment loop</text>
+    <text x="500" y="422" text-anchor="middle" class="sub">Stocky appends "### New data collected — date" with sources every 20 min →</text>
+    <text x="500" y="438" text-anchor="middle" class="sub">Claude's 06:00 task verifies each fact, rewrites or drops it, queues new supply-chain links for Wednesday's expansion</text>
+    <path class="arrow" d="M915 314 V415 H790" marker-end="url(#ah)"/>
+    <path class="arrow" d="M210 415 H120 V285" marker-end="url(#ah)"/>
+  </svg>
+  </div>
+
+  <h2>Schedule (local time, UTC+2 on the original machine)</h2>
+  <table>
+    <tr><th>When</th><th>What</th><th>Runs on</th><th>Entry point</th></tr>
+    <tr><td>Every 20 min</td><td>Enrichment of 5 notes (append only, sourced)</td><td><span class="tag hermes">Hermes stocky</span></td><td>agent + <code>stock-analysis</code> skill</td></tr>
+    <tr><td>Daily 06:00</td><td>Verify and correct Stocky's additions; queue link proposals</td><td><span class="tag claude">Claude task</span></td><td><code>ops/enrichment_audit.py</code></td></tr>
+    <tr><td>Tue-Sat 07:00</td><td>Prices, signals, SEC, news, graph, alerts, tracking, validator, notes, report</td><td><span class="tag hermes">Hermes</span></td><td><code>cron_entry.py daily</code></td></tr>
+    <tr><td>Mon-Fri 17:30, 21:30</td><td>Intraday move check on holdings (silent if quiet)</td><td><span class="tag hermes">Hermes</span></td><td><code>cron_entry.py intraday</code></td></tr>
+    <tr><td>Mon 08:00</td><td>Signals refresh + agy link discovery</td><td><span class="tag hermes">Hermes</span> <span class="tag agy">agy</span></td><td><code>cron_entry.py weekly</code></td></tr>
+    <tr><td>Wed 03:00</td><td>Universe expansion +100 (radar swaps at 1,000)</td><td><span class="tag claude">Claude task</span></td><td>Sonnet subagents + collectors</td></tr>
+    <tr class="paused"><td>Wed 03:00</td><td>Old expansion wave (paused, replaced by the Claude task)</td><td><span class="tag hermes">Hermes</span></td><td><code>cron_entry.py expand</code></td></tr>
+    <tr><td>Sun 03:00</td><td>Zip the Obsidian vault, report deletions</td><td><span class="tag hermes">Hermes stocky</span></td><td><code>stocky_vault_backup.py</code></td></tr>
+    <tr><td>25th 09:00</td><td>Link maintenance, new-ticker research, fundamentals, narratives</td><td><span class="tag hermes">Hermes</span> <span class="tag agy">agy</span></td><td><code>cron_entry.py relationships</code></td></tr>
+    <tr><td>1st 08:00</td><td>Close last month → learn → new 12-stock plan</td><td><span class="tag hermes">Hermes stocky</span> <span class="tag agy">agy</span></td><td><code>cron_entry.py monthly</code></td></tr>
+    <tr><td>2026-12-10 08:00</td><td>One-off funding-day re-plan at fresh prices</td><td><span class="tag hermes">Hermes</span></td><td><code>cron_entry.py replan</code></td></tr>
+  </table>
+
+  <h2>How a monthly pick is made</h2>
+  <div class="grid">
+    <div class="card data"><h3>1. Score</h3><ul><li>z-scored, winsorized signals: analyst upside, 12-1 momentum, customer spillover (Cohen-Frazzini), quality</li><li>Earnings and insider-buying adjustments</li></ul></div>
+    <div class="card agy"><h3>2. Review</h3><ul><li>Top 15 go to one agy call with web search</li><li>Returns a conviction per name; negative conviction is never funded, minimum 0.2 to fund</li></ul></div>
+    <div class="card claude"><h3>3. Select and size</h3><ul><li>Greedy 12 with correlation penalty, max 2 per cluster, 35% cluster cap</li><li>Black-Litterman on Ledoit-Wolf covariance, max-Sharpe, whole shares of $30k</li></ul></div>
+    <div class="card data"><h3>4. Track and learn</h3><ul><li>Daily mark-to-market vs SPY and the TECH index</li><li>Month end: signal IC, agy root causes, weights move at most ±0.05</li></ul></div>
+  </div>
+
+  <h2>Guardrails</h2>
+  <ul class="rules">
+    <li><b>One allocator.</b> Only <code>engine/recommend.py</code> writes a plan. Stocky never writes plans, ratings or the universe.</li>
+    <li><b>Append-only notes.</b> Generated blocks are regenerated; anything outside them survives. Stocky adds dated sections with a source per bullet; Claude verifies them the next morning and archives originals.</li>
+    <li><b>Numbers come from files.</b> Quotes use <code>status.json</code>, <code>fundamentals/</code>, <code>classical/</code> or the plan, with the as-of date.</li>
+    <li><b>Quota guard.</b> agy research stops below 30% of the weekly Gemini quota so the monthly review always has room.</li>
+    <li><b>Babysitter.</b> <code>ops/validate_data.py</code> runs daily and writes <code>ops/logs/validation_report.md</code>; problems are reported, not patched by hand.</li>
+    <li><b>Backups.</b> Weekly vault zip with per-file hashes; a run that deletes or halves notes is flagged.</li>
+  </ul>
+
+  <h2>Where things live</h2>
+  <table>
+    <tr><th>Path</th><th>What</th></tr>
+    <tr><td><code>stock-network/collectors/</code></td><td>Stages 1-2: prices, correlations, signals, SEC, news, relationships, fundamentals, universe growth</td></tr>
+    <tr><td><code>stock-network/engine/</code></td><td>Stages 3-6: features, recommend, sizing, track, learn, archive, backtests; <code>model_config.json</code></td></tr>
+    <tr><td><code>stock-network/ops/</code></td><td><code>cron_entry.py</code> (all modes), validator, Obsidian builder, report builder, enrichment audit</td></tr>
+    <tr><td><code>stock-network/raw_data/</code></td><td>All data; <code>universe.json</code>, <code>graph.json</code>, per-ticker fundamentals and classical files</td></tr>
+    <tr><td><code>stock-network/monthly_recommendations/</code></td><td><code>current.json</code>, monthly plans, tracking, ledger</td></tr>
+    <tr><td><code>%HERMES_HOME%/profiles/stocky/</code></td><td>SOUL.md, memories, skills, scripts, cron jobs</td></tr>
+    <tr><td><code>~/.claude/scheduled-tasks/</code></td><td>The two Claude scheduled task prompts</td></tr>
+    <tr><td><code>Obsidian Vault/stock-network/</code></td><td>Company notes, current plan, TECH index, enrichment log</td></tr>
+  </table>
+</main>
+</body>
+</html>

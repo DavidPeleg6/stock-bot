@@ -75,6 +75,7 @@ def sync():
         copy_tree(LIVE_NET / d, net / d)
     copy(LIVE_NET / ".claude" / "launch.json", net / ".claude" / "launch.json")
     copy(LIVE_NET / "system_flow.html", net / "system_flow.html")
+    copy(LIVE_NET / "system_flow.html", KIT / "docs" / "architecture.html")   # the live interactive flow + Tools & repos tab
     copy(LIVE_BOT / "AGENTS.md", KIT / "AGENTS.md")
 
     seeds = net / "raw_data"
