@@ -24,3 +24,5 @@ Simulated $30k / 12-stock monthly recommender (7 until 2026-12-05; user asked fo
 
 **Why:** user put Claude in charge as orchestrator; stocky's local model is unreliable.
 **How to apply:** extend via these scripts and the config changelog; run validate_data.py before publishing; see [[stock-network-user-prefs]].
+
+- 2026-12-06 cluster-rule study (DP wants supply-chain clusters, not diversification): diversification = corr_penalty 0.5 + max_per_cluster 2 + max_cluster_weight 0.35 (greedy_select in engine/recommend.py; a negative corr_penalty works as a relatedness bonus with no code change). 5y momentum backtest, equal weight (scratchpad cluster_sim.py): OOS CAGR current 49% / maxDD -50%, top-12 no rule 57% / -58%, bonus -0.5 58% / -58%, top-6 + graph neighbours 43% / -56%, all risers + neighbours 32%. Adding graph neighbours lost even with look-ahead edges. DP chose max return, no correlation rules: applied 2026-12-06 in model_config v4 (corr_penalty 0, max_per_cluster 12, max_cluster_weight 1.0; backup model_config_history/model_config_20261206_pre_no_corr_rules.json). Do not reintroduce diversification rules without asking DP.

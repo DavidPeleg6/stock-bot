@@ -1,11 +1,11 @@
 {
-  "version": 3,
-  "updated": "2026-12-05T13:00:00",
+  "version": 4,
+  "updated": "2026-12-06T17:45:00",
   "capital": 30000,
   "n_positions": 12,
   "max_weight": 0.15,
   "min_weight": 0.04,
-  "corr_penalty": 0.5,
+  "corr_penalty": 0.0,
   "signal_weights": {
     "analyst_upside": 0.22,
     "momentum_12_1": 0.33,
@@ -23,8 +23,8 @@
   },
   "cautions": [],
   "cluster_cut": 0.4,
-  "max_per_cluster": 2,
-  "max_cluster_weight": 0.35,
+  "max_per_cluster": 12,
+  "max_cluster_weight": 1.0,
   "candidate_pool": 30,
   "wide_pool": 45,
   "bl_prior": "equal",
@@ -52,6 +52,12 @@
       "by": "Claude (orchestrator)",
       "change": "min_conviction_to_fund 0.2 (new)",
       "why": "with 12 slots and a 0.5 correlation penalty, the greedy pick funded names with conviction 0.10-0.15 (MXL, OKTA, FSLY, MSFT; ~30% of capital) over reviewed names at 0.45-0.55 (ONTO, COHR, CIEN); money now needs positive evidence"
+    },
+    {
+      "date": "2026-12-06",
+      "by": "Claude (orchestrator), at the user's request (DP approved)",
+      "change": "corr_penalty 0.5->0, max_per_cluster 2->12 (no limit), max_cluster_weight 0.35->1.0 (no cap)",
+      "why": "DP wants the highest-return portfolio with no diversification rules. 5y momentum walk-forward, equal weight: OOS CAGR 49% (current rules) vs 57% (top 12, no rules); max drawdown -50% vs -58%. Penalty alone changed little; the 2-per-cluster cap was the binding rule. Adding supply-chain neighbours of the leaders was tested and did worse (43%)."
     }
   ],
   "min_conviction_to_fund": 0.2

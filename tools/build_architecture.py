@@ -305,7 +305,7 @@ def tools_html():
 STAGES = [
     ("Collect", "collectors/", "Prices for every tracked company, analyst targets, SEC filings and insider trades, earnings dates and news. Daily at 07:00, intraday checks at 17:30 and 21:30.", "status.json, price_data.json, sec_signals.json"),
     ("Connect", "raw_data/graph.json", "Each company's suppliers, customers, competitors and partners, researched from filings, merged into one graph with lead-lag statistics per link.", "graph.json, edge_stats.json"),
-    ("Pick", "engine/recommend.py", "Scores momentum, analyst upside, quality and customer spillover; agy reviews the top 15; twelve are chosen with a correlation penalty and sized with Black-Litterman.", "current.json, YYYY-MM.md"),
+    ("Pick", "engine/recommend.py", "Scores momentum, analyst upside, quality and customer spillover; agy reviews the top 15; the twelve highest scorers with agy conviction of at least 0.2 are chosen, with no correlation penalty or cluster cap (since 2026-12-06), and sized with Black-Litterman.", "current.json, YYYY-MM.md"),
     ("Track", "engine/track.py", "Marks the plan to market every trading day against SPY, QQQ, SOXX and the equal-weight TECH index.", "YYYY-MM.tracking.json"),
     ("Learn", "engine/learn.py", "At month end measures which signals predicted returns, asks agy why picks won or lost, and nudges the weights by at most 0.05.", "model_config.json, monthly_learner/"),
     ("Remember", "engine/archive.py", "Keeps the ledger and equity curve, and feeds the learner's views into next month's pick.", "ledger.json"),

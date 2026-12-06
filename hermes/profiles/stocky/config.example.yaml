@@ -4,7 +4,7 @@ display:
     enabled: false
     slug: paperclip
     scale: 0.35
-_config_version: 54
+_config_version: 57
 
 # ── Security ──────────────────────────────────────────────────────────
 # Secret redaction is ON by default — strings that look like API keys,
@@ -49,7 +49,7 @@ moa:
     default:
       reference_models:
         - provider: openai-codex
-          model: gpt-5.5
+          model: gpt-6.1-sol
           enabled: true
         - provider: openrouter
           model: deepseek/deepseek-v4-pro
@@ -58,7 +58,7 @@ moa:
       fanout: user_turn
   reference_models:
     - provider: openai-codex
-      model: gpt-5.5
+      model: gpt-6.1-sol
       enabled: true
     - provider: openrouter
       model: deepseek/deepseek-v4-pro
