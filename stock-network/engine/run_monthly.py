@@ -40,6 +40,8 @@ def main():
     status = {}
     if ctx.plan_path(prev).exists():
         status["track_close"] = step("track --close", [PY, str(ENGINE / "track.py"), "--month", prev, "--close"] + common, lf)
+        if not a.out_dir:   # paper books + forecast grading for the month that just closed
+            status["books_close"] = step("paper_books --close", [PY, str(ENGINE / "paper_books.py"), "--track", "--month", prev, "--close"], lf)
         if status["track_close"] == 0:
             cmd = [PY, str(ENGINE / "learn.py"), "--month", prev] + common + (["--no-llm"] if a.no_llm else [])
             try:

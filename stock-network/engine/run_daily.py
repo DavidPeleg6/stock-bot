@@ -19,6 +19,12 @@ def main():
         log("[run_daily] no active plan; nothing to track")
         return
     track.run(None, False, ctx)
+    try:
+        import paper_books
+        if Path(ctx.rec_dir).resolve() == paper_books.REC.resolve():   # live run only, not dry runs
+            paper_books.track()      # alternative paper books (long/short, sleeves, momentum shadow, main-with-stops)
+    except Exception as e:
+        log(f"[run_daily] paper books failed: {e!r}")
     archive.run(ctx)
 
 

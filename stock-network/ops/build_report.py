@@ -373,6 +373,7 @@ def build():
                                                 for k in set(snap) | set(cur)))
 
     return {
+        "books": load(f"monthly_recommendations/{month}.books.json"),
         "plan": plan, "positions": positions, "picks": picks, "trk": trk, "ledger": ledger,
         "month_name": month_name, "year": y, "asof": asof, "chart": chart, "idx_source": idx_source,
         "one_year": one_year, "tech_day": tech_day, "tech_week": tech_week,
@@ -438,12 +439,61 @@ def render_cards(D):
 <dl class="stats"><div><dt>Weight</dt><dd class="num">{(fnum(p.get("weight")) or 0) * 100:.1f}%</dd></div>
 <div><dt>Dollars</dt><dd class="num">{money(p.get("dollars"))}</dd></div>
 <div><dt>Shares</dt><dd class="num">{e(p.get("shares"))}</dd></div>
-<div><dt>Entry</dt><dd class="num">{money(p.get("entry_price"), 2)}</dd></div></dl>
+<div><dt>Entry</dt><dd class="num">{money(p.get("entry_price"), 2)}</dd></div></dl>{render_levels(p)}
 <p class="thesis">{e(p.get("thesis"))}</p>
 <dl class="kv"><dt>Catalyst</dt><dd>{e(p.get("catalyst"))}</dd><dt>Risk</dt><dd>{e(p.get("risk"))}</dd>
 <dt>Cluster</dt><dd>cluster {e(p.get("cluster"))}</dd></dl>
 <ul class="hyp">{hyps}</ul>{reasoning(D, p)}</article>''')
     return "".join(out)
+
+
+def render_levels(p):
+    tr, fc = p.get("trade") or {}, p.get("forecast_1m") or {}
+    if not tr:
+        return ""
+    return (f'<dl class="stats lv"><div><dt>Buy limit</dt><dd class="num">{money(tr.get("entry_limit"), 2)}</dd></div>'
+            f'<div><dt>Stop-loss</dt><dd class="num neg">{money(tr.get("stop_loss"), 2)} <small>({pct(tr.get("stop_loss_pct"))})</small></dd></div>'
+            f'<div><dt>1-month forecast</dt><dd class="num">{pct(fc.get("exp_return_pct"))} <small>({pct(fc.get("p10_pct"), 0)} to {pct(fc.get("p90_pct"), 0)})</small></dd></div>'
+            f'<div><dt>Review at</dt><dd class="num">{money(tr.get("review_level"), 2)}</dd></div></dl>'
+            f'<p class="lvnote">Limit good for {e(tr.get("entry_valid_trading_days"))} trading days; if unfilled keep the cash. '
+            f'Stop-loss loses at most {money(tr.get("max_loss_if_stopped_dollars"))} on this position. No automatic take-profit.</p>')
+
+
+BOOK_LABEL = {"main_with_stops": "Main plan with stop-losses", "momentum_top12": "Momentum-only top 12 (shadow)",
+              "sleeves_30_70": "30/70 conservative / aggressive sleeves", "long_short_130_30": "Long/short 130/30",
+              "ew_universe": "Equal-weight universe (benchmark)"}
+
+
+def render_books(D):
+    plan, bk = D["plan"], D.get("books") or {}
+    ls = plan.get("long_short") or {}
+    if not plan.get("paper_books"):
+        return ""
+    rows = []
+    if bk.get("main_book_pct") is not None:
+        rows.append(f'<tr><th>Main plan (the real book, no stops)</th><td class="num">{pct(bk.get("main_book_pct"), 2)}</td><td></td><td>12 longs, max-return (model v4)</td></tr>')
+    for k, v in (bk.get("books") or {}).items():
+        extra = ""
+        if k == "sleeves_30_70" and v.get("sleeve_dd"):
+            sd = v["sleeve_dd"]
+            extra = f' &middot; DD test {"pass" if sd.get("dd_test_pass") else ("fail" if sd.get("dd_test_pass") is False else "n/a")}'
+        if v.get("n_stopped"):
+            extra += f' &middot; {v["n_stopped"]} stopped out'
+        rows.append(f'<tr><th>{e(BOOK_LABEL.get(k, k))}</th><td class="num">{pct(v.get("return_pct"), 2)}</td>'
+                    f'<td class="num">{pct(v.get("max_drawdown_pct"), 1)}</td><td>{e(v.get("n_positions"))} positions{extra}</td></tr>')
+    srows = "".join(
+        f'<tr><th>{e(x["ticker"])}</th><td class="num">{money(abs(x.get("dollars") or 0))}</td><td class="num">{e(abs(x.get("shares") or 0))}</td>'
+        f'<td class="num">{money(x["trade"].get("entry_limit"), 2)}</td><td class="num neg">{money(x["trade"].get("stop_loss"), 2)}</td>'
+        f'<td>{e(x.get("why"))}</td></tr>' for x in ls.get("shorts", []))
+    return f'''<section id="books" aria-labelledby="h-books">
+<h2 id="h-books">Paper books: alternatives tracked side by side</h2>
+<p class="sub">Simulated only. The main plan stays the decision; these run in parallel from the same entry date so we can pick the best approach after about three months. As of {e(bk.get("as_of") or plan.get("asof"))}.</p>
+<div class="scroll"><table><thead><tr><th>Book</th><th class="num">Return</th><th class="num">Max drawdown</th><th>Notes</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
+<h3>Long/short 130/30: the short side</h3>
+<p class="sub">{e(ls.get("construction"))}</p>
+<div class="scroll"><table><thead><tr><th>Short</th><th class="num">Dollars</th><th class="num">Shares</th><th class="num">Sell-short limit</th><th class="num">Cover stop</th><th>Why</th></tr></thead><tbody>{srows}</tbody></table></div>
+<p class="sub">{e(ls.get("evidence"))}</p>
+</section>'''
 
 
 SIG_LABEL = {"momentum_12_1": "12-1 month momentum", "analyst_upside": "Analyst upside", "llm_conviction": "agy conviction",
@@ -787,6 +837,7 @@ def render_all(D):
         "%%FIGS%%": figs,
         "%%ALLOC%%": render_alloc(D),
         "%%CARDS%%": render_cards(D),
+        "%%BOOKS%%": render_books(D),
         "%%NPOS%%": e(n_pos),
         "%%NPOSWORD%%": e({5: "five", 6: "six", 7: "seven", 4: "four", 3: "three", 8: "eight"}.get(n_pos, n_pos)),
         "%%NETLIST%%": render_netlist(D),
@@ -904,6 +955,8 @@ svg text{font-family:var(--sans);font-size:13px;fill:var(--muted)}
 .stats div{min-width:0}
 .stats dt{font-size:var(--t4);color:var(--muted)}
 .stats dd{margin:0;font-weight:600;text-align:left}
+.stats.lv{margin-top:0;border-top:0}.stats dd small{font-weight:400;color:var(--muted)}.neg{color:var(--neg,#b42318)}
+.lvnote{font-size:var(--t4);color:var(--muted);margin:0 0 8px}
 .thesis{margin:0 0 10px}
 .kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0 0 10px;font-size:var(--t4)}
 .kv dt{color:var(--muted)}.kv dd{margin:0}
@@ -1001,6 +1054,7 @@ details p{max-width:72ch;margin-top:8px}
 <p class="sub">What we own, why, what could go wrong, and how each call gets checked.</p>
 <div class="cards">%%CARDS%%</div>
 </section>
+%%BOOKS%%
 
 <section id="linked" aria-labelledby="h-link">
 <h2 id="h-link">Why these are linked</h2>

@@ -1,0 +1,146 @@
+{
+ "period": [
+  "2022-01-31",
+  "2026-12-07"
+ ],
+ "n_long": 12,
+ "n_short": 6,
+ "long_variants": {
+  "hold": {
+   "cagr": 42.6,
+   "sharpe": 0.94,
+   "max_dd": -52.7,
+   "mean_month": 4.02,
+   "hit_rate": 64.0,
+   "n": 59,
+   "exits_per_month": 0.0
+  },
+  "stop_1.0sd": {
+   "cagr": 34.5,
+   "sharpe": 0.82,
+   "max_dd": -54.2,
+   "mean_month": 3.52,
+   "hit_rate": 63.0,
+   "n": 59,
+   "exits_per_month": 2.37
+  },
+  "stop_1.5sd": {
+   "cagr": 40.4,
+   "sharpe": 0.91,
+   "max_dd": -54.0,
+   "mean_month": 3.89,
+   "hit_rate": 64.0,
+   "n": 59,
+   "exits_per_month": 0.81
+  },
+  "stop_2.0sd": {
+   "cagr": 42.2,
+   "sharpe": 0.93,
+   "max_dd": -53.3,
+   "mean_month": 4.0,
+   "hit_rate": 64.0,
+   "n": 59,
+   "exits_per_month": 0.31
+  },
+  "trail_1.5sd": {
+   "cagr": 37.0,
+   "sharpe": 0.86,
+   "max_dd": -53.6,
+   "mean_month": 3.67,
+   "hit_rate": 64.0,
+   "n": 59,
+   "exits_per_month": 1.47
+  },
+  "trail_2.0sd": {
+   "cagr": 41.5,
+   "sharpe": 0.92,
+   "max_dd": -53.0,
+   "mean_month": 3.96,
+   "hit_rate": 64.0,
+   "n": 59,
+   "exits_per_month": 0.54
+  },
+  "stop_1.5sd_tp_2.5sd": {
+   "cagr": 39.0,
+   "sharpe": 0.9,
+   "max_dd": -54.0,
+   "mean_month": 3.76,
+   "hit_rate": 66.0,
+   "n": 59,
+   "exits_per_month": 1.73
+  }
+ },
+ "short_legs_alone": {
+  "short_hold": {
+   "cagr": -12.2,
+   "sharpe": -0.05,
+   "max_dd": -73.7,
+   "mean_month": -0.17,
+   "hit_rate": 59.0,
+   "n": 59
+  },
+  "short_stop_1.5sd": {
+   "cagr": -17.9,
+   "sharpe": -0.24,
+   "max_dd": -77.9,
+   "mean_month": -0.87,
+   "hit_rate": 54.0,
+   "n": 59
+  },
+  "short_trail_1.5sd": {
+   "cagr": -17.1,
+   "sharpe": -0.24,
+   "max_dd": -76.5,
+   "mean_month": -0.82,
+   "hit_rate": 49.0,
+   "n": 59
+  }
+ },
+ "spy": {
+  "cagr": 11.5,
+  "sharpe": 0.79,
+  "max_dd": -20.2,
+  "mean_month": 1.01,
+  "hit_rate": 61.0,
+  "n": 59
+ },
+ "ew_universe": {
+  "cagr": 16.6,
+  "sharpe": 0.76,
+  "max_dd": -22.4,
+  "mean_month": 1.51,
+  "hit_rate": 61.0,
+  "n": 59
+ },
+ "long_short_130_30": {
+  "short_hold": {
+   "cagr": 52.7,
+   "sharpe": 0.96,
+   "max_dd": -64.4,
+   "mean_month": 5.18,
+   "hit_rate": 66.0,
+   "n": 59
+  },
+  "short_stop_1.5sd": {
+   "cagr": 48.9,
+   "sharpe": 0.92,
+   "max_dd": -65.2,
+   "mean_month": 4.97,
+   "hit_rate": 64.0,
+   "n": 59
+  },
+  "short_trail_1.5sd": {
+   "cagr": 49.0,
+   "sharpe": 0.92,
+   "max_dd": -65.2,
+   "mean_month": 4.98,
+   "hit_rate": 64.0,
+   "n": 59
+  }
+ },
+ "short_minus_spy_corr": {
+  "short_hold": -0.48,
+  "short_stop_1.5sd": -0.45,
+  "short_trail_1.5sd": -0.45
+ }
+}

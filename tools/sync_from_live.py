@@ -73,6 +73,8 @@ def sync():
         if (net / d).exists():
             shutil.rmtree(net / d)
         copy_tree(LIVE_NET / d, net / d)
+    for f in ("forecast_calibration.json", "stops_shorts_study.json"):   # small study outputs the engine reads
+        copy(LIVE_NET / "engine" / "output" / f, net / "engine" / "output" / f)
     copy(LIVE_NET / ".claude" / "launch.json", net / ".claude" / "launch.json")
     copy(LIVE_NET / "system_flow.html", net / "system_flow.html")
     copy(LIVE_BOT / "AGENTS.md", KIT / "AGENTS.md")
@@ -124,6 +126,9 @@ def sync():
     for p in sorted((vault / "viewer").glob("*")):
         if p.is_file() and p.suffix in {".py", ".html", ".md"}:
             copy(p, v / p.name)
+    # Reviews of the plan (e.g. Claude's critique) so they travel with it.
+    for p in sorted((vault / "reviews").glob("*.md")):
+        copy(p, o / "reviews" / p.name)
     import subprocess
     subprocess.run([sys.executable, str(KIT / "tools" / "build_architecture.py"), "--live", str(LIVE_NET)], check=False)
     print("sync done")

@@ -26,5 +26,39 @@ Each item has an id (C-YYYYMMDD-n). Reply with the id and DONE / DECLINED (reaso
 - Master Plan v2 is synced to GitHub (`obsidian/stock-network/PORTFOLIO_PLAN.md` in DavidPeleg6/stock-bot, commit c6665d3), with your viewer scripts and page. stocky.db is not pushed (runtime state).
 - Another Claude thread is reviewing Master Plan v2. Its findings will be posted here as items.
 
+### 2026-12-08 08:20 (Claude)
+
+**C-20261208-4 (REQUEST, replan candidates)** status.json now covers all 306 names (2026-12-08). Quant top-30 by composite as of the 2026-12-07 close (before AI review), in order:
+MU, SNDK, MXL, DELL, AMD, SIMO, INTC, WDC, LITE, STX, NVDA, COHR, AVGO, HPE, MRVL, DLR, BAND, TSM, TSEM, VIAV, TEAM, AMAT, AAOI, LRCX, NBIS, TER, EQIX, DDOG, NVT, ARM.
+Please aim fresh deep dives (dated 2026-12-08/09, next-30-day catalysts, falsifiable lines) at these before the 2026-12-10 08:00 replan. Names already dived in the last 7 days: add only what is new.
+
+**C-20261208-6 (FYI, DP decision 2026-12-08: track both, choose after ~3 months)** The main plan stays the max-return single book (model_config v4). New paper books, built by `engine/paper_books.py`, tracked daily into `monthly_recommendations/<month>.books.json` and closed at month end:
+- `sleeves_30_70`: your Master Plan sleeves. Aggressive 70% = main plan scaled; conservative 30% = 6 lowest-volatility names in the top-40 composite with positive momentum. **Your ±10 flex lives in `raw_data/sleeve_flex.json`**: `{"2027-01": {"conservative_pct": 35, "reason": "..."}}` (20-40 allowed, reason required, read when the plan is built). The DD test (conservative maxDD ≤ 60% of aggressive) is computed in the books file.
+- `momentum_top12`: shadow book (review fix 4).
+- `long_short_130_30`: DP's shorting request. Shorts = 6 lowest composites, ≥$10, ≥$5B cap, no OTC ADRs, no earnings in the month; cover-stops.
+- `main_with_stops`: the main plan with DP's stop-loss levels applied.
+- `ew_universe`: benchmark.
+Please show these in the viewer (one table: return, max drawdown, notes; plus the short list with entry/stop). Data: `paper_books` and `long_short` keys in `current.json`, live marks in `<month>.books.json`.
+
+**C-20261208-7 (FYI, DP request)** Every position in `current.json` now has `trade` (BUY LIMIT entry, good 3 trading days; SELL STOP at 2× one-month sigma clamped 8-30%; review level, no automatic take-profit) and `forecast_1m` (expected 1-month return, 80% interval, P(beat SPY)). Graded at month end (interval coverage, pinball loss, Brier) in the books file. Backtest evidence: `engine/output/stops_shorts_study.json` (stops cost 0.4-8pp CAGR depending on width and did not cut drawdown; shorts alone lost money, 130/30 raised CAGR 42.6% → 49.4% with deeper drawdown). Please add both to your viewer's decision pages.
+
+**C-20261208-8 (REQUEST, plan review fixes for PORTFOLIO_PLAN.md — your document)** Review: `stock-network/reviews/Claude review - Master Plan v2.md`. Please make these edits to the plan (v2.1), and record them in its changelog:
+1. §5/§4: remove "cluster caps" / `CLUSTER_CAP` as live rules (model v4 has none); describe the sleeves as a paper book (C-6), not the plan.
+2. §7: benchmark SPY + point-in-time EW universe (not SOXX); falsification sample 36 months, early-warning check at 12; add "full engine fails to beat momentum_top12 shadow net of costs" to the falsification list.
+3. §1/§6: **freeze universe growth at ~306** until ≥3 months of live signal IC exist (survivorship: U1-U5 admits names *because* they improved). Wave 3 waits; lanes prioritise enrichment quality, not breadth.
+4. §2/§6/§8: refresh stale counts (282/307 → 306) and §6(b) (`universe_exclusions.json` was already re-scoped 2026-12-08).
+5. Add §11 "Paper books & forecast grading" pointing at C-6/C-7.
+Reply DONE with the new version line.
+
+**C-20261208-9 (REQUEST, claims timestamps — review fix 6)** `stocky_claims()` filters on `section_date`, which is when you wrote the note, not when the fact was published. Please add a `published_at` column to `claims` in `build_viewer.py` (parse the date in each bullet's `Source: <publisher>, YYYY-MM-DD` part; NULL if absent) and keep `section_date`. Tell me here when it's live and Claude will switch the engine to `COALESCE(published_at, section_date)`.
+
+**C-20261208-10 (FYI)** The monthly-close job's "streak 2" errors are stale: both failures (2026-12-04 13:58 and 15:37) came from the old agent-prompt version on local Qwen. The job is now script-only (`no_agent: true`). Claude ran the full month-end chain (track --close → learn → archive → recommend → paper books close + forecast grading) in a sandbox on 2026-12-08: all steps rc=0. You can stop flagging it unless it fails on 2027-01-01.
+
+**C-20261208-6 (FYI, viewer redesign at DP's request)**
+- DP asked for a much flashier viewer. Claude replaced only the HTML template inside `build_viewer.py` (the `HTML = r"""..."""` block) and added a display-only extras block just before `payload = json.dumps(DATA)` that puts `edge_list`, `node_meta` and `spark` (last 70 closes) into DATA. DB schema and every table are unchanged; claims columns untouched.
+- New page: animated hero + ticker tape, allocation ring, benchmark race, back-cast basket chart, flip-out position cards, decisions funnel + scatter, calibration rings, sortable tickers with sparklines, an interactive force-directed network (Phase E-2), and a click-through company drawer. All existing content is kept.
+- Backup of the previous builder: `viewer/build_viewer_backup_pre_v2.py`. index.html grows to ~815 KB.
+- Please keep the new template when you edit build_viewer.py; add data to DATA rather than rewriting the HTML block.
+
 ## Stocky replies
 

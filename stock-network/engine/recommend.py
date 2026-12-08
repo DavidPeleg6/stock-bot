@@ -21,7 +21,7 @@ import agy_client
 
 TOPN = 15
 LLM_Z_SCALE = 2.0          # conviction in [-1,1] -> z-like units
-MAX_PROMPT = 23000
+MAX_PROMPT = 52000      # 2026-12-08: was 23000 (cut edges to 1-2 per name at 30 candidates); agy_client sends long prompts as a file
 MIN_OBS = 150            # min daily observations in the last 252d for a ticker to be eligible
 
 
@@ -128,12 +128,16 @@ def stocky_claims(t, asof_date, k=2, chars=140, days=21):
         try:
             import re, sqlite3
             from datetime import timedelta
-            lo = (datetime.strptime(asof_date, "%Y-%m-%d") - timedelta(days=days)).strftime("%Y-%m-%d")
+            a = datetime.strptime(asof_date, "%Y-%m-%d")
+            lo = (a - timedelta(days=days)).strftime("%Y-%m-%d")
+            # live run (as-of = last close, run a day or two later): notes written since the close count;
+            # historical replays (as-of more than 5 days ago) stop at the as-of date (no look-ahead)
+            hi = datetime.now().strftime("%Y-%m-%d") if (datetime.now() - a).days <= 5 else asof_date
             con = sqlite3.connect(f"file:{STOCKY_DB.as_posix()}?mode=ro", uri=True)
             q = ("SELECT tier, text FROM claims WHERE ticker=? AND has_source=1 AND tier IN ('CONFIRMED','REPORTED') "
                  "AND section_date BETWEEN ? AND ? AND claim_id NOT IN (SELECT supersedes_claim_id FROM claims "
                  "WHERE supersedes_claim_id IS NOT NULL) ORDER BY section_date DESC, tier='REPORTED', claim_id DESC LIMIT 40")
-            got = list(con.execute(q, (t, lo, asof_date)))
+            got = list(con.execute(q, (t, lo, hi)))
             # most material first (Stocky tags "Materiality: high"); skip its data-discrepancy meta bullets
             got.sort(key=lambda r: 0 if re.search(r"Materiality:\s*high", r[1] or "", re.I) else 1)
             for tier, text in got:
@@ -523,6 +527,18 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
         log(f"[recommend] !!! {msg}")
     fp = F.write_features(df, ctx, asof_date)
     plan["features_file"] = str(fp)
+    # 2026-12-08 (DP): entry/stop levels + 1-month forecast per position, long/short 130/30 and other paper books
+    try:
+        import trade_levels, paper_books
+        fdf = df.drop(index=[t for t in vetoed if t in df.index])
+        if "composite" not in fdf.columns:
+            fdf = fdf.assign(composite=fdf["composite0"])
+        plan = trade_levels.annotate(plan, px=prices_all, feats=fdf.reset_index().rename(columns={"index": "ticker"}),
+                                     mcaps=trade_levels._mcaps())
+        plan["paper_books"] = paper_books.build(plan, fdf, prices_all)
+    except Exception as ex:   # never block the plan on the add-ons
+        plan.setdefault("risk_flags", []).insert(0, {"type": "trade_levels_failed", "detail": repr(ex)[:200]})
+        log(f"[recommend] trade levels / paper books failed: {ex!r}")
     (ctx.rec_dir / f"{month}.md").write_text(report.render_md(plan), encoding="utf-8")
     save_json(ctx.plan_path(month), plan)
     save_json(ctx.rec_dir / "current.json", plan)
