@@ -113,6 +113,43 @@ def latest_learner(ctx, target_month):
     return (files[-1], load_json(files[-1])) if files else (None, None)
 
 
+STOCKY_DB = Path.home() / "Documents" / "Obsidian Vault" / "stock-network" / "viewer" / "stocky.db"
+_CLAIMS = {}
+
+
+def stocky_claims(t, asof_date, k=2, chars=140, days=21):
+    """Recent sourced CONFIRMED/REPORTED facts from Stocky's enrichment notes (claims table of the viewer DB, read-only).
+    Only sections dated within `days` before asof (no look-ahead). Empty if the DB is missing."""
+    if k <= 0:
+        return []
+    key = (t, asof_date, days)
+    if key not in _CLAIMS:
+        rows = []
+        try:
+            import re, sqlite3
+            from datetime import timedelta
+            lo = (datetime.strptime(asof_date, "%Y-%m-%d") - timedelta(days=days)).strftime("%Y-%m-%d")
+            con = sqlite3.connect(f"file:{STOCKY_DB.as_posix()}?mode=ro", uri=True)
+            q = ("SELECT tier, text FROM claims WHERE ticker=? AND has_source=1 AND tier IN ('CONFIRMED','REPORTED') "
+                 "AND section_date BETWEEN ? AND ? AND claim_id NOT IN (SELECT supersedes_claim_id FROM claims "
+                 "WHERE supersedes_claim_id IS NOT NULL) ORDER BY section_date DESC, tier='REPORTED', claim_id DESC LIMIT 40")
+            got = list(con.execute(q, (t, lo, asof_date)))
+            # most material first (Stocky tags "Materiality: high"); skip its data-discrepancy meta bullets
+            got.sort(key=lambda r: 0 if re.search(r"Materiality:\s*high", r[1] or "", re.I) else 1)
+            for tier, text in got:
+                if re.search(r"discrepancy|not fixed|our data:", (text or "")[:120], re.I):
+                    continue
+                body = re.sub(r"^\s*-\s*\[[^\]]*\]\s*", "", text or "")
+                body = re.split(r"\s(?:Materiality|Falsifiable|Source):", body)[0].strip()
+                if body:
+                    rows.append(("C: " if tier == "CONFIRMED" else "R: ") + body)
+            con.close()
+        except Exception:
+            rows = []
+        _CLAIMS[key] = rows
+    return [r[:chars] for r in _CLAIMS[key][:k]]
+
+
 def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
     # Calendar dates from raw_data/events.json (yfinance calendar), always passed so the reviewer never guesses them
     # (2026-12-06 audit: plan said SNX reports "late December"; data had 2027-01-07).
@@ -122,7 +159,7 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
         e = ev.get(t) or {}
         return [e.get("next_earnings"), e.get("last_earnings"), e.get("ex_dividend")]
 
-    def make(k_edges, hyp_chars):
+    def make(k_edges, hyp_chars, k_notes=0, note_chars=0):
         rows = []
         for t in cand:
             s = status.get(t, {})
@@ -140,13 +177,15 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
                 "earn": r["earnings_date"] if r["event_risk"] else None,
                 "dates": dates(t),
                 "edges": ticker_edges(graph, t, k_edges, hyp_chars),
+                "notes": stocky_claims(t, asof_date, k_notes, note_chars),
             })
         return {"asof": asof_date, "month": month, "zkeys": ["analyst_upside", "momentum_12_1", "customer_spillover", "quality"],
                 "candidates": rows, "alerts": recent_alerts(3, 5), "prior_lessons": lessons}
 
     import json as _json
-    for k, hc in ((4, 110), (4, 80), (3, 70), (2, 60), (1, 50)):   # keep the 4 strongest edges, then trim harder only if needed
-        body = make(k, hc)
+    # keep the 4 strongest edges and up to 2 recent research-note facts, then trim notes first, edges after, only if needed
+    for k, hc, kn, nc in ((4, 110, 2, 140), (4, 110, 1, 120), (4, 80, 1, 100), (4, 80, 0, 0), (3, 70, 0, 0), (2, 60, 0, 0), (1, 50, 0, 0)):
+        body = make(k, hc, kn, nc)
         txt = _json.dumps(body, ensure_ascii=False, separators=(",", ":"))
         if len(txt) < MAX_PROMPT:
             break
@@ -158,7 +197,9 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
 supply-chain/AI-infrastructure relationship network. Today is {asof_date}; the plan covers the next ~month ({month}).
 Below is DATA (JSON) for {len(cand)} candidate stocks pre-selected by a quantitative model: z-scores (analyst_upside, momentum_12_1,
 customer_spillover = trailing returns of the stock's customers, quality), analyst consensus, price signals, earnings dates, the stock's
-strongest relationship-graph edges (with a causal hypothesis and lead-lag stats), recent price alerts, and lessons from prior months.
+strongest relationship-graph edges (with a causal hypothesis and lead-lag stats), "notes" = recent facts from our own research notes
+("C:" = confirmed by a filing/company release, "R:" = reported by press/analysts; dated within 3 weeks, check them before relying),
+recent price alerts, and lessons from prior months.
 USE WEB SEARCH to check the latest news, guidance, earnings dates, regulatory/macro events for each candidate (last ~4 weeks matters most).
 HORIZON: everything is about the next ~1 month only (the plan is rebuilt every month); 12-month analyst targets and long-term stories
 matter only through what they imply for this month.
