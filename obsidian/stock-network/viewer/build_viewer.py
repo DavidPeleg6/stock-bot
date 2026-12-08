@@ -93,7 +93,7 @@ cur.execute("CREATE TABLE batches (source TEXT, rows INTEGER, imported_at TEXT)"
 # even though note sections may appear out of order in the file.
 cur.execute("""CREATE TABLE claims (
     claim_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    ticker TEXT, section_date TEXT, tier TEXT,
+    ticker TEXT, section_date TEXT, published_at TEXT, tier TEXT,
     text TEXT, has_source INTEGER, source_url TEXT,
     dedupe_key TEXT UNIQUE, supersedes_claim_id INTEGER, imported_at TEXT)""")
 cur.execute("CREATE INDEX idx_claims_ticker ON claims(ticker)")
@@ -336,6 +336,24 @@ for t in tickers:
             cur.execute("INSERT INTO sections VALUES (?,?,?)", (t, d, 1 if "(validation)" in txt else 0))
 tier_re = re.compile(r"\[(CONFIRMED|REPORTED|UNCONFIRMED|RUMOR|UNRESOLVED)")
 url_re = re.compile(r"https?://[^\s)]+")
+def _published_at(s, section_date=None):
+    # C-20261208-9: publication date from the bullet's Source: part
+    # ("Source: <publisher>, YYYY-MM-DD"); NULL when absent/invalid.
+    # Guard: a date after the section (collection) date cannot be a
+    # publication date (it is an event/contested date in the Source text).
+    idx = s.find("Source:")
+    if idx < 0:
+        return None
+    m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", s[idx:])
+    if not m:
+        return None
+    try:
+        datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+    if section_date and m.group(0) > section_date:
+        return None
+    return m.group(0)
 claims_inserted = claims_skipped = claims_superseding = 0
 claims_tier = collections.Counter()
 def _toks(x):
@@ -372,8 +390,8 @@ for t in tickers:
                     if union and len(tk & ptoks) / len(union) >= 0.8:
                         sup = pid
                         break
-            cur.execute("INSERT OR IGNORE INTO claims (ticker, section_date, tier, text, has_source, source_url, dedupe_key, supersedes_claim_id, imported_at) VALUES (?,?,?,?,?,?,?,?,?)",
-                        (t, date, tier, s[:600], has_src, url, dkey, sup, now))
+            cur.execute("INSERT OR IGNORE INTO claims (ticker, section_date, published_at, tier, text, has_source, source_url, dedupe_key, supersedes_claim_id, imported_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                        (t, date, _published_at(s, date), tier, s[:600], has_src, url, dkey, sup, now))
             if cur.rowcount:
                 claims_inserted += 1
                 claims_tier[tier] += 1
@@ -536,7 +554,7 @@ HTML = r"""<!DOCTYPE html>
 <meta name="color-scheme" content="dark">
 <style>
 :root{
- --bg:#05070f;--bg2:#0a0f1e;--glass:rgba(17,24,44,.62);--glass2:rgba(24,33,60,.72);--line:rgba(140,170,255,.13);--line2:rgba(140,170,255,.26);
+ --bg:#05070f;--bg2:#0a0f1e;--glass:rgba(14,20,40,.82);--glass2:rgba(24,33,60,.72);--line:rgba(140,170,255,.13);--line2:rgba(140,170,255,.26);
  --fg:#eef2ff;--mut:#8d98b8;--dim:#5b6687;
  --cy:#22d3ee;--vi:#a78bfa;--pk:#f472b6;--am:#fbbf24;--up:#34f5a4;--dn:#ff5c7a;
  --grad:linear-gradient(120deg,#22d3ee 0%,#a78bfa 50%,#f472b6 100%);
@@ -549,10 +567,10 @@ body{margin:0;background:var(--bg);color:var(--fg);font:14.5px/1.55 var(--sans);
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#1e2950;border-radius:10px;border:2px solid var(--bg)}::-webkit-scrollbar-track{background:transparent}
 a{color:var(--cy)}
 .aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
-.aurora i{position:absolute;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.33;mix-blend-mode:screen;animation:drift 26s ease-in-out infinite alternate}
-.aurora i:nth-child(1){background:#1d4ed8;left:-15vmax;top:-20vmax}
-.aurora i:nth-child(2){background:#7c3aed;right:-20vmax;top:10vmax;animation-duration:32s;animation-delay:-8s}
-.aurora i:nth-child(3){background:#0e7490;left:20vmax;bottom:-30vmax;animation-duration:38s;animation-delay:-14s}
+.aurora i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:.55;will-change:transform;animation:drift 26s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:radial-gradient(circle,rgba(29,78,216,.55),rgba(29,78,216,0) 65%);left:-15vmax;top:-20vmax}
+.aurora i:nth-child(2){background:radial-gradient(circle,rgba(124,58,237,.5),rgba(124,58,237,0) 65%);right:-20vmax;top:10vmax;animation-duration:32s;animation-delay:-8s}
+.aurora i:nth-child(3){background:radial-gradient(circle,rgba(14,116,144,.5),rgba(14,116,144,0) 65%);left:20vmax;bottom:-30vmax;animation-duration:38s;animation-delay:-14s}
 @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(8vmax,6vmax) scale(1.15)}100%{transform:translate(-6vmax,10vmax) scale(.95)}}
 .grid-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(120,150,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(120,150,255,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 0%,#000 20%,transparent 75%)}
 /* hero */
@@ -560,19 +578,19 @@ a{color:var(--cy)}
 #bgnet{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.75}
 .hero>*{position:relative;z-index:1}
 .brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{width:54px;height:54px;border-radius:16px;background:var(--grad);display:grid;place-items:center;box-shadow:0 0 40px rgba(167,139,250,.55),inset 0 0 0 1px rgba(255,255,255,.25);animation:spinhue 12s linear infinite}
+.logo{width:54px;height:54px;border-radius:16px;background:var(--grad);display:grid;place-items:center;box-shadow:0 0 40px rgba(167,139,250,.55),inset 0 0 0 1px rgba(255,255,255,.25);}
 .logo svg{width:30px;height:30px}
 @keyframes spinhue{to{filter:hue-rotate(360deg)}}
 h1{margin:0;font:800 40px/1 var(--sans);letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:sheen 8s linear infinite}
 @keyframes sheen{to{background-position:200% 0}}
 h1 small{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.32em;text-transform:uppercase;color:var(--mut);-webkit-text-fill-color:var(--mut);margin-top:6px}
-.live{margin-left:auto;display:flex;align-items:center;gap:10px;font:12px var(--mono);color:var(--mut);background:var(--glass);border:1px solid var(--line);padding:8px 14px;border-radius:999px;backdrop-filter:blur(10px)}
+.live{margin-left:auto;display:flex;align-items:center;gap:10px;font:12px var(--mono);color:var(--mut);background:var(--glass);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--up);box-shadow:0 0 0 0 rgba(52,245,164,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(52,245,164,0)}100%{box-shadow:0 0 0 0 rgba(52,245,164,0)}}
 .planmeta{color:var(--mut);font-size:13px;margin-top:14px;max-width:900px}
 .planmeta b{color:var(--fg);font-weight:600}
 .herokpis{display:grid;grid-template-columns:minmax(260px,1.4fr) repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0 22px}
-.hk{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:16px 18px;backdrop-filter:blur(14px);overflow:hidden;transition:transform .25s,border-color .25s}
+.hk{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:16px 18px;overflow:hidden;transition:transform .25s,border-color .25s}
 .hk:hover{transform:translateY(-3px);border-color:var(--line2)}
 .hk::before{content:"";position:absolute;inset:0;background:radial-gradient(120px 60px at var(--mx,80%) 0%,rgba(167,139,250,.18),transparent 70%);pointer-events:none}
 .hk .v{font:700 28px/1.1 var(--mono);letter-spacing:-.02em}
@@ -601,7 +619,7 @@ h2 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;c
 h3{font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--mut);margin:0 0 12px;display:flex;align-items:center;gap:10px}
 h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--grad);box-shadow:0 0 10px rgba(167,139,250,.8)}
 .lede{color:var(--mut);margin:0 0 20px;max-width:880px}
-.card{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:20px 22px;backdrop-filter:blur(14px);margin-bottom:18px}
+.card{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin-bottom:18px}
 .card.glow::after{content:"";position:absolute;inset:-1px;border-radius:21px;padding:1px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;pointer-events:none}
 .row{display:grid;gap:18px}.r2{grid-template-columns:1fr 1fr}.r3{grid-template-columns:repeat(3,1fr)}.r12{grid-template-columns:minmax(320px,1fr) 2fr}.r21{grid-template-columns:2fr minmax(300px,1fr)}
 @media(max-width:1000px){.r2,.r3,.r12,.r21,.herokpis{grid-template-columns:1fr}}
@@ -709,7 +727,7 @@ input[type=search]:focus{border-color:var(--vi);box-shadow:0 0 0 4px rgba(167,13
 #gcv:active{cursor:grabbing}
 .gctl{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
 .gctl>*{pointer-events:auto}
-.glegend{position:absolute;bottom:14px;left:14px;font:11.5px var(--mono);color:var(--mut);background:rgba(8,12,26,.8);border:1px solid var(--line);border-radius:12px;padding:10px 12px;backdrop-filter:blur(8px)}
+.glegend{position:absolute;bottom:14px;left:14px;font:11.5px var(--mono);color:var(--mut);background:rgba(8,12,26,.8);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .glegend span{display:inline-flex;align-items:center;gap:6px;margin-right:12px}
 .glegend i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .ghint{position:absolute;bottom:14px;right:14px;font:11px var(--mono);color:var(--dim)}
@@ -839,11 +857,12 @@ $("planmeta").innerHTML = "Engine plan <b>" + esc(pm.month || "") + "</b> · as 
   const fit = () => { const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); };
   fit(); addEventListener("resize", fit);
   const names = positions.map(p => p.ticker);
-  for (let i = 0; i < 70; i++) P.push({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.8 + .6, t: i < names.length ? names[i] : null});
+  for (let i = 0; i < 55; i++) P.push({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.8 + .6, t: i < names.length ? names[i] : null});
   let mouse = {x: -999, y: -999};
   cv.parentElement.addEventListener("mousemove", e => { const r = cv.getBoundingClientRect(); mouse = {x: e.clientX - r.left, y: e.clientY - r.top}; });
-  (function loop(){
-    if (window.scrollY < H + 50){
+  let lastF = 0;
+  (function loop(now){
+    if (now - lastF > 32 && !document.hidden && window.scrollY < H + 50){ lastF = now;
       cx.clearRect(0, 0, W, H);
       for (const p of P){ p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
       for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++){ const a = P[i], b = P[j], dx = a.x - b.x, dy = a.y - b.y, d = dx * dx + dy * dy; if (d < 16000){ cx.strokeStyle = "rgba(140,160,255," + (0.16 * (1 - d / 16000)) + ")"; cx.lineWidth = 1; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); } }
@@ -1143,27 +1162,29 @@ RENDER.graph = s => {
     cx.globalAlpha = 1; cx.restore();
   }
   let running = false, fitted = false;
-  function loop(){ if (current !== "graph"){ running = false; return; } if (alpha > 0.02){ tick(); tick(); if (!fitted && alpha < 0.35){ autoFit(); fitted = true; } } draw(); requestAnimationFrame(loop); }
+  let dirty = true, lastPulse = 0;
+  G.dirty = () => { dirty = true; };
+  function loop(now){ if (current !== "graph"){ running = false; return; } let need = dirty; dirty = false; if (alpha > 0.02){ tick(); tick(); need = true; if (!fitted && alpha < 0.35){ autoFit(); fitted = true; } } if ((hover >= 0 || sel >= 0) || now - lastPulse > 80){ need = true; lastPulse = now; } if (need && !document.hidden) draw(); requestAnimationFrame(loop); }
   G.start = () => { fit(); if (!fitted && alpha < 0.35) { autoFit(); fitted = true; } if (!running){ running = true; if (!fitted){ view.k = 0.5; view.x = W / 2; view.y = H / 2; } requestAnimationFrame(loop); } };
   const toW = (px, py) => [(px - view.x) / view.k, (py - view.y) / view.k];
   const pick = (px, py) => { const [x, y] = toW(px, py); let best = -1, bd = 1e9; nodes.forEach((n, i) => { const d = (n.x - x) ** 2 + (n.y - y) ** 2, rr = (n.r + 5 / view.k) ** 2; if (d < rr && d < bd){ bd = d; best = i; } }); return best; };
   let drag = null;
   cv.addEventListener("mousedown", e => { drag = {x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false}; });
   addEventListener("mouseup", e => { if (drag && !drag.moved && e.target === cv){ const r = cv.getBoundingClientRect(); const p = pick(e.clientX - r.left, e.clientY - r.top); if (p >= 0){ sel = p; openDrawer(nodes[p].id); } else sel = -1; } drag = null; });
-  cv.addEventListener("mousemove", e => { const r = cv.getBoundingClientRect(); if (drag){ const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true; view.x = drag.vx + dx; view.y = drag.vy + dy; hideTip(); return; }
-    const p = pick(e.clientX - r.left, e.clientY - r.top); hover = p;
+  cv.addEventListener("mousemove", e => { const r = cv.getBoundingClientRect(); if (drag){ const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true; view.x = drag.vx + dx; view.y = drag.vy + dy; dirty = true; hideTip(); return; }
+    const p = pick(e.clientX - r.left, e.clientY - r.top); if (p !== hover) dirty = true; hover = p;
     if (p >= 0){ const n = nodes[p], t = TK[n.id] || {}, m = NM[n.id] || {}, o = POSO[n.id]; showTip('<b style="font-size:14px">' + esc(n.id) + '</b> ' + (n.plan ? '<span class="pill p-in">plan</span>' : n.ex ? '<span class="pill p-ex">excluded</span>' : n.core ? '<span class="pill p-core">core</span>' : '') + '<br>' + esc(t.company || "") + (m.ind ? '<br><span class="mut">' + esc(m.ind) + '</span>' : '') + '<br>' + n.deg + ' links' + (m.mc ? ' · mcap ' + big(m.mc) : '') + (o ? '<br>since entry <b class="' + cls(o.return) + '">' + pct(o.return) + '</b>' : (m.r1m != null ? '<br>1M <b class="' + cls(m.r1m) + '">' + m.r1m.toFixed(1) + '%</b>' : '')), e); cv.style.cursor = "pointer"; }
     else { hideTip(); cv.style.cursor = ""; } });
   cv.addEventListener("mouseleave", () => { hover = -1; hideTip(); });
-  cv.addEventListener("wheel", e => { e.preventDefault(); const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top; const k2 = Math.max(0.1, Math.min(8, view.k * Math.exp(-e.deltaY * 0.0015))); view.x = px - (px - view.x) * k2 / view.k; view.y = py - (py - view.y) * k2 / view.k; view.k = k2; }, {passive: false});
-  G.focus = tk => { const i = idx[tk]; if (i == null) return; sel = i; const n = nodes[i]; const k2 = Math.max(view.k, 1.6), tx = W / 2 - n.x * k2, ty = H / 2 - n.y * k2; const s0 = {...view}, tt = performance.now(); (function anim(now){ const k = Math.min(1, (now - tt) / 700), e = 1 - Math.pow(1 - k, 3); view.k = s0.k + (k2 - s0.k) * e; view.x = s0.x + (tx - s0.x) * e; view.y = s0.y + (ty - s0.y) * e; if (k < 1) requestAnimationFrame(anim); })(tt); };
+  cv.addEventListener("wheel", e => { e.preventDefault(); const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top; const k2 = Math.max(0.1, Math.min(8, view.k * Math.exp(-e.deltaY * 0.0015))); view.x = px - (px - view.x) * k2 / view.k; view.y = py - (py - view.y) * k2 / view.k; view.k = k2; dirty = true; }, {passive: false});
+  G.focus = tk => { const i = idx[tk]; if (i == null) return; sel = i; const n = nodes[i]; const k2 = Math.max(view.k, 1.6), tx = W / 2 - n.x * k2, ty = H / 2 - n.y * k2; const s0 = {...view}, tt = performance.now(); (function anim(now){ const k = Math.min(1, (now - tt) / 700), e = 1 - Math.pow(1 - k, 3); view.k = s0.k + (k2 - s0.k) * e; view.x = s0.x + (tx - s0.x) * e; view.y = s0.y + (ty - s0.y) * e; dirty = true; if (k < 1) requestAnimationFrame(anim); })(tt); };
   $("gq").addEventListener("keydown", e => { if (e.key === "Enter"){ const q = e.target.value.trim().toUpperCase(); const hit = nodes.find(n => n.id === q) || nodes.find(n => n.id.startsWith(q)) || nodes.find(n => ((TK[n.id] || {}).company || "").toUpperCase().includes(q)); if (hit) G.focus(hit.id); } });
   $("gq").addEventListener("input", e => { const q = e.target.value.trim().toUpperCase(); if (!q){ sel = -1; return; } const hit = nodes.find(n => n.id === q); if (hit) G.focus(hit.id); });
-  $("greset").onclick = () => { sel = -1; autoFit(); };
-  $("gplan").onclick = () => { planOnly = !planOnly; $("gplan").textContent = "★ Plan only: " + (planOnly ? "on" : "off"); $("gplan").classList.toggle("chip", false); $("gplan").style.borderColor = planOnly ? "#34f5a4" : ""; };
-  s.querySelectorAll("#tybars .hb").forEach(b => b.onclick = () => { const ty = b.dataset.ty; if (offTy.has(ty)) offTy.delete(ty); else offTy.add(ty); b.style.opacity = offTy.has(ty) ? .3 : 1; });
+  $("greset").onclick = () => { sel = -1; autoFit(); dirty = true; };
+  $("gplan").onclick = () => { planOnly = !planOnly; $("gplan").textContent = "★ Plan only: " + (planOnly ? "on" : "off"); $("gplan").classList.toggle("chip", false); $("gplan").style.borderColor = planOnly ? "#34f5a4" : ""; dirty = true; };
+  s.querySelectorAll("#tybars .hb").forEach(b => b.onclick = () => { const ty = b.dataset.ty; if (offTy.has(ty)) offTy.delete(ty); else offTy.add(ty); b.style.opacity = offTy.has(ty) ? .3 : 1; dirty = true; });
   $("ghint").textContent = "scroll = zoom · drag = pan · click = profile";
-  addEventListener("resize", () => { if (current === "graph"){ fit(); } });
+  addEventListener("resize", () => { if (current === "graph"){ fit(); dirty = true; } });
 };
 
 /* ---------- DRAWER ---------- */
