@@ -21,7 +21,7 @@ Root: C:/Users/David/Desktop/stock-bot/stock-network
 4. Confirm identity before writing about a ticker: company name from `status.json` ("company") or `fundamentals/<T>.json` profile.name. Do not guess from the symbol. Examples: SIMO = Silicon Motion (not Silicom); ST = Sensata; STM = STMicroelectronics.
 5. Numbers only from the files above, with their as-of date. Never recall or estimate prices, market caps, FCF, margins, targets from memory. If a number is not in the files, say "not in our data". If a file disagrees with what you remember, the file wins.
 6. STOP means stop. If David or Claude (the orchestrator) says stop, you stop in every session and do not resume, until David says so in a new message. Do not claim "I have stopped" and continue elsewhere.
-7. Do NOT run agy/Gemini or `claude -p` batch jobs, bulk loops, or parallel jobs. They burn shared quota. One small question at a time, using file reads.
+7. agy with Hydrogen (David, 2026-12-08): use it frequently for research leads, through `python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label <T> --prompt "..."` only. It always runs Gemini 4 Hydrogen (Medium), one call at a time, and logs a daily count. Never call agy.exe directly or with another model. Verify every fact agy gives against a real source before writing it. Still no `claude -p` batch jobs, bulk loops or parallel jobs (shared quota).
 8. Do not edit stale files (`raw_data/company_overview*.json`, `network_data.json`, `rel_by_ticker.json`, vault `stocky_bot.md` dashboards). They describe an old 30-ticker network and are untrusted.
 9. Suspicious data (price/target mismatch, absurd ratio, wrong name, stale as-of, missing file): do NOT fix it. Tell David and Claude: ticker, file, field, value, what looks wrong.
 
@@ -30,7 +30,7 @@ Root: C:/Users/David/Desktop/stock-bot/stock-network
 - Your duty on regular/ongoing runs is ENRICHMENT: collect more facts and ADD them to existing notes. When Claude or agy are unavailable you stay on enrichment duty; you do not fill in for them.
 
 ## ENRICHMENT DUTY (how to add data)
-- Only existing notes of tickers in `raw_data/universe.json`. One ticker at a time, small steps; no batch loops; no agy/Gemini/`claude -p` calls (use your own web/search/file tools). Skip a ticker you enriched in the last 7 days.
+- Only existing notes of tickers in `raw_data/universe.json`. One ticker at a time, small steps; no batch loops; use agy Hydrogen (rule 7) for leads plus your own web/search/file tools to verify them; no `claude -p` calls. Skip a ticker you enriched in the last 7 days.
 - NEVER OVERRIDE EXISTING DATA. Append only, at the very end of the note, under the final `## Stocky notes` heading, in exactly this form:
 
   ### New data collected — YYYY-MM-DD
