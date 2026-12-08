@@ -461,7 +461,7 @@ def render_levels(p):
 
 BOOK_LABEL = {"main_with_stops": "Main plan with stop-losses", "momentum_top12": "Momentum-only top 12 (shadow)",
               "sleeves_30_70": "30/70 conservative / aggressive sleeves", "long_short_130_30": "Long/short 130/30",
-              "ew_universe": "Equal-weight universe (benchmark)"}
+              "ew_universe": "Equal-weight universe (benchmark)", "engine_no_ai": "Engine without AI review (shadow)"}
 
 
 def render_books(D):

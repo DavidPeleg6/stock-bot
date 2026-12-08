@@ -11,6 +11,7 @@ choosing after ~3 months of live results:
                     raw_data/sleeve_flex.json {"YYYY-MM": {"conservative_pct": 35, "reason": "..."}} (Stocky's discretion,
                     must carry a reason). DD test: conservative sleeve maxDD must stay <= 60% of aggressive maxDD.
   long_short_130_30: from trade_levels.annotate (plan["long_short"]), cover-stops applied on daily closes, borrow 1%/yr.
+  engine_no_ai    : shadow, top 12 by the quant composite before AI conviction (measures the AI layer live)
   ew_universe     : point-in-time equal-weight universe (benchmark)
 
 Usage:
@@ -55,6 +56,12 @@ def build(plan, df, prices):
     top = list(mom.index[:12])
     books["momentum_top12"] = {"desc": "shadow: 12-1 momentum top 12, equal weight",
                                "positions": [{"ticker": t, "side": 1, "weight": round(1 / 12, 4), "entry_price": round(float(last[t]), 4)} for t in top]}
+    # engine without the AI layer: top 12 by composite0 (quant signals only, before the AI conviction), equal weight.
+    # Main book minus this book = what the AI review (conviction + its exclusions) adds; the AI score can't be backtested
+    # honestly (the model knows how past months turned out), so it is measured live.
+    c0 = df.loc[ok, "composite0"].dropna().sort_values(ascending=False) if "composite0" in df.columns else pd.Series(dtype=float)
+    books["engine_no_ai"] = {"desc": "shadow: quant composite only (no AI conviction), top 12, equal weight",
+                             "positions": [{"ticker": t, "side": 1, "weight": round(1 / 12, 4), "entry_price": round(float(last[t]), 4)} for t in c0.index[:12]]}
     # sleeves 30/70 (+/-10 flex)
     flex = (load_json(SLEEVE_FLEX, {}) or {}).get(plan["month"]) or {}
     cons = float(flex.get("conservative_pct", 30))
