@@ -13,7 +13,8 @@ Claude Code runs the pipeline. You read files and explain. You do NOT collect da
 ## Do NOT
 - Run agy/Gemini, `claude -p`, yfinance, or any batch/parallel job. (Old versions of this skill said to; that was wrong and burned shared quota.)
 - Write to raw_data/, monthly_recommendations/, engine/, collectors/, ops/, monthly_learner/, status.json.
-- Create company notes or schedule/edit cron jobs.
+- Create company notes.
+- Touch cron jobs only when David explicitly asks. Sanctioned after his explicit asks: model/provider/name edits, cloning the consolidated deep-dive lane into staggered hourly lanes, and adding a validator lane. Do not restructure Claude-owned script jobs (monthly close, weekly expansion) or any other job unprompted.
 - Write analyses_summary.json, company_overview*.json, or any ratings/targets/allocation.
 
 ## Answering a question
@@ -34,7 +35,7 @@ Add NEW facts to an existing universe note without overriding anything (see SOUL
 1. Pick targets with a backlog scan (`execute_code`): iterate `universe.json` "tickers", skip those with no note file, and regex-check each note for a recent `New data collected` section. Match the heading's em-dash `—` exactly and use a date window covering the last 2-3 days (e.g. `New data collected — 2026-12-0[456]`); an exact single-date match gives false positives on tickers already enriched yesterday.
 2. Resolve identity BEFORE searching: look the ticker up in `status.json` ("company") or `raw_data/fundamentals/<T>.json`. Short/ambiguous symbols (e.g. `S`) return wrong companies on generic web searches. ADR/OTC tickers (NTDOY, MRAAY, SIEGY, TYOYY) must be searched under the underlying company name (Nintendo, Mitsubishi UFJ, Siemens, Tokyo Electron), never the ticker.
 3. Read the target note's tail (last 20 lines via `offset=-20` in `read_file`) to locate the `## Stocky notes` heading and any existing dated subsections.
-4. Gather facts via `web_search` — batch 3-5 related tickers per call for efficiency.
+4. Gather facts via `web_search` — batch 3-5 related tickers per call for efficiency (fast pass only; a single-ticker deep dive uses the "Deep dive" procedure below). Tag web-sourced bullets with their source tier — `[CONFIRMED · T1]`, `[REPORTED · T2]`, `[UNCONFIRMED · T3]`, `[RUMOR · T4]`, `[UNRESOLVED · T<n>]` for contested attribution — and give every forward-looking signal a falsifiable line and a materiality note. Full framework: `references/signal-triage.md`.
 5. Append data using `patch` (not `write_file`): find the `## Stocky notes` heading and insert
    `### New data collected — YYYY-MM-DD` followed by fact bullets and source citations.
    For 5+ tickers, one `execute_code` loop is safer than many patches: per ticker, skip if `New data collected — <today>` already appears anywhere in the file, locate `## Stocky notes`, skip blank lines after the heading, and insert the dated block by string splice — never rewriting existing text.
@@ -51,14 +52,39 @@ Add NEW facts to an existing universe note without overriding anything (see SOUL
 - **ONE TICKER PER PATCH CALL.** Never concatenate data from multiple tickers into a single `patch` call — each patch must contain ONLY that ticker's new data. Batching patches with identical old_strings causes accidental data collision (all data lands in the first matched file).
 - After patching, re-read the target file's last 30 lines to verify the section landed correctly. Do this for every ticker, especially after a multi-ticker run.
 
+### Deep dive (single ticker, when David asks to go deep)
+David explicitly wants depth over speed on one company — multiple search rounds and verification passes are the expected mode, not wasted time. Procedure:
+1. Read the note tail AND every existing `### New data collected` section; build a do-not-duplicate list (guidance figures, RPO totals, segment splits already written). The new section adds only non-duplicate facts.
+2. Query `raw_data/graph.json` for the ticker's edges first — existing supplier/customer/competitor relationships tell you which threads to pull.
+3. One thread at a time: partnerships/announcements, product/technology roadmap, upcoming earnings setup (date, guidance vs consensus, implied move), capex/facility expansion, product launches. For each thread: primary source (company PR/filing/deck) + 1-2 corroborating outlets + graph implication.
+4. Universe-check every mentioned counterparty against `universe.json`; out-of-universe names go on the owning universe ticker's note with an explicit "not in raw_data/universe.json" note — never a new note.
+5. Verification pass before writing: every planned bullet must trace to a retrieved result in context. Dates, quotes, and deal sizes that exist only in reasoning get re-searched or dropped.
+6. One `patch` anchored on the file's actual last line; then verify line-count delta, stocknet marker balance (begin count = end count), and that older dated sections are intact.
+
 ### Pitfalls
-- **Patch partial-read warning:** if `read_file` loaded the note with offset/limit (partial view), the patch tool may refuse to write. Always re-read near the `## Stocky notes` heading (use negative offset) before patching, so the tool sees the full file.
+- **Partial-read write guards:** if `read_file` loaded a file with offset/limit (partial view), `patch`/`write_file` may refuse to write even after later full reads. Re-read the needed region before patching (negative offset for notes, near the `## Stocky notes` heading); for wholesale rewrites, write a new `_v2` file and `mv` it into place, archiving the old one.
 - **Prepend before archived sections:** notes often have `### Archived stocky content (YYYY-MM-DD)` after `## Stocky notes`. Insert new data before those archived blocks so it stays visible.
 - **Flexible old_string:** when a note has archived content after `## Stocky notes`, the `old_string` must be the last line of that archived content (e.g., the "Analyst Consensus" line or the archival note paragraph), not the `## Stocky notes` heading itself. Use the actual last line visible in the file tail as your anchor.
 - **Non-chronological section ordering:** dated enrichment sections may appear out of date order (newest first, not newest last) because each `patch` appends after the `## Stocky notes` heading. Always use the file's actual last line as your anchor, not the most recent dated section.
-- **Cron job race condition:** a keep-alive cron job can enrich the same tickers simultaneously. Before patching, re-read the file tail to check if another run already added data for today. If a `### New data collected — YYYY-MM-DD` section already exists, skip enrichment for that ticker this run rather than duplicating.
+- **Cron job race condition:** a keep-alive cron job can enrich the same tickers simultaneously. Before patching, re-read the file tail to check if another run already added data for today. If a `### New data collected — YYYY-MM-DD` section already exists AND covers the same facts, skip enrichment for that ticker this run rather than duplicating. A genuinely new run with new facts adds its own same-date section — never merge new facts into an existing same-date section, because that edits older content.
+- **Cron-driven enrichment uses a reduced toolset:** write enrichment cron prompts so they complete with `read_file`, `search_files` and `web_search` alone; the `execute_code` backlog-scan and loop steps above assume an interactive session. Same constraint in any cron/delegation-started (unattended) turn: `execute_code` and `python -c/-e` are blocked — write a script file and run `python3 script.py` via terminal instead.
+- **Cron failure notifications are usually infrastructure, not data:** on a local single-slot server, "rejected as too large" = slot contention; on cloud lanes, HTTP 429 = provider throttle onset. Either way: check `hermes cron list` / jobs.json status+streak counts, let the next tick retry, and change nothing until failures persist or streaks climb. Diagnosis: the hermes-agent skill's background-systems reference (cron section).
 - **Preserve user notes:** some notes contain hand-written content under `## Stocky notes` (e.g., "my own note about MU"). Never overwrite or delete those.
-- **Skip recently enriched:** skip tickers enriched in the last 7 days to avoid redundant data collection.
+- **Skip recently enriched:** skip tickers enriched in the last 7 days during regular runs to avoid redundant data collection. Exception: a deep dive David explicitly asked for proceeds regardless of recent enrichment, using the do-not-duplicate list instead (read every existing dated section first; add only new facts).
+- **Fact contamination from recall:** during long research, reasoning accumulates "remembered" facts that never appeared in any search result — wrong dates, invented items, half-remembered deal sizes. Every enrichment bullet must trace to a retrieved result in context; re-search or drop anything that exists only in memory.
+- **Contested attribution:** when sources attribute the same announcement to different companies, record `[UNRESOLVED]` with both attributions and sources; do not pick the side that fits the narrative.
+- **Unverifiable numbers:** market-reaction figures (intraday moves, % changes) that cannot be cross-checked against our data, and snippet numbers with an unclear referent, are excluded entirely rather than written with a caveat.
+
+## Fleet & expansion operations (David-authorized)
+
+David runs the enrichment fleet and universe waves through Stocky directly. Standing rules:
+
+- **Universe durability:** `universe.json` is generated (seed + `raw_data/universe_additions.json`); never edit it directly — a rebuild wipes direct edits. Append to the additions file (tickers + wave record), rebuild, verify. Procedure + asserts: `references/fleet-operations.md`.
+- **Audit before apply:** every expansion wave gets two independent tinsel-subagent audits (validity: listed / not acquired away / not already in; skeptic: scope, quality bar, retirement) before anything is applied. After every bulk append, assert the count landed and spot-check per-ticker presence — a fused/typo'd token silently drops one name and invents a fake one.
+- **Scope:** expansion is NOT tech-only — any best-improving investable stock qualifies (David). The weekly pipeline job's own waves stay tech/link-only (its rule); Stocky waves carry the broader mandate via the additions file. Never edit the weekly job's logic.
+- **Lanes:** deep-dive lanes run on the cloud model (tinsel-alpha via nous), staggered hourly. A local single-slot model server caps concurrency — migrate traffic to a cloud provider before scaling lanes. First HTTP 429 in jobs.json = throttle onset; report counts, trim only when David says. Pin models explicitly (`--model … --provider …`); never `--pin` — it locks the *config-file default* model, which may be a retired one. Change the profile default with `hermes config set` (direct config.yaml edits are refused) and unset stale `model.base_url` when switching providers. Detail: `references/fleet-operations.md`.
+- **<5-minute rule:** a dive that appended in under 5 minutes is presumed cursory → independent re-validation (validator lane or a fresh subagent). Fast runs that appended nothing (already-enriched skips) are honest, not suspect. Measurement + correction format: `references/fleet-operations.md`; tagging rules: `references/signal-triage.md`.
+- **Viewer deliverables:** standalone single-file HTML (embedded data, no fetch) + SQLite DB in the vault `viewer/` folder; open it in the preview pane and QA the rendered output before reporting it works. Lanes never write the DB directly — importer batches only.
 
 ## Anomaly alerts
 Use `raw_data/intraday.json` and `status.json` for holdings in current.json. Report: ticker, move, as-of, why it might matter (graph.json links), what to check. Do not recommend trades beyond explaining the current plan.

@@ -54,5 +54,391 @@
       ],
       "score": 0.5984
     }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "RBRK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic cybersecurity partnership integrating Rubrik Security Cloud data-at-rest fingerprinting with Zscaler Data Protection inline DLP to prevent double-extortion ransomware.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of joint Rubrik-Zscaler zero-trust data security deployments accelerates, then both companies will report higher net retention and joint DLP/cloud security attach rates over the next two quarters.",
+    "source": "Rubrik & Zscaler RSA Conference Press Release (2023-04-24) and Zscaler-Rubrik Solution Guide (updated 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.612,
+      "excess_corr_3m": 0.729,
+      "lead_lag": {
+        "leader": "ZS",
+        "lag": 2,
+        "r": -0.146
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "PANW"
+      ],
+      "score": 0.9837
+    }
+  },
+  {
+    "ticker": "SANM",
+    "counterparty": "JBL",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct Tier-1 Electronics Manufacturing Services (EMS) competitors vying for OEM manufacturing contracts across AI/cloud data center hardware, communications, industrial, medical, and automotive.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If hyperscalers or networking OEMs shift AI server or optical hardware assembly share from Jabil to Sanmina (or vice versa), then the winner's IMS segment revenue growth will outperform the loser's over the next two quarters.",
+    "source": "Sanmina Corporation Form 10-K (Competition / Integrated Manufacturing Solutions disclosure, FY2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.549,
+      "excess_corr_3m": 0.737,
+      "lead_lag": {
+        "leader": "SANM",
+        "lag": 5,
+        "r": -0.1382
+      },
+      "shared_counterparties": [
+        "ANET",
+        "ARW",
+        "BHE",
+        "FLEX",
+        "SMCI"
+      ],
+      "score": 0.9517
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "ADBE",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic enterprise AI agent interoperability partnership integrating Adobe Experience Platform Agent Orchestrator with Workday's Agent Partner Network and Agent Gateway (with Workday also deploying Adobe Experience Cloud).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If joint enterprise customers adopt cross-platform AI agent workflows between Workday and Adobe Experience Cloud, then both vendors will see higher enterprise AI attach rates within 2-4 quarters.",
+    "source": "Adobe Press Release (2025-03-18) & Workday Press Release (2025-06-03)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.743,
+      "excess_corr_3m": 0.677,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CRM",
+        "DOCU",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.95
+    }
+  },
+  {
+    "ticker": "MKSI",
+    "counterparty": "ICHR",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both MKS and Ichor rely heavily on Applied Materials and Lam Research as top direct customers for semiconductor wafer fab equipment subsystems (76% of Ichor's revenue combined; ~24-27% of MKS's revenue historically).",
+    "revenue_exposure": "76% of ICHR revenue; ~24-27% of MKSI revenue",
+    "strength": "critical",
+    "hypothesis": "If Applied Materials or Lam Research cuts wafer fab equipment build schedules by 10%+, then both Ichor and MKS semiconductor subsystem revenues will contract in the same or following quarter.",
+    "source": "Ichor Holdings Form 10-K & MKS Inc. Form 10-K (Customer Concentration disclosures)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.611,
+      "excess_corr_3m": 0.656,
+      "lead_lag": {
+        "leader": "ICHR",
+        "lag": 5,
+        "r": -0.1456
+      },
+      "shared_counterparties": [
+        "AMAT",
+        "ASML",
+        "LRCX"
+      ],
+      "score": 0.9464
+    }
+  },
+  {
+    "ticker": "COHR",
+    "counterparty": "SMTC",
+    "direction": "partners_with",
+    "type": "networking",
+    "what": "Technology partnership and component interoperability collaboration pairing Semtech FiberEdge PAM4 drivers/TIAs with Coherent high-speed optical lasers for 800G/1.6T and LPO AI data center transceivers.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscalers accelerate 1.6T and Linear Pluggable Optics (LPO) transceiver deployments using 200G-per-lane architectures, then both Coherent's transceiver/laser sales and Semtech's FiberEdge IC revenue will accelerate within 1-2 quarters.",
+    "source": "Semtech & Coherent OFC/ECOC Joint Demonstrations and Press Releases (2023-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.585,
+      "excess_corr_3m": 0.641,
+      "lead_lag": {
+        "leader": "SMTC",
+        "lag": 5,
+        "r": -0.1664
+      },
+      "shared_counterparties": [
+        "CRDO",
+        "LITE",
+        "TSEM"
+      ],
+      "score": 0.9358
+    }
+  },
+  {
+    "ticker": "PANW",
+    "counterparty": "OKTA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Expanded strategic cybersecurity partnership integrating Okta Workforce Identity with Palo Alto Networks Prisma Access Browser and Identity Threat Protection with Okta AI with Cortex XSIAM and Cortex XDR across nearly 2,000 joint enterprise customers.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Palo Alto Networks replaces or deprioritizes Okta native connectors in Cortex XSIAM and Prisma Access Browser following its CyberArk acquisition, then Okta's enterprise expansion in joint PANW accounts will slow within 2 quarters.",
+    "source": "Palo Alto Networks and Okta Joint Press Release (July 15, 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.689,
+      "excess_corr_3m": 0.801,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "ZS"
+      ],
+      "score": 0.9051
+    }
+  },
+  {
+    "ticker": "MKSI",
+    "counterparty": "ONTO",
+    "direction": "supplies_to",
+    "type": "components",
+    "what": "MKS Inc. supplies customized Newport precision motion solutions and subsystems to Onto Innovation for its semiconductor metrology and inspection equipment.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Onto Innovation reduces metrology and inspection tool production due to slower advanced packaging or foundry capex, then MKS precision motion subsystem orders from Onto will decline within 1 to 2 quarters.",
+    "source": "MKS Instruments Press Release: 2024 Supplier Excellence Award for Innovation from Onto Innovation (December 4, 2024)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.688,
+      "excess_corr_3m": 0.795,
+      "lead_lag": {
+        "leader": "MKSI",
+        "lag": 5,
+        "r": -0.1653
+      },
+      "shared_counterparties": [
+        "KLAC"
+      ],
+      "score": 0.9046
+    }
+  },
+  {
+    "ticker": "CIEN",
+    "counterparty": "GLW",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both sell optical networking products materially to AT&T: Ciena supplies optical transport and routing systems while Corning supplies optical fiber and cable.",
+    "revenue_exposure": "10.5% of CIEN FY2025 revenue ($500.7M); >$3B multi-year AT&T fiber agreement for GLW (annual share unknown)",
+    "strength": "strong",
+    "hypothesis": "If AT&T accelerates or cuts fiber-to-the-premises and backbone capex, then both CIEN optical systems and GLW optical communications revenue guidance will revise in the same direction within 1-2 quarters.",
+    "source": "Ciena FY2025 Form 10-K (ended Nov 1, 2025); Corning-AT&T $3B+ optical fiber supply agreement announcement (Sep 29, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.533,
+      "excess_corr_3m": 0.618,
+      "lead_lag": {
+        "leader": "CIEN",
+        "lag": 5,
+        "r": -0.13
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "COHR",
+        "GOOGL",
+        "LITE",
+        "LUMN",
+        "META",
+        "MSFT",
+        "T",
+        "TSM",
+        "VZ"
+      ],
+      "score": 0.8804
+    }
+  },
+  {
+    "ticker": "LRCX",
+    "counterparty": "KLAC",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both supply critical wafer fabrication equipment materially to TSMC (as well as Samsung, Micron, and SK hynix): Lam supplies etch/deposition tools and KLA supplies process control and inspection systems.",
+    "revenue_exposure": "~19% of KLAC FY2025-FY2026 revenue from TSMC; 55% of LRCX FY2026 revenue across top 4 customers (16%, 15%, 12%, 12%) including TSMC",
+    "strength": "critical",
+    "hypothesis": "If TSMC raises or cuts its annual wafer fab capex guidance, then both LRCX and KLAC quarterly bookings and revenue outlook will move in the same direction within 1-2 quarters.",
+    "source": "KLA FY2025 and FY2026 Form 10-K (19% TSMC); Lam Research FY2026 Form 10-K (ended Jun 28, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.49,
+      "excess_corr_3m": 0.644,
+      "lead_lag": {
+        "leader": "KLAC",
+        "lag": 5,
+        "r": -0.1335
+      },
+      "shared_counterparties": [
+        "AMAT",
+        "AMKR",
+        "ASML",
+        "ASX",
+        "INTC",
+        "MCHP",
+        "MKSI",
+        "MU",
+        "NVDA",
+        "NVMI",
+        "TSM",
+        "TXN",
+        "UMC"
+      ],
+      "score": 0.8736
+    }
+  },
+  {
+    "ticker": "MKSI",
+    "counterparty": "UCTT",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both supply critical wafer-fab subsystems and components materially to Applied Materials and Lam Research (MKS supplies RF power, vacuum, and gas subsystems; UCTT supplies gas delivery systems and sub-assemblies).",
+    "revenue_exposure": "58.7% of UCTT FY2025 revenue combined from AMAT and LRCX; ~24%-27% historically of MKSI revenue combined",
+    "strength": "critical",
+    "hypothesis": "If Applied Materials or Lam Research cuts wafer fab equipment build rates or subsystem orders, then both UCTT and MKSI semiconductor subsystem revenues will decline within 1 quarter.",
+    "source": "Ultra Clean Holdings FY2025 Form 10-K (ended Dec 26, 2025); MKS Inc. Form 10-K customer concentration disclosures",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.605,
+      "excess_corr_3m": 0.635,
+      "lead_lag": {
+        "leader": "UCTT",
+        "lag": 5,
+        "r": -0.1869
+      },
+      "shared_counterparties": [
+        "AMAT",
+        "LRCX"
+      ],
+      "score": 0.8736
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "INTU",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "Adobe supplies Adobe Experience Platform, Real-Time CDP, and Adobe GenStudio for Performance Marketing to Intuit to power AI-driven marketing across TurboTax, QuickBooks, Credit Karma, and Mailchimp.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Intuit reduces or replaces its Adobe Experience Platform and GenStudio deployment, then Adobe's Digital Experience enterprise expansion metrics will reflect lower seat/consumption growth within 1-2 quarters.",
+    "source": "Adobe Customer Story - Intuit (adobe.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.69,
+      "excess_corr_3m": 0.598,
+      "lead_lag": {
+        "leader": "ADBE",
+        "lag": 4,
+        "r": -0.1369
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "score": 0.8722
+    }
+  },
+  {
+    "ticker": "AEIS",
+    "counterparty": "BHE",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both Advanced Energy Industries and Benchmark Electronics sell materially to Applied Materials, Inc., their largest disclosed customer.",
+    "revenue_exposure": "AEIS: 26% (FY24 10-K); BHE: 14% (FY25 10-K)",
+    "strength": "critical",
+    "hypothesis": "If Applied Materials cuts wafer fab equipment orders or lowers quarterly revenue guidance by more than 5%, then both AEIS and BHE will report order softness and negative stock reactions within 1-2 quarters.",
+    "source": "Benchmark Electronics FY2025 Form 10-K (filed Feb 2026) and Advanced Energy Industries FY2024 Form 10-K (sec.gov)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.65,
+      "excess_corr_3m": 0.783,
+      "lead_lag": {
+        "leader": "BHE",
+        "lag": 2,
+        "r": -0.1521
+      },
+      "shared_counterparties": [
+        "FLEX"
+      ],
+      "score": 0.8722
+    }
+  },
+  {
+    "ticker": "ADP",
+    "counterparty": "CTSH",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "ADP supplies ADP SmartCompliance (Incentive Management) to Cognizant to manage U.S. economic development tax incentives and compliance across Cognizant's workforce.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Cognizant expands or terminates its ADP SmartCompliance deployment or major enterprise HCM-payroll integration work, then ADP's enterprise compliance/outsourcing retention metrics will shift within 2-4 quarters.",
+    "source": "ADP Case Study - Cognizant (adp.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-07",
+    "evidence": {
+      "excess_corr_1y": 0.616,
+      "excess_corr_3m": 0.634,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ORCL",
+        "SAP",
+        "WDAY"
+      ],
+      "score": 0.8651
+    }
   }
 ]

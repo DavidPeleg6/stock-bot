@@ -133,7 +133,7 @@ def plan_svg(cur):
             f'composite {p.get("composite", 0):.2f}, agy conviction {conv}</title>'
             f'<text class="tk" x="0" y="{y + 15}">{E(p["ticker"])}</text>'
             f'<rect class="bar" x="{left}" y="{y}" width="{bw:.1f}" height="20" rx="3"/>'
-            f'<text class="v" x="{left + bw + 8:.1f}" y="{y + 15}">{p["weight"]*100:.1f}%  ·  ${p.get("dollars", 0):,.0f}</text>'
+            f'<text class="v" x="{left + bw + 8:.1f}" y="{y + 15}">{p["weight"]*100:.1f}%  Â·  ${p.get("dollars", 0):,.0f}</text>'
             f'<text class="cv" x="{W - 4}" y="{y + 15}" text-anchor="end">{"" if conv is None else f"{conv:+.2f}"}</text></g>')
     h = 26 + len(pos) * rowh
     head = (f'<text class="ax" x="0" y="12">Ticker</text><text class="ax" x="{left}" y="12">Weight and dollars</text>'
@@ -304,8 +304,10 @@ def parse_jobs():
             if dom != "*":
                 monthly.append((name, dom, mon, hr, mi, not j.get("enabled", True)))
                 continue
-            for h in hr.split(","):
-                jobs.append((name, runner, dmap(dow), int(h), int(mi), not j.get("enabled", True)))
+            hours = range(24) if hr == "*" else [int(x) for x in hr.split(",") if x.isdigit()]
+            minutes = [int(x) for x in mi.split(",") if x.isdigit()] or [0]
+            for h in hours:
+                jobs.append((name, runner, dmap(dow), int(h), minutes[0], not j.get("enabled", True)))
     sched = load(KIT / "claude-code/scheduled-tasks/schedules.json", {}) or {}
     for t in sched.get("tasks", []):
         mi, hr, dom, mon, dow = t["cronExpression"].split()

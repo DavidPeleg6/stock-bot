@@ -13,7 +13,6 @@ DISTINCT_BONUS = 1.5
 US_EXCH = {"NMS", "NGM", "NCM", "NYQ", "ASE", "PCX", "BTS"}
 OTC_EXCH = {"PNK", "OQX", "OQB", "OEM"}   # US OTC ADRs of foreign leaders (Infineon, Tokyo Electron...); allowed with --allow-otc
 TECH_SECTORS = {"Technology", "Communication Services"}
-LINKED_SECTORS = {"Industrials", "Utilities", "Consumer Cyclical", "Basic Materials"}
 MIN_CAP, MIN_DOLLAR_VOL = 5e9, 20e6
 CACHE_FILE = RAW / "expansion_cache.json"
 CACHE_DAYS = 7
@@ -75,13 +74,12 @@ def check(c, info):
     sec = info.get("sector")
     if sec in TECH_SECTORS:
         return None
-    if sec in LINKED_SECTORS:
-        n_t = len(set(l["universe_ticker"] for l in c["links"]))
-        non_comp = any(l.get("type") != "competitor" for l in c["links"])
-        if n_t >= 2 and non_comp:
-            return None
-        return f"sector {sec} needs >=2 linked universe tickers and a non-competitor link (has {n_t}, non-competitor={non_comp})"
-    return f"sector {sec} not in scope"
+    # David 2026-12-08: scope is not tech-only. Every other sector is admitted on real supply-chain linkage.
+    n_t = len(set(l["universe_ticker"] for l in c["links"]))
+    non_comp = any(l.get("type") != "competitor" for l in c["links"])
+    if n_t >= 2 and non_comp:
+        return None
+    return f"sector {sec} needs >=2 linked universe tickers and a non-competitor link (has {n_t}, non-competitor={non_comp})"
 
 
 def main():

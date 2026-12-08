@@ -1,11 +1,30 @@
 {
-  "note": "Permanently out of scope for the tech supply-chain universe (read by expand_universe.py and radar.py). Add names with a reason; delisted/acquired names go in universe_additions.json waves[].removed instead.",
-  "excluded": {
+  "note": "Permanent exclusions (read by expand_universe.py and radar.py). Since 2026-12-08 the universe is not tech-only (David), so the earlier sector-based exclusions were moved to formerly_excluded_by_sector. Add names with a reason; delisted/acquired names go in universe_additions.json waves[].removed instead.",
+  "excluded": {},
+  "formerly_excluded_by_sector": {
     "F": "carmaker, not tech supply chain (removed 2026-12-04)",
-    "DIS": "media", "SIRI": "media", "OMC": "ad agency", "PUBGY": "ad agency",
-    "BA": "aerospace prime", "LMT": "defense prime", "RTX": "defense prime", "MGA": "auto parts",
-    "GM": "carmaker", "STLA": "carmaker", "TM": "carmaker", "HMC": "carmaker",
-    "WMT": "retailer", "TGT": "retailer", "BBY": "retailer", "WMG": "music label", "UMGNF": "music label",
-    "JPM": "bank", "BAC": "bank", "WFC": "bank", "C": "bank", "GS": "bank", "MS": "bank"
+    "DIS": "media",
+    "SIRI": "media",
+    "OMC": "ad agency",
+    "PUBGY": "ad agency",
+    "BA": "aerospace prime",
+    "LMT": "defense prime",
+    "RTX": "defense prime",
+    "MGA": "auto parts",
+    "GM": "carmaker",
+    "STLA": "carmaker",
+    "TM": "carmaker",
+    "HMC": "carmaker",
+    "WMT": "retailer",
+    "TGT": "retailer",
+    "BBY": "retailer",
+    "WMG": "music label",
+    "UMGNF": "music label",
+    "JPM": "bank",
+    "BAC": "bank",
+    "WFC": "bank",
+    "C": "bank",
+    "GS": "bank",
+    "MS": "bank"
   }
 }

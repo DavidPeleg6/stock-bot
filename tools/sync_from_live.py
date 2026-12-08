@@ -113,6 +113,17 @@ def sync():
         shutil.rmtree(c / "memory")
     for m in CLAUDE_MEM.glob("*.md"):
         copy(m, c / "memory" / m.name)
+    # Master Plan (Stocky's portfolio plan) and the viewer build scripts + page; stocky.db is runtime state.
+    vault = Path.home() / "Documents" / "Obsidian Vault" / "stock-network"
+    o = KIT / "obsidian" / "stock-network"
+    for f in ("PORTFOLIO_PLAN.md", "PORTFOLIO_PLAN_v1.md"):
+        copy(vault / f, o / f)
+    v = o / "viewer"
+    if v.exists():
+        shutil.rmtree(v)
+    for p in sorted((vault / "viewer").glob("*")):
+        if p.is_file() and p.suffix in {".py", ".html", ".md"}:
+            copy(p, v / p.name)
     import subprocess
     subprocess.run([sys.executable, str(KIT / "tools" / "build_architecture.py"), "--live", str(LIVE_NET)], check=False)
     print("sync done")

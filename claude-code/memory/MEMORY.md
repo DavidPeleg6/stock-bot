@@ -1,2 +1,3 @@
 - [Stock-network pipeline](stock-network-pipeline.md) — layout, ownership, key design decisions of the recommender
 - [Stock-network user prefs](stock-network-user-prefs.md) — Sonnet subagents, agy for reasoning, autonomy, link-discovery focus
+- [Stocky full permissions](stocky-full-permissions.md) — since 2026-12-08 stocky may do anything Claude may, until further notice

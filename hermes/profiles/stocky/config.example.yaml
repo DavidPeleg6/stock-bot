@@ -70,9 +70,8 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: Qwen3.6-35B-A3B-UD-Q4_K_M
-  provider: llamacpp
-  base_url: http://127.0.0.1:18434/v1
+  default: stealth/tinsel-alpha
+  provider: nous
   api_mode: chat_completions
 telemetry:
   shared_metrics:
@@ -87,6 +86,7 @@ plugins:
   enabled:
     - advanced-delegation
     - camofox
+    - hermes-mobile-app-connector
     - memory-wiki
   disabled: []
 platform_toolsets:
@@ -159,3 +159,5 @@ tool_output:
   max_bytes: 500000
   max_lines: 20000
   max_line_length: 20000
+_default_plugins_installed:
+  - hermes-mobile-app-connector

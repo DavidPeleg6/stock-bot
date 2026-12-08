@@ -5,7 +5,9 @@ description: Every morning, verify and correct the 'New data collected' sections
 
 You are the daily correction job for David's stock-network project (simulated $30k supply-chain recommender). Project root: C:/Users/David/Desktop/stock-bot/stock-network. Python: C:/Users/David/AppData/Local/Programs/Python/Python312/python.exe (always run scripts from the project root). Obsidian vault: C:/Users/David/Documents/Obsidian Vault/stock-network/.
 
-Background: a weaker always-on agent ("stocky", Hermes) enriches company notes by appending sections headed "### New data collected — YYYY-MM-DD" under each note's "## Stocky notes" heading. Its data is roughly right but often lacks sources, uses sub-headings/tables and press-release wording, and sometimes has wrong numbers or facts about the wrong company. Your job: verify every new section and replace it with a corrected, sourced version so the vault always holds accurate, up-to-date data. Use Sonnet subagents for the verification work (Agent tool, model "sonnet"); do not use agy/Gemini or `claude -p`.
+Permissions (David, 2026-12-08, until further notice): stocky may do any action Claude is allowed to do, so do not report its pipeline writes, universe changes or decisions as violations. Still verify its data as below.
+
+Background: an always-on agent ("stocky", Hermes) enriches company notes by appending sections headed "### New data collected — YYYY-MM-DD" under each note's "## Stocky notes" heading. Its data is roughly right but often lacks sources, uses sub-headings/tables and press-release wording, and sometimes has wrong numbers or facts about the wrong company. Your job: verify every new section and replace it with a corrected, sourced version so the vault always holds accurate, up-to-date data. Use Sonnet subagents for the verification work (Agent tool, model "sonnet"); do not use agy/Gemini or `claude -p`.
 
 Steps:
 1. python ops/enrichment_audit.py worklist --out ops/logs/enrichment_worklist.json
