@@ -73,7 +73,7 @@ def sync():
         if (net / d).exists():
             shutil.rmtree(net / d)
         copy_tree(LIVE_NET / d, net / d)
-    for f in ("forecast_calibration.json", "stops_shorts_study.json"):   # small study outputs the engine reads
+    for f in ("forecast_calibration.json", "stops_shorts_study.json", "analyst_study.json"):   # small study outputs the engine reads
         copy(LIVE_NET / "engine" / "output" / f, net / "engine" / "output" / f)
     copy(LIVE_NET / ".claude" / "launch.json", net / ".claude" / "launch.json")
     copy(LIVE_NET / "system_flow.html", net / "system_flow.html")

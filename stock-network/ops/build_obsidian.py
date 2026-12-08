@@ -1078,7 +1078,7 @@ def signals_block(me, D):
     out.append(table(["Signal", "Value"], rows))
     if f:
         cz = []
-        for k in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "insider_bonus"):
+        for k in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "target_revision", "insider_bonus"):
             v = fnum(f.get(k))
             if v is not None:
                 cz.append([k.replace("_", " "), f"{v:+.2f}"])

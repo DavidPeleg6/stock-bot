@@ -12,13 +12,16 @@ con = sqlite3.connect(DB)
 cur = con.cursor()
 cur.execute("""CREATE TABLE IF NOT EXISTS claims (
     claim_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    ticker TEXT, section_date TEXT, tier TEXT,
+    ticker TEXT, section_date TEXT, published_at TEXT, tier TEXT,
     text TEXT, has_source INTEGER, source_url TEXT,
     dedupe_key TEXT UNIQUE, supersedes_claim_id INTEGER, imported_at TEXT)""")
 # Migration for DBs created before supersedes existed.
 cols = [r[1] for r in cur.execute("PRAGMA table_info(claims)")]
 if "supersedes_claim_id" not in cols:
     cur.execute("ALTER TABLE claims ADD COLUMN supersedes_claim_id INTEGER")
+# Migration for C-20261208-9 published_at (parse Source: date in build_viewer.py).
+if "published_at" not in cols:
+    cur.execute("ALTER TABLE claims ADD COLUMN published_at TEXT")
 cur.execute("CREATE INDEX IF NOT EXISTS idx_claims_ticker ON claims(ticker)")
 # Seed supersedes history from existing rows (same ticker+URL, last 20 each).
 # Supersession requires BOTH word-set Jaccard >= 0.8 AND identical
@@ -39,6 +42,24 @@ sec_re = re.compile(r"^### New data collected — (\d{4}-\d{2}-\d{2})", re.M)
 tier_re = re.compile(r"\[(CONFIRMED|REPORTED|UNCONFIRMED|RUMOR|UNRESOLVED)")
 url_re = re.compile(r"https?://[^\s)]+")
 import datetime
+def _published_at(s, section_date=None):
+    # C-20261208-9: publication date from the bullet's Source: part
+    # ("Source: <publisher>, YYYY-MM-DD"); NULL when absent/invalid.
+    # Guard: a date after the section (collection) date cannot be a
+    # publication date (it is an event/contested date in the Source text).
+    idx = s.find("Source:")
+    if idx < 0:
+        return None
+    m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", s[idx:])
+    if not m:
+        return None
+    try:
+        datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+    if section_date and m.group(0) > section_date:
+        return None
+    return m.group(0)
 ts = datetime.datetime.now().isoformat(timespec="seconds")
 
 inserted = skipped = 0
@@ -74,8 +95,8 @@ for t in tickers:
                     if union and len(tk & ptoks) / len(union) >= 0.8:
                         sup = pid
                         break
-            cur.execute("INSERT OR IGNORE INTO claims (ticker, section_date, tier, text, has_source, source_url, dedupe_key, supersedes_claim_id, imported_at) VALUES (?,?,?,?,?,?,?,?,?)",
-                        (t, date, tier, s[:600], has_src, url, dkey, sup, ts))
+            cur.execute("INSERT OR IGNORE INTO claims (ticker, section_date, published_at, tier, text, has_source, source_url, dedupe_key, supersedes_claim_id, imported_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                        (t, date, _published_at(s, date), tier, s[:600], has_src, url, dkey, sup, ts))
             if cur.rowcount:
                 inserted += 1
                 if sup: superseding += 1

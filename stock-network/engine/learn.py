@@ -17,6 +17,22 @@ import agy_client
 IC_SCALE = 0.10      # weight delta per unit IC
 LLM_BLEND = 0.30     # how much of the LLM-proposed weight change is blended in
 MIN_N_IC = 8
+MIN_IC_MONTHS = 3    # 2026-12-08 review fix 5: weights move only on >= 3 months of LIVE IC (trailing mean, up to 6 months)
+IC_WINDOW = 6
+
+
+def trailing_ic(ic, prev):
+    """Mean of this month's per-signal IC and up to IC_WINDOW-1 prior learner months (live evidence only)."""
+    out = {}
+    hist = [p.get("signal_ic") or {} for p in prev][-(IC_WINDOW - 1):]
+    for s, v in ic.items():
+        vals = [h.get(s, {}).get("ic") for h in hist] + [v.get("ic")]
+        ns = [h.get(s, {}).get("n", 0) for h in hist] + [v.get("n", 0)]
+        vals = [x for x, n in zip(vals, ns) if x is not None and n >= MIN_N_IC]
+        out[s] = {"ic": round(float(np.mean(vals)), 4) if vals else None, "months": len(vals),
+                  "t_stat": round(float(np.mean(vals) / (np.std(vals, ddof=1) / np.sqrt(len(vals)))), 2) if len(vals) >= 3 and np.std(vals, ddof=1) > 0 else None,
+                  "n": min(ns) if vals else 0}
+    return out
 
 
 def spearman(x, y):
@@ -256,7 +272,14 @@ def run(month, ctx, no_llm=False):
         adj = {}
 
     # ---- apply adjustments to model_config (bounded)
-    new_w, dw = apply_weight_changes(cfg, ic, adj.get("weight_changes"))
+    tic = trailing_ic(ic, prev)
+    report["signal_ic_trailing"] = tic
+    months = min((v["months"] for v in tic.values() if v["ic"] is not None), default=0)
+    if months >= MIN_IC_MONTHS:
+        new_w, dw = apply_weight_changes(cfg, tic, adj.get("weight_changes"))
+    else:   # not enough live evidence yet: log IC, keep weights (LLM-proposed changes are recorded, not applied)
+        new_w, dw = dict(cfg["signal_weights"]), {s_: 0.0 for s_ in cfg["signal_weights"]}
+        report["weights_frozen_reason"] = f"only {months} month(s) of live IC; weights move after {MIN_IC_MONTHS}"
     ref_date = tr["end_date"]
     applied_c = apply_cautions(cfg, adj.get("cautions"), ref_date)
     lv = []

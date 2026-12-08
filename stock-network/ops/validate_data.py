@@ -689,7 +689,7 @@ def check_status():
                 add("WARN", "llm_target_extreme", f, t, "llm_research.target_price", lr.get("target_price"), "LLM target >4x price")
     # features csv: z-scores and momentum
     if len(FEAT):
-        zc = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "composite0", "composite"]
+        zc = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "target_revision", "composite0", "composite"]
         for t, r in FEAT.iterrows():
             for c in zc:
                 v = r.get(c)
@@ -697,7 +697,7 @@ def check_status():
                     add("WARN" if t not in NEW else "INFO", "feature_nan", os.path.basename(FEAT_PATH), t, c, v, "NaN z-score/composite")
                 elif c in FEAT.columns and num(v) and abs(v) > 6:
                     add("ERROR", "zscore_out_of_range", os.path.basename(FEAT_PATH), t, c, v, "|z| > 6")
-                elif c in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality") and num(v) and abs(v) > 3.0001:
+                elif c in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality", "target_revision") and num(v) and abs(v) > 3.0001:
                     add("ERROR", "zscore_beyond_winsor", os.path.basename(FEAT_PATH), t, c, v, "|z| exceeds the winsor limit of 3 (features.winsor_z)")
             m_stored = r.get("momentum_12_1_raw")
             m_calc = momentum_from_prices(t)

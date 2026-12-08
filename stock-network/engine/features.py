@@ -158,6 +158,31 @@ def insider_net_buying(universe):
     return out
 
 
+def target_revision(tick, asof_ts, window=120, lag_days=30, min_firms=3):
+    """Point-in-time consensus price-target change over `lag_days` (median of each firm's latest target in the window).
+    Source raw_data/analyst_history.parquet (collectors/analyst_targets.py). Tested in engine/study_analyst.py:
+    monthly IC +0.029 (t 1.48) vs analyst_upside -0.022 (t -0.94), 2022-2026."""
+    f = RAW / "analyst_history.parquet"
+    if not f.exists():
+        return pd.Series(np.nan, index=tick)
+    h = pd.read_parquet(f)
+    h = h[(h["currentPriceTarget"] > 0) & (h["ticker"].isin(tick))]
+
+    def cons(g, d):
+        x = g[(g["GradeDate"] <= d) & (g["GradeDate"] > d - pd.Timedelta(days=window))]
+        if x.empty:
+            return np.nan
+        last = x.sort_values("GradeDate").groupby("Firm").tail(1)
+        return float(last["currentPriceTarget"].median()) if len(last) >= min_firms else np.nan
+
+    d0 = pd.Timestamp(asof_ts) + pd.Timedelta(hours=23, minutes=59)
+    out = {}
+    for t, g in h.groupby("ticker"):
+        c0, c1 = cons(g, d0), cons(g, d0 - pd.Timedelta(days=lag_days))
+        out[t] = (c0 / c1 - 1) if c0 and c1 and np.isfinite(c0) and np.isfinite(c1) else np.nan
+    return pd.Series(out, dtype=float).reindex(tick)
+
+
 def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cut=0.5):
     graph = graph or load_json(RAW / "graph.json", {})
     status = status or (load_json(STATUS, {}) or {}).get("tickers", {})
@@ -194,6 +219,8 @@ def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cu
     df["momentum_12_1"] = winsor_z(mom)
     df["customer_spillover"] = winsor_z(spill)
     df["quality"] = winsor_z(df["quality_raw"])
+    df["target_revision_raw"] = target_revision(tick, asof_ts)
+    df["target_revision"] = winsor_z(df["target_revision_raw"]).fillna(0.0)
     df["llm_conviction"] = 0.0
 
     earn = earnings_flags(tick, asof_ts)

@@ -119,7 +119,8 @@ _CLAIMS = {}
 
 def stocky_claims(t, asof_date, k=2, chars=140, days=21):
     """Recent sourced CONFIRMED/REPORTED facts from Stocky's enrichment notes (claims table of the viewer DB, read-only).
-    Only sections dated within `days` before asof (no look-ahead). Empty if the DB is missing."""
+    Facts PUBLISHED within `days` before asof (published_at from the bullet's Source date, else the note's section date),
+    and written no later than asof (no look-ahead in replays). Empty if the DB is missing."""
     if k <= 0:
         return []
     key = (t, asof_date, days)
@@ -135,9 +136,9 @@ def stocky_claims(t, asof_date, k=2, chars=140, days=21):
             hi = datetime.now().strftime("%Y-%m-%d") if (datetime.now() - a).days <= 5 else asof_date
             con = sqlite3.connect(f"file:{STOCKY_DB.as_posix()}?mode=ro", uri=True)
             q = ("SELECT tier, text FROM claims WHERE ticker=? AND has_source=1 AND tier IN ('CONFIRMED','REPORTED') "
-                 "AND section_date BETWEEN ? AND ? AND claim_id NOT IN (SELECT supersedes_claim_id FROM claims "
-                 "WHERE supersedes_claim_id IS NOT NULL) ORDER BY section_date DESC, tier='REPORTED', claim_id DESC LIMIT 40")
-            got = list(con.execute(q, (t, lo, hi)))
+                 "AND COALESCE(published_at, section_date) BETWEEN ? AND ? AND section_date <= ? AND claim_id NOT IN (SELECT supersedes_claim_id FROM claims "
+                 "WHERE supersedes_claim_id IS NOT NULL) ORDER BY COALESCE(published_at, section_date) DESC, tier='REPORTED', claim_id DESC LIMIT 40")
+            got = list(con.execute(q, (t, lo, hi, hi)))
             # most material first (Stocky tags "Materiality: high"); skip its data-discrepancy meta bullets
             got.sort(key=lambda r: 0 if re.search(r"Materiality:\s*high", r[1] or "", re.I) else 1)
             for tier, text in got:
@@ -174,7 +175,7 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
             rows.append({
                 "t": t, "name": (s.get("company") or "")[:28], "ind": (s.get("industry") or "")[:28], "px": rd(r["price"], 1),
                 "comp": rd(r["composite0"], 2),
-                "z": [rd(r[k], 1) for k in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality")],
+                "z": [rd(r[k], 1) for k in ("analyst_upside", "momentum_12_1", "customer_spillover", "quality", "target_revision")],
                 "analyst": [rd(a.get("upside_pct")), rd(a.get("recommendation_mean"), 1), a.get("n_analysts")],
                 "ret1m3m12m": [rd(sg.get(k)) for k in ("ret_1m", "ret_3m", "ret_12m")], "rsi": rd(sg.get("rsi14")),
                 "vol20d": rd(sg.get("vol_20d_ann_pct")), "revg": rd(s.get("revenue_growth_pct")), "fpe": rd(s.get("forward_pe")),
@@ -183,7 +184,7 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
                 "edges": ticker_edges(graph, t, k_edges, hyp_chars),
                 "notes": stocky_claims(t, asof_date, k_notes, note_chars),
             })
-        return {"asof": asof_date, "month": month, "zkeys": ["analyst_upside", "momentum_12_1", "customer_spillover", "quality"],
+        return {"asof": asof_date, "month": month, "zkeys": ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "target_revision"],
                 "candidates": rows, "alerts": recent_alerts(3, 5), "prior_lessons": lessons}
 
     import json as _json
@@ -200,7 +201,7 @@ def build_prompt(df, cand, graph, status, asof_date, lessons, month, corr_cand):
     instr = f"""You are the research analyst for a SIMULATED monthly {n_pos}-stock portfolio (paper trading, no real money) built on a
 supply-chain/AI-infrastructure relationship network. Today is {asof_date}; the plan covers the next ~month ({month}).
 Below is DATA (JSON) for {len(cand)} candidate stocks pre-selected by a quantitative model: z-scores (analyst_upside, momentum_12_1,
-customer_spillover = trailing returns of the stock's customers, quality), analyst consensus, price signals, earnings dates, the stock's
+customer_spillover = trailing returns of the stock's customers, quality, target_revision = 30-day change in the analysts' consensus price target), analyst consensus, price signals, earnings dates, the stock's
 strongest relationship-graph edges (with a causal hypothesis and lead-lag stats), "notes" = recent facts from our own research notes
 ("C:" = confirmed by a filing/company release, "R:" = reported by press/analysts; dated within 3 weeks, check them before relying),
 recent price alerts, and lessons from prior months.

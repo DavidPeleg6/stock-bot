@@ -18,7 +18,7 @@ for _s in (sys.stdout, sys.stderr):
     except Exception:
         pass
 
-SIGNALS = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction"]
+SIGNALS = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "target_revision"]
 
 DEFAULT_CONFIG = {
     "version": 1,

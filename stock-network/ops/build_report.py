@@ -497,7 +497,7 @@ def render_books(D):
 
 
 SIG_LABEL = {"momentum_12_1": "12-1 month momentum", "analyst_upside": "Analyst upside", "llm_conviction": "agy conviction",
-             "quality": "Quality", "customer_spillover": "Customer spillover"}
+             "quality": "Quality", "customer_spillover": "Customer spillover", "target_revision": "Analyst target revisions"}
 
 
 def reasoning(D, p):

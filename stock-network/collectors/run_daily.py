@@ -1,5 +1,5 @@
 """Daily pipeline: universe -> refresh_prices -> correlations -> edge_stats -> signals (if status.json >6 days old or --force)
--> sec_events --events -> news -> build_graph -> daily_alert. A failing step is logged and the rest continue. Run: python collectors/run_daily.py [--force]"""
+-> analyst_targets -> sec_events --events -> news -> build_graph -> daily_alert. A failing step is logged and the rest continue. Run: python collectors/run_daily.py [--force]"""
 import sys, subprocess, time
 sys.path.insert(0, __import__("os").path.dirname(__file__))
 from common import *
@@ -51,7 +51,7 @@ def main():
     if sig[0] is None:
         log(f"signals skipped (status.json is {age}d old)")
     run_pipeline([("universe", ()), ("refresh_prices", ()), ("correlations", ()), ("edge_stats", ()), sig,
-                  ("sec_events", ("--events",)), ("news", ()), ("build_graph", ()), ("daily_alert", ())], "daily")
+                  ("analyst_targets", ()), ("sec_events", ("--events",)), ("news", ()), ("build_graph", ()), ("daily_alert", ())], "daily")
 
 
 if __name__ == "__main__":

@@ -545,6 +545,48 @@ DATA["edge_list"] = _edge_list
 DATA["node_meta"] = _node_meta
 DATA["spark"] = {"dates": _axis, "c": _spark_c}
 
+# --- Paper books / trade / forecast display data (C-20261208-6/7; display-only, DB schema unchanged) ---
+_pb = plan.get("paper_books") or {}
+_pb_books = {}
+for _name, _b in ((_pb.get("books") or {}).items() if isinstance(_pb.get("books"), dict) else []):
+    if not isinstance(_b, dict):
+        continue
+    _plist = _b.get("positions") or []
+    _pb_books[_name] = {"desc": _b.get("desc") or "", "conservative_pct": _b.get("conservative_pct"),
+        "dd_test": _b.get("dd_test") or "", "n": len(_plist),
+        "positions": [{"ticker": _q.get("ticker"), "weight": _q.get("weight")} for _q in _plist if isinstance(_q, dict)]}
+DATA["paper_books"] = {"asof": _pb.get("asof"), "entry_date": _pb.get("entry_date"), "note": _pb.get("note") or "", "books": _pb_books}
+_books_live = {}
+try:
+    _bf = json.load(open(BASE + "/monthly_recommendations/" + str(plan.get("month", "")) + ".books.json", encoding="utf-8"))
+    for _name, _b in ((_bf.get("books") or {}).items() if isinstance(_bf, dict) and isinstance(_bf.get("books"), dict) else []):
+        if isinstance(_b, dict):
+            _books_live[_name] = {k: _b.get(k) for k in ("return_pct", "max_drawdown_pct", "gross", "n_positions", "n_stopped", "sleeve_dd")}
+    _books_meta = {k: _bf.get(k) for k in ("month", "entry_date", "as_of", "finalized", "main_book_pct", "spy_pct", "updated_at")} if isinstance(_bf, dict) else {}
+except Exception:
+    _books_meta = {}
+DATA["books_live"] = {"meta": _books_meta, "books": _books_live}
+_ls = plan.get("long_short") or {}
+def _ls_rows(_rows):
+    _out = []
+    for _q in (_rows or []):
+        if not isinstance(_q, dict):
+            continue
+        _t = _q.get("trade") or {}
+        _out.append({"ticker": _q.get("ticker"), "weight": _q.get("weight"), "dollars": _q.get("dollars"),
+                     "shares": _q.get("shares"), "composite": _q.get("composite"), "why": _q.get("why") or "",
+                     "entry_limit": _t.get("entry_limit"), "entry_valid_trading_days": _t.get("entry_valid_trading_days"),
+                     "stop_loss": _t.get("stop_loss"), "stop_loss_pct": _t.get("stop_loss_pct"),
+                     "stop_order": _t.get("stop_order") or "", "order": _t.get("order") or ""})
+    return _out
+DATA["long_short"] = {"name": _ls.get("name") or "", "asof": _ls.get("asof"), "capital": _ls.get("capital"),
+    "long_gross": _ls.get("long_gross"), "short_gross": _ls.get("short_gross"), "net_exposure": _ls.get("net_exposure"),
+    "construction": _ls.get("construction") or "", "evidence": _ls.get("evidence") or "",
+    "expected_month_return_pct": _ls.get("expected_month_return_pct"),
+    "longs": _ls_rows(_ls.get("longs")), "shorts": _ls_rows(_ls.get("shorts"))}
+DATA["trade_rules"] = plan.get("trade_rules") or {}
+DATA["forecast_1m_portfolio"] = plan.get("forecast_1m_portfolio") or {}
+
 payload = json.dumps(DATA).replace("</script", "<\\/script")
 
 HTML = r"""<!DOCTYPE html>
@@ -760,6 +802,7 @@ pre{white-space:pre-wrap;word-break:break-word;font:11.5px/1.5 var(--mono);color
 <nav id="tabs"><span class="ink" id="ink"></span></nav>
 <main>
 <section id="s-plan"></section>
+<section id="s-books"></section>
 <section id="s-decisions"></section>
 <section id="s-calibration"></section>
 <section id="s-tickers"></section>
@@ -875,7 +918,7 @@ $("planmeta").innerHTML = "Engine plan <b>" + esc(pm.month || "") + "</b> · as 
 })();
 
 /* tabs */
-const TABS = [["plan","Current plan"],["decisions","Decisions"],["calibration","Calibration"],["tickers","Tickers"],["coverage","Coverage & signals"],["graph","Network"]];
+const TABS = [["plan","Current plan"],["books","Paper books"],["decisions","Decisions"],["calibration","Calibration"],["tickers","Tickers"],["coverage","Coverage & signals"],["graph","Network"]];
 const RENDER = {}, DONE = {};
 TABS.forEach(([id, label], i) => { const b = document.createElement("button"); b.id = "tab-" + id; b.innerHTML = esc(label) + "<kbd>" + (i + 1) + "</kbd>"; b.onclick = () => show(id); $("tabs").appendChild(b); });
 let current = null;
@@ -990,7 +1033,7 @@ RENDER.plan = s => {
       '<div class="meta2" style="margin-top:4px"><span>composite <b>' + fmt(p.composite) + '</b></span><span>conviction <b>' + fmt(p.conviction) + '</b></span><span>cluster <b>' + (p.cluster != null ? p.cluster : "—") + '</b></span></div>' +
       '<div class="conv"><i style="width:' + Math.max(0, Math.min(1, p.conviction || 0)) * 100 + '%"></i></div>' +
       SIGS.map(([k, l]) => sigRow(l, sc[k])).join("") +
-      '<div class="more">' + (p.thesis ? '<p><b>Thesis</b><br>' + esc(p.thesis) + '</p>' : '') + (p.catalyst ? '<p><b>Catalyst</b><br>' + esc(p.catalyst) + '</p>' : '') + (p.risk ? '<p><b>Risk</b><br>' + esc(p.risk) + '</p>' : '') + (hyp ? '<p><b>Hypotheses</b></p><ul style="margin:4px 0 0;padding-left:18px">' + hyp + '</ul>' : '') + '<p><span class="btn" data-open="' + esc(p.ticker) + '">Open in network ↗</span></p></div></div>'; }).join("");
+      '<div class="more">' + (p.thesis ? '<p><b>Thesis</b><br>' + esc(p.thesis) + '</p>' : '') + (p.catalyst ? '<p><b>Catalyst</b><br>' + esc(p.catalyst) + '</p>' : '') + (p.risk ? '<p><b>Risk</b><br>' + esc(p.risk) + '</p>' : '') + tradeLine(p) + (hyp ? '<p><b>Hypotheses</b></p><ul style="margin:4px 0 0;padding-left:18px">' + hyp + '</ul>' : '') + '<p><span class="btn" data-open="' + esc(p.ticker) + '">Open in network ↗</span></p></div></div>'; }).join("");
   pg.querySelectorAll(".pc").forEach(c => { tilt(c); c.onclick = e => { if (e.target.dataset.open){ openDrawer(e.target.dataset.open); return; } c.classList.toggle("open"); }; });
   const segs = s.querySelectorAll(".seg");
   const hl = i => { segs.forEach((g, k) => g.classList.toggle("hot", k === i)); pg.querySelectorAll(".pc").forEach((c, k) => c.style.opacity = (i == null || k === i) ? "" : ".35"); const it = items[i];
@@ -999,6 +1042,42 @@ RENDER.plan = s => {
   s.querySelectorAll("[data-lg]").forEach((r, k) => { r.addEventListener("mouseenter", () => hl(k)); r.addEventListener("mouseleave", () => hl(null)); r.onclick = () => { if (items[k].t !== "cash") openDrawer(items[k].t); }; });
   pg.querySelectorAll(".pc").forEach((c, k) => { c.addEventListener("mouseenter", () => segs.forEach((g, j) => g.classList.toggle("hot", j === k))); c.addEventListener("mouseleave", () => segs.forEach(g => g.classList.remove("hot"))); });
   s.querySelectorAll(".pc[data-tk],.chip[data-tk]").forEach(c => c.onclick = () => openDrawer(c.dataset.tk));
+};
+
+/* ---------- PAPER BOOKS, TRADE & FORECAST (C-20261208-6/7) ---------- */
+function tradeLine(p){
+  const t = p.trade || {}, f = p.forecast_1m || {};
+  if (!t.order && f.exp_return_pct == null) return "";
+  let h = "<p><b>Trade</b><br>";
+  if (t.order) h += esc(t.order) + " <b>$" + fmt(t.entry_limit) + "</b> · valid " + esc(t.entry_valid_trading_days || "—") + " trading days · " + esc(t.stop_order || "stop") + " <b>$" + fmt(t.stop_loss) + "</b> (" + (t.stop_loss_pct == null ? "—" : (t.stop_loss_pct > 0 ? "+" : "") + t.stop_loss_pct + "%") + ") · review <b>$" + fmt(t.review_level) + "</b> — re-check thesis, not an automatic sell";
+  if (f.exp_return_pct != null) h += "<br><b>Forecast 1m</b> exp <b>" + (f.exp_return_pct > 0 ? "+" : "") + f.exp_return_pct + "%</b> · 80% interval " + f.p10_pct + "% … " + f.p90_pct + "% · P(beat SPY) " + (f.p_beat_spy == null ? "—" : (f.p_beat_spy * 100).toFixed(1) + "%") + " <span class=\"mut\">(graded at month end)</span>";
+  return h + "</p>";
+}
+RENDER.books = s => {
+  const PB = D.paper_books || {}, PBK = PB.books || {}, BL = D.books_live || {}, BLB = BL.books || {}, BLM = BL.meta || {};
+  const LS = D.long_short || {}, TR = D.trade_rules || {}, FP = D.forecast_1m_portfolio || {};
+  const pc = v => v == null ? "—" : (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+  let h = '<h2>Paper books · <span class="g">trade &amp; forecast</span></h2><p class="lede">Display only — the engine owns the books (engine/paper_books.py). Live marks from monthly_recommendations/' + esc(BLM.month || pm.month || "") + '.books.json as of <b>' + esc(BLM.as_of || "—") + '</b> (entry ' + esc(BLM.entry_date || PB.entry_date || "") + ', updated ' + esc(BLM.updated_at || "—") + '). Plan book ' + pc(BLM.main_book_pct) + ' vs SPY ' + pc(BLM.spy_pct) + '.</p>';
+  const order = ["sleeves_30_70","momentum_top12","main_with_stops","long_short_130_30","ew_universe"];
+  const names = order.filter(n => PBK[n] || BLB[n]).concat(Object.keys(PBK).filter(n => order.indexOf(n) < 0));
+  h += '<div class="card reveal"><h3>Books compared · return / max drawdown</h3><table class="tbl"><tr><th>Book</th><th class="num">Return</th><th class="num">Max DD</th><th class="num">Gross</th><th class="num">Positions</th><th class="num">Stopped</th><th>Notes</th></tr>' + names.map(n => {
+    const live = BLB[n] || {}, def = PBK[n] || {};
+    let note = esc(def.desc || "");
+    if (live.sleeve_dd){ const sd = live.sleeve_dd; note += "<br>Sleeves: conservative " + pc(sd.conservative && sd.conservative.return_pct) + " / aggressive " + pc(sd.aggressive && sd.aggressive.return_pct) + " · DD ratio " + (sd.dd_ratio == null ? "—" : Number(sd.dd_ratio).toFixed(2)) + " (test ≤0.60: " + (sd.dd_test_pass == null ? "—" : (sd.dd_test_pass ? "PASS" : "FAIL")) + ")"; }
+    if (def.conservative_pct != null) note += "<br>Conservative sleeve " + esc(def.conservative_pct) + "% / aggressive " + (100 - def.conservative_pct) + "% (±10 flex recorded in raw_data/sleeve_flex.json when used)";
+    return '<tr><td class="tk">' + esc(n) + '</td><td class="num ' + cls(live.return_pct) + '">' + pc(live.return_pct) + '</td><td class="num ' + cls(live.max_drawdown_pct) + '">' + pc(live.max_drawdown_pct) + '</td><td class="num">' + (live.gross == null ? "—" : Number(live.gross).toFixed(2) + "×") + '</td><td class="num">' + esc(live.n_positions != null ? live.n_positions : def.n) + '</td><td class="num">' + esc(live.n_stopped != null ? live.n_stopped : "—") + '</td><td style="font-size:12.5px;color:#c9d2ee">' + note + '</td></tr>';
+  }).join("") + '</table>' + (PB.note ? '<div class="mut" style="font-size:12px;margin-top:8px">' + esc(PB.note) + '</div>' : '') + '</div>';
+  h += '<div class="card reveal"><h3>Per-position trade &amp; 1-month forecast · plan as of ' + esc(pm.asof || "") + '</h3><div style="margin-bottom:8px">' + (TR.entry ? '<span class="chip">entry <b>' + esc(TR.entry) + '</b></span>' : '') + (TR.stop ? '<span class="chip">stop <b>' + esc(TR.stop) + '</b></span>' : '') + (TR.take_profit ? '<span class="chip">take-profit <b>' + esc(TR.take_profit) + '</b></span>' : '') + (FP.exp_return_pct != null ? '<span class="chip">portfolio exp 1m <b>' + pc(FP.exp_return_pct) + '</b></span>' : '') + '</div><table class="tbl"><tr><th>Ticker</th><th>Order</th><th class="num">Entry limit</th><th class="num">Stop</th><th class="num">Review</th><th class="num">Exp 1m</th><th class="num">80% interval</th><th class="num">P(beat SPY)</th></tr>' +
+    positions.map(p => { const t = p.trade || {}, f = p.forecast_1m || {};
+      return '<tr class="rw" data-tk="' + esc(p.ticker) + '"><td class="tk">' + esc(p.ticker) + '</td><td>' + esc(t.order || "—") + (t.stop_order ? '<div class="mut" style="font-size:11px">' + esc(t.stop_order) + '</div>' : '') + '</td><td class="num">$' + fmt(t.entry_limit) + '<div class="mut" style="font-size:11px">valid ' + esc(t.entry_valid_trading_days || "—") + 'd</div></td><td class="num">$' + fmt(t.stop_loss) + '<div class="mut" style="font-size:11px">' + (t.stop_loss_pct == null ? "" : (t.stop_loss_pct > 0 ? "+" : "") + t.stop_loss_pct + "%") + '</div></td><td class="num">$' + fmt(t.review_level) + '</td><td class="num ' + cls(f.exp_return_pct) + '">' + pc(f.exp_return_pct) + '</td><td class="num">' + (f.p10_pct == null ? "—" : f.p10_pct + "% … " + f.p90_pct + "%") + '</td><td class="num">' + (f.p_beat_spy == null ? "—" : (f.p_beat_spy * 100).toFixed(1) + "%") + '</td></tr>'; }).join("") + '</table><div class="mut" style="font-size:12px;margin-top:8px">Forecasts graded at month end (interval coverage, pinball loss, Brier). Review level = re-check the thesis, not an automatic sell.</div></div>';
+  if ((LS.shorts || []).length){
+    h += '<div class="card reveal"><h3>Long/short 130/30 · ' + esc(LS.name || "") + '</h3><p class="lede" style="margin:0 0 10px">' + esc(LS.construction || "") + (LS.expected_month_return_pct != null ? ' Expected month return ' + pc(LS.expected_month_return_pct) + '.' : '') + '</p><table class="tbl"><tr><th>Short</th><th class="num">Weight</th><th class="num">Entry limit</th><th class="num">Cover stop</th><th>Why</th></tr>' +
+      LS.shorts.map(x => '<tr class="rw" data-tk="' + esc(x.ticker) + '"><td class="tk">' + esc(x.ticker) + '</td><td class="num">' + (x.weight == null ? "—" : (x.weight * 100).toFixed(1) + "%") + '</td><td class="num">$' + fmt(x.entry_limit) + '</td><td class="num">$' + fmt(x.stop_loss) + '<div class="mut" style="font-size:11px">' + esc(x.stop_order || "") + '</div></td><td style="font-size:12.5px;color:#c9d2ee">' + esc(x.why || "") + '</td></tr>').join("") + '</table>' +
+      '<div style="margin-top:10px"><span class="mut" style="font-size:12px">Longs (main plan scaled ' + esc(LS.long_gross || "1.3") + '×): </span>' + (LS.longs || []).map(x => '<span class="chip click" data-tk="' + esc(x.ticker) + '">' + esc(x.ticker) + " " + (x.weight == null ? "" : (x.weight * 100).toFixed(1) + "%") + '</span>').join("") + '</div>' +
+      (LS.evidence ? '<div class="mut" style="font-size:12px;margin-top:8px">' + esc(LS.evidence) + '</div>' : '') + '</div>';
+  }
+  s.innerHTML = h;
+  s.querySelectorAll("[data-tk]").forEach(c => c.onclick = () => openDrawer(c.dataset.tk));
 };
 
 /* ---------- DECISIONS ---------- */
