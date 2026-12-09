@@ -32,6 +32,8 @@ GATE = STOCKY / "cache" / "model_gate"
 WAITING = GATE / "waiting"
 LOCK = GATE / "gate.lock"
 LOG = GATE / "gate.log"
+LAST_ADMIT = GATE / "last_admit"
+RECENT_ADMIT_S = 90
 
 MAX_ACTIVE = 1            # Gemma slot count: admitted agent runs at once
 STALE_HOURS = 4           # ignore claimed/running rows older than this (crashed owners)
@@ -55,13 +57,14 @@ class FileLock:
             try:
                 self.fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
                 return self
-            except FileExistsError:
+            except (FileExistsError, PermissionError):
+                # Windows reports PermissionError while another gate is deleting the lock file.
                 try:
                     if time.time() - LOCK.stat().st_mtime > 60:  # stale lock from a killed gate
                         LOCK.unlink()
                         continue
-                except FileNotFoundError:
-                    continue
+                except (FileNotFoundError, PermissionError):
+                    pass
                 if time.time() > deadline:
                     raise TimeoutError("gate lock busy for 30s")
                 time.sleep(0.2)
@@ -104,6 +107,23 @@ def active_agent_runs():
     return n
 
 
+def pid_alive(pid):
+    if pid == os.getpid():
+        return True
+    try:
+        import ctypes
+        k32 = ctypes.windll.kernel32
+        h = k32.OpenProcess(0x1000, False, int(pid))  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not h:
+            return False
+        code = ctypes.c_ulong()
+        ok = k32.GetExitCodeProcess(h, ctypes.byref(code))
+        k32.CloseHandle(h)
+        return bool(ok) and code.value == 259  # STILL_ACTIVE
+    except Exception:
+        return True  # can't tell: keep it, the age limit still applies
+
+
 def waiters():
     out = []
     for p in WAITING.glob("*.json"):
@@ -111,8 +131,9 @@ def waiters():
             w = json.loads(p.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        # a waiter file older than the longest wait + slack is left over from a killed gate
-        if time.time() - w.get("ts", 0) > PRIORITY_WAIT_S + 120:
+        # a waiter whose process is gone, or older than the longest wait + slack, is left over
+        # from a killed gate
+        if not pid_alive(w.get("pid", 0)) or time.time() - w.get("ts", 0) > PRIORITY_WAIT_S + 120:
             p.unlink(missing_ok=True)
             continue
         out.append(w)
@@ -135,9 +156,18 @@ def run(kind):
             with FileLock():
                 ws = waiters()
                 active = active_agent_runs()          # includes this run and every waiter
-                admitted_others = active - 1 - (len(ws) - 1)
+                # A waiter with no execution row (a manual `hermes cron run`) can push this below 0.
+                admitted_others = max(0, active - len(ws))
+                # Guard the gap between an admit and its run showing up as admitted: no second
+                # admit within RECENT_ADMIT_S of the last one.
+                try:
+                    if time.time() - LAST_ADMIT.stat().st_mtime < RECENT_ADMIT_S:
+                        admitted_others = max(admitted_others, MAX_ACTIVE)
+                except FileNotFoundError:
+                    pass
                 first = min(ws, key=queue_key)["pid"] == me["pid"] if ws else True
                 if admitted_others < MAX_ACTIVE and first:
+                    LAST_ADMIT.write_text(str(me["pid"]), encoding="utf-8")
                     mine.unlink(missing_ok=True)
                     log(f"ADMIT {kind} active={active} waiters={len(ws)} admitted_others={admitted_others}")
                     return True

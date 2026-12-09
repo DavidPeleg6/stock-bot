@@ -70,9 +70,8 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: gemma-4-12b-it-Q6_K
-  provider: llamacpp
-  base_url: http://127.0.0.1:18434/v1
+  default: upstage/solar-mini-4-5:free
+  provider: nous
 telemetry:
   shared_metrics:
     enabled: false
@@ -86,8 +85,11 @@ plugins:
   enabled:
     - advanced-delegation
     - camofox
+    - google
     - hermes-mobile-app-connector
     - memory-wiki
+    - qqbot
+    - weixin
   disabled: []
 platform_toolsets:
   cli:
@@ -160,7 +162,23 @@ tool_output:
   max_lines: 20000
   max_line_length: 20000
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
 fallback_providers:
   - provider: nous
     model: upstage/solar-mini-4-5:free
+cron:
+  model: gemma-4-12b-it-Q6_K
+  model_provider: llamacpp
+model_overrides:
+  llamacpp:
+    gemma-4-12b-it-Q6_K:
+      context_window: 65536
+  custom:
+    gemma-4-12b-it-Q6_K:
+      context_window: 65536
+agent:
+  max_turns: 80
+  budget_warning_ratio: 0.75
