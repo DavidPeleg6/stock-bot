@@ -222,6 +222,67 @@ def _fund_summary(t):
             "valuation": keep(va, ["pe_ttm", "pe_fwd", "ev_ebitda", "ev_sales", "fcf_yield"]), "flags": (f.get("flags") or [])[:6]}
 
 
+VAULT_COMPANIES = Path.home() / "Documents" / "Obsidian Vault" / "stock-network" / "companies"
+NL = "\n"
+
+
+def _sections(text, level="## "):
+    out, cur, buf = {}, None, []
+    for ln in text.splitlines():
+        if ln.startswith(level) and not ln.startswith(level + "#"):
+            if cur:
+                out[cur] = NL.join(buf).strip()
+            cur, buf = ln[len(level):].strip(), []
+        elif cur:
+            buf.append(ln)
+    if cur:
+        out[cur] = NL.join(buf).strip()
+    return out
+
+
+def _clean(x):
+    return re.sub(r"\n{2,}", NL, re.sub(r"[ \t]+", " ", x)).strip()
+
+
+def note_excerpt(t, max_chars=4000, asof=None):
+    """Trimmed Obsidian company note (read-only): supply-chain deep dive, classical verdict/bull-bear/risks/moat, and the newest
+    dated Stocky deep-research sections (not after asof for historical runs). Empty if the note is missing."""
+    f = VAULT_COMPANIES / f"{t}.md"
+    if not f.exists():
+        return ""
+    try:
+        txt = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+    txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
+    top = _sections(txt)
+    parts = []
+    dd = top.get("Supply-chain deep dive", "")
+    if dd:
+        parts.append("SUPPLY-CHAIN DEEP DIVE: " + _clean(dd)[: int(max_chars * 0.3)])
+    cl = _sections("## x" + NL + top.get("Classical analysis", ""), "### ")
+    cls = " | ".join(f"{k}: {_clean(v)[:350]}" for k, v in cl.items() if k in ("Verdict", "Bull / Bear", "Risks", "Moat"))
+    if cls:
+        parts.append("CLASSICAL ANALYSIS: " + cls[: int(max_chars * 0.25)])
+    live = asof is None or (datetime.now() - datetime.strptime(str(asof)[:10], "%Y-%m-%d")).days <= 5
+    dated = []
+    for k, v in _sections("## x" + NL + top.get("Stocky notes", ""), "### ").items():
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", k)
+        if m and (live or m.group(1) <= str(asof)[:10]):
+            dated.append((m.group(1), v))
+    dated.sort(key=lambda x: x[0], reverse=True)
+    budget = max_chars - sum(len(x) for x in parts) - 80
+    notes = []
+    for d, v in dated:
+        if budget <= 200:
+            break
+        notes.append((f"[{d}] " + _clean(v))[:budget])
+        budget -= len(notes[-1])
+    if notes:
+        parts.append("DEEP-RESEARCH NOTES (newest first; sourced bullets by Stocky): " + " || ".join(notes))
+    return NL.join(parts)[:max_chars]
+
+
 def dossier(t, asof, graph, status, events, news, ripple_preds):
     import recommend as R
     s = status.get(t) or {}
@@ -232,7 +293,8 @@ def dossier(t, asof, graph, status, events, news, ripple_preds):
             "priced": p.get("priced"), "chain": (p.get("chain") or "")[:200]}
            for p in ripple_preds if p.get("ticker") == t and str(p.get("asof", "")) >= lo][:5]
     nw = [f'{str(n.get("published", ""))[:10]} {n.get("publisher")}: {n.get("title")}' for n in (news.get(t) or [])[:8]]
-    return {"ticker": t, "status_json": row, "fundamentals": _fund_summary(t), "graph_edges": R.ticker_edges(graph, t, 6, 220),
+    return {"ticker": t, "status_json": row, "fundamentals": _fund_summary(t), "graph_edges": R.ticker_edges(graph, t, 10, 220),
+            "obsidian_note": note_excerpt(t, 4000, asof),
             "ripple_last_30d": rip, "research_notes": R.stocky_claims(t, str(asof), k=6, chars=220, days=45),
             "news_headlines": nw, "event_dates": events.get(t)}
 
@@ -249,6 +311,9 @@ Method for EACH question: (1) start from the base rate / market_q, (2) gather ev
 supply-chain read-throughs of the last ~4 weeks; the dossier has our graph edges, research notes and headlines), (3) adjust, (4) give p.
 Rules:
 - p in [0.02, 0.98]. p == market_q is the right answer when you have no edge. Move away from market_q only for specific, checkable evidence.
+- The dossier carries our own research: graph_edges (researched supply-chain links with hypotheses and lead-lag stats),
+  obsidian_note (our supply-chain deep dive, classical analysis and dated deep-research notes) and research_notes. Use them as leads
+  and check anything that would move your p; say in "evidence" when a note drove an adjustment.
 - Every fact you found today needs a source (URL or document name and date) in "sources"; do not quote figures from memory.
 - tail_up / tail_dn are about moves beyond one implied sigma; ret_up / beat_spy are about direction.
 - Also give a short narrative for the investor report: "thesis" (exactly 2 sentences on the next month), "catalyst" (the key dated

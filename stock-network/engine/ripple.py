@@ -171,11 +171,16 @@ def predict(event, slot_id="claude-opus", dry_run=False):
         r = _ret_since(px, n["ticker"], event["date"], asof)
         rows.append({"t": n["ticker"], "name": ((status.get(n["ticker"]) or {}).get("company") or "")[:30], "hop": n["hop"],
                      "path": n["path"], "excess_ret_since_event": None if r is None else round(r - spy, 4)})
+    import forecast_ledger as FL
+    for r_ in rows:   # each neighbour's own deep-dive context, short
+        r_["note"] = FL.note_excerpt(r_["t"], 350)
     body = {"event": {k: event.get(k) for k in ("ticker", "date", "kind", "facts", "source", "move", "headlines")},
-            "event_company": (status.get(event["ticker"]) or {}).get("company"), "prices_through": asof, "neighbours": rows}
+            "event_company": (status.get(event["ticker"]) or {}).get("company"),
+            "event_company_note": FL.note_excerpt(event["ticker"], 3000),
+            "prices_through": asof, "neighbours": rows}
     prompt = f"""You analyse supply-chain ripple effects for a SIMULATED stock research system (paper trading only). Today is {datetime.now():%Y-%m-%d}.
 An event hit {event['ticker']} on {event['date']}. Below: the event facts and primary source, and its graph neighbours (1-2 hops, with the
-relationship path and hypothesis) with each neighbour's return in excess of SPY from the close before the event through {asof}
+relationship path and hypothesis) with our Obsidian research note on the event company and a short note per neighbour, and each neighbour's return in excess of SPY from the close before the event through {asof}
 (that move is ALREADY PRICED evidence). USE WEB SEARCH to confirm what the event was (filing, release, earnings) before reasoning.
 For each neighbour where you see a real causal channel, predict the expected excess return vs SPY over the next 20 trading days in basis points,
 the fraction of the total effect already priced so far (0-1), your confidence (0-1) and the causal chain in one sentence. Skip neighbours with no
