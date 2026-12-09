@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stocky v6 architecture</title>
+<meta name="claude:search" content="A write-up of a redesigned paper-trading research agent that turns monthly stock picks into hundreds of scored forecasts against market-implied odds. It shows the old and new pipeline as a switchable route map, a ranked chart of the four design ideas, an interactive gap calculator and the evidence behind each choice. Reads like a transit-authority design brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a design brief for one reader who will act on it
+   IDEA a transit authority's service-change notice: old line vs new line, stations, what changes when
+   PICTURE the monthly loop drawn as a route map, switchable between v5 and v6, broken stations marked in coral
+   COLOUR deep green #00463c first band, white, lime-white #e6f5c8, coral #ff6f59 for trouble
+   TYPE Inter Tight 700 + Inter
+   LAYOUT finding across the top, route map full width beneath, figure row at its foot; sections in bands below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1412);--ink:light-dark(#10201c,#e8f0ec);--mute:light-dark(#4b5d57,#9db1aa);--rule:light-dark(#d9e3df,#22332e);--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--panel:light-dark(#f3f8f1,#13201c);--acc:light-dark(#00634f,#7fd9b6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px;text-wrap:balance}
+h3{font-size:20px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--acc)}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--g);color:#fff}
+.top .lede{font-size:18px;color:var(--lime);max-width:62ch;margin-top:14px}
+.status{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-size:14px;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block}
+.seg{display:flex;gap:6px;margin:26px 0 10px;flex-wrap:wrap}
+.seg button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--lime);color:var(--g);border-color:var(--lime)}
+.seg button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.route{position:relative;margin-top:8px}
+.line{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:calc(50%/var(--n));right:calc(50%/var(--n));top:22px;height:8px;border-radius:4px;background:var(--lime)}
+.line li{position:relative;padding:0 6px;text-align:center}
+.dot{width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:#fff;border:8px solid var(--lime);position:relative;z-index:1;display:grid;place-items:center;font:700 15px "Inter Tight",sans-serif;color:var(--g)}
+.line li.bad .dot{border-color:var(--coral)}
+.line li b{display:block;font:600 15px/1.25 Inter,sans-serif}
+.line li span{display:block;font-size:13px;color:#cfe6dc;line-height:1.35;margin-top:4px}
+.line li.bad em{display:block;font-style:normal;font-size:13px;color:#ffd2c9;margin-top:6px;line-height:1.35}
+.loopnote{margin-top:18px;font-size:14px;color:var(--lime);display:flex;gap:10px;align-items:center}
+.loopnote svg{flex:none}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:0;margin-top:30px;border-top:1px solid rgba(255,255,255,.25)}
+.figs div{padding:16px 16px 4px 0}
+.figs b{display:block;font:700 clamp(26px,3vw,34px)/1 "Inter Tight",sans-serif;color:#fff;white-space:nowrap}
+.figs span{font-size:14px;color:#cfe6dc}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+.nav a{flex:none;padding:14px 10px;color:var(--mute);text-decoration:none;font-size:14px;font-weight:500}
+.nav a:hover{color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.flaws{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px}
+.flaws li{border-top:3px solid var(--coral);padding-top:12px}
+.flaws b{display:block;font-size:17px;margin-bottom:4px}
+.flaws p{font-size:15px;color:var(--mute);margin:0}
+.month{list-style:none;margin:0;padding:0}
+.month li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.month time{font:700 17px "Inter Tight",sans-serif;color:var(--acc);white-space:nowrap}
+.month p{margin:0;font-size:15px}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.part{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:20px 22px}
+.part header{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:8px;flex-wrap:wrap}
+.part .rank{font:700 14px Inter,sans-serif;color:var(--g);background:var(--lime);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.part dl{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px 14px;font-size:15px}
+.part dt{color:var(--mute);font-weight:500}
+.part dd{margin:0}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font-family:Inter,sans-serif}
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:24px}
+.ctl{margin-bottom:16px}
+.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:6px}
+.ctl output{font-variant-numeric:tabular-nums;color:var(--acc)}
+input[type=range]{width:100%;height:44px;accent-color:#00634f}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.presets button{min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.presets button:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.big{font:700 clamp(44px,6vw,68px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.big.neg{color:var(--coral)}.big.pos{color:var(--acc)}
+.worked{font-size:14px;color:var(--mute);margin-top:10px}
+.bar{height:14px;border-radius:7px;background:var(--rule);position:relative;margin:14px 0 4px;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;background:var(--acc)}
+.bar u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink)}
+.small{font-size:13px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:14px}
+.scroll{overflow-x:auto}
+.src{columns:2;column-gap:40px;font-size:14px;padding-left:18px}
+.src li{margin-bottom:6px;break-inside:avoid}
+.not{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px}
+.not li{border-left:3px solid var(--rule);padding-left:14px;font-size:15px}
+.not b{display:block}
+footer{padding:24px max(5vw,16px) 40px;color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
+@media(max-width:860px){.line{grid-template-columns:1fr;gap:0}.line::before{left:25px;right:auto;top:26px;bottom:26px;width:8px;height:auto}
+ .line li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 14px;text-align:left;padding:0 0 16px}.dot{margin:0;grid-row:span 3}
+ .two,.calc,.parts{grid-template-columns:1fr}.flaws,.not{grid-template-columns:1fr}.src{columns:1}}
+@media(max-width:600px){.month li{grid-template-columns:1fr;gap:2px}.part dl{grid-template-columns:1fr}.part dt{margin-top:6px}table{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.line li{animation:in .5s both;animation-delay:calc(var(--i)*60ms)}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style></head><body>
+
+<header class="band top"><div class="wrap">
+<h1>Stocky v6: spend the model on forecasts the market can be wrong about</h1>
+<p class="lede">In v5 the smartest model makes one call a month and the formula owns 70% of the decision, so a better Claude changes almost nothing. v6 turns each month into about 300 small, graded questions (roughly 1,800 model forecasts) bet against the market's own odds. The edge becomes measurable in weeks, and a new model earns weight on its own when it ships. Paper trading only. v6 is the only live engine; the old one is retired, and cheap pure-code baselines (momentum top 12, equal weight, SPY) stay as yardsticks.</p>
+<div class="status" id="status"><i></i><span>Deploying on the home PC: December pilot forecasts start today, first v6 rebalance on 1 January 2027</span></div>
+
+<div class="seg" role="group" aria-label="Choose pipeline">
+<button type="button" id="b6" aria-pressed="true">v6, new line</button>
+<button type="button" id="b5" aria-pressed="false">v5, old line</button>
+</div>
+<div class="route"><ol class="line" id="line"></ol>
+<div class="loopnote" id="loopnote"></div></div>
+
+<div class="figs" id="figs"></div>
+</div></header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll">
+<a href="#flaws">What was wrong</a><a href="#month">How a month runs</a><a href="#parts">The four parts</a><a href="#calc">Gap calculator</a><a href="#scale">Why it scales</a><a href="#retro">Retrospective</a><a href="#proof">When we'll know</a><a href="#skip">Left out</a><a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="flaws"><div class="wrap">
+<h2>v5 aimed its intelligence at the wrong question</h2>
+<p>The December plan lost 5.8% against −1.3% for the equal-weight universe, but one bad week proves little. The structural problems below matter more, because they would persist in good months too.</p>
+<ul class="flaws">
+<li><b>The model only saw what momentum already liked</b><p>The LLM reviewed the quant top 30, so it could veto crowded names but never find neglected ones. December's book came out 100% AI hardware, 45% of it in memory.</p></li>
+<li><b>One vague question, one call</b><p>A single Gemini call scored 30 names on a −1 to 1 "conviction" scale. No base rates, no calibration, no market reference. Its December IC was −0.02. Kim, Muhn and Nikolaev found the same model goes from analyst-level (52%) to 60% accuracy only with structured step-by-step analysis.</p></li>
+<li><b>Research effort never reached the decision</b><p>Stocky's lanes produced about 9,000 sourced facts on a local 12B model, but at most two 140-character notes per name reached the prompt. The biggest compute budget sat on the weakest model, and its output was facts, not predictions.</p></li>
+<li><b>Twelve outcomes a month cannot teach anything</b><p>The learner graded 12 positions and wrote a narrative, after a window of two trading days. It proposed reversing your max-return decision after one bad week. That is hindsight storytelling, not learning.</p></li>
+<li><b>The LLM layer can never be backtested</b><p>Models remember the past: in one test about 37% of an LLM's in-sample return signal came from memorisation. Only forward, timestamped predictions count, so the design must produce many of them fast.</p></li>
+<li><b>The graph was a static factor</b><p>Customer momentum has been public since 2008 and adding supply-chain neighbours of leaders lost money in your 5-year test. The graph's value is as a map for reasoning about how a specific event travels, not as a spillover score.</p></li>
+</ul>
+</div></section>
+
+<section class="band" id="month" style="background:var(--panel)"><div class="wrap two">
+<div><h2>The portfolio still changes once a month</h2>
+<p>Everything new happens around the monthly rebalance, not instead of it. Forecasts are written the evening before the 1st, resolved and scored through the month, and fed back before the next plan.</p>
+<p class="small">Times are Israel local, matching the existing cron jobs.</p></div>
+<ol class="month">
+<li><time>Last trading day, 18:00</time><p><b>Write the forecasts.</b> ~60 names × 3 models × 2 samples. Each name gets 4 to 7 questions that resolve by month end, each shown with the market's own probability.</p></li>
+<li><time>1st, 08:00</time><p><b>Rebalance.</b> Resolve and score last month, update tournament weights and calibration, then the engine builds 12 positions from momentum plus the forecast gap and ripple residual. The old Gemini review call is gone; each position's thesis comes from the forecast answers.</p></li>
+<li><time>Every trading day</time><p><b>Ripple and resolve.</b> New events (big moves, 8-Ks, earnings) get multi-hop impact predictions over the graph; due questions resolve; options implied moves are snapshotted.</p></li>
+<li><time>After the 15th</time><p><b>Blind re-ask.</b> Holdings' questions are asked again without the original answer. Big flips raise a flag in the daily email; a shadow book tests whether exiting on them helps.</p></li>
+<li><time>Month end</time><p><b>Retrospective with numbers.</b> The learner reads Brier scores by model and question type before writing a word, then checks the pre-registered kill rules.</p></li>
+</ol>
+</div></section>
+
+<section class="band" id="parts"><div class="wrap">
+<h2>Four parts, ranked by expected edge for the effort</h2>
+<p>Expected edge is my judgement from the research below, not a backtest; the ledger exists precisely to replace these guesses with measurements.</p>
+<div class="fig" style="min-height:300px;margin:10px 0 26px"><svg id="rank" role="img" aria-label="Expected edge against build effort for the four parts"></svg></div>
+<div class="parts" id="partlist"></div>
+</div></section>
+
+<section class="band" id="calc" style="background:var(--panel)"><div class="wrap">
+<h2>The signal is the gap, never the opinion</h2>
+<p>A 70% chance that a stock rises is worthless if the options market already prices 70%. This is how one question turns into expected excess return.</p>
+<div class="calc">
+<div>
+<div class="presets" role="group" aria-label="Examples">
+<button type="button" data-p="0.68,0.55,0.6,9">Earnings beat, skilled class</button>
+<button type="button" data-p="0.45,0.52,0.8,12">Model below the market</button>
+<button type="button" data-p="0.62,0.60,0.3,8">Small gap, weak record</button>
+</div>
+<div class="ctl"><label for="p">Stocky's pooled probability <output id="po"></output></label><input id="p" type="range" min="0.02" max="0.98" step="0.01" value="0.68"></div>
+<div class="ctl"><label for="q">Market-implied probability <output id="qo"></output></label><input id="q" type="range" min="0.02" max="0.98" step="0.01" value="0.55"></div>
+<div class="ctl"><label for="w">Trust earned on this question type <output id="wo"></output></label><input id="w" type="range" min="0" max="1" step="0.05" value="0.6"></div>
+<div class="ctl"><label for="m">Size of the move between yes and no <output id="mo"></output></label><input id="m" type="range" min="2" max="30" step="1" value="9"></div>
+<p class="small">Example values, not live data.</p>
+</div>
+<div aria-live="polite">
+<div class="small">Expected excess return this question adds</div>
+<div class="big" id="out"></div>
+<div class="bar" aria-hidden="true"><i id="barq"></i><u id="barp"></u></div>
+<div class="small">Bar: market probability filled, Stocky's blended view marked</div>
+<p class="worked" id="worked"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="scale"><div class="wrap two">
+<div><h2>When a better model ships, Stocky improves with no code change</h2>
+<p>Forecasting is the one task where model progress is measured and steady. On ForecastBench the best LLM went from a Brier score of 0.101 against superforecasters' 0.081 in October 2025 to statistical parity by July 2026. Lopez-Lira and Tang saw return predictability appear only as models grew: GPT-4's drift Sharpe was 2.97, GPT-3.5's 1.66, and smaller models' near or below 1.</p>
+<p>v6 routes capability straight into that task, and makes the upgrade automatic.</p></div>
+<ol class="month">
+<li><time>Day 0</time><p>The <code>opus</code> alias starts resolving to a new model. The ledger sees a new model id on the slot.</p></li>
+<li><time>Same night</time><p>The tournament registers it as a challenger on probation. It answers every question alongside the incumbent.</p></li>
+<li><time>4 to 8 weeks</time><p>After 200 resolved forecasts its Brier score is compared on identical questions. Better models gain up to 15 points of weight a month.</p></li>
+<li><time>Ongoing</time><p>Two samples per model measure what extra compute is worth, so "think longer" becomes a dial with a known payoff.</p></li>
+</ol>
+</div></section>
+
+<section class="band" id="retro" style="background:var(--panel)"><div class="wrap">
+<h2>Your four retrospective questions now have numbers behind them</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Your question</th><th>What the ledger measures</th><th>What changes as a result</th></tr></thead>
+<tbody>
+<tr><td>Was information missing?</td><td>Questions where every model sat near the market's odds and the outcome was extreme</td><td>Stocky's lanes collect that data type for the next month's dossiers</td></tr>
+<tr><td>Was the strategy wrong?</td><td>Forecast skill was good but the main book lagged the gap-only book</td><td>Portfolio construction changes, not research</td></tr>
+<tr><td>Was it hype?</td><td>"Big upside" questions resolved no where the models were far above the market</td><td>Calibration slope for that class is cut</td></tr>
+<tr><td>Too classic vs sentiment?</td><td>Skill on fundamental questions (earnings beat, target revisions) vs price questions</td><td>Class weights in the gap signal move toward the type that scores</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="proof"><div class="wrap two">
+<div><h2>Forecast skill shows by spring; the return verdict takes until Q3 2027</h2>
+<p>Scoring forecasts instead of positions is what makes this fast. About 300 questions a month, roughly 200 effective once you allow for correlation, resolve a 0.01 Brier edge in three to four months. Return IC over ~300 names needs eight to nine months to reach t ≈ 2. The rules below were written before any result, so they can't be bent later.</p></div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Checkpoint</th><th>Rule</th></tr></thead>
+<tbody>
+<tr><td>3 months</td><td>Pooled Brier not better than the market or base rate by 0.005 (t &gt; 1): forecast gap weight drops to the 0.05 floor</td></tr>
+<tr><td>6 months</td><td>Residualised gap IC ≤ 0, or gap-only book trails momentum top-12 by more than 3 points: retire it</td></tr>
+<tr><td>100 cascades</td><td>Second-hop ripple sign accuracy ≤ 55%: ripple weight to zero</td></tr>
+<tr><td>Always</td><td>Pure-code baselines (momentum top 12, quant-only, equal weight) and SPY are tracked at no model cost; all books are charged 15 bps a side</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="skip" style="background:var(--panel)"><div class="wrap">
+<h2>Deliberately left out</h2>
+<ul class="not">
+<li><b>Bull vs bear debate agents</b>The most common LLM-trading design. It adds tokens, not information, and its gains fade over long, broad tests (FINSABER).</li>
+<li><b>Headline sentiment scores</b>Its Sharpe fell from 6.5 to 1.2 between 2021 and 2024 as everyone adopted it, and it lives at a one-day horizon, not a month.</li>
+<li><b>Reinforcement-learning traders</b>Too few monthly decisions to train on, and no way to separate skill from memorised history.</li>
+<li><b>Asking the model what the market expects</b>LLM outputs are poor proxies for market expectations. The market side always comes from prices and options.</li>
+</ul>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+<h2>Sources</h2>
+<ol class="src">
+<li><a href="https://arxiv.org/abs/2505.07078">Can LLM-based investing strategies outperform the market in the long run? (FINSABER)</a></li>
+<li><a href="https://arxiv.org/abs/2512.23847">A test of lookahead bias in LLM forecasts</a></li>
+<li><a href="https://arxiv.org/abs/2511.03628">LiveTradeBench: seeking real-world alpha with LLMs</a></li>
+<li><a href="https://forecastingresearch.substack.com/p/ai-llm-forecasting-model-forecastbench-benchmark">ForecastBench: how well can LLMs predict the future?</a></li>
+<li><a href="https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity">AI models have likely reached parity with superforecasters</a></li>
+<li><a href="https://arxiv.org/abs/2511.07678">AIA Forecaster technical report (blend with market beats either)</a></li>
+<li><a href="https://arxiv.org/abs/2605.15188">FutureSim: reasoning effort, anchoring and self-conditioning</a></li>
+<li><a href="https://arxiv.org/abs/2304.07619">Lopez-Lira and Tang: can ChatGPT forecast stock price movements?</a></li>
+<li><a href="https://arxiv.org/abs/2407.17866">Kim, Muhn and Nikolaev: financial statement analysis with LLMs</a></li>
+<li><a href="https://econpapers.repec.org/RePEc:eee:jfinec:v:104:y:2012:i:2:p:383-400">Cohen and Lou: complicated firms (118 bps a month)</a></li>
+<li><a href="https://arxiv.org/abs/2606.29290">Supply-chain propagation of textual signals</a></li>
+<li><a href="https://arxiv.org/abs/2609.34004">RICE-Alpha: event graphs with residualised corrections</a></li>
+<li><a href="https://www.nber.org/papers/w35247">Scaling point-in-time language models</a></li>
+<li><a href="https://anderson-review.ucla.edu/is-post-earnings-announcement-drift-a-thing-again">Is post-earnings drift a thing again?</a></li>
+</ol>
+</div></section>
+<footer>Stocky v6 design, 9 December 2026. Simulation and paper trading only; nothing here places real trades.</footer>
+
+<script>
+{
+const V6=[
+{k:"G",b:"Graph and events",s:"306 names, daily alerts, 8-Ks, earnings"},
+{k:"R",b:"Ripple engine and neglect map",s:"Multi-hop event impact; under-covered names"},
+{k:"60",b:"Wider candidate set",s:"Quant top 30 + ripple 15 + neglect 10 + holdings"},
+{k:"T",b:"Forecaster tournament",s:"Opus, Sonnet, Gemini slots, 2 samples each"},
+{k:"L",b:"Forecast ledger",s:"Model p next to market q, hash-chained"},
+{k:"Δ",b:"Gap signal",s:"Residualised against momentum, plus the momentum spine"},
+{k:"12",b:"Monthly book",s:"Black-Litterman sizing, 15 bps costs"},
+{k:"S",b:"Resolve and score",s:"Brier by model and class, daily"}];
+const V5=[
+{k:"G",b:"Graph",s:"306 names, static edges"},
+{k:"Q",b:"Momentum-led screen",s:"Composite of 5 factors",bad:"Only crowded names reach the model"},
+{k:"30",b:"Top 30",s:"Pre-selected by the formula"},
+{k:"1",b:"One Gemini call",s:"Conviction −1 to 1 for 30 names",bad:"December IC −0.02, no calibration"},
+{k:"12",b:"Monthly book",s:"Black-Litterman sizing"},
+{k:"N",b:"Narrative learner",s:"12 outcomes, one LLM essay",bad:"Too few outcomes to learn from"},
+{k:"9k",b:"Stocky lanes",s:"Local 12B model, append-only notes",bad:"2 short notes per name reach the decision"}];
+const FIG6=[["~300","questions graded a month"],["~360","frontier calls per rebalance"],["3","model slots, any can be replaced"],["0","extra model calls for baselines"]];
+const FIG5=[["12","outcomes graded a month"],["1","frontier call per rebalance"],["−0.02","December LLM conviction IC"],["70%","of weight set by the formula"]];
+const line=document.getElementById("line"),figs=document.getElementById("figs"),note=document.getElementById("loopnote");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const loop6='<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11a7 7 0 1 1 3 5.7" fill="none" stroke="#e6f5c8" stroke-width="2.4"/><path d="M2 14l2.4 3.6L8 15" fill="none" stroke="#e6f5c8" stroke-width="2.4"/></svg>';
+function show(v){
+ const d=v==6?V6:V5;line.style.setProperty("--n",d.length);
+ line.innerHTML=d.map((x,i)=>`<li class="${x.bad?"bad":""}" style="--i:${i}"><div class="dot">${esc(x.k)}</div><b>${esc(x.b)}</b><span>${esc(x.s)}</span>${x.bad?`<em>${esc(x.bad)}</em>`:""}</li>`).join("");
+ note.innerHTML=v==6?loop6+"<span>Scores flow back into model weights, calibration and question-class weights before the next rebalance.</span>":"<span style='color:#ffd2c9'>Coral stations are where v5 loses information or learning signal.</span>";
+ figs.innerHTML=(v==6?FIG6:FIG5).map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
+ document.getElementById("b6").setAttribute("aria-pressed",v==6);document.getElementById("b5").setAttribute("aria-pressed",v==5);
+}
+document.getElementById("b6").onclick=()=>show(6);document.getElementById("b5").onclick=()=>show(5);show(6);
+
+const PARTS=[
+{n:"Expectations-gap forecast ledger",r:1,edge:3.4,eff:2.2,mech:"For each candidate, frontier models answer 4 to 7 questions that resolve within the month (rise, beat SPY, big move up or down, earnings beat, target revisions). Each sits next to the market's probability from options or base rates. Only the calibrated gap, residualised against momentum, enters the composite.",scale:"Forecast accuracy is the most directly measured thing that improves with each model generation, and blending an LLM forecaster with market odds already beats the market alone (AIA Forecaster).",test:"Gap-only shadow book; Brier against the market reference by question class; IC of the residualised gap.",fit:"Replaces llm_conviction and the Gemini review call with forecast_gap (weight 0.25) in recommend.py."},
+{n:"Ripple engine",r:2,edge:3.0,eff:3.0,mech:"Each daily event is pushed through the trade graph up to two hops. The model predicts each neighbour's 20-day excess return and how much is already priced, and the unpriced residual decays into a per-name signal for the next rebalance.",scale:"Multi-hop causal reasoning is where larger models gain most; markets price first-order news within hours and second-order effects slowly (complicated firms lag by 118 bps a month).",test:"Sign accuracy and rank IC by hop, scored after 20 trading days.",fit:"Replaces static customer_spillover as the graph's main use; ripple_residual weight 0.05 to start."},
+{n:"Forecaster tournament",r:3,edge:2.2,eff:1.2,mech:"Models are config rows, each a slot with a resolved model id. Weight follows a trailing Brier score on shared questions, with probation, a 25% cap until 200 resolutions and a 15-point monthly move limit.",scale:"This is the scaling mechanism itself: a new Opus enters as a challenger automatically and earns weight by measured skill.",test:"Leaderboard by slot and class; Brier against the number of samples per slot.",fit:"engine/forecasters.json and tournament.py; pooled probabilities feed the ledger."},
+{n:"Neglect map",r:4,edge:1.6,eff:0.8,mech:"Scores names by thin analyst coverage, no listed options, missing SEC data and segment complexity, with a liquidity floor, and pulls the top ten into the forecast set and Stocky's deep-dive queue.",scale:"LLMs add most where analysts struggle and in smaller, less-covered firms; cheaper, better models widen how many neglected names get analyst-depth work.",test:"Forecast skill in high- versus low-neglect buckets.",fit:"engine/neglect.py and a soft priority in Stocky's deep-dive picker."}];
+document.getElementById("partlist").innerHTML=PARTS.map(p=>`<article class="part"><header><h3>${esc(p.n)}</h3><span class="rank">Rank ${p.r}</span></header><dl><dt>Mechanism</dt><dd>${esc(p.mech)}</dd><dt>Why it scales</dt><dd>${esc(p.scale)}</dd><dt>Paper test</dt><dd>${esc(p.test)}</dd><dt>Where it fits</dt><dd>${esc(p.fit)}</dd></dl></article>`).join("");
+
+const s=document.getElementById("rank");
+function draw(){const W=s.clientWidth,H=s.clientHeight,ml=W<520?36:56,mr=W<520?16:28,mt=20,mb=46;
+ const x=v=>ml+(v/3.5)*(W-ml-mr),y=v=>mt+(1-(v/4))*(H-mt-mb);let g="";
+ for(let t=0;t<=4;t++)g+=`<line x1="${ml}" x2="${W-mr}" y1="${y(t)}" y2="${y(t)}" stroke="var(--rule)"/>`;
+ g+=`<text x="${ml}" y="${H-12}" fill="var(--mute)" font-size="13">Less effort</text><text x="${W-mr}" y="${H-12}" fill="var(--mute)" font-size="13" text-anchor="end">More effort</text>`;
+ g+=`<text x="${ml-8}" y="${y(4)+4}" fill="var(--mute)" font-size="13" text-anchor="end">High</text><text x="${ml-8}" y="${y(0.4)}" fill="var(--mute)" font-size="13" text-anchor="end">Low</text>`;
+ PARTS.forEach(p=>{const cx=x(p.eff),cy=y(p.edge),left=cx>W*0.62;
+  g+=`<circle cx="${cx}" cy="${cy}" r="${p.r==1?13:10}" fill="${p.r==1?"var(--acc)":"var(--g)"}" opacity="${p.r==1?1:.75}"/>`;
+  g+=`<text x="${left?cx-18:cx+18}" y="${cy+5}" font-size="14" font-weight="600" fill="var(--ink)" text-anchor="${left?"end":"start"}">${W<520?p.r+". "+esc(p.n.split(" ")[0]):p.r+". "+esc(p.n)}</text>`;});
+ g+=`<text x="${ml+4}" y="${mt+12}" fill="var(--mute)" font-size="13">Expected edge (judgement)</text>`;
+ s.innerHTML=g;}
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const $=id=>document.getElementById(id);
+function calc(){const p=+$("p").value,q=+$("q").value,w=+$("w").value,m=+$("m").value;
+ const pb=q+w*(p-q),r=(pb-q)*m;
+ $("po").textContent=(p*100).toFixed(0)+"%";$("qo").textContent=(q*100).toFixed(0)+"%";$("wo").textContent=(w*100).toFixed(0)+"%";$("mo").textContent=m+" pts";
+ const o=$("out");o.textContent=(r>=0?"+":"−")+Math.abs(r).toFixed(2)+"%";o.className="big "+(r<0?"neg":"pos");
+ $("barq").style.width=(q*100)+"%";$("barp").style.left="calc("+(pb*100)+"% - 1px)";
+ $("worked").textContent=`Blended view ${(pb*100).toFixed(1)}% = market ${(q*100).toFixed(0)}% + ${(w*100).toFixed(0)}% trust × (${(p*100).toFixed(0)}% − ${(q*100).toFixed(0)}%). Edge = (${(pb*100).toFixed(1)}% − ${(q*100).toFixed(0)}%) × ${m}-point move = ${r.toFixed(2)}%. In the engine this is then scaled by model agreement and residualised against momentum.`;}
+["p","q","w","m"].forEach(i=>$(i).addEventListener("input",calc));
+document.querySelectorAll(".presets button").forEach(b=>b.onclick=()=>{const v=b.dataset.p.split(",");["p","q","w","m"].forEach((k,i)=>$(k).value=v[i]);calc();});
+calc();
+}
+</script>
+</body></html>

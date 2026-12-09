@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-09T21:16:24",
+  "versions": {
+    "claude-sonnet@claude-sonnet-5-5": {
+      "slot": "claude-sonnet",
+      "model_id": "claude-sonnet-5-5",
+      "first_seen": "2026-12-09",
+      "status": "probation",
+      "n": null,
+      "brier": null,
+      "brier_q": null,
+      "skill": null,
+      "weight": 0.3333
+    },
+    "claude-opus@claude-opus-5-5": {
+      "slot": "claude-opus",
+      "model_id": "claude-opus-5-5",
+      "first_seen": "2026-12-09",
+      "status": "probation",
+      "n": null,
+      "brier": null,
+      "brier_q": null,
+      "skill": null,
+      "weight": 0.3333
+    },
+    "gemini-neon@gemini-4-neon-medium": {
+      "slot": "gemini-neon",
+      "model_id": "gemini-4-neon-medium",
+      "first_seen": "2026-12-09",
+      "status": "probation",
+      "n": null,
+      "brier": null,
+      "brier_q": null,
+      "skill": null,
+      "weight": 0.3333
+    }
+  },
+  "weights": {
+    "claude-opus@claude-opus-5-5": 0.3333,
+    "claude-sonnet@claude-sonnet-5-5": 0.3333,
+    "gemini-neon@gemini-4-neon-medium": 0.3333
+  },
+  "calibrated": [],
+  "history": [
+    {
+      "at": "2026-12-09T21:16:24",
+      "weights": {
+        "claude-opus@claude-opus-5-5": 0.3333,
+        "claude-sonnet@claude-sonnet-5-5": 0.3333,
+        "gemini-neon@gemini-4-neon-medium": 0.3333
+      }
+    }
+  ]
+}

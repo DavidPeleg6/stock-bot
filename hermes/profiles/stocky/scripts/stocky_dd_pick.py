@@ -41,7 +41,30 @@ def candidates(min_age_days: int):
         elif st["last_deep"] <= cutoff:
             stale.append((st["last_deep"], i, st))
     stale.sort(key=lambda x: (x[0], x[1]))
-    return [s for _, s in never] + [s for _, _, s in stale]
+    out = [s for _, s in never] + [s for _, _, s in stale]
+    # Stocky v6 soft priority (Claude 2026-12-09): names in the current forecast set or the neglect map go first
+    # (their deep dives feed the forecast dossier). Missing files = old order.
+    pri = v6_priority()
+    if pri:
+        out = [s for s in out if s["ticker"] in pri] + [s for s in out if s["ticker"] not in pri]
+    return out
+
+
+def v6_priority(neglect_top=40):
+    names = set()
+    try:
+        fc = L.NET / "raw_data" / "forecasts"
+        qf = sorted(fc.glob("questions_*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:2]
+        for f in qf:
+            names |= {q["ticker"] for q in json.loads(f.read_text(encoding="utf-8")).get("questions", [])}
+    except (OSError, ValueError):
+        pass
+    try:
+        ng = json.loads((L.NET / "raw_data" / "neglect.json").read_text(encoding="utf-8"))
+        names |= {x["ticker"] for x in ng.get("ranked", [])[:neglect_top]}
+    except (OSError, ValueError):
+        pass
+    return names
 
 
 def _jload(rel):

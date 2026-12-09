@@ -2,13 +2,49 @@
   "version": 1,
   "note": "Stocky v6 forecaster slots (2026-12-09, Claude; DP approved v6). A slot is a config row: add one to enter a model in the tournament. The resolved model id is recorded per ledger row; a new id behind an alias (e.g. a new Opus behind 'opus') is registered as '<slot>@<model_id>' on probation automatically (engine/tournament.py). max_parallel is per slot. Engine LLM usage is counted in engine/logs/llm_usage_<date>.json, separate from Stocky's own claude -p budget (150/day).",
   "slots": [
-    {"id": "claude-opus", "kind": "claude_cli", "model": "opus", "enabled": true, "daily_cap": 300, "timeout_s": 900, "status": "active"},
-    {"id": "claude-sonnet", "kind": "claude_cli", "model": "sonnet", "enabled": true, "daily_cap": 150, "timeout_s": 600, "status": "active"},
-    {"id": "gemini-neon", "kind": "agy", "model": "gemini-4-neon-medium", "enabled": true, "daily_cap": 120, "timeout_s": 1300, "status": "active", "max_parallel": 1}
+    {
+      "id": "claude-opus",
+      "kind": "claude_cli",
+      "model": "opus",
+      "enabled": true,
+      "daily_cap": 300,
+      "timeout_s": 900,
+      "status": "probation"
+    },
+    {
+      "id": "claude-sonnet",
+      "kind": "claude_cli",
+      "model": "sonnet",
+      "enabled": true,
+      "daily_cap": 150,
+      "timeout_s": 600,
+      "status": "probation"
+    },
+    {
+      "id": "gemini-neon",
+      "kind": "agy",
+      "model": "gemini-4-neon-medium",
+      "enabled": true,
+      "daily_cap": 120,
+      "timeout_s": 1300,
+      "status": "probation",
+      "max_parallel": 1
+    }
   ],
-  "pooling": {"method": "logit_weighted", "beta": 25.0, "min_resolved_for_weight": 30, "probation_weight": 0.5, "lookback_days": 120,
-              "extremize_a": 1.0, "challenger_cap": 0.25, "challenger_full_n": 200, "max_weight_change": 0.15,
-              "bench_skill": -0.05, "bench_min_n": 60, "calibration_min_n": 200},
+  "pooling": {
+    "method": "logit_weighted",
+    "beta": 25.0,
+    "min_resolved_for_weight": 30,
+    "probation_weight": 0.5,
+    "lookback_days": 120,
+    "extremize_a": 1.0,
+    "challenger_cap": 0.25,
+    "challenger_full_n": 200,
+    "max_weight_change": 0.15,
+    "bench_skill": -0.05,
+    "bench_min_n": 60,
+    "calibration_min_n": 200
+  },
   "samples_per_slot": 2,
   "max_parallel": 2
 }

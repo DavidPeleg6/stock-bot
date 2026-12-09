@@ -300,9 +300,12 @@ def market_q(q):
     if cls in ("ret_up", "tail_up", "tail_dn"):
         x = float(q.get("threshold") or 0.0) + float(q.get("x_offset") or 0.0)
         spot = q.get("spot")
+        sig = q.get("sigma_h")
+        q_norm = p_return_above(x, sig)
         if spot and not q.get("x_offset"):
             dg = digital(t, asof, end, spot * (1 + x))
-            if dg is not None:
+            # sanity (2026-12-09 pilot: thin chains gave ATM digitals of 0.25): use the digital only near the normal-model value
+            if dg is not None and abs(dg - q_norm) <= 0.12:
                 return (round(dg, 4), "options_digital") if cls != "tail_dn" else (round(1 - dg, 4), "options_digital")
         sig = q.get("sigma_h")
         p_up = p_return_above(x, sig)

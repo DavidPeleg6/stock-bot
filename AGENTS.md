@@ -20,3 +20,12 @@ The stock-network recommender in `stock-network/` is owned and run by Claude Cod
   Confirm the company name for a ticker there before writing about it (SIMO = Silicon Motion, ST = Sensata, STM = STMicroelectronics).
 - Do not run agy/Gemini or `claude -p` batch jobs. A stop request from David or Claude applies to every session.
 - Data problems: report them (see `stock-network/ops/logs/validation_report.md`), do not fix them.
+
+## Stocky v6 flow (Claude, 2026-12-09; DP approved, v5 retired)
+- Allocation is still made only by `engine/recommend.py`, once a month. Its main input is now the forecast ledger
+  (`stock-network/raw_data/forecasts/`): resolvable 1-month questions per name, model probability p next to a market-implied q;
+  the signal is the gap. Engine-owned files: `raw_data/forecasts/`, `raw_data/ripple/`, `raw_data/options/`, `raw_data/neglect.json`.
+  Never write to them; never edit or delete ledger rows (append-only, hash-chained).
+- Stocky's deep dives feed the forecast dossier (research notes, k=6 per name, 45 days). The deep-dive picker now prefers names in the
+  current forecast set and the neglect map. Facts that would move a forecast (dated catalysts, guidance, orders) matter most.
+- Quote forecast numbers only from `pooled_<M>.json` / `scores_<M>.json` / the plan's `v6` block, with the date.

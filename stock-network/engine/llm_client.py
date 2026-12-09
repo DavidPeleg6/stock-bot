@@ -20,6 +20,8 @@ SLOTS_PATH = ENGINE / "forecasters.json"
 STOCKY_AGY_DIR = Path(r"D:\Hermes\profiles\stocky\cache\agy")   # stocky_agy.py: agy.lock + last_call (min gap 10 s)
 AGY_MIN_GAP_S = 10
 _tlock = threading.Lock()
+LIMIT_RX = __import__("re").compile(r"hit your .{0,20}limit|usage limit|rate.?limit|quota|resource.?exhausted|429|out of (usage|credits)", __import__("re").I)
+COOLDOWN_S = 30 * 60
 _agy_model_lock = threading.Lock()
 
 
@@ -98,7 +100,16 @@ def usage(slot_id, day=None):
         return 0
 
 
-def _bump(slot_id, ok, seconds):
+def _cooldown_path(slot_id):
+    return LOGS / f"llm_cooldown_{slot_id}"
+
+
+def in_cooldown(slot):
+    p = _cooldown_path(slot["id"])
+    return p.exists() and time.time() - p.stat().st_mtime < COOLDOWN_S
+
+
+def _bump(slot_id, ok, seconds, limit_hit=False):
     p = _usage_path()
     with _tlock, _FileLock(LOGS / "llm_usage.lock"):
         try:
@@ -106,6 +117,10 @@ def _bump(slot_id, ok, seconds):
         except Exception:
             d = {}
         e = d.setdefault(slot_id, {"calls": 0, "ok": 0, "seconds": 0})
+        if limit_hit:     # provider/subscription limit: logged, not counted against the slot's daily cap
+            e["limit_hits"] = e.get("limit_hits", 0) + 1
+            p.write_text(json.dumps(d, indent=1), encoding="utf-8")
+            return
         e["calls"] += 1
         e["ok"] += int(bool(ok))
         e["seconds"] = round(e["seconds"] + seconds)
@@ -205,8 +220,9 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
     info = {"slot": slot["id"], "model": None, "attempts": 0, "raw_files": [], "ok": False, "seconds": 0, "capped": False}
     timeout = timeout or slot.get("timeout_s", 900)
     for attempt in range(retries + 1):
-        if not under_cap(slot):
+        if not under_cap(slot) or in_cooldown(slot):
             info["capped"] = True
+            info["cooldown"] = in_cooldown(slot)
             return None, info
         info["attempts"] += 1
         t0 = time.time()
@@ -221,7 +237,14 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
         info["raw_files"].append(str(raw))
         info["model"] = mid or info["model"]
         obj = agy_client.extract_json(text, require_keys)
-        _bump(slot["id"], obj is not None, dt)
+        limit_hit = obj is None and bool(LIMIT_RX.search((text or "")[:600]))
+        _bump(slot["id"], obj is not None, dt, limit_hit)
+        if limit_hit:   # stop hammering: the slot pauses for COOLDOWN_S (other slots keep going); generate resumes later
+            _cooldown_path(slot["id"]).write_text(f"{datetime.now().isoformat(timespec='seconds')} {(text or '')[:200]}", encoding="utf-8")
+            print(f"[llm:{slot['id']}:{tag}] usage limit hit; slot paused {COOLDOWN_S // 60} min: {(text or '')[:120]}", flush=True)
+            info["capped"] = True
+            info["cooldown"] = True
+            return None, info
         if obj is not None:
             info["ok"] = True
             return obj, info

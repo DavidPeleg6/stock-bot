@@ -101,6 +101,23 @@
       "deliver": "origin",
       "model": null,
       "provider": null
+    },
+    {
+      "id": "c03e061250ce",
+      "name": "Stocky v6 Forecast Ledger (month end)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * 1-5",
+        "display": "0 18 * * 1-5"
+      },
+      "enabled": true,
+      "script": "stocky_cron_forecast.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
     }
   ]
 }

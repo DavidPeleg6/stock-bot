@@ -497,6 +497,71 @@ st.forEach(s=>{s.addEventListener('click',()=>sel(+s.dataset.i));s.addEventListe
 """
 
 
+V6_CSS = r"""
+.v6{padding:64px 5vw 40px;max-width:1240px;border-bottom:1px solid var(--trace)}
+.v6 .kick{color:var(--copper);font:600 14px var(--f);letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+.route{list-style:none;padding:0;margin:30px 0 8px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;counter-reset:st}
+.route li{position:relative;padding:34px 10px 0 0;font-size:14px;color:#C9D6E6}
+.route li::before{counter-increment:st;content:counter(st);position:absolute;top:0;left:0;width:24px;height:24px;border-radius:50%;
+ background:var(--die2);border:2px solid var(--copper);color:var(--ink);font:700 12px/20px var(--f);text-align:center}
+.route li::after{content:"";position:absolute;top:12px;left:28px;right:4px;height:2px;background:var(--trace)}
+.route li:last-child::after{display:none}.route b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+.v6cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}
+.v6cols h3{font-size:18px}.v6cols ul{margin:0;padding-left:18px;color:#C9D6E6;font-size:15px}.v6cols li{margin:5px 0}
+.v6 .stat{margin-top:26px;font-size:14px;color:var(--fog)}
+@media (max-width:900px){.route{grid-template-columns:1fr 1fr;gap:20px}.route li::after{display:none}.v6cols{grid-template-columns:1fr}}
+"""
+
+
+def v6_html(live):
+    """Stocky v6 section (generated, so a rebuild keeps it): route, engine changes, schedule, baselines and kill rules."""
+    cfg = load(live / "engine" / "model_config.json", {}) or {}
+    w = cfg.get("signal_weights") or {}
+    fc = load(live / "engine" / "forecasters.json", {}) or {}
+    tn = load(live / "raw_data" / "forecasts" / "tournament.json", {}) or {}
+    led = live / "raw_data" / "forecasts" / "ledger.jsonl"
+    n_rows = sum(1 for _ in led.open(encoding="utf-8")) if led.exists() else 0
+    slots = ", ".join(f'{s["id"]} ({s["model"]}, cap {s.get("daily_cap")}/day)' for s in fc.get("slots", []) if s.get("enabled"))
+    tw = ", ".join(f"{v.split('@')[0]} {x:.0%}" for v, x in sorted((tn.get("weights") or {}).items(), key=lambda kv: -kv[1])) or "equal (all on probation)"
+    pct = lambda k: f"{w.get(k, 0):.2f}"
+    route = [("Graph and events", "Daily: price alerts, 8-K items 5.02/1.01/1.02 and earnings on the supply-chain graph."),
+             ("Ripple engine", "Opus predicts how each event travels 1-2 hops; only the not-yet-priced residual is kept."),
+             ("Neglect map", "Under-covered names (few analysts, no options, no SEC data, complex segments; ADV over $5M)."),
+             ("Model tournament", "Opus, Sonnet and Gemini are config slots, weighted by trailing Brier skill against the market."),
+             ("Forecast ledger", "About 55 names x 4-6 resolvable 1-month questions, each next to a market-implied q, append-only."),
+             ("Gap signal", "Sum of (pooled p - q) x payoff x agreement, residualized against momentum and analyst signals."),
+             ("Monthly book", "12 positions once a month; only names with a live forecast are funded; holdings stay while in the top 20."),
+             ("Resolve and score", "Prices, earnings and analyst targets resolve every question; scores move the tournament weights.")]
+    rl = "".join(f"<li><b>{E(a)}</b>{E(b)}</li>" for a, b in route)
+    return f"""<section class="v6" id="v6"><p class="kick">Architecture v6, live since 2026-12-09</p>
+<h2>Stocky v6: the model forecasts, the market keeps score</h2>
+<p class="lede">Instead of one AI score per stock, the models answer small questions that settle within the month (will it beat SPY, will it move
+more than the options imply, will it beat its earnings estimate) and each answer is compared with what the market already prices in. Only the
+difference counts, and every answer is scored when the month ends, so a better model earns more say automatically.</p>
+<ol class="route">{rl}</ol>
+<div class="v6cols">
+<div><h3>Engine changes</h3><ul>
+<li>llm_conviction 0.30 to {pct("llm_conviction")}; forecast_gap {pct("forecast_gap")}; ripple_residual {pct("ripple_residual")}; momentum {pct("momentum_12_1")}, target_revision {pct("target_revision")}, quality {pct("quality")}</li>
+<li>Wider candidate set: top 30 composite + top 15 ripple + top 10 neglect + current holdings</li>
+<li>No forecast means no funding; no forecasts for a month means a pure-quant fallback (no AI call)</li>
+<li>The separate Gemini review call is removed: thesis, catalyst and risk come from the forecast answers</li>
+<li>The v5 engine is retired; its pure-code shadow (engine_no_ai) stays as a benchmark</li>
+<li>Forecasters: {E(slots)}</li></ul></div>
+<div><h3>New schedule</h3><ul>
+<li>Daily 07:00 (Tue-Sat): ripple detect + predict, residual and scoring, forecast resolution, options snapshot (80 names)</li>
+<li>Weekdays 18:00: forecast job, silent except on the last weekday of the month, when it writes next month's ledger</li>
+<li>First trading day after the 15th: blind re-ask of holdings; a flip is flagged in the daily report</li>
+<li>1st of the month: resolve, score, tournament update, then the plan (catch-up forecasts if they were missed)</li></ul></div>
+<div><h3>Baselines and kill rules</h3><ul>
+<li>Paper books (code only, no model calls): momentum_top12, engine_no_ai, ew_universe, gap_only, v6_blind_exit, plus stops, sleeves and 130/30; 15 bps per side on traded weight</li>
+<li>3 months: pooled Brier not better than q by 0.005 (t over 1) cuts forecast_gap to 0.05</li>
+<li>6 months: gap IC at or below 0, or gap_only trailing momentum_top12 by over 3 points, retires it</li>
+<li>Ripple: hop-2 sign accuracy at or below 55% after 100 resolved sets its weight to 0</li></ul></div>
+</div>
+<p class="stat">Ledger rows so far: {n_rows:,}. Tournament weights: {E(tw)}. Files: raw_data/forecasts/, raw_data/ripple/, raw_data/neglect.json; code engine/forecast_ledger.py, market_implied.py, tournament.py, ripple.py, neglect.py, llm_client.py.</p>
+</section>"""
+
+
 def build(live):
     graph = load(live / "raw_data/graph.json")
     cur = load(live / "monthly_recommendations/current.json", {}) or {}
@@ -558,7 +623,7 @@ def build(live):
 
     page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Stock bot: system architecture</title><meta name="color-scheme" content="dark"><style>{CSS}</style></head>
+<title>Stock bot: system architecture</title><meta name="color-scheme" content="dark"><style>{CSS}{V6_CSS}</style></head>
 <body>
 <header class="hero" id="top">
 {net}
@@ -567,6 +632,7 @@ def build(live):
 <p>{n_uni} tech companies tied together by {n_edges:,} researched supply-chain links. On the first of each month the twelve most likely to rise get a simulated $30,000, and the result teaches next month's pick.</p>
 <p class="facts">Ringed: this month's holdings. Hover any company to trace its links.</p></div>
 </header>
+{v6_html(live)}
 {"".join(f'<input type="radio" name="tab" class="tab" id="t{i + 1}"{" checked" if i == 0 else ""}>' for i in range(6))}
 <nav class="tabs" aria-label="Sections">{"".join(f'<label for="t{i + 1}" tabindex="0">{E(t)}</label>' for i, t in enumerate(tabs))}</nav>
 <main>
@@ -575,13 +641,13 @@ def build(live):
 {loop_svg()}<ol class="stages">{stages}</ol>
 <div class="actors">
 <div><h4 style="color:var(--copper)">Claude Code</h4><p>Owns the code and every decision. Checks Stocky's notes at 06:00 daily; adds supply-chain companies every Wednesday.</p></div>
-<div><h4 style="color:#7AA6F0">agy (Gemini)</h4><p>The reasoning inside the pipeline: link research, the review of each month's candidates, and the post-mortem.</p></div>
+<div><h4 style="color:#7AA6F0">agy (Gemini)</h4><p>Link research, the monthly post-mortem, and one of the three forecaster slots in the v6 tournament (with Claude Opus and Sonnet).</p></div>
 <div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports. Its deep-dive lanes add sourced facts to company notes, one run at a time on local Gemma 4 12B (solar-mini as fallback). Plain code does the routine part: picking and claiming the ticker, gathering the data already collected, checking every bullet and dropping repeats. The model only researches and writes. Never decides.</p></div>
 <div><h4 style="color:#B79BE8">Obsidian</h4><p>One note per company with its links, classical analysis and signals, rebuilt after every daily run.</p></div>
 </div></section>
 
 <section class="panel" id="p2"><h2>This month's plan</h2>
-<p class="lede">The twelve highest-scoring stocks that agy backs, with no limit on how many come from the same group of look-alike stocks. Click a row for the full reasoning behind that stock.</p>
+<p class="lede">The twelve highest-scoring stocks (v6: only names with a live forecast), with no limit on how many come from the same group of look-alike stocks. Click a row for the full reasoning behind that stock.</p>
 <div class="two"><div>{plan_svg(cur)}</div><div>{plan_side}</div></div>
 {why_html(cur, graph)}</section>
 

@@ -112,6 +112,16 @@ def sync():
     for f in ("discovered_links.json", "link_updates.json", "discovery_rejections.json"):
         copy(ar / f, seeds / "agy_research" / f)
     copy_tree(LIVE_NET / "raw_data" / "classical", seeds / "classical")
+    # Stocky v6 state (small): forecast ledger + questions/scores/tournament, ripple events/predictions, neglect map.
+    # Not mirrored: raw_data/options/ (option-chain caches) and raw_data/forecasts/earnings/ (yfinance caches).
+    fsrc = LIVE_NET / "raw_data" / "forecasts"
+    if fsrc.exists():
+        for f in fsrc.iterdir():
+            if f.is_file() and f.suffix in (".json", ".jsonl") and not f.name.endswith(".lock"):
+                copy(f, seeds / "forecasts" / f.name)
+    for f in ("events.jsonl", "predictions.jsonl", "scores.json", "residual.json"):
+        copy(LIVE_NET / "raw_data" / "ripple" / f, seeds / "ripple" / f)
+    copy(LIVE_NET / "raw_data" / "neglect.json", seeds / "neglect.json")
 
     h = KIT / "hermes"
     if h.exists():
@@ -150,6 +160,16 @@ def sync():
         copy(p, o / "reviews" / p.name)
     import subprocess
     subprocess.run([sys.executable, str(KIT / "tools" / "build_architecture.py"), "--live", str(LIVE_NET)], check=False)
+    # docs/ = every claude.ai artifact as HTML (DP 2026-12-09). Regenerated pages are refreshed here; hand-provided pages
+    # (docs/stocky-v6-architecture.html) are never touched or deleted by this script.
+    try:
+        import json as _json
+        cur = _json.loads((LIVE_NET / "monthly_recommendations" / "current.json").read_text(encoding="utf-8"))
+        m = cur.get("month", "")
+        name = "december-plan-2026-12.html" if m == "2026-12" else f"plan-{m}.html"
+        copy(LIVE_NET / "reports" / "index.html", KIT / "docs" / name)
+    except Exception as e:
+        print(f"plan page not copied: {e!r}")
     print("sync done")
 
 
