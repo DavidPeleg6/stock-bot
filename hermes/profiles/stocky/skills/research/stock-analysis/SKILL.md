@@ -21,7 +21,8 @@ Claude Code runs the pipeline. You read files and explain. You do NOT collect da
 - Run `python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label <T> --prompt "..."` from the terminal. The script fixes the model to Gemini 4 Hydrogen (Medium), serializes calls across all Stocky runs, spaces them, logs a daily count (cap 400) and saves every answer under `D:/Hermes/profiles/stocky/cache/agy/<date>/`.
 - Use it in every deep dive (one call per ticker, up to 2 follow-ups), in validator passes, and whenever the supervisor needs outside research or a second opinion.
 - Its answer is a set of leads, not a source. Check each item against the URL it cites or another independent source before writing it; drop what you cannot verify.
-- Exit 3 (busy, failed, timed out) or 4 (daily cap): carry on with web_search alone.
+- When agy is out of usage (quota error, one in the last hour, or the daily cap) the script sends the same prompt to `claude -p` (sonnet, WebSearch/WebFetch, 150/day) and says so in its first line (David, 2026-12-09). Never call `claude -p` yourself.
+- Exit 3 (busy, failed, timed out) or 4 (agy and the claude -p fallback both out of usage): carry on with web_search alone.
 
 ## Answering a question
 1. Read `monthly_recommendations/current.json` (note `asof`, `positions`) and check `ops/logs/validation_report.md` for flags on the ticker.
