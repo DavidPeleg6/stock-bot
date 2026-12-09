@@ -183,7 +183,60 @@ def target_revision(tick, asof_ts, window=120, lag_days=30, min_firms=3):
     return pd.Series(out, dtype=float).reindex(tick)
 
 
-def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cut=0.5):
+def residualize(y, X):
+    """OLS residual of y on the columns of X (cross-sectional, rows where y is present); NaN elsewhere."""
+    d = pd.concat([y.rename("_y"), X], axis=1).dropna(subset=["_y"])
+    d = d.fillna(0.0)
+    if len(d) < X.shape[1] + 5:
+        return y - y.mean(), None
+    A = np.column_stack([np.ones(len(d)), d[X.columns].values])
+    beta, *_ = np.linalg.lstsq(A, d["_y"].values, rcond=None)
+    r = pd.Series(d["_y"].values - A @ beta, index=d.index)
+    return r.reindex(y.index), beta
+
+
+def v6_signals(df, month, class_weights=None):
+    """forecast_gap (engine/forecast_ledger.gap_signal for `month`, residualized on momentum_12_1, ret_1m, target_revision,
+    analyst_upside, then z-scored only across names WITH forecasts) and ripple_residual (raw_data/ripple/residual.json,
+    residualized on momentum_12_1 and customer_spillover). Missing -> 0 and a data-gap flag. Returns diagnostics."""
+    from util import load_json as _lj
+    diag = {"forecast_month": month, "n_forecasts": 0, "gap_mom_corr": None, "ripple_n": 0, "ripple_mom_corr": None}
+    df["forecast_gap_raw"] = np.nan
+    df["forecast_gap"] = 0.0
+    df["ripple_residual_raw"] = np.nan
+    df["ripple_residual"] = 0.0
+    if month:
+        try:
+            import forecast_ledger as FL
+            g = FL.gap_signal(month, class_weights)
+            raw = pd.Series({t: v["gap_raw"] for t, v in g.items() if t in df.index}, dtype=float)
+            if len(raw) >= 5:
+                df.loc[raw.index, "forecast_gap_raw"] = raw
+                diag["n_forecasts"] = int(len(raw))
+                mom = df.loc[raw.index, "momentum_12_1_raw"]
+                if mom.notna().sum() > 4 and raw.std() > 0:
+                    diag["gap_mom_corr"] = round(float(raw.corr(mom)), 4)
+                X = df.loc[raw.index, ["momentum_12_1", "ret_1m", "target_revision", "analyst_upside"]].astype(float)
+                res, _b = residualize(raw, X)
+                df.loc[raw.index, "forecast_gap"] = winsor_z(res).values
+        except Exception as e:
+            diag["error"] = repr(e)[:200]
+    rr = (_lj(RAW / "ripple" / "residual.json", {}) or {}).get("tickers", {})
+    rs = pd.Series({t: v.get("residual") for t, v in rr.items() if t in df.index and v.get("residual")}, dtype=float)
+    if len(rs) >= 5:
+        df.loc[rs.index, "ripple_residual_raw"] = rs
+        diag["ripple_n"] = int(len(rs))
+        diag["ripple_mom_corr"] = round(float(rs.corr(df.loc[rs.index, "momentum_12_1_raw"])), 4) if rs.std() > 0 else None
+        res, _b = residualize(rs, df.loc[rs.index, ["momentum_12_1", "customer_spillover"]].astype(float))
+        df.loc[rs.index, "ripple_residual"] = winsor_z(res).values
+    elif len(rs):
+        df.loc[rs.index, "ripple_residual_raw"] = rs
+        df.loc[rs.index, "ripple_residual"] = np.clip(rs / (rs.abs().max() or 1), -1, 1).values
+        diag["ripple_n"] = int(len(rs))
+    return diag
+
+
+def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cut=0.5, month=None, class_weights=None):
     graph = graph or load_json(RAW / "graph.json", {})
     status = status or (load_json(STATUS, {}) or {}).get("tickers", {})
     universe = list(graph["universe"])
@@ -222,6 +275,7 @@ def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cu
     df["target_revision_raw"] = target_revision(tick, asof_ts)
     df["target_revision"] = winsor_z(df["target_revision_raw"]).fillna(0.0)
     df["llm_conviction"] = 0.0
+    df.attrs["v6"] = v6_signals(df, month, class_weights)
 
     earn = earnings_flags(tick, asof_ts)
     ins = insider_net_buying(tick)
@@ -256,6 +310,8 @@ def compute_features(asof=None, prices=None, graph=None, status=None, cluster_cu
             g.append("no_sec_data")
         if ev_exists and not (evd.get(t) or {}).get("next_earnings"):
             g.append("no_earnings_date")
+        if month and pd.isna(df.loc[t, "forecast_gap_raw"]):
+            g.append("no_forecast")
         gaps.append(";".join(g))
     df["data_gaps"] = gaps
     df["price_date"] = str(asof_ts.date())

@@ -70,7 +70,10 @@ def eval_test(test, rets):
 def apply_weight_changes(cfg, ic, llm_changes):
     w0 = dict(cfg["signal_weights"])
     cap = cfg.get("max_weight_change", 0.05)
-    floor = cfg.get("weight_floor", 0.05)
+    floor0 = cfg.get("weight_floor", 0.05)
+    exempt = set(cfg.get("weight_floor_exempt") or [])
+    zero = {s for s in w0 if w0[s] <= 0}          # signals switched off (e.g. v6 llm_conviction, killed signals) stay off
+    floor_of = lambda s: 0.0 if (s in exempt or s in zero) else floor0
     delta = {}
     for s in w0:
         d = 0.0
@@ -81,11 +84,11 @@ def apply_weight_changes(cfg, ic, llm_changes):
         except (TypeError, ValueError):
             pass
         delta[s] = float(np.clip(d, -cap, cap))
-    w = {s: max(floor, w0[s] + delta[s]) for s in w0}
+    w = {s: (0.0 if s in zero else max(floor_of(s), w0[s] + delta[s])) for s in w0}
     for _ in range(100):   # renormalize while keeping each |change| <= cap and weight >= floor
         tot = sum(w.values())
         w = {s: v / tot for s, v in w.items()}
-        w = {s: float(np.clip(v, max(floor, w0[s] - cap), w0[s] + cap)) for s, v in w.items()}
+        w = {s: (0.0 if s in zero else float(np.clip(v, max(floor_of(s), w0[s] - cap), w0[s] + cap))) for s, v in w.items()}
         if abs(sum(w.values()) - 1) < 1e-9:
             break
     tot = sum(w.values())
@@ -114,6 +117,76 @@ def apply_cautions(cfg, new, ref_date):
         applied.append(entry)
     cfg["cautions"] = cur
     return applied
+
+
+def v6_diagnostics(month, plan, books, tic, cfg):
+    """DP's four retrospective questions, computed deterministically from the forecast ledger before the LLM call,
+    plus the v6 kill criteria (A12). Returns (diag, actions) where actions are weight overrides to apply."""
+    try:
+        import forecast_ledger as FL
+        import tournament as TN
+    except Exception as e:
+        return {"error": repr(e)}, {}
+    fm = ((plan.get("v6") or {}).get("forecast_month")) or month
+    sc = load_json(FL.FC / f"scores_{fm}.json") or FL.score(fm)
+    res = FL.load_resolutions()
+    pl = FL.pooled(fm, write=False)
+    diag = {"forecast_month": fm, "scores": {"pooled": sc.get("pooled"), "by_version": sc.get("by_version")},
+            "tournament": TN.leaderboard(), "ripple": (load_json(Path(__file__).resolve().parent.parent / "raw_data" / "ripple" / "scores.json", {}) or {}).get("stats")}
+    held = {p["ticker"] for p in plan.get("positions", [])}
+    # 1) missing information: every model sat near q, yet the outcome was extreme (tail resolved YES)
+    miss = []
+    for qid, x in pl.items():
+        o = (res.get(qid) or {}).get("outcome")
+        if x["class"] in ("tail_up", "tail_dn") and o == 1 and all(abs(p - x["q"]) < 0.05 for p in x["by_version"].values()):
+            miss.append({"ticker": x["ticker"], "class": x["class"], "q": x["q"], "p_pool": x["p_pool"], "held": x["ticker"] in held})
+    diag["missing_information"] = miss[:20]
+    # 2) wrong strategy: forecasts had skill but the main book lagged gap_only
+    pooled = sc.get("pooled") or {}
+    gb, mb = books.get("gap_only"), books.get("main_book")
+    diag["wrong_strategy"] = bool((pooled.get("skill") or 0) > 0 and gb is not None and mb is not None and mb < gb)
+    diag["wrong_strategy_detail"] = {"pooled_skill": pooled.get("skill"), "gap_only_pct": gb, "main_book_pct": mb}
+    # 3) hype: tail_up resolved NO where the pool was well above q
+    hype = []
+    for qid, x in pl.items():
+        if x["class"] == "tail_up" and (res.get(qid) or {}).get("outcome") == 0 and x["p_pool"] - x["q"] >= 0.1:
+            hype.append({"ticker": x["ticker"], "p_pool": x["p_pool"], "q": x["q"], "held": x["ticker"] in held})
+    diag["hype"] = hype[:20]
+    # 4) classic vs sentiment: skill by class family
+    bc = pooled.get("by_class") or {}
+    def fam(cs):
+        n = sum((bc.get(c) or {}).get("n", 0) for c in cs)
+        if not n:
+            return None
+        b = sum((bc[c]["brier"]) * bc[c]["n"] for c in cs if c in bc) / n
+        bq = sum((bc[c]["brier_q"]) * bc[c]["n"] for c in cs if c in bc) / n
+        return {"n": n, "brier": round(b, 5), "brier_q": round(bq, 5), "skill": round(1 - b / bq, 4) if bq else None}
+    diag["classic_vs_sentiment"] = {"classic(eps_beat,pt_rev_up)": fam(["eps_beat", "pt_rev_up"]), "price(ret_up,beat_spy)": fam(["ret_up", "beat_spy"])}
+    # kill criteria (A12)
+    kc = cfg.get("v6_kill_criteria") or {}
+    actions, notes = {}, []
+    hist = sorted(FL.FC.glob("scores_????-??.json"))
+    months = [load_json(h, {}) for h in hist][-6:]
+    if kc and len(months) >= 3:
+        last3 = [m.get("pooled") or {} for m in months[-3:]]
+        imp = [x.get("brier_improvement") for x in last3 if x.get("brier_improvement") is not None]
+        ts = [x.get("t_stat_vs_q") for x in last3 if x.get("t_stat_vs_q") is not None]
+        if imp and not (np.mean(imp) >= 0.005 and (np.mean(ts) if ts else 0) > 1):
+            actions["forecast_gap"] = min(cfg["signal_weights"].get("forecast_gap", 0), 0.05)
+            notes.append(f"3-month rule: pooled Brier improvement {np.mean(imp):.4f} (t {np.mean(ts) if ts else None}) -> forecast_gap <= 0.05")
+    if kc and len(months) >= 6:
+        ic = (tic.get("forecast_gap") or {}).get("ic")
+        cum = load_json(FL.FC / "book_cumulative.json", {}) or {}
+        lag = (cum.get("momentum_top12") or 0) - (cum.get("gap_only") or 0)
+        if (ic is not None and ic <= 0) or lag > 3:
+            actions["forecast_gap"] = 0.0
+            notes.append(f"6-month rule: gap IC {ic}, gap_only trails momentum_top12 by {lag:.2f} pts -> retire forecast_gap")
+    rs = (load_json(Path(__file__).resolve().parent.parent / "raw_data" / "ripple" / "scores.json", {}) or {}).get("stats", {}).get("hop2") or {}
+    if kc and rs.get("n", 0) >= 100 and (rs.get("sign_hit_rate") or 0) <= 0.55:
+        actions["ripple_residual"] = 0.0
+        notes.append(f"ripple rule: hop-2 sign accuracy {rs.get('sign_hit_rate')} on {rs.get('n')} -> ripple_residual 0")
+    diag["kill_criteria_notes"] = notes
+    return diag, actions
 
 
 def prior_summaries(ctx, month):
@@ -273,9 +346,28 @@ def run(month, ctx, no_llm=False):
     if bk.get("main_book_pct") is not None:
         books["main_book"] = bk.get("main_book_pct")
     report["paper_books_pct"] = books
+    # ---- v6 diagnostics (deterministic, before the LLM call) + cumulative paper-book record for the kill rules
+    v6diag, v6act = ({}, {})
+    if int(cfg.get("version", 0)) >= 6:
+        try:
+            import forecast_ledger as FL
+            cumf = FL.FC / "book_cumulative.json"
+            cum = load_json(cumf, {}) or {}
+            if month not in (cum.get("_months") or []):
+                for k_, v_ in books.items():
+                    if isinstance(v_, (int, float)):
+                        cum[k_] = round((cum.get(k_) or 0) + v_, 3)
+                cum["_months"] = (cum.get("_months") or []) + [month]
+                save_json(cumf, cum)
+            v6diag, v6act = v6_diagnostics(month, plan, books, trailing_ic(ic, prev), cfg)
+        except Exception as e:
+            v6diag = {"error": repr(e)[:200]}
+    report["v6_diagnostics"] = v6diag
     llm = None
     if not no_llm:
         prompt = build_prompt(month, plan, tr, perf, ic, hyp, prev, uni_rets, verdict, books)
+        if v6diag:
+            prompt += "\n\nV6_DIAGNOSTICS (computed from the forecast ledger; use them for tasks 4-7):\n" + json.dumps(v6diag, default=str)[:12000]
         llm, info = agy_client.ask_json(prompt, tag=f"learn_{month}", require_keys=["lessons_learned", "adjustments"])
         report["llm_status"] = "ok" if llm else "failed"
         report["llm_info"] = info
@@ -314,6 +406,16 @@ def run(month, ctx, no_llm=False):
             except (TypeError, ValueError):
                 c = 0.5
             lv.append({"ticker": str(v["ticker"]).upper(), "view": v["view"], "confidence": c, "reason": str(v.get("reason", ""))[:300]})
+    if v6act:   # A12 kill criteria override (the freed weight goes to the other signals pro rata)
+        for s_, v_ in v6act.items():
+            if s_ in new_w and new_w[s_] > v_:
+                freed = new_w[s_] - v_
+                new_w[s_] = v_
+                others = {k_: w_ for k_, w_ in new_w.items() if k_ != s_ and w_ > 0}
+                tot_ = sum(others.values()) or 1
+                for k_ in others:
+                    new_w[k_] = round(new_w[k_] + freed * others[k_] / tot_, 4)
+        report["v6_kill_actions"] = v6act
     old_w = dict(cfg["signal_weights"])
     cfg["signal_weights"] = new_w
     report["adjustments"] = {"weight_changes": dw, "weights_before": old_w, "weights_after": new_w, "cautions": applied_c,

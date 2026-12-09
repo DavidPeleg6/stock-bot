@@ -1,0 +1,239 @@
+{
+  "ticker": "IRM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud hosts Iron Mountain InSight DXP using Vertex AI and Vision Warehouse (2026 Google Cloud Partner of the Year for Media & Entertainment) and provides cloud on-ramps in IRM data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GOOGL expands enterprise AI media-archival adoption via Vertex AI, then IRM's Digital Solutions and InSight DXP recurring software revenue will accelerate within 2-4 quarters.",
+      "source": "Iron Mountain 2026 Google Cloud Partner of the Year announcement (2026), https://www.ironmountain.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS provides AWS Marketplace distribution for InSight DXP, cloud infrastructure, and AWS Direct Connect on-ramps inside IRM data centers, while hyperscalers drive >90% of IRM's data center leasing volume.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN increases regional AI inference colocation demand in Northern Virginia and Europe, then IRM's Global Data Center leased megawatts and storage rental revenue will rise within 2-4 quarters.",
+      "source": "Iron Mountain InSight DXP / Data Center Cloud On-Ramp disclosures & Q3 2026 Earnings Call (Nov 5, 2026), https://www.ironmountain.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft Azure distributes InSight DXP via Azure Marketplace and integrates Azure ExpressRoute cloud on-ramps across IRM data center campuses.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT faces power-grid delays on self-built campuses and shifts more inference capacity to wholesale colocation, then IRM's data center leasing backlog will expand within 2-3 quarters.",
+      "source": "Iron Mountain Data Center Cloud On-Ramp & InSight DXP Marketplace disclosures (2025-2026), https://www.ironmountain.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle Cloud Infrastructure (OCI) connects via FastConnect on-ramps in IRM data centers, and IRM utilizes Oracle database architectures for digital archiving metadata.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ORCL accelerates international cloud region expansion in EMEA and India, then IRM's wholesale colocation utilization in London, Frankfurt, and Mumbai will increase within 2-4 quarters.",
+      "source": "Iron Mountain / Oracle & Megaport FastConnect ecosystem disclosures (2025-2026), https://www.oracle.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow integrates natively with Iron Mountain's Asset Lifecycle Management (ALM) / ITAD workflows to automate enterprise hardware asset tracking and disposition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NOW expands enterprise IT Asset Management (ITAM) module adoption, then IRM's ALM/ITAD deal pipeline will grow within 2-4 quarters.",
+      "source": "Iron Mountain ServiceNow ITAD Integration documentation (2025-2026), https://www.ironmountain.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMGNF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Iron Mountain Entertainment Services stores and preserves Universal Music Group's physical master audio, video, and graphic archives in climate-controlled underground limestone vaults.",
+      "revenue_exposure": "<1% of IRM consolidated revenue (FY2025 10-K: no single customer >1%)",
+      "strength": "moderate",
+      "hypothesis": "If UMGNF accelerates catalog digitization and AI media monetization initiatives, then IRM's high-margin digital media preservation services revenue will increase within 2-4 quarters.",
+      "source": "Iron Mountain Entertainment Services & FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Ingram Micro Lifecycle partners with Iron Mountain across global ITAD processing and hardware remarketing channels while also competing in enterprise ALM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If INGM experiences tighter secondary server and PC remarketing margins, then IRM's ALM gross margins will face similar pricing pressure within 1-2 quarters.",
+      "source": "Iron Mountain ALM & Gartner ITAD Market Guide coverage (2025-2026), https://www.ironmountain.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Schneider Electric supplies EcoStruxure Resource Advisor energy management software and data center power/cooling infrastructure supporting IRM's 24/7 carbon-free energy goals.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SBGSY experiences extended switchgear or UPS delivery lead times, then IRM's 325 MW near-term data center energization schedule could face delays within 2-4 quarters.",
+      "source": "Schneider Electric / Iron Mountain EcoStruxure case study & sustainability disclosures (2025-2026), https://www.se.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Vertiv supplies thermal management (liquid and air cooling) and UPS systems required for high-density AI data halls across the colocation sector including IRM's expansions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VRT suffers supply bottlenecks in direct-to-chip liquid cooling CDUs, then IRM's AI-ready data center commissioning timelines will slip within 2-3 quarters.",
+      "source": "Data center infrastructure supply-chain reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Eaton supplies medium- and low-voltage electrical switchgear, transformers, and rack PDUs needed for colocation data center power distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ETN's electrical switchgear backlog lengthens further, then IRM's data center capital expenditure per megawatt and time-to-energize will increase within 2-4 quarters.",
+      "source": "Data center power infrastructure reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Caterpillar supplies backup diesel and gas power generation equipment used across multi-megawatt data center campuses to guarantee 99.999% uptime.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CAT faces engine delivery constraints for large backup generators, then IRM's greenfield data center energization dates will face delays within 2-4 quarters.",
+      "source": "Data center power infrastructure reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Cummins supplies high-capacity backup power generators for colocation data center campuses amid utility grid interconnection delays.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CMI increases lead times on multi-megawatt backup generators, then IRM's new data center capacity deliveries will be pushed out within 2-4 quarters.",
+      "source": "Data center power infrastructure reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty is a primary public REIT competitor in wholesale and hyperscale data center leasing across North America, EMEA, and APAC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DLR reports accelerating hyperscale colocation pricing and tighter vacancy in Northern Virginia or Frankfurt, then IRM's Global Data Center renewal spreads and new lease rates will rise within 1-2 quarters.",
+      "source": "Iron Mountain FY2025 Form 10-K (filed Feb 12, 2026) & Q3 2026 Earnings Call (Nov 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Equinix competes with Iron Mountain Data Centers in enterprise retail colocation and cloud interconnection ecosystems globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EQIX raises interconnection and retail colocation pricing, then IRM will gain pricing umbrella support for enterprise colocation renewals within 1-2 quarters.",
+      "source": "Iron Mountain FY2025 Form 10-K & industry competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "American Tower competes with Iron Mountain in U.S. metro colocation and interconnection through its CoreSite subsidiary.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMT's CoreSite expands edge AI colocation capacity in key U.S. metros, then IRM will face heightened competition for enterprise hybrid-cloud deployments within 2-4 quarters.",
+      "source": "Data center REIT competitive landscape reports (2025-2026), https://www.coresite.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dell Asset Recovery competes with IRM's vendor-agnostic Asset Lifecycle Management (ALM) business for enterprise server and PC retirement contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DELL bundles aggressive OEM trade-in credits with new server sales, then IRM's enterprise ITAD market share growth could moderate within 2-4 quarters.",
+      "source": "ITAD competitive landscape analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arrow Electronics historically competed in global ITAD and reverse logistics; Arrow's restructuring in ITAD enabled IRM to capture market share via acquisitions and organic scaling.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ARW re-expands reverse logistics services for hyperscalers, then IRM's ALM/ITAD unit volume growth could face incremental competition within 3-4 quarters.",
+      "source": "ITAD industry consolidation reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Waste Management owns Stericycle (Shred-it), forming a duopoly competitor against Iron Mountain in NAID AAA-certified secure document shredding and destruction.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WM aggressively discounts Shred-it recurring shredding contracts following Stericycle integration, then IRM's Global RIM services margins will face pressure within 2-4 quarters.",
+      "source": "Waste Management / Shred-it & Iron Mountain competitive filings (2025-2026), https://www.wm.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CTAS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cintas operates confidential document shredding and destruction services competing with Iron Mountain in North American SMB and enterprise markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CTAS expands bundled facility-services and shredding cross-selling, then IRM's SMB shredding retention rates could soften within 2-4 quarters.",
+      "source": "Document destruction industry competitive comparisons (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GDS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GDS Holdings is a major APAC hyperscale data center operator competing indirectly with IRM Data Centers for multinational cloud deployments in Asia-Pacific.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GDS accelerates Southeast Asia and Japan hyperscale capacity delivery, then multinational APAC colocation pricing could normalize within 2-4 quarters.",
+      "source": "APAC data center market analyses (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per Iron Mountain's FY2025 Form 10-K (filed Feb 12, 2026), consolidated revenue ($6.90B) is highly diversified across >240,000 customers with no single customer exceeding ~1% of total revenue. However, within the Global Data Center segment ($797M FY2025 storage rental revenue; 137 MW leased YTD through Q3 2026), over 90% of new leasing volume is concentrated among hyperscale cloud and AI tenants under NDA.",
+  "key_risks": [
+    "High financial leverage and interest rate sensitivity impacting REIT debt refinancing and capital-intensive data center development.",
+    "Utility power grid constraints and electrical/cooling equipment supply chain bottlenecks delaying the 325 MW near-term data center energization schedule.",
+    "Secular decline in physical paper records volume if not offset by pricing, Global Data Center growth, and ALM/ITAD expansion.",
+    "Commodity price volatility (recycled paper/fiber and secondary IT hardware/component pricing) impacting shredding and ALM margins.",
+    "REIT tax qualification compliance, cybersecurity/data-breach liabilities across physical/digital/ITAD chains of custody, and execution risks from rapid M&A integration."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:54:55",
+    "seconds": 117
+  }
+}

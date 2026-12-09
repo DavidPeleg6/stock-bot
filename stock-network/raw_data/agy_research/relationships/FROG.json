@@ -1,0 +1,216 @@
+{
+  "ticker": "FROG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "JFrog purchases AWS cloud IaaS to host its SaaS/hybrid platform and distributes via AWS Marketplace, while AWS CodeArtifact competes with a subset of Artifactory functionality.",
+      "revenue_exposure": "unknown (<1% of AMZN revenue; supports FROG's $243.3M FY2025 and $101.5M Q3 2026 cloud revenue)",
+      "strength": "critical",
+      "hypothesis": "If AWS raises IaaS compute/egress pricing or bundles CodeArtifact more aggressively into enterprise AWS contracts, then FROG cloud gross margin or net dollar retention (124% in Q3 2026) will compress within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); JFrog Q3 2026 Earnings Release (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic alliance integrating GitHub repositories, Actions, Advanced Security, and Copilot with JFrog Artifactory plus Azure cloud hosting/Marketplace, though Azure DevOps and GitHub Packages overlap competitively.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft deepens native GitHub Packages capabilities or reduces co-sell incentives for GitHub-JFrog integrations, then FROG's enterprise win rate on Azure/GitHub accounts will decelerate within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); JFrog GitHub 2025 Technology Partner of the Year announcement (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "JFrog uses Google Cloud IaaS for multi-cloud SaaS hosting, sells on GCP Marketplace, and integrated with Google Cloud's Wiz in September 2026, while competing with Google Artifact Registry.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Google Cloud's Wiz-JFrog build-to-runtime security integration accelerates, then FROG security ARR attach rate (>80% on $1M+ wins in Q2 2026) will expand further within 2-3 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); JFrog-Wiz Integration Announcement at swampUP (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic AI supply-chain partnership integrating JFrog Artifactory and Skills Registry with NVIDIA Enterprise AI Factory, NIM microservices, and NemoClaw to scan and govern enterprise AI models; NVIDIA is also a named FROG customer.",
+      "revenue_exposure": "unknown (<1% of FROG revenue)",
+      "strength": "strong",
+      "hypothesis": "If enterprise deployments of NVIDIA Enterprise AI Factory and NIM microservices accelerate, then FROG's AI model registry and security attach rates among $1M+ ARR customers will increase within 2-4 quarters.",
+      "source": "JFrog-NVIDIA Enterprise AI Factory & NemoClaw Partnership Announcements (2025-2026); JFrog Q1/Q2 2026 Earnings Calls (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GTLB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GitLab competes directly against JFrog's standalone Artifactory and DevSecOps platform via its all-in-one SCM, CI/CD, and integrated GitLab Package Registry.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprises consolidate DevSecOps toolchains onto GitLab's single-platform subscription to cut vendor sprawl, then FROG's new-logo land rate in mid-market accounts will slow within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K, Item 1 Competition (filed February 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Technology integration linking JFrog Artifactory with ServiceNow DevOps Change Velocity to automate release governance, change requests, and compliance tracking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise IT governance mandates tighten for AI-generated code releases, then joint ServiceNow-JFrog deployments will drive higher Enterprise Plus tier upgrades at FROG within 2-4 quarters.",
+      "source": "ServiceNow DevOps Change Velocity & JFrog Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cloudflare integrated with JFrog's Software Supply Chain Traffic Controller in August 2026 to enforce SASE network-layer routing of developer and AI agent package downloads through Artifactory.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises adopt SASE-enforced software supply chain policies via Cloudflare, then FROG Curation and Advanced Security adoption will increase within 2-4 quarters.",
+      "source": "JFrog Software Supply Chain Traffic Controller Launch Announcement (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Zscaler integrated with JFrog's Software Supply Chain Traffic Controller in August 2026 to route and govern enterprise software and AI package downloads at the SASE network layer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zscaler enterprise customers enable the Traffic Controller integration to block unvetted open-source packages, then FROG security ARR growth will accelerate within 2-4 quarters.",
+      "source": "JFrog Software Supply Chain Traffic Controller Launch Announcement (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CrowdStrike Falcon Exposure Management integrates out-of-the-box with JFrog to aggregate and normalize software artifact and vulnerability signals across enterprise environments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike Falcon Exposure Management adoption grows among Fortune 500 SecOps teams, then joint telemetry demand will support FROG security upsells within 2-4 quarters.",
+      "source": "CrowdStrike Falcon Exposure Management Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Ecosystem integration across Atlassian Bitbucket, Jira, and Crowd authentication, with Bitbucket recommending JFrog Artifactory for enterprise binary and artifact management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Atlassian Bitbucket Cloud migrations accelerate, then FROG Cloud SaaS attach rates among Atlassian-standardized engineering teams will rise within 2-4 quarters.",
+      "source": "Atlassian Bitbucket & JFrog Release Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Technology integration with Red Hat OpenShift and IBM-owned HashiCorp Terraform and Vault for container lifecycle and secrets management, while IBM/Red Hat also overlaps competitively in software delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Red Hat OpenShift hybrid-cloud deployments expand in regulated industries, then FROG's hybrid Artifactory subscriptions will grow in tandem within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); JFrog-Red Hat & HashiCorp Integrations (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom (via VMware) is cited in JFrog's 10-K among diversified technology vendors maintaining overlapping enterprise software delivery and infrastructure tools.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Broadcom bundles VMware software delivery tools more aggressively into enterprise license agreements, then FROG could face incremental pricing pressure in VMware-heavy accounts within 3-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K, Item 1 Competition (filed February 13, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ford Motor Company is a named enterprise customer using the JFrog Platform to manage and secure software supply chain artifacts.",
+      "revenue_exposure": "unknown (<1% of FROG revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Ford expands software-defined vehicle OTA development headcount and binary volume, then its FROG consumption and Enterprise Plus seat/storage commitments will increase within 2-4 quarters.",
+      "source": "JFrog Customer Award & Enterprise Highlights (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "S&P Global is a named enterprise customer utilizing the JFrog Platform for compliant software artifact management and delivery.",
+      "revenue_exposure": "unknown (<1% of FROG revenue)",
+      "strength": "moderate",
+      "hypothesis": "If S&P Global increases AI-assisted software release velocity under financial regulatory compliance mandates, then its FROG Advanced Security and Curation spend will expand within 2-4 quarters.",
+      "source": "JFrog Customer Award & Enterprise Highlights (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Oracle is a named enterprise customer deploying JFrog Artifactory and platform tooling for large-scale software engineering workflows.",
+      "revenue_exposure": "unknown (<1% of FROG revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Oracle's cloud infrastructure software engineering output scales further, then its multi-year JFrog binary storage and replication consumption will grow within 2-4 quarters.",
+      "source": "JFrog Official Customer Testimonials (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture serves as a Global System Integrator (GSI) partner architecting and deploying the JFrog Platform in enterprise cloud and DevSecOps transformations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture wins more large-scale enterprise AI and DevSecOps modernization mandates, then FROG's channel-sourced $1M+ ARR pipeline will expand within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); JFrog Global Partner Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Infosys acts as a Global System Integrator (GSI) partner integrating JFrog Artifactory and Xray into enterprise CI/CD and cloud migration engagements.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infosys accelerates enterprise DevSecOps platform standardization engagements, then FROG's international enterprise customer additions will increase within 2-4 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026); Infosys-JFrog Alliance Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW operates as a non-exclusive value-added reseller and channel partner facilitating enterprise procurement of JFrog software subscriptions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise IT procurement budgets shift further toward consolidated VAR software contracts via CDW, then FROG's channel-assisted renewals and mid-market expansions will benefit within 2-3 quarters.",
+      "source": "JFrog Ltd. FY2025 Form 10-K (filed February 13, 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per JFrog's FY2025 Form 10-K (filed February 13, 2026), no single customer accounted for more than 10% of total revenue, and the top 10 customers represented approximately 9% of FY2025 total revenue ($531.8M). By Q3 2026, customers with >$1M ARR reached 112 (up 58% YoY), including a $76M multi-year SaaS contract with a global telecom customer, indicating growing large-enterprise deal sizes without single-customer statutory concentration.",
+  "key_risks": [
+    "Hyperscaler dual dependency and competition: FROG relies heavily on AWS (AMZN), Microsoft Azure (MSFT), and Google Cloud (GOOGL) IaaS to deliver its Cloud SaaS segment (57% of Q3 2026 revenue) while competing against their native artifact registries (CodeArtifact, Azure Artifacts, Google Artifact Registry).",
+    "Intense DevSecOps and point-solution competition: FROG faces direct competition from integrated platforms like GitLab (GTLB) and GitHub (MSFT), binary repository rivals like Sonatype, and security vendors like Snyk.",
+    "Non-exclusive channel and GSI reliance: FROG's channel partners and resellers (e.g., CDW, ACN, INFY) operate under non-exclusive agreements and may market competing DevOps or security solutions.",
+    "Rapid AI and software supply chain evolution: Failure to maintain leadership in AI/ML model registries, MCP server governance, and agentic workflow security could erode FROG's 124% net dollar retention (Q3 2026)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:51:41",
+    "seconds": 95
+  }
+}

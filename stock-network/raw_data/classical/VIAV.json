@@ -1,28 +1,29 @@
 {
   "ticker": "VIAV",
   "classical_view": "overvalued",
-  "confidence": 0.65,
-  "summary": "Viavi is a network test and optical components company with TTM revenue of $1.69B, 58.9% gross margin and operating margin of 11.5%, but ROIC of 8.5% is below its 10.4% WACC. FCF margin is only 9.1% and net margin 4.0%. At 29.1x EV/EBITDA, 113.6x trailing P/E and a DCF of $10.02 (-67.6%), the valuation looks well above fundamentals.",
-  "business_model": "Sells network test, monitoring and assurance equipment to telecom operators and data-center builders, plus optical-coating components (anti-counterfeiting, 3D sensing, optical filters). Revenue is hardware, software and services, tied to carrier and data-center capex.",
-  "profitability": "Gross margin 58.9% (peer 44.1%), operating margin 11.5% vs 3.4% in FY24 and 8.5% in FY23, expanding. ROIC 8.5% vs peer median 15.4%. DuPont: 4.0% net margin, 0.65x turnover, 1.96x leverage; GAAP net income has been negative or near zero in several years.",
-  "growth": "Revenue went from $1.11B (FY23) to $1.52B (FY26) and $1.69B TTM, an 11.1% 3-year CAGR; the jump likely reflects an acquisition and network-test/data-center demand. FCF is only $0.15B TTM. The business is cyclical with telecom spending.",
-  "balance_sheet": "Debt $0.70B vs cash $0.53B, net debt/EBITDA 0.63x, interest coverage 4.6x, current ratio 1.65x. The reported Altman Z of -33.0 is anomalous (likely a data or accumulated-deficit effect) and contradicts the otherwise moderate leverage, so I flag it rather than rely on it.",
-  "cash_flow_quality": "TTM FCF $0.15B vs net income $0.07B (2.3x, on a low base); SBC is 3.4% of revenue and capex 2.1%. FCF margin of 9.1% is modest. Piotroski F is 6.",
-  "valuation": "P/E 113.6x TTM, 13.3x forward (peer 16.4x), EV/EBITDA 29.1x (peer 20.0x), EV/sales 4.6x (peer 6.6x), FCF yield 2.0%. The DCF gives $10.02 vs $30.95 and the reverse DCF needs 20.7% FCF growth for 10 years, ambitious given FCF has been flat around $0.06-0.10B for years. Forward P/E looks reasonable only if earnings expand sharply.",
-  "moat": "Long-standing installed base and standards expertise in network test, plus niche optical-coating IP, give a moderate moat. Customers are concentrated and spending is cyclical.",
+  "confidence": 0.7,
+  "summary": "Viavi Solutions has accelerated revenue growth (11.1% 3-year CAGR, $1.69B TTM) and expanded operating margins to 11.53% TTM by pivoting toward AI data center optical testing alongside its high-margin optical security franchise. Despite strong 58.85% gross margins and 228.4% TTM FCF conversion, its 8.5% ROIC remains below its 10.41% WACC and GAAP earnings have been erratic. At 23.55x EV/EBITDA and 50.92x P/FCF, the stock prices in 21.05% 10-year FCF growth, which is demanding for a business still earning below its cost of capital.",
+  "business_model": "Viavi operates two segments: Network and Service Enablement (NSE, ~70-75% of revenue), which sells fiber, Ethernet (400G/800G/1.6T), and network assurance test solutions to telecoms, equipment makers, and hyperscalers; and Optical Security and Performance Products (OSP, ~25-30%), which supplies thin-film optical coatings for currency anti-counterfeiting, 3D sensing, and defense. It monetizes through specialized hardware, analytics software, and recurring service contracts, recently bolstered by acquisitions of Spirent Ethernet/security lines and DORC.",
+  "profitability": "TTM gross margin of 58.85% is well above the 44.04% peer median, and TTM operating margin expanded to 11.53% (from 3.4% in FY24 and 8.0% in FY26), topping the 8.20% peer median. However, ROIC of 8.5% trails both the 10.41% WACC and the 10.68% peer median (35.9th universe percentile), indicating value destruction on invested capital. DuPont analysis shows a 5.1% ROE built on a thin 3.97% net margin, 0.65x asset turnover, and 1.96x equity multiplier.",
+  "growth": "Revenue grew at an 11.1% 3-year CAGR (63.0th percentile vs. 4.97% peer median), surging from $1.00B in FY24 to $1.52B in FY26 and $1.69B TTM as AI cluster optical testing offset sluggish telecom carrier spending. GAAP net income remains volatile (-$0.03B in FY24 and FY26 vs. $0.07B TTM), reflecting restructuring and acquisition integration costs. Sustaining growth depends on hyperscaler 800G/1.6T optical build-outs and defense contracts.",
+  "balance_sheet": "Viavi carries $0.70B in debt and $0.53B in cash, leaving modest net debt of $0.17B (0.50x net debt/EBITDA). Liquidity is solid with a 1.65x current ratio and 4.64x interest coverage. While the Altman Z-score of -32.92 triggers a distress flag, it is heavily distorted by historical accumulated deficits rather than near-term liquidity strain.",
+  "cash_flow_quality": "TTM FCF reached $0.15B (9.06% FCF margin), representing 228.4% conversion of its $0.07B GAAP net income. Capex intensity is low at 2.1% of revenue ($0.03B TTM), while SBC of $0.06B (3.4% of revenue) consumes roughly 40% of TTM FCF. The Piotroski F-score of 6 sits slightly above the 5.5 peer median.",
+  "valuation": "VIAV trades at 23.55x EV/EBITDA (71.8th percentile vs. 21.40x peer median), 4.71x EV/Sales (vs. 3.16x), and 50.92x P/FCF (2.0% FCF yield vs. 2.64% peer median), though forward P/E is a more modest 13.62x. The crude 2-stage DCF estimates $10.00/share (-68.4% downside) at 8.07% 5-year growth, while the reverse DCF implies 21.05% annual FCF growth over 10 years. Compounding FCF at >21% for a decade is an aggressive expectation given sub-WACC ROIC and hyperscaler capex lumpiness.",
+  "moat": "Viavi holds a narrow moat in high-speed optical interferometry, 1.6T Ethernet validation, and proprietary thin-film optical coatings for sovereign currency security. High measurement precision requirements and regulatory/security barriers create strong customer stickiness in both OSP and hyperscale testing. However, telecom cyclicality and hyperscaler customer concentration cap pricing power.",
   "risks": [
-    "Reverse DCF requires 20.7% FCF growth",
-    "ROIC (8.5%) below WACC (10.4%)",
-    "Cyclical telecom and data-center spend",
-    "Thin GAAP margins and low FCF margin",
-    "Anomalous Altman Z (-33) suggests data issues"
+    "ROIC (8.5%) remains below WACC (10.41%)",
+    "High concentration in hyperscale AI data center capex cycles",
+    "Integration and restructuring execution from Spirent and DORC acquisitions",
+    "Elevated SBC ($0.06B) relative to TTM FCF ($0.15B)"
   ],
-  "bull_case": "Data-center optical and high-speed test demand lifts operating margin toward the mid-teens and FCF doubles. Forward P/E of 13.3x would then look cheap.",
-  "bear_case": "Revenue stalls once the post-acquisition and AI-related lift fades, leaving a low-margin hardware business trading at 29x EBITDA. FCF history does not support a 20.7% growth path.",
-  "verdict": "Trailing profitability and FCF are too modest for the multiple, so classical analysis leans overvalued, with some uncertainty from the forward earnings step-up. This ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:14",
+  "bull_case": "Viavi's pivot into 800G/1.6T AI data center optical testing and strategic acquisitions have driven an 11.1% 3-year revenue CAGR and expanding operating margins. If forward earnings materialize near the 13.62x forward P/E, rising scale could finally push ROIC above WACC.",
+  "bear_case": "With ROIC below WACC, erratic GAAP profitability, and a 2.0% FCF yield, the stock's 23.55x EV/EBITDA multiple leaves little room for any pause in hyperscaler optical spending. Delivering the 21.05% 10-year FCF growth implied by the reverse DCF is a high hurdle.",
+  "verdict": "Viavi is overvalued on classical fundamentals because its 23.55x EV/EBITDA, 2.0% FCF yield, and 21.05% implied FCF growth overpay for a business currently earning below its cost of capital. This is classical fundamental analysis only and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:42:43",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:08"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:13:34",
+    "seconds": 70,
+    "batch": 34
   }
 }

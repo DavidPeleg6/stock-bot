@@ -1,0 +1,217 @@
+{
+  "ticker": "MS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MUFG",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Maintains a global strategic alliance, two Japanese securities joint ventures (MUMSS and MSMS), and an ~23.95% beneficial equity stake in Morgan Stanley.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MUFG reduces its equity stake in Morgan Stanley below 20% or unwinds the MUMSS/MSMS joint ventures, then Morgan Stanley's Japan Institutional Securities revenues will decline by >15% within 4 quarters.",
+      "source": "Morgan Stanley FY2025 Form 10-K (filed February 2026) & 2025-2026 MUFG regulatory disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-arranged a $63 billion SPV financing structure in October 2026 to purchase Broadcom XPU AI accelerators and networking gear for lease to Anthropic starting in 2027, with Broadcom providing residual value support.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Anthropic delays or defaults on its 2027 compute lease commitments under the Broadcom SPV, then Morgan Stanley's debt syndication and credit exposure on the $43.5B senior first-lien tranche will face mark-to-market losses within 2 quarters.",
+      "source": "Morgan Stanley & Broadcom $63B AI Compute Financing Announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Served as joint lead bookrunner on CoreWeave's $1.5B March 2025 Nasdaq IPO and structured multi-billion-dollar GPU-backed SPV credit facilities in 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave's GPU utilization or hyperscaler lease renewals deteriorate sharply, then Morgan Stanley's leveraged-finance underwriting fees and GPU-backed credit facility syndication demand will contract within 2 quarters.",
+      "source": "CoreWeave Form S-1 / IPO Prospectus (March 2025) & 2025-2026 AI debt market reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Acted as lead underwriter and manager for Figma's July 2025 NYSE IPO at an implied valuation of roughly $19.3 billion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If tech IPO market activity slows following Figma's 2025 listing, then Morgan Stanley's Equity Underwriting revenues within Institutional Securities will decline year-over-year within 2 quarters.",
+      "source": "Figma NYSE IPO Prospectus & Renaissance Capital (July 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Enlisted alongside Citigroup in late 2026 as lead underwriter and financial arranger for Meta's multi-billion-dollar USD and euro bond offering targeting ~$20 billion for AI data center capex.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta shifts AI data center funding away from public debt markets toward internal operating cash flow, then Morgan Stanley's investment-grade debt capital markets fee share from hyperscalers will decline within 2 quarters.",
+      "source": "Business Insider & BigGo Market Reports on Meta Dual-Currency Debt Offering (Late 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Acted as a primary representative and joint bookrunner on Alphabet's multi-billion-dollar senior notes offerings in 2025-2026, including its $25 billion USD senior notes issuance in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alphabet slows its multi-currency senior notes issuance pace in 2027, then Morgan Stanley's Debt Underwriting revenues in Institutional Securities will face sequential headwinds within 2 quarters.",
+      "source": "Cleary Gottlieb & Euronext Filings on Alphabet Senior Notes Offering (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Served as a primary financial counterparty executing Salesforce's record $25 billion Accelerated Share Repurchase (ASR) program in March 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce halts or reduces structured ASR programs due to M&A capital allocation, then Morgan Stanley's equity derivatives and corporate buyback structuring fees will decrease within 2 quarters.",
+      "source": "Salesforce SEC Filing on $25B Accelerated Share Repurchase (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Named Snowflake its 2025 Strategic Partner of the Year in September 2025, recognizing a seven-year relationship powering enterprise data warehousing and AI-driven workloads across global business units.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake experiences a major platform outage or security breach affecting financial-services tenants, then Morgan Stanley's data operations and AI analytics workflows will suffer measurable disruption within 1 quarter.",
+      "source": "Snowflake Press Release: Morgan Stanley 2025 Strategic Partner of the Year (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Relies on Microsoft Azure cloud infrastructure hosting OpenAI models to power Morgan Stanley's firmwide generative AI tools (advisor copilots, DevGen.AI, FIXR) deployed to ~98% of employees by mid-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure experiences prolonged regional capacity constraints or pricing increases for stateless OpenAI APIs, then Morgan Stanley's Wealth Management AI operating expenses will rise within 2 quarters.",
+      "source": "BankingNewsAI & OpenAI/Microsoft Joint Cloud Statements (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Distributes BlackRock and Partners Group private-markets multi-alternatives SMAs via Morgan Stanley Wealth Management while also competing directly against BlackRock's iShares IBIT with its 0.14%-fee MSBT spot Bitcoin ETF.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BlackRock's iShares ETFs or private-markets SMAs underperform peers, then Morgan Stanley's Wealth Management fee-based asset flows will shift toward competing third-party or proprietary MSIM products within 2 quarters.",
+      "source": "PE Insights, DL News & SEC 13F Filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head in global M&A advisory, equity/debt underwriting, institutional equities and fixed-income trading, and high-net-worth wealth and asset management.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Goldman Sachs gains >100 bps of global investment banking fee market share over Morgan Stanley, then Morgan Stanley's Institutional Securities net revenues will underperform peer growth within 2 quarters.",
+      "source": "Morgan Stanley & Goldman Sachs FY2025 Form 10-K Filings (February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly across global investment banking, institutional trading, corporate lending, wealth management, and asset management as a fellow U.S. G-SIB.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase deploys balance-sheet lending more aggressively to win lead-left M&A and AI infrastructure debt mandates, then Morgan Stanley's investment banking wallet share will compress within 2 quarters.",
+      "source": "Morgan Stanley FY2025 Form 10-K & G-SIB Peer Disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in U.S. retail brokerage, self-directed digital investing (versus E*TRADE), advisor custody, and wealth management client cash sweep deposits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab raises retail cash sweep yields or cuts advisory fees, then Morgan Stanley Wealth Management net interest income and net new assets will face margin pressure within 2 quarters.",
+      "source": "Charles Schwab Proxy Statement & FY2025 Form 10-K Peer Group Disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Morgan Stanley Investment Management (Eaton Vance/Parametric) and Wealth Management private-market platforms for institutional and retail alternative asset inflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KKR accelerates retail private-wealth distribution through rival wirehouses, then Morgan Stanley Investment Management's alternative AUM fundraising growth will slow within 3 quarters.",
+      "source": "KKR & Morgan Stanley Asset Management Market Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Committed ~$18B second-lien debt alongside Morgan Stanley's senior first-lien tranche in the October 2026 $63B Broadcom/Anthropic AI compute SPV and distributes private-market funds via Morgan Stanley Wealth Management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Blackstone pulls back second-lien private credit commitments for large-scale AI data center SPVs, then Morgan Stanley's ability to syndicate senior-lien AI infrastructure debt will weaken within 2 quarters.",
+      "source": "Morgan Stanley / Blackstone $63B Broadcom-Anthropic Financing Announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-arranged the ~$43.5B senior first-lien tranche with Morgan Stanley and Citi in the October 2026 $63B Broadcom/Anthropic SPV while also competing directly in investment banking and wealth management (Merrill Lynch).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bank of America expands Merrill Lynch advisor recruiting incentives, then Morgan Stanley Wealth Management advisor attrition and compensation expense ratio will rise within 2 quarters.",
+      "source": "Morgan Stanley / Bank of America $63B AI Compute Financing Announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-led Meta's late-2026 ~$20B dual-currency debt offering and co-arranged the October 2026 $63B Broadcom/Anthropic SPV with Morgan Stanley while competing in global institutional banking and capital markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citigroup's institutional markets restructuring regains fixed-income and DCM share, then Morgan Stanley's Institutional Securities underwriting and FICC market share will face pressure within 3 quarters.",
+      "source": "Business Insider (Late 2026) & Broadcom/Anthropic Financing Announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Morgan Stanley in global ultra-high-net-worth wealth management, Americas/EMEA advisor recruiting, and international investment banking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UBS accelerates Americas wealth management expansion following its Credit Suisse integration, then Morgan Stanley's net new asset growth in ultra-high-net-worth tiers will moderate within 3 quarters.",
+      "source": "Morgan Stanley FY2025 Form 10-K Competitive Disclosures (February 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (total net revenues of $70.6B across Institutional Securities $33.1B, Wealth Management $31.8B, and Investment Management $6.5B), Morgan Stanley does not disclose any single external customer accounting for 10% or more of consolidated net revenues. However, MUFG holds an ~23.95% beneficial equity stake and operates two major Japanese securities joint ventures with MS, and MS discloses material credit, underwriting, and market-making concentrations tied to specific issuers, industries (notably large-scale AI infrastructure debt in 2025-2026), and geographic regions.",
+  "key_risks": [
+    "Macroeconomic, interest rate, and equity market volatility impacting Institutional Securities trading/underwriting fees and Wealth Management net interest income and AUM levels (FY2025 10-K Item 1A).",
+    "Credit, counterparty, and balance-sheet syndication risks from rapid expansion in large-scale AI data center and neocloud debt financing (e.g., CoreWeave GPU-backed SPVs and the $63B Broadcom/Anthropic SPV).",
+    "Operational resilience, cybersecurity threats, and reliance on third-party cloud, AI, and data vendors (such as Microsoft Azure/OpenAI and Snowflake) across E*TRADE and firmwide platforms.",
+    "Stringent global regulatory capital, G-SIB surcharge, Basel III, and Federal Reserve passivity-cap compliance (including MUFG ownership limits below 24.9%).",
+    "Intense fee and talent competition across investment banking, ETFs, and private-wealth alternatives from G-SIB peers (GS, JPM, BAC, C), discount/custody brokers (SCHW), and alternative/asset managers (BLK, KKR, BX)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:55:36",
+    "seconds": 103
+  }
+}

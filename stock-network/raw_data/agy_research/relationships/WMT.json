@@ -1,0 +1,272 @@
+{
+  "ticker": "WMT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SYM",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Symbotic supplies AI-powered robotics and warehouse automation systems to modernize Walmart's regional distribution centers.",
+      "revenue_exposure": "~87% of SYM revenue (Symbotic FY2026 10-K, ended September 2026)",
+      "strength": "critical",
+      "hypothesis": "If Walmart pauses or slows regional distribution center automation deployments, then Symbotic's quarterly revenue growth and backlog conversion will decline materially within 2 quarters.",
+      "source": "Symbotic FY2026 Form 10-K; Walmart/Symbotic Master Automation Agreement disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Procter & Gamble supplies core household, personal care, and consumer packaged goods sold across Walmart and Sam's Club.",
+      "revenue_exposure": "~16% of PG net sales (Procter & Gamble Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Walmart shifts shelf space or pricing toward private-label brands in household staples, then Procter & Gamble's North American volume growth will decelerate within 2 quarters.",
+      "source": "Procter & Gamble Form 10-K customer concentration disclosure (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "PepsiCo supplies beverages and convenient foods across Walmart stores and Sam's Club warehouses.",
+      "revenue_exposure": "~14% of PEP consolidated net revenue (PepsiCo Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Walmart reduces promotional endcap allocations or private-labels competing snack categories, then PepsiCo's Frito-Lay and North America Beverages revenue growth will soften within 2 quarters.",
+      "source": "PepsiCo Form 10-K customer concentration disclosure (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "The Coca-Cola Company supplies carbonated and non-carbonated beverages to Walmart, Sam's Club, and Walmart Neighborhood Market.",
+      "revenue_exposure": "unknown (below 10% consolidated 10-K threshold, though cited as a material customer in bottling filings)",
+      "strength": "strong",
+      "hypothesis": "If consumer traffic at Walmart U.S. grocery slows due to macro pressure, then Coca-Cola North America case volume growth will moderate within 1-2 quarters.",
+      "source": "Coca-Cola bottling partner Form 10-K filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure cloud infrastructure, AI compute, and enterprise security tools powering Walmart's digital and supply chain operations without relying on AWS.",
+      "revenue_exposure": "unknown (hundreds of millions in estimated annual Azure spend)",
+      "strength": "strong",
+      "hypothesis": "If Walmart's global e-commerce and AI workload volume grows >20% YoY, then Walmart's cloud infrastructure commitments to Microsoft Azure will expand within 2-4 quarters.",
+      "source": "Business Insider / enterprise cloud reporting on Walmart-Microsoft Azure relationship (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google partners with Walmart on Gemini-powered agentic shopping via Universal Commerce Protocol, Gemini Enterprise tools for store leaders, DV360 retail media integration, and Wing drone delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Gemini Universal Commerce Protocol drives higher conversion in conversational retail, then Walmart's digital GMV and off-site Walmart Connect ad spend via DV360 will accelerate within 2-3 quarters.",
+      "source": "NRF 2026 Walmart-Google partnership announcement (January 2026); FreightWaves Wing drone reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "The Trade Desk provides core demand-side platform technology powering the Walmart DSP for off-site CTV and open-web advertising with closed-loop SKU attribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart expands non-exclusive off-site demand pipes to rival DSPs such as DV360 and Yahoo, then The Trade Desk's share of Walmart Connect off-site ad spend will face growth headwinds within 2-4 quarters.",
+      "source": "The Trade Desk / Advertising Week / Velocity Sellers reporting on end of Walmart DSP exclusivity (Fall 2025 - 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Zebra Technologies supplies over one million enterprise mobile computers, barcode scanners, and printing devices across Walmart stores and distribution centers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart accelerates store-level fulfillment and fresh-food inventory tracking upgrades, then Zebra Technologies' North America retail hardware orders will increase within 2 quarters.",
+      "source": "Zebra Technologies customer case disclosures and 2025-2026 corporate updates",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Meta integrates with Walmart Connect's self-serve social ad center, enabling brands to run Facebook and Instagram campaigns with closed-loop Walmart purchase attribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CPG advertisers adopt Walmart Connect's self-serve Meta workflow for measurable ROAS, then Walmart's high-margin advertising revenue will outpace core retail sales growth over the next 4 quarters.",
+      "source": "Trellis / Walmart Connect social commerce integration reporting (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify enables its U.S. merchants to list products on Walmart Marketplace and utilize Walmart Fulfillment Services (WFS).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If more Shopify merchants onboard to Walmart Marketplace and WFS, then Walmart's third-party marketplace SKU count and fulfillment fee revenue will rise within 2-3 quarters.",
+      "source": "Shopify-Walmart Marketplace integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "NVIDIA provides GPU-accelerated data science libraries and AI computing frameworks used by Walmart for retail demand forecasting and supply chain optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart expands real-time AI inventory digital twins across additional regional distribution centers, then its deployment of NVIDIA accelerated computing infrastructure will increase within 2-4 quarters.",
+      "source": "NRF / CIO Dive reporting on Walmart retail forecasting with NVIDIA (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Walmart retails Apple hardware and began rolling out in-store Tap-to-Pay supporting Apple Pay across U.S. Walmart and Sam's Club locations in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If nationwide in-store Apple Pay adoption reduces checkout friction at Walmart registers, then Walmart Pay wallet share may decline while overall front-end throughput improves within 2 quarters.",
+      "source": "Walmart corporate announcement & Inc. / TheStreet reporting (August-October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Comcast's NBCUniversal supplies Peacock Premium as a rotating streaming benefit inside Walmart+ memberships alongside Paramount+.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart+ subscriber growth accelerates, then Peacock Premium redemptions via Walmart+ Video Streaming Choice will contribute incremental ad-tier reach for NBCUniversal within 2 quarters.",
+      "source": "Walmart+ Video Streaming Choice terms & Variety reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon ($716.9B net sales) competes head-to-head with Walmart ($713.2B total revenue) across e-commerce, everyday essentials, delivery speed, marketplace, and retail media.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon expands same-day grocery and essentials delivery into additional suburban markets, then Walmart U.S. e-commerce market share gains will face pricing and fulfillment margin pressure within 2-3 quarters.",
+      "source": "Walmart FY2026 Form 10-K (filed March 13, 2026) & Amazon 10-K comparative filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Costco ($303.2B FY2026 revenue) competes directly with Walmart and especially Sam's Club in warehouse club retail, grocery, general merchandise, and paid membership models.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Costco sustains double-digit membership fee growth and ~10% net sales expansion, then Sam's Club will be forced to increase price investments and member perks within 2 quarters.",
+      "source": "Costco FY2026 Form 10-K & Walmart FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target (~$104.8B net sales) competes with Walmart in U.S. general merchandise, grocery, store-fulfilled omnichannel pickup, and retail media (Roundel vs. Walmart Connect).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart continues gaining higher-income grocery and discretionary share via everyday low prices, then Target's comparable store traffic and discretionary margins will remain pressured within 2 quarters.",
+      "source": "Target Form 10-K & Walmart FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kroger competes directly with Walmart as one of the largest U.S. traditional grocery and pharmacy retailers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart expands fresh-food RFID tracking and private-label grocery penetration, then Kroger will experience heightened price competition in overlapping U.S. grocery markets within 2-3 quarters.",
+      "source": "Walmart / Costco / Kroger Form 10-K Item 1 competitor disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TJX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TJX Companies competes with Walmart for value-conscious consumers in apparel and home goods.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If inflation-driven trade-down slows, then Walmart and TJX will compete more aggressively for middle-income discretionary apparel spend within 2 quarters.",
+      "source": "NRF / retail industry competitive reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ROST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ross Stores competes with Walmart in off-price apparel and home merchandise targeting budget-conscious shoppers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ross Stores sustains high-single-digit comparable sales growth, then Walmart's general merchandise apparel category may lose incremental foot traffic in overlapping suburban markets within 2 quarters.",
+      "source": "RetailNews.ai / NRF 2026 value retail reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Best Buy competes with Walmart in U.S. consumer electronics retail and fulfillment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart leverages its Vizio integration and expanded marketplace electronics assortment, then Best Buy will face increased pricing pressure on entry- and mid-tier consumer electronics within 2-3 quarters.",
+      "source": "RetailNews.ai 2026 competitive overview",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PDD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PDD Holdings (Temu) competes with Walmart in ultra-low-price cross-border e-commerce and value general merchandise.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If stricter parcel duty rules and regulatory scrutiny raise Temu's landed costs, then Walmart's value general merchandise and marketplace segments will capture incremental share within 2-3 quarters.",
+      "source": "TIKR PDD Holdings late-2026 competitive and regulatory reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes directly with Uber Eats in local third-party restaurant and convenience delivery by bundling Subway, Dunkin', and Papa John's orders via Spark drivers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart scales bundled restaurant-and-grocery delivery across its U.S. supercenter footprint, then Uber Eats could see slower order frequency growth among suburban grocery shoppers within 2-4 quarters.",
+      "source": "Business Insider & TradingView reporting on Walmart restaurant delivery pivot (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "DoorDash competes directly with Walmart's Spark delivery network and local restaurant/convenience delivery expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart's drone delivery (Wing) and Spark driver bundling gain suburban adoption, then DoorDash's non-restaurant retail and convenience growth rate will face headwinds within 2-4 quarters.",
+      "source": "Business Insider & FreightWaves reporting (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Walmart Inc. (WMT) is a massive B2C and B2B retail platform ($713.163B total revenue in FY2026) with no single customer concentration risk. Conversely, Walmart represents a critical single-customer concentration risk for several publicly traded suppliers, most notably Symbotic (~87% of SYM FY2026 revenue), Procter & Gamble (~16% of PG net sales), and PepsiCo (~14% of PEP consolidated net revenue).",
+  "key_risks": [
+    "Intensifying omnichannel and agentic AI commerce competition from Amazon ($716.9B net sales), warehouse clubs (Costco), and social/AI shopping platforms cited in WMT's FY2026 10-K Item 1A.",
+    "Trade policy, tariff volatility, and geopolitical supply chain disruptions impacting merchandise costs, retail pricing, and gross margins.",
+    "Execution and capital intensity risks across global supply chain automation (e.g., Symbotic rollouts), e-commerce fulfillment scaling, and store/warehouse labor staffing.",
+    "Regulatory and compliance exposure around product safety, chemical content (beyond PFAS), weights/measures, and country-of-origin accuracy.",
+    "Platform dependency and strategic tension with mega-cap tech partners (Microsoft Azure, Google Gemini/UCP, The Trade Desk, Meta) as Walmart balances retail media monetization against third-party ecosystem control."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:53:10",
+    "seconds": 89
+  }
+}

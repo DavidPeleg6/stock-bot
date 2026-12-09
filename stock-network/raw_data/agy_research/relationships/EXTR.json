@@ -1,0 +1,195 @@
+{
+  "ticker": "EXTR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Global IT distributor reselling Extreme Networks switches, wireless access points, and cloud subscriptions to channel resellers.",
+      "revenue_exposure": "15% of EXTR net revenues (FY2026 Form 10-K; 18% in FY2025, 21% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If SNX reduces networking hardware inventory days or shifts stocking rebates toward rival OEMs, then EXTR quarterly product revenue growth will decelerate by more than 300 bps within two quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K (filed Aug/Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies merchant switching ASICs and Wi-Fi 7 SoCs (including BCM49428 and BCM47722 in AP5020/AP4020) and collaborates on hardware roadmaps.",
+      "revenue_exposure": "unknown (less than 1% of AVGO revenue)",
+      "strength": "critical",
+      "hypothesis": "If AVGO experiences lead-time extensions or price hikes on merchant switch ASICs or Wi-Fi 7 chipsets, then EXTR product gross margins will compress by 100-200 bps or shipments will slip within two quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K & NIST FIPS 140-3 AP5020/AP4020 documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud infrastructure hosting ExtremeCloud and Extreme Platform ONE workloads for enterprise deployments such as Kroger.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT Azure experiences sustained enterprise cloud networking adoption or expands joint AI go-to-market with EXTR, then EXTR SaaS ARR growth will remain above 15% YoY over the next four quarters.",
+      "source": "Extreme Partner First Technology Alliance & Extreme Connect 2025-2026 disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Extreme Partner First Technology Alliance cloud infrastructure partner supporting multicloud hosting for Extreme Platform ONE, while also noted in the 10-K as an IaaS/PaaS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN AWS expands native enterprise campus-to-cloud networking services competing with third-party overlays, then EXTR enterprise data center and cloud-managed attach rates will face pricing pressure within four quarters.",
+      "source": "Extreme Partner First Technology Alliance & Extreme Networks FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic technology alliance integrating Extreme Platform ONE network telemetry and observability into ServiceNow ITSM and automated remediation workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NOW increases enterprise ITSM automation adoption across joint accounts, then EXTR Platform ONE subscription attach rates will rise measurably within three quarters.",
+      "source": "Extreme Partner First Technology Alliance documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Palo Alto Networks Next-Generation Firewalls with ExtremeControl NAC for automated zero-trust policy enforcement across wired and wireless endpoints.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PANW wins large enterprise NGFW refresh deals requiring third-party campus NAC integration, then EXTR enterprise switching and NAC pull-through bookings will increase within two quarters.",
+      "source": "Extreme Partner First Technology Alliance documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Zscaler Zero Trust Network Access and cloud security enforcement with Extreme wired, wireless, and network fabric infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ZS expands enterprise ZTNA deployments among multi-vendor campus networks, then EXTR fabric and Universal ZTNA adoption will accelerate within three quarters.",
+      "source": "Extreme Partner First Technology Alliance documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Collaborates with Extreme Networks on Wi-Fi connectivity analytics and AI-infused enterprise networking capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If INTC accelerates enterprise PC Wi-Fi 7 client adoption, then EXTR Wi-Fi 7 access point upgrade cycles will shorten and drive product revenue growth within three quarters.",
+      "source": "Extreme Connect 2025-2026 executive panels & Intel-Extreme analytics disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary dominant competitor across enterprise campus switching, Wi-Fi 7 wireless LAN, and cloud-managed networking platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CSCO implements aggressive Meraki/Catalyst bundling discounts in enterprise campus refreshes, then EXTR product revenue growth will slow below 5% YoY within two quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K (Item 1 / Item 1A)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary dominant competitor via HPE Aruba Networking and Juniper Networks in enterprise campus switching, Wi-Fi, and AI-driven network operations.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If HPE accelerates post-merger Juniper/Aruba cross-selling and channel rebates, then EXTR win rates in large enterprise and higher-education RFPs will decline within three quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K (Item 1 / Item 1A) & Extreme Connect 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competitor in high-speed enterprise campus and data center switching hardware and network automation software.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ANET expands its enterprise campus switching share with aggressive cognitive campus pricing, then EXTR large-enterprise switching ASPs will face downward pressure within three quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competitor in converged secure enterprise networking, campus switching, and wireless LAN for distributed enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FTNT gains share in distributed retail and branch secure-SD-WAN plus switching bundles, then EXTR branch networking bookings will decelerate within two quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competitor in cost-sensitive SMB, hospitality, and distributed enterprise wireless access points and switching.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UI moves further upmarket into mid-market managed Wi-Fi 7 deployments without licensing fees, then EXTR mid-market AP unit share will face margin pressure within three quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Cited in EXTR 10-K as a cloud IaaS/PaaS provider whose cloud-based data center compute and networking services compete with traditional enterprise infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL accelerates enterprise workload migration to Google Cloud native networking, then EXTR on-premise data center switching demand will contract within four quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K (Item 1A Risk Factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Marquee retail enterprise customer deploying Extreme cloud-managed networking across hundreds of stores to modernize store operations and inventory tracking.",
+      "revenue_exposure": "unknown (below 10% threshold)",
+      "strength": "strong",
+      "hypothesis": "If KR accelerates multi-store digital modernization capex, then EXTR retail vertical product and SaaS subscription bookings will outperform seasonal trends within two quarters.",
+      "source": "Extreme Networks earnings commentary & Kroger case study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HNHPF",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Third-party contract manufacturer / ODM (Foxconn) assembling Extreme Networks switching and wireless hardware in Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HNHPF experiences Asia manufacturing disruptions, tariff shifts, or component allocation bottlenecks, then EXTR hardware lead times will lengthen and inventory commitments will rise within one to two quarters.",
+      "source": "Extreme Networks FY2026 Form 10-K (Manufacturing and Suppliers / Risk Factors)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme Networks relies heavily on three global distributors that each accounted for 10% or more of net revenues in FY2026 (ended June 30, 2026): Westcon Group, Inc. (18% in FY2026 and FY2025, 16% in FY2024), Jenne, Inc. (16% in FY2026, 18% in FY2025, 22% in FY2024), and TD SYNNEX Corporation / SNX (15% in FY2026, 18% in FY2025, 21% in FY2024), representing 49% of combined FY2026 net revenues.",
+  "key_risks": [
+    "High channel concentration with three distributors (Westcon, Jenne, and TD SYNNEX) representing 49% of FY2026 net revenues.",
+    "Dependence on a limited number of Asia-based third-party contract manufacturers/ODMs (including Foxconn, Alpha Networks, Senao, Delta, Wistron NeWeb, Sercomm, and Quanta) and long lead-time purchase commitments.",
+    "Reliance on key merchant silicon suppliers such as Broadcom (AVGO) for switching ASICs and Wi-Fi 7 SoCs, creating exposure to supply bottlenecks and pricing power.",
+    "Intense competition from significantly larger, better-capitalized incumbents (Cisco, HPE/Juniper, Huawei, Arista, Fortinet) and cloud IaaS/PaaS providers (AWS, Microsoft, Google).",
+    "Geopolitical, tariff, and trade policy exposure across Asian manufacturing hubs and component supply chains."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:50:04",
+    "seconds": 88
+  }
+}

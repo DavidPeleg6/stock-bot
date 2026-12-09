@@ -262,6 +262,20 @@ def load_cached_llm(month, cand):
     return None, None
 
 
+def forecast_month_for(month, min_names=10):
+    """The forecast-ledger month backing a plan: `month` itself, else its pilot (`month`-pilot); None if neither has
+    pooled-able live rows for >= min_names names."""
+    try:
+        import forecast_ledger as FL
+    except Exception:
+        return None
+    for m in (month, f"{month}-pilot"):
+        names = {r["ticker"] for r in FL.load_ledger(m) if r["class"] != "event_llm" and not r["class"].endswith("_reask")}
+        if len(names) >= min_names:
+            return m
+    return None
+
+
 # ------------------------------------------------------------------ main
 def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=False):
     ctx = ctx
@@ -276,7 +290,24 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
         raise SystemExit(f"plan {ctx.plan_path(month)} exists (use --force to overwrite)")
     log(f"[recommend] month={month} asof={asof_date} llm={'off' if no_llm else 'on'} config={ctx.config_path}")
 
-    df = F.compute_features(asof=asof, prices=prices_all, graph=graph, status=status, cluster_cut=cfg.get('cluster_cut', 0.5))
+    # ---- v6 (2026-12-09): forecasts replace the separate LLM review; no LLM call at rebalance beyond the forecasts
+    v6_cfg = int(cfg.get("version", 0)) >= 6
+    fmonth, v6 = None, False
+    if v6_cfg:
+        fmonth = forecast_month_for(month)
+        v6 = fmonth is not None
+        if not v6:
+            cfg = dict(cfg, signal_weights=dict(cfg.get("fallback_weights") or cfg["signal_weights"]))
+            log(f"[recommend] v6: no forecast ledger for {month}; pure-quant fallback weights {cfg['signal_weights']}")
+        no_llm = True       # v6 never runs the old Gemini conviction review (DP 2026-12-09: run only v6)
+    df = F.compute_features(asof=asof, prices=prices_all, graph=graph, status=status, cluster_cut=cfg.get('cluster_cut', 0.5),
+                            month=fmonth if v6 else None, class_weights=cfg.get("forecast_class_weights"))
+    v6diag = dict(df.attrs.get("v6") or {})
+    narr = {}
+    if v6:
+        import forecast_ledger as FL
+        narr = FL.narratives(fmonth)
+        log(f"[recommend] v6 path: forecast month {fmonth}, {v6diag.get('n_forecasts')} names with forecasts, gap/momentum corr {v6diag.get('gap_mom_corr')}")
     universe = list(df.index)
     lookahead = status.get("AAPL", {}).get("signals", {}).get("price_date", asof_date) > asof_date
     comp0, vetoed = composite_scores(df, cfg, asof_date)
@@ -367,13 +398,36 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
                 continue
             if reviewed_only and t not in conv:
                 continue
+            if v6 and cfg.get("v6_fund_requires_forecast", True) and pd.isna(df.loc[t, "forecast_gap_raw"]):
+                excluded[t] = {"ticker": t, "conviction": None, "reason": "no live forecast for this month (v6 funds only forecast names)"}
+                continue
             out.append(t)
         return out
 
+    prev_hold = [p_["ticker"] for p_ in ((load_json(ctx.rec_dir / "current.json", {}) or {}).get("positions") or [])]
+    band = int(cfg.get("hold_band_rank", 0) or 0) if v6_cfg else 0
+    hold_kept = []
+
     def do_select(pool, reviewed_only=False):
         el = eligible(pool, reviewed_only)
-        return greedy_select(comp[el].sort_values(ascending=False), corr_all, n, cfg["corr_penalty"], clusters, max_per)
+        ordered = comp[el].sort_values(ascending=False)
+        if band:   # A11 hold band: a current holding stays while its composite rank is within the top `band`
+            topb = list(ordered.index[:band])
+            keep = [t for t in prev_hold if t in topb][:n]
+            hold_kept[:] = keep
+            if keep:
+                ordered = pd.concat([ordered[keep] + 1e3, ordered.drop(index=keep)])
+        sel_, tr_ = greedy_select(ordered, corr_all, n, cfg["corr_penalty"], clusters, max_per)
+        for x in tr_:
+            if x["ticker"] in hold_kept:
+                x["composite"] = round(float(comp[x["ticker"]]), 3)
+                x["adjusted"] = round(x["adjusted"] - 1e3, 3)
+                x["hold_band"] = True
+        return sel_, tr_
 
+    if v6:   # forecast set: every name that has live forecasts this month (candidates + ripple + neglect + holdings)
+        fnames = [t for t in ranked if not pd.isna(df.loc[t, "forecast_gap_raw"])]
+        cand = list(dict.fromkeys(fnames))
     pool_used = list(cand)
     sel, trace = do_select(pool_used)
     for size in (widen, 2 * widen, len(ranked)):      # progressively widen until the cluster rules can fill n names
@@ -422,10 +476,17 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
     mcaps = {t: (status.get(t) or {}).get("market_cap") for t in sel}
     k = cfg["bl"]["view_scale"]
     views = []
+    v6g = {}
+    if v6:
+        import forecast_ledger as FL
+        v6g = FL.gap_signal(fmonth, cfg.get("forecast_class_weights"))
     prior_probe, _ = sizing.market_prior(sizing.cov_lw(px), mcaps, cfg["bl"]["risk_aversion"], cfg.get("bl_prior", "equal"))
     for t in sel:
         c = conv.get(t)
         conf = 0.5 if c is None else 0.3 + 0.5 * abs(c)
+        if v6 and not pd.isna(df.loc[t, "forecast_gap_raw"]):
+            sh_ = (v6g.get(t) or {}).get("sigma_h") or 0.1
+            conf = 0.3 + 0.5 * min(1.0, abs(float(df.loc[t, "forecast_gap_raw"])) / sh_)
         views.append({"ticker": t, "q": float(prior_probe[t] + k * comp[t]), "conf": conf, "src": "composite"})
     for lv in learner_views:
         t = lv.get("ticker")
@@ -468,6 +529,9 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
         sh = int(alloc.get(t, 0))
         px_t = float(latest[t])
         lt_t = lt.get(t, {}) if isinstance(lt.get(t), dict) else {}
+        if v6 and t in narr:
+            lt_t = {"thesis": narr[t].get("thesis"), "catalyst": narr[t].get("catalyst"), "risk": narr[t].get("risk"),
+                    "hypotheses": [], "narrative_from": f'{narr[t].get("slot")} ({narr[t].get("model")})'}
         r = df.loc[t]
         positions.append({
             "ticker": t, "weight": round(float(w[t]), 4), "actual_weight": round(sh * px_t / capital, 4),
@@ -482,6 +546,13 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
             "catalyst": lt_t.get("catalyst"), "risk": lt_t.get("risk"),
             "hypotheses": clean_hyps(lt_t.get("hypotheses"), t),
         })
+        if v6:
+            positions[-1]["narrative_from"] = lt_t.get("narrative_from")
+            positions[-1]["forecasts"] = {c_: {"p_pool": v_["p_pool"], "q": v_["q"]} for c_, v_ in ((v6g.get(t) or {}).get("by_class") or {}).items()}
+            positions[-1]["forecast_gap_raw"] = (v6g.get(t) or {}).get("gap_raw")
+            positions[-1]["hold_band"] = t in hold_kept
+            if t in narr:
+                positions[-1]["thesis"] = narr[t].get("thesis") or positions[-1]["thesis"]
     invested = sum(p["dollars"] for p in positions)
     cash = round(capital - invested, 2)
     sel_txt = ", ".join(f'{p["ticker"]} {p["actual_weight"]:.0%}' for p in positions)
@@ -521,12 +592,32 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
         "snapshot_lookahead": bool(lookahead),
         "rationale": rationale,
     }
+    if v6_cfg:
+        try:
+            import tournament as TN
+            tw = TN.current_weights()
+        except Exception:
+            tw = {}
+        rr = sorted(((t, float(df.loc[t, "ripple_residual_raw"])) for t in df.index if not pd.isna(df.loc[t, "ripple_residual_raw"])),
+                    key=lambda x: -x[1])[:10]
+        plan["v6"] = {"active": v6, "forecast_month": fmonth, "n_forecasts": v6diag.get("n_forecasts"), "tournament_weights": tw,
+                      "ripple_residual_top": [{"ticker": t, "residual": round(v, 5)} for t, v in rr],
+                      "gap_mom_corr": v6diag.get("gap_mom_corr"), "ripple_mom_corr": v6diag.get("ripple_mom_corr"),
+                      "hold_band_kept": list(hold_kept), "diagnostics": v6diag,
+                      "note": ("v6: forecast ledger + ripple; no separate LLM review" if v6 else
+                               "v6 config but no forecasts for this month: pure-quant fallback weights, no LLM call")}
     plan.update(report.build_sections(positions, prices_rep, universe, status, graph, df, comp, conv, lrep, asof_date))
     if sinfo.get("fallback"):
         plan["risk_flags"].insert(0, {"type": "sizing_fallback", "detail": f'equal-weight fallback used ({sinfo["fallback"][:120]}); cluster caps may not hold'})
     if not plan["diversification"]["cluster_cap_ok"]:
         plan["risk_flags"].insert(0, {"type": "cluster_cap_violated", "detail": str(plan["diversification"]["cluster_weights"])})
-    if not llm_complete:
+    if v6_cfg and not v6:
+        plan["risk_flags"].insert(0, {"type": "forecast_ledger_missing", "detail": f"no forecasts for {month}: pure-quant fallback (fallback_weights), no AI review"})
+    if v6:
+        miss = [p_["ticker"] for p_ in positions if not p_.get("narrative_from")]
+        if miss:
+            plan["risk_flags"].insert(0, {"type": "narrative_missing", "detail": f"no forecast narrative for {miss}"})
+    if not llm_complete and not v6_cfg:
         msg = "NO-LLM RUN: positions not reviewed" if no_llm else f"LLM REVIEW INCOMPLETE for {unreviewed_sel}"
         plan["risk_flags"].insert(0, {"type": "llm_review_missing", "detail": msg})
         log(f"[recommend] !!! {msg}")
@@ -540,7 +631,7 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
             fdf = fdf.assign(composite=fdf["composite0"])
         plan = trade_levels.annotate(plan, px=prices_all, feats=fdf.reset_index().rename(columns={"index": "ticker"}),
                                      mcaps=trade_levels._mcaps())
-        plan["paper_books"] = paper_books.build(plan, fdf, prices_all)
+        plan["paper_books"] = paper_books.build(plan, fdf, prices_all, cfg=cfg, rec_dir=ctx.rec_dir)
     except Exception as ex:   # never block the plan on the add-ons
         plan.setdefault("risk_flags", []).insert(0, {"type": "trade_levels_failed", "detail": repr(ex)[:200]})
         log(f"[recommend] trade levels / paper books failed: {ex!r}")

@@ -1,0 +1,71 @@
+{
+  "version": 5,
+  "updated": "2026-12-08",
+  "capital": 30000,
+  "n_positions": 12,
+  "max_weight": 0.15,
+  "min_weight": 0.04,
+  "corr_penalty": 0.0,
+  "signal_weights": {
+    "analyst_upside": 0.05,
+    "momentum_12_1": 0.33,
+    "customer_spillover": 0.05,
+    "quality": 0.1,
+    "llm_conviction": 0.3,
+    "target_revision": 0.17
+  },
+  "weight_floor": 0.05,
+  "max_weight_change": 0.05,
+  "bl": {
+    "risk_aversion": 2.5,
+    "view_scale": 0.1,
+    "tau": 0.05,
+    "learner_view_scale": 0.1
+  },
+  "cautions": [],
+  "cluster_cut": 0.4,
+  "max_per_cluster": 12,
+  "max_cluster_weight": 1.0,
+  "candidate_pool": 30,
+  "wide_pool": 45,
+  "bl_prior": "equal",
+  "changelog": [
+    {
+      "date": "2026-12-04",
+      "by": "Claude (orchestrator)",
+      "change": "momentum 0.20->0.33, customer_spillover 0.15->0.05 (floor), analyst 0.25->0.22",
+      "why": "5y walk-forward (engine/output/backtest_long.md): out-of-sample momentum-only Sharpe 1.18 vs mom+spillover 0.68; spillover kept at floor so the learner can re-earn it from live IC"
+    },
+    {
+      "date": "2026-12-04",
+      "by": "Claude (orchestrator)",
+      "change": "cluster_cut 0.5->0.4",
+      "why": "at 100 tickers the 0.5 cut merged 50 names into one cluster (all AI hardware), leaving too few eligible names for 7 positions; 0.4 gives 42 clusters, largest 33"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Claude (orchestrator), at the user's request",
+      "change": "n_positions 7->12, max_weight 0.25->0.15, min_weight 0.05->0.04, candidate_pool 20->30, wide_pool 30->45",
+      "why": "picks are highly correlated AI-hardware names (mean pairwise corr ~0.4-0.5); 12 positions of ~$2.5k cut idiosyncratic risk while each stays meaningful; pool widened so 12 reviewed names can pass the cluster rules"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Claude (orchestrator)",
+      "change": "min_conviction_to_fund 0.2 (new)",
+      "why": "with 12 slots and a 0.5 correlation penalty, the greedy pick funded names with conviction 0.10-0.15 (MXL, OKTA, FSLY, MSFT; ~30% of capital) over reviewed names at 0.45-0.55 (ONTO, COHR, CIEN); money now needs positive evidence"
+    },
+    {
+      "date": "2026-12-06",
+      "by": "Claude (orchestrator), at the user's request (DP approved)",
+      "change": "corr_penalty 0.5->0, max_per_cluster 2->12 (no limit), max_cluster_weight 0.35->1.0 (no cap)",
+      "why": "DP wants the highest-return portfolio with no diversification rules. 5y momentum walk-forward, equal weight: OOS CAGR 49% (current rules) vs 57% (top 12, no rules); max drawdown -50% vs -58%. Penalty alone changed little; the 2-per-cluster cap was the binding rule. Adding supply-chain neighbours of the leaders was tested and did worse (43%)."
+    },
+    {
+      "date": "2026-12-08",
+      "by": "Claude (orchestrator); DP asked Claude to decide without approval",
+      "change": "new signal target_revision (30-day change of the point-in-time consensus price target); analyst_upside 0.22->0.05, target_revision 0->0.17",
+      "why": "engine/study_analyst.py (306 names, 59 months 2022-2026, PIT targets from yfinance upgrades_downgrades): analyst_upside monthly IC -0.022 (t -0.94) and adding it at 0.22 to momentum cut top-12 CAGR 42.6%->36.9%; target_revision IC +0.029 (t 1.48), momentum+revision Sharpe 1.02 vs 0.94 and maxDD -43.8% vs -52.7% at the same CAGR. Neither is statistically significant; analyst_upside kept at the 0.05 floor so the learner can move it back on live IC (>=3 months)."
+    }
+  ],
+  "min_conviction_to_fund": 0.2
+}

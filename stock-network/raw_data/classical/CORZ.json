@@ -1,28 +1,29 @@
 {
   "ticker": "CORZ",
   "classical_view": "overvalued",
-  "confidence": 0.5,
-  "summary": "Core Scientific is mid-transition from bitcoin mining to AI/HPC colocation hosting, so margins and ROIC are not meaningful: TTM operating margin is -12.2%, FCF is -$1.32B on $1.77B capex and equity is negative at -$1.09B. EV of $7.3B is 12.3x sales on $0.59B of revenue. With no positive FCF base, valuation rests entirely on future contracted capacity that the numbers cannot confirm.",
-  "business_model": "Operates large-scale data centers, historically hosting and mining bitcoin, and is converting capacity to high-density colocation for AI/HPC customers. Revenue is moving from volatile mining and hosting toward longer-dated contracted hosting fees.",
-  "profitability": "Margins are noisy and largely not meaningful: gross margin 41.2% TTM vs 11.9% FY25 and 23.7% FY24; operating margin -12.2% TTM vs -70.4% in FY25. Net margin -20.4% and ROIC -2.4%. DuPont is distorted by negative equity (multiplier -5.4x), so no reliable reading.",
-  "growth": "Revenue fell from $0.64B (FY22) to $0.32B (FY25) before recovering to $0.59B TTM; the 3-year CAGR of -20.7% is a trough artifact. Capex of $1.77B (2.99x revenue) is building capacity for future revenue; delivery and timing risk are high. Not cyclical in the classic sense but exposed to bitcoin price and project execution.",
-  "balance_sheet": "Total debt of $4.3B vs $0.8B cash, equity -$1.09B, interest coverage -1.95x and current ratio 0.67x. Altman Z of -0.81 flags distress; Z is partly distorted by the transition but the leverage concern is real. Net debt/EBITDA is not computable (EBITDA -$0.32B).",
-  "cash_flow_quality": "TTM FCF is -$1.32B (FCF margin -223%), fully funded by external capital. SBC is 15% of revenue ($0.09B). FCF conversion is not meaningful and Piotroski F is 4 (11.7th percentile).",
-  "valuation": "P/E, EV/EBITDA and P/FCF are not meaningful (negative); EV/sales is 12.3x vs 9.05x peer median and forward P/E is 50.7x. The DCF is unavailable (no positive FCF base) and no reverse DCF is produced. The valuation is a call on future contracted AI capacity, not on current fundamentals.",
-  "moat": "Powered sites, grid interconnections and operating experience at scale are scarce assets for AI hosting, but the moat is unproven versus larger data-center operators and depends on a few customer contracts. Mining operations are commodity-like.",
+  "confidence": 0.75,
+  "summary": "Core Scientific is transitioning from Bitcoin mining to pure-play AI/HPC colocation, but its current fundamentals reflect severe financial strain with -$1.32B TTM FCF, -12.19% TTM operating margin, and negative book equity of -$1.09B. Despite an Altman Z-score of -0.83, a 0.67x current ratio, and 298.9% capex-to-revenue intensity, the stock trades at 11.97x EV/Sales and 48.17x forward P/E—nearly double peer medians. Because DCF models cannot run on a negative FCF base and classical balance-sheet metrics signal high distress risk, the shares appear overvalued on fundamentals alone.",
+  "business_model": "Core Scientific is exiting Bitcoin self-mining and crypto hosting by the end of 2026 to operate exclusively as a high-density data center and colocation landlord for AI and High-Performance Computing (HPC) workloads. It leases powered, liquid-cooled rack capacity under long-term, take-or-pay contracts (with annual escalators and power pass-throughs) to anchor tenants like CoreWeave and AMD.",
+  "profitability": "TTM gross margin jumped to 41.24% (37.6th percentile vs 72.54% peer median) from 11.9% in 2025 as colocation displaced lower-margin Bitcoin mining, but operating margin remains -12.19% TTM (8.4th percentile vs 7.68% peer median) and net margin is -20.39% TTM. ROIC is -2.4% (vs 8.75% WACC and 8.31% peer median) and ROA is -2.0%, while ROE is undefined due to negative equity. DuPont reflects -20.39% net margin, very low 0.0997x asset turnover from heavy infrastructure, and a -5.4352x negative equity multiplier.",
+  "growth": "Annual revenue contracted at a -20.7% 3-year CAGR (0.6th percentile vs 13.84% peer median) from $0.64B in 2022 to $0.32B in 2025 before rebounding to $0.59B TTM as AI colocation capacity came online. However, operating income (-$0.07B TTM) and FCF (-$1.32B TTM) have deteriorated sharply during the capital-intensive pivot, leaving growth durability unproven until contracted megawatts fully ramp.",
+  "balance_sheet": "The balance sheet is heavily strained with $4.30B of total debt against $0.80B of cash ($3.50B net debt) and -$1.09B of negative book equity. Liquidity is tight at a 0.67x current ratio, interest coverage is negative at -1.95x, and the Altman Z-score of -0.83 sits deep in financial distress territory.",
+  "cash_flow_quality": "Cash flow quality is poor: TTM FCF is -$1.32B (-223.0% FCF margin) due to $1.77B of capex (298.9% of revenue) required to retrofit and build AI data centers. Stock-based compensation is elevated at $0.09B (15.0% of revenue), and the Piotroski F-score of 4 (13.1st percentile vs 6.0 peer median) confirms weak fundamental health.",
+  "valuation": "Core Scientific trades at 11.97x EV/Sales (nearly double the 6.48x peer median) and 48.17x forward P/E (vs 23.30x peer median), while EV/EBITDA, trailing P/E, and P/FCF are unavailable due to negative earnings and cash flows. Both the 2-stage DCF and reverse DCF are unavailable because there is no positive FCF base, underscoring that the market is paying a steep revenue multiple purely for future contracted capacity.",
+  "moat": "Its primary competitive advantage lies in its 1.2+ gigawatt portfolio of secured industrial power connections and high-density liquid-cooling engineering, which are scarce bottlenecks for AI compute. However, extreme customer concentration (anchored heavily by CoreWeave) and the commodity-like capital intensity of data center real estate limit moat durability.",
   "risks": [
-    "Negative FCF of -$1.32B and heavy capex needs",
-    "Debt $4.3B with negative equity and interest coverage -1.95x",
-    "Customer concentration and contract execution",
-    "Bitcoin price exposure in legacy business",
-    "Dilution from capital raising"
+    "Massive -$1.32B TTM FCF burn and 298.9% capex-to-revenue intensity",
+    "Distressed balance sheet with -$1.09B equity, 0.67x current ratio, and -0.83 Altman Z",
+    "Heavy tenant concentration in CoreWeave following the failed 2025 buyout",
+    "Dilutive 15.0% SBC-to-revenue burden and execution risk on AI site conversions"
   ],
-  "bull_case": "Delivered capacity converts to long-term contracted hosting revenue with high margins, turning FCF positive as capex rolls off. Scarce powered land is valued highly in AI buildouts.",
-  "bear_case": "Delays, cost overruns or customer concentration leave the company with $4.3B debt and negative equity before revenue ramps. Further dilution would hurt equity holders.",
-  "verdict": "With no positive FCF, distressed-zone Altman Z and a 12.3x EV/sales multiple, classical fundamentals cannot support the valuation, though confidence is limited because the transition makes the ratios unreliable. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:48:02",
+  "bull_case": "Long-term, take-or-pay AI colocation leases with CoreWeave and AMD could transform Core Scientific into a high-margin, infrastructure-like cash generator once the 2026 Bitcoin exit and buildout conclude. Scarcity of large-scale grid power gives its 1.2+ GW pipeline strategic value.",
+  "bear_case": "Paying 11.97x EV/Sales for a company with -2.4% ROIC, -$1.32B FCF, and -1.95x interest coverage leaves zero margin of safety if AI data center demand cools or project financing tightens. Any construction delays or tenant credit issues could force further dilutive capital raises.",
+  "verdict": "On classical fundamentals, CORZ is overvalued because its 11.97x EV/Sales and 48.17x forward P/E ignore severe balance-sheet distress, negative ROIC, and massive negative FCF. This verdict is strictly classical fundamental analysis and ignores price momentum, supply-chain signals, and speculative AI sentiment.",
+  "as_of": "2026-12-09T08:41:38",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:08"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:11:51",
+    "seconds": 70,
+    "batch": 28
   }
 }

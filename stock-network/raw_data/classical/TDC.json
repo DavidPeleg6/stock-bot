@@ -1,28 +1,29 @@
 {
   "ticker": "TDC",
   "classical_view": "undervalued",
-  "confidence": 0.5,
-  "summary": "Teradata trades at 4.2x EV/EBITDA, 7.2x trailing P/E and a 22% FCF yield (99.7th percentile), with net cash and ROIC of 33.7%. But revenue is shrinking ($1.67B TTM; 3-year CAGR -2.5%), the TTM net income ($0.46B) and FCF ($0.73B) look inflated versus FY2025 ($0.13B and $0.28B), and the DCF of $154 (+327%) is not credible. The stock still looks cheap even on FY2025-like cash flow, but this is a no-growth value case.",
-  "business_model": "Teradata sells its Vantage analytic data platform and cloud data-warehouse services to large enterprises, with revenue from subscription/cloud (growing) and legacy on-premise licences and support (declining). Customers are mostly large banks, retailers and telecoms.",
-  "profitability": "Gross margin is 60.5% TTM and operating margin 7.2%, up from 6.6% in 2022 but down from 12.3% in 2025. Net margin of 27.2% is far above the operating margin, so one-off tax or other gains are likely. ROIC of 33.7% (82nd percentile) is high on a small capital base. DuPont is distorted by the high net margin and a low equity base (multiplier 2.6x).",
-  "growth": "Revenue declined from $1.83B in 2023 to $1.66B in 2025 (3-year CAGR -2.5%) as legacy on-premise erodes faster than cloud grows. Operating income and net income improved through cost cuts, but top-line growth is the open question. FCF fell from $0.4B in 2022 to $0.28B in 2025, then the TTM $0.73B looks unusual.",
-  "balance_sheet": "Cash of $0.43B vs debt of $0.1B gives net cash (net debt/EBITDA -0.48x) and interest coverage of 6.0x. The current ratio is 0.94x due to deferred revenue, and Altman Z of 1.82 is at the edge of the distress zone, which for a software company with deferred revenue is not very meaningful. Equity is just $0.61B.",
-  "cash_flow_quality": "TTM FCF of $0.73B is 160% of net income and 43.7% of revenue, which is very high relative to the $0.28B in FY2025, so the TTM may include timing benefits or one-offs. SBC is $0.12B (7.5% of revenue), a real cost the DCF ignores; capex is low at 1.6%. F-score of 7 is good (77th percentile).",
-  "valuation": "At 7.2x TTM P/E, 11.9x forward P/E (peer 29.1x), 4.2x EV/EBITDA (1st percentile, peer 25.9x) and a 22.2% FCF yield, the stock is very cheap versus software peers. The DCF value of $153.71 vs $36.03 (+327%) uses the inflated TTM FCF and should be disregarded; the reverse DCF implies -18% FCF growth, i.e. the market expects a steep decline. Even on FY2025 FCF of $0.28B (about an 8-9% yield), the shares remain inexpensive if revenue erosion is slow.",
-  "moat": "The moat is narrow and eroding: the platform is embedded in large enterprises' mission-critical analytics with high switching costs and parallel-processing IP, but cloud-native rivals (Snowflake, Databricks, hyperscalers) hold the growth. Retention supports cash flows for years, though the franchise is shrinking.",
+  "confidence": 0.7,
+  "summary": "Teradata is a cash-generative legacy enterprise software vendor delivering 33.7% ROIC, $0.33B in net cash, and a Piotroski F-score of 7 (74.4th percentile). Despite a shrinking top line (-2.5% 3-year revenue CAGR), trading at 11.89x forward P/E, 1.77x EV/Sales, and 13.45x EV/EBITDA prices in an overly punitive -18.18% annual FCF decline. Even normalizing abnormally high TTM FCF ($0.73B) back to the 2025 run-rate ($0.28B), the valuation offers a clear margin of safety.",
+  "business_model": "Teradata provides enterprise data warehousing and analytics software anchored by its VantageCloud platform, serving large global enterprises in banking, telecom, retail, and government. It generates roughly 88-90% recurring subscription revenue across hybrid and multi-cloud environments (AWS, Azure, GCP, and on-premises), supplemented by consulting services.",
+  "profitability": "TTM gross margin is steady at 60.5% (64.4th percentile vs 72.5% peer median), while operating margin expanded from 6.6% in 2022 to 12.3% in 2025 before dipping to 7.2% TTM (vs 7.7% peer median). ROIC of 33.7% (84.7th percentile) far exceeds its 8.37% WACC. DuPont shows a 74.4% ROE powered by a 27.2% TTM net margin (elevated by non-operating/tax items relative to $0.12B operating income), 1.04x asset turnover, and 2.62x equity multiplier.",
+  "growth": "Revenue declined at a -2.5% 3-year CAGR (13.7th percentile vs +13.8% peer median), slipping from $1.83B in 2023 to $1.66B in 2025 and $1.67B TTM as on-premises attrition offsets cloud ARR expansion. Three-year EPS CAGR is 62.7% and TTM FCF spiked to $0.73B vs $0.28B in 2025, though top-line durability depends on new AI and cloud offerings outpacing legacy churn.",
+  "balance_sheet": "Teradata maintains a conservative balance sheet with $0.43B in cash against $0.10B in debt ($0.33B net cash, -1.53x net debt/EBITDA) and 6.0x interest coverage. Its current ratio of 0.94x reflects deferred subscription revenue liabilities rather than liquidity distress. The 1.83 Altman Z-score is not meaningful for an asset-light software business with negative working capital.",
+  "cash_flow_quality": "TTM FCF of $0.73B (43.7% margin, 160.3% conversion) appears elevated by working-capital timing compared to the $0.28B-$0.40B annual range in 2022-2025. SBC is disciplined at 7.5% of revenue ($0.12B), capex is minimal at 1.6% of revenue ($0.03B), and the Piotroski F-score is a strong 7 (74.4th percentile).",
+  "valuation": "TDC trades at 11.89x forward P/E (vs 26.92x peer median), 1.77x EV/Sales (vs 6.66x peer median), and 13.45x EV/EBITDA (vs 27.37x peer median). The crude 2-stage DCF (2.5% 5-year growth, 8.37% WACC) yields $153.70/share (326.2% upside), but relies on abnormally high TTM FCF ($0.73B). Even so, the reverse DCF's implied -18.18% annual FCF decline over 10 years is far too harsh if FCF normalizes near ~$0.28B.",
+  "moat": "Teradata's moat is built on extreme switching costs among Tier-1 enterprises running mission-critical, petabyte-scale workloads that are costly and risky to migrate. Recent pushes into hybrid Sovereign AI and enterprise vector governance help defend its installed base, though cloud-native rivals like Snowflake, Databricks, and hyperscalers pressure new workload share.",
   "risks": [
-    "Revenue decline and legacy on-premise erosion",
-    "TTM net income and FCF likely include one-offs, so cash flow may normalise lower",
-    "Competition from Snowflake, Databricks and hyperscalers",
-    "SBC of 7.5% of revenue and low equity base",
-    "Altman Z 1.82 and current ratio 0.94x"
+    "Ongoing structural revenue shrinkage (-2.5% 3-year CAGR) from legacy on-premises churn",
+    "Intense competition from cloud-native platforms (Snowflake, Databricks) and hyperscalers",
+    "TTM FCF ($0.73B) and net margin (27.2%) likely overstate normalized run-rate cash generation",
+    "Execution risk in monetizing new Sovereign AI and agentic data products"
   ],
-  "bull_case": "If cloud ARR growth offsets legacy decline and revenue stabilises, FCF of $0.3B+ on a $3.3B market cap would drive a rerating. Cost discipline has already lifted margins.",
-  "bear_case": "If revenue continues to fall and TTM cash flow reverts to FY2025 levels or lower, the apparent cheapness is a value trap. Competition in cloud analytics could accelerate customer migration away.",
-  "verdict": "Undervalued on normalised cash flow and very low multiples, with a no-growth caveat and distorted TTM numbers keeping confidence moderate. This is classical fundamental analysis only and ignores price momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:38",
+  "bull_case": "Cloud ARR growth and Sovereign AI adoption stabilize total revenue while disciplined SBC (7.5% of revenue) and 60.5% gross margins sustain ~$0.30B+ in annual FCF. Re-rating from 1.77x EV/Sales and 11.89x forward P/E toward peer multiples offers substantial upside.",
+  "bear_case": "Legacy customer migrations to Snowflake, Databricks, and hyperscalers accelerate, turning mild revenue erosion into steeper top-line and FCF contraction. Normalized FCF falls below $0.28B, justifying a value-trap discount.",
+  "verdict": "TDC is undervalued on classical fundamentals, as 11.89x forward P/E, net cash, an F-score of 7, and 33.7% ROIC more than compensate for modest -2.5% revenue shrinkage even after normalizing TTM FCF. This is classical fundamental analysis only and explicitly ignores price momentum, supply-chain relationships, and news flow.",
+  "as_of": "2026-12-09T08:43:06",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:52:36"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:08",
+    "seconds": 64,
+    "batch": 36
   }
 }

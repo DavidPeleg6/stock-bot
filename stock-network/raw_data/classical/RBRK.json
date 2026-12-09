@@ -1,28 +1,29 @@
 {
   "ticker": "RBRK",
   "classical_view": "overvalued",
-  "confidence": 0.6,
-  "summary": "Rubrik is a fast-growing data security software firm: FY26 revenue was $1.32B (TTM $1.54B, 3y CAGR 29.9%) with an 80.2% gross margin and a TTM FCF margin of 18.6%. GAAP operating margin is still -18.3% and SBC is 22.2% of revenue. At 16.25x EV/sales, 89.6x P/FCF and a reverse DCF requiring 27.5% FCF growth for 10 years, the valuation looks stretched.",
-  "business_model": "Rubrik sells subscription data security and cyber-resilience software (backup, recovery, ransomware protection, identity and cloud data security) to enterprises and governments. It earns recurring subscription revenue and is moving customers to cloud-based subscription offerings.",
-  "profitability": "TTM gross margin is 80.2% (92.5th percentile) but operating margin is -18.3% (3.9th percentile), improved from -127.9% in FY25, which included large IPO-related SBC. Net margin is -16.5%. ROIC is not meaningful and equity is negative (-$0.5B), so the DuPont equity multiplier of -5.7x is distorted.",
-  "growth": "Revenue rose from $0.63B (FY24) to $1.32B (FY26) and $1.54B TTM, a 29.9% 3y CAGR (90.1st percentile). FCF turned positive at $0.24B in FY26 and $0.29B TTM from near zero. Subscription growth is durable, but the base is expanding and growth should slow.",
-  "balance_sheet": "Cash of $1.75B exceeds total debt of $1.15B (convertible notes), giving a net-cash position, with a 1.64x current ratio. Equity is negative at -$0.5B. Altman Z of 3.57 is not meaningful for asset-light software, and interest coverage is negative on GAAP operating loss.",
-  "cash_flow_quality": "TTM FCF of $0.29B is an 18.6% margin on low capex (3.3% of revenue), helped by deferred revenue in a subscription model. However, SBC is $0.34B, 22.2% of revenue, which exceeds TTM FCF, so FCF net of SBC is roughly zero. F-score is 5 (28.3rd percentile).",
-  "valuation": "EV/sales of 16.25x versus a 9.05x peer median, forward P/E 141x versus 24.6x and P/FCF 89.6x are demanding. The DCF value of $35.49 (-71%) uses 15% growth and ignores SBC, so it understates a growth story, but the reverse DCF still requires 27.5% FCF growth for a decade. That is difficult given a $0.29B FCF base and a competitive market.",
-  "moat": "Rubrik has sticky enterprise relationships, integrated backup and security data platform and switching costs from data being embedded in recovery workflows. Competition from Cohesity/Veritas, Commvault and hyperscalers, plus rapid technology change, restrict pricing power. The moat is moderate.",
+  "confidence": 0.85,
+  "summary": "Rubrik delivers impressive 39.9% 3-year revenue growth, an 83.7% TTM gross margin, and an inflection to $0.29B in TTM FCF (19.4% margin). However, GAAP operating margin remains negative at -19.1%, book equity is negative (-$0.50B), and SBC of $0.34B (23.1% of revenue) exceeds total FCF. Priced at 16.54x EV/Sales, 87.54x P/FCF, and 137.87x forward P/E, the stock implies 27.1% annual FCF growth for 10 years and carries -70.4% crude DCF downside, making it clearly overvalued.",
+  "business_model": "Rubrik sells the Rubrik Security Cloud, a Zero Trust data security platform combining immutable backup, ransomware threat analytics, and data security posture management across on-premises, multi-cloud, and SaaS environments. It generates over 95% of revenue from recurring SaaS subscriptions sold to mid-market and large enterprise IT and security teams.",
+  "profitability": "TTM gross margin is 83.7% (94th percentile, vs 72.4% peer median), recovering from 74.9% in FY2025. Operating margin improved from -56.7% in FY2023 and -136.8% in FY2025 to -19.1% TTM, though it still sits in the 7th percentile against a 7.7% peer median. ROA is -8.9% and ROE/DuPont equity multiplier (-5.70x) are distorted by negative book equity (-$0.50B).",
+  "growth": "Revenue compounded at 39.9% over three years (93rd percentile, vs 13.5% peer median), rising from $0.46B in FY2023 to $1.26B in FY2026 and $1.48B TTM. FCF inflected sharply from -$0.02B in FY2023–FY2024 to $0.24B in FY2026 and $0.29B TTM. While subscription demand for cyber resilience is durable, sustaining hyper-growth at a $1.5B+ revenue scale naturally faces law-of-large-numbers deceleration.",
+  "balance_sheet": "Rubrik holds $1.75B in cash against $1.15B in total debt ($0.60B net cash) and maintains adequate near-term liquidity with a 1.64x current ratio. However, accumulated deficits have pushed book equity to -$0.50B, and interest coverage is -64.96x on a GAAP basis. The 3.44 Altman Z-score is not meaningful for an asset-light software company with negative equity.",
+  "cash_flow_quality": "TTM FCF reached $0.29B (19.4% margin) with modest 3.4% capex intensity ($0.05B), demonstrating improving operating leverage. Yet SBC remains heavy at $0.34B (23.1% of revenue), exceeding total FCF and leaving economic cash flow negative. A Piotroski F-score of 5 (30th percentile, vs 6.0 peer median) reflects ongoing GAAP losses despite margin expansion.",
+  "valuation": "RBRK trades at 16.54x EV/Sales (vs 6.48x peer median), 137.87x forward P/E (vs 23.30x peer median), and 87.54x P/FCF (1.1% FCF yield vs 3.05% peer median). The crude DCF estimates fair value at $35.52/share (-70.4% upside) at a 10.06% WACC, while reverse DCF prices in 27.09% annual FCF growth for a decade. Even recognizing that the crude DCF ignores SBC—which actually worsens true economic cash flow—27.1% compounded FCF growth for 10 years is an aggressive expectation.",
+  "moat": "Rubrik's moat stems from data gravity and high switching costs once enterprises embed its immutable backup and recovery workflows across hybrid-cloud infrastructure. Deep integrations with hyperscalers and security leaders like CrowdStrike and Okta further lock in customers, supporting strong net dollar retention.",
   "risks": [
-    "Valuation premium requires sustained 27.5% FCF growth",
-    "SBC at 22% of revenue and dilution",
-    "Competition from Cohesity, Commvault and cloud vendors",
-    "Growth deceleration as base scales",
-    "Convertible debt of $1.15B and negative book equity"
+    "Extreme valuation requiring >27% 10-year FCF CAGR with -70.4% DCF downside",
+    "SBC of $0.34B (23.1% of revenue) exceeding reported FCF",
+    "Negative book equity (-$0.50B) and $1.15B gross debt burden",
+    "Intense competition from legacy backup vendors and cloud-native security rivals"
   ],
-  "bull_case": "Cyber-resilience demand and continued subscription conversion could keep growth near 25-30% and expand FCF margins toward the mid-20s. Rising gross margin (80.2%) and operating leverage could convert GAAP losses to profit.",
-  "bear_case": "A growth slowdown toward 15% would leave a 16x EV/sales multiple hard to defend, especially since FCF net of SBC is about zero. Competition could pressure pricing and renewal rates.",
-  "verdict": "Classical analysis rates Rubrik overvalued because the price already discounts decade-long 27% FCF growth against thin SBC-adjusted cash generation, though the underlying business is high-quality. This ignores price momentum and supply-chain signals and is not personal advice.",
-  "as_of": "2026-12-05T00:48:41",
+  "bull_case": "Mission-critical cyber resilience demand and 40% top-line growth could allow Rubrik to compound subscription ARR while expanding FCF margins beyond 20%. Deepening AI-era data security adoption may sustain premium growth longer than consensus models assume.",
+  "bear_case": "At 16.5x EV/Sales and 87.5x P/FCF before deducting $0.34B in SBC, any deceleration in enterprise IT security spending risks severe multiple compression. Continued GAAP losses and -70.4% crude DCF downside offer no classical valuation cushion.",
+  "verdict": "Rubrik exhibits strong software growth and FCF inflection, but its 16.54x EV/Sales multiple, heavy SBC dilution, and 27.1% implied 10-year FCF growth leave it substantially overvalued on classical fundamentals. This is a classical fundamental analysis only and ignores price momentum, supply-chain signals, and market news flow.",
+  "as_of": "2026-12-09T08:42:12",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:05"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:12:43",
+    "seconds": 69,
+    "batch": 31
   }
 }

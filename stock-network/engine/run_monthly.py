@@ -52,6 +52,14 @@ def main():
         status["archive"] = step("archive", [PY, str(ENGINE / "archive.py")] + common, lf)
     else:
         log(f"[run_monthly] no plan for {prev}; skipping close/learn")
+    # v6 (2026-12-09): resolve -> score last month -> tournament weights -> catch-up forecasts if this month's were never generated
+    if not a.out_dir:
+        FLP = str(ENGINE / "forecast_ledger.py")
+        status["fc_resolve"] = step("forecast --resolve", [PY, FLP, "--resolve"], lf)
+        status["fc_score"] = step("forecast --score", [PY, FLP, "--score", "--month", prev], lf)
+        status["tournament"] = step("tournament --update", [PY, str(ENGINE / "tournament.py"), "--update"], lf)
+        if not (ENGINE.parent / "raw_data" / "forecasts" / f"questions_{month}.json").exists() and not a.no_llm:
+            status["fc_catchup"] = step("forecast --generate (catch-up)", [PY, FLP, "--generate", "--month", month], lf)
     cmd = [PY, str(ENGINE / "recommend.py"), "--month", month] + common
     if a.asof: cmd += ["--asof", a.asof]
     if a.no_llm: cmd += ["--no-llm"]

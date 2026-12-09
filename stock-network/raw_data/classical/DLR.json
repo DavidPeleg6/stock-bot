@@ -1,28 +1,29 @@
 {
   "ticker": "DLR",
   "classical_view": "overvalued",
-  "confidence": 0.55,
-  "summary": "Digital Realty is a data-center REIT with 3-year revenue CAGR of 9.2% and TTM revenue of $6.75B, but ROIC is only 2.1% against an 8.24% WACC. Leverage is heavy (net debt/EBITDA 6.57x, interest coverage 2.45x, current ratio 0.43x). At 28.1x EV/EBITDA and a 3.5% FCF yield the shares sit above the crude DCF of $87.81 (-48.2% upside).",
-  "business_model": "Owns, develops and leases data-center and interconnection space to enterprises, cloud providers and network operators worldwide. Revenue is mostly recurring rent and power pass-through plus interconnection fees, funded by debt and equity raised against a development pipeline.",
-  "profitability": "TTM gross margin is 55.5% and operating margin 16.0% (13.3% in FY23), a mild expansion. ROIC of 2.1% and ROE of 1.8% are far below WACC, which is typical of a depreciation-heavy REIT but still shows weak returns on a $56.5B asset base. DuPont: 7.4% net margin x 0.12x asset turnover x 2.0x equity multiplier.",
-  "growth": "Revenue rose from $4.69B (FY22) to $6.11B (FY25) and $6.75B TTM, a 9.2% 3-year CAGR (51st percentile). FCF grew from $1.66B to $2.41B in FY25 but is $2.29B TTM. Demand from AI and cloud tenants is durable, though growth depends on continuous capital raising.",
-  "balance_sheet": "Total debt is $20.69B against $0.80B of cash, net debt/EBITDA 6.57x, interest coverage 2.45x and current ratio 0.43x. Equity is $28.11B. Altman Z of 1.48 is in the distress zone, but Z is a poor fit for asset-heavy REITs, so read it as a leverage warning rather than a failure signal.",
-  "cash_flow_quality": "TTM FCF is $2.29B and SBC is only 1.5% of revenue. GAAP net income is distorted by depreciation and property gains (TTM $0.50B vs $1.27B in FY25), so the 4.57x FCF conversion is not meaningful; FFO/AFFO-style cash flow is the better lens and FCF is the closest proxy here. Capex is null in TTM data, so FCF may overstate distributable cash given heavy development spend. Piotroski F is 6.",
-  "valuation": "GAAP P/E of 130x is misleading for a REIT; EV/EBITDA of 28.1x (71.5th percentile) and P/FCF of 28.5x are the better yardsticks, with FCF yield 3.5%. The DCF gives $87.81/share against $169.42, and the reverse DCF needs 11.2% FCF growth for 10 years, ahead of the 5-9% revenue growth the business has delivered. Sector peer medians are unavailable.",
-  "moat": "Scale, power access and interconnection ecosystems create real switching costs and high barriers to new supply, with long-dated leases. The moat is durable but returns are capped by the very high capital intensity.",
+  "confidence": 0.68,
+  "summary": "Digital Realty Trust is a leading global data-center REIT providing hyperscale capacity, colocation, and carrier-neutral interconnection, generating $6.75B in TTM revenue. While revenue has grown at a 9.2% 3-year CAGR and TTM operating margin reached 16.0%, GAAP ROIC is just 2.1% (vs. 8.23% WACC) and net leverage is elevated at 6.17x net debt/EBITDA. Trading at 26.08x EV/EBITDA and 57.6x forward P/E—above specialty REIT medians—the reverse DCF prices in 10.9% 10-year FCF growth despite heavy capital needs, making it classically overvalued.",
+  "business_model": "Digital Realty operates as a data-center REIT leasing hyperscale (>1 MW) capacity, multi-tenant colocation (0–1 MW), and carrier-neutral interconnection (ServiceFabric) across major global metros. It serves cloud hyperscalers, AI workload operators, telecom networks, and enterprises, collecting recurring rent and interconnection fees. To fund massive power-campus developments (such as Northern Virginia and a 264 MW site in Germany) without excessive equity dilution, DLR increasingly relies on joint ventures and private capital partnerships.",
+  "profitability": "TTM gross margin is 55.5% (below the 63.7% specialty REIT median), while operating margin expanded from 14.1% in FY22 to 15.1% in FY25 and 16.0% TTM (still below the 34.8% peer median). GAAP ROIC is just 2.1% (17.9th percentile vs. 8.2% peer median), trailing its 8.23% WACC, though heavy real-estate depreciation in a REIT structurally depresses GAAP operating returns. DuPont decomposition shows a 1.8% ROE driven by a 7.4% TTM net margin, very low 0.12x asset turnover ($56.52B asset base), and 2.01x equity multiplier.",
+  "growth": "Revenue expanded steadily from $4.69B in FY22 to $6.11B in FY25 ($6.75B TTM), a 9.2% 3-year CAGR (56.1st percentile, ahead of the 5.8% peer median). GAAP EPS grew at a 47.2% 3-year CAGR off a low base, though TTM net income ($0.50B) fell sharply from FY25 ($1.27B) due to non-operating/depreciation items. Management raised 2026 Core FFO guidance to $8.30–$8.35/share on record AI and cloud leasing backlogs, pointing to durable multi-year top-line visibility.",
+  "balance_sheet": "Leverage is high, with $20.69B in total debt against $0.80B in cash, yielding 6.17x net debt/EBITDA and modest 2.45x interest coverage. Liquidity is tight with a 0.43x current ratio, typical of REITs relying on capital markets and credit facilities rather than idle cash. An Altman Z-score of 1.46 (<1.8) reflects high asset/debt intensity, though Z-score is less informative for real-estate REITs backed by long-term contracted leases.",
+  "cash_flow_quality": "Reported TTM FCF of $2.29B (33.9% FCF margin) equals 457% of GAAP net income because real-estate depreciation is added back, and TTM capex is missing (null) in the dataset, masking ongoing development outlays. SBC is low at $0.10B (1.5% of revenue). A Piotroski F-score of 6 (52.5th percentile, above the 5.0 peer median) indicates average fundamental quality despite high leverage.",
+  "valuation": "DLR trades at rich multiples relative to specialty REIT peers: 26.08x EV/EBITDA (74.9th percentile vs. 20.66x peer median), 57.6x forward P/E (vs. 33.82x peer median), and 12.45x EV/Sales (3.6% FCF yield). The crude 2-stage DCF values equity at $88.28/share (-47.0% downside vs. $166.61) using 7.11% 5-year growth and an 8.23% WACC, though simple FCF-based DCFs are imperfect for REITs that fund growth capex externally. Reverse DCF requires 10.94% annual FCF growth over 10 years to justify the $84.0B EV—an aggressive expectation above its 9.2% 3-year revenue CAGR once ongoing power/campus reinvestment is considered.",
+  "moat": "DLR benefits from network-dense data gravity across global metros and a carrier-neutral ecosystem that creates high customer switching costs. Pre-existing power grid interconnects and zoning approvals act as formidable barriers to entry in supply-constrained markets, though hyperscale tenants wield significant bargaining power.",
   "risks": [
-    "Leverage 6.57x net debt/EBITDA with coverage 2.45x",
-    "Refinancing and cost of capital sensitivity",
-    "Power and development capex execution",
-    "ROIC (2.1%) well below WACC (8.24%)",
-    "Tenant concentration in hyperscale/AI demand"
+    "High 6.17x net debt/EBITDA and 2.45x interest coverage",
+    "Refinancing and interest-rate sensitivity",
+    "Heavy development capex masked by missing TTM capex data",
+    "Power-grid bottlenecks delaying campus deliveries"
   ],
-  "bull_case": "AI and cloud demand keeps occupancy and pricing strong, extending the 9% revenue growth and margin expansion. Operating leverage and recycling of assets could lift returns toward WACC.",
-  "bear_case": "If capital costs stay high or demand slows, ROIC stays near 2% and the 11.2% implied FCF growth is not met. Heavy leverage leaves little cushion and equity issuance dilutes holders.",
-  "verdict": "On numbers alone the valuation (28x EV/EBITDA, DCF -48%) is demanding for a leveraged REIT with returns below cost of capital, so it screens overvalued with moderate confidence given REIT accounting limits. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:47:35",
+  "bull_case": "AI and cloud infrastructure demand has driven record leasing backlogs, positive rent spreads, and raised 2026 Core FFO guidance ($8.30–$8.35/share). Scarce powered-land capacity in key metros and carrier-neutral interconnection density support durable pricing power and multi-year growth.",
+  "bear_case": "At 26.08x EV/EBITDA and 57.6x forward P/E, the stock prices in 10.9% 10-year FCF growth while carrying 6.17x net debt/EBITDA and 2.45x interest coverage. Any slowdown in hyperscale leasing or higher-for-longer borrowing costs could compress valuation multiples toward the 20.66x peer EV/EBITDA median.",
+  "verdict": "Digital Realty is classically overvalued (confidence 0.68), as its 26.08x EV/EBITDA, 6.17x net debt/EBITDA, and 10.9% implied 10-year FCF growth leave little margin of safety even after accounting for REIT accounting nuances. This is a classical fundamental analysis only, relying on historical/TTM filings and valuation math while ignoring price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:41:12",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:08"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:11:14",
+    "seconds": 80,
+    "batch": 25
   }
 }

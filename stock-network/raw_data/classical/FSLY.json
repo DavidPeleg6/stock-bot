@@ -1,28 +1,29 @@
 {
   "ticker": "FSLY",
   "classical_view": "overvalued",
-  "confidence": 0.65,
-  "summary": "Fastly is an edge cloud and CDN provider that is still loss-making (TTM operating margin -8.9%, net margin -8.7%) with ROIC of -4.8% and SBC of 19.1% of revenue. FCF turned slightly positive ($0.04B TTM, 5.6% margin) and margins are improving. At 4.5x EV/sales and a reverse DCF requiring 20.3% FCF growth versus a $6.45 DCF value, the shares look expensive.",
-  "business_model": "Sells an edge cloud platform (content delivery, edge compute, security, WAF/DDoS) to digital businesses on usage-based and committed contracts. Revenue is recurring but concentrated among large customers and consumption-sensitive.",
-  "profitability": "Gross margin 62.6% TTM vs 48.5% in FY22; operating margin improved from -56.9% (FY22) to -8.9% TTM but remains negative. ROIC -4.8% and ROE -6.3%; EBITDA is barely positive ($0.01B). DuPont: -8.7% net margin, 0.47x turnover, 1.54x leverage.",
-  "growth": "Revenue grew from $0.43B (FY22) to $0.62B (FY25) and $0.72B TTM, a 13.0% 3-year CAGR (63rd percentile) but below the 16.6% peer median. FCF moved from -$0.15B to +$0.04B. Traffic-based revenue is moderately cyclical.",
-  "balance_sheet": "Debt $0.41B vs cash $0.37B, equity $1.0B, current ratio 3.07x, interest coverage -4.8x and net debt/EBITDA 4.7x (on near-zero EBITDA). Altman Z of 3.09 is acceptable, though not very meaningful for software; the liquidity is adequate but earnings do not cover interest.",
-  "cash_flow_quality": "TTM FCF of $0.04B is thin against SBC of $0.14B (19.1% of revenue), so FCF after SBC is negative. Capex is 12.5% of revenue. Piotroski F is 5.",
-  "valuation": "P/E not meaningful (loss-making); forward P/E 27.7x (peer 17.7x), EV/EBITDA 337x, EV/sales 4.5x (peer 4.7x) and FCF yield 1.3%. The DCF value is $6.45 vs $19.85 (-67.5%) and the reverse DCF needs 20.3% FCF growth for 10 years, which is ambitious from a $0.04B base. EV/sales in line with peers does not account for much lower profitability.",
-  "moat": "Programmable edge network and developer-friendly platform are differentiated, but the CDN market is competitive with Akamai, Cloudflare and hyperscalers, limiting pricing power. The moat is narrow.",
+  "confidence": 0.8,
+  "summary": "Fastly is an expanding edge cloud and security platform that has improved TTM gross margin to 62.72% and turned FCF positive at $0.04B, yet it remains GAAP unprofitable with a -8.87% operating margin and -4.8% ROIC. Heavy stock-based compensation of 19.1% of revenue and 12.6% capex intensity depress true economic cash generation despite 13.0% 3-year revenue CAGR. At 347.96x EV/EBITDA, a 1.2% FCF yield, and 20.93% 10-year FCF growth priced into the reverse DCF, the shares look overvalued on classical fundamentals.",
+  "business_model": "Fastly operates a developer-centric edge cloud platform combining content delivery (CDN), programmable serverless edge compute (Compute@Edge), and cloud security (next-gen WAF, bot management, DDoS protection). It sells via consumption-based self-service and multi-year enterprise contracts to digital businesses and AI workload operators, with security (~24% of revenue) increasingly driving higher-margin cross-sells.",
+  "profitability": "Gross margin expanded steadily from 48.5% in 2022 to 57.1% in 2025 and 62.72% TTM (67.1st percentile), though still trailing the 77.28% Software - Application peer median. Operating margin improved from -56.9% in 2022 to -8.87% TTM (8.9th percentile vs 12.44% peer median), leaving ROIC at -4.8% well below the 8.0% WACC. DuPont decomposition shows negative net margin (-8.75%) and modest asset turnover (0.4652x) with 1.5385x equity multiplier driving a -6.3% ROE.",
+  "growth": "Revenue grew at a 13.0% 3-year CAGR (67.2nd percentile, slightly below the 14.47% peer median), rising from $0.43B in 2022 to $0.62B in 2025 and $0.72B TTM. Free cash flow turned positive from -$0.15B in 2022 to $0.05B in 2025 and $0.04B TTM, while EPS CAGR is unavailable due to persistent net losses. Management raised full-year 2026 guidance for FCF ($50M-$60M) and non-GAAP operating income ($107M-$111M) on strong enterprise retention and Edge AI adoption.",
+  "balance_sheet": "Fastly holds $0.37B in cash against $0.41B in debt on $1.54B of assets and $1.00B of equity, yielding minimal net debt of $0.04B and a healthy 3.07x current ratio. However, tiny TTM EBITDA ($0.01B) and negative EBIT produce a 4.67x net debt/EBITDA ratio and -4.84x interest coverage. The 3.24 Altman Z-score is not meaningful for an asset-light software business.",
+  "cash_flow_quality": "TTM FCF of $0.04B (5.64% margin) benefits from non-cash add-backs, as SBC is $0.14B (19.1% of revenue) and capex is $0.09B (12.6% of revenue), making economic FCF after SBC deeply negative. Management expects 2026 capex intensity to ease toward ~10% of revenue as network efficiency improves. A Piotroski F-score of 5 (29.8th percentile vs 6.0 peer median) reflects improving margins offset by ongoing GAAP losses and dilution.",
+  "valuation": "At $20.67 ($3.3B market cap, $3.4B EV), FSLY trades at 4.7x EV/Sales (in line with the 4.77x peer median) but 28.8x forward P/E (vs 18.39x peers), 347.96x EV/EBITDA (99th percentile), and a 1.2% FCF yield (25th percentile vs 5.06% peers). The crude 2-stage DCF (8.0% WACC, 8.99% 5-year growth) yields $6.42 per share (-68.92% upside), though it ignores both ongoing SBC dilution and potential operating leverage. Reverse DCF implies 20.93% 10-year FCF growth, which is aggressive relative to 13.0% historical revenue growth and 19.1% SBC.",
+  "moat": "Fastly's moat rests on its programmable WebAssembly-based edge architecture, low-latency global network, and integrated Signal Sciences security suite, earning Leader recognition in 2026 Gartner and Forrester edge evaluations. High switching costs among large enterprise accounts support retention, though competition from hyperscalers, Cloudflare, and Akamai limits pricing power in commoditized CDN bandwidth.",
   "risks": [
-    "Still unprofitable with SBC at 19.1% of revenue",
-    "Intense competition from Cloudflare, Akamai and hyperscalers",
-    "Customer concentration and usage volatility",
-    "Interest coverage -4.8x with $0.41B debt",
-    "Valuation requires 20% FCF growth"
+    "Persistent GAAP net losses and -4.8% ROIC below 8.0% WACC",
+    "Heavy SBC dilution at 19.1% of revenue",
+    "Customer concentration among top enterprise accounts",
+    "Intense competition from Cloudflare, Akamai, and hyperscalers"
   ],
-  "bull_case": "Operating leverage and security/compute mix lift operating margin to positive territory and FCF compounds from a low base. Improving margins have run from -57% to -9% over three years.",
-  "bear_case": "Growth stays low-teens and SBC consumes all FCF, leaving no earnings to support the multiple. Competition caps pricing and the 20% implied FCF growth is not reached.",
-  "verdict": "Margins are improving but profitability, FCF after SBC and the DCF gap do not support the current valuation, so it screens overvalued. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:41",
+  "bull_case": "Continued mix shift toward higher-margin security and Edge AI workloads sustains gross margin expansion above 63% and drives operating leverage toward GAAP breakeven. Lowering capex intensity toward 10% of revenue could accelerate FCF compounding beyond the $50M-$60M 2026 outlook.",
+  "bear_case": "At 28.8x forward P/E and 347.96x EV/EBITDA with 20.93% 10-year FCF growth priced in, any slowdown in enterprise traffic or CDN pricing pressure leaves little valuation cushion. Ongoing 19.1% SBC dilution erodes per-share value even if headline FCF grows.",
+  "verdict": "FSLY is overvalued on classical fundamentals because its 1.2% FCF yield, negative ROIC, and heavy SBC burden do not justify an implied 20.93% 10-year FCF growth rate. This is a classical fundamental analysis only and explicitly ignores price momentum, supply-chain signals, and short-term news flow.",
+  "as_of": "2026-12-09T08:43:08",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:08"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:29",
+    "seconds": 66,
+    "batch": 37
   }
 }

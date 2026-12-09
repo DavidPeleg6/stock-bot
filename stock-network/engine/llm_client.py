@@ -1,0 +1,238 @@
+"""Stocky v6: one entry point for every forecaster slot (engine/forecasters.json).
+
+ask_json(prompt, slot, tag) dispatches on slot["kind"]:
+  "agy"        -> agy_client._run_once with the slot's Gemini model (Stocky's agy lock is honoured for call spacing)
+  "claude_cli" -> `claude -p --model <alias> --allowedTools WebSearch,WebFetch --output-format json`, prompt on STDIN
+                  (claude.cmd is a batch shim: never pass the prompt as an argument). The resolved model id is read from
+                  the JSON's modelUsage, so a new model behind an alias is detected (tournament registers it, A5).
+Raw I/O goes to engine/logs/llm_<slot>_<tag>_<stamp>.txt; per-slot daily usage to engine/logs/llm_usage_<date>.json.
+"""
+import json, os, shutil, subprocess, sys, tempfile, threading, time
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import agy_client  # noqa: E402
+
+ENGINE = Path(__file__).resolve().parent
+LOGS = ENGINE / "logs"
+SLOTS_PATH = ENGINE / "forecasters.json"
+STOCKY_AGY_DIR = Path(r"D:\Hermes\profiles\stocky\cache\agy")   # stocky_agy.py: agy.lock + last_call (min gap 10 s)
+AGY_MIN_GAP_S = 10
+_tlock = threading.Lock()
+_agy_model_lock = threading.Lock()
+
+
+def _find_claude():
+    env = os.environ.get("CLAUDE_BIN")
+    if env:
+        return env
+    for cand in (shutil.which("claude.cmd"), shutil.which("claude"),
+                 str(Path.home() / "AppData" / "Roaming" / "npm" / "claude.cmd")):
+        if cand and Path(cand).exists():
+            return cand
+    return "claude"
+
+
+CLAUDE_BIN = _find_claude()
+
+
+def load_cfg(path=None):
+    p = Path(path) if path else SLOTS_PATH
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def load_slots(path=None, enabled_only=True, ids=None):
+    cfg = load_cfg(path)
+    out = []
+    for s in cfg.get("slots", []):
+        if enabled_only and not s.get("enabled", True):
+            continue
+        if s.get("status") == "benched" and not ids:
+            continue
+        if ids and s["id"] not in ids:
+            continue
+        out.append(s)
+    return out
+
+
+# ------------------------------------------------------------------ usage caps
+class _FileLock:
+    def __init__(self, path, stale_s=600, wait_s=120):
+        self.path, self.stale_s, self.wait_s, self.fd = Path(path), stale_s, wait_s, None
+
+    def __enter__(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        deadline = time.time() + self.wait_s
+        while True:
+            try:
+                self.fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                return self
+            except FileExistsError:
+                try:
+                    if time.time() - self.path.stat().st_mtime > self.stale_s:
+                        self.path.unlink()
+                        continue
+                except FileNotFoundError:
+                    continue
+                if time.time() > deadline:
+                    raise TimeoutError(f"lock busy: {self.path}")
+                time.sleep(0.2)
+
+    def __exit__(self, *a):
+        try:
+            os.close(self.fd)
+        finally:
+            self.path.unlink(missing_ok=True)
+
+
+def _usage_path(day=None):
+    return LOGS / f"llm_usage_{day or datetime.now():%Y-%m-%d}.json"
+
+
+def usage(slot_id, day=None):
+    p = _usage_path(day)
+    try:
+        return int((json.loads(p.read_text(encoding="utf-8")) or {}).get(slot_id, {}).get("calls", 0))
+    except Exception:
+        return 0
+
+
+def _bump(slot_id, ok, seconds):
+    p = _usage_path()
+    with _tlock, _FileLock(LOGS / "llm_usage.lock"):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        except Exception:
+            d = {}
+        e = d.setdefault(slot_id, {"calls": 0, "ok": 0, "seconds": 0})
+        e["calls"] += 1
+        e["ok"] += int(bool(ok))
+        e["seconds"] = round(e["seconds"] + seconds)
+        p.write_text(json.dumps(d, indent=1), encoding="utf-8")
+
+
+def under_cap(slot):
+    return usage(slot["id"]) < int(slot.get("daily_cap", 10 ** 9))
+
+
+# ------------------------------------------------------------------ backends
+def _kill_tree(pid):
+    try:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(pid)], capture_output=True, timeout=30)
+    except Exception:
+        pass
+
+
+def _resolved_model(j, alias):
+    mu = j.get("modelUsage") or {}
+    if not mu:
+        return None
+    named = [k for k in mu if alias and alias.lower() in k.lower()]
+    if named:
+        return sorted(named)[0]
+    return max(mu, key=lambda k: (mu[k] or {}).get("outputTokens", 0))
+
+
+def _run_claude(prompt, slot, tag, attempt, timeout):
+    LOGS.mkdir(parents=True, exist_ok=True)
+    cwd = Path(tempfile.gettempdir()) / "stocknet_llm"
+    cwd.mkdir(exist_ok=True)
+    cmd = [CLAUDE_BIN, "-p", "--model", slot["model"], "--allowedTools", "WebSearch,WebFetch", "--output-format", "json"]
+    t0 = time.time()
+    model_id, text, rc = None, "", None
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    try:
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, cwd=str(cwd), env=env,
+                             text=True, encoding="utf-8", errors="replace")
+        try:
+            out, err = p.communicate(prompt, timeout=timeout)
+            rc = p.returncode
+        except subprocess.TimeoutExpired:
+            _kill_tree(p.pid)
+            out, err = p.communicate()
+            out, rc = "[timeout]\n" + (out or ""), -1
+    except Exception as e:
+        out, err, rc = "", repr(e), -2
+    try:
+        j = json.loads(out)
+        text = j.get("result") or ""
+        model_id = _resolved_model(j, slot.get("model"))
+        if j.get("is_error"):
+            rc = rc or 1
+    except Exception:
+        text = out or ""
+    raw = LOGS / f"llm_{slot['id']}_{tag}_{datetime.now():%Y%m%d_%H%M%S}_{os.getpid()}_{threading.get_ident() % 10000}_try{attempt}.txt"
+    raw.write_text(f"# rc={rc} seconds={time.time() - t0:.0f} prompt_chars={len(prompt)} model={model_id}\n# PROMPT:\n{prompt}\n\n# OUTPUT:\n{out}\n"
+                   + (f"\n[stderr]\n{err}" if err else ""), encoding="utf-8")
+    return text, rc, raw, model_id
+
+
+def _agy_spacing():
+    """Honour Stocky's agy lock only for spacing (take it briefly, never hold it during our call: that would stall its lanes)."""
+    lock, last = STOCKY_AGY_DIR / "agy.lock", STOCKY_AGY_DIR / "last_call"
+    if not STOCKY_AGY_DIR.exists():
+        return
+    try:
+        with _FileLock(lock, stale_s=20 * 60, wait_s=15 * 60):
+            try:
+                gap = time.time() - last.stat().st_mtime
+                if gap < AGY_MIN_GAP_S:
+                    time.sleep(AGY_MIN_GAP_S - gap)
+            except FileNotFoundError:
+                pass
+            last.write_text(f"stocknet-engine {datetime.now().isoformat(timespec='seconds')}", encoding="utf-8")
+    except Exception:
+        pass
+
+
+def _run_agy(prompt, slot, tag, attempt, timeout):
+    _agy_spacing()
+    with _agy_model_lock:     # agy_client reads module globals; one engine agy call at a time
+        old = (agy_client.MODEL, agy_client.PROC_TIMEOUT, agy_client.PRINT_TIMEOUT)
+        agy_client.MODEL = slot["model"]
+        agy_client.PROC_TIMEOUT = int(timeout)
+        agy_client.PRINT_TIMEOUT = max(60, int(timeout) - 100)
+        try:
+            out, rc, raw = agy_client._run_once(prompt, f"{slot['id']}_{tag}", attempt)
+        finally:
+            agy_client.MODEL, agy_client.PROC_TIMEOUT, agy_client.PRINT_TIMEOUT = old
+    return out, rc, raw, slot["model"]
+
+
+def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
+    """-> (obj | None, info). info: slot, model (resolved id), attempts, raw_files, ok, seconds, capped."""
+    info = {"slot": slot["id"], "model": None, "attempts": 0, "raw_files": [], "ok": False, "seconds": 0, "capped": False}
+    timeout = timeout or slot.get("timeout_s", 900)
+    for attempt in range(retries + 1):
+        if not under_cap(slot):
+            info["capped"] = True
+            return None, info
+        info["attempts"] += 1
+        t0 = time.time()
+        if slot["kind"] == "claude_cli":
+            text, rc, raw, mid = _run_claude(prompt, slot, tag, attempt, timeout)
+        elif slot["kind"] == "agy":
+            text, rc, raw, mid = _run_agy(prompt, slot, tag, attempt, timeout)
+        else:
+            raise ValueError(f"unknown slot kind {slot['kind']}")
+        dt = time.time() - t0
+        info["seconds"] += round(dt)
+        info["raw_files"].append(str(raw))
+        info["model"] = mid or info["model"]
+        obj = agy_client.extract_json(text, require_keys)
+        _bump(slot["id"], obj is not None, dt)
+        if obj is not None:
+            info["ok"] = True
+            return obj, info
+        print(f"[llm:{slot['id']}:{tag}] attempt {attempt} no parseable JSON (rc={rc}); see {raw}", flush=True)
+    return None, info
+
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--slot", default="claude-sonnet")
+    a = ap.parse_args()
+    s = load_slots(ids=[a.slot], enabled_only=False)[0]
+    print(ask_json('Return only this JSON: {"ok": true, "n": 2}', s, "selftest", require_keys=["ok"]))

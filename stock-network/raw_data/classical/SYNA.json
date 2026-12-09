@@ -1,28 +1,29 @@
 {
   "ticker": "SYNA",
   "classical_view": "overvalued",
-  "confidence": 0.55,
-  "summary": "Synaptics, which is being acquired by onsemi in an all-stock deal expected to close mid-2027, has weak standalone fundamentals: TTM revenue $1.2B (3y CAGR -4.1%), operating margin -3.4%, net loss $0.49B and SBC at 12.5% of revenue. It trades at 4.21x EV/sales and 51.9x EV/EBITDA, and the reverse DCF needs 39.7% FCF growth. Because the deal ties the price to onsemi's stock, the standalone view is overvalued, with low confidence.",
-  "business_model": "Synaptics designs semiconductors for human-interface and IoT: wireless connectivity, edge-AI processors, touch and display controllers and PC peripherals, sold to OEMs in consumer electronics, PCs and automotive. Revenue comes from chip sales. Per the stated assumption, onsemi is acquiring the company in an all-stock transaction expected to close in mid-2027.",
-  "profitability": "TTM gross margin is 46.0% (below the 55.9% peer median), operating margin -3.4% and net margin -40.7% (a large non-operating loss in FY26 at -$0.49B). ROIC is -2.3% against a 12.85% WACC. The trend is flagged as expanding because operating margin improved from -7.8% in FY24, but it is still negative.",
-  "growth": "Revenue went from $1.36B (FY23) to $0.96B (FY24), $1.07B (FY25) and $1.2B (FY26), so the 3y CAGR is -4.1% but the last two years show 12% growth off the trough. Operating income was $0.15B in FY23 and has been negative since. Growth depends on IoT and edge-AI wins and is cyclical.",
-  "balance_sheet": "Debt of $0.84B against $0.37B cash gives net debt/EBITDA of 4.83x (on a depressed $0.1B EBITDA) and a current ratio of 1.15x. Interest coverage is -0.78x. Altman Z of 3.46 looks safe but conflicts with the earnings picture and is flattered by goodwill-heavy assets.",
-  "cash_flow_quality": "TTM FCF is $0.04B (3.3% margin) with capex 5.3% of revenue. SBC is $0.15B (12.5% of revenue) and exceeds FCF, so cash earnings after SBC are negative. The F-score is 4 (11.7th percentile).",
-  "valuation": "EV/EBITDA is 51.9x (86th percentile) against a 21.2x median, EV/sales 4.21x versus 7.63x, forward P/E 17.7x and FCF yield 0.9%. The DCF value is floored at $0 (-100%) because net debt exceeds the DCF EV on 2.5% growth from a thin FCF base, which reflects weak cash flow, not a literal target. The reverse DCF requires 39.7% FCF growth for 10 years. With an all-stock deal, the price will track onsemi, so standalone valuation is secondary.",
-  "moat": "Synaptics has long-standing design wins with PC and device OEMs and IP in touch, display and connectivity. The moat is narrow in commoditized interface markets with competitors such as Qualcomm and Broadcom, and returns on capital are below WACC.",
+  "confidence": 0.8,
+  "summary": "Synaptics exhibits weak standalone fundamentals, with a -4.1% 3-year revenue CAGR, -3.4% TTM operating margin, and -2.3% ROIC well below its 12.86% WACC. Leverage is elevated at 4.16x net debt/EBITDA with negative interest coverage (-0.78x), while TTM FCF ($0.04B) falls short of $0.15B in SBC. At 44.85x EV/EBITDA, the reverse DCF prices in an implausible 39.74% annual FCF growth over 10 years.",
+  "business_model": "Synaptics is a fabless semiconductor company designing integrated circuits and software for Core IoT (wireless connectivity, Astra Edge AI compute, smart home/industrial/automotive), PC, and Mobile markets, outsourcing manufacturing to foundries like TSMC. Notably, the company entered into an all-cash acquisition agreement with ON Semiconductor (onsemi).",
+  "profitability": "TTM gross margin of 46.0% (44.4th percentile) lags the 53.8% semiconductor peer median and is down from 52.8% in 2023. TTM operating margin is -3.4% (vs 16.9% peer median) and net margin is -40.7% ($-0.49B loss), yielding a -2.3% ROIC against a 12.86% WACC. DuPont shows -53.1% ROE driven by the -40.7% net margin, 0.58x asset turnover, and 2.24x equity multiplier.",
+  "growth": "Revenue contracted at a -4.1% 3-year CAGR (10.8th percentile vs -1.3% peer median), falling from $1.36B in 2023 to $0.96B in 2024 before recovering to $1.20B in FY2026/TTM. FCF dropped from $0.30B in 2023 to $0.04B TTM. As a cyclical semiconductor supplier, TTM results reflect severe margin pressure and may represent a cyclical or restructuring trough.",
+  "balance_sheet": "Synaptics carries $0.84B in total debt against $0.37B in cash ($0.47B net debt), resulting in an elevated 4.16x net debt/EBITDA ratio. Liquidity is tight with a 1.15x current ratio, and interest coverage is negative at -0.78x due to operating losses. While Altman Z is 3.47, it masks weak near-term cash-flow debt serviceability.",
+  "cash_flow_quality": "Cash flow quality is poor, with TTM FCF of just $0.04B (3.3% margin) overshadowed by $0.15B in SBC (12.5% of revenue), meaning economic FCF is negative after dilution. Capex is 5.3% of revenue ($0.06B TTM), and the Piotroski F-score is a weak 4 (13.1st percentile vs 6.0 peer median).",
+  "valuation": "SYNA trades at 44.85x EV/EBITDA (89.7th percentile vs 19.92x peer median) and 115.53x P/FCF (0.9% FCF yield), though forward P/E is 17.79x (vs 16.57x peer median). The crude 2-stage DCF outputs $0.00/share (-100% downside) given depressed TTM FCF and a 12.86% WACC, though cyclicality limits single-year DCF reliability. Reverse DCF requires 39.74% annual FCF growth for 10 years, which is implausible on standalone fundamentals (even if market pricing reflects the onsemi deal).",
+  "moat": "Synaptics holds a narrow niche moat built on multi-year OEM design-in stickiness in PC touchpads and integrated wireless/compute Edge AI solutions (Astra platform). However, it lacks hyperscale data-center exposure and faces intense competition from larger, better-capitalized chipmakers like Qualcomm, Broadcom, and Texas Instruments.",
   "risks": [
-    "Deal terms, regulatory approval and onsemi's share price (all-stock)",
-    "Negative GAAP earnings and ROIC below WACC",
-    "SBC at 12.5% of revenue exceeding FCF",
-    "Consumer and PC end-market cyclicality",
-    "Leverage of 4.83x net debt/EBITDA on low EBITDA"
+    "High leverage (4.16x net debt/EBITDA) with negative interest coverage (-0.78x)",
+    "Ongoing GAAP losses (-40.7% TTM net margin) and SBC exceeding FCF",
+    "Cyclicality in PC and mobile end-markets alongside fierce competition from larger semiconductor peers",
+    "Deal-closing or integration execution risk surrounding the onsemi acquisition agreement"
   ],
-  "bull_case": "Edge-AI and wireless IoT wins could lift gross margin and return operating margin to double digits, and the deal could add value through synergies. Revenue has already grown 12% off the FY24 trough.",
-  "bear_case": "If the deal falls through or earnings stay negative, the 51.9x EV/EBITDA and a 39.7% implied FCF growth hurdle would be hard to meet. Stock-based payment to employees already consumes more than FCF.",
-  "verdict": "Classical standalone analysis rates Synaptics overvalued on negative earnings, thin FCF and a demanding reverse DCF, with low confidence because the all-stock acquisition dominates price. This ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T10:03:37",
+  "bull_case": "Core IoT and Edge AI design wins restore gross margins above 50% and lift operating profitability back toward historical levels, validating forward P/E of 17.79x. Closing the all-cash acquisition by onsemi provides certainty of exit value for shareholders.",
+  "bear_case": "Legacy PC/mobile demand softness and margin pressure persist, keeping standalone FCF below SBC and straining the 4.16x net debt/EBITDA balance sheet. If the onsemi transaction falters, standalone valuation multiples (44.85x EV/EBITDA) face severe downside.",
+  "verdict": "On standalone classical fundamentals, SYNA is overvalued given negative operating margins, 4.16x net debt/EBITDA, an F-score of 4, and 44.85x EV/EBITDA pricing in nearly 40% FCF growth. This is classical fundamental analysis only and explicitly ignores price momentum, supply-chain relationships, and news flow.",
+  "as_of": "2026-12-09T08:43:03",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:05"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:08",
+    "seconds": 64,
+    "batch": 36
   }
 }

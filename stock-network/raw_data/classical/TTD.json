@@ -1,28 +1,29 @@
 {
   "ticker": "TTD",
   "classical_view": "undervalued",
-  "confidence": 0.55,
-  "summary": "The Trade Desk shows 17.3% operating margin, 28.4% FCF margin, ROIC 20.6% and net cash of $1.07B, yet trades at 9.0x EV/EBITDA, 12.6x forward P/E and a 12% FCF yield. The reverse DCF implies FCF shrinking 9% a year, which looks too pessimistic for a business growing revenue 22% over three years. SBC at 14.3% of revenue and slowing gross margin temper the case.",
-  "business_model": "The Trade Desk operates an independent demand-side platform for programmatic advertising, charging agencies and advertisers a percentage of media spend plus data and platform fees.",
-  "profitability": "Gross margin 75.6% TTM (82.2% in FY22) is declining, but operating margin is 17.3% vs 7.2% in FY22. ROIC 20.6% vs 8.85% WACC. DuPont: 11.0% net margin x 0.50x turnover x 2.2x leverage.",
-  "growth": "3-year revenue CAGR 22.4% (83.4th percentile), revenue $2.99B TTM vs $1.58B in FY22. Growth is slowing at the margin (TTM +3% vs FY25) and is exposed to ad spending cycles and walled-garden competition.",
-  "balance_sheet": "Cash $1.65B vs debt $0.58B, net cash, current ratio 1.79x, interest coverage 350x. Altman Z of 2.37 is grey zone but the metric is not meaningful for asset-light platforms; solvency risk is low.",
-  "cash_flow_quality": "FCF of $0.85B is 257% of net income, partly because SBC ($0.43B, 14.3% of revenue) and working capital timing inflate it. Capex is 9% of revenue (data centers). Piotroski F is 6, average.",
-  "valuation": "EV/EBITDA 8.96x (peer 9.3x), forward P/E 12.6x vs 9.2x, EV/sales 2.0x vs 2.9x, FCF yield 12%. DCF $51.72 vs $14.97 (+245%) is too generous since it ignores SBC and cyclicality. Reverse DCF implies -9.2% FCF growth, a low bar even after SBC adjustment.",
-  "moat": "Moat from independence from walled gardens, scale, data integrations and buyer relationships; moderate. Pressure from Amazon DSP and platform-owned ad tools could erode take rates.",
+  "confidence": 0.75,
+  "summary": "The Trade Desk combines a 22.4% 3-year revenue CAGR and 20.6% ROIC with a fortress net-cash balance sheet ($1.07B net cash) and a 28.4% TTM FCF margin. Trading at 9.21x EV/EBITDA and an 11.7% FCF yield (93.2nd percentile), the market's reverse DCF prices in an -8.74% annual FCF decline over 10 years. Even after adjusting for 14.3% SBC and recent margin compression, the shares look mispriced relative to their cash-generative open-internet leadership.",
+  "business_model": "The Trade Desk operates a cloud-based, self-service Demand-Side Platform (DSP) enabling ad agencies and brands to buy programmatic digital advertising across Connected TV (CTV), display, audio, and mobile. Unlike walled gardens, it owns no media inventory and earns a take-rate technology fee on gross ad spend routed through its platform.",
+  "profitability": "TTM gross margin is 75.6% (83.2nd percentile vs 74.4% peer median), down from 82.2% in 2022, while operating margin expanded from 7.2% in 2022 to 20.3% in 2025 before easing to 17.3% TTM (vs 14.9% peer median). ROIC of 20.6% (72.2nd percentile) well exceeds its 8.86% WACC. DuPont analysis shows a 12.2% ROE driven by an 11.0% net margin, 0.50x asset turnover, and 2.20x equity multiplier.",
+  "growth": "Revenue grew from $1.58B in 2022 to $2.90B in 2025 and $2.99B TTM (22.4% 3-year CAGR, 83.8th percentile vs 7.4% peer median), with a 104.5% 3-year EPS CAGR. FCF rose from $0.46B in 2022 to $0.85B TTM. While secular CTV and programmatic adoption support durability, top-line momentum has moderated recently amid ad-budget cyclicality and walled-garden competition.",
+  "balance_sheet": "The balance sheet is very strong with $1.65B in cash versus $0.58B in debt ($1.07B net cash, -1.59x net debt/EBITDA). Liquidity and solvency are ample at a 1.79x current ratio and 350.5x interest coverage. Altman Z is 2.40, though it is not meaningful for an asset-light software platform.",
+  "cash_flow_quality": "TTM FCF of $0.85B represents 257.1% conversion of net income ($0.33B), but is inflated by $0.43B in SBC (14.3% of revenue), meaning SBC absorbs roughly half of FCF. Capex is 9.0% of revenue ($0.27B TTM), and the Piotroski F-score is 6 (52.5th percentile, matching the peer median).",
+  "valuation": "TTD trades at 9.21x EV/EBITDA (20.4th percentile vs 14.09x peer median), 2.07x EV/Sales (vs 2.53x peer median), 12.89x forward P/E, and 8.57x P/FCF (11.7% FCF yield). The crude 2-stage DCF (13.72% 5-year growth, 8.86% WACC) outputs $51.64/share (236.4% upside vs $15.35), though it ignores SBC and recent gross-margin compression. Reverse DCF implies FCF will shrink -8.74% annually for 10 years, which is overly pessimistic for a profitable, net-cash leader.",
+  "moat": "TTD's moat rests on pure buy-side neutrality (avoiding conflicts of interest inherent to Google, Meta, and Amazon), deep CTV publisher relationships, and scale-driven data feedback loops enhanced by its Kokai AI platform and UID2 identity standard. However, walled gardens and retail media networks continue to contest open-internet ad budgets.",
   "risks": [
-    "Competition from Amazon and Google ad stacks",
-    "Gross margin erosion",
-    "SBC at 14.3% of revenue",
-    "Ad-spend cyclicality",
-    "Growth deceleration"
+    "High stock-based compensation (14.3% of revenue) eroding economic FCF",
+    "Intensifying competition from walled gardens (Amazon, Google, Meta) and retail media networks",
+    "Gross margin compression (from 82.2% in 2022 to 75.6% TTM) and slowing top-line growth",
+    "Cyclicality of global enterprise advertising budgets"
   ],
-  "bull_case": "Continued double-digit growth with expanding operating margins would make today's 12% FCF yield look far too low. Even modest FCF growth justifies a higher price.",
-  "bear_case": "Share loss to Amazon and the walled gardens plus margin pressure could lead to falling FCF as the market fears. SBC-adjusted FCF is much lower than reported.",
-  "verdict": "Price implies shrinking cash flows for a profitable, net-cash grower, even after adjusting for SBC; undervalued on classical analysis. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:33",
+  "bull_case": "Kokai AI and CTV programmatic adoption sustain double-digit revenue growth while operating leverage stabilizes margins near 20%. Multiple expansion from 9.21x EV/EBITDA toward the 14.09x peer median drives substantial upside from an implied -8.74% FCF decline.",
+  "bear_case": "Walled gardens and retail media capture incremental ad dollars, compressing TTD's take rate and gross margins further. Growth stalls into single digits while 14.3% SBC keeps GAAP net margins depressed.",
+  "verdict": "TTD is undervalued on classical fundamentals, as 9.21x EV/EBITDA and an implied -8.74% annual FCF decline fail to reflect its 20.6% ROIC, net cash position, and CTV scale. This is classical fundamental analysis only and explicitly ignores price momentum, supply-chain relationships, and news flow.",
+  "as_of": "2026-12-09T08:43:01",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:50:40"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:08",
+    "seconds": 64,
+    "batch": 36
   }
 }

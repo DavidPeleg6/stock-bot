@@ -1,0 +1,183 @@
+{
+  "ticker": "FIVN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Five9 integrates Google Cloud Gemini models and Vertex AI into its Intelligent CX Platform and transacts major enterprise deals through Google Cloud Marketplace, including a $100M TCV Fortune 100 win in Q2 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud Marketplace enterprise co-sell volume or Gemini CX adoption slows, then Five9's enterprise subscription revenue growth will decelerate within 2-3 quarters.",
+      "source": "Five9 Q2 2026 Earnings Call & Jan 2026 Press Release (https://www.nasdaq.com; https://www.five9.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Five9 provides native CRM integrations with Salesforce Service Cloud under its Five9 Fusion partner program, serving as a primary driver of complex enterprise CCaaS migrations.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Salesforce restricts native Service Cloud CTI APIs or bundles its own native voice/AI contact center more aggressively, then Five9's enterprise win rates in Salesforce-centric accounts will decline within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Five9 Fusion Press Release (Mar 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Five9 maintains deep native integrations with ServiceNow under its Five9 Fusion orchestration framework to connect AI agents and contact center workflows with enterprise ITSM/CSM records.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow expands its native Customer Service Management voice capabilities to displace third-party CCaaS connectors, then Five9's joint enterprise pipeline with ServiceNow will contract within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Q1/Q2 2026 Earnings Transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Five9 integrates with Microsoft Dynamics 365, Microsoft Teams, and Azure Marketplace, streaming native call transcripts and AI agent workflows into Dynamics 365.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles its own Contact Center Intelligence and Dynamics 365 Contact Center at steep enterprise discounts, then Five9's Microsoft-ecosystem expansion seats will slow within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Microsoft Ignite 2026 Five9 Announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Five9 has a long-standing strategic alliance with Oracle supporting over 120 joint enterprise customers across Oracle Service Cloud, Fusion Service, and NetSuite.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Service Cloud upgrades drive customers to re-platform their contact center stacks, then Five9's Oracle-integrated enterprise bookings will increase within 2-3 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Oracle Partner Solution Brief",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NICE CXone is Five9's primary pure-play cloud CCaaS and AI workforce engagement rival in enterprise and mid-market contact center deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NICE aggressively discounts CXone AI bundles to win large enterprise RFPs, then Five9's subscription gross margins or net dollar retention will compress within 2-3 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & 2026 Gartner Magic Quadrant for CCaaS",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon Connect competes directly against Five9 with a consumption-based, AWS-native CCaaS platform, even as Five9 also utilizes public cloud hosting and AWS Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If enterprise buyers increasingly shift from per-seat CCaaS licensing to Amazon Connect's pay-as-you-go consumption model, then Five9's seat-based subscription growth will slow within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zoom Contact Center competes directly with Five9 in mid-market and enterprise CCaaS by bundling AI Companion and UCaaS into a single platform following the terminated 2021 merger.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Zoom increases enterprise attach rates of Zoom Contact Center among its UCaaS base, then Five9's mid-market customer acquisition velocity will slow within 2-3 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RingCentral competes with Five9 through RingCX and integrated UCaaS/CCaaS bundles, while also maintaining ecosystem interoperability for joint enterprise deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RingCentral accelerates enterprise adoption of RingCX over third-party CCaaS partners, then Five9's UCaaS-attached pipeline will face headwinds within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco competes via Webex Contact Center while Five9 actively targets legacy Cisco UCCE/PCCE/UCCX on-premise customers migrating to the cloud using Five9 Telephony Connect for Cisco.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco accelerates end-of-life migrations of legacy on-premise UCCE/UCCX customers, then Five9's enterprise cloud migration bookings will rise within 2-3 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Five9 Telephony Connect for Cisco Documentation",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TWLO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Twilio Flex competes with Five9 as a developer-centric programmable CCaaS/CPaaS alternative for enterprises building custom contact center workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises favor programmable CPaaS architectures like Twilio Flex over turnkey CCaaS suites, then Five9's win rate among tech-heavy buyers will decline within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Industry CCaaS Comparisons (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAND",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Bandwidth serves as a Bring Your Own Carrier (BYOC) voice and CPaaS partner for Five9 via its Maestro orchestration platform, providing global phone numbers and Tier-1 voice redundancy.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bandwidth experiences a major Tier-1 voice network outage or carrier routing disruption, then Five9's BYOC enterprise customers will experience call quality degradation within 1 quarter.",
+      "source": "Bandwidth-Five9 Partner Integration Documentation (https://www.bandwidth.com; https://www.five9.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Five9 utilizes Equinix Fabric Layer-2 WAN connectivity and colocation edge locations across North America, Europe, Latin America, and APAC to deliver SLA-backed dedicated enterprise voice routing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equinix increases colocation or Equinix Fabric interconnection pricing upon lease renewals, then Five9's hosting and telecom cost of revenue will rise within 2-4 quarters.",
+      "source": "Five9 FY2025 Form 10-K (filed Feb 20, 2026) & Five9 Equinix Fabric Documentation",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW is a key technology channel partner distributing and implementing Five9's Intelligent CX Platform, recognized as Five9 AI-Elevated CX Partner of the Year in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CDW shifts enterprise IT/CCaaS sales incentives toward competing cloud contact center vendors, then Five9's North American channel-sourced bookings will decelerate within 2 quarters.",
+      "source": "Five9 2026 Partner Awards Press Release (https://www.five9.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TU",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TELUS Digital (subsidiary of TELUS) is a Gold-tier strategic global partner delivering end-to-end Five9 CCaaS and AI-driven customer experience implementations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TELUS Digital expands its enterprise BPO and digital CX modernization engagements using Five9 Genius AI, then Five9's international and managed-partner revenue will increase within 2-3 quarters.",
+      "source": "Five9 & TELUS Digital Partner Disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Five9's FY2025 Form 10-K (filed February 20, 2026), no single customer accounted for more than 10% of total revenue in FY2025, FY2024, or FY2023. One customer accounted for 11% of accounts receivable as of December 31, 2025 (compared to none over 10% at year-end 2024). Five9 serves over 3,000-4,000 enterprise organizations globally across diversified verticals.",
+  "key_risks": [
+    "Dependency on third-party data centers, public cloud infrastructure, and telecommunications/ISP carriers ($167.0M in multi-year cloud, software, hosting, and telecom commitments as of FY2025 year-end), where outages or lease renewal failures could cause churn and SLA credits.",
+    "AI monetization transition and potential seat cannibalization as AI revenue surges (+91% YoY to ~$45M in Q3 2026, or 17% of subscription revenue), potentially pressuring traditional per-seat licensing models.",
+    "Intense CCaaS and AI competition from hyperscalers (AMZN Amazon Connect consumption pricing, MSFT, GOOGL) and pure-play or UCaaS rivals (NICE, ZM, RNG, CSCO) driving pricing and gross margin pressure.",
+    "Execution and integration risk from the $325M cash acquisition of Level AI (announced November 2026) and leadership transition under CEO Amit Mathradas (appointed February 2, 2026)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:51:20",
+    "seconds": 76
+  }
+}

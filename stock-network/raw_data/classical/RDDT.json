@@ -1,28 +1,29 @@
 {
   "ticker": "RDDT",
-  "classical_view": "fairly valued",
-  "confidence": 0.5,
-  "summary": "Reddit has scaled rapidly to $3.09B TTM revenue (48.9% 3-year CAGR) with a 91.6% gross margin, 29.4% operating margin and 38.8% FCF margin. It has $3.03B of cash and minimal debt. At 10.7x forward P/E and a DCF of $103.92 (+6.7%) it looks fairly valued, with SBC of 12.5% of revenue and a short profit history as the main caveats.",
-  "business_model": "Reddit operates a community-based social platform monetised mainly through advertising, plus data licensing agreements with AI companies. Revenue depends on user growth, ad pricing and a few large licensing deals.",
-  "profitability": "Operating margin swung from -43.1% in 2024 to 20.1% in 2025 and 29.4% TTM (80.1st percentile, vs 10.6% peer median), and gross margin is 91.6% (99.2th percentile). ROIC of 154% is inflated by a tiny invested-capital base and recent profitability. DuPont: 32.1% net margin, 0.78x turnover, 1.1x leverage; net income was likely helped by tax items.",
-  "growth": "Revenue grew from $0.67B in 2022 to $2.2B in 2025 and $3.09B TTM; FCF turned from -$0.1B in 2022 to $1.2B TTM. Growth is high but ad-driven and cyclical, and it relies on logged-out traffic from search and on AI licensing renewals.",
-  "balance_sheet": "Cash of $3.03B vs $0.03B debt gives net debt/EBITDA of -3.25x and a current ratio of 10.8. Altman Z of 32.29 is not meaningful for asset-light software but confirms no solvency risk.",
-  "cash_flow_quality": "TTM FCF of $1.2B is 1.2x net income with capex of 0.2% of revenue. SBC is $0.39B (12.5% of revenue), so SBC-adjusted FCF is about $0.81B. The Piotroski F-score of 7 (75.8th percentile) is good.",
-  "valuation": "Forward P/E of 10.71x is in line with the 10.87x peer median, EV/EBITDA of 17.09x is below 19.56x and the FCF yield of 6.4% beats the 2.2% median. The DCF of $103.92 (+6.7%) at a 14.48% WACC assumes 15% 5-year growth; the reverse DCF requires 9.0% 10-year FCF growth, plausible after 49% revenue CAGR. Together this suggests fair value with a high discount rate reflecting uncertainty.",
-  "moat": "The moat is network effects and unique long-tail community content, which is also training data for AI. It is durable in content terms but exposed to search-engine traffic changes and moderation and advertiser risk.",
+  "classical_view": "undervalued",
+  "confidence": 0.75,
+  "summary": "Reddit has inflected into a highly profitable digital platform, scaling revenue at a 46.8% 3-year CAGR to $2.92B TTM with 96.74% gross margins and 31.07% operating margins. Backed by $3.00B in net cash and $1.20B in TTM FCF, its 10.63x forward P/E and 16.94x EV/EBITDA sit near peer medians despite vastly superior growth and profitability. Even after accounting for 13.2% SBC and a high 14.48% WACC, the reverse-DCF implied 8.86% 10-year FCF growth looks overly conservative, making Reddit undervalued.",
+  "business_model": "Reddit operates a community-driven user-generated content platform monetized primarily through digital advertising (~94-95% of revenue) via feed ads, conversation placements, and automated ad tools. The remaining ~5-6% comes from high-margin data licensing agreements granting AI developers like Google and OpenAI access to its conversational archive.",
+  "profitability": "TTM gross margin is 96.74% (99.4th percentile vs 60.86% peer median), and operating margin swung from -26.4% in FY22 and -47.3% in FY24 to 21.4% in FY25 and 31.07% TTM (85.9th percentile vs 12.50% peer median). ROIC of 154.4% (97.5th percentile) dwarfs the 14.48% WACC, though the ratio is amplified by minimal invested capital and a large cash pile. DuPont shows a 33.93% net margin, 0.7378x asset turnover, and 1.1062x equity multiplier (27.7% ROE).",
+  "growth": "Three-year revenue CAGR is 46.8% (94.7th percentile vs 11.49% peer median), accelerating from $0.65B in FY22 to $2.06B in FY25 and $2.92B TTM. Operating income and FCF inflected sharply positive in FY25 ($0.44B and $0.68B) and nearly doubled TTM ($0.91B and $1.20B), though durability depends on sustaining user engagement and international ARPU expansion.",
+  "balance_sheet": "Reddit holds a fortress balance sheet with $3.03B in cash and virtually zero debt ($0.03B), equating to $3.00B in net cash (-3.25x net debt/EBITDA). Liquidity is exceptional at a 10.80x current ratio, while the 32.04 Altman Z-score is not meaningful for an asset-light digital platform.",
+  "cash_flow_quality": "TTM FCF of $1.20B reflects a 40.99% FCF margin and 120.8% net income conversion with negligible capex (0.2% of revenue, $0.01B). SBC is elevated at 13.2% of revenue ($0.39B), representing roughly one-third of FCF, and Piotroski F-score is 6 (matching the 6.0 peer median).",
+  "valuation": "At 10.63x forward P/E (vs 10.16x peer median), 16.94x EV/EBITDA (vs 15.93x peer median), and 6.4% FCF yield (vs 7.12% peer median), Reddit trades near peer multiples despite 4x faster revenue growth and 2.5x higher operating margins, though EV/Sales is richer at 5.36x (vs 2.81x). The crude DCF (15.0% 5-year growth, 14.48% WACC) yields $103.92 (+7.47% upside), and reverse DCF implies 8.86% 10-year FCF growth. Even deducting $0.39B in SBC (~$0.81B ex-SBC FCF, a ~5.2% ex-SBC FCF yield on EV), pricing in single-digit FCF growth for a 46.8% grower with 31.1% operating margins undervalues its earnings power.",
+  "moat": "Reddit's moat is built on a 20-year archive of authentic human discussions, high-intent topic-based communities (subreddits) that bridge search and social, and a decentralized volunteer moderator ecosystem that keeps content curation costs minimal.",
   "risks": [
-    "Dependence on Google search traffic",
-    "Advertising cyclicality",
-    "Concentrated data-licensing revenue",
-    "SBC dilution",
-    "Short profitability history"
+    "Heavy reliance on Google search referral traffic and potential cannibalization from AI search overviews",
+    "Less mature ad-tech attribution and measurement tools compared to larger peers like Meta",
+    "High SBC burden at 13.2% of revenue ($0.39B TTM) diluting shareholders",
+    "Data licensing deals (~5-6% of revenue) behave like fixed annuities with renewal/regulatory uncertainty"
   ],
-  "bull_case": "Ad monetisation still lags larger social peers, so revenue growth and margins could keep expanding beyond the 9% FCF growth priced in. Net cash gives flexibility.",
-  "bear_case": "Profitability is new and growth could fade as traffic and licensing normalise, making the 29% operating margin look peak-like. SBC absorbs about a third of FCF.",
-  "verdict": "Reddit looks fairly valued on classical analysis, with exceptional growth and margins balanced against a short track record and SBC. This is classical fundamental analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T11:48:26",
+  "bull_case": "Closing the international ARPU gap and scaling automated ad tech can sustain high-teens or better revenue growth with 30%+ operating margins, far outpacing the 8.86% reverse-DCF hurdle. Its $3.00B net cash cushion and near-zero capex provide immense operating leverage and downside protection.",
+  "bear_case": "If AI search summaries reduce click-through traffic from Google, user growth and ad impressions could decelerate sharply, exposing a 5.36x EV/Sales multiple. Continued 13.2% SBC and potential volatility in brand ad budgets could compress margins.",
+  "verdict": "Reddit's 46.8% revenue CAGR, 31.07% operating margin, and $3.00B net cash position are mispriced at 10.63x forward P/E and an 8.86% implied 10-year FCF growth rate, making it undervalued. This is a classical fundamental analysis only and ignores price momentum, supply-chain signals, and short-term news flow.",
+  "as_of": "2026-12-09T08:44:15",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:56"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:16:08",
+    "seconds": 64,
+    "batch": 43
   }
 }

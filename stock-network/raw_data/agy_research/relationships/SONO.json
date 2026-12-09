@@ -1,0 +1,305 @@
+{
+  "ticker": "SONO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy is Sonos's largest retail channel partner, selling Sonos speakers, soundbars, and headphones across U.S. stores and online.",
+      "revenue_exposure": "18% of SONO revenue (FY2026 Form 10-K, up from 14% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Best Buy reduces consumer electronics shelf space or promotional placement for premium home audio by 15% YoY, then Sonos's North American hardware unit sell-in will decline by at least 3-5% within two quarters.",
+      "source": "Sonos FY2026 Form 10-K (for the period ended October 3, 2026, filed November 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon is Sonos's second-largest retail channel partner, distributing Sonos home theater, portable speaker, and headphone hardware globally.",
+      "revenue_exposure": "14% of SONO revenue (FY2026 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Amazon shifts Prime Day or holiday search merchandising toward first-party Echo audio devices over third-party speakers, then Sonos's direct-to-consumer and e-commerce channel growth will decelerate by at least 200 bps within one quarter.",
+      "source": "Sonos FY2026 Form 10-K (filed November 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Sonos uses Amazon Web Services (OpenSearch, Kinesis, Lambda, DynamoDB) as its primary cloud infrastructure for device telemetry, analytics, and multi-room audio backend operations.",
+      "revenue_exposure": "unknown (negligible % of AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged US-East control-plane outage exceeding 4 hours, then Sonos cloud-dependent streaming, telemetry, and voice control services will suffer measurable user disruption within the same day.",
+      "source": "AWS Case Study & Sonos Support Outage Disclosures (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon's Echo smart speaker and Alexa hardware lineup competes directly with Sonos in voice-enabled home audio at lower price points.",
+      "revenue_exposure": "not applicable",
+      "strength": "strong",
+      "hypothesis": "If Amazon launches a subsidized high-fidelity Echo Studio successor with spatial audio priced below $200, then Sonos's entry-level speaker ASP or unit share in the $150-$250 tier will compress within two quarters.",
+      "source": "Sonos FY2026 Form 10-K Item 1 & Item 1A (filed November 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple competes directly with Sonos via HomePod smart speakers in multi-room home audio and AirPods Max in premium wireless ANC headphones.",
+      "revenue_exposure": "not applicable",
+      "strength": "strong",
+      "hypothesis": "If Apple launches a next-generation HomePod with a built-in display or aggressive multi-room bundle pricing, then Sonos's share among iOS households will decline by at least 100 bps within two quarters.",
+      "source": "Sonos FY2026 Form 10-K (filed November 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Sonos integrates Apple AirPlay 2 and Apple Music (including lossless and Dolby Atmos spatial audio), which are essential for iOS customer retention.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple restricts AirPlay 2 multi-room protocol capabilities or alters Apple Music API terms for third-party hardware, then Sonos's iOS user engagement and net promoter score will decline measurably within one quarter.",
+      "source": "Sonos FY2026 Form 10-K & Earnings Call Transcripts (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google competes with Sonos through Nest smart speakers and has engaged in multi-year Federal Circuit patent litigation over speaker grouping and DRM.",
+      "revenue_exposure": "not applicable",
+      "strength": "strong",
+      "hypothesis": "If Google loses remaining Federal Circuit appeals on Sonos's zone-scene patents or integrates Gemini deeply into low-cost Nest speakers, then Sonos will face either royalty upside or heightened smart-home share pressure within two to four quarters.",
+      "source": "Sonos FY2026 Form 10-K & Federal Circuit ruling in Google LLC v. Sonos, Inc. (October 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Sonos supports YouTube Music and Google Assistant voice integration across its open audio platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google deprecates third-party Google Assistant support on non-Nest speakers without offering a Gemini replacement API, then Sonos's voice-enabled speaker differentiation on Android will weaken within two quarters.",
+      "source": "Sonos Earnings Call Transcripts (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony competes with Sonos across Dolby Atmos soundbars, wireless home theater systems, and premium ANC headphones.",
+      "revenue_exposure": "not applicable",
+      "strength": "strong",
+      "hypothesis": "If Sony bundles Bravia Theater soundbars with Bravia TVs at promotional discounts exceeding 20%, then Sonos's Arc Ultra and Beam Ultra attach rates at shared retailers like Best Buy will soften within one quarter.",
+      "source": "Sonos FY2026 Form 10-K (filed November 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Spotify is a core streaming partner via Spotify Connect and native Sonos app/voice integration, driving daily listener engagement on Sonos hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Spotify introduces a lossless/HiFi tier that excludes third-party Connect hardware at launch, then Sonos's upgrade cycle among audiophile subscribers will slow within two quarters.",
+      "source": "Sonos FY2026 Form 10-K & Earnings Call Transcripts (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Costco is an active authorized retail partner selling Sonos home theater soundbars and speaker bundles with member promotional offers.",
+      "revenue_exposure": "unknown (<10% of SONO revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Costco expands or drops seasonal Sonos Arc/Beam bundle SKUs ahead of Q4 holiday quarters, then Sonos's Q1 fiscal sell-in will swing by at least 200 bps.",
+      "source": "Costco / Sonos Member Offer Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target is an authorized U.S. retail partner carrying Sonos wireless speakers, soundbars, and accessories online and in stores.",
+      "revenue_exposure": "unknown (<10% of SONO revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Target reduces discretionary electronics floor space allocation, then Sonos's entry-level Era 100 sell-through in mass retail will decline within one quarter.",
+      "source": "Target Retail Listings & Sonos Channel Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart distributes Sonos speakers and soundbars via its retail/e-commerce channels while also competing in budget soundbars through its Vizio subsidiary.",
+      "revenue_exposure": "unknown (<10% of SONO revenue)",
+      "strength": "weak",
+      "hypothesis": "If Walmart prioritizes Vizio soundbars in prime TV-aisle endcaps over third-party brands, then Sonos's Walmart channel revenue will stagnate or decline within two quarters.",
+      "source": "Walmart Retail Listings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies Bluetooth audio SoCs (such as the QCC5181) and Snapdragon Sound / aptX Lossless technology for Sonos Ace headphones.",
+      "revenue_exposure": "unknown (<1% of QCOM revenue)",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm experiences a 4+ week foundry or packaging lead-time extension on QCC-series audio SoCs, then Sonos Ace production and gross margin will face supply bottlenecks within one quarter.",
+      "source": "iFixit Sonos Ace Teardown & Sonos Product Specifications (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Texas Instruments supplies Class-D audio amplifier ICs (e.g., TPA3118) and power management/voltage regulator ICs across Sonos speakers and headphones.",
+      "revenue_exposure": "unknown (<1% of TXN revenue)",
+      "strength": "strong",
+      "hypothesis": "If Texas Instruments raises catalog analog/amplifier pricing by 5-10% or extends lead times, then Sonos's bill-of-materials cost will rise within two quarters unless offset by design optimization.",
+      "source": "iFixit & Community Hardware Teardowns (Sonos Five, Sonos Ace, 2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Analog Devices supplies dual-DSP audio codecs (such as the ADAU1860-1) used for active noise cancellation and acoustic processing in Sonos Ace headphones.",
+      "revenue_exposure": "unknown (<1% of ADI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Analog Devices discontinues or faces allocation constraints on its ADAU1860 audio DSP family, then Sonos will incur requalification delays and higher BOM costs on headphone lines within two quarters.",
+      "source": "iFixit Sonos Ace Teardown (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "STMicroelectronics supplies ARM Cortex-M33 microcontrollers (STM32U575OG) and USB-C power delivery protection ICs (TCPP03-M20) in Sonos Ace, plus historical audio amps.",
+      "revenue_exposure": "unknown (<1% of STM revenue)",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics tightens STM32U5 microcontroller allocation due to industrial/auto demand recovery, then Sonos will face component lead-time pressure on personal audio SKUs within one to two quarters.",
+      "source": "iFixit Sonos Ace Teardown (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NXP Semiconductors supplies i.MX ARM applications processors and system-on-modules used to run device kernels in Sonos smart speakers.",
+      "revenue_exposure": "unknown (<1% of NXPI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If NXP extends lead times on i.MX processors, then Sonos's smart speaker manufacturing cadence at Vietnam/Malaysia contract manufacturers will slow within two quarters.",
+      "source": "Hardware Teardowns of Sonos One & Symfonisk (2024-2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Knowles supplies high-precision MEMS microphones used for far-field voice pickup and Trueplay room acoustic tuning in Sonos soundbars such as the Arc.",
+      "revenue_exposure": "unknown (<2% of KN revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Knowles experiences MEMS fab yield issues or tariff-driven cost increases, then Sonos's soundbar acoustic module costs will increase within one to two quarters.",
+      "source": "TechInsights Sonos Arc Teardown",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SWKS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Skyworks Solutions supplies Wi-Fi/RF front-end modules enabling robust multi-room wireless audio streaming in Sonos speakers and Amp.",
+      "revenue_exposure": "unknown (<1% of SWKS revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Skyworks faces RF front-end capacity constraints from smartphone flagship ramps, then Sonos will face higher RF component spot costs within one to two quarters.",
+      "source": "Skyworks Solutions Product/Design-Win Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRUS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cirrus Logic has supplied multi-channel audio codecs and analog-to-digital converters in Sonos home theater and zone player architectures.",
+      "revenue_exposure": "unknown (<1% of CRUS revenue)",
+      "strength": "weak",
+      "hypothesis": "If Sonos continues shifting newer portable and headphone platforms toward Qualcomm and Analog Devices silicon, then Cirrus Logic's share of Sonos's audio BOM will decline over the next four quarters.",
+      "source": "EE Times / Hardware Teardowns of Sonos Zone Players",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DLB",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Dolby Laboratories licenses Dolby Atmos spatial audio and Dolby Head Tracking technology featured across Sonos Arc Ultra, Beam, Era 300, and Ace.",
+      "revenue_exposure": "unknown (expansion candidate)",
+      "strength": "strong",
+      "hypothesis": "If Dolby introduces a new mandatory Atmos tier or higher per-unit royalty rate for spatial audio soundbars, then Sonos's per-unit licensing COGS will increase within two quarters.",
+      "source": "Sonos FY2026 Form 10-K & Partner Filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ROKU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roku competes in entry-level TV audio with its Streambar lineup, though it occupies a lower price tier than Sonos's premium soundbars.",
+      "revenue_exposure": "not applicable (expansion candidate)",
+      "strength": "weak",
+      "hypothesis": "If Roku launches a higher-end Dolby Atmos soundbar priced under $300 with Roku TV Ready bundling, then Sonos's entry-level Ray/Beam upgrade funnel could face modest headwinds within two quarters.",
+      "source": "Roku & Sonos Product Comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "REZI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Resideo's ADI Global Distribution and Snap One unit distributes Sonos Amp, Port, and Sonos Pro hardware to custom AV integrators and commercial installers.",
+      "revenue_exposure": "unknown (expansion candidate)",
+      "strength": "moderate",
+      "hypothesis": "If ADI Global Distribution's planned separation from Resideo disrupts dealer credit or fulfillment operations, then Sonos's custom-installer channel orders will experience temporary lumpiness within one to two quarters.",
+      "source": "Resideo / ADI Global Distribution & CEDIA Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Samsung Electronics (including Harman/JBL) competes aggressively with Sonos via Q-Series soundbars, Music Studio wireless speakers, and JBL Atmos bars.",
+      "revenue_exposure": "not applicable (expansion candidate)",
+      "strength": "strong",
+      "hypothesis": "If Samsung gains 200+ bps of U.S. soundbar market share via aggressive TV-plus-soundbar bundling, then Sonos's home theater category revenue growth will decelerate within two quarters.",
+      "source": "Sonos FY2026 Form 10-K & Industry Press (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXLS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "ExlService Holdings partnered with Sonos and AWS to deploy agentic AI for Sonos's internal IT service management and operational workflows.",
+      "revenue_exposure": "unknown (<1% of EXLS revenue; expansion candidate)",
+      "strength": "weak",
+      "hypothesis": "If Sonos expands its EXL/AWS agentic AI deployment beyond ITSM into customer support, then Sonos's SG&A support cost per active household will decline within four quarters.",
+      "source": "EXL Service Press Announcement (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In FY2026 (ended October 3, 2026, total revenue $1,546.9M), Sonos's top two channel partners accounted for 32% of total revenue: Best Buy (BBY) at 18% (up from 14% in FY2025) and Amazon (AMZN) at 14% (equal to FY2025's 14% anonymous Customer B).",
+  "key_risks": [
+    "High retail channel concentration with Best Buy (18%) and Amazon (14%) representing 32% of FY2026 revenue.",
+    "Memory and semiconductor cost inflation driven by AI and data center build-out pressures, which created a $56M adjusted EBITDA headwind in FY2026.",
+    "Reliance on single-source and limited-source component suppliers and third-party contract manufacturers concentrated in Vietnam, China, and Malaysia.",
+    "Intense competition from mega-cap ecosystem rivals (Apple, Amazon, Google, Samsung/Harman, Sony) that subsidize audio hardware to drive broader platform lock-in.",
+    "Trade policy and tariff volatility (notwithstanding one-time IEEPA tariff refunds that aided FY2026 gross margin by ~270 bps)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T20:00:52",
+    "seconds": 110
+  }
+}

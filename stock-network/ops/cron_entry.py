@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Single entry point for every Hermes cron job of the stock-network bot.
 
-Usage: python ops/cron_entry.py <daily|intraday|weekly|relationships|expand|replan|monthly>
+Usage: python ops/cron_entry.py <daily|intraday|weekly|relationships|expand|replan|monthly|forecast>
 
 Each mode runs the pipeline steps as subprocesses (one failing step does not stop
 the rest), logs full output to ops/logs/<mode>_<timestamp>.log, and prints only a
@@ -11,6 +11,10 @@ Intraday prints nothing when there are no alerts, so quiet days stay quiet.
 import json, subprocess, sys, time
 from datetime import datetime
 from pathlib import Path
+try:  # Claude 2026-12-09: emoji in alerts must never crash the run on a cp1252 console
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
 
 ROOT = Path(__file__).resolve().parent.parent
 PY = r"C:\Users\David\AppData\Local\Programs\Python\Python312\python.exe"
@@ -82,11 +86,11 @@ def run_monthly_loop():
     catch-up from the daily job never overlap; a lock older than 6 h (process killed by a Hermes restart) is taken over."""
     import os
     lock = LOGS / "monthly.lock"
-    if lock.exists() and time.time() - lock.stat().st_mtime < 6 * 3600:
+    if lock.exists() and time.time() - lock.stat().st_mtime < 9 * 3600:   # v6: stale after 9 h (catch-up forecasts can take hours)
         return "Monthly loop already running (lock " + str(lock) + "); skipped."
     lock.write_text(f"{os.getpid()} {datetime.now().isoformat(timespec='seconds')}", encoding="utf-8")
     try:
-        run("engine/run_monthly.py", timeout=3 * 3600)
+        run("engine/run_monthly.py", timeout=6 * 3600)
         run("ops/build_obsidian.py", "--no-backup", timeout=1800)
         run("ops/build_report.py", timeout=600)
         run("ops/learner_email.py", "--mark", timeout=1800)  # Claude 2026-12-09: rebuild viewer + queue email to DP after every learner run
@@ -95,6 +99,44 @@ def run_monthly_loop():
     cur = load("monthly_recommendations/current.json") or {}
     md = ROOT / "monthly_recommendations" / f"{cur.get('month', '')}.md"
     return md.read_text(encoding="utf-8") if md.exists() else "Monthly run finished but no report was produced."
+
+
+def v6_daily():
+    """Stocky v6 daily steps: ripple detect/predict (Opus), residual + score, forecast resolution, options snapshot, A9 re-ask."""
+    run("engine/ripple.py", "--detect", "--predict", timeout=2 * 3600)
+    run("engine/ripple.py", "--residual", "--score", timeout=900)
+    run("engine/forecast_ledger.py", "--resolve", timeout=1800)
+    run("engine/market_implied.py", "--snapshot", timeout=1800)
+    msg = ""
+    try:
+        sys.path.insert(0, str(ROOT / "engine"))
+        import forecast_ledger as FL
+        cur = load("monthly_recommendations/current.json") or {}
+        m = cur.get("month")
+        marker = ROOT / "raw_data" / "forecasts" / f"reask_done_{m}"
+        if m and FL.reask_due() and not marker.exists() and FL.qpath(m).exists():
+            run("engine/forecast_ledger.py", "--reask", "--month", m, timeout=4 * 3600)
+            marker.write_text(datetime.now().isoformat(timespec="seconds"), encoding="utf-8")
+        fl = (load(f"raw_data/forecasts/flips_{m}.json") or {}).get("flips") or []
+        if fl:
+            msg = "🔁 Forecast flips (blind re-ask, A9; main book unchanged, paper book v6_blind_exit sells): " + ", ".join(
+                f'{x["ticker"]} p {x["p_orig"]:.2f}->{x["p_reask"]:.2f} (q {x["q_reask"]:.2f})' for x in fl)
+    except Exception as e:
+        msg = f"v6 re-ask check failed: {e!r}"
+    return msg
+
+
+def forecast_due(now=None):
+    """Generate next month's forecasts on the last weekday of the month (or later if they are still missing)."""
+    from datetime import timedelta
+    now = now or datetime.now()
+    nxt = now + timedelta(days=1)
+    while nxt.weekday() >= 5:
+        nxt += timedelta(days=1)
+    nm = f"{nxt:%Y-%m}"
+    if nm == f"{now:%Y-%m}":
+        return None
+    return nm
 
 
 def footer():
@@ -113,6 +155,11 @@ if MODE == "daily":
                 if "ERROR" in (str(f.get("severity", "")) if isinstance(f, dict) else str(f)))
     if n_err:
         alert += "\n\n🧪 Data validator: " + str(n_err) + " ERROR findings — see ops/logs/validation_report.md"
+    v6msg = v6_daily()
+    if v6msg:
+        alert += "
+
+" + v6msg
     line = tracking_line()
     catch = ""
     if datetime.now().day >= 2 and monthly_due():
@@ -221,6 +268,22 @@ elif MODE == "monthly":
         sys.exit(0)
     run("collectors/refresh_prices.py", timeout=1800)   # close the month and pick at the latest prices
     print(run_monthly_loop() + footer())
+
+elif MODE == "forecast":
+    # Stocky v6: on the last trading day (18:00) generate next month's forecast ledger (all enabled slots); silent otherwise.
+    nm = forecast_due()
+    force_m = next((x for x in sys.argv[2:] if len(x) >= 7 and x[:4].isdigit()), None)
+    nm = force_m or nm
+    if not nm:
+        sys.exit(0)
+    if (ROOT / "raw_data" / "forecasts" / f"questions_{nm}.json").exists() and "--force" not in sys.argv and not force_m:
+        sys.exit(0)
+    run("collectors/refresh_prices.py", timeout=1800)
+    run("engine/neglect.py", timeout=1800)
+    run("engine/forecast_ledger.py", "--generate", "--month", nm, timeout=8 * 3600)
+    rows = [l for l in (ROOT / "raw_data" / "forecasts" / "ledger.jsonl").read_text(encoding="utf-8").splitlines() if f'"month": "{nm}"' in l]         if (ROOT / "raw_data" / "forecasts" / "ledger.jsonl").exists() else []
+    print(f"## 🔮 v6 forecasts for {nm} — {datetime.now():%Y-%m-%d %H:%M}
+- ledger rows: {len(rows)}" + footer())
 
 else:
     print(f"unknown mode {MODE}")

@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updated": "2026-12-08",
+  "version": 6,
+  "updated": "2026-12-09",
   "capital": 30000,
   "n_positions": 12,
   "max_weight": 0.15,
@@ -11,8 +11,10 @@
     "momentum_12_1": 0.33,
     "customer_spillover": 0.05,
     "quality": 0.1,
-    "llm_conviction": 0.3,
-    "target_revision": 0.17
+    "llm_conviction": 0.0,
+    "target_revision": 0.17,
+    "forecast_gap": 0.25,
+    "ripple_residual": 0.05
   },
   "weight_floor": 0.05,
   "max_weight_change": 0.05,
@@ -65,7 +67,64 @@
       "by": "Claude (orchestrator); DP asked Claude to decide without approval",
       "change": "new signal target_revision (30-day change of the point-in-time consensus price target); analyst_upside 0.22->0.05, target_revision 0->0.17",
       "why": "engine/study_analyst.py (306 names, 59 months 2022-2026, PIT targets from yfinance upgrades_downgrades): analyst_upside monthly IC -0.022 (t -0.94) and adding it at 0.22 to momentum cut top-12 CAGR 42.6%->36.9%; target_revision IC +0.029 (t 1.48), momentum+revision Sharpe 1.02 vs 0.94 and maxDD -43.8% vs -52.7% at the same CAGR. Neither is statistically significant; analyst_upside kept at the 0.05 floor so the learner can move it back on live IC (>=3 months)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "Claude (orchestrator); DP approved v6 (and 'run only v6', 17:51)",
+      "change": "v6: forecast_gap 0.25 and ripple_residual 0.05 (new signals from engine/forecast_ledger.py and engine/ripple.py); llm_conviction 0.30 -> 0 (the separate Gemini review call is removed; thesis/catalyst/risk now come from the forecast answers); widened forecast set (candidate 30 + ripple 15 + neglect 10 + holdings); hold band top 20; kill criteria v6_kill_criteria; fallback_weights (pure quant) when no forecasts exist for the month",
+      "why": "v5 llm_conviction live IC -0.02 in December; one [-1,1] score let little of Stocky's research reach the decision. v6 turns model capability into resolvable, scored forecasts compared with market-implied probabilities; the gap (p - q) is the signal, residualized against momentum, and models compete in a scored tournament."
     }
   ],
-  "min_conviction_to_fund": 0.2
+  "min_conviction_to_fund": 0.2,
+  "v5_weights_record": {
+    "analyst_upside": 0.05,
+    "momentum_12_1": 0.33,
+    "customer_spillover": 0.05,
+    "quality": 0.1,
+    "llm_conviction": 0.3,
+    "target_revision": 0.17
+  },
+  "fallback_weights": {
+    "analyst_upside": 0.05,
+    "momentum_12_1": 0.33,
+    "customer_spillover": 0.05,
+    "quality": 0.1,
+    "llm_conviction": 0.0,
+    "target_revision": 0.17,
+    "forecast_gap": 0.0,
+    "ripple_residual": 0.0
+  },
+  "forecast_class_weights": {
+    "ret_up": 1,
+    "beat_spy": 1,
+    "tail_up": 0.5,
+    "tail_dn": 0.5,
+    "eps_beat": 1,
+    "pt_rev_up": 0.5,
+    "event_llm": 0
+  },
+  "ripple_pool": 15,
+  "neglect_pool": 10,
+  "v6_fund_requires_forecast": true,
+  "weight_floor_exempt": [
+    "llm_conviction"
+  ],
+  "hold_band_rank": 20,
+  "v6_kill_criteria": {
+    "m3_forecast_brier": {
+      "after_months": 3,
+      "rule": "pooled Brier not below reference q by >= 0.005 with t > 1",
+      "action": "forecast_gap weight -> 0.05"
+    },
+    "m6_retire": {
+      "after_months": 6,
+      "rule": "residualized forecast_gap mean IC <= 0, or gap_only trails momentum_top12 by > 3 pts cumulative",
+      "action": "forecast_gap weight -> 0 (retire v6 gap)"
+    },
+    "ripple": {
+      "min_resolved": 100,
+      "rule": "2nd-hop sign accuracy <= 55%",
+      "action": "ripple_residual weight -> 0"
+    }
+  }
 }

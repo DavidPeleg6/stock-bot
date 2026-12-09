@@ -1,28 +1,29 @@
 {
   "ticker": "LYFT",
-  "classical_view": "fairly valued",
-  "confidence": 0.4,
-  "summary": "Lyft trades at 0.83x EV/sales and a 17.7% FCF yield, with FCF of $1.13B, but GAAP operating margin is still -2.4% and ROIC -5.5%. The $2.81B net income is a non-operating item (likely a tax valuation allowance release) and should be ignored, making P/E of 2.3x meaningless. The DCF (+161%) and reverse DCF (-8.6%) look attractive but the Altman Z is -0.07 and the current ratio 0.6x.",
-  "business_model": "Lyft operates a ride-hailing marketplace in the US and Canada, plus bikes/scooters, earning a take-rate on rides from riders and drivers, along with advertising and partnerships.",
-  "profitability": "Gross margin 47.4% TTM, operating margin -2.4% (vs -35.6% FY22), improving but still negative. ROIC -5.5% vs a 12.75% WACC. DuPont: 40.7% net margin (inflated by a non-recurring gain) x 0.74x turnover x 3.1x leverage; ROE of 94% is not meaningful.",
-  "growth": "3-year revenue CAGR is 15.5% (69th percentile), with revenue at $6.91B TTM vs $4.1B in FY22. FCF moved from -$0.35B to $1.13B. Growth is tied to ride demand and competition with Uber; durability is moderate.",
-  "balance_sheet": "Debt $1.26B vs cash $1.90B, current ratio 0.60x and Altman Z -0.07, both flagged weak, though the current ratio reflects insurance reserves and liabilities typical of the model. Interest coverage is negative on operating loss.",
-  "cash_flow_quality": "FCF of $1.13B is 40% of the inflated net income but far above operating income; the gap is driven by insurance reserve build, working capital and SBC add-back (SBC $0.30B, 4.3% of revenue). Capex is light at 1.5%. Piotroski F is 5.",
-  "valuation": "EV/sales 0.83x vs 4.7x peers (not a like-for-like peer set), forward P/E 8.2x, FCF yield 17.7%. DCF $43.91 vs $16.83 uses 10.3% growth on a FCF figure that may be flattered by reserve timing. Reverse DCF implies shrinking FCF, so the market doubts FCF sustainability, which is reasonable given negative GAAP operating income.",
-  "moat": "Moat is narrow: a two-sided network in a duopoly-like US market but with low switching costs and a larger competitor. Brand and regional density give some protection.",
+  "classical_view": "undervalued",
+  "confidence": 0.7,
+  "summary": "Lyft is a North American mobility marketplace trading at a deep cash-flow discount, with a 19.4% FCF yield and 0.75x EV/Sales despite 15.5% 3-year revenue CAGR. While GAAP operating margin remains slightly negative at -2.35% TTM and ROIC of -5.5% trails its 12.62% WACC, free cash flow has inflected to $1.13B TTM (16.34% margin) from -$0.35B in 2022. Even after adjusting for the non-cash $2.9B tax valuation allowance release that distorted 2025 net income and deducting $0.30B of SBC, the -10.39% FCF growth priced into the reverse DCF looks overly pessimistic.",
+  "business_model": "Lyft operates a two-sided transportation-as-a-service marketplace primarily in the United States and Canada, alongside targeted European expansion via Freenow and Gett's UK business. It connects riders with independent drivers and also offers micromobility (bikes and scooters), monetizing through platform service fees, commissions, priority pricing, and in-app advertising. The company also embeds itself in partner ecosystems like DoorDash, Chase, and United Airlines and acts as a hybrid fleet orchestrator for autonomous vehicle partners.",
+  "profitability": "Gross margin expanded to 47.4% TTM from 40.5% in 2022, though it remains well below the Software - Application peer median of 77.28% (46.9th universe percentile). Operating margin improved sharply from -35.6% in 2022 to -2.35% TTM (14.8th percentile vs 12.44% peer median), while TTM net margin of 40.67% and ROE of 94.3% are artificially inflated by a ~$2.9B non-cash deferred tax asset valuation allowance release in late 2025. Consequently, ROIC of -5.5% sits well below the 12.62% WACC, and the DuPont breakdown (40.67% net margin, 0.74x asset turnover, 3.11x equity multiplier) reflects that one-off tax gain rather than steady-state operating leverage.",
+  "growth": "Revenue grew at a 15.5% 3-year CAGR (74.1st universe percentile vs 14.29% peer median), rising from $4.10B in 2022 to $6.32B in 2025 and $6.91B TTM. Free cash flow inflected from -$0.35B in 2022 and -$0.25B in 2023 to $0.77B in 2024, $1.12B in 2025, and $1.13B TTM. Durability depends on defending North American rideshare share against Uber while scaling higher-margin ad revenue and autonomous vehicle partnerships.",
+  "balance_sheet": "Lyft holds a net cash position of $0.64B ($1.90B cash against $1.26B total debt, or -4.85x net debt/EBITDA) on $9.28B of assets and $2.98B of equity. Liquidity appears tight on a GAAP basis with a 0.60x current ratio (<1.0x), and interest coverage is -6.78x due to negative TTM operating income (-$0.16B). The Altman Z-score of -0.12 is below 1.8, though Altman Z is not meaningful for an asset-light marketplace with large insurance reserves.",
+  "cash_flow_quality": "TTM free cash flow of $1.13B represents a 16.34% FCF margin, while the reported 40.2% FCF conversion is artificially depressed by the $2.81B TTM net income boosted by the non-cash tax benefit. Stock-based compensation is $0.30B TTM (4.3% of revenue), meaning FCF less SBC is still a healthy ~$0.83B, and capital intensity is very low with capex at $0.10B (1.5% of revenue). The Piotroski F-score is a middling 5 (29.8th percentile vs 6.0 peer median).",
+  "valuation": "At $15.41 ($5.8B market cap, $5.2B EV), Lyft trades at 7.5x forward P/E, 0.75x EV/Sales, and 5.16x P/FCF—steep discounts to Software - Application peer medians of 19.15x forward P/E, 4.77x EV/Sales, and 4.89% FCF yield (vs Lyft's 19.4% FCF yield, 97.9th percentile)—while EV/EBITDA of 39.0x looks high only because GAAP EBITDA is $0.13B. The crude 2-stage DCF yields $44.52 per share (+188.9% upside at 12.62% WACC and 10.27% 5-year growth), though it ignores $0.30B of SBC and potential working-capital timing in insurance reserves. Even after deducting SBC, the reverse DCF's implied -10.39% 10-year FCF growth rate prices in severe structural decay that contradicts recent double-digit top-line growth.",
+  "moat": "Lyft's narrow moat rests on localized two-sided network effects in North America, where it holds a clear number-two duopoly position behind Uber. Algorithmic pricing and dispatch efficiency help defend take-rates, while ecosystem tie-ins (DoorDash, travel partners) aid rider retention. Its pivot toward serving as an open demand and fleet-management layer for autonomous vehicle partners (such as Waymo and Mobileye) helps mitigate long-term disintermediation risk.",
   "risks": [
-    "FCF quality (insurance reserves, working capital)",
-    "Competition from Uber and autonomous-vehicle entrants",
-    "Regulatory and driver classification risk",
-    "Current ratio 0.6x and Altman Z below 1.8",
-    "Negative GAAP operating margin"
+    "Intense duopoly competition from Uber's larger multi-vertical scale",
+    "Autonomous vehicle disintermediation if robotaxi operators bypass third-party apps",
+    "Insurance cost inflation and discrete legal or regulatory reserve charges",
+    "Ongoing GAAP operating losses (-2.35% TTM) and negative ROIC (-5.5%)"
   ],
-  "bull_case": "If $1.1B of FCF is sustainable and revenue keeps growing mid-teens, the 17.7% FCF yield is very cheap. Operating margins turning positive would support a re-rating.",
-  "bear_case": "If FCF is flattered by reserve accruals and AV competition pressures take rates, true earnings are near zero. The negative operating income and weak liquidity ratios leave little cushion.",
-  "verdict": "Cheap on cash flow but with low earnings quality and a non-operating net income distortion, leaving a balanced view. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:19",
+  "bull_case": "If Lyft sustains double-digit revenue growth, converts its $1.13B TTM FCF into durable post-SBC cash generation, and scales advertising and AV depot partnerships, a re-rating closer to peer multiples offers substantial upside. Even modest positive FCF growth would easily beat the -10.39% 10-year decline currently implied by the reverse DCF.",
+  "bear_case": "If Uber's cross-platform bundling or direct-to-consumer autonomous fleets erode Lyft's market share, negative GAAP operating leverage and rising insurance reserves could compress FCF. Without sustained GAAP operating profitability (ROIC remains -5.5% vs 12.62% WACC), the market may continue to apply a steep conglomerate/marketplace discount.",
+  "verdict": "Lyft screens as undervalued on cash flow and sales multiples relative to both peers and a reverse DCF pricing in -10.39% annual FCF contraction, though low GAAP margins and negative ROIC temper conviction. This is classical fundamental analysis only and ignores price momentum, supply-chain relationships, and news flow.",
+  "as_of": "2026-12-09T08:42:48",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:50:40"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:00",
+    "seconds": 77,
+    "batch": 35
   }
 }

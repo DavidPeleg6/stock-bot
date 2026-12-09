@@ -1,0 +1,29 @@
+{
+  "ticker": "FROG",
+  "classical_view": "overvalued",
+  "confidence": 0.85,
+  "summary": "JFrog is a fast-growing enterprise software supply chain platform with top-decile gross margins (78.44% TTM) and 23.8% 3-year revenue CAGR, yet it remains GAAP unprofitable (-7.24% TTM operating margin). While free cash flow has scaled to $0.21B TTM (32.29% margin), stock-based compensation consumes 25.2% of revenue ($0.16B), leaving thin economic cash generation. Trading at 22.05x EV/Sales and 89.78x forward P/E with a 1.4% FCF yield, the stock prices in 25.15% annual FCF growth over 10 years, making it overvalued on classical fundamentals.",
+  "business_model": "JFrog sells a hybrid Software Supply Chain Platform anchored by its Artifactory binary repository manager, Xray security scanner, Distribution, and AI asset/MCP registry tools. It targets enterprise engineering and DevSecOps teams through a land-and-expand model across self-managed and cloud (SaaS) deployments. Monetization is driven by tiered subscriptions (Pro, Enterprise, and Enterprise Plus) plus growing cloud consumption.",
+  "profitability": "TTM gross margin reached 78.44% (86.9th percentile, above the 76.87% peer median), while operating margin improved from -32.1% in 2022 to -7.24% TTM (9.9th percentile vs. 12.44% peer median). ROIC is -15.2% against a 10.55% WACC, indicating value destruction on a GAAP capital basis. Under DuPont decomposition, ROE of -2.1% is dragged down by a -3.28% net margin alongside modest asset turnover (0.3872x) and low leverage (1.6423x equity multiplier).",
+  "growth": "Revenue expanded from $0.28B in 2022 to $0.64B TTM, delivering a 23.8% 3-year CAGR (85.0th percentile vs. 14.29% peer median), with cloud adoption driving recent top-line momentum. GAAP EPS CAGR is unavailable due to ongoing net losses (-$0.02B TTM), though losses have narrowed steadily from -$0.09B in 2022. FCF grew from $0.02B in 2022 to $0.21B TTM, supported by durable enterprise DevSecOps demand and minimal cyclicality outside broader IT budget scrutiny.",
+  "balance_sheet": "JFrog maintains a fortress balance sheet with $0.88B in cash against $0.11B in total debt ($0.77B net cash) and $1.01B in equity. Liquidity is healthy with a 2.15x current ratio, though interest coverage and net-debt-to-EBITDA are not meaningful given negative TTM EBITDA (-$0.02B). The Altman Z-score of 14.15 appears strong, though Altman Z is not meaningful for asset-light software businesses.",
+  "cash_flow_quality": "TTM FCF of $0.21B (32.29% margin) contrasts sharply with -$0.02B in GAAP net income, driven primarily by heavy non-cash SBC of $0.16B (25.2% of revenue), meaning FCF excluding SBC is only ~$0.05B. Capex intensity is minimal at 1.3% of revenue ($0.01B TTM). The Piotroski F-score of 6 (52.5th percentile, matching the 6.0 peer median) reflects improving margins and cash flow tempered by GAAP unprofitability.",
+  "valuation": "At $119.79 ($14.2B EV), FROG trades at 22.05x EV/Sales (vs. 4.72x peer median), 89.78x forward P/E (vs. 18.39x peer median), and a 1.4% FCF yield (27.0th percentile vs. 5.06% peer median). The crude 2-stage DCF (10.55% WACC, 14.42% 5-year growth, 3% terminal) values shares at $42.39 (-64.61% downside), though it ignores SBC dilution and reinvestment dynamics. Reverse DCF requires 25.15% annual FCF growth for 10 years to justify the current EV, an implausibly steep hurdle given already-high 32.29% SBC-aided FCF margins and negative GAAP EBIT.",
+  "moat": "JFrog's moat stems from high switching costs, as Artifactory serves as the enterprise system of record for software binaries, packages, and AI models where migration carries high operational risk. Its language- and cloud-agnostic architecture differentiates it from hyperscaler-locked tools, while embedded Xray security and governance deepen platform lock-in.",
+  "risks": [
+    "Heavy SBC burden at 25.2% of revenue dilutes shareholders and masks underlying economic profitability",
+    "Extreme valuation multiples (22.05x EV/Sales, 89.78x forward P/E) leave no margin for growth deceleration",
+    "Competition from hyperscaler native artifact registries and bundled DevSecOps platforms like GitHub/GitLab",
+    "Potential IT budget tightening slowing cloud consumption and Enterprise+ tier upgrades"
+  ],
+  "bull_case": "Cloud consumption and Enterprise+ adoption could sustain >20% revenue growth while operating leverage flips GAAP margins positive over the next two years. Expanding AI asset governance and DevSecOps attach rates may further entrench Artifactory as an indispensable enterprise control plane.",
+  "bear_case": "If top-line growth normalizes toward the 14.29% peer median, multiple compression from 22.05x EV/Sales could cause severe equity drawdown. Persistent GAAP losses and 25.2% SBC dilution mean true economic FCF remains far below headline cash flow metrics.",
+  "verdict": "JFrog is a high-gross-margin, net-cash software leader priced for perfection, with a 1.4% FCF yield and 25.15% implied 10-year FCF growth leaving an unfavorable risk-reward. This is a classical fundamental analysis only and explicitly ignores price momentum, supply-chain signals, and market sentiment.",
+  "as_of": "2026-12-09T08:46:35",
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:20:31",
+    "seconds": 82,
+    "batch": 57
+  }
+}

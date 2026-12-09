@@ -1,0 +1,239 @@
+{
+  "ticker": "MANH",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Manhattan Active cloud-native solutions (including Manhattan Active WM) run exclusively on Google Cloud Platform (GCP), utilizing GKE, Cloud SQL, and BigQuery, alongside Google Gemini AI models and Google Cloud Marketplace distribution.",
+      "revenue_exposure": "unknown (MANH cloud revenue was $408.1M in FY2025 and $134.4M in Q3 2026, all hosted on GCP; immaterial to GOOGL total revenue)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud Platform suffers a prolonged multi-region outage or raises underlying compute/database pricing for Kubernetes and Cloud SQL by >15%, then MANH's cloud gross margins or SLA compliance will compress within 1-2 quarters.",
+      "source": "Manhattan Associates FY2025 Form 10-K (filed 2026-02-04) & Google Cloud / MANH announcements (2025-2026), https://www.manh.com/about-us/newsroom",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly against Oracle Fusion Cloud SCM in enterprise warehouse management (WMS), transportation management (TMS), and distributed order management, while also coexisting in legacy ERP environments.",
+      "revenue_exposure": "unknown (direct competitive overlap in enterprise SCM; MANH reports ~70% overall competitive win rate)",
+      "strength": "strong",
+      "hypothesis": "If Oracle aggressively bundles Fusion Cloud SCM at a >20% discount to ERP renewal customers, then MANH's enterprise new-logo cloud bookings growth will decelerate within 2-4 quarters.",
+      "source": "Manhattan Associates FY2025 Form 10-K (filed 2026-02-04) & MANH 2025-2026 earnings call transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head with SAP Extended Warehouse Management (EWM), SAP Transportation Management, and SAP IBP for large global retail, CPG, and manufacturing supply chain transformations.",
+      "revenue_exposure": "unknown (primary ERP-bundled SCM competitor cited in MANH 10-K)",
+      "strength": "strong",
+      "hypothesis": "If SAP accelerates S/4HANA migrations with bundled SAP EWM incentives, then MANH's win rate among existing SAP ERP accounts will decline within 2-4 quarters.",
+      "source": "Manhattan Associates FY2025 Form 10-K (filed 2026-02-04)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DSGX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in transportation management, logistics execution, and 3PL/distribution software, though DSGX focuses more heavily on global logistics networks and customs compliance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Descartes expands its 3PL WMS and routing footprint into Tier-1 retail accounts, then MANH will face heightened pricing competition in standalone TMS deals within 4 quarters.",
+      "source": "Supply chain market competitive disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides a native Manhattan Active Order Management connector on the Shopify App Store (with Shop Pay and real-time network inventory visibility) to bridge enterprise Shopify storefronts with Manhattan Active Omni.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify Plus enterprise adoption accelerates among omnichannel retailers, then MANH's Manhattan Active Omni attach rate and mid-market Editions bookings will increase within 2-4 quarters.",
+      "source": "Manhattan Associates Momentum & Shopify App Store integration announcements (2025-2026), https://www.manh.com/news",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture is a Platinum Supply Chain Commerce Partner for MANH, providing global systems integration, cloud migration, and AI-powered supply chain transformation services for Manhattan Active deployments.",
+      "revenue_exposure": "unknown (services partners support MANH's >100 quarterly customer go-lives)",
+      "strength": "strong",
+      "hypothesis": "If Accenture expands its certified Manhattan Active delivery practice headcount by >15%, then MANH's enterprise cloud implementation velocity and RPO-to-revenue conversion will accelerate within 2-3 quarters.",
+      "source": "Manhattan Associates Partner Ecosystem directory (2025-2026), https://www.manh.com/partners",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CGEMY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Capgemini is a Platinum Level Supply Chain Commerce Partner for MANH, delivering large-scale EMEA and global retail/supply chain execution implementations on the Manhattan Active platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capgemini wins major EMEA retail ERP/supply chain modernization mandates, then MANH's international cloud RPO bookings will grow faster than North America within 2-4 quarters.",
+      "source": "Manhattan Associates Partner Ecosystem & EMEA Exchange disclosures (2025-2026), https://www.manh.com/partners",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "IBM Consulting partners with MANH to design, integrate, and operate end-to-end supply chain transformations for large enterprise clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM Consulting prioritizes competing ERP supply chain suites over Manhattan Active in joint enterprise RFPs, then MANH's services-led pipeline referrals will soften within 3-4 quarters.",
+      "source": "Manhattan Associates Implementation & Services Network (2025-2026), https://www.manh.com/partners",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Zebra Technologies is a Manhattan Value Partner (MVP) providing rugged Android mobile computers, barcode scanners, and RFID hardware integrated with Manhattan Active WM for warehouse floor execution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zebra Technologies delays next-generation Android warehouse device certifications for Manhattan Active WM, then MANH warehouse go-live timelines for large DCs will slip within 1-2 quarters.",
+      "source": "Manhattan Associates MVP Technology Partner disclosures (2025-2026), https://www.manh.com/partners",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Honeywell is a Manhattan Value Partner (MVP) integrating Honeywell Voice and warehouse mobility hardware directly with Manhattan Active Warehouse Management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell launches upgraded voice-directed picking hardware natively certified for Manhattan Active WM, then joint adoption in high-volume distribution centers will rise within 2-4 quarters.",
+      "source": "Manhattan Associates MVP Technology Partner disclosures (2025-2026), https://www.manh.com/partners",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Schneider Electric is a major enterprise customer deploying cloud-native Manhattan Active Warehouse Management across >20 distribution centers and Manhattan Active Transportation Management across >200 sites.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Schneider Electric completes its multi-site Manhattan Active WM and TM rollout on schedule, then MANH's industrial manufacturing vertical cloud ARR and referenceable unified-platform wins will expand within 2-4 quarters.",
+      "source": "Manhattan Associates Schneider Electric customer announcement (May 2024; multi-year rollout active 2025-2026), https://www.manh.com/about-us/newsroom",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart is a long-standing enterprise customer utilizing Manhattan Associates supply chain and distribution management software across its retail logistics operations.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Walmart shifts legacy distribution software workloads toward in-house or competing cloud platforms, then MANH's legacy maintenance/support revenue will face incremental attrition within 4 quarters.",
+      "source": "Manhattan Associates historical customer disclosures & technology tracking databases (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target utilizes Manhattan Associates supply chain and omnichannel execution solutions to support retail distribution and store fulfillment.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Target increases capital expenditure on automated sortation and omnichannel store fulfillment, then MANH's expansion/upsell cloud bookings with Target will increase within 2-4 quarters.",
+      "source": "Industry technology tracking & retail supply chain disclosures (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy uses Manhattan Associates omnichannel and supply chain commerce software to manage unified retail inventory and fulfillment.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Best Buy experiences a sustained contraction in consumer electronics store-fulfilled orders, then MANH's transaction-tier expansion revenue from Best Buy will flatten within 2-4 quarters.",
+      "source": "Manhattan Associates unified commerce retail disclosures (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Enterprise retailers integrate Manhattan Active WMS/OMS with Salesforce CRM and Commerce Cloud via APIs and middleware to synchronize customer service, order status, and inventory visibility; former Salesforce CIO Juan Perez joined MANH's Board in Oct 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce and MANH formalize deeper native Agentforce-to-Manhattan Active AI agent interoperability, then joint enterprise omnichannel win rates will rise within 3-4 quarters.",
+      "source": "Manhattan Associates Board announcement (Oct 2026) & enterprise integration documentation (2025-2026), https://www.manh.com/about-us/newsroom",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PCRFY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): Panasonic Holdings owns Blue Yonder, MANH's closest direct head-to-head competitor in Tier-1 WMS, TMS, and retail/CPG supply chain execution.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Blue Yonder (Panasonic) experiences integration delays or customer churn from its cognitive planning/WMS cloud transitions, then MANH's competitive win rate (>70%) and pipeline conversion will strengthen within 2-4 quarters.",
+      "source": "Manhattan Associates FY2025 Form 10-K (filed 2026-02-04) & Gartner Magic Quadrant / supply chain market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KXSCF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): Kinaxis (TSX: KXS / OTC: KXSCF) competes in enterprise supply chain planning, though MANH focuses primarily on execution (WMS/TMS/OMS) while Kinaxis focuses on concurrent planning.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MANH expands its planning module footprint aggressively into manufacturing accounts, then MANH and Kinaxis will experience increasing RFP overlap within 4 quarters.",
+      "source": "Supply chain market competitive comparisons (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LRLCY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked universe): L'Oreal is a flagship Manhattan Active Warehouse Management customer utilizing MANH's platform and specialized AI agents for wave readiness, replenishment, and inventory decisions.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If L'Oreal's production deployment of MANH AI agents delivers measurable DC labor productivity gains, then MANH's AI add-on attach rate across EMEA CPG accounts will accelerate within 2-3 quarters.",
+      "source": "Manhattan Associates EMEA Exchange 2026 L'Oreal case study (2026), https://www.manh.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NKE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked universe): Nike utilizes Manhattan Associates enterprise cloud supply chain solutions to manage global distribution and omnichannel inventory flows.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Nike accelerates direct-to-consumer fulfillment center automation, then MANH's cloud subscription expansion with Nike will increase within 2-4 quarters.",
+      "source": "Manhattan Associates Unified Commerce Benchmark & enterprise tech tracking (2025-2026), https://www.manh.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "M",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked universe): Macy's is a confirmed enterprise user of Manhattan Associates Warehouse Management Systems (WMS) and omnichannel fulfillment technology.",
+      "revenue_exposure": "<10% of MANH revenue (no single customer >=10% per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Macy's closes additional physical stores and distribution nodes, then MANH's licensed/cloud volume capacity at Macy's could contract within 2-4 quarters.",
+      "source": "Enterprise supply chain technology tracking disclosures (2024-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Manhattan Associates' FY2025 Form 10-K (filed February 4, 2026), MANH serves over 1,200 enterprise customers globally and no single customer accounts for 10% or more of consolidated revenue ($1,081.4M in FY2025; $306.2M in Q3 2026).",
+  "key_risks": [
+    "Single-cloud infrastructure concentration: Manhattan Active WM and cloud-native offerings run exclusively on Google Cloud Platform (GCP), exposing MANH to GCP outages, security incidents, or cloud hosting cost inflation (FY2025 Form 10-K).",
+    "Intense competition from larger ERP suites (Oracle, SAP) and specialized supply chain vendors (Blue Yonder/Panasonic, Descartes, Kinaxis) with greater financial resources and bundling/discounting power.",
+    "Long, complex enterprise sales cycles and macroeconomic/retail capex sensitivity causing lumpiness in quarterly cloud bookings and RPO conversion (RPO reached $2.59B in Q3 2026, >99% cloud).",
+    "Rapid technological change and AI execution risk: integrating generative and agentic AI (e.g., Manhattan Active Maven / Agent Foundry) introduces IP protection, data accuracy, and regulatory compliance risks.",
+    "Services-to-cloud transition and implementation partner capacity: sustaining >100 quarterly go-lives requires skilled internal services and third-party SI partner (Accenture, Capgemini, Deloitte, IBM) bandwidth."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:52:59",
+    "seconds": 97
+  }
+}

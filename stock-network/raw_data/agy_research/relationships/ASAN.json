@@ -1,0 +1,282 @@
+{
+  "ticker": "ASAN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Asana hosts its core Work Graph platform, mobile apps, and internal tools on Amazon Web Services (AWS) under a 60-month $255.0 million minimum purchase commitment (Dec 2024–Nov 2029).",
+      "revenue_exposure": "<0.1% of AMZN revenue (~$51M/yr avg commitment under $255M 60-month AWS contract, Asana FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged regional outage or raises compute/storage pricing above contracted tiers, then Asana's gross margins and platform availability will degrade within 1 quarter.",
+      "source": "Asana, Inc. Form 10-K for FY2026 (filed March 13, 2026), https://investors.asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MNDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "monday.com competes directly with Asana in collaborative work management (CWM) and low-code work OS workflows across SMB and enterprise accounts.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If monday.com accelerates enterprise AI workflow adoption and undercuts Asana's per-seat pricing, then Asana's $100K+ customer net retention rate will face downward pressure within 2 quarters.",
+      "source": "Asana, Inc. Form 10-K for FY2026 (filed March 13, 2026); CWM Competitive Landscape 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Atlassian (Jira, Trello, Confluence) competes directly with Asana for enterprise work management, agile project tracking, and cross-functional team collaboration budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Atlassian bundles Jira Work Management and Rovo AI agents at a discount to existing Jira engineering customers, then Asana's expansion into software-adjacent enterprise teams will slow within 2 quarters.",
+      "source": "Asana, Inc. Form 10-K for FY2026 (filed March 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft bundles Planner, Project, Loop, and Copilot into Microsoft 365 enterprise suites, competing against Asana's standalone work management platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft enhances Planner and Copilot task orchestration inside Microsoft 365 without incremental seat fees, then Asana's Core ($5K+) customer win rates will compress within 2 to 4 quarters.",
+      "source": "Asana, Inc. Form 10-K for FY2026 (filed March 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana maintains deep native integrations with Microsoft Teams, 365, OneDrive, SharePoint, and Power BI, allowing Asana AI Teammates to read, create, and update Microsoft files and Copilot transcripts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft restricts Teams or Graph API access for third-party work management apps, then Asana's enterprise user engagement and retention among Microsoft-centric accounts will decline within 2 quarters.",
+      "source": "Asana Integrations & Product Updates (2025-2026), https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana integrates natively with Google Workspace (Drive, Docs, Sheets, Slides, Gmail, Calendar), enabling AI Teammates and users to sync files, emails, and deadlines into Asana workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Workspace adoption grows among mid-market and enterprise firms deploying AI workflows, then Asana's joint Workspace integration usage will support higher seat expansion within 2 quarters.",
+      "source": "Asana Integrations Documentation (2025-2026), https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana builds native integrations with Salesforce Sales Cloud and Slack (owned by Salesforce), connecting CRM deal stages and Slack messages directly to automated Asana project tasks and AI triggers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce increases Slack workflow automation or restricts third-party Slack app triggers in favor of native Salesforce tasks, then Asana's chat-to-task engagement will soften within 2 quarters.",
+      "source": "Asana Integrations & Ecosystem Updates (2025-2026), https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana integrates with ServiceNow for IT service management and software asset tracking, aligning enterprise IT ticketing with cross-functional project execution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow expands its own strategic portfolio management module across joint Fortune 500 accounts, then Asana's IT-led enterprise seat expansion could face substitution pressure within 3 quarters.",
+      "source": "ServiceNow Partner Ecosystem & Asana Integrations (2025-2026), https://www.servicenow.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana integrates natively with Okta for SAML/OIDC single sign-on, SCIM automated provisioning, and Okta Workflows lifecycle triggers required by enterprise IT buyers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise IT departments standardize SaaS governance on Okta Workflows, then Asana's SCIM-enabled Enterprise tier upgrades will increase within 2 quarters.",
+      "source": "Okta Integration Network (2025-2026), https://www.okta.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "CrowdStrike integrates Asana into Falcon Exposure Management and Falcon Shield to monitor SaaS security posture configurations and automate security remediation workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises mandate SaaS security posture management via CrowdStrike Falcon Shield, then Asana's enterprise security compliance adoption will facilitate faster procurement cycles within 2 quarters.",
+      "source": "CrowdStrike Ecosystem Integrations (2025-2026), https://www.crowdstrike.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana integrates with Zoom to capture live meeting action items, recordings, and transcripts directly inside Asana tasks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zoom shifts customers toward native Zoom Workplace task tools, then Asana's meeting-to-task integration engagement will decline within 2 to 3 quarters.",
+      "source": "Asana Zoom Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana provides Adobe Creative Cloud extensions that allow creative and marketing teams to view tasks, share assets, and update approvals without leaving Adobe apps.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adobe Workfront bundles more tightly with Creative Cloud for enterprise marketing teams, then Asana's creative operations win rate will face headwinds within 3 quarters.",
+      "source": "Asana Technology Partner Ecosystem (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FIG",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Asana integrates with Figma to embed live design files and connect product design workflows directly to engineering and marketing task tracking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Figma expands native project management and task tracking features alongside design files, then Asana's product-design team seat growth will moderate within 3 quarters.",
+      "source": "Asana Technology Partner Ecosystem (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "CDW serves as an authorized enterprise and public-sector software reseller and licensing channel partner for Asana Advanced and Enterprise plans.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Asana increases channel incentives for enterprise AI Studio deals, then CDW-sourced enterprise bookings will grow as a share of Asana's net new ARR within 2 quarters.",
+      "source": "CDW Solutions Catalog & Asana Channel Ecosystem (2025-2026), https://www.cdw.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NSIT",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Insight Enterprises operates as a SaaS provisioning and channel partner helping scale multi-region enterprise deployments of Asana.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Insight expands its cloud software procurement practice for AI productivity tools, then Asana's mid-market and enterprise channel-assisted deal volume will rise within 2 to 3 quarters.",
+      "source": "Asana Channel Partner Ecosystem Coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EPAM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "EPAM collaborates in enterprise deployment ecosystems combining EPAM's AI governance and engineering services with Asana's task and agentic workflow platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If EU AI Act compliance drives enterprises to hire systems integrators for governed AI workflow rollouts, then EPAM-led Asana AI Studio implementations will increase within 3 quarters.",
+      "source": "EPAM AI Governance & Enterprise Workflow Ecosystem (2025-2026), https://www.epam.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Accenture is a flagship global enterprise customer deploying Asana and Asana AI Teammates to coordinate large-scale cross-functional teams.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "strong",
+      "hypothesis": "If Accenture expands AI Teammates across additional consulting practices, then Asana's $100K+ customer net retention rate will improve within 2 quarters.",
+      "source": "Asana Customer Spotlights & FY2026/FY2027 Corporate Updates, https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Spotify uses Asana globally across revenue, IT, and creative production teams, scaling ad campaign production by 50% per month.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "moderate",
+      "hypothesis": "If Spotify consolidates internal SaaS spend during cost-efficiency drives, then Asana's seat count at Spotify will depend on measurable AI Studio ROI within 2 quarters.",
+      "source": "Asana Enterprise Case Study: Spotify (2025-2026), https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Sony Music uses Asana to centralize digital marketing request management and creative production workflows, reducing production time by 75%.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "moderate",
+      "hypothesis": "If Sony Music's marketing divisions adopt Asana AI Studio for campaign automation, then account expansion will lift Asana's media-vertical ARR within 2 to 3 quarters.",
+      "source": "Asana Enterprise Case Study: Sony Music (2025-2026), https://asana.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "The Walt Disney Company is a long-standing enterprise customer using Asana for cross-functional project coordination and goal alignment.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "moderate",
+      "hypothesis": "If Disney expands enterprise AI workflow standardization across studio and parks operations, then Asana's media-sector enterprise renewals will strengthen within 2 quarters.",
+      "source": "Asana Enterprise Customer References (2025-2026), https://asana.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Uber (including Uber Carshare) has used Asana to centralize operational workflows and inter-departmental launch execution.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "weak",
+      "hypothesis": "If Uber standardizes internal operations on competing suites such as Atlassian or Google Workspace, then Asana's footprint within Uber business units could contract within 3 quarters.",
+      "source": "Asana Customer Case Studies (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "PayPal integrates Asana into its internal tech stack as a work management utility for cross-functional team alignment.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "weak",
+      "hypothesis": "If PayPal undergoes further corporate headcount or SaaS tool consolidation, then Asana's seat count at PayPal may face renewal compression within 2 quarters.",
+      "source": "Enterprise Tech Stack Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CVS Health subsidiary Aetna uses Asana AI Studio across its Medicaid strategic PMO for intake, risk mitigation, and reporting, cited on Q3 FY27 earnings call.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "moderate",
+      "hypothesis": "If CVS Health replicates Aetna's 13x-ROI AI Studio deployment across broader healthcare business units, then Asana's healthcare vertical ARR will accelerate within 3 quarters.",
+      "source": "Asana Q3 FY27 Earnings Call Transcript (December 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Roche uses Asana for enterprise work management, goal tracking, capacity planning, and cross-functional compliance initiatives.",
+      "revenue_exposure": "<10% of ASAN revenue (no customer >=10% in FY2026 10-K); exact share undisclosed",
+      "strength": "moderate",
+      "hypothesis": "If Roche expands governed AI workflow adoption across global R&D and compliance teams, then Asana's EMEA $100K+ customer cohort will see higher net retention within 2 to 3 quarters.",
+      "source": "Asana Enterprise Customer Updates (2025-2026), https://asana.com",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer accounted for 10% or more of Asana's total revenue ($790.8 million in FY2026) per the FY2026 Form 10-K filed March 13, 2026. Revenue is broadly distributed across 27,039 Core customers ($5,000+ ARR) and 941 large enterprise customers ($100,000+ ARR) as of Q3 FY27 (ended October 31, 2026), with Core customers representing roughly three-quarters of total revenue.",
+  "key_risks": [
+    "Single-cloud infrastructure concentration with AWS under a $255.0 million 60-month minimum purchase commitment (Dec 2024–Nov 2029), where migrating to another cloud provider would entail substantial time, expense, and potential service disruption.",
+    "Intense competition from pure-play work management rivals (monday.com, Atlassian, ClickUp, Notion, Smartsheet) and bundled hyperscaler productivity suites (Microsoft 365/Copilot, Google Workspace).",
+    "Execution and margin risk in scaling AI Studio and AI Teammates (which drove ~25%–28% of net new ARR in Q2–Q3 FY27), alongside third-party LLM dependency (Anthropic, OpenAI) and regulatory compliance burdens such as the EU AI Act.",
+    "Sub-100% net retention rate (97% overall, 99% for $100K+ and Core cohorts in Q3 FY27) and ongoing churn/acquisition headwinds in smaller self-serve customer tiers."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:50:22",
+    "seconds": 106
+  }
+}

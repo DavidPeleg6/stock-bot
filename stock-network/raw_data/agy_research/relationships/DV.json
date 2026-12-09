@@ -1,0 +1,238 @@
+{
+  "ticker": "DV",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides pre-bid avoidance and post-bid brand safety, viewability, and IVT verification across YouTube (including Shorts and Audio Ads) and Google Display & Video 360 (DV360), where Google also collects and remits programmatic fees.",
+      "revenue_exposure": "unknown (no single customer >10% of DV revenue per FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Google restricts third-party verification API access on YouTube or DV360 in favor of native measurement, then DV's activation and measurement revenue growth will decelerate by >300 bps within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026); DoubleVerify press release on YouTube Audio Ads (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uses Google Cloud Platform (GCP) as a core hyperscale cloud subprocessor for global ad-verification telemetry processing, storage, and AI model inference.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If GCP experiences a sustained regional outage or raises data-egress pricing by >15%, then DV's cost of revenue ($133.5M in FY2025) will face measurable margin compression within 1-2 quarters.",
+      "source": "DoubleVerify Subprocessor & Data Architecture Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates brand safety, suitability, viewability, and fraud verification across Meta's Facebook and Instagram feeds, Reels, and social placements for mutual enterprise advertisers.",
+      "revenue_exposure": "unknown (no single customer >10% of DV revenue per FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Meta expands or restricts third-party pre-bid brand suitability controls across Facebook and Instagram Reels, then DV's social measurement impression volume will shift by >10% within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Embeds DV programmatic activation and CTV verification inside Amazon DSP and Amazon streaming inventory, with Amazon collecting and remitting advertiser fees for DV's solutions.",
+      "revenue_exposure": "unknown (no single customer >10% of DV revenue per FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Amazon DSP increases its fee-retention take rate on third-party verification or limits CTV tag-based measurement, then DV's gross margin on programmatic activation will compress within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Relies on Amazon Web Services (AWS) as a foundational cloud infrastructure subprocessor to ingest, process, and store billions of daily digital ad transactions.",
+      "revenue_exposure": "unknown (<1% of AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS compute or storage costs rise materially or require architecture migration, then DV's non-D&A cost of revenue will increase within 2 quarters.",
+      "source": "DoubleVerify Subprocessor & Data Architecture Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates DV's Authentic Brand Suitability and pre-bid optimization directly into The Trade Desk DSP, which bills advertisers and remits verification fees to DV.",
+      "revenue_exposure": "unknown (no single customer >10% of DV revenue per FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If The Trade Desk shifts default pre-bid quality filtering toward proprietary or competing curation tools, then DV's open-web programmatic activation revenue will decline within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides verification across Microsoft Advertising properties (MSN, Outlook, Microsoft Curate) and expanded post-bid measurement for LinkedIn CTV ads and LinkedIn Audience Network, alongside an enterprise customer ramp.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft scales LinkedIn CTV and Microsoft Curate ad spend by >20% YoY, then DV's B2B social and CTV measurement revenue will see incremental upside within 2-3 quarters.",
+      "source": "DoubleVerify Q2/Q3 2025 Earnings Calls; DoubleVerify LinkedIn LAN & CTV press releases (early-May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Delivers brand suitability coverage across Snapchat Spotlight, Creator Stories, Discover Feed, Shows, and Publisher Stories, plus DV Authentic Attention for Social.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snap increases advertiser adoption of Discover Feed and Spotlight video ads, then DV's social attention and suitability impression volume on Snap will grow within 2 quarters.",
+      "source": "DoubleVerify Q1 2026 Earnings Report; DoubleVerify Authentic Attention press release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides GARM-aligned third-party brand safety, suitability, viewability, and IVT verification across Pinterest's user-generated ad inventory.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pinterest's global ad-load and enterprise brand spend accelerate, then DV's social measurement revenue tied to Pinterest campaigns will expand within 2 quarters.",
+      "source": "DoubleVerify & Pinterest Brand Safety Expansion announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RDDT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Supplies independent viewability, IVT blocking, and brand safety verification on Reddit, including expanded coverage across Conversation ad inventory in posts and user comments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Reddit scales Conversation ad inventory monetization with Fortune 500 brands, then DV's Reddit-linked verification volume will grow meaningfully within 2 quarters.",
+      "source": "DoubleVerify & Reddit Conversation Ads verification announcement (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates into Spotify Ads Manager to provide third-party viewability and media quality measurement for in-feed display, carousel, and digital audio/video ads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify expands self-serve and programmatic video/display ad inventory in Spotify Ads Manager, then DV's audio and in-feed verification volume will increase within 2-3 quarters.",
+      "source": "Spotify Ads Manager Measurement Ecosystem Update (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Serves as a third-party CTV verification partner providing fraud protection, viewability, and brand suitability for Netflix's ad-supported tier and programmatic upfronts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Netflix's ad-tier subscriber base and programmatic CTV ad spend grow >25% YoY, then DV's CTV measurement impression volume will accelerate within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026); Netflix programmatic ad-tier announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides independent CTV ad verification, viewability, and brand safety across Disney+ and Hulu streaming inventory as programmatic buying expands.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Disney shifts a larger share of Disney+ and Hulu ad inventory to automated programmatic biddable deals, then DV's CTV activation and measurement revenue will rise within 2 quarters.",
+      "source": "DoubleVerify CTV & Streaming Ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ROKU",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Pairs DV fraud-prevention technology with Roku's Advertising Watermark to block CTV app-spoofing and bot IVT, while measuring Roku home screen and native ad formats.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Roku increases programmatic fill rates across Roku Channel and home-screen native ads, then DV's CTV verification volume will expand within 2 quarters.",
+      "source": "DoubleVerify & Roku CTV Verification Milestone updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PUBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates DV's supply-side viewability and fraud-prevention measurement directly into PubMatic's Activate direct-to-supply programmatic platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PubMatic Activate captures greater share of direct-to-publisher CTV and omnichannel budgets, then DV's supply-side verification usage will increase within 2 quarters.",
+      "source": "DoubleVerify & PubMatic Activate Partnership announcement (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies enterprise media quality, brand suitability, and attention measurement software to Omnicom Group agencies for deployment across global brand client campaigns.",
+      "revenue_exposure": "unknown (<10% of DV revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Omnicom consolidates media-buying verification standards onto a competing private or in-house clean-room stack, then DV's enterprise agency-driven revenue growth will slow within 2-3 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026); Adweek agency coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PUBGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies independent ad verification and pre-bid avoidance tools integrated into Publicis Groupe's media-buying and CoreAI workflows for Fortune 500 advertisers.",
+      "revenue_exposure": "unknown (<10% of DV revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Publicis Groupe mandates DV Authentic AdVantage across its CoreAI programmatic buying stack, then DV's enterprise activation revenue will accelerate within 2 quarters.",
+      "source": "DoubleVerify FY2025 Form 10-K (filed February 26, 2026); Adweek agency coverage (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WPP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Integrates DV's media effectiveness, brand suitability, and fraud-prevention metrics directly into WPP Open and WPP Media client workflows globally.",
+      "revenue_exposure": "unknown (<10% of DV revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If WPP expands automated WPP Open adoption across top global advertiser accounts, then DV's seat and impression-based enterprise revenue will grow within 2 quarters.",
+      "source": "WPP Media & DoubleVerify WPP Open integration reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uses Snowflake's cloud data platform to warehouse and model high-volume advertising telemetry and internal business intelligence pipelines.",
+      "revenue_exposure": "unknown (<1% of SNOW revenue)",
+      "strength": "moderate",
+      "hypothesis": "If DV's daily ad-measurement impression volume grows >20% YoY without query optimization, then DV's cloud data warehousing spend with Snowflake will increase within 1-2 quarters.",
+      "source": "DoubleVerify Subprocessor & Data Architecture Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Utilizes Oracle database infrastructure within backend data storage and processing frameworks supporting digital media verification workloads.",
+      "revenue_exposure": "unknown (<1% of ORCL revenue)",
+      "strength": "weak",
+      "hypothesis": "If DV migrates legacy backend workloads off Oracle databases to cloud-native stores, then DV's licensing and database maintenance spend with Oracle will decline within 2-4 quarters.",
+      "source": "DoubleVerify Subprocessor Disclosures (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per DoubleVerify's FY2025 Form 10-K (filed February 26, 2026), no single customer accounted for more than 10% of total revenue ($748.29M in FY2025) or trade receivables; DV served over 2,500 customers including 131 generating at least $1M in annual revenue. However, DV exhibits significant ecosystem and fee-collection concentration across major programmatic DSPs (The Trade Desk, Google DV360, Amazon DSP) and walled-garden social platforms (Meta, YouTube). Note also that DoubleVerify was acquired by Nielsen Holdings (Neptune BidCo US Inc.) for ~$2.15B on November 30, 2026 and delisted from the NYSE, operating as a private subsidiary.",
+  "key_risks": [
+    "Platform and API dependency on walled gardens (Meta, Google/YouTube, Amazon) that can restrict third-party measurement access or promote native brand-safety tools.",
+    "Programmatic DSP fee-remittance and revenue-share pressure from The Trade Desk, Google DV360, and Amazon DSP, where partner take-rate changes directly impact DV's cost of revenue.",
+    "Rapidly evolving AI, conversational search/agentic traffic, and privacy/signal-loss regulations requiring continuous R&D and cloud compute spend on AWS, GCP, and Snowflake.",
+    "Post-acquisition integration and perceived neutrality risks following Nielsen's $2.15B buyout of DV (closed November 30, 2026) as agencies (Omnicom, Publicis, WPP) evaluate independent verification alternatives after both DV and rival Integral Ad Science went private."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T20:01:55",
+    "seconds": 86
+  }
+}

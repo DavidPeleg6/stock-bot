@@ -1,0 +1,216 @@
+{
+  "ticker": "GTLB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "GitLab hosts cloud infrastructure and integrates its Duo Agent Platform with Google Cloud Vertex AI, Gemini/Gemma models, and Google Cloud Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud tightens marketplace commit-drawdown eligibility or raises Vertex AI inference pricing for third-party DevSecOps ISVs, then GitLab's cloud-marketplace-sourced gross bookings growth or AI gross margin will compress within 2 quarters.",
+      "source": "GitLab Form 10-K for FY2026 (filed March 17, 2026) and GitLab Google Cloud Partner of the Year release (2026), https://about.gitlab.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Under a three-year Strategic Collaboration Agreement, GitLab runs single-tenant GitLab Dedicated on AWS and integrates GitLab Duo with Amazon Bedrock, Amazon Q, and AWS Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS expands native Amazon Q Developer capabilities inside AWS CodePipeline at bundled zero-cost tiers, then GitLab Dedicated net new ARR growth among AWS-centric enterprises will decelerate within 2 to 4 quarters.",
+      "source": "GitLab AWS Strategic Collaboration Agreement & Q1-Q3 FY2027 earnings calls (2025-2026), https://about.gitlab.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft's GitHub (including GitHub Actions, Dependabot, and GitHub Copilot) and Azure DevOps serve as GitLab's principal direct competitor across end-to-end DevSecOps and AI coding.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft bundles GitHub Copilot Enterprise at a steep discount into Microsoft 365 E5 renewals, then GitLab's dollar-based net retention rate (119% in Q3 FY27) will decline by at least 200 bps within 2 to 3 quarters.",
+      "source": "GitLab Form 10-K for FY2026 (filed March 17, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Atlassian competes with GitLab in source code management, CI/CD, and developer planning through Bitbucket paired with Jira and Confluence.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Atlassian accelerates enterprise migrations from Jira/Bitbucket Data Center to Atlassian Cloud with bundled Rovo AI workflows, then GitLab's mid-market Ultimate win rates against Atlassian stacks will drop within 2 quarters.",
+      "source": "GitLab Form 10-K for FY2026 (filed March 17, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FROG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JFrog competes with GitLab's integrated package registry and security scanning via JFrog Artifactory and its software supply-chain security platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JFrog wins enterprise consolidation mandates for multi-cloud binary and AI-model artifact management, then GitLab Ultimate upsells predicated on replacing point artifact repositories will slow within 3 quarters.",
+      "source": "GitLab Form 10-K for FY2026 (filed March 17, 2026) and industry competitive disclosures (2026), https://www.sec.gov/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture signed a Global Reseller Agreement with GitLab in September 2025 to resell and embed GitLab's DevSecOps platform into large-scale enterprise cloud and AI transformations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture slows enterprise IT modernization bookings in North America and EMEA, then GitLab's channel-sourced $100k+ ARR customer additions will decelerate within 2 quarters.",
+      "source": "GitLab & Accenture Global Reseller Agreement press release (September 2025), https://about.gitlab.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CGEMY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Capgemini and its subsidiary Sogeti act as a GitLab Select Partner providing global reselling and complex DevSecOps/GitLab Duo enterprise implementations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Capgemini expands EMEA regulated-industry DevSecOps delivery headcount, then GitLab's European enterprise Ultimate seat and Flex credit expansion will accelerate within 2 to 3 quarters.",
+      "source": "Sogeti / GitLab 2026 EMEA Partner Award & Partner Directory (2026), https://www.sogeti.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "IBM pairs GitLab Ultimate with IBM Cloud, IBM zSystems, and Red Hat OpenShift to target regulated hybrid-cloud enterprise software delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Red Hat OpenShift enterprise deployments slow due to hybrid-cloud budget scrutiny, then GitLab's joint mainframe and regulated-sector pipeline conversions will soften within 2 to 3 quarters.",
+      "source": "IBM & GitLab Alliance documentation (2025-2026), https://www.ibm.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Datadog provides native GitLab Source Code and CI Visibility integrations linking APM, error tracking, and test optimization directly to GitLab merge requests.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Datadog raises CI Visibility adoption among shared Fortune 500 accounts, then GitLab SaaS pipeline runner and Flex consumption usage among joint customers will increase within 2 quarters.",
+      "source": "Datadog GitLab Integration documentation (2025-2026), https://www.datadoghq.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow offers bi-directional DevOps Change Velocity and GitLab Spoke integrations automating change requests and production deployment approvals from GitLab pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow tightens ITSM governance mandates for AI-generated code deployments, then GitLab Ultimate compliance-tier attach rates among joint enterprise accounts will rise within 2 to 3 quarters.",
+      "source": "ServiceNow DevOps Integration & GitLab Spoke documentation (2025-2026), https://www.servicenow.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake supports native Git repository syncing with GitLab and official Snowflake CLI GitLab CI/CD components for deploying Snowpark and SQL workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake data-engineering teams standardize on Git-backed CI/CD for Snowpark pipelines, then GitLab's non-traditional data-persona seat and consumption adoption will grow within 2 to 3 quarters.",
+      "source": "Snowflake GitLab CI/CD component documentation (2025-2026), https://www.snowflake.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "NVIDIA uses GitLab (including GitLab Geo) to manage distributed global developer collaboration and software infrastructure across engineering teams.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA expands internal software and CUDA-stack engineering headcount, then GitLab's seat and Flex consumption expansion within semiconductor R&D accounts will increase within 2 quarters.",
+      "source": "GitLab Enterprise Customer Case Study / References (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lockheed Martin uses GitLab's end-to-end DevSecOps platform across aerospace and defense programs to automate security and scale software delivery.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If U.S. defense software modernization budgets face continuing-resolution delays, then GitLab's public-sector and defense prime contractor renewal/upsell cycles will lengthen within 1 to 2 quarters.",
+      "source": "GitLab Defense & Aerospace Customer Case Study (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Goldman Sachs uses GitLab to modernize its software development lifecycle, reduce build times, and accelerate developer velocity across banking applications.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If major Wall Street banks accelerate AI-assisted code generation, then GitLab Ultimate security and compliance governance seat expansion at Goldman Sachs and peer banks will rise within 2 quarters.",
+      "source": "GitLab Financial Services Customer Case Study (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "T-Mobile standardized on GitLab SaaS Premium as a unified DevOps platform for thousands of developers to replace fragmented toolchains.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile consolidates additional legacy telecom IT toolchains onto cloud DevSecOps, then GitLab could convert TMUS from Premium to Ultimate within 2 to 4 quarters.",
+      "source": "GitLab Customer Case Study & SEC filings (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Barclays adopted GitLab Ultimate and GitLab Duo across tens of thousands of engineers to modernize its core development toolchain and scale secure delivery.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Barclays achieves measurable onboarding and deployment velocity gains from GitLab Duo, then peer European tier-1 banks will accelerate GitLab Ultimate + Duo Agent Platform adoption within 2 to 4 quarters.",
+      "source": "GitLab Barclays Customer Case Study (2025-2026), https://about.gitlab.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "UBS engages in a multi-year strategic collaboration with GitLab to support its cloud migration and enterprise software engineering platform.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If UBS completes post-merger IT infrastructure consolidation ahead of schedule, then GitLab seat counts and consumption commitments at UBS may normalize or expand onto higher tiers within 3 quarters.",
+      "source": "GitLab & UBS Case Study (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Airbus uses GitLab's single-application CI/CD and DevSecOps platform to accelerate feature release cycles and maintain strict aerospace compliance tracking.",
+      "revenue_exposure": "<10% of GTLB revenue (no single customer >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If European aerospace and defense digital-twin software programs expand, then GitLab's self-managed and Dedicated deployments across Airbus suppliers will grow within 2 to 4 quarters.",
+      "source": "GitLab Airbus Customer Case Study (2025-2026), https://about.gitlab.com/",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "GitLab has no single customer accounting for 10% or more of total revenue (FY2026 Form 10-K, $955.2M FY26 revenue). Revenue is diversified across tens of thousands of customers, though increasingly anchored by large enterprises: as of Q3 FY27 (ended October 31, 2026), 1,643 customers generating >$100,000 in ARR accounted for 79% of total ARR, and Ultimate represented 61% of total ARR.",
+  "key_risks": [
+    "Intense competition from Microsoft GitHub (including GitHub Copilot bundling), Atlassian (Bitbucket/Jira), and native hyperscaler DevOps tools, alongside emerging AI-native coding tools.",
+    "Execution and financial predictability risk as GitLab transitions customers from traditional per-seat subscriptions to hybrid seat-plus-consumption models (GitLab Flex) and agentic AI workloads (GitLab Duo Agent Platform).",
+    "Dependence on third-party cloud infrastructure providers (notably Google Cloud and AWS) and third-party frontier LLM providers (such as Anthropic, Google Gemini, and Amazon Bedrock) for SaaS uptime, SLA compliance, and AI gross margins.",
+    "Rapidly evolving AI regulatory, intellectual property, and cybersecurity compliance requirements that could increase liability or slow enterprise adoption of autonomous coding agents."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:51:51",
+    "seconds": 90
+  }
+}

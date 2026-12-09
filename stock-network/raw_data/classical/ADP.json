@@ -1,28 +1,29 @@
 {
   "ticker": "ADP",
   "classical_view": "fairly valued",
-  "confidence": 0.6,
-  "summary": "ADP is a high-quality payroll/HCM compounder with 26.5% operating margin, 21% FCF margin and a 7% revenue CAGR. At 23.7x forward P/E and 18.5x EV/EBITDA, and a reverse DCF needing only 7.2% FCF growth, valuation looks reasonable. The DCF shows -19% downside, a modest gap.",
-  "business_model": "ADP sells payroll, HR, tax and benefits administration to employers of all sizes, plus PEO services. It earns recurring subscription fees and interest on client funds held.",
-  "profitability": "Gross margin 46.6% and operating margin 26.5% (25.0% in FY23), stable-to-up. ROIC is 64.2% (92.7th percentile) vs 8.32% WACC. DuPont is leverage-driven: 20.3% net margin x 0.35x turnover x 12.5x equity multiplier, as client-fund balances inflate assets and buybacks shrink equity; ROE of 89% should not be read literally.",
-  "growth": "3-year revenue CAGR is 6.8% (46.1st percentile), vs a software peer median of 16.6%. Revenue grew from $18.0B to $21.95B in three years and FCF from $3.64B to $4.78B. Demand is steady and only mildly cyclical (employment levels, interest rates).",
-  "balance_sheet": "Debt $5.27B vs $3.28B cash, net debt/EBITDA 0.29x, interest coverage 12.5x, current ratio 1.03x. Altman Z of 2.59 is not meaningful given client-fund balance sheet; the leverage figures show low financial risk.",
-  "cash_flow_quality": "FCF conversion is 105% of net income, capex is 3.1% of revenue and SBC just 1.1%. Piotroski F-score of 7 (76.8th percentile) is good.",
-  "valuation": "Forward P/E 23.7x vs 17.7x peers, EV/EBITDA 18.5x vs 25.1x, FCF yield 3.8%. DCF of $259.75 vs $320.06 (-18.8%), using 5.9% growth. The reverse DCF needs 7.2% FCF CAGR, plausible given history of 7% revenue and faster FCF growth, so there is little margin of safety but no obvious stretch.",
-  "moat": "Moat from scale, switching costs in payroll/compliance, and entrenched client relationships. It is wide and durable, though AI-enabled HCM entrants and PEO regulation are watchpoints.",
+  "confidence": 0.75,
+  "summary": "Automatic Data Processing is a premier compounder boasting a 64.2% ROIC (92.3rd percentile), 26.54% TTM operating margins, and 105.1% FCF conversion with minimal 1.1% SBC burden. Its 6.8% 3-year revenue CAGR and 10.2% EPS CAGR reflect durable, non-cyclical execution, backed by a Piotroski F-score of 7. However, at 28.06x trailing P/E and 18.58x EV/EBITDA, the reverse DCF prices in 7.3% annual FCF growth over 10 years and the 2-stage DCF shows -19.3% downside, leaving the stock fairly valued.",
+  "business_model": "ADP provides cloud-based Human Capital Management (HCM), payroll processing, tax compliance, benefits administration, and co-employment Professional Employer Organization (PEO) services to over 1.1 million businesses globally. It earns recurring per-employee-per-month subscription fees, transaction and PEO service fees, and high-margin interest income on client payroll funds held in float.",
+  "profitability": "Gross margin is 46.60% TTM (45.6th percentile vs 77.28% peer median, reflecting its PEO/service mix), while operating margin is an elite 26.54% TTM (80.7th percentile vs 12.29% peer median, up from 25.0% in FY23) and net margin is 20.33% TTM. ROIC of 64.2% (92.3rd percentile vs 14.79% peer median) vastly exceeds its 8.32% WACC, with ROE at 88.9% and ROA at 7.1%. DuPont reflects a 20.33% net margin, 0.3509x asset turnover, and a 12.4612x equity multiplier inflated by client-fund assets and liabilities.",
+  "growth": "Revenue compounded steadily at a 6.8% 3-year CAGR (49.4th percentile vs 14.47% peer median) from $18.01B in FY23 to $21.95B in FY26 and $22.26B TTM. EPS grew at a 10.2% 3-year CAGR and FCF rose from $3.64B in FY23 to $4.76B TTM, demonstrating highly resilient, low-cyclicality compounding.",
+  "balance_sheet": "ADP maintains a conservative corporate balance sheet with $5.27B total debt against $3.28B cash ($1.99B net debt), 0.29x net debt-to-EBITDA, and strong 12.52x interest coverage. Its 1.03x current ratio and 2.60 Altman Z-score reflect client-fund pass-through balances inflating total assets ($63.45B) rather than operational distress.",
+  "cash_flow_quality": "Cash flow quality is exceptional: TTM FCF of $4.76B represents 105.1% conversion of $4.53B net income, supported by low capex of $0.69B (3.1% of revenue). SBC is remarkably disciplined at $0.25B (1.1% of revenue), and the Piotroski F-score of 7 (74.4th percentile vs 6.0 peer median) confirms top-tier fundamental health.",
+  "valuation": "At 28.06x trailing P/E, 23.79x forward P/E (vs 18.39x peer median), 18.58x EV/EBITDA (56.9th percentile vs 19.84x peer median), and a 3.7% FCF yield (52.6th percentile vs 5.06% peer median), ADP commands a quality premium. The simple 2-stage DCF (5.9% 5-year growth, 8.32% WACC) yields $259.71/share (-19.3% downside vs $321.71), while the reverse DCF implies 7.3% annual FCF growth over 10 years—a plausible target given 6.8% revenue and 10.2% EPS growth, though offering limited margin of safety.",
+  "moat": "ADP possesses a wide economic moat built on extreme switching costs in mission-critical payroll and tax compliance (~92% client retention), unmatched multi-jurisdictional regulatory scale, and the cost advantage of its client-fund float engine. Its ability to serve both SMBs and 80% of the Fortune 500 across 140+ countries creates a durable barrier against cloud-native rivals.",
   "risks": [
-    "Lower interest rates reducing client-fund float income",
-    "Weakening employment levels",
-    "Competition from cloud HCM and AI-native vendors",
-    "Regulatory/tax compliance errors",
-    "Premium multiple relative to growth"
+    "Interest-rate cuts reducing high-margin client-fund float income",
+    "Macroeconomic employment slowdowns pressuring per-employee-per-month volumes",
+    "Valuation multiple compression given -19.3% simple DCF downside",
+    "Competition from cloud-native HCM peers like Workday and Gusto"
   ],
-  "bull_case": "Steady mid-to-high single digit growth with margin expansion and buybacks could compound FCF above 7%. ROIC of 64% shows an extremely efficient model.",
-  "bear_case": "Falling rates and softer hiring could cut float income and growth below the 7.2% priced in. The 12.5x equity multiplier means returns metrics overstate underlying strength.",
-  "verdict": "Quality is high and price roughly matches what the business can plausibly deliver, so fairly valued with limited margin of safety. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:48:08",
+  "bull_case": "ADP's 64.2% ROIC, 105.1% FCF conversion, and 1.1% SBC burden make it an elite compounder capable of sustaining 7%-10% FCF and EPS growth through AI workflow automation (ADP Assist/Lyric). Mission-critical switching costs protect pricing power and margin expansion.",
+  "bear_case": "Trading at 28.06x trailing P/E and 23.79x forward P/E with -19.3% DCF downside, the market already prices in 7.3% annual FCF growth for a decade. Lower interest rates on client float or softer labor markets could cap growth below implied expectations.",
+  "verdict": "ADP is fairly valued on classical fundamentals, as its elite 64.2% ROIC and 105.1% FCF conversion justify a quality multiple, while the 7.3% implied 10-year FCF growth leaves little margin of safety. This is strictly classical fundamental analysis and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:41:43",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:50:40"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:11:51",
+    "seconds": 70,
+    "batch": 28
   }
 }

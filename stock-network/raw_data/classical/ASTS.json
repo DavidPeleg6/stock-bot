@@ -1,28 +1,29 @@
 {
   "ticker": "ASTS",
   "classical_view": "overvalued",
-  "confidence": 0.75,
-  "summary": "AST SpaceMobile is a pre-commercial satellite company: TTM revenue is only $0.14B while operating loss is $0.56B and FCF is -$1.89B on $1.64B of capex. At an $11.2B market cap and $12.5B EV it trades at 87.6x EV/sales with no earnings or FCF base for a DCF. Valuation rests entirely on future constellation economics.",
-  "business_model": "AST SpaceMobile is building a space-based cellular broadband network of large low-earth-orbit satellites that connect directly to standard smartphones, selling wholesale capacity to mobile network operators and government customers. Revenue so far is small and comes from early commercial and government contracts and gateway equipment sales.",
-  "profitability": "TTM gross margin is 37.1% (down from 50.3% in 2025) while operating margin is -393% and net margin -440%. ROIC is -14.6% against an 11.66% WACC, and ROE is -36.4%. The margin_trend reads 'expanding' only because losses relative to revenue are narrowing from extreme levels; absolute losses are growing.",
-  "growth": "Revenue went from near zero to $0.07B in 2025 and $0.14B TTM (3y CAGR 72.5%), off a tiny base. Operating loss widened from $0.15B in 2022 to $0.56B TTM. Future growth depends on launching and commercializing the constellation, which is binary and capital-intensive.",
-  "balance_sheet": "Cash is $2.8B against $4.12B of debt, with total equity of $1.73B and a current ratio of 13.65x. Interest coverage is -5.69x and Altman Z is 1.42, which indicates stress (though the Z-score is not designed for pre-revenue companies). Net debt/EBITDA is not meaningful with negative EBITDA.",
-  "cash_flow_quality": "TTM FCF is -$1.89B, mostly capex of $1.64B for satellites and launches. SBC is $0.19B, or 130% of revenue, an extreme dilution driver. The F-score is 4 (11.7th percentile).",
-  "valuation": "EV/sales of 87.6x compares with a 4.61x peer median, and P/E, EV/EBITDA and FCF-based DCF are unavailable (no positive FCF base). FCF yield is -16.9%, so the equity depends on far larger future revenue and the cash needed to get there, which needs ongoing financing. Even if the network works, current EV already capitalises substantial success.",
-  "moat": "Potential moat comes from spectrum access agreements, patents, large phased-array satellite designs and carrier partnerships. It is unproven at scale and faces competition from other direct-to-device providers with deeper resources. Durability is uncertain until service launches broadly.",
+  "confidence": 0.78,
+  "summary": "AST SpaceMobile is transitioning from a pre-revenue satellite developer to early commercial operations, growing TTM revenue to $0.14B (72.5% 3-year CAGR) backed by over 60 mobile network operator partnerships. Despite strong top-line percentage growth, classical fundamentals are deeply distressed, with -$0.56B TTM operating income, -$1.89B FCF burn, and $4.12B in debt against $2.80B in cash. At 85.47x EV/Sales ($12.2B EV) with negative FCF and an Altman Z-score of 1.38, the valuation cannot be supported on current fundamentals.",
+  "business_model": "AST SpaceMobile builds and launches Low Earth Orbit (LEO) satellites equipped with massive phased-array antennas to deliver 4G/5G cellular broadband directly to standard, unmodified smartphones. It operates a wholesale, revenue-sharing model with mobile network operators (including AT&T, Verizon, Vodafone, and Rakuten) rather than selling directly to consumers, supplemented by government and defense contracts. Commercial monetization is still in its infancy as the Block 2 BlueBird constellation scales.",
+  "profitability": "TTM gross margin was 37.05% (30.9th percentile vs. 44.99% peer median), while TTM operating margin (-393.34%, 0.4th percentile) and net margin (-439.71%) remain deeply negative despite narrowing from 2024's -5494.8% operating margin on negligible sales. ROIC is -14.6% (6.9th percentile vs. 10.87% peer median), far below its 11.61% WACC. DuPont metrics reflect heavy capital intensity and losses, with a -439.71% net margin, 0.02x asset turnover, and a 3.92x equity multiplier.",
+  "growth": "Revenue grew at a 72.5% 3-year CAGR (96.4th percentile vs. 4.97% peer median), rising from $0.01B in 2022 to $0.07B in 2025 and $0.14B TTM. However, operating losses widened from -$0.15B in 2022 to -$0.56B TTM, and annual FCF deteriorated from -$0.21B to -$1.89B TTM as satellite manufacturing and launch spending accelerated. Long-term growth durability hinges on constellation execution and MNO subscriber uptake.",
+  "balance_sheet": "ASTS holds $2.80B in cash and a 13.65x current ratio, providing near-term liquidity, but carries $4.12B in total debt ($1.32B net debt) on $1.73B of equity. Interest coverage is -5.69x due to operating losses. Its Altman Z-score of 1.38 sits in the distress zone (<1.8), highlighting reliance on capital markets while cash burn remains elevated.",
+  "cash_flow_quality": "Cash flow quality is poor, with -$1.89B TTM FCF driven by $1.64B in capex (1147.1% of revenue) for satellite construction and launches. Stock-based compensation is $0.19B TTM, or 130.4% of revenue, creating significant dilution alongside debt financing. A Piotroski F-score of 4 (13.1st percentile vs. 6.0 peer median) confirms weak fundamental momentum.",
+  "valuation": "At $27.18 ($10.9B market cap, $12.2B EV), ASTS trades at 85.47x EV/Sales versus the Communication Equipment peer median of 3.16x, with a -17.3% FCF yield (5.3rd percentile vs. 2.64% peer median). Both the 2-stage DCF and reverse DCF are unavailable because there is no positive FCF base, and earnings/EBITDA multiples are negative. The valuation relies entirely on future constellation cash flows rather than verifiable current fundamentals.",
+  "moat": "ASTS's primary advantage is its patented large-aperture LEO phased-array technology capable of connecting directly to unmodified terrestrial handsets, paired with shared MNO spectrum access. Its partner-first ecosystem of over 60 MNOs covering more than 3 billion subscribers creates a formidable distribution moat if technical performance scales. However, until the full constellation is operational and unit economics are proven, its moat remains nascent and capital-intensive.",
   "risks": [
-    "Launch, deployment and technical execution risk",
-    "Ongoing cash burn (-$1.89B TTM FCF) and dilution",
-    "Regulatory and spectrum uncertainty",
-    "Competition from other direct-to-cell providers",
-    "Debt of $4.12B with negative interest coverage"
+    "Massive ongoing cash burn (-$1.89B TTM FCF) and $1.64B capex require continued external financing or dilution.",
+    "High leverage ($4.12B debt), negative interest coverage (-5.69x), and Altman Z of 1.38 elevate balance-sheet risk.",
+    "Extreme valuation of 85.47x EV/Sales leaves zero fundamental cushion for launch delays or technical setbacks.",
+    "Severe SBC dilution at 130.4% of TTM revenue."
   ],
-  "bull_case": "Successful commercial service with major carriers could create a large wholesale revenue stream with high incremental margin. Strong government and carrier demand could support rapid revenue scaling from the $0.14B base.",
-  "bear_case": "Delays or technical problems would extend cash burn and force further dilution or debt. At 87.6x EV/sales the price leaves no margin for error.",
-  "verdict": "Classical analysis rates ASTS overvalued because $12.5B of EV is supported by negative earnings and FCF and a binary execution path, though high uncertainty limits precision. This is fundamentals only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:48:25",
+  "bull_case": "Successful deployment of the Block 2 BlueBird constellation could unlock high-margin wholesale revenue sharing across 60+ global MNO partners and $1.30B in contracted backlog. Once satellites are in orbit, capex intensity should eventually moderate, allowing operating leverage to convert cellular broadband demand into positive FCF.",
+  "bear_case": "With -$1.89B in TTM FCF burn, $4.12B of debt, and 130.4% SBC-to-revenue, further launch delays or higher-than-expected constellation maintenance capex could force dilutive equity raises. Paying 85.47x sales for a business with negative gross-to-operating economics leaves investors exposed to severe multiple compression.",
+  "verdict": "From a classical fundamental standpoint, ASTS is overvalued because its $12.2B enterprise value prices in flawless execution while current financials show -$1.89B FCF burn, $4.12B in debt, and no positive earnings or DCF anchor. This is classical fundamental analysis only and explicitly ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:41:58",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:05"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:12:17",
+    "seconds": 63,
+    "batch": 30
   }
 }

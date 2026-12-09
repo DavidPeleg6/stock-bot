@@ -1,28 +1,29 @@
 {
   "ticker": "RNECY",
   "classical_view": "fairly valued",
-  "confidence": 0.4,
-  "summary": "Renesas is a Japanese embedded-semiconductor maker at 5.1x EV/EBITDA and 8.1% FCF yield with 19% ROIC, but the TTM figures look inconsistent with the annual history. TTM operating margin of 52% and net margin of 38% compare with 15.2% and -3.9% in FY25, so earnings-based ratios are unreliable. Revenue has shrunk at a 4.2% 3-year CAGR and margins contracted.",
-  "business_model": "Designs microcontrollers, analog, power and SoC chips mainly for automotive and industrial customers, plus IoT and infrastructure. Revenue comes from long design-in cycles; customers are automakers and industrial OEMs.",
-  "profitability": "Annual operating margin fell from 28.3% (FY22) to 15.2% (FY25); the TTM 52.0% operating margin and 38.3% net margin are not credible against that trend and probably reflect a data or currency-conversion artifact, so rely on FY and FCF figures. ROIC of 19.0% and ROE of 20.9% are reported but share the same distortion. Gross margin is steady at about 57-59%.",
-  "growth": "Revenue declined from $9.34B (FY22) to $8.22B (FY25); TTM $9.87B may partly reflect the yen conversion. FCF has held up ($1.99B FY25, $2.57B TTM). The business is cyclical, with auto and industrial destocking driving the decline.",
-  "balance_sheet": "Debt $7.01B vs cash $4.2B, net debt/EBITDA 0.41x, interest coverage 6.98x, current ratio 1.49x and equity $18.04B. Altman Z of 3.24 is in the safe zone. Leverage is moderate.",
-  "cash_flow_quality": "TTM FCF of $2.57B is 26.0% of revenue, but FCF conversion of 0.68x versus the (suspect) TTM net income is not interpretable. Capex is modest at 8% of revenue and SBC 2.3%. Piotroski F is weak at 4.",
-  "valuation": "P/E 8.4x and EV/EBITDA 5.1x (peer 22.8x) are flattered by the questionable TTM earnings; the more reliable P/FCF is 12.4x (FCF yield 8.1%, 87th percentile). DCF value is $9.30 vs $8.69 (+7.0%), and the reverse DCF needs only 1.85% FCF growth, undemanding for a cyclical business with shrinking revenue. Data gaps (JPY conversion) lower confidence.",
-  "moat": "Broad MCU/analog portfolio with long qualification cycles in automotive creates sticky design wins. Competitors in MCUs and analog (NXP, Infineon, TI) are strong and the moat is moderate.",
+  "confidence": 0.6,
+  "summary": "Renesas appears optically cheap at 5.02x EV/EBITDA and 8.29x TTM P/E against semiconductor peer medians of 20.94x EV/EBITDA, backed by a low-leverage balance sheet (0.41x net debt/EBITDA). However, annual revenue shrank at a -4.2% 3-year CAGR, annual operating margins contracted from 28.3% in 2022 to 15.2% in 2025 (with a -$0.32B net loss in 2025), and its Piotroski F-Score is a weak 4. Because TTM margins (52.03% operating) look distorted relative to annual results and the crude DCF shows just +8.9% upside, the stock is fairly valued.",
+  "business_model": "Renesas Electronics designs and manufactures automotive microcontrollers (MCUs), system-on-chips (SoCs), and analog/power management semiconductors, supplemented by Altium electronic design automation software. It sells primarily to automotive OEMs, Tier-1 suppliers, and industrial/IoT customers, bundling chips into validated 'Winning Combos' reference designs. Financial statements are reported in JPY and converted to USD at 0.006206 USD/JPY.",
+  "profitability": "Annual operating margin contracted steadily from 28.3% in 2022 to 15.2% in 2025 (with net margin falling from 17.1% to -3.9%), whereas TTM figures show an anomalous jump to 58.81% gross, 52.03% operating (97.9th percentile), and 38.26% net margin, likely reflecting one-off items or TTM reporting distortion. Reported TTM ROIC is 19.0% (69.1st percentile, above the 10.02% WACC and 10.51% peer median), with ROE at 20.9% and ROA at 12.9%. DuPont decomposition shows TTM ROE is overwhelmingly driven by the elevated 38.26% net margin, paired with low asset turnover (0.34x) and conservative 1.62x leverage.",
+  "growth": "Revenue contracted at a -4.2% 3-year CAGR (10.3rd percentile, worse than the -1.28% peer median), declining from $9.31B in 2022 to $8.20B in 2025 before reaching $9.84B TTM. Annual net income fell from $2.09B in 2023 to -$0.32B in 2025, though FCF remained resilient at $1.98B in 2025 and $2.56B TTM. Semiconductor cyclicality in automotive and industrial demand creates high uncertainty around whether TTM earnings are sustainable.",
+  "balance_sheet": "The balance sheet is solid, with $6.99B in total debt against $4.19B in cash ($2.80B net debt) and $17.99B in equity, yielding low net debt/EBITDA of 0.41x and 6.98x interest coverage. Liquidity is healthy with a 1.49 current ratio. An Altman Z-score of 3.21 places the company comfortably in the safe zone above 2.99.",
+  "cash_flow_quality": "TTM FCF conversion is 68.0% ($2.56B FCF vs $3.77B net income), just under the 70% threshold, though FCF exceeded net income across FY2022-2025. SBC is modest at $0.23B (2.3% of revenue) and capex intensity is 8.0% ($0.79B TTM). However, a Piotroski F-Score of 4 (13.1st percentile vs 6.0 peer median) signals deteriorating annual operational and profitability trends.",
+  "valuation": "RNECY trades at 8.29x TTM P/E, 5.02x EV/EBITDA (5.2nd percentile vs 20.94x peer median), 3.46x EV/Sales (vs 5.97x peer median), and 12.19x P/FCF (8.2% FCF yield vs 1.57% peer median). Yet the simple 2-stage DCF (10.02% WACC, 2.50% 5-year growth) estimates $9.30/share (+8.9% upside vs $8.54), and cyclical semi TTM multiples cannot be taken at face value given the divergence from FY2025's net loss. Reverse DCF implies 1.64% 10-year FCF growth, which looks reasonable but uncompelling until top-line contraction reverses.",
+  "moat": "Renesas's moat rests on high switching costs in safety-critical automotive MCUs and SoCs, where multi-year ISO 26262 qualification cycles and zero-defect standards create steep barriers to entry. Its 'Winning Combos' bundling of MCUs, analog/power ICs, and Altium EDA software deepens architectural lock-in across vehicle generations.",
   "risks": [
-    "TTM figures inconsistent with annual history and FX conversion",
-    "Auto and industrial cyclical downturn",
-    "Declining revenue and contracted margins since FY22",
-    "Yen currency translation effects",
-    "Weak Piotroski score (4)"
+    "Shrinking 3-year revenue (-4.2% CAGR) and cyclical automotive/industrial demand weakness",
+    "Sharp divergence between FY2025 net loss (-$0.32B) and TTM net income ($3.77B) signaling earnings volatility",
+    "Weak Piotroski F-Score (4) and sub-70% TTM FCF conversion (68.0%)",
+    "Integration and execution risk from M&A-driven expansion"
   ],
-  "bull_case": "Cycle recovery restores margins toward the FY22-23 levels of 27-28% on $9B+ revenue, making the 8% FCF yield look cheap. Low expectations (1.85% implied growth) leave room for upside.",
-  "bear_case": "If the TTM profit figures are an artifact and underlying operating margin is nearer 15%, earnings multiples are far higher than shown. Further auto weakness would reduce revenue again.",
-  "verdict": "FCF-based valuation looks roughly fair to modestly cheap (DCF +7%), but the inconsistent TTM profit data prevents a stronger call, so fairly valued with low confidence. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:48:17",
+  "bull_case": "At 5.02x EV/EBITDA and an 8.2% FCF yield with only 0.41x net debt/EBITDA, Renesas is priced for minimal growth (1.64% implied 10-year FCF CAGR in reverse DCF). Rising semiconductor content per vehicle and sticky 'Winning Combos' design wins could drive a strong cyclical recovery.",
+  "bear_case": "Annual operating margins compressed from 28.3% in 2022 to 15.2% in 2025 alongside -4.2% revenue contraction and a weak F-Score of 4. If TTM profitability proves to be a non-recurring anomaly rather than a sustainable inflection, the stock's +8.9% DCF upside offers little margin of safety.",
+  "verdict": "RNECY is fairly valued on classical fundamentals, as optically cheap TTM multiples and a clean balance sheet are offset by -4.2% 3-year revenue contraction, a Piotroski F-Score of 4, and only +8.9% DCF upside. This is a classical fundamental analysis only and explicitly ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:41:51",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:08"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:12:24",
+    "seconds": 72,
+    "batch": 29
   }
 }

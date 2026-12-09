@@ -1,0 +1,304 @@
+{
+  "ticker": "DBX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides public cloud storage and regional compute/delivery for less than 10% of Dropbox user data across the US, Australia, Europe, and Japan.",
+      "revenue_exposure": "unknown (immaterial share of AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS raises regional storage or data egress pricing by >10% or suffers a multi-day regional outage in Japan/Europe/Australia, then Dropbox's gross margin will compress by 20-50 bps or experience regional SLA disruptions within 1-2 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft OneDrive, SharePoint, and Microsoft 365 compete directly with Dropbox in cloud storage and enterprise content collaboration via bundled suite pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft further bundles advanced AI search and unlimited OneDrive storage into core Microsoft 365 E3/E5 tiers at zero incremental cost, then Dropbox's net new paying user additions and ARPU growth will decelerate within 2-4 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Dropbox for Microsoft Copilot (launched late 2026) and Teams/Outlook/SharePoint connectors allow enterprise users to query and save Dropbox content inside M365 workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Dropbox for Microsoft Copilot exceeds 20% of shared M365-Dropbox team seats, then Dropbox Business team retention will improve by 100-200 bps within 4 quarters.",
+      "source": "Dropbox & Microsoft product announcements (late 2026), https://www.dropbox.com/ & https://www.microsoft.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Drive and Google Workspace compete directly with Dropbox in consumer and enterprise cloud file storage, syncing, and collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google aggressively discounts Google Workspace storage tiers or deepens Gemini Workspace bundling for SMBs, then Dropbox's self-serve paying user conversion rate will decline within 2-4 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Dropbox integrates with Google Workspace and Google Gemini Spark (mid-2026) for AI workflows, while relying on the Google Play Store for Android app distribution and in-app billing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Play Store increases mobile subscription fee enforcement or changes in-app billing rules, then Dropbox's mobile subscriber acquisition cost and gross margin will be negatively impacted within 2 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026) & Gemini Spark integration coverage (mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple iCloud competes directly with Dropbox in consumer and prosumer cloud file storage and device backup across macOS and iOS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple increases default free or entry-level iCloud+ storage quotas across iOS/macOS devices, then Dropbox's consumer individual plan churn will rise within 2-4 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Apple App Store distributes Dropbox iOS applications and collects in-app purchase fees on mobile subscriptions billed through Apple's platform.",
+      "revenue_exposure": "unknown (immaterial share of AAPL Services revenue)",
+      "strength": "moderate",
+      "hypothesis": "If a higher share of Dropbox users subscribe via iOS in-app purchases rather than direct web checkout, then Dropbox's cost of revenue will rise and operating margins will compress within 2-3 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BOX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Box competes with Dropbox in cloud content management and storage, particularly for large enterprise deployments and regulated workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Box wins incremental Fortune 500 enterprise content management displacements on AI governance features, then Dropbox's large-team enterprise seat expansion will slow within 2-4 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe Sign competes directly with Dropbox Sign in electronic signatures, while Adobe Creative Cloud and Acrobat also integrate with Dropbox storage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adobe bundles Adobe Sign more aggressively into Creative Cloud and Acrobat enterprise renewals, then Dropbox Sign attach rates among creative and SMB customers will decline within 2-4 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DOCU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "DocuSign is a primary competitor to Dropbox Sign in the standalone and workflow-embedded electronic signature market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DocuSign launches lower-priced SMB agreement tiers targeting self-serve users, then Dropbox Sign standalone ARR growth will decelerate within 2-3 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Atlassian competes with Dropbox in team content collaboration, while also integrating with Dropbox Dash to index Jira issues and Confluence wikis.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Atlassian restricts third-party API indexing access for Jira/Confluence in favor of Atlassian Rovo, then Dropbox Dash enterprise search utility for engineering teams will degrade within 2 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026) & Dropbox Dash documentation",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce (via Slack) competes with Dropbox in content collaboration, while Dropbox Dash integrates with Slack and Salesforce CRM to surface messages and account context.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce restricts Slack message indexing or raises Slack API access fees for third-party AI search tools, then Dropbox Dash adoption among Slack-centric teams will slow within 2 quarters.",
+      "source": "Dropbox Form 10-K for FY2025 (filed Feb 20, 2026) & Slack App Directory",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Dropbox leverages NVIDIA AI Foundry, NVIDIA AI Enterprise software, and accelerated computing to power Dropbox AI and Dropbox Dash enterprise search.",
+      "revenue_exposure": "unknown (immaterial share of NVDA revenue)",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA GPU/AI Enterprise inference costs or supply lead times tighten significantly, then Dropbox's gross margin expansion from AI features will be delayed by 2-3 quarters.",
+      "source": "NVIDIA & Dropbox strategic AI collaboration disclosures, https://www.nvidia.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Western Digital supplies high-capacity Ultrastar Data Center SMR/UltraSMR hard drives that form a core part of Dropbox's ~90% SMR Magic Pocket storage fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Western Digital experiences capacity constraints or price increases >10% on high-capacity UltraSMR HDDs, then Dropbox's data center CapEx per exabyte will increase within 2-4 quarters.",
+      "source": "Western Digital & Dropbox Tech Blog (Magic Pocket SMR architecture), https://www.westerndigital.com/ & https://dropbox.tech/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Seagate Technology supplies mass-capacity Exos and SMR-enabled enterprise hard drives deployed across Dropbox's Magic Pocket custom storage clusters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Seagate delays next-generation high-capacity HDD qualification or raises enterprise drive pricing, then Dropbox's storage infrastructure refresh cycle will lengthen by 1-2 quarters.",
+      "source": "Seagate case study & Dropbox Tech Blog, https://www.seagate.com/ & https://dropbox.tech/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMCI",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supermicro supplies high-density server chassis and custom storage node hardware for Dropbox's Magic Pocket data center deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Supermicro experiences component bottlenecks or supply-chain delays on storage server chassis, then Dropbox's custom data center capacity expansion will slip by 1-2 quarters.",
+      "source": "Dropbox Tech Blog & industry hardware architecture disclosures, https://dropbox.tech/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Hewlett Packard Enterprise has supplied custom server hardware infrastructure for Dropbox's data centers and collaborated on joint enterprise go-to-market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dropbox shifts a greater share of DBX Agent Cloud / Tigris Data compute buildouts toward white-box ODMs over HPE, then HPE's server revenue from Dropbox will decline within 2-4 quarters.",
+      "source": "Business Insider infrastructure partnership reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Equinix provides carrier-neutral colocation PoPs and Equinix Fabric interconnection so Dropbox can peer directly with ISPs and enterprise networks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix raises cross-connect and colocation power renewal rates by >8% across key US/EU hubs, then Dropbox's network infrastructure operating expenses will rise within 2-4 quarters.",
+      "source": "Dropbox network architecture disclosures & Equinix ecosystem docs, https://www.dropbox.com/ & https://www.equinix.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Digital Realty leases wholesale and colocation data center space housing Dropbox's Magic Pocket metadata, block, and storage servers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Digital Realty faces power-capacity constraints or raises wholesale lease renewal rates in Northern Virginia, California, or Oregon, then Dropbox's data center lease obligations will increase within 2-4 quarters.",
+      "source": "Dropbox compliance & colocation disclosures and Form 10-K (filed Feb 20, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "American Tower (via CoreSite) provides leased third-party colocation data center facilities for Dropbox's physical server infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CoreSite facilities experience power or cooling outages at Dropbox-leased sites, then Dropbox's Magic Pocket availability or regional latency could be disrupted until traffic fails over.",
+      "source": "Dropbox compliance & colocation disclosures, https://www.dropbox.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "SoftBank Commerce & Service acts as a primary distributor and reseller of Dropbox for Business across the Japanese enterprise market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SoftBank shifts Japanese enterprise ICT sales incentives toward competing cloud storage bundles, then Dropbox's Japan ARR growth will decelerate within 2-4 quarters.",
+      "source": "Dropbox & SoftBank distribution partnership announcements, https://www.dropbox.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Lenovo bundles Dropbox Cloud Storage promotional trials (100 GB for 90 days) and upgrade pathways across Lenovo, NEC, Medion, and Motorola devices.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lenovo terminates or replaces the Dropbox pre-load/trial bundle with a competing cloud provider, then Dropbox's top-of-funnel consumer trial activations will dip modestly within 2 quarters.",
+      "source": "Lenovo & Dropbox Cloud Storage partnership pages, https://www.lenovo.com/ & https://www.dropbox.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Okta provides enterprise Single Sign-On (SSO), MFA, and automated user lifecycle provisioning integrations for Dropbox Business customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Okta experiences major identity-service outages or security breaches affecting SSO integrations, then enterprise adoption and daily active usage of Dropbox Business will face friction within 1 quarter.",
+      "source": "Okta & Dropbox integration documentation, https://www.okta.com/ & https://www.dropbox.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zoom integrates with Dropbox Dash via OAuth to ingest and index meeting transcripts, chat logs, and metadata for unified AI search.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Zoom restricts third-party AI indexing of meeting transcripts to favor Zoom AI Companion, then Dropbox Dash's cross-app meeting search value will diminish within 2 quarters.",
+      "source": "Dropbox Dash Zoom integration documentation, https://www.dropbox.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW acts as a multi-brand IT channel reseller distributing Dropbox Business subscriptions to corporate, education, and public-sector clients.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CDW expands Dropbox Dash enterprise enablement programs across its mid-market customer base, then Dropbox's channel-sourced Teams ARR will accelerate within 3-4 quarters.",
+      "source": "IT channel reseller disclosures",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Blackstone Credit & Insurance is lead arranger and primary lender on Dropbox's $2.7 billion secured term loan facility ($2.0B Dec 2024 + $700M Sep 2025 upsize due 2029/2030).",
+      "revenue_exposure": "unknown (immaterial share of BX credit AUM/fee revenue)",
+      "strength": "strong",
+      "hypothesis": "If benchmark interest rates remain elevated or Dropbox's free cash flow declines sharply, then debt service on the Blackstone-led $2.7B term loan will constrain share repurchases and M&A capacity within 2-4 quarters.",
+      "source": "Dropbox Form 8-K / Form 10-K filings (Dec 2024 & Sep 2025 credit agreement disclosures)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Dropbox's FY2025 Form 10-K (filed Feb 20, 2026), no single customer accounted for more than 1% of total revenue ($2.521 billion in FY2025; $2.555 billion ARR and 18.20 million paying users as of Q3 2026). Revenue is highly diversified across self-serve individuals, SMBs, and Fortune 100 enterprises.",
+  "key_risks": [
+    "Intense competition from bundled tech giants (MSFT OneDrive/M365, GOOGL Drive/Workspace, AAPL iCloud) and enterprise/e-signature rivals (BOX, ADBE, DOCU) pressuring mature core FSS growth (FY2025 revenue -1.1% YoY; Q3 2026 revenue +0.5% YoY).",
+    "Execution and capital-allocation risk in the AI pivot, including the $350M cash acquisition of Tigris Data, DBX Agent Cloud buildout, FormSwift sunset headwinds, and a 9% workforce reduction (~$30M restructuring charge).",
+    "Substantial leverage from the $2.7B Blackstone-led secured term loan facility ($2.0B Dec 2024 + $700M Sep 2025 upsize due 2029/2030) used to fund buybacks and settle 2026 convertible notes.",
+    "Hybrid infrastructure concentration in leased third-party colocation facilities (DLR, EQIX, AMT/CoreSite) and AWS (<10% of storage), plus exposure to mobile app store fees (AAPL, GOOGL) and payment processor terms."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:50:26",
+    "seconds": 110
+  }
+}

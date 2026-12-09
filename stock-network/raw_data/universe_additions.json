@@ -348,7 +348,6 @@
     "PUBGY",
     "TU",
     "DXC",
-    "DV",
     "KVYO",
     "RBLX",
     "GTM",
@@ -911,6 +910,26 @@
           "THLLY"
         ],
         "excluded": []
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Stocky wave 3 (Claude Code orchestrated; 12 Haiku U1-U5 auditors + 5 Haiku skeptics, audited 2026-12-09; DP-authorized; record viewer/wave3_audit.json)",
+      "tickers": [
+        "PH"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Stocky retirement",
+      "tickers": [],
+      "removed": [
+        "DV",
+        "PH"
+      ],
+      "removed_reason": {
+        "DV": "last OHLCV bar 2026-11-27",
+        "PH": "no OHLCV file, no fundamentals file"
       }
     }
   ]

@@ -18,7 +18,8 @@ for _s in (sys.stdout, sys.stderr):
     except Exception:
         pass
 
-SIGNALS = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "target_revision"]
+SIGNALS = ["analyst_upside", "momentum_12_1", "customer_spillover", "quality", "llm_conviction", "target_revision",
+           "forecast_gap", "ripple_residual"]   # v6 (2026-12-09): forecast ledger gap + ripple residual, 0 when missing
 
 DEFAULT_CONFIG = {
     "version": 1,

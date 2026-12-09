@@ -1,0 +1,294 @@
+{
+  "ticker": "NTSK",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Netskope hosts portions of its data security backend on Google Cloud Platform and uses Google Cloud TPUs and Vertex AI to power inline Netskope One AI Guardrails.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud experiences a major regional outage or TPU capacity bottleneck, then Netskope One AI Guardrails latency will degrade and SLA credits or churn risk will rise within 1-2 quarters.",
+      "source": "Netskope Form S-1/10-K SEC Filings (2025-2026); Netskope & Google Cloud AI Guardrails Press Release (April 2026), https://www.netskope.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Netskope relies on AWS for third-party cloud infrastructure hosting and integrates Netskope One SSE and AI Guardrails with AWS Cloud WAN, Amazon VPC SSE Connect, and Amazon Bedrock AgentCore.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS changes AWS Marketplace fee structures or prioritizes native AWS network security over third-party SSE, then Netskope's AWS-sourced enterprise deal velocity will slow within 2 quarters.",
+      "source": "Netskope Form S-1/10-K SEC Filings (2025-2026); Netskope AWS re:Invent Announcement (December 2026), https://www.netskope.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope integrates with Microsoft Entra ID, Microsoft Defender, and Microsoft Purview (GA late 2025) for unified identity and data protection while also utilizing Azure for cloud hosting.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles native Purview and Entra SSE capabilities more aggressively into M365 E5 licenses, then Netskope's standalone CASB/DLP win rates in Microsoft-centric enterprises will decline within 2-4 quarters.",
+      "source": "Netskope Form S-1/10-K SEC Filings (2025-2026); Netskope Microsoft Purview GA Announcement (Late 2025), https://www.netskope.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Netskope houses NewEdge private security cloud Points of Presence inside Equinix carrier-neutral data centers and uses Equinix Fabric for low-latency peering and enterprise interconnects.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix raises colocation power and interconnection pricing in tier-1 metros, then Netskope's cost of revenue and NewEdge gross margin will face compression within 2-3 quarters.",
+      "source": "Netskope Form S-1/10-K SEC Filings (2025-2026); Netskope NewEdge Network Documentation, https://www.netskope.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Netskope leverages Digital Realty carrier-neutral data center facilities to host NewEdge edge compute PoPs and establish direct enterprise network peering.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty suffers power or connectivity disruptions at major hub facilities, then Netskope will reroute NewEdge traffic to backup PoPs, risking localized latency spikes within 1 quarter.",
+      "source": "Netskope NewEdge Architecture & Digital Realty Interconnection Guides (2025-2026), https://www.digitalrealty.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LUMN",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Lumen provides high-capacity fiber transit and Network-as-a-Service (NaaS) connectivity linking enterprise WAN traffic into Netskope NewEdge data center hubs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumen expands NaaS enterprise adoption for SASE on-ramps, then Netskope branch-to-NewEdge onboarding times and joint enterprise deployments will accelerate within 2 quarters.",
+      "source": "Lumen & Netskope NewEdge Ecosystem Materials (2025-2026), https://www.lumen.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope and CrowdStrike maintain a Zero Trust technology alliance integrating CrowdStrike Falcon endpoint ZTA scores and threat telemetry into Netskope One SSE access policies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CrowdStrike Falcon expands market share among Fortune 500 endpoints, then Netskope will see higher attach rates in joint best-of-breed Zero Trust RFPs against single-vendor rivals within 2 quarters.",
+      "source": "CrowdStrike & Netskope Zero Trust Alliance Documentation (2025-2026), https://www.crowdstrike.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope integrates with Okta Workforce Identity Cloud to enforce identity-centric SASE policies and step-up access controls based on real-time user risk signals.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Okta loses enterprise identity share to Microsoft Entra ID, then Netskope's joint best-of-breed SASE pipeline with Okta will contract within 2-4 quarters.",
+      "source": "Okta & Netskope Strategic Alliance Documentation (2025-2026), https://www.okta.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "S",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope integrates bi-directionally with SentinelOne XDR via Cloud Exchange to share Indicators of Compromise, user risk scores, and automated threat blocks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SentinelOne gains mid-market and enterprise XDR share, then joint Cloud Exchange integrations will drive incremental Netskope SSE pipeline within 2-3 quarters.",
+      "source": "SentinelOne & Netskope Technology Partnership Overview (2025-2026), https://www.sentinelone.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope provides a Service Graph Connector for ServiceNow to sync client, asset, and private app data into the ServiceNow CMDB and automate security incident workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow Security Operations adoption accelerates in large enterprises, then Netskope's enterprise retention and multi-product expansion rates will improve within 2-3 quarters.",
+      "source": "ServiceNow Store & Netskope Integration Documentation (2025-2026), https://www.servicenow.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope Data Security Posture Management (DSPM) connects directly to Snowflake data warehouses to discover, classify, and protect sensitive enterprise data.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise sensitive data migration to Snowflake accelerates, then attach rates for Netskope DSPM and Skylight AI security modules will increase within 2 quarters.",
+      "source": "Netskope DSPM Snowflake Integration Documentation (2025-2026), https://www.netskope.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope streams web traffic, DLP, and user behavior alert logs via Cloud Exchange into Datadog Cloud SIEM for unified threat detection and observability.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Datadog Cloud SIEM wins more SOC consolidation deals, then joint log-streaming deployments with Netskope will rise within 2 quarters.",
+      "source": "Datadog & Netskope Integration Documentation (2025-2026), https://www.datadoghq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WIT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Wipro is a Platinum GSI partner and 2026 Netskope GSI Strategic Partner of the Year delivering managed SASE, ZTNA, and AI-driven cloud security transformations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wipro expands its managed SASE practice bookings, then Netskope's global enterprise ARR growth outside North America will accelerate within 2 quarters.",
+      "source": "Wipro Press Release: Netskope GSI Strategic Partner of the Year (2026), https://www.wipro.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW acts as a major enterprise value-added reseller (VAR) distributing Netskope One SSE and data security solutions across corporate, healthcare, and public-sector clients.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CDW shifts enterprise security sales incentives toward competing SASE vendors, then Netskope's North American commercial bookings growth will decelerate within 1-2 quarters.",
+      "source": "CDW Netskope Solutions Catalog & Netskope 10-K Channel Disclosures (2025-2026), https://www.cdw.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Ingram Micro serves as a regional and global IT distributor scaling Netskope SASE and cloud security adoption across resellers and MSPs, including Latin America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ingram Micro experiences working capital or reseller credit tightening in international markets, then Netskope's regional channel billings will slow within 1-2 quarters.",
+      "source": "Netskope Distribution Partner Announcements & Channel Disclosures (2025-2026), https://www.netskope.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TD SYNNEX acts as a global IT distributor connecting Netskope's cloud security portfolio with value-added resellers and managed service providers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TD SYNNEX expands its SASE vendor aggregation programs, then Netskope's mid-market partner recruitment and deal registration volume will increase within 2 quarters.",
+      "source": "Channel Partner Ecosystem Disclosures & Netskope Form 10-K (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Qualcomm is a featured enterprise Netskope customer utilizing the platform for AI security and agentic AI adoption governance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm scales internal agentic AI workflows across its engineering workforce, then its expansion into Netskope Skylight AI security modules will increase within 2-4 quarters.",
+      "source": "Netskope Customer Spotlight & AI Security Event Session with Qualcomm (2025-2026), https://www.netskope.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zscaler is Netskope's closest pure-play cloud-native SSE/SASE rival, competing head-to-head with its Zero Trust Exchange against Netskope One.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Zscaler aggressively discounts Zero Trust Exchange bundles on enterprise renewals, then Netskope's net new ARR growth and gross margin will compress within 1-2 quarters.",
+      "source": "Netskope Form S-1/10-K Risk Factors & Gartner SASE Magic Quadrant (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes directly in enterprise SASE/SSE with Prisma SASE, leveraging platformization and firewall bundling against Netskope One.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Palo Alto Networks' Prisma SASE platformization discounting wins firewall-installed-base renewals, then Netskope's Fortune 500 new-logo win rate will decline within 2 quarters.",
+      "source": "Netskope Form S-1/10-K Risk Factors & Gartner SASE Magic Quadrant (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cloudflare competes directly in cloud-native SASE and Zero Trust via Cloudflare One, leveraging its global edge network against Netskope NewEdge.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cloudflare One accelerates enterprise AI gateway and ZTNA adoption, then Netskope will face heightened price competition in mid-market and developer-heavy accounts within 2 quarters.",
+      "source": "SASE Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco competes in SASE with Cisco Secure Access, aiming to convert its massive enterprise networking and VPN installed base into cloud-delivered security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cisco successfully cross-sells Cisco Secure Access to Catalyst/Meraki refresh customers, then Netskope's legacy VPN replacement pipeline will slow within 2-3 quarters.",
+      "source": "Gartner SASE Magic Quadrant & Cisco Secure Access Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet competes in hybrid SASE with FortiSASE, targeting organizations seeking tight integration between physical FortiGate firewalls and cloud security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fortinet captures distributed branch and retail SASE upgrades via FortiSASE, then Netskope's SD-WAN and SSE displacement opportunities in distributed enterprises will narrow within 2-3 quarters.",
+      "source": "Gartner SASE Magic Quadrant & Industry Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HPE competes in unified SASE and SD-WAN via HPE Aruba Networking EdgeConnect and SSE, leveraging campus switching and Wi-Fi incumbency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE integrates Mist and Aruba Central SASE bundles more tightly into campus refresh deals, then Netskope will face stiffer branch SD-WAN competition within 2-4 quarters.",
+      "source": "Futurum Group SASE Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CHKP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Check Point competes in SASE/SSE via Harmony SASE while also maintaining mobile threat defense interoperability with Netskope SASE.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Check Point gains share in mid-market SASE with Harmony SASE, then Netskope's mid-market win rates in EMEA will face modest headwinds within 2-3 quarters.",
+      "source": "Check Point Integration Docs & SASE Market Comparisons (2025-2026), https://www.checkpoint.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Akamai overlaps with Netskope in Zero Trust application access and edge security, though Akamai focuses more heavily on WAAP and content delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Akamai bundles Enterprise Application Access aggressively with WAAP renewals, then Netskope will see marginal ZTNA price pressure in media and retail accounts within 2-3 quarters.",
+      "source": "Cloud Security Competitive Landscape Reports (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Netskope operates an indirect go-to-market model generating ~94% to 97% of total revenue through channel partners (VARs, distributors, MSSPs). Per FY2026 Form 10-K (ended Jan 31, 2026) and FY2027 Form 10-Q filings (ended Oct 31, 2026), unnamed Channel Partner A accounted for ~15% of periodic revenue and ~14% of net accounts receivable (shifting to ~12% and ~15% of net AR for Channel Partner A and Channel Partner B by Oct 31, 2026). End-customer ARR is diversified across thousands of enterprises, though anchored by large $100K+ and $1M+ ARR logos.",
+  "key_risks": [
+    "Heavy reliance on non-exclusive channel partners (~94%-97% of revenue) with double-digit concentration in top two unnamed partners (~12%-15% of AR/revenue), who also sell competing SASE/SSE platforms.",
+    "Dependence on third-party public cloud hyperscalers (AWS, Google Cloud, Microsoft Azure) and colocation facilities (e.g., Equinix) for backend hosting, TPUs, and NewEdge PoP uptime/SLA compliance.",
+    "Intense SASE/SSE competition and aggressive platformization bundling/discounting from larger rivals including Zscaler (ZS), Palo Alto Networks (PANW), Cisco (CSCO), Fortinet (FTNT), and Cloudflare (NET).",
+    "History of GAAP operating losses requiring sustained R&D and go-to-market investments to scale Skylight AI security and NewEdge infrastructure.",
+    "High-profile cybersecurity breach or inline proxy outage risk, as Netskope inspects sensitive enterprise web, SaaS, and agentic AI traffic."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:57:30",
+    "seconds": 114
+  }
+}

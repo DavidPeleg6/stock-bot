@@ -1,0 +1,293 @@
+{
+  "ticker": "BOX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Box outsources a substantial majority of its core cloud hosting infrastructure to Google Cloud Platform (GCP), underpinning its global content cloud operations.",
+      "revenue_exposure": "unknown (part of Box's $562.5M non-cancellable purchase obligations primarily for public cloud hosting as of Jan 31, 2026; immaterial to GOOGL total revenue)",
+      "strength": "critical",
+      "hypothesis": "If GCP experiences a major multi-region outage or raises enterprise cloud hosting pricing materially, then Box will suffer service disruptions or gross margin compression within 1-2 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box integrates Google Cloud Vertex AI and Gemini models into Box AI and offers Box Agent for Gemini Enterprise to power enterprise AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud accelerates Gemini Enterprise adoption, then Box Enterprise Advanced and Box AI attach rates will increase over the following 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (January 31, 2026) and Google Cloud partner disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Drive and Google Workspace compete directly with Box in the Enterprise File Sync and Share (EFSS) and cloud collaboration market.",
+      "revenue_exposure": "unknown (Google Workspace is a small fraction of GOOGL total revenue; Box FY26 total revenue was $1,177M)",
+      "strength": "strong",
+      "hypothesis": "If Google bundles advanced AI governance and enterprise content management features into Google Workspace at no extra cost, then Box's net retention rate will face headwinds within 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft OneDrive and SharePoint are named primary competitors to Box across both EFSS and enterprise content management.",
+      "revenue_exposure": "unknown (Office 365/SharePoint is bundled within MSFT Productivity and Business Processes; Box FY26 total revenue was $1,177M)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft increases bundling discounts for SharePoint Premium and Copilot in M365 E5 renewals, then Box's enterprise new-logo win rate will decline within 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box integrates with Microsoft Azure OpenAI, Microsoft 365, and Copilot so joint enterprise customers can connect governed Box content to Microsoft workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Microsoft Copilot expands among joint customers, then demand for Box's Enterprise Plus and Enterprise Advanced tiers with Azure OpenAI integrations will rise within 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (January 31, 2026) and Box AI ecosystem disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Box has a multi-year AI collaboration with AWS integrating Amazon Bedrock, Amazon Titan, and Amazon Nova models into Box AI alongside AWS Marketplace procurement.",
+      "revenue_exposure": "unknown (immaterial to AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If enterprises standardize AI agent deployments on Amazon Bedrock, then Box bookings sourced through AWS Marketplace will accelerate within 2-4 quarters.",
+      "source": "Box Investor Relations press release on AWS AI collaboration (November 2025) and Box FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box partnered with NVIDIA to launch the Box Context Retrieval Engine powered by NVIDIA Nemotron open-weight models and NVIDIA OpenShell agent sandboxes.",
+      "revenue_exposure": "unknown (software ecosystem partnership; immaterial to NVDA hardware revenue)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise demand for secure on-box AI agent execution accelerates, then Box Enterprise Advanced adoption driven by the NVIDIA-powered Context Retrieval Engine will increase within 2-4 quarters.",
+      "source": "BoxWorks 2026 announcement (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box partnered with IBM to integrate IBM watsonx.ai Granite and Llama models into Box AI and uses IBM watsonx.governance for internal AI lifecycle monitoring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If regulated enterprises adopt IBM watsonx.governance for AI compliance, then joint Box AI deployments in financial and public-sector accounts will grow within 2-4 quarters.",
+      "source": "IBM & Box partnership announcement (April 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box provides Box AI Data Extraction for Salesforce, Slack integrations, and Box for Agentforce to feed unstructured content into Salesforce CRM records and AI agents.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce adoption scales across enterprise CRM workflows, then Box's seat expansion and Enterprise Advanced upgrades among joint customers will increase within 2-4 quarters.",
+      "source": "Box product integration documentation and FY2026-FY2027 earnings call commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box offers certified scoped apps and Box AI Agents on the ServiceNow Store integrated with Now Assist and ServiceNow AI Agent Fabric.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow Now Assist deployments expand in HR, legal, and IT workflows, then Box's attach rate for intelligent content management in ServiceNow accounts will rise within 2-4 quarters.",
+      "source": "ServiceNow Store listings and Box FY2026-FY2027 earnings call commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box launched a native Snowflake Openflow connector and Box MCP Connector for Snowflake Cortex AI to bridge unstructured Box files with Snowflake data analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake customers increase unstructured data ingestion via Snowflake Openflow, then Box enterprise usage and metadata extraction add-on adoption will grow within 2-4 quarters.",
+      "source": "Box & Snowflake Openflow / MCP Connector product announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box integrates Adobe Express powered by Adobe Firefly as its default in-platform image editor alongside Adobe Acrobat integrations, while Box Sign competes with Acrobat Sign.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise users increase creative and PDF collaboration directly inside Box via Adobe Express, then Box user engagement and suite retention will improve within 2-4 quarters.",
+      "source": "Adobe & Box strategic integration announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DOCU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Box Sign is bundled natively into Box plans as a built-in e-signature alternative to DocuSign, even though DocuSign remains a widely used third-party integration inside Box.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises consolidate e-signature spend into existing Box Enterprise Plus/Advanced suites via Box Sign, then DocuSign's seat renewal expansion within overlapping accounts will slow within 2-4 quarters.",
+      "source": "Box product positioning and enterprise e-signature market analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DBX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dropbox is named in Box's 10-K as a competitor in the EFSS cloud storage market, though Dropbox focuses more heavily on individuals and SMBs while Box focuses on large enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dropbox moves aggressively upmarket into enterprise content governance and AI search, then Box's mid-market customer acquisition costs will rise within 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K and Dropbox, Inc. Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OTEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "OpenText (including Documentum) is named in Box's 10-K as a primary competitor in the legacy and hybrid enterprise content management (ECM) market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises accelerate cloud migration off legacy on-premise OpenText Documentum systems, then Box will capture incremental ECM replacement deals within 2-4 quarters.",
+      "source": "Box, Inc. FY2026 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Accenture serves as a key global system integrator partner for Box, driving enterprise-wide Intelligent Content Management and Box AI implementations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture expands its dedicated Box AI and Enterprise Advanced delivery practices, then Box's large-deal ($100k+ ACV) bookings growth will accelerate within 2-4 quarters.",
+      "source": "Box FY2026-FY2027 earnings call transcripts (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FJTSY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Fujitsu is a major official reseller and enterprise cloud solution partner for Box Japan, bundling Box into its enterprise digital communication services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fujitsu expands enterprise cloud modernization contracts in Japan, then Box's Japan regional billings growth will remain resilient within 2-4 quarters.",
+      "source": "Box Japan and Fujitsu partnership disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTTYY",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "NTT Communications partners with Box in Japan to distribute 'Box over VPN' over its closed enterprise network infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Japanese enterprises increase demand for sovereign/closed-network cloud content access, then NTT's Box over VPN channel sales will grow within 2-4 quarters.",
+      "source": "Box and NTT Communications partnership disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Box develops native enterprise apps across iOS, iPadOS, macOS, and Apple Vision Pro to support mobile and spatial enterprise content workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands enterprise device deployments across macOS and Vision Pro, then Box's mobile and spatial enterprise seat engagement will increase within 2-4 quarters.",
+      "source": "Box product documentation and Box Investor Relations Vision Pro releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Okta provides identity and access management (SSO and lifecycle governance) integrated with Box to enforce zero-trust access controls across enterprise users and AI agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprises tighten zero-trust identity governance for third-party AI agents accessing content repositories, then joint Okta-Box enterprise security deployments will increase within 2-4 quarters.",
+      "source": "Okta and Box integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTSK",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Netskope integrates CASB and DLP telemetry with Box to enforce real-time cloud data security and compliance policies for distributed enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If enterprises increase CASB/DLP enforcement around generative AI file sharing, then joint Netskope-Box security integrations will expand within 2-4 quarters.",
+      "source": "Netskope and Box cloud security integration disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Morgan Stanley is an enterprise customer of Box, using the platform for secure encrypted client document exchange portals.",
+      "revenue_exposure": "<1% of BOX revenue (no customer >=10% in FY26 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Morgan Stanley expands digital wealth management document workflows, then its Box seat and Enterprise Advanced usage will grow within 2-4 quarters.",
+      "source": "Box customer case studies and FY2026-FY2027 earnings commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eli Lilly uses Box to support secure mobile sales team engagement and cross-functional life sciences collaboration.",
+      "revenue_exposure": "<1% of BOX revenue (no customer >=10% in FY26 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Eli Lilly scales global commercial and R&D operations, then its Box enterprise content management license footprint will expand within 2-4 quarters.",
+      "source": "Box official customer case studies",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Toyota (including Toyota Motor Sales USA) uses Box and Box Shuttle for large-scale cloud content management and enterprise data migration.",
+      "revenue_exposure": "<1% of BOX revenue (no customer >=10% in FY26 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Toyota consolidates additional regional divisions onto cloud content platforms, then its Box storage and seat consumption will increase within 2-4 quarters.",
+      "source": "Box official customer case studies",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "KKR-managed funds hold $500M of Box Series A Convertible Preferred Stock (issued April 2021, 3% dividend), representing a major institutional capital relationship.",
+      "revenue_exposure": "unknown (equity/capital structure relationship, not revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Box's common stock trades sustainedly above conversion thresholds or KKR converts/exits its preferred stake, then Box's diluted share count and capital structure overhang will shift within 1-2 quarters.",
+      "source": "Box, Inc. Form 10-K filings (stockholders' equity and convertible preferred stock notes)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Box, Inc.'s FY2026 Form 10-K (for the fiscal year ended January 31, 2026), no single customer represented 10% or more of Box's total revenue ($1,177 million in FY2026).",
+  "key_risks": [
+    "Heavy infrastructure dependency on Google Cloud Platform (GCP), which hosts a substantial majority of Box's core platform and exposes Box to third-party capacity constraints, outages, or hosting cost increases ($562.5M in non-cancellable purchase obligations primarily for public cloud hosting as of Jan 31, 2026).",
+    "Intense competition from bundled hyperscaler suites—specifically Microsoft (OneDrive/SharePoint/Copilot) and Google (Google Drive/Workspace)—which can leverage suite pricing and native OS/productivity lock-in.",
+    "Rapidly evolving enterprise AI ecosystem where model providers (Google, Microsoft, AWS, OpenAI, Anthropic) or workflow platforms (Salesforce, ServiceNow) could capture value directly at the content or agent layer.",
+    "Reliance on channel partners, resellers, and system integrators (such as Accenture, Fujitsu, and NTT) for enterprise deployments and international expansion, particularly in Japan."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:50:05",
+    "seconds": 90
+  }
+}

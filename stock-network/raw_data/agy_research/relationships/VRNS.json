@@ -1,0 +1,251 @@
+{
+  "ticker": "VRNS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Varonis integrates with Microsoft Purview, Azure Marketplace, and Microsoft 365/Copilot to provide third-party DSPM signals and AI data-access governance.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft restricts third-party DSPM API access or Purview integration hooks in Microsoft 365, then Varonis net new ARR growth will decelerate within two quarters.",
+      "source": "Varonis FY2025 Form 10-K (filed Feb 4, 2026) & Varonis/Microsoft Purview integration announcements (Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Purview and Defender compete directly with Varonis for data classification, DLP, and Copilot permission governance budgets inside M365 and Azure tenants.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft bundles advanced AI data-security and automated remediation features into standard E5/Copilot licenses at no extra cost, then Varonis enterprise win rates in Microsoft-centric accounts will decline within 2-4 quarters.",
+      "source": "Varonis Form 10-K & Gartner/industry competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Varonis utilizes Amazon Web Services (AWS) cloud infrastructure to host portions of its cloud-native SaaS Data Security Platform.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged regional outage or raises underlying compute/storage pricing, then Varonis SaaS gross margins or SLA compliance will be negatively impacted within one quarter.",
+      "source": "Varonis Form 10-K & Varonis technical architecture disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Varonis sells via AWS Marketplace and integrates with AWS Secrets Manager and S3/IaaS environments to monitor and secure cloud data stores.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise cloud spend shifts faster toward AWS Marketplace committed-spend drawdowns, then Varonis Marketplace-sourced bookings will rise as a share of total SaaS ARR within two quarters.",
+      "source": "Varonis Form 10-K & Varonis AWS Marketplace/Secrets Manager documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Varonis supports Google Cloud Platform, Google Cloud Secret Manager, and Google Workspace/Drive for multi-cloud data classification and posture management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud accelerates enterprise Workspace AI adoption without bundling full multi-cloud DSPM, then Varonis multi-cloud attach rates in GCP accounts will increase within 2-3 quarters.",
+      "source": "Varonis Form 10-K & Varonis Google Cloud alliance disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis achieved Premier Partner status and launched on the Snowflake Marketplace in September 2026 to secure data lakes and enable Snowflake capacity drawdown procurement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake customers increase usage of Marketplace Capacity Drawdown (MCD) for third-party security tools, then Varonis data-warehouse DSPM bookings will grow sequentially within two quarters.",
+      "source": "Varonis Snowflake Premier Partner & Marketplace announcement (Sep 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis provides SaaS security posture management and AppExchange integration to govern permissions and AI-agent data exposure across Salesforce Orgs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce enterprise deployments accelerate, then demand for Varonis Salesforce permission-remediation modules will increase within 2-3 quarters.",
+      "source": "Varonis & Salesforce AppExchange disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CDW acts as a major value-added reseller in Varonis's 100% channel-driven sales model and was named Varonis Global Partner of the Year for 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CDW shifts security sales incentives toward competing platform-consolidation suites, then Varonis North American channel bookings growth will slow within two quarters.",
+      "source": "Varonis Partners in Excellence 2025 Awards / StockTitan & Varonis Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture maintains a Global System Integrator alliance with Varonis to deploy enterprise data security, cloud, and AI governance transformations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture expands its enterprise AI-readiness security practice using Varonis, then Varonis average enterprise deal sizes will increase within 2-4 quarters.",
+      "source": "Varonis Partner Ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RBRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rubrik competes in Data Security Posture Management (DSPM) by scanning backup and secondary data repositories for sensitive data and ransomware exposure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprises consolidate backup and DSPM budgets onto Rubrik's platform, then Varonis competitive win rates in greenfield DSPM RFPs will decline within 2-4 quarters.",
+      "source": "Gartner & cybersecurity industry competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes with Varonis via Prisma Cloud and Cortex Cloud DSPM offerings for public cloud storage and multi-cloud data security.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto Networks increases Prisma/Cortex Cloud DSPM bundling discounts for existing firewall customers, then Varonis multi-cloud expansion ARR will face pricing pressure within 2-3 quarters.",
+      "source": "Gartner & cybersecurity industry competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis integrates its Managed Data Detection and Response (MDDR) service with CrowdStrike Falcon EDR telemetry for cross-domain threat correlation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike Falcon customers increase adoption of joint endpoint-to-data MDDR workflows, then Varonis MDDR attach rates will rise within two quarters.",
+      "source": "Varonis & CrowdStrike MDDR integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CrowdStrike overlaps with Varonis in insider risk, identity threat detection (ITDR), and endpoint data loss prevention via Falcon Data Security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike expands Falcon Data Security from endpoint data-in-motion into deep unstructured data-at-rest governance, then Varonis-CrowdStrike deal overlap will turn competitive within 3-4 quarters.",
+      "source": "Cybersecurity competitive landscape analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAIL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SailPoint competes at the identity-governance layer as enterprises decide whether to remediate overexposed permissions via identity entitlements or Varonis's data-centric ACL controls.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SailPoint captures broader unstructured-data access governance budgets through identity-first workflows, then Varonis standalone IGA/permission-remediation deals will lengthen in sales cycle within 2-3 quarters.",
+      "source": "G2 & identity/data security industry comparisons (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis DatAdvantage Cloud integrates with Okta to map identities, monitor post-login activity, and flag overexposed accounts or session hijacking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Okta identity-threat incidents prompt customers to add downstream data-access correlation, then Varonis DatAdvantage Cloud attach rates in Okta accounts will increase within two quarters.",
+      "source": "Varonis DatAdvantage Cloud for Okta documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Varonis ingests Zscaler web and proxy logs to correlate user web activity with sensitive data access and detect exfiltration or malware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zscaler customers adopt automated cloud-proxy-to-data correlation in SOC workflows, then Varonis threat-detection module retention will improve within two quarters.",
+      "source": "Zscaler & Varonis technology alliance documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTSK",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Varonis ingests web proxy events from Netskope Secure Web Gateway via REST API to strengthen continuous user monitoring and threat detection.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netskope enterprise deployments standardize on API-fed behavioral analytics, then Varonis integration adoption among joint SASE/DSPM accounts will grow within two quarters.",
+      "source": "Varonis Netskope SWG integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis provides native data discovery and classification for ServiceNow tables, tickets, and attachments, and coordinates on ServiceNow vulnerability remediation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow enterprise customers expand GenAI workflows over ITSM/HR tickets, then Varonis ServiceNow data-security module adoption will increase within 2-3 quarters.",
+      "source": "Varonis ServiceNow data security & CVE-2025-3648 disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Varonis integrates natively with NetApp ONTAP (via FPolicy) and Azure NetApp Files to classify sensitive files and remediate stale permissions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise storage refreshes shift from on-premises ONTAP filers to Azure NetApp Files without Varonis SaaS migration, then legacy Varonis NetApp monitoring renewals will face churn within 2-3 quarters.",
+      "source": "Varonis & NetApp ONTAP / Azure NetApp Files documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "S",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis integrates with SentinelOne endpoint security to trigger automated endpoint quarantine when Varonis detects ransomware or abnormal data movement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If joint SentinelOne-Varonis customers automate ransomware containment playbooks, then Varonis renewal rates in mid-market accounts will strengthen within two quarters.",
+      "source": "Varonis & SentinelOne integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BOX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Varonis provides automated data discovery, classification, and access governance for sensitive enterprise content stored in Box cloud repositories.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Box expands native Box Shield AI governance features to cover cross-repository DLP, then Varonis add-on demand within Box-heavy accounts will soften within 2-4 quarters.",
+      "source": "Box Partner Ecosystem & Varonis Form 10-K (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Varonis sells primarily through a worldwide network of distributors and value-added resellers (100% channel-driven model). Per its FY2025 Form 10-K (filed Feb 4, 2026), a single unnamed distributor accounted for 27% of trade accounts receivable as of December 31, 2025 (down from 29% as of December 31, 2024), while end-customer revenue is diffused across thousands of organizations with no single end-customer exceeding 10% concentration.",
+  "key_risks": [
+    "Pending $6.3B all-cash acquisition by Thoma Bravo-backed Proofpoint (announced Oct 15, 2026, expected close H1 2027) introduces regulatory, shareholder approval, and business-disruption/talent-retention risks.",
+    "Platform consolidation and native bundling competition from Microsoft (Purview/Defender), Palo Alto Networks (Prisma/Cortex Cloud), and backup-native DSPM vendors like Rubrik.",
+    "Execution risk in completing the multi-year transition and end-of-support migration of legacy self-hosted customers to the cloud-native SaaS delivery model.",
+    "Geographic R&D concentration in Israel, exposing product development, workforce availability (reservist call-ups), and operations to Middle East geopolitical and military instability.",
+    "Heavy reliance on third-party channel partners and a single major distributor (27% of AR at YE 2025) to drive renewals, SaaS conversions, and collections.",
+    "Dependency on third-party cloud hyperscalers (AWS, Microsoft Azure, Google Cloud) for SaaS hosting uptime, API access, and Marketplace co-sell economics."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:58:40",
+    "seconds": 70
+  }
+}

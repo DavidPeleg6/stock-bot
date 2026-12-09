@@ -47,7 +47,12 @@ def run_pipeline(steps, label):
 def main():
     force = "--force" in sys.argv
     age = status_age_days()
-    sig = ("signals", ()) if (force or age > 6) else (None, ())
+    # Claude 2026-12-09: also rebuild when an expansion wave added names that status.json does not cover yet
+    uni = set((load_json(RAW / "universe.json", {}) or {}).get("tickers", []))
+    missing = uni - set(load_json(STATUS, {}).get("tickers", {}))
+    if missing:
+        log(f"signals forced: {len(missing)} universe tickers missing from status.json")
+    sig = ("signals", ()) if (force or age > 6 or missing) else (None, ())
     if sig[0] is None:
         log(f"signals skipped (status.json is {age}d old)")
     run_pipeline([("universe", ()), ("refresh_prices", ()), ("correlations", ()), ("edge_stats", ()), sig,

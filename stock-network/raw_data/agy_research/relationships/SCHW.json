@@ -1,0 +1,184 @@
+{
+  "ticker": "SCHW",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TD",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Schwab sweeps uninvested client brokerage cash off-balance-sheet into deposit accounts at TD Bank USA, N.A. and TD Bank, N.A. under the 2023 Insured Deposit Account (IDA) Agreement, providing recordkeeping and support services.",
+      "revenue_exposure": "~4.1% of SCHW total net revenues ($977M bank deposit account fees out of $23,921M FY2025 total net revenues, FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If average short-term interest rates fall by 100 bps without a corresponding decline in IDA balances, then Schwab's bank deposit account fees from TD will increase by at least 15% year-over-year within 4 quarters.",
+      "source": "The Charles Schwab Corporation FY2025 Form 10-K (filed 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BlackRock's iShares ETFs are distributed on Schwab's brokerage and RIA custody platforms, with evolving platform/servicing fee arrangements alongside competition between iShares and Schwab Asset Management ETFs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schwab implements broad ETF platform/revenue-sharing fees on third-party issuers, then BlackRock's net expense ratio margin or iShares net inflows on Schwab's platform will decline within 2 quarters.",
+      "source": "RIABiz & Schwab ETF platform disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Schwab Asset Management licenses S&P Dow Jones Indices benchmarks (including the Dow Jones U.S. Dividend 100, Broad Stock Market, and Large-Cap Total Stock Market indexes) for flagship ETFs such as SCHD, SCHB, and SCHX.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If S&P Dow Jones Indices increases index licensing fees or rebalances methodology for the Dow Jones U.S. Dividend 100 Index, then SCHD operating expenses or portfolio turnover will shift within 1 quarter.",
+      "source": "Schwab Asset Management ETF prospectuses & disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes directly with Schwab in high-net-worth wealth management and self-directed retail brokerage via E*TRADE from Morgan Stanley.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley's E*TRADE launches aggressive cash-sweep yield promotions or zero-fee options incentives, then Schwab's net new retail client asset growth will decelerate within 2 quarters.",
+      "source": "The Charles Schwab Corporation 2026 Investor Presentations & brokerage industry comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Schwab provides the native Schwab Advisor Center Integration for Salesforce via Schwab OpenView Gateway, syncing custodial balances, positions, and alerts into Salesforce Financial Services Cloud for RIAs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce raises Financial Services Cloud licensing prices by more than 10% for RIAs, then adoption of alternative CRM integrations on Schwab Advisor Center will accelerate within 4 quarters.",
+      "source": "Salesforce AppExchange & Schwab OpenView Gateway documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Asset Management distributes mutual funds, ETFs, and evergreen alternative funds (such as JPMorgan Private Markets Fund) on Schwab's OneSource and Alternative Investment platforms while competing in wealth management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Schwab expands retail/HNW eligibility for evergreen private market funds on Schwab Alternative Investments Select, then JPMorgan alternative fund inflows custodied at Schwab will rise within 3 quarters.",
+      "source": "JPMorgan Asset Management & Schwab Alternative Investment OneSource disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Goldman Sachs Asset Management distributes ETFs and alternative investment products across Schwab's brokerage and advisor platforms while competing in affluent wealth management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs expands private secondary and evergreen fund offerings on RIA custody platforms, then Goldman Sachs AUM distributed via Schwab Advisor Services will grow within 4 quarters.",
+      "source": "Goldman Sachs Asset Management & Schwab wealth distribution updates (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "KKR distributes registered evergreen private credit and alternative vehicles to RIAs and HNW investors through wealth distribution platforms including Schwab's alternative investments shelf.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KKR lowers investment minimums on its evergreen private credit vehicles on Schwab's platform, then Schwab HNW client allocations to KKR funds will increase within 3 quarters.",
+      "source": "Schwab Alternative Investments Select & wealth management industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Schwab uses Workday HCM as an enterprise cloud platform for internal human capital management, payroll, and workforce operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Schwab expands headcount by more than 5% following branch or advisory expansion, then Schwab's annual seat-based subscription spend with Workday will increase within 4 quarters.",
+      "source": "Workday financial services customer roster & Schwab technical job disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Schwab utilizes Amazon Web Services (AWS) within its hybrid multi-cloud infrastructure to host digital banking, brokerage applications, and data workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS suffers a major US-region outage exceeding 4 hours, then Schwab's cloud-hosted client services or third-party integrations will experience degraded availability during the incident window.",
+      "source": "The Charles Schwab Corporation FY2025 Form 10-K third-party cloud risk disclosures & Schwab engineering profiles (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Schwab uses Google Cloud components and Google ecosystem tools (such as Chrome devices in branches) within its multi-cloud and client-service technology stack.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud introduces new financial-services compliance AI tooling adopted by Schwab, then Schwab's Google Cloud workload consumption will increase within 4 quarters.",
+      "source": "Google Cloud / Schwab engineering & branch technology disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Interactive Brokers competes directly with Schwab in active retail trading, options/futures execution, and RIA custody (holding ~3-7% RIA custodian share vs. Schwab's ~57-68%).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Interactive Brokers further cuts margin interest rates below Schwab's standard margin schedule, then active margin balances at Schwab will grow slower than IBKR's within 2 quarters.",
+      "source": "AdvizorPro & Finantrix SEC Form ADV RIA custody market share analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Robinhood competes with Schwab in zero-commission retail equity/options trading and entered the RIA custody market to challenge Schwab via its early 2025 acquisition of TradePMR.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Robinhood scales its TradePMR advisor referral pipeline to convert retail accounts into RIA relationships, then Schwab's net new RIA firm wins among smaller practices will face measurable share pressure within 4 quarters.",
+      "source": "TradePMR acquisition reports & brokerage industry analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LPLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "LPL Financial competes directly with Schwab Advisor Services for independent advisor and hybrid RIA custody assets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LPL Financial increases transition assistance packages for wirehouse and independent breakaway advisors, then Schwab's net new advisor asset recruits from breakaway teams will soften within 3 quarters.",
+      "source": "RIA custody benchmarking & wealth management industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIRT",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Schwab routes non-directed retail equity and options order flow to wholesale market maker Virtu Americas LLC under SEC Rule 606 payment-for-order-flow (PFOF) arrangements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. retail equity and options trading volume declines by 20% quarter-over-quarter, then Schwab's PFOF rebates received from Virtu Americas will fall proportionally within 1 quarter.",
+      "source": "Charles Schwab SEC Rule 606 Order Routing Disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Schwab serves tens of millions of retail brokerage/banking accounts and thousands of independent RIAs with no single end-client concentration; however, on the revenue-counterparty side, TD Bank (TD) is a concentrated off-balance-sheet sweep partner generating $977M (~4.1% of FY2025 total net revenues) in bank deposit account fees under the 2023 IDA Agreement.",
+  "key_risks": [
+    "Interest rate and cash-sorting sensitivity affecting net interest revenue and TD Bank IDA fee economics ($6.7B of BDA balances were transferred back to Schwab's balance sheet after Sept 10, 2025).",
+    "Regulatory scrutiny of payment-for-order-flow (PFOF) and cash sweep pricing/yields across retail brokerage and RIA custody.",
+    "Intensifying competition in retail trading, crypto/24-hour markets, and RIA custody from Interactive Brokers, Robinhood (post-TradePMR), Morgan Stanley (E*TRADE), and LPL Financial.",
+    "Operational and cybersecurity dependence on third-party cloud, SaaS, and market-data providers (as highlighted in the FY2025 Form 10-K).",
+    "Execution and integration risk on strategic expansions into private markets (such as the March 2026 closing of the ~$660M Forge Global acquisition) and AI/MCP client tooling."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:54:52",
+    "seconds": 108
+  }
+}

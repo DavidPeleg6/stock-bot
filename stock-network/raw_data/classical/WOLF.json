@@ -1,28 +1,29 @@
 {
   "ticker": "WOLF",
   "classical_view": "overvalued",
-  "confidence": 0.3,
-  "summary": "Wolfspeed, a silicon carbide materials and device maker that emerged from a 2025 restructuring, has TTM revenue of $0.62B, a -30.3% gross margin and -72.6% operating margin. FCF is -$0.28B TTM, ROIC is -22.4% and Altman Z is 0.26. With only two fiscal years, no DCF base and no Piotroski score, much cannot be assessed, so the call is low confidence.",
-  "business_model": "Wolfspeed makes silicon carbide wafers (materials) and power devices used in electric vehicles, industrial power and energy systems. It sells to automotive, industrial and energy customers and is vertically integrated, with heavy capital needs for 200mm fab capacity.",
-  "profitability": "All margins are deeply negative: gross -30.3%, operating -72.6% and net -89.8% TTM, versus gross 9.6% and operating -52.7% in FY2024. ROIC is -22.4% against a 6.06% WACC (which assumes beta 1.0 because beta is missing). DuPont: -89.8% net margin, 0.22x turnover and 3.58x equity multiplier. Margin trend cannot be classified from two years.",
-  "growth": "Revenue fell from $0.81B in FY2024 to $0.76B in FY2025 and $0.62B TTM. No 3-year CAGR or EPS growth can be computed (history under 3 fiscal years), and restructuring may have altered the comparable base. FCF improved from -$2.83B to -$1.75B and -$0.28B TTM as capex fell.",
-  "balance_sheet": "Debt is $1.79B vs cash of $1.0B, but net debt/EBITDA is not meaningful because EBITDA is negative (-$0.26B). Interest coverage is -2.61x, current ratio 6.2 and Altman Z 0.26, firmly in the distress zone. Post-restructuring the debt load is lower, but operations do not cover it.",
-  "cash_flow_quality": "TTM FCF of -$0.28B (-44.5% margin) is mostly operating burn plus capex of 13.7% of revenue. SBC is 6.0% of revenue ($0.04B). The Piotroski F-score is unavailable (insufficient data), and FCF conversion cannot be computed with negative earnings.",
-  "valuation": "EV/sales of 3.03x is the only usable multiple against a 7.0x peer median, since P/E, EV/EBITDA and P/FCF are negative or undefined. FCF yield is -25.3%. The DCF is unavailable because there is no positive FCF base, and the reverse DCF is also not computed, so intrinsic value cannot be derived. EV of $1.9B on negative gross margins prices in a turnaround not yet visible.",
-  "moat": "Wolfspeed has technology leadership and scale in silicon carbide substrates, and a US-based supply chain with policy tailwinds. The moat is weakened by losses, competition from Chinese and established power-device makers, and slower EV adoption.",
+  "confidence": 0.78,
+  "summary": "Wolfspeed is a silicon carbide wafer and power device pioneer emerging from a late-2025 Chapter 11 restructuring, but its operating fundamentals remain severely distressed. TTM gross margin is -30.32%, operating margin is -72.57%, and ROIC is -22.4% against a 5.92% WACC, with -$0.28B in TTM free cash flow burn. Although its 2.85x EV/Sales multiple sits below the 5.97x semiconductor peer median, persistent negative cash flow and an Altman Z-score of 0.23 offer no classical margin of safety.",
+  "business_model": "Wolfspeed manufactures silicon carbide (SiC) substrates and power semiconductor devices used in electric vehicles, industrial power, AI data centers, and defense applications. Following its September 2025 Chapter 11 emergence and a late-2026 $1.5B conditional U.S. government loan commitment, it is transitioning from heavy greenfield expansion toward a leaner, vertically integrated 200mm wafer manufacturing model.",
+  "profitability": "Profitability is deeply negative, with TTM gross margin deteriorating to -30.32% (from 9.6% in 2024; 0.6th percentile vs peer median 53.83%) and TTM operating margin at -72.57% (2.9th percentile vs peer median 16.91%). ROIC stands at -22.4% versus a 5.92% WACC (assuming 1.0 beta). DuPont decomposition shows ROE of -69.6% driven by a -89.78% net margin, weak 0.2168x asset turnover, and high 3.5765x equity multiplier.",
+  "growth": "Revenue contracted from $0.81B in 2024 to $0.76B in 2025 and $0.62B TTM, with no 3-year CAGR available due to limited post-reset history. Operating losses widened in 2025 (-$0.57B vs -$0.43B in 2024) before moderating to -$0.45B TTM, while FCF burn narrowed from -$2.83B to -$0.28B TTM. Growth durability hinges on 200mm fab yield execution and EV/data-center demand.",
+  "balance_sheet": "Despite shedding roughly 70% of legacy debt in its 2025 restructuring, Wolfspeed still carries $1.79B of debt against $1.00B of cash ($0.79B net debt) and $0.80B of equity. While the current ratio is 6.20x, interest coverage is -2.61x and the Altman Z-score is 0.23, well below the 1.8 distress threshold.",
+  "cash_flow_quality": "TTM FCF is -$0.28B (-44.49% margin, -28.2% FCF yield), though capex intensity fell to $0.09B TTM (13.7% of revenue) after prior-year fab buildouts. Stock-based compensation is $0.04B (6.0% of revenue). Piotroski F-score is unavailable due to insufficient historical data.",
+  "valuation": "WOLF trades at 2.85x EV/Sales (vs peer median 5.97x), while P/E, EV/EBITDA, DCF, and reverse DCF are all unavailable because earnings (-$0.56B TTM) and FCF (-$0.28B TTM) remain negative. Assigning a $1.8B enterprise value to a business with -30.32% gross margins and ongoing cash burn is unsupported on classical metrics.",
+  "moat": "Wolfspeed holds decades of expertise in SiC crystal growth, low-defect 200mm substrate IP, and multi-year wafer supply agreements with tier-1 players like Infineon. However, its moat is pressured by intense competition from better-capitalized rivals such as STMicroelectronics, Infineon, and onsemi, as well as execution risk in scaling 200mm yields.",
   "risks": [
-    "Continued cash burn and negative gross margin",
-    "Post-restructuring execution on 200mm ramp",
-    "Chinese SiC price competition",
-    "EV and industrial demand softness",
-    "Refinancing and liquidity if ramp slips"
+    "Negative gross margins (-30.32% TTM) and ongoing free cash flow burn",
+    "Distressed Altman Z-score (0.23) and negative interest coverage (-2.61x)",
+    "200mm wafer yield ramp execution and EV demand cyclicality",
+    "Competitive pricing pressure from larger global SiC peers"
   ],
-  "bull_case": "If yields and utilisation improve at the new fab, gross margin could swing positive and operating leverage would be large against a $1.9B EV. Cleaner capital structure after restructuring gives time.",
-  "bear_case": "Negative gross margin means each extra unit sold currently loses money. With Altman Z at 0.26 and FCF -$0.28B TTM, further dilution or restructuring remains possible.",
-  "verdict": "Classically the shares look overvalued relative to current fundamentals, but with two years of data, missing DCF and Piotroski, the call is low confidence. This is classical fundamental analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T11:48:12",
+  "bull_case": "Successful 200mm fab scaling, $250M in targeted cost savings, and conditional U.S. government financing could restore positive gross margins and self-funded cash flow. Long-term SiC adoption in 800V EVs and AI data centers provides a large addressable market.",
+  "bear_case": "Continued negative gross margins and -22.4% ROIC could erode its $1.00B cash buffer before 200mm yields reach commercial breakeven. Well-capitalized rivals may capture market share while Wolfspeed remains constrained by balance-sheet repair.",
+  "verdict": "WOLF is overvalued on classical fundamentals given negative gross margins, -22.4% ROIC, and the absence of positive earnings or FCF to support its $1.8B enterprise value. This is a classical fundamental analysis only and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:44:03",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:56"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:15:51",
+    "seconds": 68,
+    "batch": 42
   }
 }

@@ -1,0 +1,283 @@
+{
+  "ticker": "JPM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase signed a January 2026 agreement to become the new issuer of the ~$20 billion Apple Card and savings portfolio, migrating from Goldman Sachs over roughly 24 months.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPM completes the ~$20B Apple Card portfolio migration on schedule without elevated credit losses, then Chase card loan balances and affluent consumer cross-sell revenue will increase within 8 quarters of deal close.",
+      "source": "Apple / Goldman Sachs / JPMorgan announcement (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "JPMorgan Chase runs core workloads including chase.com, payment systems, deposit platforms, and Amazon Braket quantum R&D on AWS, while also issuing Amazon's exclusive co-branded Prime Visa cards.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage in US-East, then JPM digital banking and payment processing availability will suffer measurable service degradation within hours.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & JPM CIO multicloud disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as a core hyperscaler within JPMorgan Chase's hybrid multi-cloud architecture alongside enterprise productivity and AI software workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPM accelerates migration of legacy enterprise workloads to Azure as part of its ~$19.8B 2026 technology budget, then JPM cloud infrastructure spending with MSFT will rise within 4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & 2026 technology budget disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud Platform provides multi-cloud compute, data analytics, and AI infrastructure to diversify JPMorgan Chase's cloud footprint and avoid single-vendor lock-in.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JPM expands multi-cloud redundancy requirements under operational resilience rules, then Google Cloud workload share at JPM will grow within 4-6 quarters.",
+      "source": "JPMorgan Chase CIO multicloud disclosures & FY2025 Form 10-K (filed 2026-02-13)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "J.P. Morgan Payments embeds Integrated Account Validation, virtual card issuance, and Working Capital Accelerator directly into Oracle Fusion Cloud ERP and Simphony POS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Oracle Fusion Cloud ERP with embedded J.P. Morgan treasury workflows accelerates, then J.P. Morgan Payments commercial transaction volumes will increase within 4 quarters.",
+      "source": "J.P. Morgan Payments / Oracle partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "J.P. Morgan Payments integrates with Salesforce Commerce Cloud through the J.P. Morgan Payments Partner Network while utilizing Salesforce across enterprise CRM workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Commerce Cloud merchants adopt J.P. Morgan Payments Partner Network integrations at a higher rate, then JPM merchant acquiring volumes will rise within 4 quarters.",
+      "source": "J.P. Morgan Payments Partner Network disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "JPMorgan uses Snowflake for cloud data warehousing and Snowflake Cortex AI to power client reporting and analytics in JPMorgan Merchant Services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JPMorgan Merchant Services expands AI-driven merchant analytics built on Snowflake Cortex AI, then JPM consumption-based spending with SNOW will increase within 2-4 quarters.",
+      "source": "J.P. Morgan / Snowflake 2026 AI Innovator in Financial Services Award announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan announced a mid-2026 joint research collaboration with Oxford Quantum Circuits and AMD to test a dedicated Quantum-AI data center in London.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the London Quantum-AI data center pilot with AMD and OQC meets performance benchmarks, then JPM will expand hybrid quantum-classical compute procurement from AMD within 6-8 quarters.",
+      "source": "JPMorgan Chase Quantum-AI data center collaboration announcement (mid-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "JPMorgan Chase and IBM joined as founding supporters of the Linux Foundation Tokenomics Foundation in mid-2026 to standardize enterprise AI token consumption and LLM ROI tracking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Tokenomics Foundation establishes widely adopted AI cost-governance standards, then JPM enterprise AI deployment efficiency and software vendor transparency will improve within 4-6 quarters.",
+      "source": "Linux Foundation Tokenomics Foundation launch coverage (mid-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture collaborates with JPMorgan Chase on enterprise digital transformation, AI governance, and as a co-founding supporter of the mid-2026 Tokenomics Foundation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JPM scales its ~$19.8B 2026 technology and AI investment program across core banking systems, then external systems-integration spend with Accenture will remain elevated over the next 4 quarters.",
+      "source": "Linux Foundation Tokenomics Foundation launch & enterprise AI disclosures (2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "J.P. Morgan Payments broadened its strategic partnership with PayPal to launch PayPal Fastlane checkout and expand merchant acquiring across the UK and Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal Fastlane adoption scales across J.P. Morgan Payments European merchant clients, then JPM international merchant acquiring revenue will increase within 4 quarters.",
+      "source": "PayPal / J.P. Morgan Payments partnership announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase is the exclusive issuer of the co-branded DoorDash Rewards Mastercard integrating DashPass perks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash active DashPass membership grows materially, then Chase co-brand card acquisition and spend volume on the DoorDash Rewards Mastercard will increase within 2-4 quarters.",
+      "source": "Chase / DoorDash co-brand card disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase issues Disney co-branded credit cards, expanding the lineup with the Disney Inspire Visa Card.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Disney theme park and streaming consumer spending grows, then Chase Disney Visa co-brand card purchase volume and fee income will increase within 2-4 quarters.",
+      "source": "Chase / Disney Inspire Visa Card launch coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan and S&P Global co-produce the benchmark J.P. Morgan Global PMI economic indicator series compiled by S&P Global.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional demand for macro benchmark indices and fixed-income data grows, then JPM and SPGI co-branded research visibility and licensing utility will strengthen within 4 quarters.",
+      "source": "S&P Global / J.P. Morgan Global PMI publications (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Goldman Sachs is a direct bulge-bracket competitor in investment banking, trading, and wealth management, and is also transferring its ~$20B Apple Card portfolio to JPM.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If global M&A and ECM fee pools expand in 2026-2027, then JPM and GS will compete intensely for top-tier advisory share, shifting investment banking league table margins within 2-4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & Apple Card transition announcement (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes directly with JPMorgan across institutional investment banking, global markets, and high-net-worth wealth management.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If retail and ultra-high-net-worth net new asset flows accelerate, then JPM Asset & Wealth Management and MS Wealth Management will face heightened advisor compensation and fee competition within 4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock competes head-to-head with J.P. Morgan Asset Management in active funds, ETFs, and major institutional/sovereign mandates.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If institutional allocators shift further toward low-fee ETFs and private-market sleeves, then JPM Asset Management fee rates will face downward pressure from BLK within 4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & 2026 sovereign mandate competition reporting",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes with JPMorgan Chase's consumer wealth and self-directed brokerage platforms for retail client assets and cash sweep deposits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If short-term interest rates decline, then deposit-sorting competition between Chase wealth accounts and SCHW cash products will ease within 2-4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KKR competes with JPMorgan in private credit and direct lending while partnering with JPM on syndicated leveraged finance and sponsor buyouts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If private credit funds led by KKR capture a larger share of middle-market and large-cap LBO financing, then JPM syndicated leveraged-loan underwriting fees will compress within 4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & 2025-2026 private credit market reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Visa provides the payment network rails for major Chase credit and debit portfolios (including Prime Visa, United, Disney) and partners on Visa Direct real-time push-to-card payments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If U.S. consumer card spend or regulatory debit interchange caps tighten, then JPM card fee economics and Visa network volume rebates will adjust within 2-4 quarters.",
+      "source": "Visa / J.P. Morgan Payments disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Mastercard operates the payment network for Chase co-branded cards including the DoorDash Rewards Mastercard and the Apple Card portfolio transitioning to Chase.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPM retains Mastercard as the network throughout the ~$20B Apple Card migration, then MA will preserve US credit volume while JPM captures issuer economics within 8 quarters.",
+      "source": "Apple / JPMorgan / Mastercard Apple Card transition disclosures (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of America is a primary U.S. money-center banking peer competing across consumer deposits, credit cards, commercial banking, and investment banking.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If deposit beta rises during a Federal Reserve rate shift, then JPM and BAC net interest income margins will move in tight correlation within 2 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes directly with JPMorgan in global treasury and trade solutions, corporate payments, markets, and U.S. co-brand credit cards.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If C wins major multinational treasury mandates through its services restructuring, then J.P. Morgan Payments cross-border fee growth could moderate within 4 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WFC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wells Fargo competes across U.S. consumer/commercial banking and expanded corporate/investment banking competition following the lifting of its Federal Reserve asset cap.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WFC deploys balance-sheet capacity aggressively into corporate lending and M&A advisory post-asset-cap removal, then JPM domestic commercial loan spreads will face increased competition within 4-6 quarters.",
+      "source": "JPMorgan Chase FY2025 Form 10-K (filed 2026-02-13) & 2025-2026 banking competition reports",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per JPMorgan Chase's FY2025 Form 10-K (filed Feb 13, 2026; $182.4B net revenue), no single customer accounts for >=10% of consolidated revenue. However, JPM discloses concentration risks in U.S. macroeconomic/geographic exposure (48 states and D.C.), specific industry/counterparty credit exposures, wholesale funding sources, and heavy operational dependence on third-party cloud, data, and security vendors.",
+  "key_risks": [
+    "Operational and cyber disruption risk from third-party cloud computing, data, and security vendors supporting chase.com and core payment rails",
+    "Integration and credit-underwriting execution risk during the 24-month migration of the ~$20B Apple Card portfolio from Goldman Sachs",
+    "Margin and market-share compression from private credit firms (e.g., KKR), fintechs, and post-asset-cap commercial banking peers (e.g., WFC)",
+    "Regulatory, interchange, and capital-requirement changes affecting card co-brand economics and U.S. money-center bank returns",
+    "Rising technology expenditure (~$19.8B 2026 tech budget) creating execution and ROI risk if AI and cloud modernization initiatives lag"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:55:32",
+    "seconds": 74
+  }
+}

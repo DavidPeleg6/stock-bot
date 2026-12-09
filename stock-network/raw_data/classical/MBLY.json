@@ -1,28 +1,29 @@
 {
   "ticker": "MBLY",
   "classical_view": "fairly valued",
-  "confidence": 0.4,
-  "summary": "Mobileye is an ADAS and autonomous-driving chip and software supplier with TTM revenue of $2.0B and a 48.6% gross margin, but GAAP operating margin of -18.0% and TTM net income of -$4.03B reflect a large non-cash charge. Reported FCF is $0.32B (15.8% margin), yet SBC of $0.34B (17.1% of revenue) consumes essentially all of it. A DCF of $6.23 (+36%) is offset by weak earnings quality.",
-  "business_model": "Mobileye sells EyeQ vision chips with perception software to automakers via Tier-1s for ADAS and driver assistance, plus emerging surround, Supervision and Chauffeur systems and robotaxi products. Revenue is per-chip with high customer concentration and long design-win cycles.",
-  "profitability": "Gross margin of 48.6% is stable (42.2nd percentile), but operating margin fell from -2.0% in 2022 to -18.0% TTM and ROIC is -4.2% vs 11.5% WACC. TTM net income of -$4.03B vs -$0.39B for FY2025 points to a goodwill or intangible impairment, a non-cash item. DuPont: net margin dominated by that charge, 0.23x turnover and 1.08x leverage.",
-  "growth": "Revenue was $1.87B in 2022, $2.08B in 2023, $1.65B in 2024 (inventory destocking), $1.89B in 2025 and $2.0B TTM, a 3-year CAGR of only 0.4%. FCF has risen to $0.52B in 2025 but fell to $0.32B TTM. Growth is lumpy and tied to auto production and customer inventory.",
-  "balance_sheet": "Cash is $1.5B, total equity $8.23B and the current ratio 4.44; total debt is reported as null and the EV of $2.4B is below market cap of $3.9B. Interest coverage and net debt/EBITDA are not meaningful. Altman Z of 2.73 is in the grey zone, distorted by the large goodwill base.",
-  "cash_flow_quality": "TTM FCF is $0.32B with capex only 4.9% of revenue, but SBC at 17.1% of revenue ($0.34B) means FCF after SBC is about zero. The Piotroski F-score is 6 (52.6th percentile). The reported FCF yield of 8.1% is therefore overstated.",
-  "valuation": "Forward P/E of 9.45x and EV/sales of 1.2x look low against peer medians (106x and 9.5x, sector-level and not directly comparable). The DCF of $6.23/share (+36%) ignores SBC; adjusting for it would eliminate most upside. The reverse DCF implies FCF can decline 3.9% a year, which is undemanding, but profits are not yet GAAP-positive.",
-  "moat": "Moat is a large installed base and data advantage in camera-based ADAS (EyeQ in many automakers), with design-win lock-in. It faces pressure from Nvidia, Qualcomm and in-house OEM silicon and customer concentration.",
+  "confidence": 0.62,
+  "summary": "Mobileye Global combines dominant automotive ADAS market share and a strong net-cash balance sheet with contracting GAAP operating margins and heavy stock-based compensation. While TTM FCF is $0.32B (8.8% FCF yield) and a crude DCF implies 46.57% upside, SBC of $0.34B (17.1% of revenue) completely consumes free cash flow, and 3-year revenue CAGR is flat at 0.4%. Net cash of $1.50B and a -5.83% implied FCF decline provide downside support, but weak GAAP profitability and competitive pressures leave the stock fairly valued.",
+  "business_model": "Mobileye sells proprietary EyeQ system-on-chips tightly bundled with computer-vision software, crowdsourced HD mapping (REM), and autonomous driving stacks across a tiered ladder from base ADAS to SuperVision and Chauffeur. It acts as a Tier-2 and Tier-1.5 supplier to over 50 global automakers, monetizing per-vehicle silicon shipments and higher-value software/system bundles.",
+  "profitability": "TTM gross margin is solid at 48.55% (49.4th percentile vs auto parts peer median 15.18%), but TTM operating margin deteriorated to -17.96% (from -2.0% in 2022; 7.6th percentile vs peer median 6.56%), alongside a -4.2% ROIC versus an 11.5% WACC. DuPont shows a -49.0% ROE driven by a -201.25% net margin (weighed down by large non-operating/impairment charges), 0.2256x asset turnover, and 1.0794x equity multiplier.",
+  "growth": "Revenue has stalled at a 0.4% 3-year CAGR (21.4th percentile vs peer median 5.26%), moving from $1.87B in 2022 to $1.65B in 2024 and $2.00B TTM. GAAP operating losses deepened from -$0.04B in 2022 to -$0.36B TTM, though FCF held steady at $0.32B TTM, reflecting cyclical auto production and Chinese EV mix shifts.",
+  "balance_sheet": "The balance sheet is debt-free with $1.50B in cash (roughly 42% of its $3.6B market cap) and $8.23B in equity. Liquidity is very strong with a 4.44x current ratio, and its Altman Z-score of 2.47 sits in the grey zone largely due to depressed GAAP earnings rather than leverage risk.",
+  "cash_flow_quality": "Headline TTM FCF is $0.32B (15.82% margin) with modest capex of $0.10B (4.9% of revenue), but SBC of $0.34B (17.1% of revenue) exceeds 100% of FCF, making SBC-adjusted free cash flow slightly negative. A Piotroski F-score of 6 (52.5th percentile vs peer median 6.5) reflects mixed underlying quality.",
+  "valuation": "MBLY trades at 8.77x forward P/E (vs peer median 7.03x), 1.06x EV/Sales (vs peer median 0.62x), and 11.4x P/FCF (8.8% FCF yield vs peer median 5.97%). While the crude DCF indicates $6.23 per share (+46.57% upside) and reverse DCF prices in a -5.83% 10-year FCF decline, taking the DCF at face value ignores the $0.34B SBC burden that wipes out economic FCF.",
+  "moat": "Mobileye's moat rests on its ~70% global ADAS market share, over 200 million vehicles deployed, multi-year OEM design wins, and its REM crowdsourced mapping data flywheel. However, durability is challenged by OEMs building in-house software, high-end competition from NVIDIA and Qualcomm, and Chinese ADAS rivals.",
   "risks": [
-    "Customer concentration and OEM in-house chips",
-    "Auto production and inventory cycles",
-    "High SBC and persistent GAAP losses",
-    "Competition from Nvidia and Qualcomm",
-    "Impairment-driven earnings volatility"
+    "Excessive SBC (17.1% of revenue) exceeding headline FCF",
+    "Contracting operating margins (-17.96% TTM) and negative ROIC (-4.2%)",
+    "Competition from NVIDIA, Qualcomm, and in-house OEM ADAS stacks",
+    "ASP and margin pressure from Chinese automotive exposure"
   ],
-  "bull_case": "At 1.2x EV/sales with $1.5B cash and 48.6% gross margin, any sustained volume growth and operating leverage would lift earnings from a low base. Reported FCF of $0.32B gives some support.",
-  "bear_case": "SBC consumes the entire FCF, operating margin is negative and revenue has not grown in three years. The large impairment signals prior acquisition value was overstated.",
-  "verdict": "Mobileye looks fairly valued on classical analysis, where cheap sales and FCF multiples are offset by SBC dilution and negative operating earnings; low confidence given data noise (null debt, impairment). This is classical fundamental analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T11:48:18",
+  "bull_case": "A debt-free balance sheet with $1.50B cash and an 8.8% headline FCF yield provide strong valuation support while pricing in a -5.83% FCF decline. Scaling higher-ASP SuperVision and Chauffeur programs across Western OEMs could reaccelerate revenue and restore operating leverage.",
+  "bear_case": "With SBC consuming all of its $0.32B TTM FCF and 3-year revenue growth stalled at 0.4%, shareholders face ongoing dilution without economic cash return. Intensifying competition from NVIDIA, Qualcomm, and domestic Chinese chipmakers could permanently compress margins.",
+  "verdict": "MBLY is fairly valued: its $1.50B net cash cushion and low expectations (-5.83% implied FCF growth) offset the reality that 17.1% SBC-to-revenue eliminates its headline FCF and leaves ROIC negative. This is a classical fundamental analysis only and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:44:08",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:56"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:15:51",
+    "seconds": 68,
+    "batch": 42
   }
 }

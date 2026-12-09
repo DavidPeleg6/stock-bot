@@ -1,28 +1,29 @@
 {
   "ticker": "APLD",
   "classical_view": "overvalued",
-  "confidence": 0.6,
-  "summary": "Applied Digital is an early-stage AI data-center builder with TTM revenue of $0.85B (FY2026 $0.61B vs $0.23B) but a TTM operating margin of -28.6%, net loss of $0.47B and FCF of -$4.46B. Its balance sheet is levered (debt $6.48B vs cash $2.95B, Altman Z 0.48) and the $7.9B enterprise value is 9.3x sales. Profitability ratios are not meaningful at this stage, and the stock is valued on build-out execution rather than current earnings.",
-  "business_model": "Applied Digital designs, builds and operates high-performance data-center campuses (mainly in North Dakota and other US sites) leased to AI and HPC customers, with a legacy cloud/hosting segment. Revenue comes from long-term colocation and lease contracts with large tenants, funded by heavy project-level debt and equity.",
-  "profitability": "Margins are not meaningful in the usual sense because the company is in build-out: gross margin 20.2% TTM, operating margin -28.6% (improved from -77.5% in FY2023), net margin -54.9%. ROIC is -3.7% vs an 8.2% WACC and ROE -29.2%. DuPont shows a negative margin, very low asset turnover of 0.07x (assets are mostly construction in progress) and a 7.3x equity multiplier.",
-  "growth": "Revenue rose from $0.06B in FY2023 to $0.61B in FY2026 and $0.85B TTM (3-year CAGR 123%), but off a tiny base and driven by lease-up of new capacity. Future growth depends on completing campuses and signing tenants, so it is lumpy and execution-dependent. EPS and FCF are negative with no earnings base to extrapolate.",
-  "balance_sheet": "Total debt is $6.48B against cash of $2.95B and equity of $1.6B, with interest coverage of -2.3x (operating income does not cover interest) and a current ratio of 2.56x supported by raised capital. Altman Z of 0.48 is in the distress zone, though the score is distorted by construction-stage assets and project financing. Net debt/EBITDA is not meaningful because EBITDA is negative.",
-  "cash_flow_quality": "FCF is -$4.46B TTM on capex of $4.69B (549% of revenue), so the business consumes capital faster than it produces it. SBC is $0.27B (31.8% of revenue), a heavy dilution burden. F-score is 5 (28th percentile), and FCF conversion is not meaningful.",
-  "valuation": "P/E, EV/EBITDA and P/FCF are not meaningful (negative), and the DCF is unavailable because there is no positive FCF base. The only usable multiple is EV/sales of 9.3x vs a 1.6x peer median. The FCF yield is -102%, so valuation rests entirely on future lease revenue and yield-on-cost of the build-out, which the numbers cannot confirm.",
-  "moat": "The moat is thin: scarce powered land, grid interconnection and construction know-how matter in a power-constrained market, and long-term leases give contracted visibility. But tenant concentration, a lack of proprietary technology and reliance on capital markets make it a financing and execution story rather than a durable franchise.",
+  "confidence": 0.85,
+  "summary": "Applied Digital has achieved explosive top-line expansion (122.6% three-year revenue CAGR to $0.85B TTM) by pivoting into liquid-cooled AI data centers. However, classical fundamentals are deeply unprofitable: operating margin is -28.58%, TTM FCF is -$4.46B on $4.69B capex, SBC consumes 31.8% of revenue, and Altman Z is 0.45 with $6.48B in debt. Paying 8.71x EV/Sales—more than 6x its IT services peer median of 1.34x—offers no fundamental margin of safety.",
+  "business_model": "Applied Digital designs, builds, and operates purpose-built, high-density liquid-cooled data centers ('AI Factories' such as Polaris Forge and Delta Forge) in North America. Following the ChronoScale cloud services spin-off, it focuses on long-term (typically 15-year) take-or-pay colocation leases with AI hyperscalers and cloud providers like CoreWeave.",
+  "profitability": "Gross margin improved from 19.9% in FY23 to 25.8% in FY26 (20.22% TTM, 10.4th percentile vs 29.86% peer median), while operating margin narrowed from -77.5% to -28.58% TTM (5.1st percentile vs 10.52% peer median). Returns are deeply negative with ROE at -29.2% and ROIC at -3.7% (vs 7.92% WACC and 14.66% peer median). DuPont shows negative net margin (-54.9%) and sluggish asset turnover (0.073x) amplified by high leverage (7.31x equity multiplier).",
+  "growth": "Revenue surged from $0.06B in FY23 to $0.61B in FY26 ($0.85B TTM), a 122.6% three-year CAGR (98.9th percentile vs 3.44% peer median), backed by multi-gigawatt contracted pipelines. However, losses and cash burn widened alongside scale, with TTM net loss reaching -$0.47B and FCF deteriorating from -$0.07B in FY23 to -$4.46B TTM. Growth durability depends entirely on timely campus delivery and tenant creditworthiness.",
+  "balance_sheet": "APLD carries $6.48B in total debt against $2.95B in cash and $1.60B in equity, leaving net debt of $3.53B with negative EBITDA (-$0.06B) and -2.27x interest coverage. While the 2.56x current ratio reflects recent capital raises, an Altman Z-score of 0.45 signals high financial distress risk. Heavy reliance on senior secured notes and project-level financing exposes equity holders to dilution and refinancing risk.",
+  "cash_flow_quality": "Cash flow quality is extremely weak, with TTM capex of $4.69B (549.3% of revenue) driving -$4.46B in FCF (-521.8% FCF margin). Stock-based compensation is an acute burden at $0.27B (31.8% of revenue), severely diluting shareholders. Its Piotroski F-score of 5 (29.8th percentile vs 6.0 peer median) reflects revenue growth offset by persistent losses, cash burn, and leverage.",
+  "valuation": "With negative earnings, EBITDA, and FCF, P/E, EV/EBITDA, and DCF valuations are unavailable, leaving EV/Sales at 8.71x—a massive premium to the 1.34x IT services peer median—and an FCF yield of -114.0% (0.9th percentile). While the missing DCF cannot capture future contracted lease cash flows once campuses stabilize, paying 8.71x EV/Sales for a heavily indebted, cash-burning developer prices in flawless multi-year execution.",
+  "moat": "APLD's emerging moat relies on securing scarce, gigawatt-scale grid power allocations and delivering specialized liquid-cooled facilities ahead of traditional real estate timelines. However, its business remains capital-intensive and dependent on concentrated hyperscaler tenants rather than network effects.",
   "risks": [
-    "Heavy debt and capital-market dependence (debt $6.48B, Altman Z 0.48)",
-    "Dilution: SBC 31.8% of revenue and ongoing equity raises",
-    "Tenant concentration and counterparty risk",
-    "Construction, power and delivery delays",
-    "Negative FCF of -$4.46B TTM with no earnings anchor"
+    "Extreme cash burn (-$4.46B TTM FCF) requiring continuous external capital",
+    "High debt ($6.48B) with negative interest coverage and 0.45 Altman Z",
+    "Severe shareholder dilution from 31.8% SBC/revenue",
+    "Customer concentration and construction delay risks on mega-campuses"
   ],
-  "bull_case": "If campuses are delivered on time and leased on long contracts, revenue could scale several-fold and operating margins turn positive as depreciation is absorbed. Contracted lease income could eventually justify the build-out cost.",
-  "bear_case": "Delays, cost overruns or loss of a key tenant would leave a debt-laden balance sheet (net debt about $3.5B) with negative cash flow and refinancing pressure. Further equity issuance would dilute holders heavily.",
-  "verdict": "The stock looks overvalued on fundamentals because no earnings or FCF support the $7.9B enterprise value, and the balance-sheet risk is high. Confidence is moderate since the build-out outcome is genuinely uncertain. This is classical fundamental analysis only and ignores price momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:47:46",
+  "bull_case": "Multi-gigawatt, 15-year take-or-pay AI leases at Polaris and Delta Forge provide substantial contracted revenue visibility once facilities reach ready-for-service milestones. If completed data centers generate high net operating income margins as planned, rapid EBITDA scaling could eventually justify the $7.4B enterprise value.",
+  "bear_case": "Burning $4.46B in FCF with $6.48B in debt, negative operating margins (-28.58%), and 31.8% SBC leaves almost no margin for construction delays, power bottlenecks, or tenant pullbacks. At 8.71x EV/Sales versus 1.34x peers, any funding tightening or lease repricing could trigger severe equity downside.",
+  "verdict": "Applied Digital is overvalued on classical fundamentals given its 8.71x EV/Sales multiple, -28.58% operating margin, 31.8% SBC burden, $4.46B TTM cash burn, and distressed 0.45 Altman Z-score. This is classical fundamental analysis only and ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:41:22",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:52:36"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:11:11",
+    "seconds": 68,
+    "batch": 26
   }
 }

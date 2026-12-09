@@ -1,28 +1,29 @@
 {
   "ticker": "SNAP",
-  "classical_view": "overvalued",
-  "confidence": 0.5,
-  "summary": "Snap has not reached GAAP profit (operating margin -1.8% TTM, net -2.3%) and SBC is 15.6% of revenue ($1.03B), exceeding FCF of $0.78B. The balance sheet carries $4.13B of debt, 7.4x net debt/EBITDA and an Altman Z of -0.39. The simple DCF (+71%) ignores SBC; on owner earnings the stock is not cheap at 57.7x EV/EBITDA.",
-  "business_model": "Snap runs Snapchat, a camera and messaging app, monetized mainly through advertising, with growing Snapchat+ subscriptions and Spectacles hardware.",
-  "profitability": "Gross margin 59.1% TTM, operating margin -1.8% vs -30.3% in FY22, improving. ROIC -2.6% vs 8.5% WACC. DuPont: -2.3% net margin x 0.87x turnover x 3.39x leverage.",
-  "growth": "3-year revenue CAGR 8.8% (50th percentile) vs 14.1% peer median; revenue $6.57B TTM. FCF improved from $0.06B (FY22) to $0.78B, but largely through SBC add-back and working capital. Ad revenue is cyclical and competitive.",
-  "balance_sheet": "Debt $4.13B vs cash $2.77B, net debt/EBITDA 7.37x, interest coverage -0.81x, current ratio 3.36x. Altman Z of -0.39 flags distress risk, though liquidity is adequate near term and debt is convertible notes.",
-  "cash_flow_quality": "FCF of $0.78B, but SBC of $1.03B is larger, so SBC-adjusted FCF is negative. Capex is 3.1% of revenue. Piotroski F is 5.",
-  "valuation": "EV/sales 1.62x vs 6.3x peers, forward P/E 6.8x, FCF yield 8.4%, EV/EBITDA 57.7x. The DCF of $9.19 vs $5.37 (+71%) ignores SBC dilution; the reverse DCF (-1% FCF growth) looks undemanding, but only if SBC is not treated as a real cost. Net of SBC, the stock is priced for improvement not yet shown.",
-  "moat": "Moat is narrow: strong engagement among younger users and AR features, but weak scale vs Meta and TikTok, and limited pricing power.",
+  "classical_view": "fairly valued",
+  "confidence": 0.6,
+  "summary": "Snap has expanded TTM gross margin to 63.34% and narrowed operating losses from -30.3% in 2022 to -1.94% TTM, but remains GAAP unprofitable with -2.6% ROIC and 7.37x net debt/EBITDA. While headline TTM FCF of $0.78B implies an 8.5% FCF yield and +73.66% DCF upside, $1.03B in SBC (16.7% of revenue) means economic FCF after dilution is negative. Discounted sales and forward earnings multiples offset high leverage and SBC burden, making SNAP fairly valued on classical metrics.",
+  "business_model": "Snap operates the Snapchat mobile camera and messaging platform, generating most of its revenue from mobile-native and augmented reality (AR) advertising alongside its growing Snapchat+ paid subscription tier. It targets advertisers seeking Gen Z and younger adult reach, leveraging daily AR Lens engagement and direct-response tools like Snap Pixel.",
+  "profitability": "Gross margin rebounded from 53.8% in 2024 to 63.34% TTM (68.4th percentile vs 60.86% peer median), while operating margin improved sharply from -30.3% in 2022 to -1.94% TTM (15.3rd percentile vs 14.58% peer median). ROIC remains negative at -2.6% (12.7th percentile vs 17.99% peer median) and well below the 8.48% WACC. DuPont decomposition shows a -2.47% net margin, 0.81x asset turnover, and elevated 3.3926x equity multiplier producing a -6.8% ROE.",
+  "growth": "Revenue grew at an 8.8% 3-year CAGR (55.6th percentile vs 12.51% peer median), rising from $4.60B in 2022 to $5.93B in 2025 and $6.13B TTM. Free cash flow expanded from $0.06B in 2022 to $0.44B in 2025 and $0.78B TTM, though EPS CAGR is unavailable due to ongoing net losses. Growth remains sensitive to digital ad cyclicality, SMB direct-response adoption, and competition from Meta and TikTok.",
+  "balance_sheet": "Snap carries $4.13B in debt against $2.77B in cash ($1.36B net debt) on $7.57B of assets and $2.23B of equity, resulting in a high 7.37x net debt/EBITDA ratio and -0.81x interest coverage. A 3.36x current ratio provides near-term liquidity, while the -0.46 Altman Z-score reflects cumulative losses and leverage, even though Altman Z is less suited to asset-light internet platforms.",
+  "cash_flow_quality": "TTM FCF of $0.78B (12.67% margin) contrasts with -$0.15B in net income because $1.03B of SBC (16.7% of revenue) is added back; adjusting for SBC, true economic FCF is negative. Capex is modest at $0.21B (3.4% of revenue). The Piotroski F-score of 5 (29.8th percentile vs 6.0 peer median) reflects margin progress tempered by leverage and negative GAAP earnings.",
+  "valuation": "At $5.31 ($9.2B market cap, $10.5B EV), SNAP trades at 1.72x EV/Sales (vs 3.57x peer median) and 6.75x forward P/E (vs 10.405x peers), but 57.17x EV/EBITDA (91.4th percentile vs 15.93x peers) and an 8.5% headline FCF yield (85.3rd percentile). The crude 2-stage DCF (8.48% WACC, 6.91% 5-year growth) outputs $9.22 (+73.66% upside) and the reverse DCF implies -1.22% 10-year FCF growth, but both overstate intrinsic value by treating SBC-inflated FCF as distributable cash.",
+  "moat": "Snap's moat centers on its large, younger-skewing user base and differentiated AR ecosystem, with three-quarters of users engaging with AR daily. However, intense competition for ad budgets from Meta, TikTok, and Google, plus privacy and youth-protection regulations, limits long-term pricing power.",
   "risks": [
-    "SBC at 15.6% of revenue exceeding FCF",
-    "Leverage and Altman Z below 1.8",
-    "Competition from Meta and TikTok",
-    "Ad-market cyclicality",
-    "Persistent GAAP losses"
+    "Heavy SBC of $1.03B (16.7% of revenue) masking negative economic FCF",
+    "High leverage at 7.37x net debt/EBITDA and -0.81x interest coverage",
+    "Intense ad-market competition from Meta, TikTok, and Google",
+    "Regulatory scrutiny over youth privacy and data tracking"
   ],
-  "bull_case": "Subscription and ad-platform improvements could produce operating leverage, taking operating margin positive and making the 8.4% FCF yield attractive.",
-  "bear_case": "If SBC is treated as a cost, there is no owner cash flow, while debt of $4.13B and negative operating income leave little cushion. Revenue growth is slower than peers.",
-  "verdict": "Optically cheap on FCF, but SBC and leverage mean low-quality earnings; modestly overvalued on a quality-adjusted basis with low confidence. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:49:46",
+  "bull_case": "Continued direct-response ad improvements, Spotlight monetization, and Snapchat+ growth could push GAAP operating margins into positive territory and reduce reliance on SBC. At 1.72x EV/Sales, even modest GAAP profitability would support meaningful multiple expansion toward peers.",
+  "bear_case": "If ad growth decelerates or privacy rules tighten, SNAP could remain trapped with negative ROIC (-2.6%), 7.37x net debt/EBITDA, and persistent shareholder dilution from 16.7% SBC. Headline FCF multiples would compress sharply once SBC is properly treated as a cash-equivalent expense.",
+  "verdict": "SNAP is fairly valued as its discounted 1.72x EV/Sales and improving operating trajectory offset its 7.37x net debt/EBITDA, negative ROIC, and 16.7% SBC burden that invalidates the crude DCF upside. This is a classical fundamental analysis only and explicitly ignores price momentum, supply-chain signals, and short-term news flow.",
+  "as_of": "2026-12-09T08:43:13",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:50:40"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:29",
+    "seconds": 66,
+    "batch": 37
   }
 }

@@ -70,8 +70,10 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: upstage/solar-mini-4-5:free
-  provider: nous
+  default: claude-haiku-5-5
+  provider: anthropic
+  base_url: https://api.anthropic.com
+  api_mode: anthropic_messages
 telemetry:
   shared_metrics:
     enabled: false
@@ -169,6 +171,8 @@ _default_plugins_installed:
 fallback_providers:
   - provider: nous
     model: upstage/solar-mini-4-5:free
+  - provider: llamacpp
+    model: gemma-4-12b-it-Q6_K
 cron:
   model: gemma-4-12b-it-Q6_K
   model_provider: llamacpp

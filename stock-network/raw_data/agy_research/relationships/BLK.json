@@ -1,0 +1,205 @@
+{
+  "ticker": "BLK",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "BlackRock and its external Aladdin investment-platform clients are hosted on Microsoft Azure, creating critical cloud infrastructure reliance.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure experiences a prolonged multi-region outage or security breach, then BlackRock's Aladdin client operations and technology service SLAs will suffer immediate disruption within 24 hours.",
+      "source": "BlackRock FY2025 Form 10-K (filed February 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) hosts BlackRock and external Aladdin client workloads alongside Azure to power core investment technology operations.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS raises enterprise cloud compute pricing or suffers a major availability zone failure, then BlackRock's Aladdin hosting costs or operational continuity will be impacted within 1 quarter.",
+      "source": "BlackRock FY2025 Form 10-K (filed February 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake powers the Aladdin Data Cloud, enabling institutional clients to integrate Aladdin portfolio data with external datasets without legacy file transfers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake's enterprise data-sharing adoption slows among asset managers, then Aladdin Data Cloud client onboarding growth will decelerate within 2 quarters.",
+      "source": "BlackRock & Snowflake Aladdin Data Cloud documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "NVIDIA serves as technical advisor to the BlackRock-led AI Infrastructure Partnership (AIP) and partnered with BlackRock in August 2026 on AI compute financing platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays next-generation AI factory GPU shipments, then deployment timelines and capital deployment for BlackRock's AIP data center investments will slip within 2 quarters.",
+      "source": "BlackRock AIP announcements (2025) & NVIDIA Compute Financing Press Release (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cisco joined the BlackRock-led AI Infrastructure Partnership (AIP) in May 2025 as a technology partner providing networking, hardware, and security for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco faces AI networking switch supply constraints, then AIP-backed data center buildouts like Aligned Data Centers will experience commissioning delays within 2 quarters.",
+      "source": "Cisco Press Release (May 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "GE Vernova collaborates with the BlackRock-led AI Infrastructure Partnership (AIP) to scale high-efficiency power generation and grid equipment for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Vernova's gas turbine or grid equipment lead times lengthen further, then BlackRock's AIP data center power-energization schedules will be delayed within 3 quarters.",
+      "source": "BlackRock AIP Press Release (March 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "BlackRock licenses S&P Dow Jones Indices benchmarks under long-term contracts for flagship iShares ETFs such as the iShares Core S&P 500 ETF (IVV).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If S&P Global increases index licensing fee rates upon contract renewal, then BlackRock's iShares fund operating margins or expense ratios will face pressure within 4 quarters.",
+      "source": "BlackRock FY2025 Form 10-K (filed February 25, 2026) & iShares product disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BlackRock partnered with JPMorgan's Kinexys blockchain platform to launch tokenized European money market funds for 24/7 collateral settlement, while also interacting in clearing and asset management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JPMorgan's Kinexys tokenized settlement network gains institutional adoption, then BlackRock's Institutional Cash Series AUM in tokenized share classes will expand within 4 quarters.",
+      "source": "BlackRock & JPMorgan Kinexys tokenization partnership reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes directly with BlackRock for retail and RIA assets via low-cost Schwab ETFs while also serving as a major brokerage distribution platform for iShares.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab cuts fees on its core U.S. equity ETFs, then BlackRock's iShares retail net inflows will face heightened fee-compression pressure within 2 quarters.",
+      "source": "Asset management industry competitive reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes with BlackRock in institutional and high-net-worth asset management while also distributing BlackRock and iShares products across its wealth platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley shifts wealth-management model portfolios toward proprietary funds, then BlackRock's U.S. retail wealth net inflows will slow within 2 quarters.",
+      "source": "Asset management competitive landscape reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Goldman Sachs Asset Management competes with BlackRock for institutional active, fixed-income, and alternative mandates while co-participating in NVIDIA's 2026 compute financing initiative.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs accelerates third-party alternative fundraising, then BlackRock's institutional private-market mandate win rates will face tighter competition within 4 quarters.",
+      "source": "Asset management competitive reports (2025-2026) & NVIDIA Press Release (August 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KKR competes directly with BlackRock's expanded private-markets platform (post-GIP and HPS acquisitions) across private credit, infrastructure, and alternative capital raising.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KKR increases private credit origination yields or fund-raising share, then BlackRock's private-markets fee-paying AUM growth will moderate within 4 quarters.",
+      "source": "BlackRock 2025-2026 strategic disclosures & alternative asset industry reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "BlackRock licenses MSCI equity and factor indexes for core iShares international and emerging-market ETFs under long-term agreements amended in early 2026.",
+      "revenue_exposure": "10.8% of MSCI consolidated operating revenues (MSCI FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If BlackRock experiences a 10% decline in MSCI-linked iShares ETF AUM, then MSCI's asset-based index fee revenue will decline noticeably within 2 quarters.",
+      "source": "MSCI FY2025 Form 10-K & early 2026 SEC index license amendment filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "State Street competes directly with BlackRock in passive/ETF management via SSGA (Big Three) while also providing third-party custody and fund-administration infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If State Street suffers a major custody or fund-accounting operational outage, then BlackRock-managed funds utilizing third-party custody infrastructure could face settlement delays within 1 week.",
+      "source": "BlackRock FY2025 Form 10-K (filed February 25, 2026) & Proxy peer group disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "BNY Mellon is a key third-party provider of custody, fund administration, and accounting services supporting BlackRock's managed investment products.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BNY Mellon experiences a cybersecurity or clearing disruption, then BlackRock's fund NAV calculation and trade settlement operations will be impaired within 24 hours.",
+      "source": "BlackRock FY2025 Form 10-K (filed February 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Blackstone is BlackRock's primary alternative-asset rival in private credit, real estate, and infrastructure following BlackRock's GIP and HPS integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Blackstone captures a larger share of wealth-channel evergreen private-credit inflows, then BlackRock's retail alternatives AUM growth will trail consensus within 4 quarters.",
+      "source": "BlackRock 2025-2026 strategic disclosures & industry reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NEE",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "NextEra Energy collaborates with the BlackRock-led AI Infrastructure Partnership (AIP) to supply renewables, storage, and multi-form power for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NextEra Energy's interconnection queues delay utility-scale power delivery, then BlackRock's AIP data center expansion targets will face timeline slippage within 3 quarters.",
+      "source": "BlackRock & NextEra Energy AIP Press Release (March 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per BlackRock's FY2025 Form 10-K (filed February 25, 2026), BlackRock serves a diversified global client base across more than 100 countries and no single client accounts for 10% or more of consolidated revenue, though large institutional mandate wins or redemptions can materially affect AUM and periodic fee income.",
+  "key_risks": [
+    "Heavy operational reliance on third-party cloud providers (Microsoft Azure and Amazon Web Services) to host BlackRock and external Aladdin clients, introducing infrastructure stability and cybersecurity risks.",
+    "Dependence on a concentrated group of third-party index and data providers (such as MSCI and S&P Dow Jones Indices) under long-term contracts, limiting fee renegotiation flexibility.",
+    "Operational concentration among key third-party custodians, fund administrators, and clearing institutions (such as BNY Mellon and State Street).",
+    "Intense fee compression and distribution competition in passive ETFs (Vanguard, State Street, Charles Schwab) alongside execution and integration risks in private markets (GIP, HPS) competing against KKR and Blackstone."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:54:17",
+    "seconds": 67
+  }
+}

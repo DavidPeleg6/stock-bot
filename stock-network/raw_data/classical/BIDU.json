@@ -1,28 +1,29 @@
 {
   "ticker": "BIDU",
-  "classical_view": "fairly valued",
-  "confidence": 0.4,
-  "summary": "Baidu has a large net cash position ($27.9B cash vs $17.2B debt) and trades at 4.9x EV/EBITDA, 0.55x EV/sales and 10.9x forward P/E. But operating margin has halved to 6.6% TTM, FCF is -$2.34B on $2.01B capex (AI/cloud buildout), the F-score is 2 and revenue has stalled. Cheap but deteriorating, with an unreliable DCF (+105%).",
-  "business_model": "Baidu runs China's leading search engine and online marketing, plus Baidu AI Cloud, the Apollo autonomous-driving and ERNIE AI model businesses, and iQiyi streaming exposure.",
-  "profitability": "Gross margin 39.5% TTM vs 51.7% in FY23, operating margin 6.6% vs 16.2%, flagged contracting. ROIC 3.1% vs 6.47% WACC. DuPont: 6.3% net margin x 0.27x turnover x 1.73x leverage.",
-  "growth": "3-year revenue CAGR 1.4% (29.8th percentile); revenue slipped from $20.18B (FY23) to $19.03B TTM. Core advertising is under pressure while AI cloud grows. Revenue is cyclical with the Chinese ad market.",
-  "balance_sheet": "Cash $27.94B vs debt $17.18B, net debt/EBITDA -5.06x, current ratio 2.54x, interest coverage 3.15x. Altman Z of 1.69 is below 1.8 but liquidity is ample; the score is distorted by the large asset base.",
-  "cash_flow_quality": "FCF was -$2.34B TTM (conversion -194%) as capex of $2.01B (10.6% of revenue) plus working capital exceeded operating cash flow. Several figures use annual fallbacks (capex, SBC, D&A). Piotroski F is 2 (0.6th percentile), very weak.",
-  "valuation": "EV/EBITDA 4.9x vs 27.5x peers (US-heavy peer set), forward P/E 10.9x, EV/sales 0.55x; EV is just half of market cap because of net cash. The DCF at $128 vs $62.47 relies on a positive FCF assumption and should be discounted given FCF is negative. Reverse DCF of -10.5% reflects the low bar, but the investment cycle makes FCF recovery uncertain.",
-  "moat": "Moat is a dominant Chinese search position and data/model assets, but it is eroding as AI chatbots and short-video platforms capture attention and ad budgets. Narrow and under pressure.",
+  "classical_view": "undervalued",
+  "confidence": 0.6,
+  "summary": "Baidu is a deeply discounted Chinese internet and AI cloud leader trading at 3.82x EV/EBITDA and 0.55x EV/Sales, with $10.75B in net cash representing half its $21.3B market cap. Fundamental quality has deteriorated sharply during its pivot from legacy search ads to capital-intensive AI cloud, leaving TTM FCF at -$2.33B, ROIC at 3.1% below its 6.47% WACC, and a Piotroski F-score of 2. Even so, the reverse DCF prices in -10.39% annual FCF contraction over 10 years and the DCF implies 104.16% upside, making the shares undervalued despite execution risks.",
+  "business_model": "Baidu operates China's leading internet search platform alongside a rapidly scaling full-stack AI Cloud business offering GPU rentals, the ERNIE foundation model platform (Qianfan), proprietary Kunlunxin chips, and Apollo Go autonomous driving. Online marketing (search ads) has historically funded the business, though AI cloud and enterprise contracts now drive over half of core general revenue.",
+  "profitability": "Profitability is contracting sharply as legacy search erodes and AI cloud scales: gross margin fell from 51.7% in 2023 to 39.46% TTM (34.4th percentile vs 63.34% peer median), and operating margin compressed from 16.2% in 2023 to 6.56% TTM (30.2nd percentile vs 14.58% peers). ROIC of 3.1% (19.2nd percentile vs 17.99% peers) sits well below its 6.47% WACC, and ROE is 2.9%. DuPont shows a weak 6.31% net margin, 0.2687x asset turnover, and 1.7273x equity multiplier.",
+  "growth": "Revenue has stagnated at a 1.4% 3-year CAGR (25.1st percentile vs 12.51% peer median), slipping from $20.17B in 2023 to $19.34B in 2025 and $19.02B TTM, while 3-year EPS CAGR is -11.7%. Baidu faces a two-speed dynamic where surging AI cloud demand is offset by cannibalization and macro pressure in high-margin search advertising. Statements are reported in CNY and converted at 0.14984 USD/CNY.",
+  "balance_sheet": "Baidu's balance sheet provides substantial downside protection, holding $27.92B in cash against $17.17B in debt on $40.98B of equity ($10.75B net cash, net debt/EBITDA -3.89x). Current ratio is healthy at 2.54x and interest coverage is 3.15x. The Altman Z-score of 1.69 sits below 1.8 due to compressed earnings and low asset turnover rather than immediate liquidity stress.",
+  "cash_flow_quality": "Cash-flow quality has deteriorated markedly, with TTM FCF swinging to -$2.33B (-12.27% margin, -194.3% FCF conversion) from +$3.79B in 2023, driven by $2.01B in TTM capex (10.6% of revenue) for AI infrastructure. SBC is modest at 2.8% of revenue ($0.54B). A Piotroski F-score of 2 (1.5th percentile vs 6.0 peer median) signals broad fundamental weakness.",
+  "valuation": "At $62.67 ($21.3B market cap, $10.6B EV), BIDU trades at extreme trough multiples of 3.82x EV/EBITDA (2.4th percentile vs 16.94x peers), 0.55x EV/Sales (vs 3.57x peers), and 10.90x forward P/E (vs 10.155x peers). The DCF yields $127.94 per share (+104.16% upside) at 3.22% 5-year growth and 6.47% WACC, while the reverse DCF implies -10.39% 10-year FCF contraction. Although the crude DCF overlooks TTM negative FCF and ongoing $2B+ annual AI capex needs, pricing the business for perpetual 10% annual decline appears overly punitive given $10.75B in net cash.",
+  "moat": "Baidu's moat rests on its Chinese-language search data heritage and a differentiated full-stack AI architecture spanning Kunlunxin chips, PaddlePaddle frameworks, GPU cloud, and ERNIE models. Multi-year enterprise cloud contracts increase stickiness, though domestic competition from Alibaba, Tencent, and AI startups is intense.",
   "risks": [
-    "Negative FCF during AI capex cycle",
-    "Core ad revenue decline and margin compression",
-    "China regulatory and geopolitical risk",
-    "Competition from Tencent, ByteDance and AI assistants",
-    "F-score of 2 and weak ROIC"
+    "Negative TTM FCF (-$2.33B) from heavy AI capex ($2.01B) and shrinking search ads",
+    "Weak capital efficiency with ROIC (3.1%) below WACC (6.47%) and F-score of 2",
+    "Intense domestic AI and cloud competition from Alibaba, Tencent, and startups",
+    "US semiconductor export controls and CNY FX translation exposure"
   ],
-  "bull_case": "If AI cloud and Apollo scale and capex normalizes, FCF could rebound, and net cash plus a 0.55x EV/sales multiple leave large upside.",
-  "bear_case": "If search erodes faster than AI revenue builds, margins keep compressing and capex continues to burn cash. Value could be trapped by regulation and governance.",
-  "verdict": "Low multiples and a net cash balance offset deteriorating margins, negative FCF and weak quality scores; fairly valued with low confidence. This is classical analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:50:02",
+  "bull_case": "With $10.75B in net cash covering half its market cap and EV/EBITDA at just 3.82x, Baidu prices in a -10.39% 10-year FCF decline that leaves substantial upside if AI cloud monetization stabilizes cash flows. Its full-stack Kunlunxin-to-ERNIE ecosystem positions it to capture enterprise AI adoption in China.",
+  "bear_case": "Margin compression (operating margin down to 6.56% TTM), a Piotroski F-score of 2, and -$2.33B TTM FCF point to severe value-trap risk as high-margin search ads erode. Heavy ongoing capex (10.6% of revenue) and sub-WACC ROIC of 3.1% could keep free cash flow depressed for years.",
+  "verdict": "Baidu is undervalued on classical fundamentals because its 3.82x EV/EBITDA, massive net-cash buffer, and -10.39% implied FCF decline overly discount its assets despite real FCF burn and margin compression. This is a classical fundamental analysis only and explicitly ignores price momentum and supply-chain signals.",
+  "as_of": "2026-12-09T08:43:26",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:50:40"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:14:43",
+    "seconds": 69,
+    "batch": 38
   }
 }

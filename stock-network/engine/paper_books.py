@@ -32,7 +32,8 @@ import trade_levels as TL  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "monthly_recommendations"
 SLEEVE_FLEX = RAW / "sleeve_flex.json"
-COST = 0.001
+COST = 0.001            # legacy per-side cost for books built before v6 (no "traded" field)
+COST_SIDE = 0.0015      # v6 A11: 15 bps per side on traded weight
 BORROW_D = 0.01 / 252
 
 
@@ -41,8 +42,10 @@ def _vol20(h, t):
     return float(r.std()) if len(r) >= 10 else np.nan
 
 
-def build(plan, df, prices):
-    """df: features frame indexed by ticker with composite/momentum columns, prices: closes <= asof."""
+def build(plan, df, prices, cfg=None, rec_dir=None):
+    """df: features frame indexed by ticker with composite/momentum columns, prices: closes <= asof.
+    v6 (2026-12-09): engine_no_ai = pure-quant composite (fallback_weights: no forecast/ripple/LLM), gap_only, v6_blind_exit;
+    every position carries `traded` = fraction of its weight that is new vs the same book last month (15 bps per side)."""
     asof = plan["asof"]
     h = prices.loc[: pd.Timestamp(asof)]
     last = h.iloc[-1]
@@ -59,7 +62,12 @@ def build(plan, df, prices):
     # engine without the AI layer: top 12 by composite0 (quant signals only, before the AI conviction), equal weight.
     # Main book minus this book = what the AI review (conviction + its exclusions) adds; the AI score can't be backtested
     # honestly (the model knows how past months turned out), so it is measured live.
-    c0 = df.loc[ok, "composite0"].dropna().sort_values(ascending=False) if "composite0" in df.columns else pd.Series(dtype=float)
+    fw = (cfg or {}).get("fallback_weights")
+    if fw:
+        qc = sum(float(w_) * df.loc[ok, s_] for s_, w_ in fw.items() if s_ in df.columns and w_)
+        c0 = (qc + df.loc[ok, "insider_bonus"]).dropna().sort_values(ascending=False)
+    else:
+        c0 = df.loc[ok, "composite0"].dropna().sort_values(ascending=False) if "composite0" in df.columns else pd.Series(dtype=float)
     books["engine_no_ai"] = {"desc": "shadow: quant composite only (no AI conviction), top 12, equal weight",
                              "positions": [{"ticker": t, "side": 1, "weight": round(1 / 12, 4), "entry_price": round(float(last[t]), 4)} for t in c0.index[:12]]}
     # sleeves 30/70 (+/-10 flex)
@@ -88,9 +96,34 @@ def build(plan, df, prices):
                                           (float(p["entry_price"]) for p in plan["positions"] if p["ticker"] == x["ticker"]), None)} for x in ls.get("longs", [])]
                                       + [{"ticker": x["ticker"], "side": -1, "weight": abs(x["weight"]), "entry_price": round(float(last[x["ticker"]]), 4),
                                           "stop": x["trade"]["stop_loss"]} for x in ls.get("shorts", [])]}
+    if "forecast_gap_raw" in df.columns and df["forecast_gap_raw"].notna().any():
+        g = df.loc[[t for t in ok if t in df.index], "forecast_gap_raw"].dropna()
+        g = g[g > 0].sort_values(ascending=False)[:12]
+        if len(g):
+            books["gap_only"] = {"desc": "v6: top 12 by positive forecast gap (pooled p - market q, x payoff), equal weight",
+                                 "positions": [{"ticker": t, "side": 1, "weight": round(1 / len(g), 4), "entry_price": round(float(last[t]), 4)} for t in g.index]}
+        books["v6_blind_exit"] = {"desc": "v6 A9: main plan; a holding flagged forecast_flip by the blind mid-month re-ask is sold to cash at the next close",
+                                  "positions": [{"ticker": p["ticker"], "side": 1, "weight": float(p.get("actual_weight") or p["weight"]),
+                                                 "entry_price": float(p["entry_price"])} for p in plan["positions"]]}
     books["ew_universe"] = {"desc": "benchmark: equal-weight universe, point in time",
                             "positions": [{"ticker": t, "side": 1, "weight": round(1 / len(ok), 6), "entry_price": round(float(last[t]), 4)} for t in ok]}
-    return {"asof": asof, "entry_date": asof, "books": books, "built_at": datetime.now().isoformat(timespec="seconds")}
+    # A11 turnover: fraction of each position's weight that is newly traded vs the same book last month
+    prev = {}
+    try:
+        from util import prev_month
+        pp = load_json(Path(rec_dir or REC) / f"{prev_month(plan['month'])}.json", {}) or {}
+        prev = (pp.get("paper_books") or {}).get("books") or {}
+    except Exception:
+        prev = {}
+    for name, b in books.items():
+        pw = {(x["ticker"], x["side"]): x["weight"] for x in (prev.get(name) or {}).get("positions", [])}
+        tw = 0.0
+        for x in b["positions"]:
+            old = pw.get((x["ticker"], x["side"]), 0.0)
+            x["traded"] = round(min(1.0, abs(x["weight"] - old) / x["weight"]) if x["weight"] else 1.0, 4)
+            tw += abs(x["weight"] - old)
+        b["turnover"] = round(tw + sum(w for k, w in pw.items() if k not in {(x["ticker"], x["side"]) for x in b["positions"]}), 4)
+    return {"asof": asof, "entry_date": asof, "books": books, "built_at": datetime.now().isoformat(timespec="seconds"), "cost_per_side": COST_SIDE}
 
 
 def _book_path(month):
@@ -112,7 +145,10 @@ def track(month=None, close=False):
         px = px[px.index <= pd.Timestamp(month_end(month))]
     out = {"month": month, "entry_date": pb["entry_date"], "as_of": str(px.index[-1].date()) if len(px) else pb["entry_date"],
            "finalized": bool(close), "books": {}}
+    flips = {x["ticker"]: x["flagged_at"] for x in ((load_json(RAW / "forecasts" / f"flips_{month}.json", {}) or {}).get("flips") or [])}
     for name, b in pb["books"].items():
+        if name == "v6_blind_exit" and flips:
+            b = dict(b, positions=[dict(p, exit_after=flips.get(p["ticker"])) if p["ticker"] in flips else p for p in b["positions"]])
         out["books"][name] = _mark(b, px)
     sl = out["books"].get("sleeves_30_70")
     if sl:
@@ -140,6 +176,13 @@ def _mark(book, px):
         if s.empty:
             continue
         rel = s / e - 1
+        ex = p.get("exit_after")
+        if ex:   # v6_blind_exit: sold to cash at the first close after the flag date
+            after = rel.index[rel.index > pd.Timestamp(ex)]
+            if len(after):
+                d = after[0]
+                rel = rel.where(rel.index <= d, rel.loc[d])
+                n_stopped += 1
         stop = p.get("stop")
         if stop:
             hit = (s <= stop) if p["side"] > 0 else (s >= stop)
@@ -147,7 +190,8 @@ def _mark(book, px):
                 d = hit.idxmax()
                 rel = rel.where(rel.index <= d, rel.loc[d])
                 n_stopped += 1
-        r = p["side"] * rel - 2 * COST - (BORROW_D * np.arange(1, len(rel) + 1) if p["side"] < 0 else 0)
+        cost = 2 * COST_SIDE * float(p["traded"]) if "traded" in p else 2 * COST
+        r = p["side"] * rel - cost - (BORROW_D * np.arange(1, len(rel) + 1) if p["side"] < 0 else 0)
         contrib = p["weight"] * r
         series = contrib if series is None else series.add(contrib, fill_value=0)
     if series is None:

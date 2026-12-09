@@ -1,27 +1,30 @@
 {
   "ticker": "MDB",
   "classical_view": "overvalued",
-  "confidence": 0.6,
-  "summary": "MongoDB is a fast-growing database platform (24.3% 3-year revenue CAGR) that has only just reached breakeven on a GAAP basis, with TTM operating margin of -0.5%. FCF of $0.66B is flattered by $0.56B SBC (20.3% of revenue) and working capital. The reverse DCF needs 18.2% FCF growth for ten years and the DCF shows -38.6%.",
-  "business_model": "MongoDB sells a document database, mainly through its Atlas managed cloud service plus an enterprise self-managed edition. Customers are developers and enterprises building applications; revenue is consumption and subscription based.",
-  "profitability": "Gross margin of 72.7% is below the 72.5%+ software norm and has drifted down from 74.8% in FY2024. Operating margin improved from -27.0% in FY2023 to -0.5% TTM (12.7th percentile) with ROIC of -1.9%, below the 13.2% WACC. DuPont: 2.1% net margin, 0.74x turnover, 1.27x leverage.",
-  "growth": "Revenue grew from $1.28B in FY2023 to $2.46B in FY2026 and $2.78B TTM, a 24.3% 3-year CAGR (85.7th percentile) with the Atlas cloud driver. Growth is decelerating from the pace of FY2023-FY2025 but remains well above the 14.0% peer median.",
-  "balance_sheet": "Cash is $2.41B against $0.03B debt, current ratio 4.87 and Altman Z of 16.57 (not very meaningful for software). Net cash gives ample runway; negative interest coverage reflects operating loss, not leverage.",
-  "cash_flow_quality": "FCF of $0.66B (23.7% margin) exceeds net income of $0.06B by 11x, so the conversion ratio is not informative. SBC is $0.56B, 20.3% of revenue, and consumes about 85% of FCF; FCF less SBC is roughly $0.10B. Piotroski 6.",
-  "valuation": "EV/Sales is 6.67x vs 9.0x peers, forward P/E 31.7x vs 27.5x, EV/EBITDA 160.9x and TTM P/E 355x. The DCF (13.2% WACC, 14.6% growth) gives $159.82 (-38.6%) and the reverse DCF needs 18.2% FCF CAGR for ten years. Because the DCF ignores SBC the true economic hurdle is higher still.",
-  "moat": "Developer mindshare for the document model and high switching costs once data is stored in Atlas. Competition from hyperscaler databases and Postgres-compatible services is intense and the moat is moderate.",
+  "confidence": 0.75,
+  "summary": "MongoDB delivers rapid top-line expansion with a 24.3% three-year revenue CAGR and a debt-free balance sheet holding $2.41 billion in cash. However, GAAP profitability remains elusive (-0.52% TTM operating margin, -1.9% ROIC vs. 13.22% WACC), and its $0.66 billion in TTM free cash flow is heavily flattered by $0.56 billion in stock-based compensation (20.3% of revenue). Trading at 166.79x EV/EBITDA and 32.86x forward P/E, the stock prices in 18.67% annual FCF growth over 10 years, rendering it overvalued on classical fundamentals.",
+  "business_model": "MongoDB provides a developer-first, document-based NoSQL database platform sold via a freemium land-and-expand funnel to enterprises and software developers. Its primary growth engine is MongoDB Atlas, a multi-cloud Database-as-a-Service running across AWS, Azure, and Google Cloud, complemented by Enterprise Advanced self-managed licenses and newly integrated vector search and AI-agent memory tools.",
+  "profitability": "Gross margin has remained steady at 72.69% TTM (vs. 72.38% peer median), while GAAP operating margin improved dramatically from -27.0% in FY23 to -5.6% in FY26 and -0.52% TTM (still trailing the 7.68% peer median). GAAP net margin turned slightly positive at 2.12% TTM, but ROIC sits at -1.9% against a high 13.22% WACC. DuPont decomposition reflects a thin 2.12% net margin, 0.74x asset turnover, and 1.27x equity multiplier, yielding just 2.0% ROE.",
+  "growth": "Revenue scaled rapidly at a 24.3% three-year CAGR (85.3rd percentile, vs. 13.52% peer median), climbing from $1.28 billion in FY23 to $2.46 billion in FY26 and $2.78 billion TTM. Free cash flow inflected from -$0.02 billion in FY23 to $0.66 billion TTM, aided by Atlas scale and recent AI-workload adoption such as native vector search and the Voyage AI acquisition. Growth durability is supported by database stickiness, though hyperscaler competition and consumption-based cloud spending add variability.",
+  "balance_sheet": "MongoDB's balance sheet is exceptionally strong, featuring $2.41 billion in cash against just $0.03 billion in total debt (net debt-to-EBITDA of -20.65x) and a 4.87x current ratio. Interest coverage is negative (-5.21x) solely due to slight trailing GAAP operating losses rather than debt burden. The 17.09 Altman Z-score reflects its large cash and equity cushion, though Altman Z is not meaningful for asset-light software firms.",
+  "cash_flow_quality": "While TTM FCF reached $0.66 billion (23.68% margin) with minimal capex of 0.3% of revenue, cash flow quality is heavily overstated by $0.56 billion in SBC (20.3% of revenue), leaving true FCF after SBC at roughly $0.10 billion. Similarly, the 1,118.9% FCF conversion ratio is distorted by a tiny $0.06 billion GAAP net income base. A Piotroski F-score of 6 reflects improving margins offset by weak GAAP returns on capital.",
+  "valuation": "Multiples are stretched at 166.79x EV/EBITDA (96.8th percentile vs. 25.11x peer median), 32.86x forward P/E (vs. 23.30x peer median), and 32.81x P/FCF (3.0% FCF yield). A crude 2-stage DCF (14.63% five-year growth, 13.22% WACC) yields $159.81 per share (-40.50% upside), and the reverse DCF requires 18.67% annual FCF growth for 10 years. Because the crude DCF ignores the 20.3% SBC burden, the economic growth bar priced into shares is even steeper.",
+  "moat": "MongoDB's moat stems from high switching costs—once applications are built on its JSON-like document schema and indexes, migrating to relational databases is costly and risky—alongside strong developer mindshare and multi-cloud portability across hyperscalers. Native vector search and AI tooling reinforce its platform lock-in. However, cloud providers offering competing native NoSQL services limit pricing power at the margin.",
   "risks": [
-    "Heavy SBC dilution at 20% of revenue",
-    "Hyperscaler and open-source database competition",
-    "Consumption volatility and slowing Atlas growth",
-    "Reverse DCF needs 18% FCF growth"
+    "Extreme SBC burden at 20.3% of revenue ($0.56B TTM)",
+    "Negative GAAP ROIC (-1.9%) well below 13.22% WACC",
+    "Stretched 166.79x EV/EBITDA and 18.67% reverse-DCF growth hurdle",
+    "Intense competition from hyperscaler-native database services",
+    "Consumption-based Atlas revenue sensitivity to IT spending"
   ],
-  "bull_case": "Atlas growth, AI-workload demand and operating leverage could lift margins toward software norms from near zero. Net cash of $2.4B leaves flexibility.",
-  "bear_case": "After SBC, owner earnings are thin and ROIC is negative. Sustaining the implied 18% FCF CAGR needs both continued share gains and large margin expansion.",
-  "verdict": "MongoDB screens as overvalued on classical measures: growth is real but SBC-adjusted profitability is thin against a demanding implied growth path. This is classical fundamental analysis only and ignores momentum and supply-chain signals.",
-  "as_of": "2026-12-05T11:48:48",
+  "bull_case": "MongoDB's 24.3% three-year revenue CAGR, expanding margins, and $2.41 billion net cash position demonstrate strong operating leverage as Atlas scales across AI and enterprise workloads. If FCF continues compounding rapidly, GAAP profitability could catch up to its 23.68% FCF margin.",
+  "bear_case": "After deducting $0.56 billion in SBC, underlying TTM free cash flow is roughly $0.10 billion, making the 3.0% headline FCF yield and 166.79x EV/EBITDA hard to defend. Priced for 18.67% 10-year FCF growth with a 13.22% WACC, any deceleration in Atlas growth risks sharp multiple compression.",
+  "verdict": "Despite impressive 24.3% top-line growth and a fortress net-cash balance sheet, MongoDB is overvalued on classical fundamentals due to negative ROIC, a 20.3% SBC-to-revenue burden, and 18.67% implied 10-year FCF growth. This is a classical fundamental analysis only and ignores price momentum, supply-chain relationships, and market sentiment.",
+  "as_of": "2026-12-09T08:44:36",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:45"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:16:39",
+    "seconds": 60,
+    "batch": 45
   }
 }

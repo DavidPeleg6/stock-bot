@@ -1,0 +1,260 @@
+{
+  "ticker": "LOGI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon is Logitech's largest retail and e-commerce customer for PC peripherals, gaming gear, and webcams, with no long-term purchase commitments; LOGI also uses AWS for Logitech Sync backend infrastructure.",
+      "revenue_exposure": "~18% of LOGI gross sales (FY2026 10-K); <1% of AMZN revenue",
+      "strength": "critical",
+      "hypothesis": "If AMZN reduces promotional placement or tightens peripheral inventory weeks-of-supply, then LOGI's quarterly consumer net sales growth will decelerate by at least 200 bps within 1-2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro is Logitech's largest IT distributor, fulfilling B2B and commercial channel demand for workspace peripherals and video collaboration hardware globally.",
+      "revenue_exposure": "~14% of LOGI gross sales (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If INGM experiences IT channel destocking or commercial PC refresh delays, then LOGI's B2B and Video Collaboration sell-in revenue will decline within 1-2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD SYNNEX is Logitech's second-largest IT distributor, supplying enterprise resellers with keyboards, mice, headsets, and conference room systems.",
+      "revenue_exposure": "~12% of LOGI gross sales (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If SNX shifts commercial reseller incentives toward competing HP/Poly or Cisco bundles, then LOGI's commercial channel share will contract within 2-3 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy is a key North American omnichannel retail partner for Logitech's consumer keyboards, mice, gaming peripherals, and webcams.",
+      "revenue_exposure": "<10% of LOGI gross sales (below 10-K individual disclosure threshold)",
+      "strength": "strong",
+      "hypothesis": "If BBY reports weaker-than-expected domestic consumer electronics traffic during Q4 holiday quarters, then LOGI's Americas retail sell-through will soften within 1 quarter.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CDW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CDW serves as a major B2B direct-market reseller for Logitech's enterprise workspace accessories and Rally video collaboration systems.",
+      "revenue_exposure": "<10% of LOGI gross sales (below 10-K individual disclosure threshold)",
+      "strength": "moderate",
+      "hypothesis": "If CDW's corporate IT hardware spending accelerates on hybrid-office upgrades, then LOGI's Video Collaboration revenue will outperform consensus within 1-2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart distributes Logitech's mass-market PC peripherals and entry-level gaming accessories across physical stores and online channels.",
+      "revenue_exposure": "<10% of LOGI gross sales (below 10-K individual disclosure threshold)",
+      "strength": "moderate",
+      "hypothesis": "If WMT expands private-label PC accessory shelf space, then LOGI's entry-level pointing device and keyboard unit volumes will face margin compression within 2-3 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target is a U.S. mass-merchant retail partner carrying Logitech consumer peripherals, tablet accessories, and gaming headsets.",
+      "revenue_exposure": "<10% of LOGI gross sales (below 10-K individual disclosure threshold)",
+      "strength": "moderate",
+      "hypothesis": "If TGT trims discretionary electronics floor space, then LOGI's U.S. brick-and-mortar consumer peripheral sales will underperform e-commerce channels within 2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (filed May 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies flagship Edge-AI processors powering Logitech's Rally Bar 2 enterprise video bar and Snapdragon 720G SoCs for the Logitech G Cloud handheld.",
+      "revenue_exposure": "unknown (<1% of QCOM revenue)",
+      "strength": "strong",
+      "hypothesis": "If QCOM experiences Edge-AI/IoT silicon allocation constraints or price increases, then LOGI's Rally Bar 2 gross margins or launch ramp will be pressured within 1-2 quarters.",
+      "source": "Logi Launch 2026 announcement (October 2026) and Qualcomm G Cloud product brief",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sony supplies high-sensitivity STARVIS CMOS image sensors used in Logitech's flagship MX Brio and MX Brio 705 4K webcams, while also competing in personal audio.",
+      "revenue_exposure": "unknown (<1% of SONY revenue)",
+      "strength": "moderate",
+      "hypothesis": "If SONY tightens CMOS image sensor supply for consumer/enterprise webcams, then LOGI's flagship webcam lead times will lengthen within 1-2 quarters.",
+      "source": "Logitech MX Brio product specifications and Sony Semiconductor Solutions disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft is a core enterprise ecosystem partner; Logitech's Rally Bar 2 and Rally System 2 Pro run on the Microsoft Device Ecosystem Platform (MDEP) and integrate natively with Microsoft Teams Rooms.",
+      "revenue_exposure": "unknown (ecosystem software/certification partnership)",
+      "strength": "critical",
+      "hypothesis": "If MSFT slows Microsoft Teams Rooms seat expansion or alters MDEP certification requirements, then LOGI's Video Collaboration growth will decelerate within 2-4 quarters.",
+      "source": "Logi Launch 2026 announcement (October 2026) and Logitech FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google partners with Logitech on Google Meet certified Android room hardware (Rally Bar, Rally Board 65 on CollabOS 2.1) and Google Cloud Workspace Gemini AI integrations.",
+      "revenue_exposure": "unknown (ecosystem software/cloud partnership)",
+      "strength": "strong",
+      "hypothesis": "If GOOGL accelerates enterprise Google Meet hardware adoption in hybrid workspaces, then LOGI's CollabOS appliance attach rates will rise within 2-3 quarters.",
+      "source": "Google Cloud Next 2025-2026 showcases and Logitech CollabOS 2.1 release notes (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zoom certifies Logitech's CollabOS video bars and room systems (including Rally Bar 2) for native Zoom Rooms deployments across enterprise conference spaces.",
+      "revenue_exposure": "unknown (ecosystem certification partnership)",
+      "strength": "strong",
+      "hypothesis": "If ZM enterprise Zoom Rooms room-license growth slows, then LOGI's Video Collaboration hardware upgrade cycle will moderate within 2 quarters.",
+      "source": "Logitech FY2026 Form 10-K and Logi Launch 2026 announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA partnered with Logitech G's Streamlabs on the Intelligent Streaming Agent using NVIDIA ACE and GeForce RTX GPUs, and supports GeForce NOW on Logitech G Cloud.",
+      "revenue_exposure": "unknown (software/ecosystem partnership)",
+      "strength": "moderate",
+      "hypothesis": "If NVDA GeForce RTX AI PC adoption accelerates among creators, then LOGI's Streamlabs software subscriptions and creator peripheral attach rates will increase within 2-3 quarters.",
+      "source": "Logitech Streamlabs / NVIDIA CES & Computex 2025 announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Meta partners with Logitech on the MX Ink mixed-reality 6DoF stylus engineered specifically for the Meta Quest 2, Quest 3, and Quest 3S ecosystem.",
+      "revenue_exposure": "unknown (ecosystem accessory partnership)",
+      "strength": "weak",
+      "hypothesis": "If META Quest enterprise and creative mixed-reality adoption falls short of expectations, then LOGI's spatial peripheral revenue contribution will remain immaterial over the next 4 quarters.",
+      "source": "Logitech MX Ink / Meta Quest ecosystem documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Tencent Games co-developed the Logitech G Cloud gaming handheld with Logitech G, combining Tencent's cloud-gaming software optimization with Logitech's hardware design.",
+      "revenue_exposure": "unknown (co-development partnership)",
+      "strength": "weak",
+      "hypothesis": "If TCEHY shifts cloud-gaming focus away from dedicated handhelds, then LOGI is unlikely to launch a direct G Cloud hardware successor within 4 quarters.",
+      "source": "Logitech G Cloud / Tencent Games partnership disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple competes directly with Logitech in keyboards, mice, trackpads, and tablet accessories (Magic Keyboard/Mouse), while also acting as a platform partner for Logitech Muse on Vision Pro.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "strong",
+      "hypothesis": "If AAPL bundles lower-priced Magic peripherals or expands iPad keyboard functionality, then LOGI's Mac/iPad tablet accessory segment share will decline within 2-3 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (Item 1: Competition) and Logitech Muse launch (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HP competes across multiple Logitech segments, challenging Logitech G in gaming peripherals via HyperX and competing in enterprise video collaboration and headsets via Poly.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "strong",
+      "hypothesis": "If HPQ aggressively bundles Poly video bars and HyperX gaming gear with commercial and consumer PCs, then LOGI will face ASP pressure in both segments within 2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (Item 1: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco is Logitech's primary direct hardware rival in enterprise conference rooms, competing with Cisco Room Bar/Room Kit systems against Logitech's Rally Bar lineup.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "strong",
+      "hypothesis": "If CSCO wins large enterprise Microsoft Teams Rooms standardization deals with Cisco Room hardware, then LOGI's large-room Video Collaboration market share will face headwinds within 2-4 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 and enterprise UC market analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dell competes directly with Logitech in commercial and office keyboards, pointing devices, and webcams, leveraging PC bundle attach rates.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "moderate",
+      "hypothesis": "If DELL increases peripheral attach rates during corporate PC refresh cycles, then LOGI's standard office keyboard and mouse unit share will face headwinds within 2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (Item 1: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lenovo competes with Logitech in office keyboards, mice, webcams, and conference room video collaboration hardware alongside its ThinkPad and ThinkSmart lines.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "moderate",
+      "hypothesis": "If LNVGY expands ThinkSmart meeting room hardware bundling with enterprise PC contracts, then LOGI's mid-market video collaboration win rates will soften within 2-3 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (Item 1: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRSR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Corsair Gaming (expansion candidate outside tracked universe) is a primary pure-play competitor to Logitech G in PC gaming keyboards, mice, headsets, and creator/streaming gear.",
+      "revenue_exposure": "unknown (direct product-line competition)",
+      "strength": "strong",
+      "hypothesis": "If CRSR gains share in wireless gaming mice and streaming hardware via aggressive promotions, then LOGI's Gaming segment gross margins will compress within 1-2 quarters.",
+      "source": "Logitech International S.A. Form 10-K for FY2026 (Item 1: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDCVF",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Nordic Semiconductor (expansion candidate outside tracked universe) supplies ultra-low-power 2.4 GHz and Bluetooth Low Energy wireless SoCs used in Logitech's wireless mice and keyboards.",
+      "revenue_exposure": "unknown (industry-documented wireless SoC supplier)",
+      "strength": "strong",
+      "hypothesis": "If NDCVF experiences foundry capacity constraints or extends lead times on nRF-series BLE/2.4 GHz SoCs, then LOGI's wireless peripheral production will face bottlenecks within 1-2 quarters.",
+      "source": "Industry component disclosures and Nordic Semiconductor / Logitech wireless peripheral documentation (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Logitech's FY2026 Form 10-K (ended March 31, 2026; net sales $4.84B), three customers and their affiliates accounted for 44% of total gross sales: Amazon (18% in FY26, 19% in FY25), Ingram Micro (14% in FY26, 14% in FY25), and TD SYNNEX (12% in FY26, 12% in FY25). No other individual customer exceeded 10% of gross sales, and Logitech has no long-term purchase commitments with any of these three customers.",
+  "key_risks": [
+    "Customer concentration and lack of long-term contracts: 44% of FY2026 gross sales depend on Amazon, Ingram Micro, and TD SYNNEX without binding volume commitments.",
+    "Tariff and China manufacturing exposure: Roughly 35% of production is in-house at Suzhou, China, with ~65% outsourced across China, Vietnam, Malaysia, Taiwan, and Mexico; U.S. tariff volatility previously forced FY2026 guidance withdrawal in April 2025 before ongoing China-plus-one relocation lowered tariff costs by Q2 FY2027.",
+    "Single- and limited-source component dependencies: Reliance on specialized semiconductors (e.g., Qualcomm Edge-AI SoCs, Sony STARVIS CMOS sensors, low-power wireless ICs) creates vulnerability to allocation shortages and cost spikes.",
+    "Platform certification dependency: Video Collaboration hardware growth relies heavily on continued native compatibility and co-marketing with Microsoft Teams, Zoom, and Google Meet, while competing directly against Cisco and HP/Poly."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:52:18",
+    "seconds": 112
+  }
+}

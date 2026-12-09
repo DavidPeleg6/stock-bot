@@ -1,28 +1,29 @@
 {
   "ticker": "SFTBY",
   "classical_view": "overvalued",
-  "confidence": 0.4,
-  "summary": "SoftBank is better read as a leveraged investment holding company than a telecom: TTM revenue is $51.63B, but operating income is -$3.24B and TTM FCF is -$26.21B on $21.01B of capex. Reported net income of $8.15B TTM (FY26 $31.13B) reflects investment gains, not operating earnings. With $209.82B of debt, 5.74x net debt/EBITDA, and an Altman Z of 0.43, the balance sheet is stretched and no DCF is possible.",
-  "business_model": "SoftBank Group is a holding company whose value rests on stakes in Arm, SoftBank Corp. (Japanese telecom), and the Vision Funds' technology and AI investments (including OpenAI), plus financing activities. Revenue mainly comes from consolidated telecom operations, while profit swings with investment valuations.",
-  "profitability": "Gross margin is 51.3% TTM and operating margin is -6.3% (FY25 was 10.1%), so core operations have deteriorated. Net margin of 15.8% TTM is driven by investment gains and is not recurring operating profit. ROIC is -1.1% versus a 6.0% WACC, and DuPont shows low turnover (0.12x) and 4.23x leverage.",
-  "growth": "Revenue grew from $40.88B in FY23 to $48.53B in FY26 (3y CAGR 5.9%), and $51.63B TTM, mostly from consolidated telecom and Arm. Net income is extremely volatile (-$6.04B, -$1.42B, $7.18B, $31.13B), tracking mark-to-market results. FCF has turned sharply negative (-$13.46B in FY26) as investment outflows have grown.",
-  "balance_sheet": "Total debt of $209.82B against cash of $59.49B gives net debt/EBITDA of 5.74x, and interest coverage is -0.43x on operating income. Equity is $102.03B on $431.76B of assets, and the current ratio is 0.98x. Altman Z of 0.43 is distress-zone, though it is of limited use for an investment holding company with large listed-asset holdings.",
-  "cash_flow_quality": "TTM FCF of -$26.21B against net income of $8.15B gives a conversion of -3.2x, so reported earnings are not cash. Capex is 40.7% of revenue, which here likely includes large AI-related investment and infrastructure spending (flagged for review). The F-score is 4 (11.7th percentile).",
-  "valuation": "EV is $259.2B with a market cap of $108.9B, and EV/EBITDA is 9.9x versus a 7.46x peer median. P/E is 13.35x on gains-inflated earnings, FCF yield is -24.1%, and no DCF or reverse DCF is available because there is no positive FCF base. A conventional multiple is not reliable; the real valuation anchor is net asset value of the holdings, which is outside these numbers.",
-  "moat": "The moat is access to deal flow, a stable cash-generating Japanese telecom subsidiary and control of Arm. Durability is mixed since investment returns are lumpy and depend on a concentrated set of AI bets. There is no clear operating moat visible in the group's consolidated returns.",
+  "confidence": 0.8,
+  "summary": "SoftBank Group's consolidated operating fundamentals have deteriorated sharply, with TTM operating margin falling to -6.27%, ROIC at -1.1%, and TTM free cash flow plunging to -$26.14B amid massive AI infrastructure capex. Its balance sheet is severely stretched at 49.41x net debt/EBITDA with negative interest coverage (-0.43x) and a 0.45 Altman Z-score. Trading at 87.69x EV/EBITDA against a 6.81x peer median, the valuation cannot be justified on classical operating cash flows, even acknowledging that equity value rests heavily on non-consolidated asset holdings like Arm and OpenAI.",
+  "business_model": "SoftBank Group has evolved from a broad venture capital investor (Vision Funds) into a full-stack AI holding and operating conglomerate. Its ecosystem spans majority-owned chip architect Arm, a major stake in OpenAI, AI data center and energy infrastructure, robotics, and domestic telecom operations.",
+  "profitability": "Gross margin held at 51.26% TTM (vs 60.72% peer median), but operating margin contracted from 9.6% in FY23 to -0.1% in FY26 and -6.27% TTM (10.6th percentile vs 20.89% peer median). ROIC fell to -1.1% (15th percentile), well below its 6.09% WACC. DuPont shows an 8.0% ROE driven by a 15.79% net margin (flattered by non-operating investment gains), 0.12x asset turnover, and heavy 4.23x leverage.",
+  "growth": "Revenue grew at a 5.9% 3-year CAGR from $40.78B in FY23 to $48.40B in FY26 and $51.49B TTM (JPY statements converted at 0.006206), outpacing the 1.89% telecom peer median. However, operating income and FCF turned deeply negative as capital outlays surged, while net income ($31.04B in FY26, $8.13B TTM) swings wildly with investment revaluations.",
+  "balance_sheet": "The balance sheet is heavily burdened with $209.26B in total debt against $59.33B in cash, resulting in 49.41x net debt/EBITDA and -0.43x interest coverage. Liquidity is strained with a 0.98x current ratio and an Altman Z-score of 0.45, signaling high consolidated financial risk.",
+  "cash_flow_quality": "Cash flow quality is poor, with TTM FCF collapsing to -$26.14B (-50.77% margin, -321.5% FCF conversion) due to $20.95B in capex (40.7% of revenue). A Piotroski F-score of 4 (13.1st percentile) underscores weak operating profitability, cash burn, and rising leverage.",
+  "valuation": "SoftBank trades at 87.69x EV/EBITDA (94th percentile vs 6.81x peer median) and 5.17x EV/Sales (vs 2.36x peer median), while its 14.29x TTM P/E reflects volatile investment gains rather than core earnings. DCF and reverse DCF are unavailable due to the -$26.14B FCF base; on consolidated cash flows the $266.1B EV looks unsupported, though investors value the stock primarily on sum-of-the-parts NAV (Arm and OpenAI) rather than operating FCF.",
+  "moat": "As a leveraged holding company, SoftBank itself lacks a traditional operating moat, though its crown jewel asset, Arm, commands a wide moat in power-efficient processor architecture and hyperscaler ecosystem lock-in.",
   "risks": [
-    "Net debt/EBITDA of 5.74x and large debt maturities",
-    "Concentrated and volatile investment valuations (AI exposure)",
-    "Deeply negative FCF (-$26.21B TTM)",
-    "Earnings dominated by non-cash investment gains",
-    "Currency exposure (JPY statements converted to USD)"
+    "Extreme leverage (49.41x net debt/EBITDA) and -0.43x interest coverage",
+    "Severe FCF burn (-$26.14B TTM) from 40.7% capex intensity",
+    "High asset concentration in Arm and OpenAI valuations",
+    "JPY funding and FX translation risk"
   ],
-  "bull_case": "Appreciation of Arm and AI holdings could widen net asset value well beyond the $108.9B market cap and fund the heavy investment cycle. Telecom cash flows provide a stable base for debt service.",
-  "bear_case": "If AI valuations fall, gains reverse, and with $209.82B of debt and negative operating cash flow, funding costs and asset sales could weigh heavily on equity.",
-  "verdict": "On consolidated fundamentals, SoftBank screens overvalued because operating earnings and FCF are negative and leverage is high, but confidence is low since the real value lies in holdings these numbers do not capture. This is classical analysis only and ignores price momentum and supply-chain signals.",
-  "as_of": "2026-12-05T00:47:57",
+  "bull_case": "Continued valuation appreciation in Arm and OpenAI could expand SoftBank's net asset value faster than its debt load, making consolidated operating metrics secondary to asset monetization. If AI infrastructure investments begin generating contracted cash flows, FCF burn could moderate.",
+  "bear_case": "With -$26.14B in TTM FCF, -0.43x interest coverage, and 49.41x net debt/EBITDA, any downturn in AI asset valuations could trigger severe balance-sheet stress. Consolidated operating losses (-6.27% margin) leave no internal cash flow buffer to service $209.26B of debt.",
+  "verdict": "SoftBank Group is overvalued on classical operating fundamentals, given its -$26.14B FCF burn, -1.1% ROIC, 87.69x EV/EBITDA, and extreme 49.41x net debt/EBITDA leverage. This is a classical fundamental analysis only and explicitly ignores price momentum, supply-chain relationships, and news flow.",
+  "as_of": "2026-12-09T08:41:32",
   "_meta": {
-    "model": "claude-sonnet (Claude Code subagent)",
-    "written_at": "2026-12-05T11:51:05"
+    "model": "gemini-4-hydrogen-medium",
+    "written_at": "2026-12-09T20:11:34",
+    "seconds": 70,
+    "batch": 27
   }
 }

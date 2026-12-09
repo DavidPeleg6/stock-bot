@@ -1,0 +1,272 @@
+{
+  "ticker": "DIS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS serves as Disney's preferred public cloud infrastructure provider powering Disney+ and Hulu streaming, alongside a June 2025 Amazon Ads DSP integration with Disney's Real-Time Ad Exchange (DRAX) and Prime Video Channels distribution.",
+      "revenue_exposure": "unknown (<10% of DIS revenue; AWS share undisclosed)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage or raises enterprise cloud compute pricing by >10%, then Disney's Direct-to-Consumer streaming uptime or Entertainment operating margins will deteriorate within 1-2 quarters.",
+      "source": "CloudComputing-News & Disney/Amazon Ads Cannes Lions June 2025 announcement (https://www.martechview.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Google distributes Disney linear and ESPN/ABC channels via YouTube TV under a November 2025 multi-year carriage deal, integrates DV360 with DRAX Direct for biddable live sports ads, and supplies Google Cloud/Vertex AI tools.",
+      "revenue_exposure": "unknown (<10% of DIS consolidated revenue per FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If YouTube TV loses >15% of its 8-10M pay-TV subscribers or faces another Disney carriage dispute at contract expiry, then Disney's linear affiliate and live-sports ad revenue will decline noticeably within 1-2 quarters.",
+      "source": "Business Insider & Media Play News Nov 14, 2025; Disney Advertising 2025 Live Certification",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CHTR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Charter Communications distributes Disney's linear networks and bundles ad-supported Disney+ and Hulu (added in the June 2025 expanded carriage agreement) to Spectrum video subscribers.",
+      "revenue_exposure": "unknown (<10% of DIS consolidated revenue per FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Charter's Spectrum video subscriber base declines faster than 8% YoY, then Disney's linear affiliate fee revenue offset from wholesale Disney+/Hulu bundle fees will compress within 2 quarters.",
+      "source": "Charter Communications / Disney Expanded Distribution Announcement, June 2025 (https://www.charter.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Comcast competes directly with Disney via NBCUniversal and Universal Parks & Resorts while also acting as an Xfinity MVPD distributor; Disney finalized its ~$9B Hulu 33% stake buyout from Comcast in June 2025 with a $438.7M final payment.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Comcast's Universal theme parks capture >5% incremental Orlando market share, then Disney Experiences' domestic park attendance growth and per-capita spending will decelerate within 2-4 quarters.",
+      "source": "Disney FY2026 Form 10-K (Nov 17, 2026) & Hulu Arbitration Settlement June 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Netflix is Disney's primary global SVOD competitor in streaming subscribers and content spend, though Disney signed an October 2026 short-window licensing deal placing select library titles on Netflix as a top-of-funnel promotional channel.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Netflix accelerates its ad-supported tier monetization and live-event programming in 2027, then Disney+ and Hulu net subscriber additions and CTV ad CPMs will face pressure within 2-3 quarters.",
+      "source": "TradingView / AV Club Oct 2026 Disney-Netflix Licensing Report",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TKO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Under an August 2025 media rights agreement, ESPN became the exclusive U.S. domestic home for all WWE Premium Live Events starting in 2026, alongside international UFC rights on Disney+ via ESPN.",
+      "revenue_exposure": "unknown (material sports rights commitment for TKO)",
+      "strength": "strong",
+      "hypothesis": "If WWE Premium Live Events fail to drive expected ESPN direct-to-consumer subscriber retention in 2026-2027, then Disney's Sports segment operating margins will compress due to fixed rights amortization within 2-4 quarters.",
+      "source": "TKO Group Holdings & ESPN Media Rights Announcement, Aug 2025 (https://tkogrp.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "The Trade Desk's demand-side platform is integrated into Disney's DRAX Direct architecture and was certified in early 2025 for biddable programmatic live-sports and entertainment ad buying on ESPN, Hulu, and Disney+.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If programmatic advertisers shift >20% more CTV budgets through The Trade Desk's UID2 and DRAX Direct integration, then Disney Entertainment's digital ad yield per impression will expand within 2 quarters.",
+      "source": "Disney Advertising Live Advertising Certification & Digiday 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGNI",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Magnite serves as Disney's preferred independent sell-side technology partner (SSP), monetizing CTV, live streaming, international, and ESPN/ABC News podcast ad inventory across 30+ global DSPs.",
+      "revenue_exposure": "unknown (key CTV enterprise client for MGNI)",
+      "strength": "strong",
+      "hypothesis": "If Disney shifts more programmatic ad-serving volume in-house away from third-party SSPs, then Magnite's CTV revenue growth rate will decelerate within 1-2 quarters.",
+      "source": "Magnite / Disney Advertising Multi-Year Partnership Extension (https://www.magnite.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Adobe became Disney's Official AI Innovation Partner in November 2026 under a multi-year alliance deploying custom Firefly Foundry generative AI models trained on Disney IP across Imagineering, StudioLAB, and ESPN Edge.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Disney scales Adobe Firefly Foundry across its studio and Imagineering pipelines, then Disney's content pre-visualization and marketing production cycle costs will decrease within 3-4 quarters.",
+      "source": "Disney-Adobe Strategic AI Innovation Alliance Announcement, Nov 2026 (https://www.thestateofbrand.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft supplies Azure cloud infrastructure under Walt Disney Studios' multi-year Scene-to-Screen partnership for cloud-based rendering, collaborative post-production, and content archiving across Marvel, Pixar, and Lucasfilm.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walt Disney Studios increases theatrical and streaming VFX-heavy production slates, then Azure media-workflow consumption by Disney will rise proportionally within 2 quarters.",
+      "source": "CIO Dive / ITPro Walt Disney Studios & Microsoft Azure Partnership",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "NVIDIA provides accelerated computing, simulation, and robotics platforms used by Walt Disney Imagineering R&D to design and power interactive animatronics and characters for global theme parks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Disney accelerates its Experiences capital expenditure cycle for new park lands and robotics-driven attractions, then Imagineering's adoption of NVIDIA simulation and edge-AI hardware will expand within 2-4 quarters.",
+      "source": "The Walt Disney Company / NVIDIA Imagineering Collaboration (https://thewaltdisneycompany.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple distributes Disney+, Hulu, and ESPN apps across iOS, Apple TV, and Apple TV Channels, and partnered with Disney to deliver 3D and spatial streaming environments on Apple Vision Pro.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple changes App Store in-app subscription fee policies or loses streaming device share, then Disney's DTC subscriber acquisition costs and net ARPU will shift within 2 quarters.",
+      "source": "The Walt Disney Company & Apple Vision Pro / App Store Ecosystem Reports 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Disney licenses Marvel interactive IP to Sony Interactive Entertainment and Insomniac Games (including PlayStation exclusives such as Marvel's Wolverine) while co-producing Spider-Man theatrical films with Sony Pictures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony's Insomniac Games delays or underperforms on major Marvel PlayStation titles like Marvel's Wolverine, then Disney Consumer Products and Games licensing revenue will miss upside targets in that release quarter.",
+      "source": "Marvel / Sony Interactive Entertainment & NotebookCheck 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon bundles the Disney Bundle (Disney+, Hulu, ESPN) as a discounted monthly subscription perk within its myPlan wireless and home internet tiers.",
+      "revenue_exposure": "unknown (<10% of DIS consolidated revenue per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Verizon alters perk pricing or discontinues the Disney Bundle on myPlan tiers, then Disney's U.S. wholesale DTC subscriber churn will increase within 1-2 quarters.",
+      "source": "Verizon myPlan & Disney+ Help Center Documentation 2025-2026 (https://www.verizon.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Coca-Cola is the exclusive non-alcoholic beverage supplier and long-term sponsor across Disney's global theme parks and resorts, collaborating on themed campaigns such as 2025's Coca-Cola x Star Wars: Refresh Your Galaxy.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If domestic Disney theme park attendance drops by >5% YoY due to macroeconomic weakness, then Coca-Cola's high-margin fountain and park-exclusive beverage volume at Disney Experiences will decline within 1-2 quarters.",
+      "source": "The Walt Disney Company & BevNET Coca-Cola x Star Wars 2025 Campaign",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake provides cloud data warehousing and governance infrastructure used by Disney Streaming to power analytics and data pipelines across its direct-to-consumer platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Disney consolidates its streaming data pipelines onto fewer cloud data platforms or increases AI/audience-graph queries, then Snowflake consumption from Disney Streaming will fluctuate within 2 quarters.",
+      "source": "Snowflake Disney Streaming Architecture Documentation (https://www.snowflake.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Akamai supplies content delivery network (CDN) and edge security services to help Disney deliver high-concurrency video streams for Disney+, Hulu, and ESPN+ globally.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If live-sports streaming concurrency on ESPN DTC surges following WWE and NFL integrations, then Disney's bandwidth and CDN traffic commitments with Akamai will grow within 1-2 quarters.",
+      "source": "CSI Magazine / Kentik Streaming CDN Analysis 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FSLY",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Fastly provides edge cloud and CDN delivery capacity that supports Disney's global streaming traffic distribution alongside multi-CDN peers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Disney shifts multi-CDN traffic allocation toward hyperscaler or in-house CDNs during non-peak quarters, then Fastly's media delivery revenue from Disney will decline within 1-2 quarters.",
+      "source": "Seeking Alpha / Kentik Streaming CDN Market Reports 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HAS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Hasbro (expansion candidate) holds multi-year global licensing rights from Disney Consumer Products—extended in May 2025—to manufacture and sell Star Wars, Marvel, and Play-Doh Disney toys and collectibles.",
+      "revenue_exposure": "unknown (core licensed-brand revenue driver for HAS)",
+      "strength": "strong",
+      "hypothesis": "If Disney's theatrical Marvel or Star Wars film releases underperform at the box office, then Hasbro's Consumer Products licensed-merchandise sell-through will decline within 1-2 quarters.",
+      "source": "Toys n Playthings & Licensing International May 2025-2026 Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MAT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Mattel (expansion candidate) holds renewed multi-year global licensing agreements from March and October 2025 for Toy Story (ahead of Toy Story 5 in June 2026), Disney Princess, and Frozen toys and dolls.",
+      "revenue_exposure": "unknown (major licensed-entertainment pillar for MAT)",
+      "strength": "strong",
+      "hypothesis": "If Disney's Toy Story 5 or Frozen franchise releases generate strong box-office and streaming engagement, then Mattel's dolls and action-figure gross billings will accelerate within 1-2 quarters.",
+      "source": "Mattel Press Releases, March 2025 & October 2025 (https://corporate.mattel.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FUBO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "fuboTV (expansion candidate) combined its vMVPD operations with Disney's Hulu + Live TV in an October 2025 transaction giving Disney a 70% controlling stake while leveraging Disney's ad-sales infrastructure.",
+      "revenue_exposure": "unknown (Disney holds 70% controlling stake in combined entity)",
+      "strength": "strong",
+      "hypothesis": "If cord-cutting accelerates faster than virtual MVPD adoption in 2027, then the combined Hulu + Live TV and Fubo entity will experience subscriber contraction within 2 quarters.",
+      "source": "FuboTV / Disney Business Combination Closing Announcement, Oct 2025 (https://fubo.tv)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WBD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Warner Bros. Discovery (expansion candidate) competes directly with Disney in theatrical studios, streaming (Max), and linear cable networks following the dissolution of their Venu Sports JV and WBD's M&A consolidation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WBD's integration with Paramount/Skydance creates a larger bundled streaming and ad-sales competitor, then Disney will face greater pricing pressure in upfront CTV ad negotiations within 2-4 quarters.",
+      "source": "CBS News & Digiday 2025-2026 Media Consolidation Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FOXA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fox Corporation (expansion candidate) competes directly with Disney's ESPN and ABC in live sports rights and broadcast TV, and significantly expanded its CTV distribution footprint via a June 2026 $22B deal to acquire Roku.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fox integrates Roku's CTV operating system to prioritize Fox Sports and Tubi placement over Disney apps, then Disney's CTV user acquisition costs on Roku devices will rise within 2-3 quarters.",
+      "source": "CBS News & Business Insider June 2026 Fox-Roku Acquisition Report",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per The Walt Disney Company's FY2026 Form 10-K (fiscal year ended October 3, 2026; total segment revenue $102,344M across Entertainment $46,562M, Experiences $39,566M, and Sports $18,632M), no single external customer accounts for 10% or more of consolidated revenues, and trade receivables are diversified across DTC subscribers, theme park guests, advertisers, MVPDs, and licensees.",
+  "key_risks": [
+    "Secular linear TV cord-cutting and contentious MVPD carriage renewals (e.g., 15-day YouTube TV blackout in Oct-Nov 2025) threatening affiliate fees and ad reach.",
+    "Escalating sports media rights costs (including WWE PLEs and major leagues) compressing Sports segment margins if DTC and ad revenues lag.",
+    "Macroeconomic slowdowns, inflation, and seasonal disruptions (such as summer hurricanes) depressing theme park attendance and per-capita spending in Experiences.",
+    "Cybersecurity threats, third-party cloud/CDN outages, and operational or IP risks tied to rapid generative AI deployment across production and creative workflows.",
+    "Intense streaming and CTV industry consolidation (e.g., Fox-Roku and Paramount/Skydance-WBD) increasing competition for subscribers, talent, and programmatic ad budgets."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-09T19:57:15",
+    "seconds": 103
+  }
+}
