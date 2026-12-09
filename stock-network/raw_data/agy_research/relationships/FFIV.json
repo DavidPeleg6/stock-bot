@@ -133,6 +133,39 @@
       "hypothesis": "If a top-3 distributor cuts inventory, then F5 quarterly product revenue declines high-single digits percent within 1 quarter.",
       "source": "F5 FY2026 10-K (FYE 2026-09-30) (Concentration note); FY2015 10-K filed 2015-11 named Arrow ECS 10.4%",
       "confidence": "low"
+    },
+    {
+      "counterparty": "RDWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Radware is named in F5 10-K as a key competitor in application delivery and security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Radware wins >=5 large F5 ADC refreshes, then F5 systems revenue growth falls >=3 pts within 4 quarters.",
+      "source": "F5 10-K FY2026 (key competitors list)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "THLLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Thales (Imperva) is named in F5 10-K as a key competitor in WAF/application security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Imperva bundles WAAP with Thales HSM offerings, then F5 security subscription growth slows >=3 pts within 4 quarters.",
+      "source": "F5 10-K FY2026 (key competitors list)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Netskope (SASE/zero trust) competes in application and API security edge where F5 Distributed Cloud plays.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Netskope extends into API/application delivery, then F5 Distributed Cloud bookings growth slows >=5 pts within 4 quarters.",
+      "source": "Industry knowledge; not in F5 10-K",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Three worldwide distributors = 42.2% of FY2026 net revenue: Customer A 16.7% (15.8% FY25, 16.3% FY24), Customer B 13.6% (17.5% FY25, 15.9% FY24), Customer E 11.9% (new). Receivables: A 11.3%, D 10.8%. Names withheld in the FY2026 10-K; FY2015 10-K named Avnet (13.8%), Ingram Micro (16.1%), Arrow ECS (10.4%), so current ARW edge is low confidence. No end user above 10%.",

@@ -1,0 +1,83 @@
+{
+  "ticker": "RNG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "RingCentral Customer Engagement Bundle for Microsoft Teams (calling, AI receptionist, analytics); Microsoft Teams also main UCaaS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Teams Phone price cuts push bundling, then RingCentral seat growth falls within 4 quarters.",
+      "source": "Futurum Group analysis 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NICE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Bi-directional alliance: RingEX resold into NICE base; RingCentral distributes NICE CXone.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If joint RingEX+CXone deals exceed 10% of new bookings, then RNG AI/CX revenue grows faster within 4 quarters.",
+      "source": "UC Today/Webull coverage 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Zoom competes in UCaaS and contact center.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Zoom Workplace pricing falls, then RNG renewal pricing erodes within 4 quarters.",
+      "source": "Futurum Group 2026 (Microsoft, Zoom, Cisco named rivals)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco Webex competes in UCaaS and contact center.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco bundles Webex Calling with networking deals, then RNG enterprise share erodes within 4 quarters.",
+      "source": "Futurum Group 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FIVN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Five9 competes in contact center as a service.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Five9 wins a top-10 RNG contact-center customer, then RNG CCaaS revenue declines within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TWLO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Twilio competes in cloud communications APIs and contact center.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Twilio launches voice AI bundles at lower price, then RNG AI voice pricing compresses within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Filing excerpt was a 10-K/A containing only Part III; customer concentration not disclosed in sources read (mostly SMB/mid-market). Private partner: OpenAI (GPT-5.2 integrated into live enterprise voice calls; 2026-02-19).",
+  "key_risks": [
+    "Microsoft Teams bundling",
+    "SMB churn",
+    "Convertible debt overhang",
+    "AI-driven seat compression"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

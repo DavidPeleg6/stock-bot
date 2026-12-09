@@ -1,0 +1,84 @@
+{
+  "ticker": "RTX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Pratt & Whitney sells GTF engines to Airbus; Airbus is its largest commercial customer.",
+      "revenue_exposure": "29% of Pratt & Whitney segment sales in 2025 (31% 2024, 48% 2023), before discounts (see source)",
+      "strength": "critical",
+      "hypothesis": "If Airbus cuts A320neo family production rates, then P&W commercial engine and aftermarket sales fall within 2 quarters.",
+      "source": "RTX FY2025 10-K filed 2026-02-06 (Business: Pratt & Whitney customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Collins Aerospace and P&W supply Boeing; 10-K cites significant Boeing and Airbus business as a risk factor.",
+      "revenue_exposure": "unknown (significant; RTX FY2025 10-K filed 2026-02-06 risk factors)",
+      "strength": "strong",
+      "hypothesis": "If Boeing production rate increases slip, then Collins aerostructures/avionics OE sales miss guidance within 2 quarters.",
+      "source": "RTX FY2025 10-K filed 2026-02-06 (Risk Factors: aerospace cyclicality)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Pratt & Whitney F135 engine for F-35; $3.8B production modification (Lots 18-19) in Mar 2026 and $2.5B sustainment action Dec 2026.",
+      "revenue_exposure": "unknown (F135 awards $3.8B Mar 2026; $2.5B Dec 2026)",
+      "strength": "strong",
+      "hypothesis": "If F-35 deliveries are delayed or cut, then P&W military engine revenue falls within 3 quarters.",
+      "source": "RTX press releases 2026-12-04 (F135 sustainment) and CT OMA news Mar 2026; RTX FY2025 10-K filed 2026-02-06",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Aerospace competes with P&W and Collins in commercial and military engines and aftermarket.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Aerospace wins a major narrowbody engine selection over GTF, then P&W backlog growth slows within 4 quarters.",
+      "source": "RTX FY2025 10-K filed 2026-02-06 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Raytheon competes with Northrop on missiles, sensors and space/defense programs, and partners on some.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Northrop wins a major missile or radar program over Raytheon, then Raytheon backlog growth slows within 4 quarters.",
+      "source": "RTX FY2025 10-K filed 2026-02-06 (Competition: defense)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Honeywell competes with Collins in avionics and aerospace systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell wins a major avionics platform over Collins, then Collins segment sales growth slows within 4 quarters.",
+      "source": "RTX FY2025 10-K filed 2026-02-06 (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer above 10% of total sales is evidenced in the excerpts; Airbus was 29% of Pratt & Whitney segment sales in 2025 and the US government is the largest customer overall. Private counterparties not tracked.",
+  "key_risks": [
+    "Airbus/Boeing production-rate dependence",
+    "GTF powder-metal fleet issues and compensation",
+    "Defense budget and F-35 volume",
+    "Supply chain constraints",
+    "Tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

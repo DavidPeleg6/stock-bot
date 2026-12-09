@@ -1,0 +1,94 @@
+{
+  "ticker": "RBLX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Apple App Store is a main distribution and payment channel for Robux; 29% of 2025 revenue came via Apple App Store sales.",
+      "revenue_exposure": "29% of RBLX revenue FY2025 (10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple raises app store fees or restricts payments, then Roblox gross margin falls by more than 1 point within 2 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Google Play Store is a main distribution and payment channel; 15% of 2025 revenue via Google Play; Google also supports Roblox ads and is a competitor via Unity partnership (Unity Spark, 2026).",
+      "revenue_exposure": "15% of RBLX revenue FY2025 (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Google Play changes billing terms, then Roblox bookings net of fees fall within 2 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "China JV (Roblox China Holding Corp, 51% owned) with Songhua River Investment, an affiliate of Tencent Holdings, localizing Roblox Studio for Chinese creators (Luobu).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If China regulators restrict Luobu, then Roblox China JV contribution is written down within 4 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "U",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Unity named among platforms competing for creators; Unity and Google announced Unity Spark AI game creation platform (2026), seen as competition by analysts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Unity Spark exits beta with strong creator adoption, then Roblox creator growth slows within 4 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11; tech-insider 2026 coverage of Unity/Google",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta Platforms named as competitor for creators and user attention.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta launches a competing UGC game platform, then Roblox daily active users decline within 4 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft named among global tech competitors for user attention.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft expands cloud gaming, then Roblox engagement falls within 4 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon named among global tech competitors for user attention; Amazon DSP integrates with Roblox ads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon DSP expands Roblox ad access, then Roblox ad revenue rises within 4 quarters.",
+      "source": "Roblox FY2025 10-K filed 2026-02-11; Roblox newsroom 2026-01",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Platform fees: Apple 29% and Google 15% of 2025 revenue. Private competitors: Epic Games, Valve. Disney, Comcast, Paramount, Warner Bros Discovery named as entertainment competitors.",
+  "key_risks": [
+    "Dependence on Apple and Google app stores",
+    "Child safety regulation and litigation",
+    "Creator competition from Epic, Unity, Meta, Valve",
+    "Data center and equipment supplier reliance"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

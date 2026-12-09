@@ -1,0 +1,181 @@
+{
+  "ticker": "VEEV",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce is Veeva's primary CRM competitor; Salesforce announced large Veeva CRM customers committed to its life-sciences CRM and some customers informed Veeva they will move.",
+      "revenue_exposure": "unknown (CRM is part of Commercial Cloud; share not quoted)",
+      "strength": "critical",
+      "hypothesis": "If a top-20 pharma customer completes migration of its CRM from Veeva to Salesforce, then Veeva Commercial Cloud subscription revenue growth decelerates 2+ points within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition; Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Veeva CRM historically ran on the Salesforce platform. The agreement expired 2025-09-01; wind-down to 2030-09-01 bars new-customer sales on Salesforce and caps existing customers at 150% of seats.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Veeva's Vault CRM migration slips past the 2030 wind-down, then Veeva customers must buy Salesforce-platform seats or churn, hurting CRM revenue within 4 quarters of the cap binding.",
+      "source": "Veeva 10-K filed 2026-03-20 (Salesforce agreement wind-down)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IQV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IQVIA competes with Veeva Data Cloud/Crossix; IQVIA also licensed its CRM software to Salesforce.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IQVIA expands its CRM licence with Salesforce to additional pharma accounts, then Veeva loses CRM seats at those accounts within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IQV",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Veeva and IQVIA settled all litigation on 2025-08-13 with mutual data/software access commitments and no damages; Veeva owed about $31M in law-firm success fees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IQVIA data access to Veeva Data Cloud is restricted again, then Veeva Data Cloud product revenue misses guidance within 2 quarters.",
+      "source": "Veeva 10-Q for period ended 2025-10-31; IQVIA/Veeva press release 2025-08-20",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named as competitor for Veeva Development and Quality Cloud and legacy client-server replacement.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle wins a large clinical (Development Cloud) platform replacement from a top pharma, then Veeva cuts its Development Cloud growth outlook within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft named as competitor for legacy replacement and as a non-life-sciences platform alternative.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft launches a life-sciences CRM tier at a price below Veeva, then Veeva reports increased CRM competitive losses within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Honeywell named among vendors offering applications competing with Veeva Development/Quality Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Honeywell wins quality-management replacements at Veeva accounts, then Veeva Quality Cloud new-logo wins decline within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dassault Systemes named among vendors competing with Veeva Development/Quality Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Dassault wins a major life-sciences quality platform deal, then Veeva Quality Cloud growth slows within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OTEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "OpenText named among vendors competing with Veeva Development/Quality Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If OpenText wins pharma document-management replacements, then Veeva Vault new-logo wins decline within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BOX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Box named as a non-life-sciences platform customers may use in place of some Veeva functions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Box launches life-sciences-specific content workflows adopted by a top-20 pharma, then Veeva Vault content revenue growth slows within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts Veeva applications; 10-K cites AWS outages as a risk to service delivery.",
+      "revenue_exposure": "unknown (hosting cost share not disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If AWS suffers a multi-hour regional outage, then Veeva reports a service-level incident or credits within 1 quarter.",
+      "source": "Veeva 10-K filed 2026-03-20 (Risk factors: third-party hosting)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eli Lilly named among Veeva's largest life-sciences customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lilly consolidates commercial-cloud vendors away from Veeva, then Veeva subscription revenue growth slows within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Gilead Sciences named among Veeva's largest life-sciences customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Gilead migrates CRM to Salesforce, then Veeva CRM seat count declines within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAYRY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Bayer AG named among Veeva's largest life-sciences customers (outside universe, US ADR).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bayer reduces Veeva modules, then Veeva customer-count disclosures show a top-customer reduction within 4 quarters.",
+      "source": "Veeva 10-K filed 2026-03-20 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALPMY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Astellas selected Veeva Vault CRM globally including China (Aug 2025; outside universe, US ADR).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Astellas completes Vault CRM go-live, then Veeva cites Vault CRM adoption in the next two earnings calls.",
+      "source": "Veeva announcements, Aug 2025 (secondary report)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Customers are life-sciences companies; no customer named above 10% in excerpt. Private customer: Boehringer Ingelheim.",
+  "key_risks": [
+    "Salesforce CRM competition and customer migrations",
+    "Salesforce platform wind-down to 2030",
+    "AWS hosting dependency"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

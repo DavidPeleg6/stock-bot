@@ -1,0 +1,38 @@
+{
+  "ticker": "ALRM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ADT",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "ADT is a service-provider partner on the Alarm.com platform under a master service agreement (initial term through 2023, then one-year auto-renewals) plus a patent license paying a per-subscriber royalty.",
+      "revenue_exposure": "unknown (one partner contributed more than 15% of total revenue in the 9 months to 2026-09-30 per secondary summary of Q3 2026 filing; not confirmed as ADT)",
+      "strength": "critical",
+      "hypothesis": "If ADT gives non-renewal notice on the Alarm.com MSA, then Alarm.com SaaS/license revenue growth falls below 5% within 4 quarters as ADT subscribers move to royalty-only fees.",
+      "source": "Alarm.com 10-K filed 2026-02-19 (Business/Risk factors: ADT MSA and patent license)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NRG",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Vivint (acquired by NRG Energy in 2023) has a patent cross-license with Alarm.com; Vivint moved to selling its own product and pays a lower per-customer monthly fee than the SaaS model.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vivint subscriber count falls 5%+, then Alarm.com license-fee revenue from Vivint falls within 2 quarters.",
+      "source": "Alarm.com 10-K filed 2026-02-19 (Vivint Patent Cross License Agreement; NRG ownership from public record, not in excerpt)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Service-provider concentration high: top 10 partners about 42% of revenue in 9M to 2026-09-30 and one partner above 15% (secondary summary of Q3 2026 results, not confirmed from filing).",
+  "key_risks": [
+    "ADT MSA non-renewal and shift to lower-fee royalty",
+    "TCPA liability for partner conduct",
+    "Hardware volatility/tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

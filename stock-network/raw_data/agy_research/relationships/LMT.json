@@ -1,0 +1,128 @@
+{
+  "ticker": "LMT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "RTX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Pratt and Whitney (RTX) supplies the F135 engine for the F-35.",
+      "revenue_exposure": "unknown; F-35 is 27% of LMT 2025 sales",
+      "strength": "critical",
+      "hypothesis": "If F135 engine deliveries slip a quarter, then F-35 aircraft delivery counts fall below plan within 2 quarters.",
+      "source": "Public F-35 program information; Lockheed Martin FY2025 10-K filed 2026-01-29 (F-35 27% of sales)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Northrop Grumman supplies the F-35 center fuselage and radar (AN/APG-81).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Northrop center fuselage output falls, then LMT F-35 deliveries slow within 2 quarters.",
+      "source": "Public F-35 program information; Lockheed Martin FY2025 10-K filed 2026-01-29",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "BAE Systems supplies aft fuselage and tail for the F-35.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BAE output is delayed, then LMT F-35 delivery slips within 2 quarters.",
+      "source": "Public F-35 program information; Lockheed Martin FY2025 10-K filed 2026-01-29",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "L3Harris/Aerojet supplies rocket motors and sensors for LMT missiles and F-35 subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If solid rocket motor supply stays constrained, then LMT missile output falls below plan within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (supply chain: parts shortages and long lead times)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "RNMBY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Rheinmetall partnership on F-35 center fuselage in Germany and missile production.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Rheinmetall's German F-35 fuselage line starts as planned, then LMT announces European content milestone within 12 months.",
+      "source": "Press reports 2025; not verified in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Boeing is named a primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Boeing wins the US Air Force F-47 or other next-gen contract, then LMT Aeronautics growth outlook is cut within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "General Dynamics is named a primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GD wins a major munitions or combat vehicle bid, then LMT backlog growth slows within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "L3Harris is named a primary competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If L3Harris wins a Space or C2 contract, then LMT Space segment sales growth lags within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Northrop Grumman is named a primary competitor, including in space and strategic missiles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Northrop wins competing space or missile awards, then LMT Space and MFC backlog growth slows within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RTX is named a primary competitor (missiles, sensors, air defense).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RTX wins a major missile defense award, then LMT MFC order growth slows within 4 quarters.",
+      "source": "Lockheed Martin FY2025 10-K filed 2026-01-29 (Business: Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "U.S. Government and FMS contracted through it are the primary customer (international sales 77% FMS / 23% DCS in 2025). F-35 was 27% of consolidated sales and 67% of Aeronautics sales in 2025 (10-K). F-35 supplier base 1,900-plus (public program info); Dec 2025 and Mar 2026 long-lead modifications for Lot 20/21.",
+  "key_risks": [
+    "F-35 program concentration (27% of sales)",
+    "U.S. defense budget and appropriations risk",
+    "Fixed-price program charges",
+    "Rare-earth and supply chain constraints",
+    "Teaming arrangements make competitors also partners"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:23+02:00"
+  }
+}

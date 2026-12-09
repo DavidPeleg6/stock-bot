@@ -1,0 +1,28 @@
+{
+  "ticker": "NDSN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMAT",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Weak, sector-inferred demand link only: Nordson's Advanced Technology Solutions segment (dispense, test and inspection) is roughly half semiconductor-related per Q1 FY2026 call coverage; no counterparty is named in the 10-K, so AMAT is a proxy for semiconductor capex demand, not a documented customer or partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If semiconductor capital equipment orders at AMAT weaken for two consecutive quarters, then Nordson ATS segment sales growth falls below 10% year over year within 3 quarters.",
+      "source": "Nordson FY2025 10-K filed 2025-12-17 (no customer >10%); StockStory/Barchart Q1 FY2026 call summary",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2025 10-K (filed 2025-12-17): no single customer was 10% or more of sales in 2023-2025. Sales outside US 66.9%. Filing names no competitors, suppliers or customers; Competitive Conditions section is generic. Segment EBITDA FY2025: Industrial Precision $493.9M, Medical and Fluid $311.7M, Advanced Technology $146.6M. 2026 acquisition of CapstanAG (private, precision agriculture). The only counterparty entry is a weak proxy.",
+  "key_risks": [
+    "Semiconductor and electronics capex cyclicality (ATS)",
+    "Tariffs and raw-material cost pass-through lag",
+    "Acquisition integration and divestiture risk",
+    "66.9% non-US sales (FX)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

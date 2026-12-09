@@ -1,0 +1,106 @@
+{
+  "ticker": "IREN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Five-year ~$9.7B AI cloud contract (NVIDIA GB300 GPUs, Childress TX) with 20% prepayment, announced 2025-11-03.",
+      "revenue_exposure": "unknown (largest AI Cloud contract; exact % not in filing)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft defers or terminates GPU capacity under the contract, then IREN AI Cloud revenue ramp misses the contracted schedule within 3 quarters.",
+      "source": "IREN press release 2025-11-03; Yahoo Finance/Bloomberg coverage; IREN FY2026 10-K filed 2026-08-27 (customer concentration risk)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "IREN agreed to buy GPUs and ancillary equipment from Dell for about $5.8B to serve the Microsoft contract.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dell delays GB300 server deliveries by more than one quarter, then IREN's Microsoft capacity start dates slip within 2 quarters.",
+      "source": "IREN press release / news coverage 2025-11-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "IREN depends on NVIDIA GPUs (GB300/Blackwell) for its AI Cloud Services; filing flags supplier price increases and allocation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA tightens GB300 allocation or raises prices, then IREN's AI Cloud deployment timeline slips within 2 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Risk Factors: hardware suppliers); IREN Nov 2025 release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CoreWeave is named among specialized AI Cloud competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CoreWeave/Nebius add multi-GW capacity at lower prices, then IREN's recontracting pricing falls within 4 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NBIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nebius is named among specialized AI Cloud competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nebius wins hyperscaler contracts in IREN's markets, then IREN's pipeline conversion slows within 4 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS named as hyperscaler competitor (and possible customer in another context).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers insource more GPU capacity, then IREN third-party AI cloud demand weakens within 6 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud named as hyperscaler competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscalers insource more GPU capacity, then IREN contract renewals weaken within 6 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Oracle Cloud named as hyperscaler competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle expands neocloud-like GPU offerings, then IREN pricing weakens within 6 quarters.",
+      "source": "IREN FY2026 10-K filed 2026-08-27 (Business: competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Filing states significant customer concentration in AI Cloud Services and does not name customers; Microsoft ~$9.7B contract from the Nov 2025 press release. Other customers are early-stage/private AI companies.",
+  "key_risks": [
+    "Customer concentration and counterparty credit risk",
+    "GPU supplier price increases/allocation",
+    "Heavy capex and financing",
+    "Texas SB 6 large-load rules",
+    "Bitcoin mining exposure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

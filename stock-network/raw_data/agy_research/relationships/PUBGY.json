@@ -1,0 +1,72 @@
+{
+ "ticker": "PUBGY",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "MSFT",
+   "direction": "partners_with",
+   "type": "customer",
+   "what": "Microsoft moved its global media account to Publicis (from Dentsu) and expanded agentic AI partnership.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Microsoft ad spend grows, then Publicis media organic growth benefits within 4 quarters.",
+   "source": "Marketing Dive 2026 (Publicis agentic AI boost from Microsoft)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "RAMP",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "Publicis agreed in May 2026 to acquire LiveRamp for ~$2.2B cash to combine with Epsilon; regulatory review required; LiveRamp to remain neutral.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If regulators clear the LiveRamp deal, then Publicis closes it and RAMP is delisted within 12 months.",
+   "source": "Publicis press release/Axios 2026-05-19",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "OMC",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Omnicom-IPG merger created the largest agency group, pushing Publicis out of #1; Omnicom owns Acxiom data assets.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Omnicom wins large accounts post-IPG integration, then Publicis organic growth lags Omnicom within 4 quarters.",
+   "source": "ItaliaOggi / Digiday 2026",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "GOOGL",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Publicis integrates with Google and Meta ad platforms; also faces Google disintermediation via AI.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Google automates campaign buying, then Publicis media fees compress within 6 quarters.",
+   "source": "Exchange4media 2026",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "META",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Publicis integrates with Meta ad platform; Meta is also a major media-buying counterparty.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Meta cuts agency incentives, then Publicis margins compress within 4 quarters.",
+   "source": "Exchange4media 2026",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Large global client base (Microsoft is a named media account); French filer, so filing_excerpts returned no SEC filing. Private/other competitors: WPP (WPP, LSE/NYSE ADR delisted), Dentsu, Havas.",
+ "key_risks": [
+  "Generative AI disintermediation of agency work",
+  "LiveRamp deal regulatory and integration risk",
+  "Omnicom-IPG scale competition",
+  "Client consolidation"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "ticker": "GNRC",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon signed a data center backup generator deal with Generac, initial deliveries about $2.4B across 2027-2028.",
+      "revenue_exposure": "unknown (likely large share of 2027 C&I sales)",
+      "strength": "critical",
+      "hypothesis": "If Amazon delays or reduces data center generator deliveries, then Generac's data center backlog (~$4.5B at Q3 2026) falls QoQ within 2 quarters.",
+      "source": "Nasdaq 'Generac Signs Amazon Generator Deal With $2.4B of Initial Deliveries' (2026); Zacks/Nasdaq Generac data-center articles 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Caterpillar is a larger incumbent in data center backup/prime power gensets with deep service network and orders into 2029-2030.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Caterpillar's data center genset lead times extend beyond 2 years, then Generac wins incremental data center orders within 4 quarters.",
+      "source": "Zacks 'Can Generac's data center push unlock a multi-year growth cycle' 2026; Nasdaq articles 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cummins competes in data center gensets and is developing a 130-liter natural gas genset.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cummins expands large genset capacity faster than demand, then Generac data center pricing/margins compress within 6 quarters.",
+      "source": "Zacks/Nasdaq Generac competition articles 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ENPH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Generac competes in residential energy technology (solar inverters, battery storage, grid services) with Enphase.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If US residential solar+storage demand falls, then Generac's clean energy products sales decline YoY within 4 quarters.",
+      "source": "Generac FY2025 10-K filed 2026-02-18 (Business: competition expanded into solar inverters, storage)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SEDG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SolarEdge competes with Generac's solar inverter and storage products in residential energy tech.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SolarEdge price cuts in storage persist, then Generac clean energy gross margin falls within 4 quarters.",
+      "source": "Generac FY2025 10-K filed 2026-02-18 (Business: competition in solar inverters, battery storage)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Filing: no single customer more than 4% of net sales; top ten customers ~18% of net sales (FY2025). One customer was ~9% of receivables at 12/31/2025. Data center is a fast-growing but concentrated opportunity (Amazon anchor).",
+  "key_risks": [
+    "Dependence on contract manufacturers and single-source suppliers (large engines for data center gensets)",
+    "Tariffs",
+    "Data center demand forecasting uncertainty",
+    "Residential demand weakness and rates",
+    "Competition from larger gensets incumbents"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

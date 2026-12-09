@@ -1,0 +1,61 @@
+{
+  "ticker": "KO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CCEP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Independent bottler buying concentrates and syrups; major bottling partner.",
+      "revenue_exposure": "unknown (significant portion of KO revenue from concentrate sales to bottlers; KO FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If CCEP cuts volumes, then KO concentrate revenue declines within 2 quarters.",
+      "source": "Coca-Cola FY2025 10-K filed 2026-02-20",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KOF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Coca-Cola FEMSA bottler for Latin America.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FEMSA volumes fall in Mexico, then KO concentrate sales fall within 2 quarters.",
+      "source": "Coca-Cola FY2025 10-K filed 2026-02-20",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary beverage competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Pepsi cuts prices, then KO North America volume share falls within 2 quarters.",
+      "source": "KO FY2025 10-K (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KDP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Beverage competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KDP completes JDE Peet's deal, then it increases coffee competition for KO within 4 quarters.",
+      "source": "Asiae/Reuters Aug 2025",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer is stated as material in the excerpts; sales are mainly to independent bottlers. Costa Coffee sale reportedly abandoned after weak private-equity bids.",
+  "key_risks": [
+    "Consumer health trends",
+    "FX",
+    "Bottler health",
+    "Tax disputes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

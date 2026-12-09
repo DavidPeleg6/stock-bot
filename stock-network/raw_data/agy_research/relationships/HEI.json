@@ -1,0 +1,50 @@
+{
+  "ticker": "HEI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE/CFM is one of three principal jet engine OEMs that HEICO's PMA parts compete against.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE/CFM cuts replacement-part prices or tightens IP, then HEICO FSG PMA growth slows within 4 quarters.",
+      "source": "HEICO FY2025 10-K filed 2025-12-22 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pratt & Whitney (RTX) is a principal engine OEM competitor to HEICO PMA.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If P&W/RTX expands aftermarket pricing programs, then HEICO PMA share gains slow within 4 quarters.",
+      "source": "HEICO FY2025 10-K filed 2025-12-22 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rolls-Royce is the third principal engine OEM competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Rolls-Royce lifts parts prices, then HEICO's price-advantage PMA sales rise within 3 quarters.",
+      "source": "HEICO FY2025 10-K filed 2025-12-22 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No single customer >=10% of sales; top five customers ~20% of FY2025 sales. Segments: Flight Support ~70%, Electronic Technologies ~30%. 2026 acquisitions: Rockmart Fuel Containment (Jan 2026), EthosEnergy Accessories (Feb 2026), Sherwood Avionics (Apr 2026), Cook Defence (Jun 2026), CalRamic (Jun 2026) per company press releases.",
+  "key_risks": [
+    "Airline traffic cycle",
+    "OEM IP/pricing responses",
+    "Acquisition integration and leverage",
+    "FAA PMA regulatory risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

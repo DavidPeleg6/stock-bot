@@ -1,0 +1,83 @@
+{
+  "ticker": "AAOI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Microsoft is AAOI's key internet-data-center customer for optical transceivers.",
+      "revenue_exposure": "28.8% of AAOI 2025 revenue (43.7% in 2024, 46.6% in 2023) (10-K 2026-02-26)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft cuts data-center optics orders by 25%+, then AAOI quarterly revenue falls 7%+ QoQ within 2 quarters.",
+      "source": "AAOI FY2025 10-K filed 2026-02-26 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Oracle was a 12.4% customer in 2024 for data-center transceivers; not listed above 10% in 2025.",
+      "revenue_exposure": "12.4% of AAOI 2024 revenue (10-K 2026-02-26)",
+      "strength": "moderate",
+      "hypothesis": "If Oracle OCI expands AI cluster buildouts, then AAOI data-center transceiver revenue from Oracle rises above 10% of revenue within 4 quarters.",
+      "source": "AAOI FY2025 10-K filed 2026-02-26 (Business: customers/competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon received a warrant for up to 7.945M AAOI shares vesting on Amazon purchases up to $4B; signals a hyperscale supply relationship.",
+      "revenue_exposure": "unknown; vesting tied to up to $4B of purchases (8-K 2025-03-13)",
+      "strength": "strong",
+      "hypothesis": "If Amazon's cumulative AAOI purchases reach the first vesting milestones, then additional warrant tranches vest and Amazon is disclosed as a >10% customer within 4 quarters.",
+      "source": "AAOI 8-K filed 2025-03-13 (Amazon warrant, SEC EDGAR); Seeking Alpha 2025-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent named as major competitor in optical transceivers/lasers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent wins a major 800G/1.6T hyperscale program, then AAOI data-center share declines within 2 quarters.",
+      "source": "AAOI FY2025 10-K filed 2026-02-26 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LITE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lumentum named as major competitor in lasers/optical modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lumentum expands InP laser capacity materially, then AAOI laser pricing pressure appears within 3 quarters.",
+      "source": "AAOI FY2025 10-K filed 2026-02-26 (Business: customers/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel named as major competitor (silicon photonics transceivers).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intel scales silicon-photonics transceivers to hyperscalers, then AAOI 400G/800G pricing erodes within 4 quarters.",
+      "source": "AAOI FY2025 10-K filed 2026-02-26 (Business: customers/competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme concentration: Digicomm (private; CATV distributor) 53.1% of 2025 revenue (34.1% 2024, 11.3% 2023); Microsoft 28.8%; top ten customers 96.6%. No long-term contracts, purchase-order based.",
+  "key_risks": [
+    "Customer concentration (Digicomm, Microsoft)",
+    "No long-term contracts; PO-based demand",
+    "Hyperscaler capex cycle and optics price competition from Chinese vendors (Eoptolink, InnoLight)",
+    "Amazon warrant vesting dilution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

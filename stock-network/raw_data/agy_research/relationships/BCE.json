@@ -1,0 +1,38 @@
+{
+  "ticker": "BCE",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "RCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rogers is a national wireless/cable competitor in Canada (not verified in this run; the filing excerpt returned only boilerplate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rogers cuts postpaid wireless prices by 10%+, then BCE Mobility postpaid net adds decline within 2 quarters.",
+      "source": "BCE 40-F filed 2026-03-06 (excerpt unavailable); general industry knowledge, unverified",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Telus is a national wireless/wireline competitor in Canada (not verified in this run).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Telus expands its fibre footprint into BCE territory, then BCE Internet net adds decline within 2 quarters.",
+      "source": "BCE 40-F filed 2026-03-06 (excerpt unavailable); general industry knowledge, unverified",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Excerpt unavailable. Sourced non-ticker items: BCE closed the Ziply Fiber acquisition on 2025-08-01 (about C$5.0B plus net debt) and formed Network FiberCo with PSP Investments (PSP 51%, BCE via Ziply 49%); both counterparties are private.",
+  "key_risks": [
+    "Competition from Rogers and Telus",
+    "Leverage after Ziply acquisition",
+    "Relationships with equipment vendors (Nokia, Ericsson) not verified in this run"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

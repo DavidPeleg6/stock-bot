@@ -1,0 +1,61 @@
+{
+ "ticker": "WK",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "ORCL",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Oracle bundles ERP/EPM and reporting modules that compete with Workiva's reporting and consolidation use cases.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Oracle bundles disclosure/ESG reporting into Fusion Cloud at no extra cost, then Workiva gross retention falls below 94% (its stated historical rate) within 4 quarters.",
+   "source": "Workiva 10-K FY2025, filed 2026-02-19 (competition risk factor; category-level, no named vendors); named vendors from third-party analysis (growthsharematrix.com, 2026)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "SAP",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "SAP embeds ESG and financial reporting modules in its finance stack, competing with Workiva sustainability and multi-entity reporting.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If SAP expands bundled sustainability/disclosure reporting adoption, then Workiva non-SEC new bookings growth (over 70% of new bookings in 2025) slows within 4 quarters.",
+   "source": "Workiva 10-K FY2025, filed 2026-02-19 (competition risk factor; category-level, no named vendors); named vendors from third-party analysis (growthsharematrix.com, 2026)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "WDAY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Diversified enterprise software providers (a competitor category in the 10-K) increasingly offer finance planning and reporting that overlaps with Workiva.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Workday bundles financial reporting/close features into Adaptive Planning, then Workiva reports new-customer count growth below 2025 levels within 4 quarters.",
+   "source": "Workiva 10-K FY2025, filed 2026-02-19 (competition risk factor; category-level, no named vendors) (diversified enterprise software providers category; Workday not named)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "DFIN",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Financial printers/professional-services firms (10-K category) such as Donnelley Financial compete for SEC filing work, which is more than 35% of Workiva revenue.",
+   "revenue_exposure": "SEC-filing use case is >35% of Workiva total revenue (10-K FY2025)",
+   "strength": "moderate",
+   "hypothesis": "If DFIN wins share in SEC XBRL/EDGAR filing workloads, then Workiva SEC-filing customer renewals dip below 94% gross retention within 4 quarters.",
+   "source": "Workiva 10-K FY2025, filed 2026-02-19 (competition risk factor; category-level, no named vendors); DFIN as named player from third-party analysis (growthsharematrix.com)",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "No customer exceeded 10% disclosed in extract; gross retention >94%, >35% of revenue from SEC filing use case; 250+ advisory/technology/service partners (10-K FY2025, 2026-02-19).",
+ "key_risks": [
+  "Bundling by large ERP vendors",
+  "SEC filing concentration >35% of revenue",
+  "Retention below 94% historical rate",
+  "AI reduces reporting seat demand"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:37:22+02:00"
+ }
+}

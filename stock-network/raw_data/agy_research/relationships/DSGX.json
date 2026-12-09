@@ -1,0 +1,61 @@
+{
+  "ticker": "DSGX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP is an ERP vendor that may expand into supply chain network services and also jointly markets with Descartes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP bundles global trade content in S/4HANA, then Descartes customer additions slow within 4 quarters.",
+      "source": "Descartes 20-F filed 2005-07-29 (competition; dated)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle is an ERP/supply-chain vendor competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle bundles transportation management free with ERP, then Descartes TMS win rates fall within 4 quarters.",
+      "source": "Descartes 20-F filed 2005-07-29 (dated)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Descartes's LNOS built on Microsoft technology (dated 2003 disclosure).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft Azure pricing rises, then Descartes cost of revenue rises within 4 quarters.",
+      "source": "Descartes 20-F filed 2005-07-29 (dated)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MANH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Manhattan Associates competes in supply-chain execution software.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Manhattan wins large retailer TMS deals, then Descartes organic growth slows within 4 quarters.",
+      "source": "Industry knowledge; not confirmed in excerpt",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No current customer concentration disclosed in available excerpts; Descartes serves ~28,000 logistics customers with low concentration (industry knowledge). FY26 revenue $729.0M (+12%) per press release 2026-03. OrderMine (Utordo Ltd.) acquired 2026-03-11 (private). Collector returned only the 2005 20-F; relationships low confidence.",
+  "key_risks": [
+    "Customs/tariff and trade-volume cyclicality",
+    "Acquisition integration",
+    "Large ERP vendors bundling logistics",
+    "Collector returned outdated filing: needs 40-F re-pull"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

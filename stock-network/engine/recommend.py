@@ -295,7 +295,11 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
     if lrep:
         lessons = {"review_month": lrep.get("review_month"), "lessons_learned": lrep.get("lessons_learned"),
                    "repeating_patterns": lrep.get("repeating_patterns"), "advice": lrep.get("advisory_next_month_text"),
-                   "signal_ic": lrep.get("signal_ic")}
+                   "signal_ic": lrep.get("signal_ic"), "hype_audit": lrep.get("hype_audit"),
+                   "classical_vs_sentiment": lrep.get("classical_vs_sentiment"), "missing_information": lrep.get("missing_information"),
+                   "strategy_flaws": lrep.get("strategy_flaws"),
+                   "review_instructions": [x for x in (lrep.get("skill_refinements") or [])
+                                           if isinstance(x, dict) and x.get("target") == "recommendation_review"]}
         if lrep.get("review_month") == prev_month(month):
             learner_views = (lrep.get("adjustments") or {}).get("learner_views") or []
 

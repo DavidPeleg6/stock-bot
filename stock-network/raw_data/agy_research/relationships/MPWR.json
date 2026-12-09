@@ -325,6 +325,39 @@
       "source": "MPWR FY2025 Form 10-K Item 1 Competition (Feb 27, 2026); MPWR Q2 2026 Earnings Call (Jul 30, 2026)",
       "confidence": "high",
       "counterparty": "POWI"
+    },
+    {
+      "counterparty": "AOSL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alpha and Omega Semiconductor sells power MOSFETs, power ICs and DrMOS stages for computing and graphics, overlapping MPS in power-management for PCs, servers and graphics cards.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AOSL wins a DrMOS/power-stage socket on a next-generation GPU or server platform, then MPS's computing segment growth will fall below 10% YoY within 2 quarters.",
+      "source": "Industry knowledge; CB Insights competitor pages (2026); not in MPS 10-K excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVTS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Navitas sells GaN/SiC power ICs targeting AI data center 800V power architectures, overlapping MPS's data center power-stage ambitions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Navitas wins an 800V HVDC power-shelf design at a top hyperscaler or Nvidia supply chain, then MPS's enterprise data center revenue growth will fall below 30% YoY within 4 quarters.",
+      "source": "Industry knowledge of AI data center power competition (2026); not confirmed in MPS filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung Electronics (OTC line SSNLF) is a customer for MPS power management ICs in mobile, memory/SSD and consumer products. OTC listing, thinner liquidity than primary Korean line.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Samsung re-sources its smartphone/SSD power management ICs to in-house or other vendors, then MPS consumer/storage revenue will fall >10% YoY within 3 quarters.",
+      "source": "MPS Form 10-K customer discussion (not verified for FY2025 filing in this pass); industry knowledge",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Per MPWR's FY2025 Form 10-K (filed Feb 27, 2026), no single direct customer accounted for more than 10% of total revenue. However, distributor concentration is high: MPWR's top three distributors accounted for 54% of total FY2025 revenue (26%, 18%, and 10%, respectively, vs. 61% across top distributors in FY2024). Geographically, 92% of FY2025 revenue came from customers in Asia (primarily China and Taiwan). Furthermore, by Q3 2026 Enterprise Data surged to 42.1% of total revenue ($506.7M of $1,202.4M), creating material indirect end-market concentration in AI GPU/accelerator ecosystems led by NVDA.",

@@ -1,0 +1,127 @@
+{
+ "ticker": "PLUS",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "VZ",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "ePlus sells IT products and services to Verizon, its largest customer.",
+   "revenue_exposure": "24% of ePlus net sales FY2026 (17% FY2025, 19% FY2024); 17% of gross billings; ~36% of trade receivables at 2026-03-31 (ePlus 10-K FY ended 2026-03-31, filed 2026-05-28)",
+   "strength": "critical",
+   "hypothesis": "If Verizon cuts or delays IT/network capex orders, then ePlus quarterly net sales decline year over year within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "CSCO",
+   "direction": "buys_from",
+   "type": "networking",
+   "what": "Cisco is ePlus's largest vendor; ePlus resells Cisco networking, security and collaboration products.",
+   "revenue_exposure": "~29% of ePlus product-segment net sales FY2026 (32% FY2025, 44% FY2024), per summary of the 10-K",
+   "strength": "critical",
+   "hypothesis": "If Cisco product backlog or pricing/channel terms tighten, then ePlus product gross billings growth falls below 10% within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28; Cisco percentages via panabee.com and medici-list summaries",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "INGM",
+   "direction": "buys_from",
+   "type": "other",
+   "what": "Ingram Micro is one of three distributors (with Arrow and TD SYNNEX) accounting for over 30% of ePlus product purchases.",
+   "revenue_exposure": "Three distributors combined >30% of ePlus product-segment purchases FY2026",
+   "strength": "strong",
+   "hypothesis": "If Ingram Micro changes credit terms or launches direct reseller programs for ePlus SLED accounts, then ePlus product gross margin declines within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "ARW",
+   "direction": "buys_from",
+   "type": "other",
+   "what": "Arrow Electronics is one of three distributors that together supply over 30% of ePlus product purchases.",
+   "revenue_exposure": "Three distributors combined >30% of ePlus purchases FY2026",
+   "strength": "strong",
+   "hypothesis": "If Arrow shifts its enterprise computing channel strategy (e.g. direct resale to SLED), then ePlus procurement costs rise within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SNX",
+   "direction": "buys_from",
+   "type": "other",
+   "what": "TD SYNNEX is one of three distributors that together supply over 30% of ePlus product purchases.",
+   "revenue_exposure": "Three distributors combined >30% of ePlus purchases FY2026",
+   "strength": "strong",
+   "hypothesis": "If TD SYNNEX reports slowing enterprise infrastructure volumes, then ePlus product net sales growth slows within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "NTAP",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "NetApp storage is among ePlus's top vendors (grouped with HPE, Juniper, Dell, Arista at ~23-28% of net sales).",
+   "revenue_exposure": "Group of vendors ~23-28% of net sales (medici-list summary of 10-K)",
+   "strength": "moderate",
+   "hypothesis": "If NetApp reports AI-infrastructure storage demand weakness, then ePlus data center product sales growth slows within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28; vendor grouping via medici-list.vercel.app summary",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "HPE",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "HPE (including acquired Juniper networking) servers and networking are resold by ePlus.",
+   "revenue_exposure": "Part of ~23-28% of net sales vendor group (summary)",
+   "strength": "moderate",
+   "hypothesis": "If HPE integration of Juniper disrupts channel partner programs, then ePlus networking sales mix shifts toward Cisco/Arista within 3 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28; vendor grouping via medici-list.vercel.app summary",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "DELL",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Dell servers/storage are resold by ePlus for data center and AI infrastructure.",
+   "revenue_exposure": "Part of ~23-28% of net sales vendor group (summary)",
+   "strength": "moderate",
+   "hypothesis": "If Dell AI server channel allocation shifts to direct, then ePlus data center product sales decline within 2 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28; vendor grouping via medici-list.vercel.app summary",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "ANET",
+   "direction": "buys_from",
+   "type": "networking",
+   "what": "Arista networking is resold by ePlus.",
+   "revenue_exposure": "Part of ~23-28% of net sales vendor group (summary)",
+   "strength": "moderate",
+   "hypothesis": "If Arista enterprise campus wins accelerate, then ePlus Arista-related billings grow faster than Cisco within 4 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28; vendor grouping via medici-list.vercel.app summary",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "CDW",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "CDW is a national IT reseller competing with ePlus for middle-market, enterprise and SLED business (10-K names national and regional resellers generically).",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If CDW wins large SLED or telecom contracts, then ePlus SLED share (13% of revenue) declines within 4 quarters.",
+   "source": "ePlus 10-K FY ended 2026-03-31, filed 2026-05-28 (competition section; CDW not named)",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Verizon was 24% of FY2026 net sales and ~36% of trade receivables (10-K filed 2026-05-28); customer end-markets: 30% telecom/media/entertainment, 13% SLED, 13% healthcare.",
+ "key_risks": [
+  "Verizon concentration",
+  "Cisco vendor concentration (29% of product sales)",
+  "Memory/component shortage pricing",
+  "Distributors selling direct"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:37:22+02:00"
+ }
+}

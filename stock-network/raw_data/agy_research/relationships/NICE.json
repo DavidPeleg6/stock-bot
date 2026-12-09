@@ -1,0 +1,94 @@
+{
+  "ticker": "NICE",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in Anti-Money Laundering and Financial Markets Compliance (Actimize).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle wins a top-10 bank AML deal against Actimize, then NICE Financial Crime bookings disappoint within 2 quarters.",
+      "source": "NICE 20-F filed 2026-02-26 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hyperscalers and UCaaS/collaboration vendors entering CCaaS; Microsoft is a likely entrant.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft bundles Dynamics contact center with Teams at no extra cost, then CXone win rates fall within 4 quarters.",
+      "source": "NICE 20-F filed 2026-02-26 (Competition) (hyperscalers, CRM and UCaaS vendors entering market)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce Agentforce Contact Center is a CRM-vendor entrant into CCaaS; also a NICE integration partner (Aug 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Agentforce takes share in large CCaaS deals, then NICE CXone ARR growth slows within 3 quarters.",
+      "source": "NICE 20-F 2026-02-26; NICE-Salesforce partnership announcement 2025-08",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS strategic collaboration (June 2025) on agentic AI for CXone Mpower; also Amazon Connect competes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace CXone listings scale, then NICE cloud revenue growth beats guide within 3 quarters.",
+      "source": "NICE press release 2025-06 (AWS strategic collaboration)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow partnership noted among deepened partnerships in 2025 coverage.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NICE-ServiceNow workflow integration launches GA, then joint pipeline is cited on the next earnings call within 2 quarters.",
+      "source": "cmswire coverage of NICE Cognigy 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake data partnership referenced in coverage of NICE deepened partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NICE enterprise data runs via Snowflake, then analytics attach rate rises within 4 quarters.",
+      "source": "cmswire coverage 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cognigy is available in Google marketplace; LLM providers named as entrants in 20-F.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google launches a native CCaaS agent bundle, then NICE Cognigy AI bookings slow within 4 quarters.",
+      "source": "NICE 20-F filed 2026-02-26 (Competition)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration disclosed in the excerpts; NICE sells through direct and indirect channels (distributors, resellers, strategic partners). Cognigy acquisition closed 2025-09-08. Banks and telcos are the key verticals but unnamed.",
+  "key_risks": [
+    "AI-native CCaaS/Agentic AI entrants from hyperscalers, CRM and LLM vendors",
+    "Cognigy integration and goodwill risk",
+    "Dependence on third-party LLM and colocation vendors",
+    "Channel partner conflict (partners also sell competitors)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

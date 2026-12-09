@@ -1,0 +1,94 @@
+{
+  "ticker": "DOCN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "DigitalOcean's Inference Cloud runs AMD Instinct MI300X/MI325X GPUs; Character.ai deployment delivered 2x production inference throughput (Jan 13, 2026).",
+      "revenue_exposure": "Character.ai is a multi-year eight-figure annual agreement (DOCN blog Jan 2026)",
+      "strength": "strong",
+      "hypothesis": "If AMD MI355 supply to DigitalOcean slips two quarters, then DOCN AI/ML revenue growth falls below guidance within 2 quarters.",
+      "source": "DigitalOcean/AMD Business Wire release 2026-01-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Nvidia GPUs underpin DigitalOcean GPU Droplets/Paperspace AI offerings (supplier relationship inferred; not confirmed in sources read).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nvidia allocates fewer H200/B200 units to neoclouds, then DOCN AI revenue growth slows within 2 quarters.",
+      "source": "DigitalOcean FY2025 10-K filed 2026-02-24 (AI/ML via Paperspace)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "AWS competes for digital-native/SMB workloads (hyperscaler competition referenced generically in 10-K).",
+      "revenue_exposure": "DNE customers = 60% of DOCN 2025 revenue (~21,000 customers)",
+      "strength": "strong",
+      "hypothesis": "If AWS cuts Lightsail/EC2 small-instance prices more than 10%, then DOCN net dollar retention falls within 2 quarters.",
+      "source": "DigitalOcean FY2025 10-K filed 2026-02-24 (competition; names not in excerpt)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Azure competes with DOCN in cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Azure launches SMB-focused GPU pricing, then DOCN GPU utilization falls within 2 quarters.",
+      "source": "DigitalOcean FY2025 10-K filed 2026-02-24 (competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Google Cloud competes in IaaS and AI inference.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud undercuts DOCN GPU inference pricing, then DOCN AI customer churn rises within 4 quarters.",
+      "source": "DigitalOcean FY2025 10-K filed 2026-02-24 (competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "CoreWeave competes in GPU cloud for AI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CoreWeave expands into inference for mid-market AI-native companies, then DOCN AI win rate declines within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NBIS",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "Nebius competes in GPU/AI cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nebius undercuts H100 hourly price by 20%, then DOCN GPU Droplet pricing resets within 2 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Digital Native Enterprise customers (>USD 500/month) ~21,000, 60% of 2025 revenue (FY2025 10-K filed 2026-02-24). Largest private AI customer: Character.ai (multi-year eight-figure annual agreement). Partners: Laravel, Cloudways/Paperspace acquisitions.",
+  "key_risks": [
+    "GPU supply and financing costs",
+    "Customers can terminate easily (consumption pricing)",
+    "Hyperscaler price competition",
+    "AI customer concentration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

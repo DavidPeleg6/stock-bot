@@ -1,0 +1,51 @@
+{
+  "ticker": "ABBV",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson is one of three US wholesale distributors accounting for substantially all US pharmaceutical sales.",
+      "revenue_exposure": "No individual wholesaler >43% of AbbVie 2025 US gross revenues (10-K)",
+      "strength": "strong",
+      "hypothesis": "If McKesson suffers financial difficulty or reduces purchasing, then AbbVie US quarterly net revenue falls more than 3% within 2 quarters.",
+      "source": "AbbVie FY2025 10-K filed 2026-02-20 (Item 1, risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health is one of three US wholesale distributors accounting for substantially all US pharmaceutical sales.",
+      "revenue_exposure": "No individual wholesaler >43% of AbbVie 2025 US gross revenues (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health suffers financial difficulty or reduces purchasing, then AbbVie US quarterly net revenue falls more than 3% within 2 quarters.",
+      "source": "AbbVie FY2025 10-K filed 2026-02-20 (Item 1, risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora is one of three US wholesale distributors accounting for substantially all US pharmaceutical sales.",
+      "revenue_exposure": "No individual wholesaler >43% of AbbVie 2025 US gross revenues (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Cencora suffers financial difficulty or reduces purchasing, then AbbVie US quarterly net revenue falls more than 3% within 2 quarters.",
+      "source": "AbbVie FY2025 10-K filed 2026-02-20 (Item 1, risk factors)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Skyrizi and Rinvoq = ~42% of 2025 net revenue. 2026 licensing deals are with non-US-ticker or private counterparties: RemeGen (RC148 PD-1/VEGF, $650M upfront, 2026-01-12), Haisco (pain, Apr 2026), Iambic (AI discovery, 2026-09-21), Disco Pharmaceuticals (up to $2.5B, 2026-11-19). 10-K excerpt names no competitors (IL-23/IL-17/JAK/BTK classes only).",
+  "key_risks": [
+    "Skyrizi/Rinvoq concentration (~42%)",
+    "Humira biosimilar erosion",
+    "Single-source suppliers",
+    "Wholesaler concentration",
+    "Licensing-deal execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

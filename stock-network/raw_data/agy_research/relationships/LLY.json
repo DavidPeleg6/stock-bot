@@ -1,0 +1,117 @@
+{
+  "ticker": "LLY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson is one of three US wholesale distributors for the filer's products.",
+      "revenue_exposure": "significant share of consolidated revenue (each of three wholesalers; exact % in Note 2)",
+      "strength": "strong",
+      "hypothesis": "If McKesson changes inventory or pricing terms with the filer, then the filer's US quarterly product revenue varies by more than 3% within 2 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12 (Item 1, customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora is one of three US wholesale distributors for the filer's products.",
+      "revenue_exposure": "significant share of consolidated revenue (each of three wholesalers; exact % in Note 2)",
+      "strength": "strong",
+      "hypothesis": "If Cencora changes inventory or pricing terms with the filer, then the filer's US quarterly product revenue varies by more than 3% within 2 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12 (Item 1, customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health is one of three US wholesale distributors for the filer's products.",
+      "revenue_exposure": "significant share of consolidated revenue (each of three wholesalers; exact % in Note 2)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health changes inventory or pricing terms with the filer, then the filer's US quarterly product revenue varies by more than 3% within 2 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12 (Item 1, customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-innovation AI lab for drug discovery, up to $1B over five years; extends Oct 2025 supercomputer built on 1,000+ Blackwell GPUs.",
+      "revenue_exposure": "Not a revenue relationship",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia-Lilly lab publishes no named clinical-stage program within 24 months, then Lilly AI-discovery spend guidance is cut within 6 quarters.",
+      "source": "Fierce Biotech / NVIDIA newsroom, January 2026 (JPM26)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GLP-1 obesity and diabetes rival: Zepbound ~60% of US injectable obesity market; Wegovy pill launched Jan 2026 versus Lilly Foundayo (orforglipron).",
+      "revenue_exposure": "Mounjaro and Zepbound = 56% of LLY 2025 revenue (10-K)",
+      "strength": "critical",
+      "hypothesis": "If Novo's Wegovy pill prescriptions exceed Foundayo prescriptions by 2x through 2027 Q2, then Lilly Zepbound plus Foundayo US share gain stalls within 4 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12 (risk factors); S&P Global 2026-04-28; eMarketer 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pfizer named as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pfizer wins share or cuts prices in the overlapping market, then the filer's relevant segment revenue or gross margin declines within 4 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12; eMarketer/S&P 2026 (oral obesity rivals)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AstraZeneca named as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AstraZeneca wins share or cuts prices in the overlapping market, then the filer's relevant segment revenue or gross margin declines within 4 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12; eMarketer/S&P 2026 (oral obesity rivals)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roche named as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Roche wins share or cuts prices in the overlapping market, then the filer's relevant segment revenue or gross margin declines within 4 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12; eMarketer/S&P 2026 (oral obesity rivals)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GPCR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Structure Therapeutics named as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Structure Therapeutics wins share or cuts prices in the overlapping market, then the filer's relevant segment revenue or gross margin declines within 4 quarters.",
+      "source": "Eli Lilly FY2025 10-K filed 2026-02-12; eMarketer/S&P 2026 (oral obesity rivals)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Three wholesalers (McKesson, Cencora, Cardinal) each a significant share of consolidated revenue; no other customer above 10%. Mounjaro+Zepbound = 56% and six products = 82% of 2025 revenue. China-based licensors increasingly compete and partner (10-K).",
+  "key_risks": [
+    "Product concentration (82% in six products)",
+    "Obesity-market pricing and compounded/counterfeit drugs",
+    "Pill competition from Novo",
+    "US government pricing policy",
+    "Single-source supply"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

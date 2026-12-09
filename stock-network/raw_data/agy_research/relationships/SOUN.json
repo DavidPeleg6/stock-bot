@@ -1,0 +1,38 @@
+{
+  "ticker": "SOUN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large technology voice-assistant vendors (e.g., Amazon Alexa) are the generic competitors the 10-K describes; specific names were not in captured excerpts.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon opens Alexa+ to third-party automotive OEM embedding, then SoundHound auto royalties decline within 4 quarters.",
+      "source": "SOUN 10-K FY2025 (competition: large technology companies, unnamed); inference",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large technology firms offering voice/assistant technology at low or free cost.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google bundles Gemini voice into automotive/restaurant stacks free, then SoundHound new bookings slow within 4 quarters.",
+      "source": "SOUN 10-K FY2025 (competition, unnamed); inference",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2025: no customer exceeded 10% of revenue; FY2024 one customer 14%; FY2023 two customers 62% (SOUN 10-K). Associated Carrier Group (telecom partnership, 2026-04-09), Bridgepointe, Parkopedia, OpenTable are private. Web search budget exhausted, so NVIDIA/automaker relationships unverified.",
+  "key_risks": [
+    "Customer concentration history",
+    "Cash burn",
+    "Large-tech competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

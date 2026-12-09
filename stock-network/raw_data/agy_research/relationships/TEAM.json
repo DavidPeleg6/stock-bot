@@ -1,0 +1,82 @@
+{
+  "ticker": "TEAM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Atlassian lists Microsoft among platforms it is open and interoperable with; also competes via Teams/Planner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft bundles Copilot-based project tools in M365, then Atlassian seat expansion slows within 4 quarters.",
+      "source": "TEAM 10-K filed 2026-08-14 (ecosystem)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zoom named among interoperable platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Zoom deepens Jira/Confluence integration, then Atlassian Marketplace activity rises within 3 quarters.",
+      "source": "TEAM 10-K filed 2026-08-14; ZM 10-K lists Atlassian integration",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce named among platforms and cloud competitors (Zacks).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce/Slack Agentforce bundles workflow tools, then Atlassian JSM growth slows within 4 quarters.",
+      "source": "TEAM 10-K filed 2026-08-14; Zacks 2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow cited as a key competitor in ITSM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow wins a large ITSM account from JSM, then Atlassian cloud growth below 28% within 4 quarters.",
+      "source": "Zacks (Atlassian Q4 FY2026 coverage)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Multi-year strategic partnership with Google Cloud (FY2025 annual report) for cloud transformation and AI infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Atlassian migrates more workloads to Google Cloud, then COGS rises and cloud gross margin dips within 3 quarters.",
+      "source": "Atlassian FY25 Annual Report",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Strategic partnership with AWS to streamline customer migrations (FY2025 annual report).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS Marketplace sales rise, then cloud migrations contribute above mid-single-digit growth within 4 quarters.",
+      "source": "Atlassian FY25 Annual Report",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Majority of customers on annual or monthly terms; no concentration. Anthropic, OpenAI, Cursor (private) listed as integration partners; mid-to-high single-digit cloud growth from data center migrations in FY2026.",
+  "key_risks": [
+    "Data Center end-of-life migrations",
+    "AI disrupting seat-based pricing",
+    "Enterprise sales cycles"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

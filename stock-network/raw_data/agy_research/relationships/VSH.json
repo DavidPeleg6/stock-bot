@@ -1,0 +1,83 @@
+{
+  "ticker": "VSH",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Distributors (independent) buy Vishay components for resale; Arrow is the largest electronics distributor.",
+      "revenue_exposure": "unknown (distributors share not given in excerpt)",
+      "strength": "moderate",
+      "hypothesis": "If Arrow reports lower inventory days on passives/discretes, then Vishay book-to-bill falls under 1 within 2 quarters.",
+      "source": "Vishay 10-K filed 2026-02-13 (sales channels)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Avnet is a major distribution channel for Vishay components.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Avnet cuts component inventory, then Vishay distributor sell-in declines within 2 quarters.",
+      "source": "Vishay 10-K filed 2026-02-13 (sales channels)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LFUS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Littelfuse names Vishay as an Electronics-segment competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Littelfuse wins discrete/TVS design-ins, then Vishay's Diodes segment growth lags within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi competes in MOSFETs/diodes for auto and power.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi price cuts MOSFETs, then Vishay MOSFET gross margin falls within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 lists ON/Vishay as peers; Vishay 10-K (commodity products 26% of revenue)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon is a leading MOSFET/power competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infineon expands 300mm power capacity, then Vishay commodity MOSFET pricing weakens within 3 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DIOD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Diodes Inc. competes in discretes.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Diodes undercuts on small-signal discretes, then Vishay commodity revenue (26% of 2025) slips within 2 quarters.",
+      "source": "Vishay 10-K filed 2026-02-13 (commodity products)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Top 30 customers about 74% of 2025 revenue; no single customer above 10% (10-K filed 2026-02-13). AI-related revenue roughly $100M in 2025 and about $200M projected for 2026 (Q3 2026 call, 2026-11-04).",
+  "key_risks": [
+    "Auto/industrial cyclicality",
+    "Asian competitor pricing",
+    "Capex for 12-inch fab",
+    "Tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

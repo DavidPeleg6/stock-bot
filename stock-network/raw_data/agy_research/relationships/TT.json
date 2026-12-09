@@ -1,0 +1,72 @@
+{
+  "ticker": "TT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Trane thermal-management reference design for gigawatt-scale NVIDIA AI factories (Oct 2025), updated March 2026 with ~10% better thermal performance; built to work with NVIDIA Omniverse DSX Blueprint.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA scales gigawatt AI factories, then Trane data-center thermal orders rise within 4 quarters.",
+      "source": "Trane press releases 2025-10-28 and 2026-03-16",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Trane and Eaton reference design (Aug 2026) for integrated power and cooling in AI data centers (up to 15% efficiency, 30% lower install cost).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If joint reference design is adopted by hyperscalers, then both Trane and Eaton data-center orders accelerate within 4 quarters.",
+      "source": "Trane/Eaton press release Aug 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JCI named as HVAC competitor in its own filing; mutual rival in commercial HVAC and data-center cooling.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JCI wins hyperscale CDU frameworks, then Trane data-center share gains slow within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (names Trane as competitor)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CARR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Carrier competes across commercial and residential HVAC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Carrier outgrows Trane in commercial HVAC orders, then Trane organic growth guidance is cut within 2 quarters.",
+      "source": "Johnson Controls FY2026 10-K (peer lists); Trane Technologies FY2025 10-K (filed 2026-02)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vertiv is a major data center thermal/power competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vertiv announces larger liquid-cooling backlog, then Trane data-center growth decelerates within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (peer lists); Trane 2026 press releases",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer >10% of net revenues in 2025, 2024 or 2023; ~75% of 2025 net revenues derived inside the U.S. 2026: completed Stellar Energy Americas acquisition (announced 2025-12-02); LiquidStack deal also reported.",
+  "key_risks": [
+    "Commodity (steel, non-ferrous) and electronic component supply",
+    "Data-center capex cycle",
+    "Competition from HVAC and thermal specialists",
+    "Tariffs and trade policy"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

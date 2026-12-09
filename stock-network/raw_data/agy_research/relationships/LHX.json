@@ -1,0 +1,127 @@
+{
+  "ticker": "LHX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic partnership to fuse hardware, software and AI for defense customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir wins a major Army/DoW data-integration award alongside L3Harris sensors, then L3Harris announces a joint program or follow-on within 12 months.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Strategic partnership with Amazon Kuiper on new capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon Kuiper secures a DoW/space-network contract, then L3Harris is named as a payload or ground partner within 12 months.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Solid rocket motors/propulsion (Aerojet Rocketdyne) for THAAD, PAC-3 MSE and GMLRS; undefinitized awards reported >$6B/7yr THAAD and $4.7B/7yr PAC-3 (company-reported).",
+      "revenue_exposure": "unknown; LMT is a large share of missile-propulsion revenue, 75% of LHX revenue is U.S. Government direct or via primes (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Lockheed's THAAD or PAC-3 MSE production rate falls below plan, then L3Harris Space & Missile propulsion revenue guidance is cut within 2 quarters.",
+      "source": "L3Harris press release 2026-10 (solid rocket motor contract); L3Harris FY2025 10-K filed 2026-02-12",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named large defense competitor and frequent teammate.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RTX wins a competitively bid program L3Harris bid on, then L3Harris books a protest or loses that award in the next quarter's backlog within 6 months.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor (also teammate on some programs).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Boeing wins a space/defense award LHX bid on, then LHX's Space & Airborne backlog growth lags peers within 2 quarters.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named large defense competitor (General Dynamics).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If General Dynamics wins a C4ISR/IT award that L3Harris bid on, then L3Harris reports lower book-to-bill in that segment within 2 quarters.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in space, sensors and missile propulsion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Northrop Grumman captures a Golden Dome or space-sensor award, then L3Harris Space Systems growth guidance is lowered within 4 quarters.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BAE Systems named as competitor (and teammate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BAE wins a US/UK electronic-warfare award LHX bid, then LHX loses that opportunity within 12 months.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "THLLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Thales named as competitor in communications and sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Thales wins a NATO tactical radio award, then LHX international radio orders decline within 4 quarters.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lockheed Martin is also a named competitor, making it simultaneously customer and rival.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lockheed vertically integrates propulsion for a major missile, then L3Harris loses related propulsion volume within 3 years.",
+      "source": "L3Harris FY2025 10-K filed 2026-02-12 (Business: Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "U.S. Government customers (direct or via primes, incl. FMS) were 75% of FY2025 revenue; no other customer exceeded 5% (FY2025 10-K filed 2026-02-12). Lockheed is a major prime customer for propulsion but not separately quantified.",
+  "key_risks": [
+    "Dependence on U.S. DoW budgets and OTA/IDIQ competition",
+    "Undefinitized Lockheed propulsion contracts may be repriced",
+    "Sole-source suppliers (10-K risk factor)",
+    "New entrants (Anduril, Ursa Major, Silvus) pressure pricing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

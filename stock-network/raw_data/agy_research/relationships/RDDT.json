@@ -78,6 +78,39 @@
       "hypothesis": "If Pinterest ad pricing improves, then Reddit ad share in discovery categories falls within 3 quarters.",
       "source": "Reddit FY2025 10-K filed 2026-02-06 (Competition)",
       "confidence": "high"
+    },
+    {
+      "counterparty": "RBLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roblox is named in Reddit 10-K as a company competing for user time and ad budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Roblox time-spent grows faster than Reddit DAUq, then Reddit user growth decelerates within 4 quarters.",
+      "source": "Reddit 10-K filed 2026-02-06 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "DoubleVerify provides brand safety, fraud and viewability verification on Reddit ads (partnership since 2022, expanded 2024).",
+      "revenue_exposure": "unknown (small cost line)",
+      "strength": "weak",
+      "hypothesis": "If DV measurement flags higher unsafe adjacency, then Reddit brand-safety-driven ad spend pauses within 2 quarters.",
+      "source": "Marketing Brew 2024-06-14; Marketing Dive/SocialMediaToday coverage of DV partnership",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXDR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nextdoor (formerly KIND) is a community-forum social platform competing for local community engagement and advertisers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nextdoor local-ad growth outpaces Reddit, then Reddit local-community ad share narrows within 4 quarters.",
+      "source": "Reddit 10-K filed 2026-02-06 (social platform competition, general)",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Revenue is mainly advertising; data licensing roughly 5% of revenue (reported ~$140M AI licensing 2025). Google (~$60M/yr, reported) and OpenAI (private; ~$70M/yr est.) are named licensing counterparties in press; renewal talks with Google reported turbulent (WSJ, Jul 2026). OpenAI/Anthropic/Perplexity are private and not edges.",

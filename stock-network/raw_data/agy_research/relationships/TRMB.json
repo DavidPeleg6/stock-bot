@@ -1,0 +1,60 @@
+{
+  "ticker": "TRMB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "JBL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Jabil named as a key contract manufacturing partner for Trimble hardware (material procurement, assembly, test).",
+      "revenue_exposure": "unknown (share of Trimble COGS not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If Jabil reports capacity constraints in Asia/Mexico lines, then Trimble hardware gross margin or shipments miss guidance within 2 quarters.",
+      "source": "Trimble 10-K filed 2026-02-25 (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BHE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Benchmark Electronics named as a key contract manufacturing partner for Trimble hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Benchmark reports Trimble-related program delays, then Trimble hardware shipments slip within 2 quarters.",
+      "source": "Trimble 10-K filed 2026-02-25 (Business: manufacturing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AGCO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PTx Trimble JV: AGCO owns 85% and Trimble 15% (closed 2024-04-01); Trimble contributed its precision ag business.",
+      "revenue_exposure": "unknown (Trimble's 15% equity interest; ag revenue deconsolidated)",
+      "strength": "strong",
+      "hypothesis": "If AGCO announces a PTx Trimble impairment or lowers precision-ag revenue targets, then Trimble records an equity-method loss or write-down of its JV stake within 2 quarters.",
+      "source": "AgWeb/DTN reports on AGCO-Trimble close 2024-04-01; AGCO 2025 annual report",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Caterpillar Trimble Control Technologies JV (since 2002) for machine grade control; extension announced October 2024.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Caterpillar reduces construction-machinery production 10%+, then Trimble construction technology revenue from the JV declines within 2 quarters.",
+      "source": "Caterpillar press release on JV extension, Oct 2024",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No named customer concentration in excerpt. Trimble sold its Mobility telematics business to Platform Science (private) on 2025-02-08 and holds about 32.5% of Platform Science's expanded business; PTx Trimble is the AGCO-led JV.",
+  "key_risks": [
+    "Reliance on limited contract manufacturers and sole-source components",
+    "Tariffs/retaliation",
+    "AI-driven competitive disruption in software"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

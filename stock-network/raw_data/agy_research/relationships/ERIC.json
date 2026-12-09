@@ -133,6 +133,50 @@
       "hypothesis": "If HPE announces a joint private 5G product with Ericsson, then Ericsson names it in a press release within 12 months.",
       "source": "No filing found. Inferred from the enterprise wireless market; not a confirmed contract.",
       "confidence": "low"
+    },
+    {
+      "counterparty": "VOD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Vodafone is a key Ericsson network customer; 2025 annual report highlights programmable-network agreements with Vodafone and Telstra.",
+      "revenue_exposure": "unknown (not itemised)",
+      "strength": "strong",
+      "hypothesis": "If Vodafone awards its next RAN refresh mainly to a rival vendor, then Ericsson Europe sales fall within 4 quarters.",
+      "source": "Ericsson Annual Report 2025 published 2026-03-04; Q4 2025 earnings call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TELUS buys 5G RAN and core equipment from Ericsson (with Nokia as second vendor).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TELUS cuts 2027 wireless capex, then Ericsson North America RAN sales decline within 3 quarters.",
+      "source": "Ericsson 20-F filed 2026-03-12 (customer base); TELUS 5G vendor announcements",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RCI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Rogers Communications deploys Ericsson 5G RAN and core across Canada.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rogers slows 5G capex, then Ericsson Canada revenue falls within 3 quarters.",
+      "source": "Ericsson 20-F filed 2026-03-12 (customer base); Rogers 5G vendor announcements",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTTYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "NTT group (Docomo) is a long-standing Ericsson operator customer in Japan, including Open RAN and core.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NTT Docomo shifts RAN share to Japanese vendors, then Ericsson Japan sales decline within 4 quarters.",
+      "source": "Ericsson 20-F filed 2026-03-12 (customers); NTT/Ericsson press releases",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Ericsson reports sales by region and market area, not by single customer. Americas is about 35% of 2025 group sales (about SEK 83B of about SEK 237B). The US Tier-1 operators (AT&T, Verizon, T-Mobile) are the biggest customers inside that. The AT&T Open RAN contract (about $14B over 5 years) is the best-documented single exposure. Percentage shares above are my estimates, not disclosed figures, and I did not retrieve the primary filings directly.",

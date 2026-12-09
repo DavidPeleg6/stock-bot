@@ -1,0 +1,50 @@
+{
+  "ticker": "ETSY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "EBAY",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Etsy agreed 2026-02-18 to sell Depop to eBay for $1.2B cash, refocusing on the Etsy marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the sale closes with proceeds redeployed into Etsy marketplace growth, then Etsy GMS growth improves within 4 quarters.",
+      "source": "Etsy/eBay press release 2026-02-18; Etsy FY2025 10-K filed 2026-02-19",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Etsy buys Google Ads and relies on Google search traffic; 10-K cites adopting Google Carbon Footprint for Google Ads reporting.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google ad prices or organic shopping results change, then Etsy marketing cost per visit changes within 2 quarters.",
+      "source": "Etsy FY2025 10-K filed 2026-02-19 (ESG/emissions section)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large e-commerce marketplaces named generically as competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon expands handmade/personalized goods, then Etsy buyer growth slows within 4 quarters.",
+      "source": "Etsy FY2025 10-K filed 2026-02-19 (Competition: large e-commerce marketplaces); ticker mapping inferred",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Marketplace, no customer concentration. AI platform partnerships (unnamed in filing) surface Etsy items in AI shopping experiences.",
+  "key_risks": [
+    "AI/agentic commerce disintermediation",
+    "Seller quality and trust",
+    "Search traffic dependence",
+    "Depop divestiture execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

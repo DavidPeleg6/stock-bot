@@ -1,0 +1,93 @@
+{
+  "ticker": "DOX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Partnership for GenAI (amAIz with Llama Nemotron reduced query latency ~80% per NVIDIA).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA releases new telecom agent models, then Amdocs launches matching amAIz features within 2 quarters.",
+      "source": "Amdocs 20-F filed 2026-12-08; NVIDIA customer story",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Partnership with Azure OpenAI/GitHub Copilot for modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft lowers Azure OpenAI pricing, then Amdocs cloud migration margin improves within 4 quarters.",
+      "source": "Amdocs 20-F filed 2026-12-08",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS partnership named in 20-F.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS telecom cloud adoption slows, then Amdocs cloud migration revenue slows within 4 quarters.",
+      "source": "Amdocs 20-F filed 2026-12-08",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Oracle Cloud partnership named in 20-F.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle Cloud wins a telecom workload, then Amdocs gets related implementation within 4 quarters.",
+      "source": "Amdocs 20-F filed 2026-12-08",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud partnership named in 20-F.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud wins a carrier migration, then Amdocs services revenue rises within 4 quarters.",
+      "source": "Amdocs 20-F filed 2026-12-08",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eight-year agreement (Nov 3, 2026) to modernize AT&T operations with Amdocs aOS.",
+      "revenue_exposure": "unknown; AT&T is historically Amdocs's largest customer (not verified from excerpt)",
+      "strength": "critical",
+      "hypothesis": "If AT&T delays aOS migration milestones, then Amdocs reports lower backlog conversion within 4 quarters.",
+      "source": "AT&T press release 2026-11-03",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Comcast has historically been a significant Amdocs customer (unverified for FY2026).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Comcast reduces BSS spend, then Amdocs North America revenue falls within 4 quarters.",
+      "source": "Industry knowledge; confirm in 20-F",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "AT&T is historically the largest customer (not quantified here); 20-F excerpt does not state percentages. Review 20-F Item 4/5 for the top customers.",
+  "key_risks": [
+    "Customer concentration in North American carriers",
+    "AI-native/hyperscaler competition (20-F)",
+    "Cybersecurity risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

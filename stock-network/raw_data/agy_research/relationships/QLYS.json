@@ -1,0 +1,104 @@
+{
+  "ticker": "QLYS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike Falcon Exposure Management gains share, then Qualys VMDR new-customer growth slows within 3 quarters.",
+      "source": "QLYS 10-K (competition) via filing_excerpts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto bundles Cortex Xpanse/vuln management in platformization deals, then Qualys enterprise renewals face discounting within 4 quarters.",
+      "source": "QLYS 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RPD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rapid7 is acquired by a larger vendor, then Qualys competitive win rate against it shifts within 3 quarters.",
+      "source": "QLYS 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TENB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K; closest pure-play peer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tenable cuts list prices, then Qualys net revenue retention drops by 1pt within 3 quarters.",
+      "source": "QLYS 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wiz (private) pending acquisition by Google, named in the 10-K as a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Google-Wiz deal closes, then Qualys cloud-security (TotalCloud) deals face Google-bundled competition within 4 quarters.",
+      "source": "QLYS 10-K competition section",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Qualys Cloud Agent embedded natively in Google Cloud Platform (earlier announcement); third-party trackers show 2026 activity.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google expands Qualys native integration to Chronicle/SCC, then Qualys cloud-agent seats grow within 4 quarters.",
+      "source": "Qualys/Google PR Newswire release; Qualys company page",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture listed by Qualys as managed service/consulting partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Accenture adds Qualys to a managed-risk offering, then Qualys channel bookings rise within 3 quarters.",
+      "source": "Qualys company page (undated)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Cognizant joined Qualys global mROC alliance on 2026-11-18.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If mROC partners report joint wins, then Qualys partner-sourced revenue share rises above 49% within 4 quarters.",
+      "source": "Qualys press release 2026-11-18 (Cognizant joins mROC)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer or channel partner exceeded 10% of revenue at 2025-12-31 or 2024-12-31; channel partners ~49% of 2025 revenue (46% 2024, 43% 2023) per QLYS 10-K.",
+  "key_risks": [
+    "Channel dependence",
+    "Platform vendors bundling vulnerability management",
+    "Wiz/Google bundled competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

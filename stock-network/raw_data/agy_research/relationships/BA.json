@@ -1,0 +1,105 @@
+{
+  "ticker": "BA",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named BDS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lockheed wins the next-gen fighter program over Boeing, then BDS backlog falls within 12 months.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30 (BDS competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named BDS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NOC wins a bomber/space award over Boeing, then BDS revenue guidance is cut within 4 quarters.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named BDS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GD wins a naval/vehicle program Boeing bid on, then BDS growth slows within 4 quarters.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named BDS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RTX wins a missile/defense program over Boeing, then BDS book-to-bill declines within 4 quarters.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BAE Systems named as non-U.S. competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If BAE wins a European fighter/defense award, then Boeing BDS international orders slow within 12 months.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Airbus is the main commercial aircraft competitor (BCA faces aggressive international competition; ~85% of BCA backlog is non-US airlines).",
+      "revenue_exposure": "~85% of BCA backlog with non-U.S. airlines (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Airbus raises A320 deliveries faster than Boeing 737, then Boeing's narrowbody share declines within 4 quarters.",
+      "source": "Boeing FY2025 10-K filed 2026-01-30 (Industry competitiveness)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "GE/CFM supplies engines for 737 MAX/777X/787 (GEnx, GE9X).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace engine deliveries slow, then Boeing deliveries slow within 2 quarters.",
+      "source": "Industry knowledge; Boeing 10-K (single-source language, no name)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Honeywell supplies avionics/APUs and systems on Boeing aircraft.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell Aerospace supply delays occur, then Boeing deliveries slip within 2 quarters.",
+      "source": "Industry knowledge; Honeywell spin-off docs",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Approximately 85% of BCA backlog is with non-U.S. airlines (FY2025 10-K filed 2026-01-30). Boeing completed the Spirit AeroSystems acquisition on 2025-12-08 and Airbus took Spirit's Airbus-related sites (Bloomberg, Boeing press release). SpaceX is a private competitor.",
+  "key_risks": [
+    "Supplier quality and single-source constraints",
+    "Production-rate caps/regulatory",
+    "BDS fixed-price programs",
+    "Tariffs and raw materials"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

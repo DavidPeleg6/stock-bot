@@ -144,6 +144,28 @@
       "hypothesis": "If the Salesforce integration launches, then Teradata cites joint wins within 4 quarters.",
       "source": "Teradata 10-K FY2025 (filed 2026-02-27) (Alliance Partners)",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "OTEX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Open Text owns Vertica, a columnar analytics database that competes with Teradata for on-prem/hybrid analytics workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Vertica wins a large Teradata on-prem migration, then Teradata on-prem ARR decline accelerates within two quarters.",
+      "source": "industry knowledge / not verified in filing text; web search 2026-12-09 found no direct confirmation",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DOMO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Domo competes in cloud BI and data integration workloads adjacent to Teradata. Market cap under $1B.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Domo net retention exceeds 105% while Teradata total ARR is flat, then Teradata is losing mid-market analytics share.",
+      "source": "industry knowledge / not verified in filing text; web search 2026-12-09 found no direct confirmation",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "No single customer above 10% of revenue; no country outside the US above 10%; hardware components are assembled primarily by Flex. 2025 public cloud ARR $701M (+15%), total ARR +3%, cloud ~46% of ARR. Databricks (private) is a named competitor.",

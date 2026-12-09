@@ -1,0 +1,116 @@
+{
+ "ticker": "PENG",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "SSNLF",
+   "direction": "buys_from",
+   "type": "memory",
+   "what": "Samsung Semiconductor is a named memory/component supplier to Penguin Solutions.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Samsung Semiconductor tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "MU",
+   "direction": "buys_from",
+   "type": "memory",
+   "what": "Micron is a named memory/component supplier to Penguin Solutions.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Micron tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "INTC",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Intel is a named processor supplier.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Intel tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "AMD",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "AMD is a named processor supplier.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If AMD tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SMCI",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Super Micro is listed among networking/system suppliers; also an AI-server competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Super Micro Computer tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "CLS",
+   "direction": "buys_from",
+   "type": "other",
+   "what": "Celestica is a named contract manufacturer.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Celestica tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SNX",
+   "direction": "buys_from",
+   "type": "other",
+   "what": "TD SYNNEX is listed in the supplier group (distribution).",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If TD SYNNEX tightens DRAM/NAND allocation, then Penguin Integrated Memory gross margin or shipments fall within 2 quarters.",
+   "source": "Penguin Solutions FY2026 10-K (FYE 2026-08-28) filed 2026-10-20 (Item 1 Suppliers)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "MRVL",
+   "direction": "partners_with",
+   "type": "components",
+   "what": "Marvell and Penguin announced CXL memory expansion (Structera X) plus photonic memory-sharing collaboration at SC26.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Marvell Structera X CXL controllers ship in volume, then Penguin SMART CXL AIC revenue starts within 4 quarters.",
+   "source": "Marvell/Penguin press release SC26 (Nov 2026)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Penguin became an NVIDIA AI Factory Specialized Partner in 2026; AI infrastructure customers incl. four neoclouds won in Q4.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Nvidia Blackwell/Rubin supply stays tight, then Penguin AI Infrastructure revenue timing slips within 2 quarters.",
+   "source": "Penguin IR press release 2026; FY2026 Q4 results",
+   "confidence": "high"
+  }
+ ],
+ "customer_concentration_note": "Top-10 end customers 56% of FY2026 net sales (66% FY2025, 58% FY2024). One Integrated Memory customer ~20% of FY2026 net sales; prior Advanced Computing customer (~18% in FY2025/2024) fell below 10%. Customers unnamed. SK Telecom (Haien sovereign AI cluster) is a named collaboration; sold SMART Brazil to Longsys affiliate. SK hynix is also a named memory supplier (Korean listing, no US ADR so not tracked).",
+ "key_risks": [
+  "Memory component price/supply volatility",
+  "Customer concentration",
+  "Competitors described by category only",
+  "Suppliers can also be competitors"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

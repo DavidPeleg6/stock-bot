@@ -1,0 +1,39 @@
+{
+  "ticker": "OMC",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "PUBGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Publicis Groupe is the main global holding-company rival; reported ~5% organic growth in Q3 2026.",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Publicis organic growth exceeds Omnicom core organic growth for two consecutive quarters, then Omnicom narrows its integration-savings guidance within 2 quarters.",
+      "source": "Omnicom Q3 2026 results coverage (bizcommunity/mi-3, Oct 2026); peer figures from secondary source",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WPP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "WPP is a top-three holding-company competitor; creative business weak (-5.1% in the cited quarter).",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If WPP continues to lose creative accounts, then Omnicom captures net new wins within 2 quarters.",
+      "source": "Omnicom Q3 2026 results coverage (Oct 2026), secondary source",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Omnicom completed its merger with IPG on 2025-11-26 (0.344 OMC shares per IPG share; IPG = 6% of 2025 revenue, results consolidated from closing date). Q3 2026 organic growth 7.2% core, $900M savings target on track. 10-K (filed 2026-02-20) excerpts show no single-client concentration disclosure; major clients not named.",
+  "key_risks": [
+    "Integration of IPG and $900M synergy delivery",
+    "AI-driven disruption of agency fees",
+    "Client conflicts post-merger and account losses",
+    "Restructuring charges (e.g. $1.25B in 2025)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

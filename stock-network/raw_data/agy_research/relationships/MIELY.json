@@ -1,0 +1,38 @@
+{
+  "ticker": "MIELY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "COHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Coherent supplies 8-inch SiC substrates to Mitsubishi Electric under a 2023 agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent SiC substrate volumes slip, then Mitsubishi Electric SiC device ramp (Kumamoto Shisui plant, pilot 2026) is delayed within 4 quarters.",
+      "source": "Mitsubishi Electric power devices release listing (Coherent 8-inch SiC substrate agreement, 2023)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "GE Vernova HVDC cooperation listed in Mitsubishi Electric power devices coverage.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If HVDC projects are delayed, then Mitsubishi Electric high-voltage power module demand weakens within 6 quarters.",
+      "source": "Mitsubishi Electric power devices page (2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No SEC filing. Data center power reference designs (415/480VAC and 800VDC) announced September 2026; Shisui SiC wafer plant pilot production 2026. NXPI mapping to Nexperia is incorrect (Nexperia is private); relationship dropped from list.",
+  "key_risks": [
+    "SiC pricing competition",
+    "Japan capex timing",
+    "Thin sourced data"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

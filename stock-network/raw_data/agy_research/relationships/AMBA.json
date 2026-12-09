@@ -1,0 +1,94 @@
+{
+  "ticker": "AMBA",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is one of few foundries for advanced nodes (4nm/2nm) used for AMBA SoCs.",
+      "revenue_exposure": "unknown (COGS)",
+      "strength": "critical",
+      "hypothesis": "If TSMC advanced-node wafer prices rise 10%+, then AMBA gross margin falls 100bps+ within 2 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Risk: foundry capacity)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NVIDIA named as competitor in IoT camera and automotive vision SoCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA wins additional automotive/robotics vision design wins, then AMBA CV3 pipeline conversions slip within 4 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qualcomm named as competitor in IoT camera and automotive camera markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm launches lower-cost edge-AI camera SoCs, then AMBA IoT camera ASPs decline within 3 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MBLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mobileye (Intel subsidiary) named in automotive camera competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mobileye announces new ADAS camera wins at AMBA's Tier-1 targets, then AMBA automotive design-win announcements slow within 4 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intel via Mobileye ownership competes in automotive cameras.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Intel divests or deprioritizes Mobileye, then AMBA's automotive competitive position improves within 4 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments named in automotive camera competition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI expands vision processors in ADAS, then AMBA low-end automotive wins decline within 4 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas named in automotive camera competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Renesas gains share with Japanese OEMs, then AMBA automotive revenue growth slows within 4 quarters.",
+      "source": "AMBA FY2026 10-K filed 2026-03-23 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "WT Microelectronics (Taiwan-listed, non-US; non-exclusive sales rep/fulfillment partner in Asia ex-Japan) ~70% of FY2026 revenue; Asia 88% of sales; top 10 end customers ~67%. Samsung foundry also named as an option for advanced nodes.",
+  "key_risks": [
+    "70% of revenue through one distributor",
+    "Hong Kong warehouse/export-control risk",
+    "Advanced-node foundry capacity (TSMC/Samsung)",
+    "Design-win cycle 12-18 months in automotive/robotics"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

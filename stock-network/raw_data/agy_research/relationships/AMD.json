@@ -496,6 +496,28 @@
       "hypothesis": "If ORCL cuts spending on cloud customer by 10%+, then AMD related revenue declines within 2 quarters.",
       "source": "AMD Q3 2026 earnings release, 2026-11-03, https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
       "confidence": "high"
+    },
+    {
+      "counterparty": "IBIDF",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Ibiden supplies ABF package substrates for AMD EPYC/Instinct.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If substrate shortages persist, then AMD data-center gross margin falls within two quarters.",
+      "source": "AMD 10-K/A filed 2026-02-04 (suppliers/competition) plus web search 2026-12; industry reports",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HNHPF",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Hon Hai (Foxconn) builds server platforms/boards incorporating AMD EPYC and Instinct.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Hon Hai AI server shipments exceed forecast, then AMD data-center revenue beats guidance within two quarters.",
+      "source": "AMD 10-K/A filed 2026-02-04 (suppliers/competition) plus web search 2026-12; low evidence",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Per AMD's FY2025 Form 10-K (filed Feb 4, 2026), no single customer accounted for 10% or more of consolidated net revenue ($34,639M) in FY2025 or FY2024 (compared to one Client and Gaming customer at 18% in FY2023). However, Data Center revenue surged to $8.55B in Q3 2026 (~64% of $13.38B total revenue), and landmark multi-gigawatt MI450/Helios commitments with Meta (up to 6 GW with 160M share warrants), Oracle (50,000 MI450 GPUs), and private AI lab OpenAI are expected to materially increase customer concentration in 2026-2027.",

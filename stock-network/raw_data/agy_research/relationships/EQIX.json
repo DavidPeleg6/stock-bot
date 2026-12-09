@@ -133,6 +133,39 @@
       "hypothesis": "If CoreWeave disclosed Equinix as a data center provider, then EQIX bookings would show it within 2 quarters.",
       "source": "Unverified; included as a candidate only",
       "confidence": "low"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "American Tower owns CoreSite (acquired 2021), a US colocation/interconnection competitor to Equinix IBX sites.",
+      "revenue_exposure": "unknown (data centers ~ low-teens % of AMT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If AMT/CoreSite expands interconnection capacity in Equinix core US metros by >=15% in a year, then Equinix US same-store MRR churn rises >=20 bps within 4 quarters.",
+      "source": "American Tower 10-K FY2025 (Data Centers segment/CoreSite); Equinix 10-K filed 2026-02-11 (competition section, competitors not individually named in excerpt)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Cummins is a leading supplier of standby diesel/gas generator sets for data centers; Equinix IBX sites carry backup generators (vendor not named by Equinix).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If generator lead times exceed 18 months, then Equinix new-IBX openings slip >=1 quarter within 12 months.",
+      "source": "Cummins data center power solutions page; Equinix data center excellence page (2026); no Equinix-specific contract confirmed",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GNRC",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Generac sells 2-4 MW data-center generators and announced a hyperscale back-up generator supply deal in 2026; potential supplier to colocation builders such as Equinix.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Generac data-center generator backlog exceeds 12 months, then Equinix capex per MW rises >=5% within 4 quarters.",
+      "source": "Generac industrial page; DCD headline on undisclosed hyperscale generator deal (June 2026); not Equinix-specific",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Equinix serves more than 10,000 customers and has no disclosed 10% customer. Revenue is diversified across enterprise, network, cloud and content verticals. Hyperscalers are concentrated in xScale, which runs mostly through JVs with GIC and PGIM; those JVs are largely off balance sheet, so xScale tenant concentration is higher than in retail. The relationships with AMZN, MSFT, GOOGL and ORCL are ecosystem-level and rest on general descriptions, not quantified revenue. Most tracked-universe suppliers (VRT, ETN, CSCO) are inferences with no named source.",

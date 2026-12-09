@@ -1,0 +1,26 @@
+{
+  "ticker": "GIB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CGI expanded its Google Cloud alliance (2026-01-20): multi-year agreement giving tens of thousands of CGI consultants Gemini Enterprise, with co-investment in go-to-market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CGI announces client engagements built on Gemini Enterprise, then CGI cites agentic-AI bookings in its next two quarterly releases.",
+      "source": "CGI press release 2026-01-20 (Gemini Enterprise); CGI 40-F filed 2025-12-17 (excerpt did not name partners)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Largest-client concentration not retrieved: the 40-F excerpt returned only auditor-fee and controls boilerplate. Competitors (ACN, IBM, CTSH, INFY, EPAM) not confirmed in this run.",
+  "key_risks": [
+    "Search/excerpt tool returned limited filing text",
+    "AI disruption to IT services demand"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

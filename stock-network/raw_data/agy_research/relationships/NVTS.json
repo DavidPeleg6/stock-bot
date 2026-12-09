@@ -1,0 +1,106 @@
+{
+ "ticker": "NVTS",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "customer",
+   "what": "Nvidia selected Navitas (May 2025) for 800V HVDC data-center architecture; Oct 2026 24kW 800V-to-12V board for MGX; earlier 20kW 800V-to-6V PDB.",
+   "revenue_exposure": "unknown",
+   "strength": "critical",
+   "hypothesis": "If Nvidia 800V HVDC racks ship at volume in 2027, then Navitas AI data-center revenue exceeds 20% of total within 6 quarters.",
+   "source": "Navitas/Nvidia press release 2025-05-21; OCP 2026 announcement (storagenewsletter 2026-10-15)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "ON",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "onsemi competes in SiC and GaN power.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If onsemi wins an Nvidia-class HVDC socket, then Navitas AI design-win pipeline shrinks within 4 quarters.",
+   "source": "Analyst knowledge; Navitas 10-K/A filed 2026-04-30",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "IFNNY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Infineon is the leading power-semiconductor competitor in GaN/SiC.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Infineon ships 300mm GaN at lower cost, then Navitas GaN ASPs fall >10% within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "STM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "STMicroelectronics competes in SiC and GaN.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If ST expands GaN capacity, then Navitas mobile/consumer share declines within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "TXN",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Texas Instruments competes in GaN power stages.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If TI cuts GaN pricing, then Navitas gross margin falls >100 bp within 3 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MPWR",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Monolithic Power competes in server/AI power delivery.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If MPWR wins 800V stage sockets, then Navitas AI revenue growth slows within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "WOLF",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Wolfspeed competes in SiC.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Wolfspeed pricing drops >10%, then Navitas GeneSiC pricing falls within 3 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "TSM",
+   "direction": "buys_from",
+   "type": "foundry",
+   "what": "TSMC historically manufactured Navitas GaN; shift to PSMC announced.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If PSMC 200mm GaN reaches volume, then Navitas TSMC wafer purchases decline within 6 quarters.",
+   "source": "Navitas/PSMC announcement Oct 2025 (barchart)",
+   "confidence": "medium"
+  }
+ ],
+ "customer_concentration_note": "Foundry: Powerchip Semiconductor Manufacturing Corp (PSMC) 200mm GaN-on-silicon partnership announced Oct 2025 (no US ticker). Customer concentration not extracted from the 10-K/A excerpt (amendment); several distributors and mobile OEMs likely, unverified.",
+ "key_risks": [
+  "AI data-center design-win timing",
+  "GaN pricing competition",
+  "Foundry transition to PSMC",
+  "Cash burn and dilution",
+  "China revenue exposure"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

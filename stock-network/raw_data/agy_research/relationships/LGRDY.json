@@ -1,0 +1,83 @@
+{
+  "ticker": "LGRDY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Legrand data-center power/cabling supports NVIDIA DGX SuperPOD AI deployments (Legrand 2024 release); 2026 Karman partnership embeds NVIDIA Jetson-based module in Legrand power distribution.",
+      "revenue_exposure": "Data centers = 26% of Legrand 2025 sales, split by vendor unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia ships rack-scale systems exceeding 100 kW per rack in volume, then Legrand data-center power distribution orders rise double digits within 4 quarters.",
+      "source": "Legrand press releases (2024 AI deployments; Karman partnership 2026); FY2025 results 2026-02-12",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric competes across electrical distribution, data-center power and wiring devices.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider reports data-center organic growth above 25% while Legrand's falls below 15%, then Legrand share loss is indicated within 2 quarters.",
+      "source": "Industry knowledge; not named in sources read",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton competes in data-center power distribution and switchgear (Legrand bought Kratos Industries, a switchgear maker, Feb 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton wins a hyperscaler framework for busway/PDU, then Legrand US data-center orders slow within 2 quarters.",
+      "source": "Legrand acquisition of Kratos Industries (legrand.us, Feb 2026); competitor from industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vertiv competes in data-center power distribution and liquid cooling (Legrand invested in Accelsius two-phase cooling).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv raises FY2027 organic growth guidance above 20%, then Legrand data-center growth guidance is raised within 2 quarters.",
+      "source": "Legrand release Feb 2026 (Accelsius investment); competitor from industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB competes in low-voltage electrical distribution and building electrification.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABB Electrification margins expand above Legrand's 20.7% adjusted margin, then pricing pressure at Legrand shows within 4 quarters.",
+      "source": "Legrand 2025 Full-Year Results press release 2026-02-12 (Business Wire) (20.7% adj. margin); competitor from industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hubbell competes in US wiring devices and electrical products (US = 39.2% of Legrand revenue).",
+      "revenue_exposure": "US 39.2% of Legrand 2025 revenue",
+      "strength": "moderate",
+      "hypothesis": "If Hubbell reports US wiring-device volume growth above Legrand's, then Legrand US share loss is indicated within 2 quarters.",
+      "source": "Legrand 2025 Full-Year Results press release 2026-02-12 (Business Wire) (US 39.2%); competitor from industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Revenue mix: data centers 26% of 2025 sales; US 39.2% (FY2025 results 2026-02-12). Customers are fragmented distributors/installers plus hyperscalers; private acquisition targets (Kratos Industries, Accelsius, Karman, NorthC) are not tradable.",
+  "key_risks": [
+    "Data-center capex digestion by hyperscalers",
+    "Acquisition integration (EUR 500M annualised sales added 2025, 6-8% M&A growth targeted 2026)",
+    "Copper/raw material cost inflation",
+    "Competition from Schneider/Eaton/Vertiv in AI power"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

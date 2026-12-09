@@ -1,0 +1,38 @@
+{
+  "ticker": "AME",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teledyne competes in instrumentation and aerospace/defense electronics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Teledyne wins share in aerospace instrumentation, then AMETEK Electronic Instruments organic growth lags peers within 2 quarters.",
+      "source": "AMETEK 10-K filed 2026-02-17 (Competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EMR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerson competes in process instrumentation and power measurement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Emerson gains share in process instruments, then AMETEK EIG process sales growth slows within 2 quarters.",
+      "source": "AMETEK 10-K filed 2026-02-17 (Competition, general)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer above 2% of EIG net sales or 5% of EMG net sales; top-five customers about 4% of EIG and 15% of EMG (10-K filed 2026-02-17). 2026 acquisitions: Indicor Instrumentation (about $5B, completed 2026-08-26) and First Aviation Services (completed 2026-05-26).",
+  "key_risks": [
+    "Acquisition integration (Indicor)",
+    "Aerospace cycle",
+    "Limited-source metals for EMG"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

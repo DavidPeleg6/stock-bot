@@ -1,0 +1,105 @@
+{
+  "ticker": "AMT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "T-Mobile is American Tower's largest tenant, leasing space on its communications sites.",
+      "revenue_exposure": "~18% of AMT total revenue (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If T-Mobile cuts tower-site leasing or churns sites after network consolidation, then AMT US tenant billings growth falls short of guidance within 4 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Item 1 Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AT&T leases tower space; one of four customers that make up 59% of revenue.",
+      "revenue_exposure": "~17% of AMT total revenue (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AT&T lowers annual tower capex or lease amendments, then AMT US site-leasing revenue growth slows within 4 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Item 1 Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon Wireless leases tower space; a top-three customer.",
+      "revenue_exposure": "~14% of AMT total revenue (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Verizon reduces new equipment installs on AMT towers, then AMT US tenant billings growth declines within 4 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Item 1 Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Telefonica (Europe/Latin America operator) is a top-four AMT customer.",
+      "revenue_exposure": "~10% of AMT total revenue (FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Telefonica consolidates or sells towers/networks in AMT markets, then AMT international revenue from it declines within 6 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Item 1 Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMT's data center segment (CoreSite, 10% of 2025 revenue) competes with larger colocation operators; filing says data center competitors have advantages in scale and power cost.",
+      "revenue_exposure": "unknown (data centers = 10% of AMT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If AMT data center leasing growth falls below Equinix/Digital Realty growth for two consecutive quarters, then AMT's data center growth guide (~15%) is cut within 12 months.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Risk Factors: data center competition); AMT Q-call commentary 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty competes with AMT's CoreSite data center business.",
+      "revenue_exposure": "unknown (data centers = 10% of AMT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty reports faster interconnection-driven bookings than CoreSite, then AMT data center growth falls below ~15% within 4 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Risk Factors: data center competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Crown Castle competes for US tower leases and acquisitions with AMT.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US carriers consolidate or reduce tower leases, then both AMT and CCI report organic tenant billings growth under 2% within 4 quarters.",
+      "source": "American Tower FY2025 10-K filed 2026-02-24 (Risk Factors: competition for tenants/assets)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SATS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DISH Wireless/EchoStar stopped honoring tower leases after spectrum sales to AT&T and SpaceX; AMT removed DISH from 2026 outlook and announced a proposed ~$525M settlement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EchoStar does not pay the proposed settlement on or before 2026-12-31, then AMT resumes litigation and keeps DISH out of guidance within 6 months.",
+      "source": "DataCenterDynamics 'American Tower confirms $525M DISH settlement'; AMT Q4 2025 earnings call 2026-02-24",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Four customers (T-Mobile 18%, AT&T 17%, Verizon 14%, Telefonica 10%) = 59% of FY2025 revenue per the 10-K. DISH/EchoStar churn is a separate pressure (organic tenant billings ~1% in 2026 incl. DISH, ~4% excl.).",
+  "key_risks": [
+    "US carrier consolidation or capex cuts",
+    "DISH/EchoStar lease defaults and settlement collection",
+    "Data center business (10% of revenue) is less mature and faces larger competitors",
+    "Interest rates and leverage (REIT)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

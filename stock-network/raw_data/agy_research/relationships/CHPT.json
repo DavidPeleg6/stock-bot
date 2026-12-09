@@ -1,0 +1,83 @@
+{
+  "ticker": "CHPT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Eaton is ChargePoint's strategic partner co-developing Express Grid (up to 600kW), bidirectional/V2X power and site power infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton-ChargePoint Express Grid deliveries (guided to begin 2H 2026) slip past Q2 2027, then CHPT revenue growth guidance is cut within 2 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition); Business Wire 2025-08-27 Eaton/ChargePoint Express Grid release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB named as hardware charging-system competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABB wins a major North American fleet/CPO charger framework, then ChargePoint hardware orders in that segment decline within 2 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens named as hardware charging-system competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Siemens expands US AC/DC charger capacity, then CHPT hardware ASPs face pressure within 4 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla named as charging hardware competitor (Supercharger/NACS).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla opens more Superchargers to non-Tesla EVs at lower per-kWh price, then ChargePoint DC fast-charging orders weaken within 4 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLNK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Blink Charging named as hardware competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Blink wins share in US commercial L2 installs, then ChargePoint networked-charging-system revenue growth lags within 2 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EVgo is a charge point operator/network adjacent to ChargePoint; filing says it predominately does not compete with CPOs, so tie is mainly sector sentiment and CPO capex.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If EVgo cuts 2027 stall build guidance, then ChargePoint hardware demand from CPOs softens within 2 quarters.",
+      "source": "CHPT 10-K filed 2026-04-02 (Business: partnerships/competition) (CPO discussion)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Filing does not disclose named customer percentages in the excerpts reviewed; customers are commercial site hosts, fleets, and CPOs; no tracked-universe customer named. Private competitors: Alfen (Euronext), Alpitronic, Kempower (Helsinki), Ampeco, Driivz, EV Connect, Monta.",
+  "key_risks": [
+    "EV adoption slowdown and loss of US incentives",
+    "Eaton partnership execution and Express Grid ramp",
+    "Going-concern/liquidity and debt pressure",
+    "Tesla NACS and Asian low-cost hardware competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

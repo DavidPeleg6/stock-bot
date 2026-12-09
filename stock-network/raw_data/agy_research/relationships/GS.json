@@ -1,0 +1,94 @@
+{
+ "ticker": "GS",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "JPM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Large universal bank competing in investment banking, trading and now taking over Apple Card.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If JPMorgan gains >1 pt of global IB fee share in a quarter, then Goldman IB fee share declines by a comparable amount within 2 quarters.",
+   "source": "Goldman Sachs 10-K filed 2026-02-25 (competitors include commercial banks); analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "MS",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Morgan Stanley competes in IB, equities trading and wealth management.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Morgan Stanley outgrows Goldman equities revenue for 2 quarters, then Goldman FICC+Equities share rank slips within 4 quarters.",
+   "source": "Goldman Sachs 10-K filed 2026-02-25 (competitor categories)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "BLK",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "BlackRock competes with Goldman Sachs Asset Management in asset management and alternatives.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If BlackRock private-markets inflows outpace GS Alternatives fundraising for 2 quarters, then GS management fee growth lags within 4 quarters.",
+   "source": "Goldman Sachs 10-K filed 2026-02-25 (investment advisers as competitors)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "KKR",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "KKR competes with Goldman's alternatives and private credit platforms.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If private-credit spreads compress >50 bp, then GS and KKR credit fee growth slows within 3 quarters.",
+   "source": "Goldman Sachs 10-K filed 2026-02-25 (private equity/private credit funds as competitors)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "AAPL",
+   "direction": "partners_with",
+   "type": "customer",
+   "what": "Goldman is transitioning the Apple Card program to Chase (agreement announced 2026-01-07, ~24 months); Goldman recorded a reserve release.",
+   "revenue_exposure": "unknown; Apple Card balances ~US$20bn moving",
+   "strength": "strong",
+   "hypothesis": "If the Apple Card transition completes to JPMorgan as announced, then Goldman consumer loan balances fall by about US$20bn within 24 months of 2026-01-07.",
+   "source": "Goldman Sachs press release 2026-01-07; MacRumors 2026-01-07",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "JPM",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "JPMorgan takes over Apple Card portfolio at a >US$1bn discount.",
+   "revenue_exposure": "one-off ~US$0.46/share EPS benefit to GS Q4 2025",
+   "strength": "strong",
+   "hypothesis": "If the transition proceeds, then JPMorgan reports card balance additions of ~US$20bn within 24 months.",
+   "source": "Goldman Sachs press release 2026-01-07; WSJ via Bloomberg Law",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SCHW",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Schwab competes in wealth/brokerage and prime services.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Schwab deposit outflows exceed 5% q/q, then GS Marcus/wealth deposit inflows accelerate within 2 quarters.",
+   "source": "Goldman Sachs 10-K filed 2026-02-25; analyst knowledge",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Client base is institutional, corporate, government and individual; no single-customer concentration disclosed.",
+ "key_risks": [
+  "Capital markets cyclicality",
+  "Regulatory capital requirements (Basel III endgame)",
+  "Consumer exit execution risk (Apple Card)",
+  "Trading and counterparty risk"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

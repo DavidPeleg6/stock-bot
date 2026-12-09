@@ -1,0 +1,83 @@
+{
+  "ticker": "CCI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Largest tenant; tower site rental.",
+      "revenue_exposure": "Top-3 tenants (TMUS, T, VZ) ~90% of 2025 site rental revenues; site rental = 95% of net revenues (Crown Castle FY2025 10-K filed 2026-02-23)",
+      "strength": "critical",
+      "hypothesis": "If T-Mobile cuts tower lease commitments or consolidates sites after the Sprint merger, then Crown Castle site rental revenue growth falls below 3% within 4 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Business: Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Second largest tenant; tower site rental.",
+      "revenue_exposure": "Part of ~90% top-3 tenant share of site rental revenue (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AT&T reduces tower capex or decommissions sites, then Crown Castle organic tower leasing growth falls within 4 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Business: Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Third largest tenant; tower site rental.",
+      "revenue_exposure": "Part of ~90% top-3 tenant share (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Verizon pauses C-band/5G densification, then Crown Castle tower leasing additions fall within 4 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Business: Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SATS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DISH Wireless (EchoStar) received a notice of default and termination; contract cash flows excluded from $23.7B backlog.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DISH/EchoStar tower lease termination is upheld, then Crown Castle excludes the related revenue and records a charge within 2 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Risk factors, note 18)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named largest competitor in towers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Tower undercuts pricing for carrier amendments, then Crown Castle's escalators/amendment revenue declines within 4 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Business: Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named largest competitor in towers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SBA wins new carrier colocation share, then Crown Castle tenant additions slow within 4 quarters.",
+      "source": "Crown Castle FY2025 10-K filed 2026-02-23 (Business: Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Top three tenants (T-Mobile, AT&T, Verizon) ~90% of 2025 site rental revenues. Fiber Solutions sold to Zayo ($4.25B, private) and Small Cells to EQT (now Arium Networks, private), both closed by 2026 (Fierce Network, DCD); these are private buyers so not listed as counterparties.",
+  "key_risks": [
+    "Tenant concentration (3 carriers)",
+    "DISH/EchoStar default and termination",
+    "Carrier consolidation / network sharing",
+    "Post-divestiture strategy as pure tower company"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

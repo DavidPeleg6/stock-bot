@@ -1,0 +1,105 @@
+{
+  "ticker": "MGNI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google is both a major partner and competitor; a significant portion of Magnite revenue is generated through its relationship with Google; Magnite sued Google 2025-09-16.",
+      "revenue_exposure": "two buyers contributed ~44% of 2025 revenue indirectly (10-K filed 2026-02-25); Google is a significant portion",
+      "strength": "critical",
+      "hypothesis": "If Google retaliates by reducing Magnite demand, then Magnite revenue growth falls within 2 quarters.",
+      "source": "Magnite 10-K filed 2026-02-25 (Risk factors: Google Action)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Facebook/Meta walled-garden competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta opens Audience Network inventory to programmatic, then Magnite CTV/display share is pressured within 4 quarters.",
+      "source": "Magnite 10-K filed 2026-02-25 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Comcast (Freewheel/Universal Ads) competes in CTV ad technology.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Comcast ad-tech wins a major streamer, then Magnite CTV revenue growth slows within 3 quarters.",
+      "source": "Magnite 10-K filed 2026-02-25 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes and is a direct integration (APS).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon DSP shifts supply routing from Magnite, then Magnite DV+ revenue growth slows within 3 quarters.",
+      "source": "Magnite 10-K filed 2026-02-25; Q4 2025 call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Trade Desk OpenPath direct integration; Trade Desk likely a major buyer.",
+      "revenue_exposure": "two buyers ~44% of 2025 revenue (identity not named in excerpt)",
+      "strength": "strong",
+      "hypothesis": "If The Trade Desk shifts to direct publisher paths, then Magnite DV+ take-rate falls within 2 quarters.",
+      "source": "Magnite Q4 2025 call transcript 2026-02-25",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Netflix ads sold via DSPs delivered through Magnite (May 2024); ramp continuing 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Netflix expands programmatic ad load, then Magnite CTV revenue exceeds guide within 3 quarters.",
+      "source": "Magnite Q4 2025 call 2026-02-25",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Disney preferred supply-side partner extended Oct 2024; AI buyer agent activations April 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Disney expands streaming ad inventory via SpringServe, then Magnite CTV revenue grows within 2 quarters.",
+      "source": "ppc.land 2026-04-27; Magnite PR Oct 2024",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ROKU",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Roku Exchange preferred programmatic partner; Roku Curate uses SpringServe.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Roku shifts exchange to a competing SSP, then Magnite CTV revenue falls within 2 quarters.",
+      "source": "Q4 2025 call 2026-02-25",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In 2025 two buyers of advertising inventory indirectly contributed ~44% of revenue via sellers on Magnite (10-K filed 2026-02-25). CTV above 50% of revenue in Q1 2026. Private counterparties: AMC Global Media (linear programmatic, April 2026), MiQ, Kepler, Spectrum Reach, Yahoo.",
+  "key_risks": [
+    "Google retaliation/ad tech remedy outcomes",
+    "Buyer concentration (~44% two buyers)",
+    "DSP supply-path optimization",
+    "Open-web display pricing pressure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

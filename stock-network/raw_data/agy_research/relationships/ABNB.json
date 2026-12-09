@@ -1,0 +1,83 @@
+{
+  "ticker": "ABNB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Search (SEO/ads) and Android/Play distribution drive guest traffic; filing warns Google or Apple favoring their own services could hurt app and search engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google changes search ranking or AI-answer features to favor its own travel products, then Airbnb paid-marketing cost or direct-traffic share worsens within 2 quarters.",
+      "source": "Airbnb FY2025 10-K filed 2026-02-12 (Risk Factors: SEO and platform dependence)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "iOS/App Store is a key mobile distribution channel; filing cites Apple favoring its own or partner services as a risk.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple changes App Store policy or promotes competing travel apps, then Airbnb app-driven bookings growth slows within 2 quarters.",
+      "source": "Airbnb FY2025 10-K filed 2026-02-12 (Risk Factors)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Filing names OTAs, hotel chains and meta-search as competitors; Booking Holdings is the largest listed OTA.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Booking Holdings raises alternative-accommodation listings share materially, then Airbnb nights-booked growth decelerates within 4 quarters.",
+      "source": "Airbnb FY2025 10-K filed 2026-02-12 (Competition: OTAs); ticker mapping is analyst inference",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expedia (Vrbo) competes in alternative accommodations; filing names OTAs and hosts cross-listing as competitive pressure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Expedia/Vrbo gains share via cross-listed hosts, then Airbnb take-rate or nights growth weakens within 4 quarters.",
+      "source": "Airbnb FY2025 10-K filed 2026-02-12 (Competition: OTAs, cross-listing); ticker mapping inferred",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TRIP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Tripadvisor Group experiences to be bookable on Airbnb, announced Aug 2026, expanding experiences supply.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Tripadvisor experiences integration launches by end of Q1 2027, then Airbnb experiences bookings growth accelerates within 2 quarters of launch.",
+      "source": "Skift 2026-08-11; Hospitality Net/PhocusWire coverage of Tripadvisor-Airbnb partnership",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "2026 Airbnb grocery delivery tie-up with Instacart (Maplebear) cited in search coverage of Airbnb 2026 releases.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Instacart integration is expanded beyond pilot markets, then Airbnb services attach rate rises within 3 quarters.",
+      "source": "News search of Airbnb 2026 Summer Release coverage (accessed 2026-12-09)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (consumer marketplace); 61% of 2025 revenue from listings outside the US (FY2025 10-K).",
+  "key_risks": [
+    "Dependence on Google/Apple for traffic and app distribution",
+    "AI search/agents disintermediating travel discovery",
+    "Regulation of short-term rentals in major cities",
+    "FX: ~56% of 2025 revenue in non-USD currencies"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

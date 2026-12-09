@@ -1,0 +1,83 @@
+{
+  "ticker": "RDW",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "RKLB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rocket Lab is named in Redwire's 10-K as a competitor in space systems components.",
+      "revenue_exposure": "unknown (both small-cap space; RKLB spacecraft components overlap RDW)",
+      "strength": "moderate",
+      "hypothesis": "If Rocket Lab wins a major spacecraft-component or solar-array award that RDW bid on, then RDW cites competitive pricing pressure in its next quarterly report within 2 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Boeing's Insitu is named as a UAS competitor to Redwire's Edge Autonomy drones; Boeing's Spectrolab also partnered on ISS roll-out solar arrays.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Insitu wins a large US Army/Navy UAS program, then Redwire's UAS backlog growth slows within 2 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition); BusinessWire 2023-06-28 (ISS ROSA follow-on)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Northrop Grumman is named as a larger competitor in some Redwire segments.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Northrop wins a space-defense program RDW bid on, then RDW's book-to-bill falls below 1.0 within 2 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVAV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AeroVironment is named as a UAS competitor to Redwire's Edge Autonomy.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AeroVironment announces a large US DoD small-UAS award, then Redwire UAS revenue growth lags within 2 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lockheed Martin is a co-awardee with Redwire on the 2026 Space Force NITE-STAR vehicle (ceiling about $981M, multi-vendor); competes for task orders.",
+      "revenue_exposure": "unknown (ceiling is shared; no guaranteed revenue)",
+      "strength": "weak",
+      "hypothesis": "If NITE-STAR task orders are awarded mostly to LMT/BA/NOC units, then Redwire recognizes under $20M NITE-STAR revenue within 12 months.",
+      "source": "Benzinga 2026-09 / BusinessWire 2026-02-25 (NITE-STAR selection)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Airbus is named as a space-systems component competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Airbus wins ESA/NASA component contracts RDW bid on, then RDW's civil revenue share (21.6% in FY2025) declines within 4 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "FY2025: two largest customers were about 19% and 20% of revenue (unnamed in filing); 46.9% national security, 21.6% civil, 31.5% commercial; 41.6% of revenue from customers outside the US (10-K filed 2026-02-27). Private counterparties: Sierra Space (NITE-STAR co-awardee).",
+  "key_risks": [
+    "Top two customers ~39% of revenue",
+    "Edge Autonomy integration risk",
+    "Government funding timing and program delays",
+    "Larger competitors with higher R&D budgets and foreign state support"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

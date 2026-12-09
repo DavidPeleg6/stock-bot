@@ -1,0 +1,105 @@
+{
+  "ticker": "YELP",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google and Meta compete for local advertising budgets; Alphabet pays for Safari default search.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google AI Overviews reduce local search click-through, then Yelp ad impressions fall within 2 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta competes for local business ad budgets; Yelp also sells ads reaching users on Facebook.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta cuts local SMB ad prices, then Yelp advertiser count growth slows within 2 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Risk factors; Business)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple Maps integration of Yelp content drove traffic and downloads; decreased after display changes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple removes Yelp content from Apple Maps, then Yelp app downloads and traffic fall within 1-2 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "DoorDash is the primary food-ordering partner; Yelp earns per-transaction commission (net).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash ends the Yelp integration, then Yelp Restaurant/Transactions revenue falls within 2 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Business; Revenue recognition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS is a key vendor for infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS suffers a multi-hour regional outage, then Yelp site availability degrades same quarter.",
+      "source": "Yelp 10-K filed 2026-02-27 (Cybersecurity vendor management)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Oracle is a third-party service provider for cloud/enterprise functions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle raises cloud ERP pricing, then Yelp G&A rises within 4 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Cybersecurity vendor management)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Workday is a third-party service provider for HR/finance functions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Workday has a security incident, then Yelp discloses a vendor review within 2 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Cybersecurity vendor management)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Bing is a platform where Yelp surfaces ads off-platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Bing syndication scales, then Yelp off-platform advertiser reach metric rises within 3 quarters.",
+      "source": "Yelp 10-K filed 2026-02-27 (Business: Off Yelp partnerships)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Advertising was 95% of 2025 revenue (10-K filed 2026-02-27); revenue is highly fragmented across local SMBs. No single customer is material. Private counterparty: OpenAI (data licensing/ChatGPT local discovery integration, reported Axios 2026-07-23; terms undisclosed) and Yahoo.",
+  "key_risks": [
+    "Google AI Overviews/search changes reducing local traffic",
+    "Apple Maps dependence",
+    "Ad-category concentration in home services (e.g., locksmiths, garage doors)",
+    "AI assistants disintermediating reviews"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

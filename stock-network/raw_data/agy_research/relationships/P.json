@@ -1,0 +1,160 @@
+{
+ "ticker": "P",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "META",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "Everpure's unnamed existing hyperscale customer (widely reported as Meta); 10-K warns of NAND purchase commitments if that customer cuts demand. Identity not stated in 10-K.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If the hyperscale customer delays orders, then Everpure discloses NAND commitment charges or lower product revenue within 2 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Risk Factors: hyperscale customer); Meta attribution is public reporting, not in filing",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "DELL",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Dell EMC is a named legacy-storage competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If DELL cuts prices or launches a competing AI offering, then Everpure reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "NTAP",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "NetApp is a named legacy-storage competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If NTAP cuts prices or launches a competing AI offering, then Everpure reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "HPE",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "HP Enterprise is a named legacy-storage competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If HPE cuts prices or launches a competing AI offering, then Everpure reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "IBM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "IBM is a named legacy-storage competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If IBM cuts prices or launches a competing AI offering, then Everpure reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "HTHIY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Hitachi Vantara (Hitachi) named competitor; Huawei also named (not US-tradable).",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Hitachi Vantara discounts aggressively, then Everpure enterprise win rates fall within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Item 1 Competition)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "NVIDIA infrastructure partner; FlashBlade//EXA is NVIDIA-Certified Storage and connects to NVIDIA STX architectures.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If NVIDIA DGX/SuperPOD deployments grow, then Everpure FlashBlade//EXA revenue accelerates within 3 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances); Nasdaq/Zacks 2026",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "CSCO",
+   "direction": "partners_with",
+   "type": "networking",
+   "what": "Cisco is a named infrastructure partner (FlashStack).",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Cisco FlashStack bookings grow, then Everpure enterprise product revenue rises within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "MSFT",
+   "direction": "partners_with",
+   "type": "cloud",
+   "what": "Microsoft/Azure named application and cloud partner.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Azure native storage offerings expand, then Everpure Cloud Block Store attach rises within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "AMZN",
+   "direction": "partners_with",
+   "type": "cloud",
+   "what": "AWS named cloud partner; hyperscalers that build storage in-house are also competitors.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If hyperscaler in-house storage improves, then Everpure hyperscale pipeline slows within 6 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances; Competition)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "RBRK",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "Rubrik named data-protection partner.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Rubrik integration expands, then Everpure data-protection attach rises within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "ORCL",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "Oracle named application and cloud partner.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Oracle database deployments move to flash, then Everpure revenue from Oracle environments rises within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SAP",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "SAP named application partner.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If SAP HANA migrations accelerate, then Everpure reports more SAP-related deployments within 4 quarters.",
+   "source": "Everpure (formerly Pure Storage) FY2026 10-K filed 2026-03-25 (Technology Alliances)",
+   "confidence": "high"
+  }
+ ],
+ "customer_concentration_note": "Identity check: ticker P in our universe is Everpure, Inc., formerly Pure Storage; renamed 2026-02-23 (trading as Everpure from 2026-03-05; NYSE ticker PSTG per company announcements, 'P' per yfinance). 14,500+ customers; one unnamed hyperscale customer; NAND purchase commitments tied to it. Acquiring 1touch (close expected Q2 FY27).",
+ "key_risks": [
+  "Hyperscale customer concentration and NAND purchase commitments",
+  "NAND price/supply",
+  "Competition from Dell, NetApp, HPE and hyperscaler in-house storage",
+  "Rebrand/1touch integration"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

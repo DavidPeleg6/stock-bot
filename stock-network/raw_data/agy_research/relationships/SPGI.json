@@ -1,0 +1,95 @@
+{
+ "ticker": "SPGI",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "MCO",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Moody's competes with S&P Global Ratings in credit ratings, data and analytics; the 10-K cites competitors with better capitalisation via M&A/JVs.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Moody's wins a share of a major sovereign or corporate ratings mandate cohort, then S&P Global Ratings issuance revenue growth lags Moody's by >2 pts within 4 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11 (competition risk factor, names not itemised) ; peer identity analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "MSCI",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "MSCI competes with S&P Dow Jones Indices in index licensing and analytics.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If MSCI index-linked AUM grows faster than S&P DJI-linked AUM for two consecutive quarters, then S&P Global Indices asset-linked fee growth underperforms within 2 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11 (benchmarks competition); analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "FDS",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "FactSet competes with S&P Capital IQ / Market Intelligence in financial data and workflow.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If FactSet ASV growth exceeds Market Intelligence organic growth for 2 quarters, then S&P Market Intelligence subscription growth decelerates within 4 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "ICE",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "ICE competes in pricing/reference data and indices.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If ICE launches a rival benchmark taking share in a commodity or fixed-income index, then S&P Global index/data revenue growth falls within 4 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MBGL",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Mobility Global was spun off from S&P Global on 2026-07-01 (1 MBGL per SPGI share); likely post-spin commercial arrangements.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If MBGL revenue is no longer consolidated, then S&P Global recast revenue excludes Mobility from Q3 2026 reports within 1 quarter (already recast).",
+   "source": "S&P Global press release 2026-07-01 completing separation; recast results 2026-07-06",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "GS",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "Investment banks such as Goldman Sachs are cited customer class (capital markets) for ratings and data; no concentration disclosed.",
+   "revenue_exposure": "unknown (no customer >10%)",
+   "strength": "weak",
+   "hypothesis": "If large banks cut research/data spending, then S&P Market Intelligence renewal rates drop within 4 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11 (customer consolidation risk factor)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "JPM",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "Commercial/investment banks are customers for ratings, data and benchmarks.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If bank M&A debt issuance slows >15% y/y, then S&P Ratings transaction revenue falls within 2 quarters.",
+   "source": "S&P Global 10-K filed 2026-02-11 (customer consolidation risk factor)",
+   "confidence": "medium"
+  }
+ ],
+ "customer_concentration_note": "No customer exceeds 10% of revenue per 10-K customer framing; revenue is diversified across asset managers, banks, insurers, exchanges, energy and commodity participants.",
+ "key_risks": [
+  "Debt issuance cyclicality driving ratings revenue",
+  "Benchmark/index regulatory and methodology changes",
+  "AI disruption of data and workflow products",
+  "Customer consolidation and reduced staffing at customers",
+  "Post-Mobility spin dis-synergies"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

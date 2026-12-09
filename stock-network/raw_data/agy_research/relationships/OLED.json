@@ -1,0 +1,94 @@
+{
+  "ticker": "OLED",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "005930.KS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Samsung Display (via Samsung Electronics) is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Samsung Display cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers); Samsung agreement runs through 2027-12-31 (UDC release 2022-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "034220.KS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "LG Display is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LG Display cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers); LG Display/UDC release 2026-02-26 extending long-term agreements",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "000725.SZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BOE Technology is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BOE Technology cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "000050.SZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Tianma Micro-electronics is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tianma Micro-electronics cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "002387.SZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visionox is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Visionox cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "000100.SZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TCL Technology (CSOT) is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TCL Technology cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AUOTY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AU Optronics is a named customer for UniversalPHOLED emitter materials and patent licences.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AU Optronics cuts OLED panel capacity utilisation by 15%+, then Universal Display material sales fall within 2 quarters.",
+      "source": "OLED 10-K filed 2026-02-19 (Business: customers)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Largest 2025 PHOLED customers per 10-K: Samsung Display, LG Display, BOE, Tianma, Visionox and CSOT; also licensed AUO, Kaneka, Pioneer, OLEDWorks. LG Display patent licence and supply agreements were extended in Feb 2026 (terms undisclosed); Samsung agreement through 2027-12-31 with a possible two-year extension. Percent-of-revenue by customer not retrieved. Apple is not named in the sources found.",
+  "key_risks": [
+    "Dependence on Samsung Display and LG Display",
+    "Chinese panel makers' domestic material substitution",
+    "Patent expiry and licence renewal terms",
+    "OLED panel demand cyclicality"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

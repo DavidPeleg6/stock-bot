@@ -1,0 +1,72 @@
+{
+  "ticker": "XPEV",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Volkswagen adopts XPeng Turing AI chips and ADAS for China models; first joint model ID.UNYX 08 in series production March 2026; VW holds 4.99% stake (2023, $700M).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VW expands XPeng Turing/ADAS to additional China models, then XPeng technology/licensing revenue rises within 4 quarters.",
+      "source": "CaixinGlobal 2025-11-07 / 2026-04-03; Cleantechnica 2025-06-13",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "XPeng completed shift from NVIDIA Orin/Thor to in-house Turing chips across lineup (Apr 2026); NVIDIA is reduced to a legacy supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If XPeng extends Turing to all models for 2027, then XPeng NVIDIA Orin purchases fall to near zero within 4 quarters.",
+      "source": "Caixin 2026-04-03; XPeng 20-F 2026-04-16 (foundry/hardware discussion)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla competes in China smart-EV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla China price cuts occur, then XPeng gross margin pressures within 2 quarters.",
+      "source": "XPEV 20-F filed 2026-04-16 (technology/suppliers) (competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NIO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "China NEV competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NIO monthly deliveries rise, then XPeng share declines within 2 quarters.",
+      "source": "XPEV 20-F filed 2026-04-16 (technology/suppliers) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "China EREV/NEV competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Li Auto introduces cheaper EREV, then XPeng mid-high deliveries decline within 2 quarters.",
+      "source": "XPEV 20-F filed 2026-04-16 (technology/suppliers) (competition, general)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Customers are consumers via direct and franchised stores; franchise model adds dependence on franchisees. VW is the largest external tech customer by press; XPeng plans to sell Turing chips to other automakers and robotics companies (launched Oct 2026). R&D was 12.4% of 2025 revenue (RMB9,490.0M).",
+  "key_risks": [
+    "Chip development and foundry dependence",
+    "Price war",
+    "Franchise network",
+    "Execution on robotaxi (2027) and humanoid"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

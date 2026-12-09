@@ -1,0 +1,83 @@
+{
+  "ticker": "MNDY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google (Workspace) competes directly with monday.com while its applications integrate with the product.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google bundles AI project management into Workspace at no charge, then monday.com seat expansion slows within 4 quarters.",
+      "source": "monday.com 20-F filed 2026-03-13 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft (Planner/Loop/Copilot) competes while interfacing with monday.com.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft includes Planner AI agents in M365 baseline, then monday.com SMB new logos decline within 4 quarters.",
+      "source": "monday.com 20-F filed 2026-03-13 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Atlassian (Jira) competes in work management; Atlassian named as monday partner of the year 2026 via Adaptavist.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Atlassian cuts Cloud prices, then monday.com dev-team product (monday dev) win rates fall within 3 quarters.",
+      "source": "Adaptavist blog 2026; monday.com 20-F 2026-03-13",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASAN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Asana is a direct work-management competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Asana's net dollar retention improves above monday.com's, then monday.com's multiple compresses within 2 quarters.",
+      "source": "Industry knowledge; not confirmed in excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce competes via monday CRM versus Sales Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce lowers SMB CRM pricing, then monday CRM ARR growth slows within 4 quarters.",
+      "source": "monday.com product positioning; not confirmed in excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Cloud hosting (AWS) for the platform per monday.com 20-F cloud dependencies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS suffers a prolonged outage, then monday.com service availability and customer credits rise same quarter.",
+      "source": "monday.com 20-F 2026-03-13 (third-party hosting)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration; ~250K customers, SMB and enterprise mix (not quantified in excerpts). Private counterparties: Adaptavist and other resellers/distributors under the Feb 2026 partner programme overhaul. Reported 2026-07 workforce cut of 20% (headline only, unverified).",
+  "key_risks": [
+    "AI-native work platform competition from Google, Microsoft and startups",
+    "Seat-based pricing under AI agent pressure",
+    "Foreign exchange (ILS cost base)",
+    "Partner channel transition risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

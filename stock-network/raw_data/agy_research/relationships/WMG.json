@@ -1,0 +1,84 @@
+{
+  "ticker": "WMG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "WMG licenses its recorded music and publishing catalog to Spotify, its largest digital account.",
+      "revenue_exposure": "~21% of WMG total revenue (FY2026 10-K, note on major customers); Spotify was 18% of receivables at 2026-09-30",
+      "strength": "critical",
+      "hypothesis": "If Spotify cuts its per-stream or subscription royalty payout to labels or fails to renew its license, then WMG digital revenue declines by at least 3% YoY within 2 quarters.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Risk Factors; Notes: concentration of credit risk, major customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "WMG licenses music to YouTube/Google, its second-largest digital account.",
+      "revenue_exposure": "~14% of WMG total revenue (FY2026 10-K; was 12% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If YouTube lowers rates or has a license lapse with WMG, then WMG reported digital streaming revenue growth falls below 5% YoY within 2 quarters.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Notes: major customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "WMG licenses music to Apple Music/iTunes, its third-largest digital account.",
+      "revenue_exposure": "~10% of WMG total revenue (FY2026 10-K; 11% in FY2025)",
+      "strength": "strong",
+      "hypothesis": "If Apple raises Apple Music subscription prices or subscriber counts decline, then WMG revenue from Apple changes in the same direction within 2 quarters.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Notes: major customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TME",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Tencent Music Entertainment is named among landmark digital licensing deals and is the key China streaming licensee.",
+      "revenue_exposure": "unknown (not separately disclosed; below the 10% disclosure threshold)",
+      "strength": "moderate",
+      "hypothesis": "If TME renews its WMG license on lower per-user royalty terms, then WMG Asia digital revenue growth slows within 4 quarters.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Business: digital partners)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UMGNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Universal Music Group is the market leader (about 32% recorded music share in 2025 vs WMG about 15%).",
+      "revenue_exposure": "unknown; WMG ~15% of global recorded music revenue 2025, ~12% of publishing",
+      "strength": "strong",
+      "hypothesis": "If UMG signs a higher-royalty direct deal with a major streamer, then WMG renewal terms with the same streamer are repriced upward within 12 months.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Business: Competition; Music & Copyright 2025 shares)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony Music Entertainment (about 23% recorded share) and Sony Music Publishing (about 26% publishing share, market leader) compete with WMG for artists and songwriters.",
+      "revenue_exposure": "unknown; Sony Music Publishing ~26% vs WMG ~12% of publishing 2025",
+      "strength": "strong",
+      "hypothesis": "If Sony Music wins a top-10 WMG-signed superstar at renewal, then WMG recorded music revenue growth slips by at least 1 point within 4 quarters.",
+      "source": "Warner Music Group FY2026 10-K filed 2026-11-19 (Business: Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Top three digital accounts (Spotify 21%, YouTube 14%, Apple 10%) were about 45% of FY2026 total revenue (10-K filed 2026-11-19). Private AI licensees (Suno, Udio, Stability AI, Klay) and SoundCloud/Audiomack/Mixcloud are named but not public; Access Industries is the private controlling holder.",
+  "key_risks": [
+    "Over 45% of revenue from three streaming platforms with short-term, at-will licenses and limited pricing power",
+    "Streaming price or royalty-model changes (e.g., user-centric payouts) reduce per-stream rates",
+    "Dependence on superstar artist release schedule",
+    "Generative AI licensing and copyright-protection risk",
+    "Statutory mechanical rate and CRB rate-setting outcomes for publishing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:23+02:00"
+  }
+}

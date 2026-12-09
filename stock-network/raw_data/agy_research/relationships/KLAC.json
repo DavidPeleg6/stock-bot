@@ -133,6 +133,39 @@
       "hypothesis": "If Coherent Corp. faces manufacturing bottlenecks in deep-UV or specialty optical laser components, then KLA's broadband plasma optical inspection tool deliveries will be delayed within one to two quarters.",
       "source": "KLA Corporation FY2026 Form 10-K Risk Factors & semiconductor equipment supply chain disclosures (2025-2026)",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "HTHIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hitachi High-Tech (Hitachi group) is named in KLA 10-K as a competitor in inspection/metrology (ADR is Hitachi Ltd, HTHIY).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hitachi High-Tech wins a leading-edge e-beam inspection tool at a top-3 foundry, then KLA process-control share in that node falls >=2 pts within 4 quarters.",
+      "source": "KLA 10-K FY2026 filed 2026-08-06 (competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LSRCY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lasertec is named in KLA 10-K as a competitor in reticle/mask inspection (EUV actinic inspection).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lasertec EUV actinic mask-inspection orders grow >30% YoY, then KLA reticle inspection revenue growth lags the segment by >=5 pts within 4 quarters.",
+      "source": "KLA 10-K FY2026 filed 2026-08-06 (competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung Electronics is a major memory/foundry customer for KLA wafer inspection and metrology (Samsung has historically exceeded 10% of KLA revenue; table not in excerpt).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Samsung cuts 2027 WFE capex by >=15%, then KLA fiscal 2027 Taiwan/Korea revenue declines >=8% within 3 quarters.",
+      "source": "KLA 10-K filed 2026-08-06 (>10% customers, table truncated in excerpt - unverified); historical KLA 10-Ks",
+      "confidence": "medium"
     }
   ],
   "customer_concentration_note": "Per KLA Corporation's FY2026 Form 10-K (fiscal year ended June 30, 2026; total revenue $13.58 billion), Taiwan Semiconductor Manufacturing Company Limited (TSMC) was the only individual customer accounting for more than 10% of total revenues, representing approximately 19% of KLAC total revenue in both FY2026 and FY2025. Geographically, China remained KLA's largest single region at approximately 30% (29.81%) of FY2026 revenue, down from 33% in FY2025 and 43% in FY2024 due to U.S. export controls.",

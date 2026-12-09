@@ -1,0 +1,83 @@
+{
+  "ticker": "FORM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "000660.KS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SK hynix: DRAM/HBM probe cards; 10%+ customer every quarter of 2024-2025, joint HBM multi-temperature probe card work (SWTest June 2026).",
+      "revenue_exposure": "~19-25% of FORM quarterly revenue in 2025 (10-K); 29.5% in Q1 2026 (PhotonCap, secondary)",
+      "strength": "critical",
+      "hypothesis": "If SK hynix cuts 2027 HBM capex by 15%+, then FormFactor DRAM probe card revenue falls by at least 10% within 2 quarters.",
+      "source": "FORM 10-K filed 2026-02-20 (customer concentration table); mt.co.kr 2026-09-26; photoncap.net Q1 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Intel: 10%+ of quarterly revenue in some 2024-2025 quarters (12.4% and 12.0%, 15.7-17.1% in 2024).",
+      "revenue_exposure": "~12% of FORM revenue in some quarters (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Intel cuts foundry/logic capex, then FormFactor foundry-logic probe card revenue declines within 2 quarters.",
+      "source": "FORM 10-K filed 2026-02-20 (customer concentration table)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TSMC: 10.4% of one 2025 quarter's revenue.",
+      "revenue_exposure": "~10.4% of one 2025 quarter (10-K)",
+      "strength": "strong",
+      "hypothesis": "If TSMC raises advanced-packaging test capex, then FormFactor foundry-logic revenue rises within 2 quarters.",
+      "source": "FORM 10-K filed 2026-02-20 (customer concentration table)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "005930.KS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung Electronics: 12.4% of one 2024 quarter's revenue in the concentration table.",
+      "revenue_exposure": "~12.4% in one 2024 quarter (10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Samsung HBM qualification at Nvidia advances, then FormFactor DRAM probe card revenue rises within 2 quarters.",
+      "source": "FORM 10-K filed 2026-02-20 (customer concentration table)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nvidia appeared as 10%+ customer in Q1 2026 (10.2%) on networking probe cards (PhotonCap summary; secondary).",
+      "revenue_exposure": "~10.2% of Q1 2026 revenue (secondary)",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia ramps networking switch silicon, then FormFactor Q-over-Q probe card revenue rises within 2 quarters.",
+      "source": "photoncap.net Q1 2026 summary",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TPRO.MI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Technoprobe S.p.A. is a named primary probe-card competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Technoprobe wins HBM probe share at SK hynix, then FormFactor DRAM revenue falls by at least 5% within 2 quarters.",
+      "source": "FORM 10-K filed 2026-02-20 (Business: probe card competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "SK hynix concentrations 19.2-25.0% of quarterly revenue in 2025 (10-K table). Probe cards are custom per customer and PO-based. Competitors named in the filing are mostly non-US (Technoprobe, MJC, JEM, MPI, STAr, TSE).",
+  "key_risks": [
+    "SK hynix concentration",
+    "HBM/DRAM cyclicality",
+    "Sole-source components (PCBs, ceramics)",
+    "Probe-card competition from Technoprobe and Asian vendors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

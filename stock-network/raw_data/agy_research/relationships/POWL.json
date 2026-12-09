@@ -1,0 +1,72 @@
+{
+  "ticker": "POWL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ABB named principal competitor in electrical distribution equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABB wins large data-center switchgear awards, then Powell bid win rate falls within 2 quarters.",
+      "source": "Powell Industries FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton expands switchgear capacity, then Powell pricing power weakens within 3 quarters.",
+      "source": "Powell Industries FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider adds U.S. switchgear capacity, then Powell margins compress within 4 quarters.",
+      "source": "Powell Industries FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Industries named principal competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens wins utility switchgear frameworks, then Powell utility bookings slow within 3 quarters.",
+      "source": "Powell Industries FY2026 10-K (FYE 2026-09-30) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PWR",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "EPC/contractors such as Quanta often build projects using Powell power-control equipment; Powell cites third-party EPC firms as repeat relationships (names not given).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If utility and data-center EPC backlog rises, then Powell conversion of $1.3B backlog into FY2027 revenue stays on plan within 4 quarters.",
+      "source": "Powell Industries FY2026 10-K (FYE 2026-09-30) (Business: EPC firms); Powell Q2 FY2026 call (2026-05-05); PWR named as representative EPC, not in filing",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer >10% of revenue in FY2026 or FY2025. Backlog at 2026-09-30 $2.7B (+96% y/y); ~$400M data-center award (outside-the-data-center infrastructure) announced after FQ2 2026 (customer undisclosed). Mix at FQ2: utility 30%, oil/gas 33%, commercial/industrial 29%, traction 6%.",
+  "key_risks": [
+    "Lumpy large projects",
+    "Copper/steel/material cost (45% of revenue)",
+    "Data center visibility lower than utility/O&G",
+    "Capacity expansion execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

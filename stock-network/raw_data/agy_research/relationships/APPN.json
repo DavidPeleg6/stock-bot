@@ -1,0 +1,82 @@
+{
+  "ticker": "APPN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS hosts substantially all of Appian cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS has a prolonged regional outage, then Appian cloud customers see downtime and credits within the same quarter.",
+      "source": "Appian 10-K filed 2026-02-19 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEGA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pegasystems is a direct low-code/process automation competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pega wins large government/insurance deals, then Appian new logo growth slows within 3 quarters.",
+      "source": "Industry knowledge; Gartner BOAT 2026 Magic Quadrant",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ServiceNow competes in workflow/business orchestration (Gartner BOAT).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow bundles low-code AI agents at no extra cost, then Appian subscription growth slows within 4 quarters.",
+      "source": "Gartner 2026 BOAT MQ cited in Appian PR",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce Platform competes in low-code.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce bundles Agentforce into platform, then Appian enterprise wins slow within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Power Platform competes in low-code process automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft adds agentic process orchestration to Power Platform baseline, then Appian win rates fall within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Appian launching technology partnership with Snowflake (2026).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Snowflake integration reaches GA, then joint wins are cited on the next call within 2 quarters.",
+      "source": "Appian press release 2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer over 10% disclosed in excerpts; US Army enterprise agreement and public sector are important; Deloitte, PwC, Synechron, PSI CRO are private/non-tradable partners (2026). Founder-controlled (Matt Calkins) voting structure.",
+  "key_risks": [
+    "AWS hosting concentration",
+    "Low-code competition from hyperscalers and CRM vendors",
+    "Long enterprise sales cycles"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "ticker": "ZM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft 365 with Teams is the main bundled competitor named in the 10-K; also integration partner.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft bundles Teams Phone at lower prices, then Zoom Workplace enterprise net expansion falls below 98% within 4 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Workspace (Meet) named competitor; also integration partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google adds Gemini to Meet for free, then Zoom Online churn rises above 2.8%/mo within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco Webex named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco bundles Webex with networking, then Zoom Rooms win rates drop within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RingCentral named UCaaS competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RingCentral cuts pricing, then Zoom Phone seat growth slows within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NICE named contact-center competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NICE wins large CCaaS deals, then Zoom Contact Center growth misses within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Zoom hosts critical aspects on Amazon Web Services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a major outage, then Zoom meetings degrade within the same week.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Zoom uses Oracle Cloud for critical hosting; Zoom CX to run on OCI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle capacity tightens, then Zoom hosting cost rises within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27; Zoom/Oracle announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Zoom federated AI incorporates NVIDIA Nemotron; built 49B-parameter LLM (2025-10-30).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Zoom ships Nemotron-based AI features broadly, then AI Companion paid attach rises within 4 quarters.",
+      "source": "Zoom/NVIDIA release 2025-10-30",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Atlassian integration with Zoom.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Atlassian expands Zoom integration, then Zoom marketplace usage rises within 3 quarters.",
+      "source": "ZM 10-K filed 2026-02-27",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Enterprise 60.3% of FY2026 revenue, Online 39.7%; no single customer reported. OpenAI and Anthropic (private) are federated model partners (Zoom MCP with Claude, Apr 2026).",
+  "key_risks": [
+    "Bundling by Microsoft/Google",
+    "Online churn",
+    "AI product pivot"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

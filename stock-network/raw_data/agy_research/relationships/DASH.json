@@ -1,0 +1,83 @@
+{
+  "ticker": "DASH",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named by DoorDash as a competitor in local delivery and grocery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands same-day perishable grocery delivery to more metros, then DoorDash grocery order growth slows within 4 quarters.",
+      "source": "DoorDash FY2025 10-K filed 2026-02-18 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Uber Eats named competitor; Uber filed an antitrust suit against DoorDash in Feb 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Uber's litigation or exclusivity terms constrain DoorDash restaurant partnerships, then DoorDash US marketplace share dips within 4 quarters.",
+      "source": "DoorDash FY2025 10-K filed 2026-02-18 (Competition; Legal Proceedings)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PROSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Prosus (Just Eat Takeaway) named competitor in international markets where DoorDash owns Wolt and Deliveroo.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Prosus/JET aggressively discounts in the UK or EU, then DoorDash international contribution margin falls within 3 quarters.",
+      "source": "DoorDash FY2025 10-K filed 2026-02-18 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLVHF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Delivery Hero named competitor in Europe, Middle East and Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Delivery Hero cuts fees in shared markets, then Wolt/Deliveroo order growth slows within 3 quarters.",
+      "source": "DoorDash FY2025 10-K filed 2026-02-18 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Waymo (Alphabet) autonomous delivery for DashMart in Phoenix, live Dec 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Waymo expands DoorDash delivery beyond Phoenix, then autonomous share of DoorDash deliveries rises within 4 quarters.",
+      "source": "Waymo blog and DoorDash press release 2025-10-16 / 2025-12-02",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Kroger grocery partnership launched 2025; DoorDash says it partners with six of the ten largest US food retailers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Kroger expands DoorDash storefront availability, then DoorDash grocery GOV grows within 3 quarters.",
+      "source": "DoorDash press release (grocery order volume leadership), 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Marketplace with no disclosed customer above 10%. Deliveroo acquired 2025 (GBP-denominated purchase, $3,724M per 10-K), no longer separately listed.",
+  "key_risks": [
+    "Uber antitrust litigation",
+    "Dasher classification regulation (Wolt couriers, Deliveroo riders)",
+    "Deliveroo integration and goodwill",
+    "Competition from Amazon and Uber in grocery"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

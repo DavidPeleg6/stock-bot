@@ -1,0 +1,93 @@
+{
+  "ticker": "HON",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Honeywell Aerospace supplies avionics, APUs, and systems to Boeing commercial and defense programs.",
+      "revenue_exposure": "unknown; Aerospace was $17.4B of sales in 2025 (company press release)",
+      "strength": "strong",
+      "hypothesis": "If Boeing 737/787 production rates rise 10%, then Honeywell Aerospace OEM sales rise within 2 quarters.",
+      "source": "Honeywell press release 2026-03 (Form 10 spin-off); industry knowledge",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Aerospace competes in engines/avionics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Aerospace wins avionics share on a new platform, then Honeywell aero OEM growth slows within 4 quarters.",
+      "source": "Honeywell FY2025 10-K competition list (table not parsed; confirm)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton competes in electrical/power products.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Eaton gains building-controls share, then Honeywell Building Automation growth slows within 4 quarters.",
+      "source": "Industry knowledge; confirm in 10-K",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "JCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Johnson Controls competes in building technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JCI wins a large building-automation contract, then Honeywell Building Automation organic growth slows within 4 quarters.",
+      "source": "Industry knowledge; confirm in 10-K",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EMR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerson competes in industrial automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Emerson takes process-automation share, then Honeywell PMT orders fall within 4 quarters.",
+      "source": "Industry knowledge; confirm in 10-K",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ROK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rockwell competes in industrial automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rockwell gains share, then Honeywell Industrial Automation orders slow within 4 quarters.",
+      "source": "Industry knowledge; confirm in 10-K",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Collins competes with Honeywell in avionics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RTX Collins wins a major avionics suite award, then Honeywell Aerospace backlog growth slows within 4 quarters.",
+      "source": "Industry knowledge; confirm in 10-K",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration disclosed in excerpt. Honeywell planned to distribute Honeywell Aerospace (Nasdaq: HONA) on June 29, 2026, with $17.4B of 2025 sales (Form 10 press release 2026-03). Post-spin, relationships should be updated for the standalone entities.",
+  "key_risks": [
+    "Aerospace spin-off execution",
+    "Competition list in 10-K not parsed; verify",
+    "Tariffs and supply conditions (10-K)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

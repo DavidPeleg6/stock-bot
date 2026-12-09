@@ -1,0 +1,94 @@
+{
+  "ticker": "PLD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Largest customer: 6.3% of consolidated NER; 5.3% of O&M NER.",
+      "revenue_exposure": "6.3% of PLD consolidated NER (PLD FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Amazon cuts its leasing footprint, then PLD occupancy declines within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Second largest: 2.8% of NER.",
+      "revenue_exposure": "2.8% of PLD consolidated NER (see source)",
+      "strength": "strong",
+      "hypothesis": "If Home Depot reduces leases, then PLD retention falls within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Third largest: 1.8% of NER.",
+      "revenue_exposure": "1.8% of PLD consolidated NER (see source)",
+      "strength": "moderate",
+      "hypothesis": "If FedEx consolidates facilities, then PLD occupancy falls within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UPS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fourth: 1.0% of NER.",
+      "revenue_exposure": "1.0% of PLD consolidated NER (see source)",
+      "strength": "moderate",
+      "hypothesis": "If UPS shrinks network, then PLD vacancy rises within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fifth: 0.8% of NER.",
+      "revenue_exposure": "0.8% of NER (see source)",
+      "strength": "weak",
+      "hypothesis": "If Walmart reduces DCs, then PLD occupancy falls within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Pepsi tenant 0.7%.",
+      "revenue_exposure": "0.7% of NER (see source)",
+      "strength": "weak",
+      "hypothesis": "If Pepsi consolidates distribution, then PLD vacancy increases within 4 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PLD expanding into data centers where DLR operates.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PLD wins hyperscale build-to-suit, then DLR leasing share falls within 6 quarters.",
+      "source": "Prologis FY2025 10-K filed 2026-02-13 (development: data centers)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Top 10 customers are 16.3% of consolidated NER and 15.2% of owned and managed NER; Amazon 6.3%.",
+  "key_risks": [
+    "Tenant defaults",
+    "New supply",
+    "Rate sensitivity",
+    "Data center execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

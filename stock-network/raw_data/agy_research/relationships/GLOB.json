@@ -1,0 +1,116 @@
+{
+  "ticker": "GLOB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "DIS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walt Disney is Globant's largest client.",
+      "revenue_exposure": "8.7% of GLOB revenue in each of 2023-2025 (20-F filed 2026-02-27)",
+      "strength": "strong",
+      "hypothesis": "If Disney cuts digital-transformation spend 20%, then Globant revenue growth falls ~1.7pts within 2 quarters.",
+      "source": "Globant 20-F filed 2026-02-27 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS Strategic Collaboration Agreement, Premier Tier Partner and MSP designation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS migration spend rises, then Globant cloud revenue grows faster within 3 quarters.",
+      "source": "Globant 20-F filed 2026-02-27 (Business: partners); Globant PR 2025-09-30",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Strategic Partner Agreement with Google Cloud (April 2025); 2026 Argentina Partner of the Year.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud Gemini enterprise deals scale, then Globant AI-Pods bookings rise within 3 quarters.",
+      "source": "Globant 20-F filed 2026-02-27; Globant PR 2025-04; 2026-04-21",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adobe Platinum Partner for digital experience.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Adobe expands GenAI creative integration, then Globant digital studio projects grow within 4 quarters.",
+      "source": "Globant 20-F filed 2026-02-27 (Business)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce expert-level implementation recognition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce Agentforce deployments accelerate, then Globant CRM practice revenue grows within 4 quarters.",
+      "source": "Globant 20-F filed 2026-02-27 (Business)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Finalist for Microsoft Telco and Media Partner of the Year.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Azure OpenAI demand grows, then Globant Azure projects expand within 4 quarters.",
+      "source": "Globant 20-F filed 2026-02-27 (Business)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Accenture competes in digital transformation and IT services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture undercuts nearshore pricing, then Globant rate realization falls within 3 quarters.",
+      "source": "Industry knowledge; 20-F competition section",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cognizant competes for global IT-services mandates.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cognizant wins large AI services programmes, then Globant pipeline growth slows within 3 quarters.",
+      "source": "Industry knowledge; 20-F competition section",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infosys competes in global IT services.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Infosys cuts prices for nearshore delivery, then Globant margins compress within 4 quarters.",
+      "source": "Industry knowledge; 20-F competition section",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Disney was top client at 8.7% of revenue in each of 2023-2025; 96%+ of revenue came from existing clients. Private counterparties: FIFA (renewed collaboration), Riot Games, Unity (new partnerships), Red Sea Global, Formula 1.",
+  "key_risks": [
+    "Client concentration (Disney)",
+    "AI-driven productivity deflation in services pricing",
+    "Argentina/LatAm currency and wage inflation",
+    "Tech-services spending slowdowns"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

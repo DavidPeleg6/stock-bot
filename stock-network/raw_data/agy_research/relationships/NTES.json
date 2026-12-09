@@ -1,0 +1,72 @@
+{
+  "ticker": "NTES",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Mojang/Microsoft exclusively license Minecraft operation in China to NetEase; term renewed in 2023 through 2028.",
+      "revenue_exposure": "Licensed games = 9.5% of NetEase 2025 revenue (all licensors); Minecraft share not split",
+      "strength": "strong",
+      "hypothesis": "If Microsoft does not renew the China Minecraft license beyond 2028, then NetEase licensed-game revenue declines within 4 quarters of expiry.",
+      "source": "NetEase 20-F filed 2026-04-15 (Licensing)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Blizzard (Microsoft-owned) titles relaunched in China mainland under new license; licensed-game revenue +37.8% to RMB10.8bn in 2025.",
+      "revenue_exposure": "Licensed games RMB10.8bn (9.5% of 2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Blizzard title launches in China slow, then NetEase licensed-game revenue growth falls below 15% within 2 quarters.",
+      "source": "NetEase 20-F filed 2026-04-15 (MD&A)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "License to operate Marvel-based mobile games in China.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Disney/Marvel terminates the license, then NetEase loses the Marvel title revenue within 2 quarters.",
+      "source": "NetEase 20-F filed 2026-04-15 (Risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tencent is NetEase's largest China online-games competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tencent's domestic game revenue grows faster than NetEase's, then NetEase's China game market share declines within 4 quarters.",
+      "source": "NetEase 20-F filed 2026-04-15 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DAO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Youdao (NYSE: DAO), a NetEase-controlled subsidiary, with non-competition and IP license agreements.",
+      "revenue_exposure": "unknown (consolidated)",
+      "strength": "moderate",
+      "hypothesis": "If Youdao's revenue falls, then NetEase's Innovative Businesses segment losses widen within 2 quarters.",
+      "source": "NetEase 20-F filed 2026-04-15 (Related-party agreements)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Consumer business; no concentration. Games ~80% of revenue; licensed games 9.5% of 2025 revenue (20-F filed 2026-04-15).",
+  "key_risks": [
+    "Game approval and playtime regulation in China",
+    "Licensor dependence (Microsoft/Blizzard/Marvel)",
+    "Hit-title concentration",
+    "US-China tension"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

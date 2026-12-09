@@ -1,0 +1,72 @@
+{
+  "ticker": "HIMX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TI DLP is an alternative microdisplay technology to Himax LCoS.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TI DLP wins the next AR reference design, then Himax LCoS revenue growth slows within 4 quarters.",
+      "source": "HIMX 20-F filed 2026-03-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony micro OLED competes with Himax LCoS.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Sony wins a major AR-glasses micro OLED program, then Himax LCoS revenue falls within 4 quarters.",
+      "source": "HIMX 20-F filed 2026-03-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KOPN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kopin competes in LCoS microdisplays.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Kopin lands a large defense/AR order, then Himax microdisplay share declines within 4 quarters.",
+      "source": "HIMX 20-F filed 2026-03-27 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VUZI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Himax and Vuzix introduced a prescription-ready optical reference design for AR glasses (CES 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Vuzix ships a Himax-based AR module in volume, then Himax LCoS revenue rises within 4 quarters.",
+      "source": "Nasdaq press release, Himax/Vuzix CES 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "2409.TW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "AUO partnered with Himax on an ultra-slim LCoS microdisplay (CES 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AUO-Himax LCoS module reaches mass production, then Himax AR revenue rises within 4 quarters.",
+      "source": "Nasdaq press release, Himax/AUO CES 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Customer A and affiliates were 24.0% of 2025 revenue (28.7% 2023, 26.4% 2024); two largest customers over 33% of 2025 revenue; top 10 = 71.3%. Customer C 7.8%. Customers are mostly panel makers and module makers (unnamed in the filing). Uses several foundries with no long-term capacity guarantees. Substack reports about CPO/TSMC and Nvidia are unconfirmed.",
+  "key_risks": [
+    "Display driver customer concentration",
+    "Chinese panel-maker domestic substitution",
+    "Foundry capacity at mature nodes",
+    "AR and CPO ramp timing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

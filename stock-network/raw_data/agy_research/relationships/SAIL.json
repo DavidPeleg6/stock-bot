@@ -1,0 +1,104 @@
+{
+  "ticker": "SAIL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K (identity within portfolio).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles Entra ID Governance at lower cost, then SailPoint new-logo ARR growth slows within 3 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19, competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K (identity within portfolio).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle raises identity-governance bundling, then SailPoint large-enterprise pursuits lose share within 4 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM pushes Verify governance in large accounts, then SailPoint ARR growth gap vs. 26% widens within 4 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CyberArk (now Palo Alto Networks) named as identity-centric competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto cross-sells CyberArk with governance in platform deals, then SailPoint win rate falls within 3 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OKTA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named identity competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Okta Identity Governance wins a top-50 SailPoint account, then SailPoint SaaS ARR growth drops below 30% within 4 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS named technology alliance partner and CIEM integration target.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS Marketplace becomes a top SailPoint channel, then SaaS ARR conversion accelerates within 4 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19 (alliances)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow integration via open identity platform APIs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ServiceNow and SailPoint announce joint workflows, then co-sold deals are cited within 3 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "SAP identity integration via alliance partners.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP S/4 migrations accelerate, then SailPoint SAP-connector demand rises within 4 quarters.",
+      "source": "SAIL 10-K filed 2026-03-19",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No named customer concentration in excerpts. Thoma Bravo (private) historical sponsor; ARR $1.125B (FY2026), growth 28%.",
+  "key_risks": [
+    "Platform consolidation by Microsoft and Palo Alto",
+    "Large-deal timing",
+    "Sponsor overhang"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

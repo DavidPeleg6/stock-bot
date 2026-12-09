@@ -1,0 +1,126 @@
+{
+  "ticker": "PEGA",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K (Microsoft, with IBM, Oracle, Salesforce, SAP, ServiceNow).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft bundles process-automation/agent features into Dynamics/Copilot at no extra cost, then Pega new-logo wins slow within 4 quarters.",
+      "source": "PEGA 10-K (latest, competition section) via filing_excerpts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K for workflow and case management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow wins a large workflow replacement at a Pega financial-services client, then Pega Cloud ACV growth misses guidance within 2 quarters.",
+      "source": "PEGA 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K (CRM/customer engagement).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce raises Agentforce pricing/bundling in CRM, then Pega Customer Decision Hub win rates change within 3 quarters.",
+      "source": "PEGA 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle ships bundled workflow/AI agents in Fusion, then Pega enterprise renewals face discounting within 4 quarters.",
+      "source": "PEGA 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP embeds process-orchestration in Joule for large accounts, then Pega Blueprint deals slip within 3 quarters.",
+      "source": "PEGA 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM bundles watsonx Orchestrate with consulting deals, then Pega legacy-modernization pursuits lose win rate within 3 quarters.",
+      "source": "PEGA 10-K competition section",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Five-year strategic collaboration agreement with AWS (July 2025): AWS Marketplace as preferred way to buy Pega Cloud, Bedrock as GenAI foundation for Blueprint, AWS Transform for legacy modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS Marketplace share of Pega Cloud bookings is disclosed above 20%, then Pega Cloud ACV growth stays above 20% within 4 quarters.",
+      "source": "Pega/AWS press release 2025-07-14 (BusinessWire)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Infosys is a Pega delivery partner and said it would bring Pega Platform and Blueprint into Infosys Cobalt (built on AWS).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Infosys reports Pega practice headcount cuts, then Pega implementation capacity constraints show up in services commentary within 2 quarters.",
+      "source": "Infosys announcement reported in web search; Pega 10-K lists Infosys, Accenture, Cognizant as partners",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Accenture named in the 10-K among systems-integrator partners that implement Pega.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture reduces Pega-certified headcount, then Pega partner-sourced bookings decline within 3 quarters.",
+      "source": "PEGA 10-K (partners), via filing_excerpts",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Cognizant named in the 10-K among implementation partners.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cognizant guides lower BFSI discretionary spend, then Pega subscription services bookings soften within 2 quarters.",
+      "source": "PEGA 10-K (partners), via filing_excerpts",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No concentration figure captured from excerpts; enterprise clients mainly financial services and healthcare (not verified here).",
+  "key_risks": [
+    "Large-suite competitors bundling",
+    "Dependence on SI partners",
+    "Cloud transition and hosting on AWS"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

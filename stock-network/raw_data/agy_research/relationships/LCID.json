@@ -1,0 +1,83 @@
+{
+  "ticker": "LCID",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Uber committed to at least 20,000 Lucid Gravity robotaxis over six years with Nuro autonomy and invested $300M in Lucid.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Uber/Nuro/Lucid robotaxi production (targeted late 2026) does not start by mid-2027, then Lucid's Uber volume ramp is delayed and guidance cut within 2 quarters.",
+      "source": "LCID 10-K filed 2026-02-24 (Business: partnerships); TechCrunch 2025-07-17; Engadget",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NVIDIA named as technology partner (ADAS/compute and AV platform).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA delays DRIVE Thor supply for L2++/L4 programs, then Lucid Gravity/midsize ADAS feature launches slip within 2 quarters.",
+      "source": "LCID 10-K filed 2026-02-24 (Business: partnerships)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla is the primary US premium EV competitor to Lucid Air/Gravity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla cuts Model S/X/Y premium pricing 10%+, then Lucid average selling price or deliveries fall within 2 quarters.",
+      "source": "LCID 10-K filed 2026-02-24 (Business: partnerships) (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RIVN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rivian R1S/R2 competes with Gravity in premium electric SUVs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rivian R2 ramp exceeds guidance, then Lucid Gravity order intake softens within 2 quarters.",
+      "source": "LCID 10-K filed 2026-02-24 (Business: partnerships) (competition); RIVN 10-K 2026-02-12",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Legacy OEM competition in EV luxury/SUV segment (Cadillac EV lineup).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GM raises Cadillac EV incentives, then Lucid pricing pressure appears within 2 quarters.",
+      "source": "LCID 10-K filed 2026-02-24 (Business: partnerships) (competition, legacy OEMs)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber also invested equity in Lucid; fleet partner owns and operates vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber's robotaxi capex is deprioritised, then Lucid fleet deal volumes are renegotiated within 4 quarters.",
+      "source": "Al Jazeera/BNN Bloomberg 2025-07-17",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Controlling shareholder is Saudi Arabia's Public Investment Fund (private/sovereign; not tradable). Named partners: Aston Martin (LSE: AML, not US-listed), Nuro (private). Battery cell suppliers not named in filing excerpts. Customer concentration low; Uber robotaxi deal is the key fleet commitment.",
+  "key_risks": [
+    "Cash burn and dependence on PIF funding",
+    "Gravity/midsize ramp execution",
+    "Robotaxi timeline slip",
+    "EV demand and incentive loss"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

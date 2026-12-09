@@ -1,0 +1,27 @@
+{
+  "ticker": "ZBRA",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro is an authorised Zebra distributor. Zebra 10-K says three distributors each exceeded 10% of FY2025 net sales (A 29%, B 15%, C 15%) but does not name them; Ingram Micro's identity as one of A/B/C is not confirmed.",
+      "revenue_exposure": "unknown (Customers A/B/C = 29%/15%/15% of FY2025 net sales, unnamed)",
+      "strength": "strong",
+      "hypothesis": "If Ingram Micro reports lower enterprise mobility/AIDC hardware sell-through for a quarter, then Zebra net sales to distributors decline sequentially within 1-2 quarters.",
+      "source": "Zebra 10-K filed 2026-02-12 (Customer A/B/C table); Ingram Micro vendor page for Zebra",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Three distributors each exceeded 10% of net sales in FY2025 (A 29%, B 15%, C 15%) per 10-K; names not disclosed. Hardware assembled by unnamed EMS/JDM partners in APAC and Mexico.",
+  "key_risks": [
+    "Distributor concentration (59% of sales in three customers)",
+    "Tariffs/trade on APAC and Mexico production",
+    "Competitor identities not named in the 10-K excerpt"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

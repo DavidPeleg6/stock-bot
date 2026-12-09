@@ -1,0 +1,83 @@
+{
+  "ticker": "RIVN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon is the commercial van customer and a significant shareholder; Amazon consent required for van sales to certain last-mile and retail customers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon cuts 2027 delivery-van orders by 25%+, then Rivian commercial van deliveries decline within 2 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors) (competition/commercial fleet)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Rivian-Volkswagen Group joint venture on electrical architecture/software; VW funding up to $5.8B by 2027, first JV models 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If JV milestones are missed, then VW's tranche funding (about $1.3B at closing) is delayed within 2 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors); VW Group/Rivian press release 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla is a main EV competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla cuts Model Y price, then Rivian R2 pricing pressure follows within 2 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors) (competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LCID",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Premium EV competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lucid Gravity ramps ahead of plan, then Rivian R1S share erodes within 2 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors) (competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Legacy OEM EV competition (Equinox/Silverado EV).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM cuts EV price, then Rivian R2 pricing pressure follows within 2 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors) (competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "F",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Legacy OEM EV competition (F-150 Lightning, E-Transit vs Rivian vans).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ford wins a large last-mile fleet order, then Rivian commercial van growth is hit within 4 quarters.",
+      "source": "RIVN 10-K filed 2026-02-12 (Business; risk factors) (commercial fleet competition)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Amazon is the principal commercial customer; Amazon owns significant equity. Majority of suppliers are single-source; R2 ramp gated by tier 2/3 suppliers (CEO, 2026). R2 external deliveries began June 2026. Cell suppliers not verified.",
+  "key_risks": [
+    "R2 ramp gated by suppliers",
+    "Tariffs and rare-earth export controls",
+    "VW JV milestone dependence",
+    "Amazon concentration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

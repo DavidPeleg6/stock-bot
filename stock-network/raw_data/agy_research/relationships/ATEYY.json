@@ -1,0 +1,61 @@
+{
+  "ticker": "ATEYY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teradyne is named as Advantest's primary competitor in semiconductor test systems.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Teradyne gains SoC test share at a top AI-chip customer, then Advantest SoC test sales growth slows within 4 quarters.",
+      "source": "Advantest 20-F filed 2015-06-25 (stale; Competition); Advantest FY2026 Q2 results (SoC test growth driven by AI SoCs)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Intel accounted for 10%+ of Advantest net sales in FY2012 and FY2014 (historic 20-F; not current).",
+      "revenue_exposure": "~10%+ of ATEYY sales (FY2014, stale)",
+      "strength": "weak",
+      "hypothesis": "If Intel raises test capex, then Advantest orders from Intel rise within 3 quarters.",
+      "source": "Advantest 20-F filed 2015-06-25 (Customers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Advantest's SoC test system growth is driven by AI-related SoC complexity (Advantest FY2026 H1 results); NVIDIA named by market commentary only, not in filings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's AI accelerator unit shipments fall for two quarters, then Advantest SoC test orders decline within 3 quarters.",
+      "source": "Advantest FY2026 Q2 (semi-annual) results review page",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Foundries and test houses are core Advantest customers per the 20-F; TSMC is an obvious but unnamed customer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC cuts 2027 capex, then Advantest SoC test system orders fall within 3 quarters.",
+      "source": "Advantest 20-F filed 2015-06-25 (Business: foundries and test houses)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Latest filing returned by the tool is a stale 2015 20-F (Advantest now reports under JP securities report). 2015 filing: largest customer ~15%, five largest ~41% of sales; 99.4% of net sales overseas in latest half-year (Advantest FY2026 Q2 results).",
+  "key_risks": [
+    "Customer concentration (top five ~41% historically)",
+    "Semiconductor capex cycle",
+    "Yen/USD swings (~69% non-yen sales historically)",
+    "Dependence on sole-source component suppliers"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

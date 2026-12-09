@@ -1,0 +1,61 @@
+{
+  "ticker": "PDD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alibaba platforms compete for China buyers and merchants (20-F lists major e-commerce operators).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alibaba raises merchant subsidies materially, then PDD merchant take-rate pressure shows up within 2 quarters.",
+      "source": "PDD 20-F filed 2026-04-29 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JD.com competes in China retail, including in appliances/electronics and instant retail.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JD expands low-price tiers, then PDD domestic GMV growth slows within 2 quarters.",
+      "source": "PDD 20-F filed 2026-04-29 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Temu competes with Amazon (incl. Haul) for US cross-border low-price buyers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Haul scales across more US categories, then Temu US order growth slows within 2 quarters.",
+      "source": "PDD 20-F filed 2026-04-29 (Temu overview)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Tencent's WeChat Pay/mini-program ecosystem supports Pinduoduo traffic and payments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WeChat changes mini-program traffic terms, then Pinduoduo acquisition cost rises within 2 quarters.",
+      "source": "PDD 20-F filed 2026-04-29 (payment/business partners, receivables from online payment platforms)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Merchants and consumers; PDD has no customer concentration. Temu serves the US, Japan, Germany, UK, France, Canada and Italy (20-F filed 2026-04-29).",
+  "key_risks": [
+    "US tariff/de minimis policy for Temu",
+    "China price-war regulation",
+    "Cross-border compliance (EU DSA)",
+    "Merchant/partner disputes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "ticker": "IONQ",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SKYT",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "IonQ agreed (2026-01-25) to acquire SkyWater Technology, a US trusted foundry, for ~$1.8B ($35/share) to vertically integrate quantum chip manufacturing; SkyWater to remain a merchant supplier.",
+      "revenue_exposure": "n/a (target; SkyWater customers unaffected per management)",
+      "strength": "strong",
+      "hypothesis": "If SkyWater holders and regulators approve, then the IonQ-SkyWater deal closes by end of Q3 2026 and SkyWater merchant customers face a captive-supplier question within 2 quarters.",
+      "source": "IonQ FY2025 10-K filed 2026-02-25 (Subsequent Events); IonQ press release Jan 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Amazon holds a 2019 IonQ warrant (Amazon.com NV Investment Holdings); IonQ systems are offered via Amazon Braket.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Braket cuts IonQ availability, then IonQ cloud-access revenue declines within 2 quarters.",
+      "source": "IonQ FY2025 10-K exhibit index (warrant issued Nov 27, 2019, filed S-4/A 2021-07-16); cloud availability per company materials",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "10-K: high degree of revenue concentration among a few customers, including domestic and international government agencies and large enterprises; no named customer percentages in the excerpt. Strategic co-development partners named: Ansys and others. Oxford Ionics acquired (SPA June 7, 2025) and SkyWater (Jan 2026) expand the vertical stack.",
+  "key_risks": [
+    "Revenue concentration and lumpy hardware sales",
+    "SkyWater integration and deal closing risk",
+    "Technology roadmap delays vs well-funded rivals",
+    "Heavy cash burn and equity-funded M&A"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ticker": "SE",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Feb 2026 MoU: Google AI across Shopee (agentic shopping), Garena, and Monee (AP2 payments); long-running YouTube Shopping and Free Fire on Google Play ties.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopee launches Google-powered agentic shopping, then Shopee take-rate or conversion improves within 4 quarters.",
+      "source": "Sea press release 2026-02-19 (sea.com/news/384); PYMNTS 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Mobile app-store distribution/fees for Garena games.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple cuts store fees, then Garena margin rises within 2 quarters.",
+      "source": "Industry knowledge; Sea 20-F (not matched in excerpt)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lazada (Alibaba) competes with Shopee in Southeast Asia e-commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alibaba increases Lazada subsidies in SEA, then Shopee GMV growth slows within 2 quarters.",
+      "source": "Sea FY2025 20-F filed 2026-04-17 (competition, generic); industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PDD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Temu/PDD expands cross-border e-commerce in SEA and Brazil.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Temu expands local fulfillment in SEA, then Shopee order growth slows within 4 quarters.",
+      "source": "Industry knowledge; Sea 20-F (generic competition language)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GRAB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Grab competes with Monee in digital financial services in SEA.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Grab expands credit in Indonesia, then Monee loan growth slows within 4 quarters.",
+      "source": "Industry knowledge; Sea 20-F (competition section)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tencent competes with Garena mobile games.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tencent launches a competing battle-royale hit in Garena markets, then Free Fire bookings decline within 2 quarters.",
+      "source": "Industry knowledge; no filing citation",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No individual third-party logistics provider, game developer or other partner exceeded 10% of net cost of revenue in 2023-2025 (Sea FY2025 20-F filed 2026-04-17). Garena GAAP revenue was $746.6M in Q2 2026 (Sea Q2 2026 results).",
+  "key_risks": [
+    "Competition in SEA/LatAm e-commerce",
+    "Credit quality at Monee",
+    "Free Fire concentration (>100M DAU)",
+    "Licensing and regulatory approvals"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

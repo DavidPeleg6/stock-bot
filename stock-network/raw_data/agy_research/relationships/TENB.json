@@ -1,0 +1,115 @@
+{
+  "ticker": "TENB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ingram Micro distributor: 32%/34%/36% of revenue in 2025/2024/2023 and 27% of receivables at 2025-12-31.",
+      "revenue_exposure": "~32% of TENB revenue (10-K filed 2026-02-27)",
+      "strength": "critical",
+      "hypothesis": "If Ingram Micro suffers another multi-week outage, then Tenable quarterly billings miss guidance within 1 quarter.",
+      "source": "TENB 10-K filed 2026-02-27 (channel partners)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Tenable outsources its data center needs to AWS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a multi-day us-east outage, then Tenable.io availability SLAs are breached within 1 quarter.",
+      "source": "TENB 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake used as third-party data service provider.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Snowflake raises pricing, then Tenable gross margin falls within 2 quarters.",
+      "source": "TENB 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QLYS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualys undercuts VM pricing, then Tenable net new ACV falls within 3 quarters.",
+      "source": "TENB 10-K competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RPD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rapid7 is acquired, then Tenable win rates against it change within 3 quarters.",
+      "source": "TENB 10-K competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CrowdStrike bundles exposure management in Falcon, then Tenable endpoint-led deals slow within 4 quarters.",
+      "source": "TENB 10-K competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Named competitor in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto platformization expands Cortex exposure features, then Tenable large-deal discounts rise within 4 quarters.",
+      "source": "TENB 10-K competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft has a vulnerability management offering and keeps acquiring security solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft Defender VM includes free exposure scoring, then Tenable SMB renewals soften within 4 quarters.",
+      "source": "TENB 10-K competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Tenable joined Cisco's SolutionsPlus program (2026-07-23).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cisco resells Tenable, then Tenable channel bookings rise within 4 quarters.",
+      "source": "Tenable press release 2026-07-23",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Channel partners drove 94% of 2025 revenue; Ingram Micro 32%. Anthropic (2026-05-20), OpenAI Daybreak (2026-06-22) partners are private. Apex Security acquisition (2025).",
+  "key_risks": [
+    "Distributor concentration",
+    "AWS dependence",
+    "Platform vendor bundling"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

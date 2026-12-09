@@ -1,0 +1,127 @@
+{
+  "ticker": "TTWO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple App Store is a >10% customer (digital distribution of mobile games).",
+      "revenue_exposure": "Apple >10% of TTWO net revenue; top-5 customers 80.6% (FY ended 2026-03-31)",
+      "strength": "strong",
+      "hypothesis": "If Apple changes App Store fees, then Take-Two mobile net bookings margin shifts within 2 quarters.",
+      "source": "Take-Two FY2026 10-K filed 2026-05-22 (Risk Factors: customer concentration)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "PlayStation platform is a >10% customer; Take-Two also needs Sony licences to publish.",
+      "revenue_exposure": "Sony >10% of TTWO net revenue (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If GTA VI/NBA 2K sells below plan on PlayStation, then Take-Two quarterly net bookings miss within 1 quarter.",
+      "source": "Take-Two FY2026 10-K filed 2026-05-22",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Xbox/Microsoft platform is a >10% customer.",
+      "revenue_exposure": "Microsoft >10% of TTWO net revenue (FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Xbox hardware sales decline sharply, then Take-Two console unit sales decline within 2 quarters.",
+      "source": "Take-Two FY2026 10-K filed 2026-05-22",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Google Play is a >10% customer for mobile titles.",
+      "revenue_exposure": "Google >10% of TTWO net revenue (FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Google Play changes fee structure, then Take-Two mobile margin changes within 2 quarters.",
+      "source": "Take-Two FY2026 10-K filed 2026-05-22",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony and Microsoft are both platform licensors and competing publishers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If first-party titles cluster around GTA VI launch window, then Take-Two share of console time decreases within 2 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTDOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nintendo named as a competing publisher.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Switch 2 software attach rises, then Take-Two portable share dips within 4 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tencent named as competing publisher.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Tencent launches major Western-market titles, then Take-Two mobile share erodes within 4 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RBLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roblox named competitor for player time.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Roblox DAU growth continues above 20%, then Take-Two mobile engagement pressure rises within 4 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLTK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Playtika named competitor in mobile.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Playtika mobile bookings accelerate, then Zynga-related share pressure increases within 4 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBSFY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ubisoft named competitor among publishers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ubisoft open-world releases cluster against Take-Two titles, then Take-Two unit sales dip within 2 quarters.",
+      "source": "Take-Two FY2026 10-K (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Five largest customers were 80.6% of net revenue in FY2026 (81.0% FY2025, 79.8% FY2024); Apple, Sony, Google and Microsoft each >10%. Largest single customer 22.5%, second 24.9% (unnamed). GTA VI release set for 2026-11-19 on PS5/Xbox Series X|S per Take-Two; launch outcome unverified.",
+  "key_risks": [
+    "GTA VI launch execution and concentration (five franchises 54.3% of revenue)",
+    "Platform fee and policy changes",
+    "Mature-content rating risk (AO)",
+    "Competitor and platform concentration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

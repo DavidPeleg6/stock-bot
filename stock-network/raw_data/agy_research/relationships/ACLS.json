@@ -1,0 +1,50 @@
+{
+  "ticker": "ACLS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied Materials is the only other ion implant maker with a full product range; Axcelis names it as its main competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Applied Materials wins share in power/SiC implant at a top-10 Axcelis customer, then Axcelis ion-implant revenue falls versus prior-year quarter within 2 quarters.",
+      "source": "ACLS 10-K filed 2026-02-26 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VECO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "All-stock merger (0.3575 ACLS share per VECO share; ~58/42 ownership); close slipped to end of Q1 2027 pending China SAMR clearance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAMR clears the Axcelis-Veeco merger, then the deal closes within 3 months of clearance; if not cleared by 2027-03-31, then the companies extend or renegotiate the outside date.",
+      "source": "ACLS 10-K filed 2026-02-26 (Risk factors: Merger); ACLS/VECO joint update 2026-11-02 (8-K/425, sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMICY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SMIC named as a major Chinese customer of ion implanters, shipped under a 2020 licensing policy for mature-node fabs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the US revokes the licensing policy for SMIC mature-node fabs, then Axcelis China shipments fall by more than 20% within 2 quarters.",
+      "source": "ACLS 10-K filed 2026-02-26 (Business: export controls)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Top-10 customers were 55.2% of 2025 revenue; one customer was 11.0% (not named). SMIC (SMICY) is a named major Chinese customer on the US Entity List, shipped under a 2020 licensing policy; China is a significant revenue share and export-control exposed. Filing says 83.7% of 2025 revenue is international. CS&I aftermarket was 31.9% of 2025 revenue. Three customers were 14.7%, 13.5% and 10.3% of year-end receivables (unnamed).",
+  "key_risks": [
+    "China export controls (SMIC on Entity List; licences needed for 300mm implanters)",
+    "Customer concentration: top 10 = 55.2% of revenue",
+    "Merger with Veeco delayed to Q1 2027; SAMR clearance risk",
+    "Competition from Applied Materials, Sumitomo Heavy, Nissin, Chinese entrants (Kingstone, CETC)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

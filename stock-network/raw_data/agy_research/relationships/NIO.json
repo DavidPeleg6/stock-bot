@@ -1,0 +1,61 @@
+{
+  "ticker": "NIO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Premium EV competitor in China.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla China ships over 80k units in a month, then NIO delivery share pressure shows within 2 quarters.",
+      "source": "NIO 20-F filed 2026-04-10 (suppliers/competition) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "China premium NEV peer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Li Auto deliveries beat NIO by wider margin for 2 quarters, then NIO ES-series pricing pressure rises within 2 quarters.",
+      "source": "NIO 20-F filed 2026-04-10 (suppliers/competition) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "XPEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "China smart-EV peer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If XPeng deliveries accelerate, then NIO's Onvo/Firefly volume ramp slows within 2 quarters.",
+      "source": "NIO 20-F filed 2026-04-10 (suppliers/competition) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NIO relied on NVIDIA Orin for NT2.0 platform ADAS historically; in-house Shenji chip now replaces in newer models.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NIO ships Shenji NX9031 on all new models, then NVIDIA Orin volume from NIO declines within 4 quarters.",
+      "source": "General industry reporting; filing states single-source suppliers",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Primary battery partner is CATL (5-year strategic agreement signed Jan 2026 for long-life batteries and swap network standards; CATL not US-listed; Choco-Swap standard to be used for Firefly). Customers are consumers; NIO states most suppliers are single-source. Sinopec/NIO Power partnership not confirmed.",
+  "key_risks": [
+    "Cash burn and financing dependence",
+    "Single-source suppliers",
+    "China NEV price war",
+    "Swap-network capex"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

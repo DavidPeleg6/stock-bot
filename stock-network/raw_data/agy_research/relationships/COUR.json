@@ -1,0 +1,61 @@
+{
+  "ticker": "COUR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "LinkedIn Learning (Microsoft) is a named competitor in Coursera's 10-K competition section.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If LinkedIn Learning bundles free AI-skills content into Microsoft 365, then Coursera consumer enrollments or Enterprise bookings slow within 4 quarters.",
+      "source": "Coursera FY2025 10-K filed 2026-02-23 (Competition; per search extract, 10-K/A filed 2026-04-30 is Part III only)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "YouTube (Google) named as competitor in the 10-K; Gemini-based learning tools add AI-education pressure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google launches free credentialed AI-skills courses at scale, then Coursera consumer new-learner growth decelerates within 4 quarters.",
+      "source": "Coursera FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PSO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pearson is named among providers of online learning and credentials competing with Coursera.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Pearson wins a large enterprise or university credential contract from Coursera, then Coursera Enterprise segment growth slows within 4 quarters.",
+      "source": "Coursera FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SKIL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Skillsoft named competitor in corporate skills training.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Skillsoft loses enterprise renewals, then Coursera Enterprise win rate rises within 4 quarters.",
+      "source": "Coursera FY2025 10-K filed 2026-02-23 (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Largest customer concentration not disclosed in excerpts. Udemy merger closed 2026-05-11 (all-stock; former Udemy holders ~41%); Udemy no longer trades separately. Other named competitors are private (2U/edX, DataCamp, Pluralsight, Udacity, OpenAI).",
+  "key_risks": [
+    "Integration and $115M synergy execution after Udemy merger",
+    "AI chatbots substituting for course content",
+    "University partner concentration",
+    "Consumer subscription churn"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

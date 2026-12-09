@@ -1,0 +1,105 @@
+{
+  "ticker": "JCI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trane named as a larger competitor in HVAC and building systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Trane gains data-center chiller share, then JCI HVAC orders slow within 2 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CARR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Carrier named as a larger competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Carrier outgrows JCI in commercial HVAC, then JCI organic growth lags peers within 2 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Honeywell named as a larger competitor in building controls/automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell bundles building software aggressively, then JCI controls margins compress within 4 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric named as a larger competitor (building and data center).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider wins hyperscale liquid-cooling frameworks, then JCI data-center backlog growth slows within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Smart Infrastructure named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens takes building-automation share, then JCI controls orders slow within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vertiv named competitor in data center thermal management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vertiv announces larger CDU/liquid-cooling backlog, then JCI data center growth decelerates within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Competition; liquid cooling competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JCI CDUs validated at UTA as part of NVIDIA qualification work (Sept 2026); not a commercial NVIDIA contract.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NVIDIA lists JCI CDUs in reference designs, then JCI data-center thermal orders rise within 3 quarters.",
+      "source": "UTA release 2026-09-29 (UTA, Johnson Controls advance data center cooling)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Data center operators/developers drive HVAC demand; filing says a growing share of revenue/backlog concentrated in data center customers (unnamed).",
+      "revenue_exposure": "growing share of backlog; no figure disclosed",
+      "strength": "moderate",
+      "hypothesis": "If hyperscaler AI capex guides down, then JCI data-center HVAC orders decline within 3 quarters.",
+      "source": "Johnson Controls FY2026 10-K (filed 2026-11) (Risk factors: data center concentration); DLR as representative operator, not named in filing",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer material (loss of any individual contract not material); but growing concentration of HVAC revenue/backlog in data center customers dependent on hyperscaler capex.",
+  "key_risks": [
+    "Data center demand concentrated in few hyperscalers",
+    "Newer data center counterparties with weaker credit",
+    "Intense liquid-cooling competition",
+    "Commodity and semiconductor component costs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

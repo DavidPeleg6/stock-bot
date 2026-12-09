@@ -1,0 +1,72 @@
+{
+  "ticker": "UNVGY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "UMG signed a multi-year licensing agreement with Spotify (Jan 2025) and in 2026 sold half of its Spotify equity stake for ~$1.4B.",
+      "revenue_exposure": "Spotify, Google/YouTube and Apple are the top three digital accounts for peer WMG (~45% of WMG revenue); UMG-specific share not retrieved",
+      "strength": "critical",
+      "hypothesis": "If Spotify cuts royalty payouts or fails to renew UMG's licence, then UMG recorded-music streaming revenue declines within 2 quarters.",
+      "source": "Music Business Worldwide on UMG Spotify stake sale (2026); Spotify-UMG deal reported Jan 2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Warner Music Group is one of the three largest recorded-music companies with UMG and Sony Music (together ~70% of global recorded-music revenue in 2025).",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If a major DSP renegotiates a licence with one major on lower terms, then the other two majors reprice within 12 months.",
+      "source": "WMG FY2026 10-K filed 2026-11-19 (Competition; Music & Copyright 2025 shares)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony Music Entertainment and Sony Music Publishing compete with UMG in recorded music and publishing (Sony Music Publishing ~26% share vs Universal Music Publishing ~24% in 2025).",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Sony Music publishing share rises above 27% in 2026, then UMG publishing share falls below 24% in the same year.",
+      "source": "WMG FY2026 10-K filed 2026-11-19 (citing Music & Copyright 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Google/YouTube is a top-three digital licensee for the majors (WMG 10-K); UMG licenses its catalogue to YouTube.",
+      "revenue_exposure": "unknown for UMG",
+      "strength": "strong",
+      "hypothesis": "If YouTube licensing terms are not renewed on time, then UMG streaming revenue growth slows within 2 quarters.",
+      "source": "WMG FY2026 10-K filed 2026-11-19 (top three digital accounts incl. Google/YouTube); UMG-specific terms not retrieved",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Apple Music is a top-three digital licensee for the majors (WMG 10-K).",
+      "revenue_exposure": "unknown for UMG",
+      "strength": "strong",
+      "hypothesis": "If Apple Music raises subscription prices, then UMG subscription revenue rises within 2 quarters.",
+      "source": "WMG FY2026 10-K filed 2026-11-19 (top three digital accounts incl. Apple)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Not an SEC filer; annual report not retrieved. Pershing Square (Ackman) proposed a ~EUR55.75B combination in April 2026, rejected by the UMG board. Downtown (acquired by Virgin Music Group for $775M, closed after Dec 2024 announcement) and TikTok (licensing renewal) are private and noted here only.",
+  "key_risks": [
+    "Streaming platform concentration (Spotify, YouTube, Apple)",
+    "AI-generated music and licensing disputes",
+    "Activist/takeover pressure (Pershing Square bid rejected April 2026)",
+    "Regulatory scrutiny of Downtown/Virgin acquisition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

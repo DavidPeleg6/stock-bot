@@ -1,0 +1,83 @@
+{
+ "ticker": "CPNG",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "AMZN",
+   "direction": "buys_from",
+   "type": "cloud",
+   "what": "AWS provides the cloud infrastructure for Coupang's apps and websites under an agreement terminable by AWS on 2 years' notice (12 months for service discontinuation).",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If AWS gives notice to terminate or discontinues a service Coupang relies on, then Coupang discloses migration costs or service disruption within 4 quarters.",
+   "source": "Coupang FY2025 10-K filed 2026-02-26 (Risk Factors: reliance on AWS)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "AMZN",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Coupang is often called the Amazon of Korea; the filing lists omnichannel retailers, fulfillment/logistics and streaming providers among competitor classes (Amazon not named as a Korean competitor).",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Amazon launches a dedicated Korean marketplace, then Coupang Korea growth slows within 6 quarters.",
+   "source": "Coupang FY2025 10-K filed 2026-02-26 (Item 1 competition classes); inference, not named",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "BABA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Chinese cross-border platforms (AliExpress) are pressuring Korean e-commerce; AliExpress Korea formed a JV with Shinsegae's Gmarket.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If AliExpress/Gmarket JV gains Korean share, then Coupang Korea Product Commerce growth decelerates within 4 quarters.",
+   "source": "KED Global 2025-05-07 (Coupang Q1 revenue dip amid AliExpress/Temu competition); not named by ticker in 10-K",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "PDD",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Temu (PDD) expanded into Korean open-market seller recruitment and competes for low-price shoppers.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Temu scales local-seller listings in Korea, then Coupang Korea active-customer growth slows within 4 quarters.",
+   "source": "KED Global 2025-05-07; Business-of-Moat summaries; not named in 10-K",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "NFLX",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Coupang Play competes with Netflix in Korean streaming; 10-K lists on-demand streaming services as a competitor class; Coupang bundles Play into WOW membership.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Netflix raises Korean prices or adds sports/local content, then Coupang Play-driven WOW retention weakens within 4 quarters.",
+   "source": "Coupang FY2025 10-K filed 2026-02-26 (Item 1 competition classes, streaming); Netflix named in secondary coverage",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "WMT",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Large omnichannel retailers are a competitor class; Walmart is a global peer with Taiwan/U.S. marketplace presence relevant to Coupang's U.S./Taiwan expansion (not named).",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Walmart expands same-day delivery aggressively in Taiwan/US, then Coupang's non-Korea expansion economics deteriorate within 6 quarters.",
+   "source": "Coupang FY2025 10-K filed 2026-02-26 inference",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Consumer-facing; no customer concentration. Korea is the dominant market; private competitors include Naver Shopping, Baemin (Delivery Hero, not US-tradable), Gmarket/Shinsegae and Wavve. Customer data breach (Nov 2025, ~33.7M accounts) drove a record ~KRW 624.6B fine and ~KRW 1.685T voucher compensation (press reports).",
+ "key_risks": [
+  "Nov 2025 data breach: record fines, class actions (SDNY/EDNY), derivative suits, Korean regulatory scrutiny (10-K Legal Proceedings)",
+  "AWS dependency; AWS may terminate on 2 years' notice",
+  "Competition from Naver, Chinese cross-border platforms (AliExpress, Temu) and Baemin",
+  "Korean regulation of platforms, labor and fintech (Pay)"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

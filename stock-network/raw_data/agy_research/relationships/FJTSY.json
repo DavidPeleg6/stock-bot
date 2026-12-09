@@ -1,0 +1,82 @@
+{
+  "ticker": "FJTSY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Expanded collaboration (Oct 2025): Fujitsu Monaka CPUs paired with Nvidia GPUs via NVLink Fusion, Kozuchi AI agent platform delivered as NIM microservices.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nvidia NVLink Fusion ships with Monaka-based reference systems, then Fujitsu announces first customer deployments within 12 months.",
+      "source": "Fujitsu/NVIDIA press release 2025-10-03 (global.fujitsu); DCD, HPCwire coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Fujitsu's Monaka processor is planned on TSMC leading-edge process (publicly stated 2nm for Monaka).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC 2nm capacity for Monaka is delayed, then Fujitsu shifts Monaka's volume launch by at least 2 quarters within 12 months.",
+      "source": "Fujitsu/RIKEN public Monaka disclosures (general); not verified from a filing (Fujitsu not an SEC filer)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Monaka and FugakuNEXT are Arm-architecture CPUs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Arm raises licensing royalty rates for HPC cores, then Fujitsu's CPU development cost guidance rises within 4 quarters.",
+      "source": "Fujitsu Monaka public disclosures (general); not verified from a filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IT services/consulting and mainframe competitor in Japan and globally.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM wins a major Japanese public-sector modernization award, then Fujitsu reports lower service-solution orders within 4 quarters.",
+      "source": "Industry knowledge; Fujitsu integrated report (not retrieved)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global IT services/consulting competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Accenture accelerates AI consulting wins in Japan, then Fujitsu Uvance growth slows within 4 quarters.",
+      "source": "Industry knowledge; no filing retrieved",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NTTYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest Japanese IT service competitor (NTT Data).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NTT Data wins a major government cloud contract, then Fujitsu's Japan public-sector orders fall within 4 quarters.",
+      "source": "Industry knowledge; no filing retrieved",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Fujitsu is not an SEC filer (CompanyNotFound in filing_excerpts); no customer concentration data retrieved. Customers are mainly Japanese public sector and enterprises; Fujitsu's annual integrated report should be consulted.",
+  "key_risks": [
+    "No SEC filing available; relationships rest on press releases",
+    "Japan IT services demand and yen exposure",
+    "Monaka depends on TSMC node schedule"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

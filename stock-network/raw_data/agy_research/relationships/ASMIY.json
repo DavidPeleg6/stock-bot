@@ -1,0 +1,105 @@
+{
+  "ticker": "ASMIY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "ALD and epitaxy tools for 2nm gate-all-around logic ramps; ASM attributes record 2025 growth to advanced logic/foundry 2nm GAA capacity investment (TSMC is the largest 2nm foundry buyer; customer naming inferred).",
+      "revenue_exposure": "Advanced logic/foundry was the primary driver of ASM's record EUR 3.2B 2025 revenue; customer-level share not disclosed in sources read",
+      "strength": "strong",
+      "hypothesis": "If TSMC cuts 2026 2nm/A16 capital spending guidance by more than 10%, then ASM advanced logic/foundry bookings fall sequentially within 2 quarters.",
+      "source": "ASM FY2025 results press release 2026-03-03 (Euronext/GlobeNewswire); ASM Annual Report 2025 published 2026-03-12",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Deposition/epitaxy tools for Intel 18A/14A gate-all-around nodes (customer relationship inferred from industry position, not confirmed in sources read).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel announces a delay or cancellation of 14A capex, then ASM logic bookings from Intel decline within 2 quarters.",
+      "source": "ASM FY2025 results press release 2026-03-03 (Euronext/GlobeNewswire); ASM Annual Report 2025 published 2026-03-12",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "ALD/epitaxy for DRAM/HBM and NAND; memory was 16% of ASM 2025 equipment sales and declined in 2025.",
+      "revenue_exposure": "Memory = 16% of ASM 2025 equipment sales (FY2025 results 2026-03-03), split by customer unknown",
+      "strength": "moderate",
+      "hypothesis": "If Micron raises FY2027 capex guidance by more than 15%, then ASM memory bookings rise sequentially within 2 quarters.",
+      "source": "ASM FY2025 results press release 2026-03-03 (Euronext/GlobeNewswire); ASM Annual Report 2025 published 2026-03-12",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Samsung foundry/memory deposition tooling (OTC ticker; customer relationship inferred, not confirmed in sources read).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Samsung Foundry delays its 2nm GAA ramp, then ASM logic bookings from Korea fall within 2 quarters.",
+      "source": "ASM FY2025 results press release 2026-03-03 (Euronext/GlobeNewswire); ASM Annual Report 2025 published 2026-03-12",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied Materials competes in epitaxy and ALD/CVD deposition; ASM claims >55% ALD share.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Applied Materials wins a leading-edge GAA ALD/epi platform at TSMC, then ASM's ALD share guidance is cut within 12 months.",
+      "source": "ASM FY2025 results 2026-03-03 (>55% ALD share claim); competitor identity from industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LRCX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lam Research competes in ALD and conductor/dielectric deposition including molybdenum ALD.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lam announces a Mo ALD HVM win at a top-3 memory maker, then ASM Mo ALD adoption timeline slips within 12 months.",
+      "source": "Industry knowledge; ASM FY2025 results 2026-03-03 (Mo ALD/ASD entering HVM for 2nm)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TOELY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tokyo Electron competes in epitaxy/ALD/thermal processing (ADR ticker).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tokyo Electron reports a >15% y/y rise in deposition sales while ASM sales grow <5%, then ASM is losing share within 2 quarters.",
+      "source": "Industry knowledge; not confirmed in sources read",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Lithography leader whose EUV capex cycle moves in step with ASM's advanced-node deposition spending.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ASML guides next-year revenue up more than 10%, then ASM bookings rise within 2 quarters.",
+      "source": "ASM FY2025 results 2026-03-03 (2nm capacity investment); correlation hypothesis",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No SEC filing (Euronext-listed Dutch company; filing_excerpts found none). China was >30% of 2025 revenue (ASM FY2025 results 2026-03-03). Customer concentration among top logic/foundry and memory makers not quantified in sources read.",
+  "key_risks": [
+    "China export controls (China >30% of 2025 revenue)",
+    "Concentration in 2nm GAA foundry capex cycle",
+    "Memory demand cyclicality (16% of equipment sales)",
+    "Share competition from AMAT/TEL/LRCX in epi and ALD"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

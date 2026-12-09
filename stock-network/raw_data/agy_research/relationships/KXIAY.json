@@ -1,0 +1,61 @@
+{
+  "ticker": "KXIAY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SNDK",
+      "direction": "partners_with",
+      "type": "memory",
+      "what": "Kioxia and Sandisk extended the Yokkaichi (and aligned Kitakami) NAND joint venture through 2034; Sandisk pays Kioxia $1.165B for manufacturing services/supply availability over 2026-2029; BiCS 3D NAND co-developed.",
+      "revenue_exposure": "unknown (JV output is shared between the partners)",
+      "strength": "critical",
+      "hypothesis": "If Sandisk misses its scheduled 2026-2029 manufacturing-service payments or JV wafer output falls >10% year over year, then Kioxia NAND output and Sandisk supply both decline within 2 quarters.",
+      "source": "Sandisk/Kioxia press release 2026-01-29 (Yokkaichi JV extension through 2034)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Kioxia announced (June 2025) a Super High IOPS SSD plan targeting Nvidia's ~10x random-read IOPS demand for AI servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia's next AI platform ships with Kioxia high-IOPS SSDs at volume, then Kioxia enterprise SSD revenue guidance rises within 2 quarters.",
+      "source": "Kioxia announcement June 2025 as reported by TrendForce 2026-01-29",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Kioxia announced (2026-05-14) a Dell PowerEdge R7725xd configuration with 40 x 245.76 TB Kioxia SSDs (9.8 PB per 2U server).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell's AI/storage server orders slow >10% year over year, then Kioxia enterprise SSD sales decline within 2 quarters.",
+      "source": "Kioxia press release via BusinessWire 2026-05-14",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global NAND competitor; TrendForce-cited ranking puts Kioxia ~15.3% NAND share, ahead of Micron, with Sandisk ~12.4%.",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If NAND contract prices fall >10% quarter over quarter, then both Kioxia and Micron NAND margins compress within 1 quarter.",
+      "source": "TrendForce News 2026-01-29 (Kioxia and Sandisk alliance and rivalry in AI NAND)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Kioxia is not an SEC filer (no 10-K/20-F); no annual report was retrieved, so customer concentration is not quantified here. Largest known partner is Sandisk via the JV. Kioxia is majority-owned by a Bain-led consortium history (not verified here).",
+  "key_risks": [
+    "JV dependence on Sandisk and shared capacity decisions",
+    "NAND price cyclicality",
+    "Yen/JPY exposure and Japan-listed ADR liquidity (OTC)",
+    "AI storage demand concentration in a few hyperscalers/OEMs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

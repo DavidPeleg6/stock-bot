@@ -1,0 +1,27 @@
+{
+  "ticker": "TU",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "TELUS opened Canada's first sovereign AI factory in Rimouski, Quebec (Sept 2025) as an NVIDIA Cloud Partner on NVIDIA GPUs; further cluster with Government of Canada announced May 2026 (scale >60,000 GPUs / 150 MW by 2032 in B.C.).",
+      "revenue_exposure": "unknown (capex-side; TELUS buys NVIDIA GPU systems)",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA GPU supply to cloud partners tightens, then TELUS sovereign AI factory capacity ramp (B.C. M3 facility) slips within 4 quarters.",
+      "source": "TELUS press release 2025-09-24 (sovereign AI factory) and 2026-05-11 (Government of Canada); search-verified",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "TELUS Corp (TU), Form 40-F filed 2026-02-12. Automated filing excerpts returned only audit-fee text, so relationships rest on press releases. Competitors BCE/Rogers and device/network suppliers (Apple, Samsung, Ericsson, Nokia) NOT verified from sources in this run, deliberately omitted. TELUS Digital (ex TELUS International) being re-acquired by TELUS for ~US$539M (C$743M) per BetaKit. No customer concentration disclosed in retrieved text.",
+  "key_risks": [
+    "Thin sourcing: 40-F excerpt extraction failed; re-run when excerpts fixed",
+    "Sovereign AI buildout is capex heavy and dependent on NVIDIA GPU supply and government contracts",
+    "Canadian wireless price competition (not source-verified here)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

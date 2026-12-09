@@ -1,0 +1,50 @@
+{
+  "ticker": "RPD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CRWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CrowdStrike competes in managed detection and response/endpoint and cloud security.",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If CrowdStrike expands SIEM/MDR bundles, then Rapid7 ARR growth slows within 4 quarters.",
+      "source": "Rapid7 FY2025 10-K filed 2026-02-19 (Competition); excerpt tool returned only the 10-K/A, so unverified",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palo Alto Networks competes in SecOps (Cortex XSIAM).",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Palo Alto wins Rapid7 SIEM/XDR renewals, then Rapid7 net revenue retention declines within 4 quarters.",
+      "source": "Rapid7 FY2025 10-K filed 2026-02-19 (Competition); unverified",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TENB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tenable competes in vulnerability/exposure management.",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Tenable gains share in exposure management, then Rapid7 ARR declines within 4 quarters.",
+      "source": "Rapid7 FY2025 10-K filed 2026-02-19 (Competition); unverified",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Rapid7 10-K/A filed 2026-03-16 only adds Exhibit 97 (clawback policy), so no business text was available in the excerpt. Known items: JANA Partners cooperation agreement (2025-03-21, activist; not tradable ticker); Kenzo Security acquired 2026-03-26 for $25.5M (private); new CEO Wael Mohamed from 2026-06-01 with Corey Thomas as executive chairman; Q1 2026 ARR $832M. No customer concentration data retrieved.",
+  "key_risks": [
+    "Competition from larger security platforms",
+    "Activist involvement/strategic review",
+    "CEO transition (June 2026)",
+    "ARR growth deceleration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

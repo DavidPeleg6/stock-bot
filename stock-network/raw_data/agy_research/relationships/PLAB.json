@@ -1,0 +1,94 @@
+{
+  "ticker": "PLAB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "DNPLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dai Nippon Printing is a named photomask competitor (outside Taiwan and China) and a leading-edge EUV mask supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DNP announces volume EUV photomask capacity additions, then Photronics advanced-node ASP growth slows within 4 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (Business: competition; customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOCPY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hoya is a named photomask competitor and also a major mask-blank maker.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hoya expands merchant photomask capacity, then Photronics FPD/IC mask pricing weakens within 4 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (Business: competition; customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Foundry customers are the end users of Photronics masks; filing says it serves customers using foundries in Asia; 5 largest customers = ~50% of revenue (Customer A 16%, B 13%, C 8%).",
+      "revenue_exposure": "unknown (top 3 customers = ~37% of FY2025 revenue; identities not disclosed)",
+      "strength": "moderate",
+      "hypothesis": "If TSMC raises leading-edge mask-set demand or outsources more mask volume, then Photronics IC revenue rises within 2 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (customers unnamed: Customer A/B/C = 16%/13%/8%); counterparty identity inferred from industry structure, not named in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mature-node foundry mask demand in Asia is a core Photronics IC market.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UMC raises wafer starts for 28nm-and-above nodes, then Photronics mainstream IC mask revenue rises within 2 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (customers unnamed: Customer A/B/C = 16%/13%/8%); counterparty identity inferred from industry structure, not named in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Western foundry customer base of mature-node masks (inferred).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GlobalFoundries raises capex/tape-outs, then Photronics IC mask orders rise within 2 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (customers unnamed: Customer A/B/C = 16%/13%/8%); counterparty identity inferred from industry structure, not named in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Memory makers (DRAM) use photomask sets, Photronics Korea/Taiwan exposure (inferred).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Micron raises DRAM node transitions, then Photronics mask revenue rises within 3 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (customers unnamed: Customer A/B/C = 16%/13%/8%); counterparty identity inferred from industry structure, not named in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Photronics depends on a limited number of equipment suppliers for mask writing/inspection tools (filing risk factor; vendors unnamed).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If mask-inspection tool lead times exceed 12 months, then Photronics capacity expansions slip within 2 quarters.",
+      "source": "Photronics FY2025 10-K filed 2025-12-17 (risk factors: limited suppliers of equipment and raw materials); vendor identity inferred",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Photronics sold to ~636 customers in FY2025; Customer A/B/C = 16%/13%/8% of revenue; top two = 29%, top five = ~50% (10-K filed 2025-12-17). Customers are unnamed in the filing.",
+  "key_risks": [
+    "Customer concentration: top five ~50% of revenue",
+    "Limited suppliers of equipment and raw materials (quartz blanks from Japanese and South Korean suppliers)",
+    "Price pressure from Japanese competitors and captive fab mask shops",
+    "Customers use multiple mask suppliers; share is not contractually locked"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

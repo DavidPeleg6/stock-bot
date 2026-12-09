@@ -1,0 +1,117 @@
+{
+  "ticker": "MGA",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "General Motors has historically been Magna's largest customer across body, seating, powertrain and mirrors content.",
+      "revenue_exposure": "~18% of MGA sales in FY2014 40-F (historical; current share unknown)",
+      "strength": "critical",
+      "hypothesis": "If GM cuts North American light-vehicle production by 10%, then Magna North America segment sales fall by at least 3% YoY within 2 quarters.",
+      "source": "Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ford is one of Magna's six largest customers.",
+      "revenue_exposure": "~13% of MGA sales in FY2014 40-F (historical; current unknown)",
+      "strength": "strong",
+      "hypothesis": "If Ford cuts production on a Magna-supplied platform, then Magna North America sales decline within 1-2 quarters.",
+      "source": "Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Stellantis (ex Fiat/Chrysler) is a top-six Magna customer; new Jeep Cherokee launch cited among Q3 2026 launches.",
+      "revenue_exposure": "~16% of MGA sales (Fiat/Chrysler) in FY2014 40-F (historical); current unknown",
+      "strength": "strong",
+      "hypothesis": "If Stellantis lowers Jeep Cherokee build rates, then Magna Q4 2026 and Q1 2027 North America sales come in below consensus.",
+      "source": "Magna Q3 2026 results release 2026-10-30; Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BMWYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BMW is a top-six Magna customer for components and vehicle contract assembly.",
+      "revenue_exposure": "~13% of MGA sales in FY2014 40-F (historical); current unknown",
+      "strength": "strong",
+      "hypothesis": "If BMW production volumes at Magna-supplied models fall 10%, then Magna Europe sales fall within 2 quarters.",
+      "source": "Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MBGYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mercedes-Benz is a top-six customer; GLB and GLC are cited as new 2026 launches.",
+      "revenue_exposure": "~12% of MGA sales (Daimler) in FY2014 40-F (historical); current unknown",
+      "strength": "strong",
+      "hypothesis": "If Mercedes cuts GLC/GLB output, then Magna Europe sales drop within 2 quarters.",
+      "source": "Magna Q3 2026 results release 2026-10-30; Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Volkswagen group is a top-six Magna customer.",
+      "revenue_exposure": "~11% of MGA sales in FY2014 40-F (historical); current unknown",
+      "strength": "moderate",
+      "hypothesis": "If VW cuts European output by 10%, then Magna Europe sales fall by at least 2% within 2 quarters.",
+      "source": "Magna 40-F filed 2026-03-27 (concentration table not parsed; historical six-customer disclosure FY2014 40-F)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XPEV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Magna Steyr in Graz, Austria builds XPENG vehicles under contract manufacturing, recognized on a value-added basis.",
+      "revenue_exposure": "unknown (value-added revenue basis)",
+      "strength": "moderate",
+      "hypothesis": "If XPENG volumes in Graz fall short of plan, then Magna Complete Vehicles sales fall within 2 quarters.",
+      "source": "Magna Q3 2026 results release 2026-10-30",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APTV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Aptiv competes with Magna in ADAS, electrical and active safety content.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Aptiv wins a flagship ADAS award at a Magna top-six OEM, then Magna's ADAS backlog commentary is lowered within 4 quarters.",
+      "source": "Industry knowledge; not verified in filing excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LEA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lear competes with Magna in seating and E-systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lear wins a seating program from a Magna OEM, then Magna Seating Systems sales growth lags the industry within 4 quarters.",
+      "source": "Industry knowledge; not verified in filing excerpt",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Sales to six largest customers (GM, Stellantis, Ford, BMW, Daimler/Mercedes, VW) were historically the majority share of sales (FY2014 40-F: 18/16/13/13/12/11%). Current-year percentages are in the FY2025 40-F filed 2026-03-27, which the extraction tool did not parse; treat as stale. Q3 2026 sales were $10.1B, down 4% YoY (release 2026-10-30).",
+  "key_risks": [
+    "High concentration in a handful of OEMs",
+    "Light-vehicle production declines and tariffs",
+    "EV program delays and cancellations",
+    "Divestitures reduce sales base",
+    "OEM insourcing and Chinese OEM competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:23+02:00"
+  }
+}

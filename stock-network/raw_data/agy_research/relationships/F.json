@@ -1,0 +1,95 @@
+{
+ "ticker": "F",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "GM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "GM is Ford's main US rival in trucks and SUVs.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If GM gains 2 pts in US full-size truck share, then Ford Blue EBIT margin falls within 2 quarters.",
+   "source": "Ford 10-K filed 2026-02-11 (competition); analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "TSLA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Tesla competes with Ford Model e EVs.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Tesla cuts US prices >5%, then Ford Model e losses widen within 2 quarters.",
+   "source": "Ford 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "STLA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Stellantis competes with Ford Pro and trucks.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Stellantis launches aggressive Ram incentives, then Ford truck incentive spend rises within 2 quarters.",
+   "source": "Ford 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "TM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Toyota competes in hybrids and pickups.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Toyota hybrid share grows 2 pts, then Ford hybrid share declines within 4 quarters.",
+   "source": "Ford 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "HMC",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Honda competes in SUVs and crossovers.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Honda cuts US pricing, then Ford incentive spending rises within 3 quarters.",
+   "source": "Ford 10-K filed 2026-02-11; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MGA",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Magna supplies Ford components and assembly services.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Magna issues Ford-related supply disruption, then Ford production declines within 1 quarter.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "APTV",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Aptiv supplies wiring and electrical architecture.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Aptiv reports supply constraints, then Ford affected platform output falls within 1 quarter.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Customers are dealers and fleet buyers; no concentration disclosed. SK On (private, Korea-listed SK Innovation) agreed Dec 2025 to dissolve BlueOval SK: SK On takes the Tennessee plant, Ford takes the Kentucky plants, expected close end Q1 2026 (electrek 2025-12-11); SK On continues to supply Ford under existing agreements.",
+ "key_risks": [
+  "EV program delays and write-downs",
+  "Battery JV unwind",
+  "Tariff exposure",
+  "Warranty/recall costs",
+  "Model e losses"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

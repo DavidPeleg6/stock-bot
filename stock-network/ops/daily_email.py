@@ -217,7 +217,7 @@ if ledger:
     h.append(f'<p style="margin:14px 8px;font-size:13px;color:#475569;">Ledger since start: {num(ledger.get("cumulative_return_pct"), 2, True, "%")} closed months, '
              f'open month {num(om.get("return_pct"), 2, True, "%")} vs TECH100 {num(om.get("tech100_return_pct"), 2, True, "%")}.</p>')
 
-h.append(f'<p style="margin:18px 8px 4px;font-size:12px;color:#94a3b8;">Full interactive viewer on DavidPC: <a href="{VIEWER}">Stocky viewer</a>. '
+h.append(f'<p style="margin:18px 8px 4px;font-size:12px;color:#94a3b8;">Full interactive viewer on DavidPC: Documents\\Obsidian Vault\\stock-network\\viewer\\index.html. '
          f'Generated {dt.datetime.now().strftime("%Y-%m-%d %H:%M")} Jerusalem from Stocky\'s live files. Paper simulation only; no trades are placed and nothing here is investment advice.</p></div>')
 
 body = "".join(h)

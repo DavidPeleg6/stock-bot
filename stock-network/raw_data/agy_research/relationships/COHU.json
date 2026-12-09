@@ -1,0 +1,50 @@
+{
+  "ticker": "COHU",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ATEYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Advantest named as a primary competitor in test and automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Advantest announces share gains in SoC test handlers at a top-10 Cohu customer, then Cohu semi-test revenue declines year over year within 2 quarters.",
+      "source": "COHU 10-K filed 2026-02-17 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teradyne named as a primary competitor in test and automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Teradyne bundles handlers with ATE at a leading customer, then Cohu handler orders fall within 2 quarters.",
+      "source": "COHU 10-K filed 2026-02-17 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KLAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KLA named as a competitor in inspection and metrology.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If KLA expands inspection into test-adjacent markets, then Cohu inspection revenue growth slows within 4 quarters.",
+      "source": "COHU 10-K filed 2026-02-17 (Business: competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Ten largest customers were 60% of 2025 revenue; individual customers not named in the filing. May 2026 release: two customers placed follow-on orders totaling $30M for the Eclipse platform for high-performance computing test (unnamed, businesswire 2026-05-12). Diamondx orders in GaN/automotive from unnamed customers. 2025 test-socket component supply constraints from regulatory changes.",
+  "key_risks": [
+    "Cyclical semiconductor test demand",
+    "Top-10 customers = 60% of revenue",
+    "Competition from Advantest/Teradyne, pricing pressure",
+    "Single-source parts"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ticker": "TM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "General Motors competes with Toyota in North America, Toyota's most significant market (US = 86% of regional retail sales).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM or Ford offsets Toyota hybrid share with incentives, then Toyota's US share falls within 4 quarters.",
+      "source": "Toyota FY2026 20-F filed 2026-06-10 (Business: North America; competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "F",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ford competes with Toyota in North America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ford hybrid supply expands, then Toyota US hybrid share declines within 4 quarters.",
+      "source": "Toyota FY2026 20-F filed 2026-06-10 (Business: competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Stellantis competes with Toyota across US and other regions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Stellantis recovers US share, then Toyota US share declines within 4 quarters.",
+      "source": "Toyota FY2026 20-F filed 2026-06-10; Stellantis FY2025 20-F filed 2026-02-26 (principal competitors)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TYIDY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Toyota Group's take-private of Toyota Industries (key supplier: forklifts, auto parts) via Toyota Fudosan; tender completed 2026-03-24 at JPY20,600/share. TYIDY delisting expected.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toyota Industries integration under Toyota Fudosan proceeds, then Toyota group parts procurement consolidation is announced within 12 months.",
+      "source": "Bloomberg 2026-01-19; Simply Wall St announcement 2026-03-24; hedgeweek on Elliott tender",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Filing: finance receivables ¥38.97T at 2026-03-31 (52.2% N. America). Automotive sales ¥45.4T FY2026. Consolidated subsidiaries Hino and Daihatsu had certification issues. Toyota Industries was taken private in March 2026 by Toyota Fudosan (tender completed 2026-03-24; no longer listed).",
+  "key_risks": [
+    "Tariffs and trade policy",
+    "Single-source suppliers",
+    "Certification scandals at Hino/Daihatsu",
+    "BEV transition and Chinese competition",
+    "Yen and financial services credit losses"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "ticker": "GLBE",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify Managed Markets: Global-e is the MOR provider; Shopify holds warrants; new multi-year agreement 2025-05-13.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Shopify opens Managed Markets to other MOR providers, then Global-e GMV growth slows by 5pts within 4 quarters.",
+      "source": "GLBE 20-F filed 2026-03-26; Global-e/Shopify release 2025-05-14",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce Commerce Cloud is a platform Global-e integrates with.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce Commerce Cloud merchants adopt Global-e, then GMV from non-Shopify grows above 25% within 4 quarters.",
+      "source": "GLBE 20-F filed 2026-03-26",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "SAP/Hybris merchants integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SAP-based merchants onboard, then enterprise GMV rises within 4 quarters.",
+      "source": "GLBE 20-F filed 2026-03-26",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adobe Magento integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Magento merchants onboard Global-e, then non-Shopify GMV grows within 4 quarters.",
+      "source": "GLBE 20-F filed 2026-03-26",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Shopify is the dominant channel; no single merchant disclosed in excerpts. Chatbot built on OpenAI ChatGPT (private).",
+  "key_risks": [
+    "Shopify exclusivity ended per analyst summary",
+    "Tariffs/cross-border policy",
+    "Merchant concentration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

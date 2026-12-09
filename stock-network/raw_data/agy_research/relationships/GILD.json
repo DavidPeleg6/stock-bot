@@ -1,0 +1,62 @@
+{
+  "ticker": "GILD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health is one of three US wholesalers (with affiliates) taking ~90% of Gilead US gross product sales historically.",
+      "revenue_exposure": "~90% of US gross product sales combined across three wholesalers (10-K, historical)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health destocks inventory, then Gilead quarterly US product sales miss consensus by more than 3% within 2 quarters.",
+      "source": "Gilead FY2025 10-K filed 2026-02-24 (Item 1, risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora is one of three US wholesalers (with affiliates) taking ~90% of Gilead US gross product sales historically.",
+      "revenue_exposure": "~90% of US gross product sales combined across three wholesalers (10-K, historical)",
+      "strength": "strong",
+      "hypothesis": "If Cencora destocks inventory, then Gilead quarterly US product sales miss consensus by more than 3% within 2 quarters.",
+      "source": "Gilead FY2025 10-K filed 2026-02-24 (Item 1, risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson is one of three US wholesalers (with affiliates) taking ~90% of Gilead US gross product sales historically.",
+      "revenue_exposure": "~90% of US gross product sales combined across three wholesalers (10-K, historical)",
+      "strength": "strong",
+      "hypothesis": "If McKesson destocks inventory, then Gilead quarterly US product sales miss consensus by more than 3% within 2 quarters.",
+      "source": "Gilead FY2025 10-K filed 2026-02-24 (Item 1, risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Kite-Arcellx anito-cel BCMA CAR-T partnership since 2022; Gilead acquired Arcellx ($115/share cash plus $5 CVR, ~$7.8B), closed 2026-04-28, so ACLX may no longer trade. FDA action date 2026-12-23.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FDA does not approve anito-cel by 2026-12-31, then Gilead cell-therapy revenue guidance is lowered within 2 quarters.",
+      "source": "Gilead press releases 2026-02-23 and 2026-04-28",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Three wholesalers ~90% of US gross product sales historically; table of 10%+ customers present in 10-K but not extracted. Other counterparties not captured: LEO Pharma and Pregene (2025 collaborations), Interius (acquired). Competitors not named in excerpt.",
+  "key_risks": [
+    "Wholesaler concentration",
+    "Cell therapy competition (Yescarta decline)",
+    "Trodelvy bladder withdrawal",
+    "Acquired IPR&D charges",
+    "Single-site/CMO manufacturing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

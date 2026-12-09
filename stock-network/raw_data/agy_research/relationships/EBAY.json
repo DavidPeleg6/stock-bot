@@ -1,0 +1,83 @@
+{
+  "ticker": "EBAY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alibaba named among larger competitors with broad ecosystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Alibaba/AliExpress expands cross-border consumer share, then eBay cross-border GMV growth slows within 4 quarters.",
+      "source": "eBay FY2025 10-K filed 2026-02-19 (Risk Factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alphabet named competitor and Google search drives significant traffic; algorithm changes have reduced traffic before.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google reduces organic shopping listings visibility, then eBay traffic and GMV growth slow within 2 quarters.",
+      "source": "eBay FY2025 10-K filed 2026-02-19 (Risk Factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon named as a larger competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands pre-owned or collectibles categories, then eBay active buyer growth slows within 4 quarters.",
+      "source": "eBay FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple named among larger ecosystem competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Apple adds marketplace or resale features to its ecosystem, then eBay mobile engagement weakens within 4 quarters.",
+      "source": "eBay FY2025 10-K filed 2026-02-19",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta (Facebook Marketplace/Instagram) named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Facebook Marketplace expands shipping and buyer protection, then eBay US C2C GMV growth slows within 4 quarters.",
+      "source": "eBay FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETSY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "eBay agreed 2026-02-18 to buy Depop from Etsy for $1.2B cash (reported final ~$1.4B after adjustments; unverified).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the Depop integration reaches under-34 buyers as planned, then eBay fashion GMV growth exceeds company average within 4 quarters.",
+      "source": "eBay/Etsy press release 2026-02-18; Dealroom 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer accounted for more than 10% of net revenues in 2023-2025 (FY2025 10-K).",
+  "key_risks": [
+    "Search traffic dependence on Google",
+    "Larger ecosystem competitors",
+    "Depop integration",
+    "Third-party shipping and payments partners"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

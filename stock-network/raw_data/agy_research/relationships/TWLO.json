@@ -56,6 +56,61 @@
       "hypothesis": "If Bandwidth takes enterprise voice share, then Twilio voice growth slows within 4 quarters.",
       "source": "Twilio 10-K filed 2026-02-24 (names CPaaS competitors by category)",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "RNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RingCentral competes with Twilio Flex/Voice in cloud contact center and communications APIs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RingCentral bundles contact center into UCaaS at low price, then Twilio Flex seat adds slow within 3 quarters.",
+      "source": "RingCentral 2026 blog comparing Twilio; Twilio 10-K filed 2026-02-24 (CCaaS competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EGHT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "8x8 CPaaS and contact center compete directly with Twilio APIs and Flex.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If 8x8 CPaaS pricing undercuts Twilio, then Twilio voice usage growth slows within 3 quarters.",
+      "source": "G2 8x8 vs Twilio comparison 2026; Twilio 10-K filed 2026-02-24",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NICE CXone competes with Twilio Flex in cloud contact center.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NICE wins large enterprise CCaaS deals, then Twilio Flex enterprise bookings fall within 4 quarters.",
+      "source": "Twilio 10-K filed 2026-02-24 (CCaaS competition); Gartner contact center coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BRZE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Braze competes with Twilio Engage/Segment/SendGrid in customer engagement and cross-channel messaging.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Braze keeps beating Twilio in G2 user satisfaction, then Twilio engagement software growth slows within 4 quarters.",
+      "source": "G2 Braze vs Twilio compare page 2026; Twilio 10-K filed 2026-02-24",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KVYO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Klaviyo overlaps Twilio SendGrid/Engage in ecommerce email and SMS.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Klaviyo SMS expands to more merchants, then Twilio SendGrid/SMS ecommerce volume falls within 4 quarters.",
+      "source": "Twilio 10-K filed 2026-02-24 (email/messaging competition); Klaviyo public materials",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "No customer above 10% disclosed. Competitors named by category: CPaaS firms, regional carriers, CRM/CX vendors, customer-data platforms. Carrier relationships are generic in the filing (no named carriers), so carrier links were dropped. Twilio relies on network service providers for fees, and AWS for hosting.",

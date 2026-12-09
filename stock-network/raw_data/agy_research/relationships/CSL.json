@@ -1,0 +1,28 @@
+{
+  "ticker": "CSL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "QXO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "QXO (owner of Beacon Roofing Supply) is Carlisle's largest distribution customer (CCM and CWT).",
+      "revenue_exposure": "~16.7% of CSL 2025 revenue (17.8% 2024, 16.4% 2023) (10-K 2026-02-13)",
+      "strength": "critical",
+      "hypothesis": "If QXO consolidates suppliers or shifts private-label, then Carlisle CCM volumes fall 5%+ within 2 quarters.",
+      "source": "Carlisle FY2025 10-K filed 2026-02-13 (Customers)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "ABC Supply Co. (private) ~16.3% of 2025 revenue; QXO/Beacon ~16.7%. Two distributors together ~33% of revenue; distributor consolidation is a flagged risk. CCM is one of four major single-ply roofing manufacturers (competitors not named in filing excerpt).",
+  "key_risks": [
+    "Distributor concentration/consolidation",
+    "Raw materials ~66% of COGS",
+    "Construction cycle",
+    "Tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

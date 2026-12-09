@@ -1,0 +1,38 @@
+{
+  "ticker": "DXC",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "DXC signed a new multi-year agreement with ServiceNow (Apr 2026), adopting ServiceNow Core Business Suite as Customer Zero and extending a 17-year partnership; ServiceNow is a delivery/alliance platform for DXC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow expands agentic AI workflow adoption among DXC clients, then DXC ServiceNow-related services bookings rise within 4 quarters.",
+      "source": "DXC newsroom release 2026-04-07 (DXC partners with ServiceNow); DXC 10-K filed 2026-05-08 (partners with software vendors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DXC extended its partnership with BAE Systems five years to deliver an AI-enabled secure hybrid cloud platform (Apr 2026).",
+      "revenue_exposure": "unknown; no customer >10% of revenue (FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If BAE Systems cuts IT outsourcing spend, then DXC aerospace and defense managed-services revenue declines within 4 quarters.",
+      "source": "DXC newsroom release 2026-04-14 (BAE Systems hybrid cloud); DXC 10-K filed 2026-05-08",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No individual customer exceeded 10% of consolidated revenue in fiscal 2026, 2025 or 2024 (DXC 10-K filed 2026-05-08). Private/other named counterparties: Anthropic (multi-year global alliance, 2026-06-11), European Central Bank (2026-03-31 framework agreement), Spatial Front for US Army IPPS-A, Wilton Re, GSA MAS award.",
+  "key_risks": [
+    "Legacy IT services revenue erosion from AI automation (10-K)",
+    "Public cloud providers partnering with DXC competitors (10-K)",
+    "Credit rating and fixed-price contract execution risk"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

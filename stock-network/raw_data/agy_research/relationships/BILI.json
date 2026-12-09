@@ -1,0 +1,38 @@
+{
+  "ticker": "BILI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Bilibili has overseas distribution cooperation with Netflix for its original Chinese content.",
+      "revenue_exposure": "unknown (small)",
+      "strength": "weak",
+      "hypothesis": "If Netflix renews or expands Bilibili content distribution, then Bilibili reports higher overseas content licensing revenue within 4 quarters.",
+      "source": "Bilibili 20-F filed 2026-04-16 (Business: content distribution)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Bilibili has overseas distribution cooperation with Sony for its original Chinese content.",
+      "revenue_exposure": "unknown (small)",
+      "strength": "weak",
+      "hypothesis": "If Sony expands anime/content distribution with Bilibili, then Bilibili reports higher overseas content revenue within 4 quarters.",
+      "source": "Bilibili 20-F filed 2026-04-16 (Business: content distribution)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "No single customer concentration in excerpt. Private/non-US counterparties (Douyin, Kuaishou as competitors per press coverage) not listed as tickers; Tencent/Alibaba shareholder links unverified in this run.",
+  "key_risks": [
+    "PRC regulation of online video, live streaming, games",
+    "VIE structure (VIEs 64.8% of 2025 revenue)",
+    "Competition from larger video platforms"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

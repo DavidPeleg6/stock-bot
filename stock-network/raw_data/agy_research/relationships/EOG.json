@@ -1,0 +1,39 @@
+{
+  "ticker": "EOG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "EQT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Appalachian gas peer; Encino (Utica, closed 2025) acquisition expands EOG in Appalachia.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Appalachian gas prices fall below Henry Hub by more than $1, then EOG Utica activity slows within 2 quarters.",
+      "source": "EOG announcement of $5.6B Encino acquisition 2025-05-30 (S&P Global); FY2025 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major integrated competitor for acreage and services.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If XOM expands Permian output sharply, then service cost inflation for EOG within 4 quarters.",
+      "source": "EOG FY2025 10-K (Competition: major integrated oil companies)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Two crude-refining purchasers each accounted for more than 10% of 2025 revenue; names not stated in excerpt. EOG does not view loss of any single purchaser as material.",
+  "key_risks": [
+    "Commodity price volatility",
+    "Encino integration",
+    "Trinidad and international exposure",
+    "Regulatory/environmental"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

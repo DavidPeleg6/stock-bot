@@ -1,0 +1,94 @@
+{
+  "ticker": "SIRI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "General Motors is a connected-vehicle/OEM distribution partner; OnStar also competes in connected services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GM changes factory-installed SiriusXM radio inclusion or shifts to OnStar-only services, then SIRI new-trial and self-pay conversion volumes fall within 2 quarters.",
+      "source": "SiriusXM 10-K filed 2026-02-05 (Business: competition; Liquidity)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google/YouTube compete for listeners (Pandora) and operate the app store distributing SIRI streaming apps.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If YouTube Music bundles audio with Android Auto defaults, then Pandora MAUs decline within 4 quarters.",
+      "source": "SiriusXM 10-K filed 2026-02-05 (Business: competition; Liquidity)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple Music/Podcasts compete with Pandora and Apple's App Store distributes SIRI apps.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple raises App Store fees or alters in-car CarPlay audio defaults, then SIRI streaming subscriber adds fall within 2 quarters.",
+      "source": "SiriusXM 10-K filed 2026-02-05 (Business: competition; Liquidity)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon Music/Alexa audio compete with Pandora and SiriusXM streaming.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon bundles Music free into Prime in-car, then Pandora ad-supported listening hours decline within 4 quarters.",
+      "source": "SiriusXM 10-K filed 2026-02-05 (Business: competition; Liquidity)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SiriusXM Media became exclusive US audio advertising representative for YouTube (April 2026), also a competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SiriusXM Media's YouTube audio ad sales ramp, then SIRI advertising revenue growth turns positive within 3 quarters.",
+      "source": "SiriusXM press release 2026-04-22 (investor.siriusxm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Spotify is a leading streaming and podcast rival; SIRI podcasts are distributed on Spotify.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify raises US prices again, then Pandora subscriber net adds improve within 2 quarters.",
+      "source": "SiriusXM 10-K filed 2026-02-05 (Business: competition; Liquidity)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Toyota launched SiriusXM with 360L in the 2026 RAV4, an OEM distribution channel.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota expands 360L to more models, then SIRI trial-subscriber inflows rise within 3 quarters.",
+      "source": "SiriusXM press release (Toyota 2026 RAV4 360L), 2025-2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Automaker-paid trial subscriptions and OEM relationships are the main acquisition channel; the 10-K excerpts name no customer by revenue percentage. Music rights holders (SoundExchange, ASCAP, BMI, SESAC, GMR) are private/non-tradable counterparties; UMG/WMG-type labels receive Section 114/115 royalties. Pandora must pay 15.1%-15.35% of revenue or 26.2% of label payments for mechanical rights through 2027.",
+  "key_risks": [
+    "Royalty rate setting (CRB 2026-2030) and BMI/ASCAP interim licenses could raise costs",
+    "Automaker distribution shifts to embedded Android/CarPlay",
+    "Satellite licences/aging fleet (XM-3, XM-5 licences expire 2026; SXM-7 not in active use)",
+    "Pandora and podcast competition from Google, Apple, Amazon, Spotify"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

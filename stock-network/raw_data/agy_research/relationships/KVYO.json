@@ -1,0 +1,71 @@
+{
+  "ticker": "KVYO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic partnership (July 2022): Klaviyo is the recommended email solution for all Shopify Plus merchants; approx 77.9% of Klaviyo ARR at 12/31/2025 came from customers also on Shopify, and 7.4% of 2025 new ARR via the Shopify app store.",
+      "revenue_exposure": "~77.9% of Klaviyo ARR from Shopify-platform customers (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Shopify removes or demotes Klaviyo in its app store or Plus recommendation, then Klaviyo new ARR growth falls by more than 5 points within 4 quarters.",
+      "source": "Klaviyo FY2025 10-K filed 2026-02-10",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Klaviyo and Google announced a strategic partnership for autonomous AI-driven customer experiences (Feb 2026); Google/Yahoo inbox rules also affect deliverability.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google tightens Gmail sender requirements further, then Klaviyo deliverability-driven churn rises within 2 quarters.",
+      "source": "Klaviyo/Google Business Wire release 2026-02-24; Klaviyo FY2025 10-K filed 2026-02-10",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Magento (Adobe) named as a major commerce platform integration partner.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Adobe Commerce merchant counts decline, then Klaviyo Magento-sourced ARR declines within 4 quarters.",
+      "source": "Klaviyo FY2025 10-K filed 2026-02-10",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce Commerce Cloud named as a major commerce platform integration partner; Salesforce also a likely CRM/marketing competitor (named by filing as peer).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Salesforce bundles competing marketing automation into Commerce Cloud, then Klaviyo Commerce Cloud merchant ARR growth slows within 4 quarters.",
+      "source": "Klaviyo FY2025 10-K filed 2026-02-10",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Klaviyo integrated with Amazon Buy with Prime.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon expands Buy with Prime merchant adoption, then Klaviyo integration usage grows within 4 quarters.",
+      "source": "Klaviyo FY2025 10-K filed 2026-02-10",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Shopify is the key concentration: ~77.9% of ARR from customers also using Shopify (12/31/2025). Private counterparties: OpenAI (Klaviyo app in ChatGPT, 2026-01-28), Anthropic Claude agentic workflows (May 2026), WooCommerce, BigCommerce, PrestaShop, Shopware, Canva.",
+  "key_risks": [
+    "Shopify dependency and Shopify promoting competing features (10-K)",
+    "Inbox provider (Google/Yahoo) rule changes hurt deliverability",
+    "Incumbent competitors with larger resources"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

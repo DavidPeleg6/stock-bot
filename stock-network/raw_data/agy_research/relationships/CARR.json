@@ -1,0 +1,50 @@
+{
+  "ticker": "CARR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trane Technologies is Carrier's main commercial HVAC competitor, including data-center chillers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Trane gains data-center chiller share, then Carrier Climate Solutions Americas commercial orders lag within 2 quarters.",
+      "source": "Carrier 10-K filed 2026-02-05 (Competition, general); Carrier press 2026 (AquaEdge 30CF data center chiller)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Johnson Controls competes in commercial HVAC and controls.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JCI raises YORK data-center backlog sharply, then Carrier's data-center orders growth slows within 2 quarters.",
+      "source": "Carrier 10-K filed 2026-02-05 (Competition, general)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vertiv competes with Carrier QuantumLeap in data-center thermal management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vertiv announces large liquid-cooling wins, then Carrier data-center revenue guidance is cut within 2 quarters.",
+      "source": "Carrier press 2025-02 QuantumLeap / 2026-11 DCW Madrid",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Broad end-market base; no customer above 10% named in excerpts (10-K filed 2026-02-05). Carrier Ventures invested in private ZutaCore (liquid cooling).",
+  "key_risks": [
+    "Residential HVAC destocking and refrigerant transition",
+    "Tariffs on copper/aluminum/steel and components",
+    "VCS integration",
+    "Data-center capex cycle"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

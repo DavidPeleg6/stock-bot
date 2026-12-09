@@ -1,0 +1,60 @@
+{
+ "ticker": "SOBKY",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "DASH",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "National DoorDash rollout for Sobeys grocery delivery produced encouraging early results per Empire.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If DoorDash national grocery volume at Sobeys grows, then Empire's e-commerce operating income improves toward the stated ~$95M annualized run-rate within 4 quarters.",
+   "source": "Empire Company Q4/FY2026 news release 2026-06-18 (Canadian filer; no SEC 10-K/20-F); Retail Insider 2026-06",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "OCDDY",
+   "direction": "buys_from",
+   "type": "software",
+   "what": "Voila e-commerce uses Ocado customer fulfilment technology; Empire ended mutual exclusivity with Ocado and paused a fourth CFC as part of an e-commerce review.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Empire cancels or delays further Ocado CFC builds, then Ocado reports reduced Canadian site fees/revenue within 4 quarters.",
+   "source": "Empire Company Q4/FY2026 news release 2026-06-18 (Canadian filer; no SEC 10-K/20-F); Retail Insider 2026-06",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "WMT",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Walmart Canada is a major discount grocery competitor; Empire is shifting toward discount banners (70 new stores, >75% discount).",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Walmart Canada accelerates grocery price investment, then Empire same-store sales growth slows within 3 quarters.",
+   "source": "Empire FY2026 results coverage, Retail Insider 2026-06 (discount push); Walmart named by search framing, not confirmed in release",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "COST",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Costco Canada competes for Canadian grocery wallet share.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Costco Canada adds warehouses in Empire's Atlantic/Ontario markets, then Sobeys comparable sales slow within 4 quarters.",
+   "source": "General industry knowledge; no filing retrieved",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Grocery retailer; no concentration. FY2026 sales C$31.95B (year ended 2026-05-02). Main private/non-US competitor: Loblaw (TSX), Metro (TSX); acquisition of Mayrand Food Group announced. Empire is Canadian (no SEC annual filing), so filing_excerpts returned none.",
+ "key_risks": [
+  "Canadian grocery competition and regulatory scrutiny of pricing",
+  "E-commerce (Voila/Ocado) profitability review",
+  "Execution of discount-store expansion and renovation program"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

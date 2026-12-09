@@ -1,0 +1,50 @@
+{
+  "ticker": "AXTI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SMTOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sumitomo Electric is the first-named primary competitor in compound-semiconductor substrates (GaAs/InP).",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Sumitomo expands InP capacity materially, then AXT InP pricing falls within 4 quarters.",
+      "source": "AXT FY2025 10-K filed 2026-03-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMICY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Umicore (germanium substrates) is a named competitor.",
+      "revenue_exposure": "n/a",
+      "strength": "moderate",
+      "hypothesis": "If Umicore adds germanium wafer capacity, then AXT germanium margins compress within 4 quarters.",
+      "source": "AXT FY2025 10-K filed 2026-03-17 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coherent is expanding in-house 6-inch InP substrate capacity (Texas, Sweden, Zurich), which can displace merchant substrate demand.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coherent's internal 6-inch InP ramp reaches volume, then AXT InP revenue growth from optical customers slows within 4 quarters.",
+      "source": "Semiconductor Today / AXT Q4 2025 call coverage 2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer exceeded 10% of 2025 revenue; top five customers = 29% of 2025 revenue (30% 2024, 25% 2023). Three consolidated raw-material subsidiary customers = 25% of raw material sales. 98% of 2025 revenue from outside North America. China export permits on InP (effective 2025-02-04) are the key constraint; permits were later granted per company disclosures. Customers (epitaxy houses) unnamed in the 10-K.",
+  "key_risks": [
+    "China export permits for InP, GaAs and germanium",
+    "US tariffs on Chinese-made substrates (60%)",
+    "Customer insourcing of InP (Coherent)",
+    "Germanium raw-material cost inflation"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

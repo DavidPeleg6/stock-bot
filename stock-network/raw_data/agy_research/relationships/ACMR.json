@@ -1,0 +1,72 @@
+{
+  "ticker": "ACMR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "LRCX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lam Research is a principal competitor in wafer cleaning, plating and furnace, and in PECVD and track.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lam wins a large single-wafer clean tender at a Chinese foundry, then ACM Research quarterly cleaning revenue declines year over year within 2 quarters.",
+      "source": "ACMR 10-K filed 2026-03-02 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied Materials is named as a principal competitor for PECVD and Track products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Applied Materials expands PECVD supply to Chinese memory fabs, then ACM Research PECVD order growth slows within 2 quarters.",
+      "source": "ACMR 10-K filed 2026-03-02 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "8035.T",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tokyo Electron competes in wafer cleaning, plating and furnace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tokyo Electron cuts wet-clean pricing in China, then ACM Research gross margin falls at least 100 bps within 2 quarters.",
+      "source": "ACMR 10-K filed 2026-03-02 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMICY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SMIC was a top-four customer in FY2024 (13.6% of revenue); FY2025 10-K says four customers made up 52.2% of revenue without naming them in the excerpt.",
+      "revenue_exposure": "~13.6% of ACMR revenue (FY2024 10-K)",
+      "strength": "strong",
+      "hypothesis": "If SMIC reduces 2026 equipment capex by 20%+, then ACM Research Q-over-Q revenue declines within 2 quarters.",
+      "source": "ACMR FY2024 10-K via sec.gov search result; ACMR 10-K filed 2026-03-02 (concentration: four customers = 52.2%)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "1347.HK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Huali/Hua Hong Group was a top-four customer in FY2024 (14.7% of revenue).",
+      "revenue_exposure": "~14.7% of ACMR revenue (FY2024 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Hua Hong announces a fab-expansion pause, then ACM Research Q-over-Q revenue declines within 2 quarters.",
+      "source": "ACMR FY2024 10-K via sec.gov search result",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Four customers were 52.2% of 2025 revenue (same as 2024). FY2024 10-K named Huali/Hua Hong 14.7%, SMIC 13.6%, YMTC 12.0% (private) and PXW 11.9% (private). 2025 revenue mix: foundry/logic 59%, memory 27%, advanced packaging 14%. Feb 2026 Ultra C vac-p panel-level order came from an unnamed packaging maker outside mainland China. Key IP is owned by ACM Shanghai (STAR-listed, not wholly owned).",
+  "key_risks": [
+    "China concentration and export controls",
+    "Customer concentration (4 customers = 52.2%)",
+    "IP owned by partly-owned ACM Shanghai",
+    "Chinese domestic competitors (NAURA etc.)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

@@ -177,6 +177,39 @@
       "hypothesis": "If GFS cannot meet foundry supply demand, then CRUS output or margins are hurt within 2 quarters.",
       "source": "Finviz Q2 FY27 earnings coverage, https://finviz.com/news/416387/",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "AHKSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Asahi Kasei (AKM Semiconductor) is named in Cirrus Logic 10-K as a competitor in audio converters/codecs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AKM wins a flagship smartphone audio codec socket from Cirrus, then Cirrus non-Apple HP-mixed-signal revenue falls >=10% within 4 quarters.",
+      "source": "Cirrus Logic 10-K FY2026 (competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HNHPF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cirrus sells to Apple mainly through contract manufacturers (Apple = 91% of sales FY2026); Foxconn is a principal Apple assembler, though the 10-K does not name which CMs.",
+      "revenue_exposure": "part of Apple 91% of Cirrus FY2026 sales",
+      "strength": "strong",
+      "hypothesis": "If Foxconn iPhone build volumes fall >=10% in a quarter, then Cirrus quarterly revenue falls >=7% within 1 quarter.",
+      "source": "Cirrus Logic 10-K FY2026 (Apple 91% via multiple contract manufacturers); Foxconn identity inferred",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "KN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Knowles competes in MEMS microphones/audio components adjacent to Cirrus smart-codec and mic-interface parts.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Knowles wins a new flagship handset audio design, then Cirrus content-per-phone growth stalls within 2 product cycles.",
+      "source": "Industry knowledge; not named in Cirrus 10-K competitor list",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Extreme single-customer concentration: Apple accounted for ~91% of CRUS net sales in FY2026 (up from 89% in FY2025 and 87% in FY2024), and CRUS's top ten customers combined accounted for ~96% of net sales in FY2026. No other individual customer exceeded 10% of revenue.",

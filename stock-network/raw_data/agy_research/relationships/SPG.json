@@ -1,0 +1,50 @@
+{
+  "ticker": "SPG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Macerich owns competing regional malls and competes for tenants and acquisitions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Macerich leases flagship spaces to tenants Simon courts, then Simon occupancy gains slow within 4 quarters.",
+      "source": "Industry knowledge; Simon FY2025 10-K filed 2026-02-25 (competition generic, no named peers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Brookfield Properties, owned by Brookfield, is a large mall owner competing for tenants and deals.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Brookfield sells mall assets at distressed cap rates, then SPG acquisition pricing improves within 4 quarters.",
+      "source": "Industry knowledge; Simon FY2025 10-K filed 2026-02-25",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "KIM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Open-air shopping center REIT competing for retail tenants.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Kimco wins tenants such as off-price chains for open-air centers, then SPG leasing spreads narrow within 4 quarters.",
+      "source": "Industry knowledge; Simon FY2025 10-K filed 2026-02-25",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Taubman Realty Group acquired fully in 2025 (88% held end-2024; non-cash gain .89B in Q4 2025 results, 2026-02). Catalyst Brands (JCPenney/SPARC, private, Simon JV partner) restructuring cost an after-tax loss of 20.7M. No tenant above 10% of revenue shown in excerpt.",
+  "key_risks": [
+    "Retail tenant bankruptcies",
+    "Interest rates",
+    "Consumer spending",
+    "Redevelopment execution"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ticker": "PWR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ETN",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Quanta makes critical components such as power transformers and builds electrical systems alongside large OEMs like Eaton (inferred supplier relationship).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If electrical equipment lead times lengthen, then Quanta project margins narrow within 3 quarters.",
+      "source": "Quanta Services FY2025 10-K (filed 2026-02) (Business: manufacturing of power transformers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Data-center construction/electrification for AI is a growth segment (~10% of business per 2026 commentary); hyperscaler end customers unnamed.",
+      "revenue_exposure": "~10% of revenue (data centers, 2026 commentary)",
+      "strength": "moderate",
+      "hypothesis": "If hyperscaler capex guidance rises, then Quanta data-center backlog increases within 2 quarters.",
+      "source": "Quanta Q1 2026 earnings call coverage; 10-K filed 2026-02 (technology customers); NVDA as end driver, not named customer",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Utility grid projects depend on large electrical equipment from OEMs such as GE Vernova (transformers/switchgear).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GEV equipment lead times worsen, then Quanta grid project timing slips within 3 quarters.",
+      "source": "Quanta Services FY2025 10-K (filed 2026-02) (Risk factors: supply of materials/equipment); GEV named by inference",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "POWL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Powell and Quanta overlap in utility and industrial electrical infrastructure services/equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If utility capex growth accelerates, then both PWR backlog and POWL utility bookings rise within 2 quarters.",
+      "source": "Powell FY2026 10-K; Quanta FY2025 10-K",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Largest customer 8% of 2025 consolidated revenue; ten largest customers 30%. Customer types: utilities, power developers, technology, communications. Backlog ~$53B and 2026 guidance $39.3-39.7B (2026 earnings coverage). 2026 acquisitions: Phalcon, Enerfab, Percheron, PSD (~$1.24B upfront).",
+  "key_risks": [
+    "Customer capex cycles (utility and data center)",
+    "Contract fixed-price and cost-overrun risk",
+    "Skilled labor availability",
+    "Acquisition integration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

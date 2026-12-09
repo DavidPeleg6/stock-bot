@@ -1,0 +1,72 @@
+{
+  "ticker": "GTM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce is a core CRM integration for ZoomInfo data; also potential competitor in B2B sales intelligence (named in filing). Salesforce AgentExchange hosts ZoomInfo MCP/GTM.AI (Aug-Sep 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce restricts third-party data access in its CRM, then ZoomInfo seat retention falls within 4 quarters.",
+      "source": "ZoomInfo FY2025 10-K filed 2026-02-12; ZoomInfo press 2026-08-24",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft Dynamics integration and Copilot Studio/GTM.AI integration; Microsoft/LinkedIn is also named as a potential competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LinkedIn launches an AI B2B contact-data product at low cost, then ZoomInfo new-logo growth slows within 4 quarters.",
+      "source": "ZoomInfo FY2025 10-K filed 2026-02-12; ZoomInfo press releases 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle named as potential competitor in B2B sales and marketing intelligence; Oracle Sales Cloud also an integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle bundles B2B data into its sales cloud, then ZoomInfo enterprise renewals soften within 4 quarters.",
+      "source": "ZoomInfo FY2025 10-K filed 2026-02-12",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google named as a potential competitor; also Google ADK and Gemini Enterprise connectors for GTM.AI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google embeds B2B contact data in Gemini, then ZoomInfo pricing pressure rises within 4 quarters.",
+      "source": "ZoomInfo FY2025 10-K filed 2026-02-12; ZoomInfo press 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HUBS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "HubSpot named as a CRM/marketing automation integration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HubSpot changes API terms, then ZoomInfo integration usage drops within 4 quarters.",
+      "source": "ZoomInfo FY2025 10-K filed 2026-02-12",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Note: ticker GTM = ZoomInfo Technologies (GTM.AI branding). Filing text names risk from LLM providers embedding contact data. Private counterparties: Anthropic Claude connector, OpenAI/ChatGPT, Cursor, Replit, Outreach. No customer concentration figure retrieved.",
+  "key_risks": [
+    "LLM providers displacing B2B data",
+    "AI agents reducing seat counts",
+    "Data accuracy guarantee obligations",
+    "Low barriers to entry"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

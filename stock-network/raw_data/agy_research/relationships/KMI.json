@@ -1,0 +1,50 @@
+{
+  "ticker": "KMI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "LNG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Firm gas transport and storage to Cheniere Corpus Christi and Sabine Pass.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cheniere starts new CCL trains, then KMI feedgas volumes rise within 2 quarters.",
+      "source": "KMI/Cheniere agreements (OGJ; Hart Energy)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XPLR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Acquired STX Midstream from NextEra Energy Partners ($1,829M, closed 2023-12-28).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If STX volumes disappoint, then KMI Texas intrastate returns lag within 4 quarters.",
+      "source": "KMI FY2025 10-K filed 2026-02-13",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Williams competes in gas transmission and LNG feedgas, including Transco.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Williams wins LNG feedgas contracts, then KMI expansion awards slow within 4 quarters.",
+      "source": "Investing.com on KMI/Williams facilities; KMI FY2025 10-K",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No single customer was 10% or more of KMI total revenue in 2025-2023 (KMI FY2025 10-K). Golden Pass (private JV of QatarEnergy/XOM) is anchor shipper for Trident pipeline; Texas Access Project backed by a new LNG customer for 1.0 Bcf/d.",
+  "key_risks": [
+    "Project execution",
+    "Commodity-linked CO2 contracts",
+    "Regulatory",
+    "Leverage"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

@@ -128,7 +128,7 @@ def prior_summaries(ctx, month):
     return out
 
 
-def build_prompt(month, plan, tr, perf, ic, hyp_det, prev, uni_rets, verdict=None):
+def build_prompt(month, plan, tr, perf, ic, hyp_det, prev, uni_rets, verdict=None, books=None):
     pos = [{"ticker": p["ticker"], "weight": p["actual_weight"], "conviction": p.get("conviction"), "thesis": p.get("thesis"),
             "catalyst": p.get("catalyst"), "risk": p.get("risk"), "composite": p.get("composite"), "scores": {k: p["scores"].get(k) for k in SIGNALS}}
            for p in plan["positions"]]
@@ -141,11 +141,13 @@ def build_prompt(month, plan, tr, perf, ic, hyp_det, prev, uni_rets, verdict=Non
             "attribution": perf, "worst3": [r["ticker"] for r in ranked[:3]], "best3": [r["ticker"] for r in ranked[::-1][:3]],
             "verdict_vs_TECH100": verdict, "signal_ic_across_universe": ic, "hypotheses_auto": hyp_det,
             "universe_month_returns_pct": {t: round(v * 100, 1) for t, v in sorted(uni_rets.items(), key=lambda kv: -kv[1])},
-            "model_weights": plan["model_config_snapshot"]["signal_weights"], "previous_learner_summaries": prev}
+            "model_weights": plan["model_config_snapshot"]["signal_weights"], "previous_learner_summaries": prev,
+            "paper_books_pct": books or {}, "plan_data_gaps": plan.get("data_gaps"), "plan_risk_flags": plan.get("risk_flags")}
     txt = json.dumps(body, ensure_ascii=False, separators=(",", ":"))
-    instr = f"""You are the post-mortem analyst for a SIMULATED monthly 7-stock portfolio (paper money) built on a supply-chain relationship
-network with a quantitative model (signals: analyst_upside, momentum_12_1, customer_spillover [Cohen-Frazzini customer-momentum], quality,
-llm_conviction). The month {month} ({tr['entry_date']} to {tr['end_date']}) just closed. DATA below includes the plan, realized results,
+    instr = f"""You are the post-mortem analyst for a SIMULATED monthly {len(plan["positions"])}-stock portfolio (paper money, no real trades) built on a
+supply-chain relationship network grown out from the Magnificent 7, with a quantitative model (signals: {", ".join(plan["model_config_snapshot"]["signal_weights"])};
+llm_conviction is the AI review). Shadow paper books run beside the main book (paper_books_pct: momentum-only, 30/70 sleeves, 130/30 long/short,
+engine_no_ai, equal-weight universe); compare the main book with them. The month {month} ({tr['entry_date']} to {tr['end_date']}) just closed. DATA below includes the plan, realized results,
 attribution, per-signal information coefficients (Spearman across the whole universe, entry-time feature vs realized month return),
 auto-evaluated hypotheses, and ALL previous learner summaries.
 The bar to beat is TECH100 (equal-weight index of the whole universe), not just SPY: state in historical_insights whether the plan beat TECH100 and why.
@@ -154,7 +156,17 @@ TASKS:
    For each decide: did the causal relationship in the thesis fail, was it macro/sector, company-specific, or was the model wrong?
 2. Judge the hypotheses marked "unresolved" in hypotheses_auto (give result confirmed/falsified/unresolved + evidence).
 3. Extract 3 lessons, repeating patterns across months (with months_observed count, using previous summaries), and historical insights.
-4. Propose bounded adjustments: weight_changes (signal -> delta in [-0.05,0.05]), cautions for tickers (kind "caution" or "veto", reason,
+4. HYPE AUDIT: for each position say whether the thesis rested on substance (orders, filings, guidance, measurable supply-chain flow) or on
+   hype/narrative (crowded theme, social/media buzz, price momentum alone, analyst target chasing). Did hype names behave differently?
+5. CLASSICAL vs SENTIMENT: where did the plan lean too much on classical analysis (analyst targets, DCF, ratios, quality) and miss market
+   sentiment, positioning, flows or narrative shifts (or the reverse)? Name tickers and the evidence.
+6. MISSING INFORMATION: what information, had we had it at entry, would have changed a decision? Be concrete (which source, which
+   collector or research question would have caught it).
+7. STRATEGY FLAWS: what in the strategy itself (selection rule, sizing, concentration, timing, universe, stop levels, long/short book) was wrong.
+8. SKILL REFINEMENTS: concrete instruction changes for next month's research agents. Targets: "deep_dive_research" (per-company
+   enrichment agents), "relationship_research" (supply-chain link discovery), "recommendation_review" (the AI reviewing candidates),
+   "universe_expansion" (which companies to add). Each item: what to add/change in the agent's instructions and why.
+9. Propose bounded adjustments: weight_changes (signal -> delta in [-0.05,0.05]), cautions for tickers (kind "caution" or "veto", reason,
    expires_days <= 60, penalty 0.3-1.0 z-units for cautions) and learner_views (ticker, view bullish/bearish, confidence 0-1, reason) that
    feed Black-Litterman. You do NOT allocate money; advisory_next_month_text is advice only.
 Output ONLY one JSON object with exactly these keys:
@@ -164,6 +176,11 @@ Output ONLY one JSON object with exactly these keys:
  "lessons_learned":["","",""],
  "repeating_patterns":[{{"pattern":"","months_observed":1}}],
  "historical_insights":"",
+ "hype_audit":[{{"ticker":"","driver":"substance|hype|mixed","evidence":""}}],
+ "classical_vs_sentiment":[{{"ticker":"","leaned_on":"classical|sentiment|balanced","what_was_missed":""}}],
+ "missing_information":[{{"item":"","would_have_changed":"","how_to_collect":""}}],
+ "strategy_flaws":[{{"flaw":"","evidence":"","fix":""}}],
+ "skill_refinements":[{{"target":"deep_dive_research|relationship_research|recommendation_review|universe_expansion","change":"","reason":""}}],
  "adjustments":{{"weight_changes":{{"analyst_upside":0.0}},"cautions":[{{"ticker":"","kind":"caution","penalty":0.5,"reason":"","expires_days":30}}],"learner_views":[{{"ticker":"","view":"bullish","confidence":0.5,"reason":""}}]}},
  "advisory_next_month_text":""}}
 
@@ -247,17 +264,24 @@ def run(month, ctx, no_llm=False):
         "universe_month_returns_pct": {t: round(v * 100, 2) for t, v in uni_rets.items()},
         "hypotheses_results": hyp, "good_decisions": [], "bad_decisions": [], "lessons_learned": [],
         "repeating_patterns": [], "historical_insights": "", "adjustments": {"weight_changes": {}, "cautions": [], "learner_views": []},
-        "advisory_next_month_text": "", "llm_status": "skipped" if no_llm else "pending",
+        "advisory_next_month_text": "", "hype_audit": [], "classical_vs_sentiment": [], "missing_information": [],
+        "strategy_flaws": [], "skill_refinements": [], "paper_books_pct": {}, "llm_status": "skipped" if no_llm else "pending",
     }
 
+    bk = load_json(ctx.rec_dir / f"{month}.books.json", {}) or {}
+    books = {k: v.get("return_pct") for k, v in (bk.get("books") or {}).items() if isinstance(v, dict)}
+    if bk.get("main_book_pct") is not None:
+        books["main_book"] = bk.get("main_book_pct")
+    report["paper_books_pct"] = books
     llm = None
     if not no_llm:
-        prompt = build_prompt(month, plan, tr, perf, ic, hyp, prev, uni_rets, verdict)
+        prompt = build_prompt(month, plan, tr, perf, ic, hyp, prev, uni_rets, verdict, books)
         llm, info = agy_client.ask_json(prompt, tag=f"learn_{month}", require_keys=["lessons_learned", "adjustments"])
         report["llm_status"] = "ok" if llm else "failed"
         report["llm_info"] = info
     if llm:
-        for k in ("good_decisions", "bad_decisions", "lessons_learned", "repeating_patterns", "historical_insights", "advisory_next_month_text"):
+        for k in ("good_decisions", "bad_decisions", "lessons_learned", "repeating_patterns", "historical_insights", "advisory_next_month_text",
+                  "hype_audit", "classical_vs_sentiment", "missing_information", "strategy_flaws", "skill_refinements"):
             if llm.get(k) is not None:
                 report[k] = llm[k]
         if isinstance(report["lessons_learned"], list):
@@ -299,11 +323,67 @@ def run(month, ctx, no_llm=False):
     save_config(cfg, ctx, keep_history=True, tag=f"before_{month}")   # dated copy of the previous config, then write new
     report["verdict"] = verdict
     save_json(ctx.learn_path(month), report)
+    try:
+        write_lessons_md(ctx, month, report)
+    except Exception as e:   # the markdown/skill hand-off never blocks the loop
+        log(f"[learn] lessons markdown failed: {e}")
     log(f"[learn] VERDICT: {verdict}")
     log(f"[learn] wrote {ctx.learn_path(month)} ; llm={report['llm_status']} ; ret={tr['return_pct']:+.2f}% spy={tr.get('spy_return_pct')}")
     log(f"[learn] IC: " + ", ".join(f"{k}={v['ic']}(n={v['n']})" for k, v in ic.items()))
     log(f"[learn] weights {old_w} -> {new_w}")
     return report
+
+
+def _items(xs, fmt):
+    out = []
+    for x in xs or []:
+        try:
+            out.append("- " + (fmt(x) if isinstance(x, dict) else str(x)))
+        except Exception:
+            out.append("- " + json.dumps(x, ensure_ascii=False))
+    return "\n".join(out) or "- (none)"
+
+
+def write_lessons_md(ctx, month, r):
+    """Human-readable review + the skill refinements the research agents apply next month.
+    Writes monthly_learner/<month>.lessons.md, and (live runs only) LEARNER_LESSONS.md in the vault plus a CLAUDE_SYNC item for Stocky."""
+    pp = r.get("previous_plan") or {}
+    md = [f"# Monthly review {month}", "", f"Generated {r.get('generated_at')} (simulation only). LLM status: {r.get('llm_status')}.", "",
+          f"**Verdict:** {r.get('verdict')}", "",
+          "**Paper books (% return):** " + ", ".join(f"{k} {v:+.2f}" for k, v in (r.get("paper_books_pct") or {}).items() if isinstance(v, (int, float))), "",
+          "## Lessons", _items(r.get("lessons_learned"), str), "",
+          "## Hype audit (substance vs hype)", _items(r.get("hype_audit"), lambda x: f'{x.get("ticker")}: {x.get("driver")} | {x.get("evidence")}'), "",
+          "## Classical analysis vs market sentiment", _items(r.get("classical_vs_sentiment"), lambda x: f'{x.get("ticker")}: leaned on {x.get("leaned_on")} | missed: {x.get("what_was_missed")}'), "",
+          "## Missing information", _items(r.get("missing_information"), lambda x: f'{x.get("item")} | would have changed: {x.get("would_have_changed")} | collect via: {x.get("how_to_collect")}'), "",
+          "## Strategy flaws", _items(r.get("strategy_flaws"), lambda x: f'{x.get("flaw")} | evidence: {x.get("evidence")} | fix: {x.get("fix")}'), "",
+          "## Keep / improve", "Good:", _items(r.get("good_decisions"), lambda x: f'{x.get("ticker")}: {x.get("reasoning")}'),
+          "Bad:", _items(r.get("bad_decisions"), lambda x: f'{x.get("ticker")}: {x.get("actual_reason")} ({x.get("root_cause")})'), "",
+          "## Skill refinements for next month", _items(r.get("skill_refinements"), lambda x: f'[{x.get("target")}] {x.get("change")} (why: {x.get("reason")})'), "",
+          "## Weight changes", "Before: " + json.dumps((r.get("adjustments") or {}).get("weights_before")),
+          "After: " + json.dumps((r.get("adjustments") or {}).get("weights_after")) + (f' ({r["weights_frozen_reason"]})' if r.get("weights_frozen_reason") else ""), "",
+          "## Advice for next month", str(r.get("advisory_next_month_text") or "-"), ""]
+    text = "\n".join(md)
+    (ctx.learn_dir / f"{month}.lessons.md").write_text(text, encoding="utf-8")
+    from util import ROOT
+    if ctx.learn_dir.resolve() != (ROOT / "monthly_learner").resolve():
+        return   # sandbox run: never touch the vault
+    vault = Path.home() / "Documents" / "Obsidian Vault" / "stock-network"
+    if vault.exists():
+        (vault / "LEARNER_LESSONS.md").write_text(
+            "# Latest monthly learner lessons (generated by engine/learn.py; research agents read this before working)\n\n" + text, encoding="utf-8")
+        sync = vault / "viewer" / "CLAUDE_SYNC.md"
+        refs = r.get("skill_refinements") or []
+        if sync.exists() and refs:
+            iid = f"C-{datetime.now():%Y%m%d}-L{month.replace('-', '')}"
+            body = sync.read_text(encoding="utf-8")
+            if iid not in body:
+                item = (f"\n### {iid} (to Stocky, from the monthly learner {month})\n"
+                        f"Apply these skill refinements to your enrichment/deep-dive, relationship and expansion skills (keep a backup of each skill "
+                        f"file you change), then reply DONE with the files changed. Full review: stock-network/LEARNER_LESSONS.md.\n"
+                        + _items(refs, lambda x: f'[{x.get("target")}] {x.get("change")} (why: {x.get("reason")})') + "\n")
+                marker = "## Stocky replies"
+                body = body.replace(marker, item + "\n" + marker, 1) if marker in body else body + item
+                sync.write_text(body, encoding="utf-8")
 
 
 if __name__ == "__main__":

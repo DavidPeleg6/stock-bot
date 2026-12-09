@@ -1,0 +1,50 @@
+{
+  "ticker": "ROST",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TJX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest off-price rival; competes on brand-name discounts.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TJX raises comps above Ross, then Ross traffic share declines within 2 quarters.",
+      "source": "Reuters; Ross 10-K filed 2026-03-31 (competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BURL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Off-price competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Burlington expands store count in Ross markets, then Ross comps slow within 3 quarters.",
+      "source": "Reuters; Ross 10-K filed 2026-03-31",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Online marketplace expanding discount offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon boosts apparel discounts, then Ross value traffic erodes within 4 quarters.",
+      "source": "Reuters; Ross 10-K filed 2026-03-31",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Ross buys from a large network of merchandise vendors and closeouts; no vendor concentration disclosed in excerpt. Shein (private) cited as competitor.",
+  "key_risks": [
+    "Tariffs",
+    "Closeout supply",
+    "Low-income consumer health",
+    "Wage inflation"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

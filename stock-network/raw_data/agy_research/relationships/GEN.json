@@ -1,0 +1,60 @@
+{
+  "ticker": "GEN",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Engine by Gen integrated into Microsoft Copilot, MSN and Bing (Apr 2026); Microsoft also named as platform competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Copilot expands Engine placements, then Gen financial marketplace revenue grows within 4 quarters.",
+      "source": "Gen Digital press release 2026-04-27; Gen 10-K filed 2026-05-21",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple named among platform/ecosystem providers competing in cyber safety.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple bundles stronger identity protection, then Gen consumer subscriber growth slows within 4 quarters.",
+      "source": "Gen 10-K filed 2026-05-21",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google named among platform/ecosystem competitors in cyber safety.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google adds free scam protection to Android, then Gen paid customer net adds slow within 4 quarters.",
+      "source": "Gen 10-K filed 2026-05-21",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EFX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expanded partnership (Feb 2026): Equifax differentiated data supports identity protection and financial wellness products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equifax data terms worsen, then Gen identity-protection margins fall within 4 quarters.",
+      "source": "Equifax press release 2026-02-04",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "~500 million users incl. 79 million paid customers; 650+ channel partners and 600+ product providers in Engine by Gen (10-K filed 2026-05-21). MoneyLion (~$1B cash deal announced Dec 2024) now part of Gen.",
+  "key_risks": [
+    "Platform providers bundling security",
+    "Gen AI scams raise threat levels",
+    "Partner channel dependence (telecom, retailers, app stores)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

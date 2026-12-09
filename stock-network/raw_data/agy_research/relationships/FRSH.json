@@ -1,0 +1,116 @@
+{
+ "ticker": "FRSH",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "AMZN",
+   "direction": "buys_from",
+   "type": "cloud",
+   "what": "AWS provides the vast majority of Freshworks' cloud hosting under a long-term commercial agreement; transition would be costly.",
+   "revenue_exposure": "unknown",
+   "strength": "critical",
+   "hypothesis": "If AWS suffers a prolonged multi-region outage, then Freshworks discloses SLA credits or customer churn within 2 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Risk Factors: AWS)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "NOW",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "NOW is a named competitor in Freshworks' employee experience (ITSM) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If NOW cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "CRM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "CRM is a named competitor in Freshworks' customer experience (service suites and CRM) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If CRM cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "TEAM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "TEAM is a named competitor in Freshworks' ITSM/modern cloud (Atlassian) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If TEAM cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "ORCL",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "ORCL is a named competitor in Freshworks' customer experience (legacy vendors) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If ORCL cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SAP",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "SAP is a named competitor in Freshworks' customer experience (legacy vendors) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If SAP cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "HUBS",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "HUBS is a named competitor in Freshworks' CRM market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If HUBS cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "MSFT",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "MSFT is a named competitor in Freshworks' CRM (Dynamics) market.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If MSFT cuts prices or launches a competing AI offering, then Freshworks reports slower new-customer growth or margin pressure within 4 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Item 1 Competition)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "GOOGL",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Google Business Messages/Google search and Google Play are distribution and channel dependencies for Freshworks products.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Google changes search ranking or Play terms, then Freshworks' free-trial sign-ups fall within 2 quarters.",
+   "source": "Freshworks FY2025 10-K filed 2026-02-26 (Risk Factors: search engines, app marketplaces)",
+   "confidence": "medium"
+  }
+ ],
+ "customer_concentration_note": "Broad SMB/mid-market base; ~31% of customers buy 2+ products (45% of ARR) at Dec 31 2025; 24,762 customers >$5k ARR. No customer >10%. Private competitors: Zendesk, Intercom, HubSpot(competes; tracked above), BMC, Ivanti, Sage.",
+ "key_risks": [
+  "AWS concentration",
+  "Competition from larger suites bundling AI agents",
+  "Agentic AI could compress per-seat pricing",
+  "Dependence on Google search for acquisition"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T06:39:09.353409+00:00"
+ }
+}

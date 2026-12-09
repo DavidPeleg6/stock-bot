@@ -1,0 +1,39 @@
+{
+  "ticker": "SHECY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Silicon wafers and EUV photoresist to leading foundries; TSMC is the largest likely customer but Shin-Etsu does not name customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If advanced-node wafer starts decline, then Shin-Etsu semiconductor silicon sales decline within 3 quarters.",
+      "source": "Nikkei/36Kr report (Shin-Etsu #1 in silicon wafers, 26.3% share); Evertiq; Envalith 2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SUOPY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SUMCO is Shin-Etsu's primary silicon wafer rival; both said customers hold wafer inventory (2024 Digitimes).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SUMCO announces 300mm price cuts, then Shin-Etsu wafer margins compress within 2 quarters.",
+      "source": "Digitimes 2024 (stale); Nikkei/36Kr via web search",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No SEC filing available; customer names not disclosed. Shin-Etsu ranked first in silicon wafers (26.3% share per Nikkei via 36Kr). Isesaki photoresist plant (150,000 m2) began operating in FY2026.",
+  "key_risks": [
+    "Wafer inventory digestion",
+    "PVC/chemicals cycle (not semiconductor)",
+    "Yen",
+    "Thin sourced data"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

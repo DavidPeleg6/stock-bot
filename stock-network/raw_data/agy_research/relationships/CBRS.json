@@ -1,0 +1,72 @@
+{
+  "ticker": "CBRS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS pairing: Trainium for prefill and Cerebras CS-3 for decode; Bedrock access expected mid-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cerebras on Bedrock goes GA, then Cerebras cloud revenue accelerates within 2 quarters.",
+      "source": "TechCrunch/Register 2026 coverage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nvidia is the dominant AI accelerator competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nvidia ships lower-cost inference parts, then Cerebras pricing power erodes within 4 quarters.",
+      "source": "Cerebras IPO coverage (Nasdaq CBRS listing May 2026; no 10-K/20-F on EDGAR in tool); VentureBeat/Morningstar/Register May 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AMD Instinct competes for inference/training budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMD wins OpenAI inference capacity, then Cerebras backlog growth slows within 3 quarters.",
+      "source": "Cerebras IPO coverage (Nasdaq CBRS listing May 2026; no 10-K/20-F on EDGAR in tool); VentureBeat/Morningstar/Register May 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates Cerebras's wafer-scale engine.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TSMC cuts advanced-node capacity allocation, then Cerebras shipments fall within 2 quarters.",
+      "source": "Cerebras public disclosures/IPO coverage 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadcom custom ASICs compete with Cerebras for hyperscaler inference.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscalers choose custom ASIC for inference, then Cerebras's cloud TAM shrinks within 4 quarters.",
+      "source": "Cerebras IPO coverage (Nasdaq CBRS listing May 2026; no 10-K/20-F on EDGAR in tool); VentureBeat/Morningstar/Register May 2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Reported: G42 24% of 2025 revenue (down from 87% in earlier S-1); MBZUAI 62% per Morningstar (Sacra says 78%) - sources differ. OpenAI multi-year 750MW compute agreement, >$10B (some say >$20B) reported; OpenAI advanced a $1B working capital loan Jan 2026. G42, MBZUAI and OpenAI are private/non-tradable, so listed only in this note. No EDGAR annual report available through collector.",
+  "key_risks": [
+    "Customer concentration in UAE entities",
+    "OpenAI contract execution and financing dependency",
+    "Single-foundry dependency on TSMC",
+    "Nvidia competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:09"
+  }
+}

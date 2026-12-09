@@ -1,0 +1,51 @@
+{
+  "ticker": "FCEL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "PKX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "POSCO Energy (subsidiary of POSCO Holdings, ADR PKX) holds a limited non-exclusive license post settlement for module replacement to its existing long-term service customers in Korea.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If POSCO Energy module-replacement orders for Korean LTSA fleet are placed, then FCEL license/module revenue rises within 4 quarters.",
+      "source": "FCEL 10-K filed 2025-12-18 (Business: customers/competition/licensing) (IP/licensing; Settlement Agreement)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "ExxonMobil carbon-capture collaboration/licensing history with FCEL carbonate platform; EMTEC (ExxonMobil affiliate) license is named in filing as a $10M license with joint development agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ExxonMobil EMTEC advances carbonate carbon-capture pilot to commercial scale, then FCEL licensing/JDA revenue is recognized within 4 quarters.",
+      "source": "FCEL 10-K filed 2025-12-18 (Business: customers/competition/licensing) (EMTEC License Agreement, 2019-06; Joint Development Agreement 2019-11)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bloom Energy (solid-oxide fuel cells) is the main listed competitor for data-center and microgrid power wins.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bloom Energy announces another multi-hundred-MW data-center award, then FCEL shares/pipeline sentiment weakens or FCEL pipeline conversion lags within 2 quarters.",
+      "source": "Nasdaq/Zacks 2026 FCEL vs Bloom coverage; FCEL 10-K 2025-12-18 (competitive bidding vs other technologies)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Largest customers per 10-K are utilities/IPPs: UIL Holdings (Avangrid/Iberdrola), LIPA, Southern California Edison, E.ON Connecting Energies, and Korean operators KOSPO, Noeul Green Energy, Gyeonggi Green Energy (O&M). Percentages not captured in excerpts. Private/non-US: E.ON, KOSPO, LIPA, SCE (EIX is public but not confirmed as direct 10-K tie).",
+  "key_risks": [
+    "Lumpy backlog and lack of FY2026 guidance",
+    "Limited qualified suppliers; nickel/stainless steel inputs",
+    "Reliance on competitive bidding",
+    "Dependence on POSCO/EMTEC for IP protection",
+    "Federal incentive changes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "ticker": "UMGNF",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Jan 2026 partnership extending Nvidia Music Flamingo model for music discovery and an artist incubator; UMG's MAML trained on Nvidia infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the UMG-Nvidia Music Flamingo product launches, then UMG announces a commercial fan-discovery feature within 12 months.",
+      "source": "Morningstar/Dow Jones 2026-01-06; Music Business Worldwide",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Spotify licenses UMG recorded/publishing catalog and in Oct 2025 agreed with majors on AI music products.",
+      "revenue_exposure": "unknown; streaming platforms are the majority of UMG recorded-music revenue (annual report, not retrieved)",
+      "strength": "critical",
+      "hypothesis": "If Spotify materially cuts royalty rates or UMG pulls catalog, then UMG subscription revenue growth falls within 2 quarters.",
+      "source": "Hypebeast/NPR coverage Oct 2025; UMG annual report (not retrieved)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Apple Music is a major licensed streaming distributor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple raises Apple Music prices, then UMG subscription revenue rises within 2 quarters.",
+      "source": "UMG annual report (not retrieved); industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Amazon Music is a major licensed streaming distributor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Music cuts tiers, then UMG streaming revenue growth slows within 2 quarters.",
+      "source": "UMG annual report (not retrieved); industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "YouTube is a major licensed video/music distributor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If YouTube Music subscriber growth slows, then UMG streaming revenue growth slows within 2 quarters.",
+      "source": "UMG annual report (not retrieved); industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WMG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Warner Music Group competes in recorded music and publishing; WMG also signed AI licensing deals with Udio and Stability.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WMG gains share in recorded music, then UMG's market share declines within 4 quarters.",
+      "source": "Music Week (Warner-Udio deal); UMG annual report (not retrieved)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sony Music competes in recorded music and publishing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony Music wins key catalogs, then UMG share dips within 4 quarters.",
+      "source": "Industry knowledge; UMG annual report (not retrieved)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TME",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Tencent Music licenses UMG catalog in China.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TME fails to renew a UMG license, then UMG's China streaming revenue declines within 2 quarters.",
+      "source": "Industry knowledge; no filing retrieved",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "UMG (Amsterdam-listed; OTC UMGNF) is not an SEC filer; no concentration data from an annual report retrieved. Private counterparties: Udio (settled and licensed AI platform, Oct 2025) and Stability AI (strategic alliance, Oct 2025).",
+  "key_risks": [
+    "AI-generated music dilutes catalog value",
+    "Streaming platform bargaining power",
+    "Royalty-rate and regulatory changes",
+    "No filing verified"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

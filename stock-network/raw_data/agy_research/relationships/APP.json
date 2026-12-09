@@ -1,0 +1,94 @@
+{
+  "ticker": "APP",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta named competitor for ad dollars; also bids on MAX inventory and may bid on no-ID traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta bids on MAX no-ID inventory at scale, then AppLovin take rate or publisher yield changes within 2 quarters.",
+      "source": "AppLovin FY2025 10-K (filed 2026-02) (Competition; Q4 2025 earnings call)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google named competitor; also provides Android platform and ad stack.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google changes Play/Android privacy rules, then AppLovin targeting efficiency falls within 2 quarters.",
+      "source": "AppLovin FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon named competitor in advertising.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon expands off-platform e-commerce ads, then AppLovin e-commerce advertiser share growth slows within 3 quarters.",
+      "source": "AppLovin FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "U",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Unity named competitor in mediation and ad networks; AppLovin gained share per 2026 channel checks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Unity ships a competitive bidding/ML update, then AppLovin gaming ad share declines within 3 quarters.",
+      "source": "AppLovin FY2025 10-K (filed 2026-02) (Competition); AppLovin/Unity coverage 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AppLovin Shopify integration (one-click catalog sync) feeds e-commerce advertisers into AXON.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify merchant adoption of AppLovin ads exceeds plan, then AppLovin e-commerce advertiser count rises within 3 quarters.",
+      "source": "Zacks / AppLovin 2026 e-commerce coverage; Jefferies Q2 2026 survey (AppLovin 11.1% of e-commerce budgets)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Apple iOS privacy policy (ATT) governs targeting signals and distribution on iOS apps; platform dependence risk.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple tightens ATT or device-identifier rules, then AppLovin iOS ad performance falls within 2 quarters.",
+      "source": "AppLovin FY2025 10-K (filed 2026-02) (Risk factors: platform changes)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Social/ad platforms compete for performance advertiser budgets (Jefferies survey notes TikTok, Meta, Google share shifts).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Pinterest improves performance ads, then AppLovin e-commerce spend growth slows within 4 quarters.",
+      "source": "Jefferies survey, Q2 2026",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Highly diversified advertiser base; no customer concentration disclosed; AppLovin does not break out e-commerce revenue. Several competitors (Meta, Google, Amazon, Unity) are also partners/clients per 10-K.",
+  "key_risks": [
+    "Platform dependency on Apple and Google",
+    "Privacy regulation and ATT changes",
+    "Meta and Google AI-driven ad competition",
+    "Short-seller/regulatory scrutiny and stock volatility"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

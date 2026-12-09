@@ -1,0 +1,50 @@
+{
+  "ticker": "Q",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Samsung Electronics is Qnity's largest customer, mostly in Semiconductor Technologies segment.",
+      "revenue_exposure": "11% of Q net sales FY2025 (12% in 2024 and 2023)",
+      "strength": "critical",
+      "hypothesis": "If Samsung cuts memory/foundry wafer starts, then Qnity Semiconductor Technologies sales fall within 2 quarters.",
+      "source": "Qnity 10-K filed 2026-02-26 (customer concentration note)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TSMC is Qnity's second largest customer, mostly Semiconductor Technologies (CMP, materials).",
+      "revenue_exposure": "8% of Q net sales FY2025 (7% 2024, 6% 2023)",
+      "strength": "critical",
+      "hypothesis": "If TSMC advanced node capex rises, then Qnity semiconductor materials sales grow within 2 quarters.",
+      "source": "Qnity 10-K filed 2026-02-26",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DD",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Former parent DuPont: Intellectual Property Cross-License Agreement; DuPont controls enforcement of certain licensed patents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DuPont declines to enforce licensed IP, then Qnity competitive exposure rises within 4 quarters.",
+      "source": "Qnity 10-K filed 2026-02-26 (risk factors)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Qnity Electronics (Q) confirmed as the DuPont electronics spin-off (separation Nov 1, 2025). Top 10 customers 34% of net sales; Samsung 11%, TSMC 8%, remaining top 10 15%. No supplier >10% of raw material spend. Top-10 customer relationship averages >30 years; contracts lack long-term purchase commitments. SK hynix (no US ADR) signed a long-term CMP pad supply agreement in 2026 (DQ India).",
+  "key_risks": [
+    "Customer concentration in Samsung and TSMC",
+    "No long-term purchase commitments",
+    "DuPont IP dependence",
+    "Semiconductor cycle exposure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:01"
+  }
+}

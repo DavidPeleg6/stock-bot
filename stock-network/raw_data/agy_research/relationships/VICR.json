@@ -1,0 +1,61 @@
+{
+  "ticker": "VICR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Vicor Factorized Power / vertical power delivery modules feed AI accelerator power; Advanced Products revenue derives from one or a limited number of customers (10-K); NVIDIA not named in filing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA moves to next-gen GPU boards using 48V/VPD modules, then Vicor Advanced Products revenue rises within 3 quarters.",
+      "source": "Vicor 10-K (Advanced Products concentration); customer identity from market commentary, not named in filing",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large IDMs with ICs and power modules compete with Advanced Products (10-K names classes of competitors, not Infineon); Infineon is a leading AI-server power module vendor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infineon wins a lead hyperscaler vertical-power design, then Vicor Advanced Products bookings fall within 4 quarters.",
+      "source": "Vicor FY2025 10-K (filed 2026-02) (Competition: IDMs and fabless power vendors); Infineon named by inference",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Avnet is one of four authorized stocking distributors for Vicor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Avnet cuts Vicor inventory, then Brick Products revenue dips within 2 quarters.",
+      "source": "Vicor FY2025 10-K (filed 2026-02) (Business: sales channels)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Arrow Electronics is an authorized stocking distributor for Vicor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Arrow reduces Vicor stocking, then Brick Products revenue dips within 2 quarters.",
+      "source": "Vicor FY2025 10-K (filed 2026-02) (Business: sales channels)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Majority of Advanced Products revenue comes from one or a limited number of customers, direct, via contract manufacturers, or royalties (10-K). Named licensing/enforcement targets: Delta Electronics (private/foreign, liable for pre-2027 damages per Nov 2026 release). China/HK ~11% of net revenue.",
+  "key_risks": [
+    "Advanced Products customer concentration",
+    "Dependence on VPD IP litigation/ITC outcomes",
+    "Turns business volatility",
+    "Larger IDM competitors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

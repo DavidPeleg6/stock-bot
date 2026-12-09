@@ -1,0 +1,105 @@
+{
+ "ticker": "CGEMY",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "ACN",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Accenture is the leading global IT services rival.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Accenture wins a large GenAI transformation deal cohort at Capgemini clients, then Capgemini organic growth falls below 2% within 4 quarters.",
+   "source": "Analyst knowledge; CGEMY has no SEC filing (ADR)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "CTSH",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Cognizant competes in IT services and digital engineering.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Cognizant outgrows Capgemini organically for 2 quarters, then Capgemini North America revenue growth lags within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "INFY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Infosys competes in applications and cloud services.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Infosys wins large vendor-consolidation deals, then Capgemini bookings decline within 3 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "WIT",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Wipro competes in IT services.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Wipro reduces pricing >5%, then Capgemini offshore deal margins narrow within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MSFT",
+   "direction": "partners_with",
+   "type": "cloud",
+   "what": "Microsoft is named among Capgemini's strategic partnerships.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Microsoft cuts partner incentives, then Capgemini Azure-related revenue growth slows within 4 quarters.",
+   "source": "Capgemini press releases 2025-07-07 and 2025-10-17 (25 strategic partnerships incl. Microsoft)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "GOOGL",
+   "direction": "partners_with",
+   "type": "cloud",
+   "what": "Google Cloud is named among Capgemini's strategic partnerships.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Google Cloud expands GenAI partner programmes, then Capgemini Google-related bookings rise within 4 quarters.",
+   "source": "Capgemini press releases 2025-07-07 and 2025-10-17",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "AMZN",
+   "direction": "partners_with",
+   "type": "cloud",
+   "what": "AWS is named among Capgemini's strategic partnerships.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If AWS migration spend slows, then Capgemini cloud revenue growth slows within 4 quarters.",
+   "source": "Capgemini press releases 2025-07-07 and 2025-10-17",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "NVIDIA is named among Capgemini's strategic partnerships for AI.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Nvidia AI enterprise adoption rises, then Capgemini AI engineering revenue grows within 4 quarters.",
+   "source": "Capgemini press releases 2025-07-07 and 2025-10-17",
+   "confidence": "high"
+  }
+ ],
+ "customer_concentration_note": "Capgemini acquired WNS (US$3.3bn, US$76.50/share; consolidated from 2025-10-17), adding agentic AI-powered operations; WNS was NYSE-listed and is no longer tradable. Customer data not in a US filing; none disclosed above 10%.",
+ "key_risks": [
+  "GenAI deflation of IT services pricing",
+  "Integration of WNS",
+  "EUR/USD and INR exposure",
+  "Weak European demand"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

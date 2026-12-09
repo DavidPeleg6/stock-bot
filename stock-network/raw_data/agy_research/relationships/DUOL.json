@@ -1,0 +1,72 @@
+{
+  "ticker": "DUOL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Apple App Store distribution and in-app payments; 62% of Duolingo revenue and 61% of bookings in 2025 came via App Store, with 15-30% fees.",
+      "revenue_exposure": "62% of DUOL revenue via Apple App Store (FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple raises App Store commission or restricts external payments, then Duolingo gross margin falls within 2 quarters.",
+      "source": "Duolingo FY2025 10-K filed 2026-02-27 (Risk Factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Google Play distribution; 20% of revenue and 21% of bookings in 2025.",
+      "revenue_exposure": "20% of DUOL revenue via Google Play (FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Google Play fee rules change, then Duolingo payments cost shifts within 2 quarters.",
+      "source": "Duolingo FY2025 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud named as a third-party hosting provider.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud has a major outage, then Duolingo service availability drops within the same quarter.",
+      "source": "Duolingo FY2025 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS named as primary hosting provider for operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a major regional outage, then Duolingo DAU engagement dips within the same quarter.",
+      "source": "Duolingo FY2025 10-K filed 2026-02-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Translate added Gemini-powered language practice; AI assistants pressure Duolingo.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google rolls out Gemini language tutoring broadly, then Duolingo DAU growth falls below ~20% within 4 quarters.",
+      "source": "Fortune 2025-08-27; Duolingo Q4 2025 call; Duolingo FY2025 10-K (competition from established tech companies)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Revenue concentrated in two app stores (Apple 62%, Google 20%). Stripe is a top payment processor (private). OpenAI is an AI vendor (private).",
+  "key_risks": [
+    "App store fee and policy changes",
+    "AI assistants substituting for language apps",
+    "Engagement dependence on gamification",
+    "Top-3 payment processors (Apple, Google, Stripe) account for ~62% of processing"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

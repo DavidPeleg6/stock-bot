@@ -1,0 +1,94 @@
+{
+  "ticker": "BAH",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large defense contractors providing technology services are named competitor class in 10-K; Lockheed Martin an example (names not in excerpt).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lockheed wins a >USD 1B IT services recompete from Army, then BAH defense revenue growth slows within 4 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition: large defense contractors)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Accenture Federal Services/large global technology providers named as class of competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture wins a major VA modernization task order, then BAH civil revenue declines within 2 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition: large global technology providers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Palantir is a large enterprise software company selling to the same defense/intel customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir lands an Army enterprise agreement above USD 5B, then BAH analytic services share falls within 4 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition: large enterprise software companies)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LDOS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Leidos is a government IT contractor class competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Leidos wins a top IDIQ vehicle recompete currently held by BAH, then BAH top-vehicle share (17%) falls within 4 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition: government contractors)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CACI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CACI is a government IT contractor competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CACI wins more national-security cyber awards, then BAH defense growth lags guidance within 4 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SAIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Science Applications International is a government IT contractor competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAIC wins civil modernization contracts, then BAH civil revenue declines further within 2 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM is a large global technology provider competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If IBM wins federal AI platform awards, then BAH AI revenue share falls within 4 quarters.",
+      "source": "Booz Allen FY2026 10-K filed 2026-05-22 (Competition)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Dept of Veterans Affairs = 10% of FY2026 revenue; top IDIQ vehicle ~17%; largest task order ~4%; ~84% revenue from IDIQ task orders; 5,026 contracts (FY2026 10-K filed 2026-05-22). Primary customer is the US government (not tradable). Revenue fell ~6.4% to ~USD 11.2B in FY2026; FY2027 guide USD 11.2-11.7B (earnings release 2026-05-22). Partner search for Palantir/Anthropic exhausted web-search budget; not verified.",
+  "key_risks": [
+    "US federal civil budget cuts and contract reductions",
+    "Government shutdown / appropriations delays",
+    "Recompete losses",
+    "Competition from AI-native software vendors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

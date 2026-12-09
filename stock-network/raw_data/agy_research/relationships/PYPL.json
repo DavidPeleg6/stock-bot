@@ -1,0 +1,94 @@
+{
+ "ticker": "PYPL",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "V",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Visa competes in payments networks and tokenised agentic commerce.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Visa Intelligent Commerce captures a larger share of AI-agent checkouts, then PayPal branded checkout volume growth falls below 5% within 4 quarters.",
+   "source": "TechCrunch/CBS coverage 2025-10-28 (competition for AI deals); PayPal 10-K filed 2026-02-03",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "MA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Mastercard Agent Pay competes with PayPal in agentic commerce.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Mastercard Agent Pay announces major merchant coverage, then PayPal agentic checkout adoption lags within 4 quarters.",
+   "source": "TechCrunch 2025-10-28; PayPal 10-K filed 2026-02-03",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "XYZ",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Block (Cash App/Square) competes with Venmo and merchant processing.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Cash App active users outgrow Venmo for 2 quarters, then Venmo monetisation growth underperforms within 4 quarters.",
+   "source": "PayPal 10-K filed 2026-02-03 (broad competition); analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "ADYEY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Adyen competes in enterprise unbranded processing (Braintree).",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Adyen wins a top-10 PayPal Braintree merchant, then PayPal transaction margin dollars decline within 4 quarters.",
+   "source": "PayPal 10-K filed 2026-02-03; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "GOOGL",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "PayPal adopted Google's Agent Payments Protocol (Sept 2025) for integration in Google products.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Google launches agent checkout with PayPal as a wallet, then PayPal reports AP2-driven volume within 4 quarters.",
+   "source": "Coverage of PayPal/Google announcement Sept 2025 (techcrunch.com)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "AAPL",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Apple Pay competes with PayPal at checkout; Apple Card shift to Chase is separate.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Apple Pay share of online checkout rises 2 pts, then PayPal branded checkout growth slows within 4 quarters.",
+   "source": "PayPal 10-K filed 2026-02-03; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "AMZN",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Amazon Pay competes in wallets/checkout.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Amazon Pay expands to more third-party merchants, then PayPal checkout share declines within 4 quarters.",
+   "source": "PayPal 10-K filed 2026-02-03; analyst knowledge",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "No customer accounted for more than 10% of net revenues in 2025, 2024 or 2023, nor of net loans receivable (10-K filed 2026-02-03). Private partners: OpenAI (ChatGPT agentic checkout, Oct 2025), Perplexity (May 2025).",
+ "key_risks": [
+  "Branded checkout share loss",
+  "Agentic commerce disintermediation",
+  "Regulatory scrutiny of payments and BNPL",
+  "Credit losses on receivables"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

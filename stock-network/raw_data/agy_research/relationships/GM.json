@@ -1,0 +1,106 @@
+{
+ "ticker": "GM",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "F",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Ford is GM's primary US full-size truck/SUV competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Ford outsells GM in US full-size pickups for 2 consecutive quarters, then GM North America EBIT margin falls >50 bp within 2 quarters.",
+   "source": "General Motors 10-K filed 2026-01-27 (competition); analyst knowledge",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "TSLA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Tesla competes in US EVs.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Tesla US share rises 2 pts, then GM EV volume falls within 3 quarters.",
+   "source": "General Motors 10-K filed 2026-01-27 (EV competition)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "STLA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Stellantis competes in North American trucks and SUVs.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Stellantis reduces Ram pricing >5%, then GM truck incentives rise within 2 quarters.",
+   "source": "General Motors 10-K filed 2026-01-27; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "TM",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Toyota competes in US crossovers/hybrids.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Toyota hybrid share grows 2 pts, then GM crossover share declines within 4 quarters.",
+   "source": "General Motors 10-K filed 2026-01-27; analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "HMC",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Honda competes in US/China; GM China JV sales included on JV basis.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Honda cuts China prices >5%, then GM China JV volume falls within 3 quarters.",
+   "source": "General Motors 10-K filed 2026-01-27 (China JV disclosures)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MGA",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Magna is a major North American automotive supplier and contract assembler.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Magna reports GM program launch delays, then GM affected model output falls within 2 quarters.",
+   "source": "Analyst knowledge; no GM filing quote",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "APTV",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Aptiv supplies vehicle electrical architecture and software content.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Aptiv guides to GM volume cuts, then GM production schedules lower within 2 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Collaboration on in-vehicle compute and AI (announced 2025).",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If GM launches next-gen Nvidia-based compute platform, then Nvidia automotive revenue cites GM within 4 quarters.",
+   "source": "GM/Nvidia announcement 2025 (not re-verified)",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Customers are dealers and retail/fleet buyers; no concentration disclosed. Outside-tracking counterparties: LG Energy Solution (Ultium battery JV; extended partnership Dec 2024), LG Chem (>500,000 t cathode supply 2026-2035), Samsung SDI (GM selling 49.99% of battery JV stake) are Korean-listed, no US ticker.",
+ "key_risks": [
+  "EV demand after loss of US tax credit (Sept 2025)",
+  "Tariffs and supply chain",
+  "Battery JV restructuring",
+  "China competition",
+  "Warranty and recall costs"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

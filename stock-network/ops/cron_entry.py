@@ -189,6 +189,7 @@ elif MODE == "monthly":
     run("engine/run_monthly.py", timeout=3 * 3600)
     run("ops/build_obsidian.py", "--no-backup", timeout=1800)
     run("ops/build_report.py", timeout=600)
+    run("ops/learner_email.py", "--mark", timeout=1800)  # Claude 2026-12-09: rebuild viewer + queue email to DP after every learner run
     cur = load("monthly_recommendations/current.json") or {}
     md = ROOT / "monthly_recommendations" / f"{cur.get('month', '')}.md"
     print((md.read_text(encoding="utf-8") if md.exists() else "Monthly run finished but no report was produced.") + footer())

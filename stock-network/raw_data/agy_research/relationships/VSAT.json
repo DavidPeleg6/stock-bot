@@ -1,0 +1,39 @@
+{
+  "ticker": "VSAT",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "SATS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EchoStar/Hughes competes in consumer and enterprise broadband.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EchoStar shifts spectrum or broadband focus, then Viasat residential subscriber trends change within 4 quarters.",
+      "source": "Viasat FY2026 10-K (FYE 2026-03-31) (Competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Defense primes compete with Viasat Defense & Advanced Technologies for satcom and tactical networking awards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Space Force shifts PTS-G awards to primes, then Viasat government backlog growth slows within 4 quarters.",
+      "source": "Breaking Defense 2026-06 (PTS-G awardees: Viasat/Intelsat, Astranis, Boeing, Northrop)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "U.S. Government = ~16%, 18%, 17% of revenue in FY2026, FY2025, FY2024; no other customer >=10%. 2026 awards: PTS-G Swarm 1 (Viasat/Intelsat ~$437.7M, June 2026), SDN-B IDIQ $450M ceiling with $115M initial order (Nov 2026), USMC MECS2 $307.1M ceiling. Airline customers (Delta, American, etc.) were not confirmed by this research.",
+  "key_risks": [
+    "LEO (Starlink) competition",
+    "Satellite launch/capex and leverage",
+    "Government budget dependence",
+    "Inmarsat integration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

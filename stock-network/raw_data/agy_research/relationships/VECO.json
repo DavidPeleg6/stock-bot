@@ -1,0 +1,28 @@
+{
+  "ticker": "VECO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ACLS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Pending all-stock merger: Veeco holders receive 0.3575 Axcelis shares per share; Axcelis and Veeco holders approved 2026-02-06; awaiting China SAMR and a new HSR filing.",
+      "revenue_exposure": "n/a (merger target; Veeco is the acquired company)",
+      "strength": "critical",
+      "hypothesis": "If China's SAMR has not cleared the Axcelis-Veeco merger by 2027-03-31, then the deal closes after Q1 2027 or is renegotiated within 6 months.",
+      "source": "Veeco FY2025 10-K filed 2026-02-25 (Note 17 Merger); Axcelis/Veeco joint update 2026-11-02 (close now expected by end of Q1 2027)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "10-K customer table: Customer A = 17% of 2025 net sales (11% in 2024) and 24% of year-end receivables; Customers B-E fell below 10% in 2025. Customers not named in the filing. Semiconductor = 72% of 2025 revenue (laser annealing for leading-edge logic, DRAM repeat orders, Tier 1 foundry/logic evaluations of next-gen systems); other markets: photonics, power electronics, RF, HDD heads. Tier 1 memory/foundry customers are not named, so no universe link can be asserted.",
+  "key_risks": [
+    "Merger with Axcelis delayed or blocked (China SAMR, HSR refresh); expected close slipped to end of Q1 2027",
+    "Customer concentration (Customer A 17% of sales)",
+    "China export restrictions on laser annealing, MOCVD, MBE and other tools",
+    "Cyclical semiconductor/consumer-electronics capex"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

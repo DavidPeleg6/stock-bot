@@ -1,0 +1,94 @@
+{
+  "ticker": "EPAM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "EPAM launched AI agents on Google Cloud Marketplace (Q4 2025 earnings call).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud Marketplace agent listings drive EPAM AI-native revenue, then EPAM reports AI-native revenue above USD 105M quarterly run rate within 2 quarters.",
+      "source": "EPAM Q4 2025 earnings call (Feb 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Accenture is a global tech solutions competitor; 10-K cites global technology solutions providers and consulting firms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture cuts rates in Eastern European/Indian delivery, then EPAM pricing pressure shows in realized rates within 2 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (Competition section, peer names not in excerpt)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cognizant competes in digital engineering and IT services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cognizant reports organic growth above 5% while EPAM grows below 3%, then EPAM share loss is indicated within 2 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (Competition section, peer names not in excerpt)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infosys is an India-based offshore competitor named by region in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infosys wins a top-10 EPAM client's consolidation program, then EPAM top-ten share (21.6%) falls within 4 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (offshore competition, India)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GLOB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Globant competes in digital engineering from Latin America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Globant guides above-peer growth for 2026, then EPAM growth guide of 4.5-7.5% is at risk within 2 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (Latin America competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WIT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wipro competes as an India-based provider.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Wipro prices AI-led deals below market, then EPAM renewal pricing declines within 4 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (India competition)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Hyperscaler partnership potential; not confirmed in 2026 searches (no 2026 announcement found).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft expands Copilot partner programs, then EPAM AI-native revenue benefits within 4 quarters.",
+      "source": "Search 2026-12-09 found no 2026 Microsoft announcement",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Top five clients 13.7% and top ten 21.6% of 2025 revenue, down from 15.8%/23.4% in 2024 (FY2025 10-K filed 2026-02-26). Private AI partners: Anthropic (multi-year partnership 2026-05-06), OpenAI (Advanced Partner), Cursor (2026-01-08). 2026 revenue guide +4.5% to +7.5%; AI-native revenue targeted above USD 600M in 2026.",
+  "key_risks": [
+    "AI tools reducing demand for services (10-K)",
+    "Wage inflation in delivery centers",
+    "Client concentration/consolidation",
+    "Geopolitical exposure in Eastern Europe"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

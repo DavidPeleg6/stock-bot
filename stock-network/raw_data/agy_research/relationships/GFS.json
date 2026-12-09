@@ -221,6 +221,61 @@
       "hypothesis": "If MPWR cuts spending on foundry/process agreement by 10%+, then GFS related revenue declines within 2 quarters.",
       "source": "GlobalFoundries Q3 2026 results, 2026-11-04",
       "confidence": "high"
+    },
+    {
+      "counterparty": "NVTS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GF and Navitas announced a long-term GaN partnership to manufacture next-generation GaN power ICs at GF Burlington, Vermont, with production starting later in 2026.",
+      "revenue_exposure": "unknown (small today)",
+      "strength": "moderate",
+      "hypothesis": "If Navitas GaN design wins for AI data-center power ramp, then GF Burlington GaN wafer starts rise within 3 quarters.",
+      "source": "GF/Navitas joint press release (Nasdaq/Barchart) Nov 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GM signed a long-term supply agreement for a dedicated GF capacity corridor at Malta, New York, making chips for GM key chip suppliers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM EV/ICE production falls sharply, then GF automotive wafer demand drops within 2 quarters.",
+      "source": "GF/GM supply agreement announcement (just-auto); GF 20-F filed 2026-02-27 (automotive)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TOELY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Tokyo Electron is a leading etch/deposition/track vendor to 200/300mm fabs including GF.",
+      "revenue_exposure": "unknown (capex line)",
+      "strength": "moderate",
+      "hypothesis": "If export-control changes block TEL tool shipments, then GF capacity additions slip within 3 quarters.",
+      "source": "GF 20-F filed 2026-02-27 (equipment supplier dependence)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INDI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "indie Semiconductor fabricates automotive radar/vision chips at GF on 22FDX and related nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If indie delays automotive radar ramp, then GF 22FDX automotive wafer demand softens within 3 quarters.",
+      "source": "indie/GlobalFoundries collaboration announcements; GF 20-F filed 2026-02-27",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LIN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Linde supplies bulk and specialty industrial gases to US fabs including GF Malta NY.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Linde gas supply is disrupted at Malta, then GF fab output drops within 1 quarter.",
+      "source": "GF 20-F filed 2026-02-27 (supplier risk section); Linde on-site supply disclosures",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Per GlobalFoundries' FY2025 Form 20-F (total revenue $6.791B: $6.02B wafer, $769M non-wafer), its ten largest customers accounted for ~63% of total wafer shipment volume in 2025 (down from 65% in 2024). While GFS has diversified away from smart mobile devices (>60% of revenue non-mobile by late 2025/2026), loss or volume reductions from top LTA accounts such as Qualcomm, Apple, AMD, Broadcom, or NXP could materially impact fab utilization and margins.",

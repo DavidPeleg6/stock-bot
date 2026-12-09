@@ -1,0 +1,72 @@
+{
+ "ticker": "PRGS",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "DOMO",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Progress agreed on 2026-07-22 to buy Domo's AI and data platform business for ~$400M; completion announced 2026-09-22 (asset deal).",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Progress integrates Domo and cross-sells, then total ARR growth exceeds the pre-deal organic rate within 4 quarters.",
+   "source": "Progress/Domo press releases (barchart.com, domo.com, 2026-07 to 2026-09)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "BOX",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "ShareFile (managed file transfer / document collaboration) competes with Box in enterprise content sharing.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Box gains share in secure file sharing, then ShareFile net retention falls within 4 quarters.",
+   "source": "Progress Software 10-K FY2025 (Nov 30 FYE), filed 2026-01-20 (ShareFile as a dependent product; competitors not named)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "DBX",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "ShareFile competes with Dropbox in business file sharing and e-signature workflows.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Dropbox bundles e-signature at lower price, then ShareFile renewal rates slip within 4 quarters.",
+   "source": "Progress Software 10-K FY2025 (Nov 30 FYE), filed 2026-01-20 (competitors not named)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MSFT",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Microsoft offers app development/data platform tools overlapping Progress OpenEdge, Telerik, Sitefinity and Azure data services.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Microsoft expands low-code and AI data tooling, then Progress new-license growth for developer tools slows within 4 quarters.",
+   "source": "Progress Software 10-K FY2025 (Nov 30 FYE), filed 2026-01-20 (industry competition section; vendors with broader platforms, none named)",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "ORCL",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Oracle's database/application platform competes with Progress OpenEdge and DataDirect data connectivity.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Oracle pushes cloud migration of ISV apps, then Progress OpenEdge ISV renewal rates decline within 4 quarters.",
+   "source": "Progress Software 10-K FY2025 (Nov 30 FYE), filed 2026-01-20 (competition section; Oracle not named)",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "No single customer or partner exceeded 10% of revenue in any of last three fiscal years; nearly half of revenue via indirect channel (ISVs, OEMs, distributors, VARs) (10-K filed 2026-01-20). Private partners/ISVs not individually disclosed.",
+ "key_risks": [
+  "Dependence on OpenEdge and ShareFile",
+  "Acquisition integration (ShareFile, Domo) and leverage",
+  "Open-source and AI competition",
+  "Channel/ISV partner renewal"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:37:22+02:00"
+ }
+}

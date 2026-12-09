@@ -1,0 +1,61 @@
+{
+  "ticker": "ARRY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NXT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nextpower (f/k/a Nextracker) is the principal tracker competitor named in the 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Nextpower wins more US utility-scale tracker awards, then Array backlog conversion slows within 4 quarters.",
+      "source": "Array FY2025 10-K filed 2026-02-25 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ROCK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Terrasmart (subsidiary of Gibraltar Industries) named competitor in fixed-tilt and foundations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Gibraltar bundles foundations with fixed tilt at lower cost, then Array foundations pricing weakens within 4 quarters.",
+      "source": "Array FY2025 10-K filed 2026-02-25 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NUE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Nucor supplies torque tube and rolled steel under a domestic supply agreement; steel is a major cost input.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US steel prices rise 10%, then Array gross margin compresses within 2 quarters unless passed through.",
+      "source": "Array press release on Nucor supply agreement (date not confirmed); FY2025 10-K filed 2026-02-25 (steel risk)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STLD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Steel Dynamics long-term coil supply agreement from 2023 supports domestic content.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Steel Dynamics coil prices rise, then Array COGS rises within 1-2 quarters.",
+      "source": "TipRanks/The Fly 2023-09; Array FY2025 10-K",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Two largest customers were ~13.7% and ~12.2% of 2025 revenue (15.6% and 11.9% in 2024), unnamed; 81% US revenue. Array agreed to acquire Affordable Wire Management ($203M, closed 2026-08-31).",
+  "key_risks": [
+    "Steel price and tariff exposure (25% Section 232)",
+    "Customer concentration",
+    "US utility-scale solar policy changes",
+    "Competition from Nextpower"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "ticker": "BRZE",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce signed a definitive agreement on 2026-10-20 to acquire Braze for $47.50/share cash (~USD 5.66B); close expected in Salesforce FY2028 pending Braze shareholder and regulatory approvals. Also named competitor in 10-K.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Braze shareholders approve and regulators clear the deal, then BRZE delists and trades at USD 47.50 within 9 months.",
+      "source": "Salesforce press release 2026-10-20; Braze DEFA14A (SEC)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe named as competitor in marketing/customer engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Adobe bundles real-time engagement into Experience Platform at no extra charge, then Braze enterprise win rates fall within 4 quarters.",
+      "source": "Braze FY2026 10-K filed 2026-03-25 (Competition: Adobe, Salesforce, Iterable, Klaviyo)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KVYO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Klaviyo named as competitor in customer engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Klaviyo moves upmarket and wins >3 Braze enterprise accounts, then Braze mid-market net retention declines within 4 quarters.",
+      "source": "Braze FY2026 10-K filed 2026-03-25 (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Snowflake Secure Data Sharing/Cloud Data Ingestion integration; Braze named a Snowflake partner and leader in Modern Marketing Data Stack report (2026).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake changes data-sharing economics, then Braze data-ingestion usage falls within 2 quarters.",
+      "source": "Braze blog posts June 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "BrazeAI Decisioning Studio on Google Cloud Marketplace (Dec 2025) and BigQuery integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud Marketplace lists drive deals, then Braze reports marketplace-sourced bookings within 4 quarters.",
+      "source": "Braze/Google Cloud Marketplace listing Dec 2025",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "~2,770 customers incl. Canva, Dairy Queen, Equinox, Instacart, Urban Outfitters, Venmo (Salesforce release 2026-10-20). OfferFit (private) acquired; contributed USD 5.7M revenue in Q4 FY2026. Pending Salesforce acquisition dominates stock behavior.",
+  "key_risks": [
+    "Merger break risk or regulatory delay",
+    "Competition from large suites bundling",
+    "Consumer-data privacy regulation",
+    "AI-driven pricing change"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ticker": "HTHIY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Hitachi and Hitachi Energy support NVIDIA's 800 VDC data-center power architecture; Hitachi Energy citing up to 125 GW of AI data-center build 2025-2030; separate 2024 generative-AI collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nvidia 800 VDC racks reach volume production in 2027, then Hitachi Energy data-center power orders rise measurably within 4 quarters.",
+      "source": "Hitachi press release 2025-10-15 (hitachi.com) and Hitachi Energy press release Oct 2025 (800 VDC collaboration)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "GE Vernova competes with Hitachi Energy in grid equipment, transformers and HVDC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Vernova grid backlog growth exceeds Hitachi Energy's for two quarters, then transformer market share shifts within 12 months.",
+      "source": "Industry knowledge; Hitachi Energy release Oct 2025 (transformer leadership claim)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "Siemens Energy competes in transformers, HVDC and grid technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens Energy adds transformer capacity faster than Hitachi Energy's USD 9B program, then lead-time advantage narrows within 12 months.",
+      "source": "Hitachi Energy release Oct 2025 (USD 9B investment); competitor from industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "competes_with",
+      "type": "power",
+      "what": "ABB is the other global leader in transformers, HVDC and electrification.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABB wins a major HVDC link award in a market Hitachi Energy leads, then Hitachi Energy grid order growth slows within 2 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "Accenture competes with Hitachi's digital segment (GlobalLogic, Hitachi Digital Services) in engineering/IT services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture AI-engineering bookings accelerate while GlobalLogic growth stalls, then Hitachi digital margins compress within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EPAM",
+      "direction": "competes_with",
+      "type": "software",
+      "what": "EPAM competes with GlobalLogic in digital engineering outsourcing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EPAM reports organic growth above 6% for 2026 while GlobalLogic stays flat, then share shift to EPAM is indicated within 4 quarters.",
+      "source": "EPAM FY2025 10-K filed 2026-02-26 (peer set generic); GlobalLogic ownership from Hitachi public info",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No current SEC filing (Hitachi no longer files 20-F; latest in EDGAR is a 2011 20-F/A, not useful). Evidence from 2025 press releases only. Customers highly diversified across IT, energy, mobility, rail.",
+  "key_risks": [
+    "Grid equipment capacity and supply chain bottlenecks",
+    "AI data-center demand digestion",
+    "Conglomerate portfolio restructuring",
+    "Competition in transformers/HVDC from ABB, Siemens Energy, GE Vernova"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

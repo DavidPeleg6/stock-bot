@@ -1,0 +1,83 @@
+{
+  "ticker": "DIOD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NXP is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If onsemi cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Renesas cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Texas Instruments cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vishay is named as a larger competitor in discrete, logic, analog and mixed-signal.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vishay cuts discrete/analog pricing, then Diodes gross margin falls at least 100 bps within 2 quarters.",
+      "source": "DIOD 10-K filed 2026-02-10 (Business: competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Over 50,000 customers; direct sales and EMS customers were 35% of 2025 net sales (37% in 2024); remainder through distributors. One customer holding 10%+ of sales accounted for ~16% of receivables (unnamed). Lite-On Semiconductor was acquired in 2020. A web search found no confirmed Nvidia/800V design win.",
+  "key_risks": [
+    "Pricing pressure from broad-line competitors",
+    "Cyclical industrial/auto/consumer demand",
+    "Distributor channel dependence",
+    "Tariffs and Asian manufacturing footprint"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

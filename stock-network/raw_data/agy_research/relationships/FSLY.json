@@ -89,6 +89,39 @@
       "hypothesis": "If Google bundles CDN into GCP commits, then Fastly wins in GCP-native accounts slow within 4 quarters.",
       "source": "Fastly 10-K FY2025; industry coverage",
       "confidence": "low"
+    },
+    {
+      "counterparty": "RDWR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Radware competes with Fastly in WAF/bot management and DDoS mitigation (Fastly Next-Gen WAF vs Radware cloud security).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Radware wins edge-security platform consolidation deals, then Fastly security ARR growth slows within 3 quarters.",
+      "source": "Fastly Q4 2025 earnings call 2026-02-11; NetScout filing compilation naming Radware/Fastly as DDoS rivals",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BLZE",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Backblaze B2 object storage pairs with Fastly CDN via a free-egress arrangement for media and software delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Backblaze changes egress terms, then Fastly traffic from B2-origin customers falls within 2 quarters.",
+      "source": "Backblaze/Fastly partnership announcement 2020; Fastly Q4 2025 call 2026-02-11 (top-10 = 34% of revenue)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "DOCN",
+      "direction": "competes_with",
+      "type": "cloud",
+      "what": "DigitalOcean developer cloud overlaps with Fastly Compute and edge hosting for developers and AI inference workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If DigitalOcean bundles low-cost CDN/edge for AI apps, then Fastly developer-segment growth slows within 4 quarters.",
+      "source": "Fastly Q4 2025 earnings call 2026-02-11; DigitalOcean 2026 product positioning",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Verified: 10 largest customers = 32% of trailing-12-month revenue at end 2025 (33% in 2024); affiliated customers that are business units of a single company = 10% of 2025 revenue (not named in the extracted text; ByteDance/TikTok is widely reported but not confirmed here). A 10-K/A filed 2026-11-10 discusses remediation of controls over customer contract information used for billing and revenue (material weakness remediation). Competitors also include Thales (Imperva) and Radware; Skyfire (private) partnership June 2026.",

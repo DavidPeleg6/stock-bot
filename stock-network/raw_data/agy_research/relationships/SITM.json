@@ -1,0 +1,61 @@
+{
+  "ticker": "SITM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Apple is the largest end customer under a development and supply agreement; sold via distributors.",
+      "revenue_exposure": "~17% of SITM 2025 revenue (22% 2024, 21% 2023) (10-K 2026-02-11)",
+      "strength": "critical",
+      "hypothesis": "If Apple cuts iPhone/Watch MEMS timing content, then SiTime revenue falls 10%+ within 2 quarters.",
+      "source": "SiTime FY2025 10-K filed 2026-02-11 (customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates analog circuits for SiTime timing devices.",
+      "revenue_exposure": "unknown (COGS)",
+      "strength": "strong",
+      "hypothesis": "If TSMC mature-node wafer prices rise, then SiTime gross margin dips within 2 quarters.",
+      "source": "SiTime FY2025 10-K filed 2026-02-11 (Supply chain)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "UMC is a primary foundry for analog circuits.",
+      "revenue_exposure": "unknown (COGS)",
+      "strength": "strong",
+      "hypothesis": "If UMC cuts capacity allocation, then SiTime supply constraints limit revenue within 2 quarters.",
+      "source": "SiTime FY2025 10-K filed 2026-02-11 (Supply chain)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TDY",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Teledyne MEMS fab produces SiTime MEMS resonators.",
+      "revenue_exposure": "unknown (COGS)",
+      "strength": "strong",
+      "hypothesis": "If Teledyne MEMS capacity is disrupted, then SiTime shipments fall within 2 quarters.",
+      "source": "SiTime FY2025 10-K filed 2026-02-11 (Supply chain)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Top three distributors 59% of 2025 revenue; top ten end customers 65%; Apple ~17%. Bosch (private, MEMS wafers + patent license through 2029), Teledyne MEMS fab (TDY: parent Teledyne Technologies) are suppliers.",
+  "key_risks": [
+    "Apple concentration",
+    "Distributor concentration",
+    "Single/sole-source MEMS foundries (Bosch, Teledyne)",
+    "Bosch patent license expiry 2025-2029"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

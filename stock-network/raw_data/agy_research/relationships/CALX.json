@@ -1,0 +1,39 @@
+{
+  "ticker": "CALX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Calix One was architected with Google Cloud (AI-native platform); Google also listed as ecosystem partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud scales Calix One hosted deployments, then Calix platform/cloud revenue grows faster than systems within 4 quarters.",
+      "source": "Calix FY2025 10-K filed 2026-02-20 (Business: partners); Calix Q4 call summary Yahoo Finance 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "DRAM memory cost/supply constraints cited as risk.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If DRAM contract prices rise 20%+, then Calix gross margin falls 100bps+ within 2 quarters.",
+      "source": "Calix FY2025 10-K filed 2026-02-20 (Risk: DRAM constraints)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer exceeded 10% of revenue in 2025, 2024 or 2023; largest ~7% in 2025 (8%, 9% prior years). Most customers are small US regional broadband providers (private). Sole-source chipsets/ASICs partly from China/Asia.",
+  "key_risks": [
+    "Dependence on sole-source chips and CMs",
+    "CXP capex timing/BEAD",
+    "DRAM cost inflation",
+    "Tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

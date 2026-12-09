@@ -1,0 +1,61 @@
+{
+  "ticker": "WELL",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BKD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Brookdale operates Welltower-owned communities; Brookdale bought 30 communities it leased from Welltower for $290M.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Brookdale occupancy declines, then Welltower lease/operator income falls within 2 quarters.",
+      "source": "Senior Housing News 2026; Welltower FY2025 10-K filed 2026-02-12",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Other healthcare REITs compete for acquisitions; Welltower says competes with REITs and private funds.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If competing healthcare REITs bid up seniors housing, then Welltower acquisition yields compress within 4 quarters.",
+      "source": "Welltower FY2025 10-K filed 2026-02-12 (competition for acquisitions)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ventas is a seniors housing REIT competitor for acquisitions and operators.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ventas wins a large seniors housing portfolio, then Welltower external growth slows within 4 quarters.",
+      "source": "Welltower FY2025 10-K (competition from publicly traded REITs)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OHI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Omega Healthcare, skilled-nursing REIT competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Omega expands, then Welltower triple-net opportunities shrink within 4 quarters.",
+      "source": "Welltower FY2025 10-K (competition)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Seniors Housing Operating was 78% of 2025 revenue; Care UK 14%, Cogir 12%, Sunrise 10% of that segment (private operators). Integra Healthcare Properties was 16% of triple-net and 2% of total revenues.",
+  "key_risks": [
+    "Operator concentration",
+    "Senior housing occupancy",
+    "Acquisition pace",
+    "Interest rates"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

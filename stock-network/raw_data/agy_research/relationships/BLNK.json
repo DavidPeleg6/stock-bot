@@ -1,0 +1,50 @@
+{
+  "ticker": "BLNK",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "CHPT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ChargePoint named as notable US competitor (manufacturer and network).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ChargePoint cuts hardware prices, then Blink product revenue declines within 3 quarters.",
+      "source": "Blink FY2025 10-K filed 2026-03-31 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EVGO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EVgo named competitor in DC fast charging.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EVgo expands DC fast sites in Blink's markets, then Blink service revenue growth slows within 4 quarters.",
+      "source": "Blink FY2025 10-K filed 2026-03-31 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla Supercharger network named competitor; opening to non-Tesla EVs raises pressure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla extends Supercharger access, then Blink public charging utilization declines within 4 quarters.",
+      "source": "Blink FY2025 10-K filed 2026-03-31 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Significant customers were 18% and 11% of accounts receivable at 2025 year-end; one supplier 12% of purchases (Taiwan electronics, unnamed). Electrify America (VW) also named.",
+  "key_risks": [
+    "Liquidity and Nasdaq minimum-bid compliance",
+    "Taiwan supplier geopolitical risk",
+    "Competition from Tesla and ChargePoint",
+    "Envoy acquisition integration"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:45"
+  }
+}

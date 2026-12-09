@@ -1,0 +1,105 @@
+{
+  "ticker": "POWI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics is a named competitor in high-voltage ICs for power supplies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STM cuts pricing on integrated HV switcher ICs, then POWI gross margin falls within 2 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon is a named competitor in HV ICs, GaN and gate drivers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Infineon wins a major 800V data center aux/GaN design, then POWI PowiGaN growth slows within 4 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Texas Instruments named as a competing HV GaN supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TI ramps HV GaN capacity at 300mm, then POWI GaN ASPs decline within 4 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVTS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Navitas named as a competing HV GaN supplier.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Navitas lands another 800 VDC data center design win, then POWI share of AI power GaN narrows within 4 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Renesas named competitor in HV GaN and power ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Renesas expands GaN offering, then POWI HV switcher pricing weakens within 4 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ON Semiconductor named competitor in motor drivers/power modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ON gains motor-driver share, then POWI motor-driver sales stall within 3 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "POWI collaborates with NVIDIA on 800 VDC architecture; Kyber-rack reference designs (1700V PowiGaN InnoMux-2) published June 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA Kyber 800 VDC racks ship in volume, then POWI data-center GaN revenue rises within 4 quarters.",
+      "source": "POWI press release 2026-06-01 (Computex 800 VDC auxiliary PSU reference designs); OCP Summit 2025",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Distributors resell POWI ICs to OEMs; two distributors each >10% of 2025 revenue (not named in excerpts); top ten customers ~81% of net revenue.",
+      "revenue_exposure": "top ten customers incl. distributors ~81% of 2025 net revenue",
+      "strength": "moderate",
+      "hypothesis": "If distributor inventory digestion occurs, then POWI quarterly revenue falls 10%+ within 2 quarters.",
+      "source": "Power Integrations FY2025 10-K (filed 2026-02) (customer concentration); distributor identity inferred",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Top ten customers including distributors = ~81% of 2025 net revenue; two distributors each >10%; ~98% of revenue from outside the U.S.; no long-term contracts. Wafer suppliers (Japanese/other foundries): Lapis (Dec 2028), X-FAB (Dec 2028), Epson (Dec 2035) - private/foreign, not universe tickers.",
+  "key_risks": [
+    "Distributor concentration and short-term orders",
+    "Wafer supply concentrated in Japan (earthquake risk); Lapis, X-FAB, Epson",
+    "Chinese competitors intensifying (Southchip, Chipown, Silan)",
+    "China export-control exposure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:37:33+02:00"
+  }
+}

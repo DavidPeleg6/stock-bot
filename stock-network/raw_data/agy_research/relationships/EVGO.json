@@ -1,0 +1,62 @@
+{
+  "ticker": "EVGO",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "GM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "General Motors co-branded charging build-out (32 states, 2,000th co-branded stall) plus OEM charging-credit contracts; OEM contracts are a recognised revenue stream.",
+      "revenue_exposure": "One unnamed customer was 30.2% of 2025 revenue (not confirmed as GM)",
+      "strength": "strong",
+      "hypothesis": "If GM cuts EV production volumes or charging-credit programs, then EVgo OEM-program throughput growth slows within 4 quarters.",
+      "source": "EVgo FY2025 10-K filed 2026-03-09 (revenue note, OEM charging); Digital Trends coverage of EVgo-GM 2,000th stall",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla Supercharger network opening to non-Tesla EVs via NACS competes for public fast-charging volume; EVgo has added 290+ NACS connectors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla Supercharger non-Tesla sessions grow faster than EVgo throughput for two quarters, then EVgo per-stall daily throughput (283 kWh/day in Q3 2026) falls below 270 within 4 quarters.",
+      "source": "EVgo Q3 2026 results 2026-11-09 (NACS, throughput); sector inference, competitor not verified in 10-K excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CHPT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ChargePoint is a listed public charging network operator; relationship is sector-inferred, not verified in the filing excerpt.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ChargePoint announces large DC fast-charging network expansion in EVgo metros, then EVgo throughput per stall growth slows within 4 quarters.",
+      "source": "Sector inference; EVgo FY2025 10-K filed 2026-03-09 (competition not excerpted)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BLNK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Blink Charging is a listed public charging operator; relationship is sector-inferred, not verified in the filing excerpt.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Blink wins major site-host contracts at national retailers EVgo targets, then EVgo stall additions miss plan within 4 quarters.",
+      "source": "Sector inference; EVgo FY2025 10-K filed 2026-03-09 (competition not excerpted)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2025 10-K: one customer was 30.2% of 2025 revenue (33.5% in 2024) and 40.4% of net receivables; customer not named in excerpt. Non-ticker counterparties: US DOE ($1.25B loan guarantee closed Dec 2024, ~7,500 stalls), LS Power (unsolicited non-binding $2.00/share proposal, Q3 2026 release). Q3 2026: 5,530 stalls, revenue $91.4M, FY2026 revenue guide $375-400M.",
+  "key_risks": [
+    "Customer concentration (30.2% from one customer)",
+    "DOE loan covenants and capex funding",
+    "LS Power take-private uncertainty",
+    "Throughput per stall decline (283 vs 295 kWh/day)",
+    "EV adoption and federal incentive changes"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

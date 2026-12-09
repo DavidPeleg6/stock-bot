@@ -1,0 +1,72 @@
+{
+  "ticker": "RCI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BCE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Incumbent national wireless/wireline rival; Rogers bought BCE's 37.5% stake in MLSE (closed July 2025) giving Rogers 75%.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bell/BCE launches aggressive postpaid promotions, then Rogers wireless net adds fall sequentially within 2 quarters.",
+      "source": "Rogers 2025 Annual Report 2026-03-06; MLSE transaction closed July 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Telus is the third national carrier; Bell-Telus network-sharing agreement debated at CRTC (Decision 2025-245).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CRTC mandates full roaming access to the Bell-Telus shared network, then Rogers regional competition rises within 12 months.",
+      "source": "CRTC Telecom Decision 2025-245",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Wireless network equipment supplier (relationship inferred from industry practice; not confirmed in sources read).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ericsson delays 5G Advanced deliveries, then Rogers 5G+ rollout slips within 2 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Possible network equipment supplier (not confirmed in sources read).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nokia raises RAN prices, then Rogers wireless capex per site increases within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Comcast is the largest cable operator and Rogers' cable peer (Rogers' media/cable competes in Canada via other operators); weak overlap.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Comcast cable broadband net adds turn positive, then no direct Rogers effect is expected within 2 quarters (null hypothesis).",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Rogers 40-F excerpt returned empty; evidence is from the Rogers 2025 Annual Report listing and CRTC decisions. Canadian wireless is a three-carrier oligopoly (Bell, Rogers, Telus). Rogers plans to buy remaining 25% of MLSE in 2026; Blackstone equity-investment claim could not be verified.",
+  "key_risks": [
+    "CRTC wholesale/MVNO regulation (MVNO framework ends 2030-05-09 per staff letter 2026-10-13)",
+    "Debt load from Shaw and MLSE",
+    "Immigration-driven subscriber slowdown",
+    "Competition from Quebecor/Freedom"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:27+02:00"
+  }
+}

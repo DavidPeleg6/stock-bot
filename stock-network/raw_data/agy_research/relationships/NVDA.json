@@ -419,6 +419,61 @@
       "hypothesis": "If TSM cannot meet supplier demand, then NVDA output or margins are hurt within 2 quarters.",
       "source": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
       "confidence": "high"
+    },
+    {
+      "counterparty": "IREN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "IREN buys NVIDIA GPUs for AI cloud; NVIDIA announced an investment of up to $2.1B in IREN.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IREN completes its financed GPU build-out, then it discloses additional NVIDIA GPU purchase orders above $1B within 12 months.",
+      "source": "Benzinga/Yahoo Finance piece on NVIDIA public-company investments (2026); NVIDIA 10-K filed 2026-02-25",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "GM uses NVIDIA DRIVE/Thor and Omniverse for autonomous driving and factory digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GM launches an NVIDIA-based eyes-off driving system, then NVIDIA automotive revenue grows more than 30% y/y within 6 quarters.",
+      "source": "General industry knowledge, not verified in the filing (WebSearch 2026-12-09 returned no confirming text)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Toyota builds next-generation vehicles on NVIDIA DRIVE AGX Orin/Thor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Toyota ships a Thor-based model, then NVIDIA automotive revenue rises sequentially in the following 2 quarters.",
+      "source": "General industry knowledge, not verified in the filing (WebSearch 2026-12-09 returned no confirming text)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVTS",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Navitas supplies GaN/SiC power devices for NVIDIA 800V HVDC AI-factory power architecture.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA 800V HVDC racks ship in 2027, then Navitas reports data-center revenue above $50M per year within 6 quarters.",
+      "source": "General industry knowledge, not verified in the filing (WebSearch 2026-12-09 returned no confirming text)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "RXRX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Recursion is an NVIDIA-backed AI drug-discovery firm using NVIDIA compute (BioHive).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Recursion expands NVIDIA GPU capacity, then it discloses new GPU compute commitments within 12 months.",
+      "source": "General industry knowledge, not verified in the filing (WebSearch 2026-12-09 returned no confirming text)",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "In NVIDIA's FY2026 Form 10-K (year ended January 25, 2026, total revenue $215.94B), one direct customer represented 22% of total revenue and a second direct customer represented 14% (up from 12%, 11%, and 11% across three customers in FY2025), with several unnamed indirect hyperscaler/CSP customers each estimated at >=10%. In Q3 FY2027 (ended October 25, 2026), three direct customers accounted for 14%, 11%, and 11% (36% combined) of revenue, and four direct customers accounted for 48% over the first nine months of FY2027.",

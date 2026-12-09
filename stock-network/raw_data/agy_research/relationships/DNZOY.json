@@ -1,0 +1,83 @@
+{
+ "ticker": "DNZOY",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "TM",
+   "direction": "supplies_to",
+   "type": "customer",
+   "what": "Toyota Motor is Denso's largest customer: ~26.4% of FY2026 revenue (JPY 1,991,604m of JPY 7,539,975m); broader Toyota group near half.",
+   "revenue_exposure": "~26.4% of Denso revenue (FY2026)",
+   "strength": "critical",
+   "hypothesis": "If Toyota cuts global production >5%, then Denso revenue growth falls >2 pts within 2 quarters.",
+   "source": "Denso FY2026 results (year ended 2026-03-31) via envalith/just-auto",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "APTV",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Aptiv competes in electrification and vehicle architecture.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Aptiv wins a Toyota architecture platform, then Denso share of Toyota content declines within 6 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "MGA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Magna competes in powertrain and electrification systems.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Magna wins a Toyota EV system program, then Denso order backlog falls within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "ASEKY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Aisin (Toyota group) competes/overlaps in drivetrain and thermal.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Toyota group consolidates Denso/Aisin, then Denso segment scope shifts within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "BWA",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "BorgWarner competes in powertrain and thermal systems.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If BorgWarner wins hybrid thermal programs, then Denso thermal revenue growth lags within 4 quarters.",
+   "source": "Analyst knowledge",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "NVTS",
+   "direction": "buys_from",
+   "type": "components",
+   "what": "Power semiconductors supply for EV inverters is an adjacent link; no Denso-Navitas deal verified.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Denso announces GaN adoption, then GaN suppliers cite Denso within 4 quarters.",
+   "source": "Analyst speculation; not verified",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Toyota Motor alone 26.4% of FY2026 revenue; Toyota group close to half. Denso is not an SEC filer; other customers (Honda, Subaru, Mazda, Stellantis) not itemised here.",
+ "key_risks": [
+  "Toyota production dependence",
+  "EV transition and semiconductor supply",
+  "JPY volatility and tariffs",
+  "FY2026/27 operating profit guided to JPY 500bn"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

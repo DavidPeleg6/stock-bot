@@ -1,0 +1,83 @@
+{
+  "ticker": "CMI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "PCAR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Largest customer; long-term supply agreements for engines, aftertreatment, driveline and brakes (81 years).",
+      "revenue_exposure": "13% of 2025 net sales (Cummins FY2025 10-K filed 2026-02-10)",
+      "strength": "critical",
+      "hypothesis": "If PACCAR cuts heavy-duty build rates 15%, then Cummins Engine segment sales decline within 2 quarters.",
+      "source": "Cummins FY2025 10-K filed 2026-02-10 (Business: Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRATY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Traton heavy/medium-duty engine and aftertreatment supply agreement.",
+      "revenue_exposure": "Part of 31% from four customers in 2025 (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Traton shifts to in-house engines, then Cummins loses Engine volume within 12 months.",
+      "source": "Cummins FY2025 10-K filed 2026-02-10",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DTRUY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Daimler Truck engine and aftertreatment supply agreement.",
+      "revenue_exposure": "Part of 31% from four customers (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Daimler Truck cuts NA production, then Cummins engine sales fall within 2 quarters.",
+      "source": "Cummins FY2025 10-K filed 2026-02-10",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Engines and aftertreatment for pick-up truck applications.",
+      "revenue_exposure": "Part of 31% from four customers (10-K)",
+      "strength": "strong",
+      "hypothesis": "If Stellantis cuts Ram heavy-duty output, then Cummins sales to Stellantis fall within 2 quarters.",
+      "source": "Cummins FY2025 10-K filed 2026-02-10",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Caterpillar competes in engines and data center power generation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Caterpillar wins large data-center genset orders, then Cummins Power Systems order growth slows within 4 quarters.",
+      "source": "Cummins Q2 2026 results/industry knowledge",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Vernova competes in power generation for data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If GE Vernova expands recip engine capacity, then Cummins pricing power in gensets falls within 4 quarters.",
+      "source": "Industry knowledge",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "PACCAR was 13% of 2025 net sales (16% in 2024 and 2023); four OEM customers (PACCAR, Traton, Daimler, Stellantis) were 31% of 2025 sales; excluding PACCAR no customer exceeded 7% (FY2025 10-K filed 2026-02-10). Data center power generation guided +15-25% in 2026 (Q2 2026 results); Circe Energy is a private customer.",
+  "key_risks": [
+    "Truck OEM concentration and cyclicality",
+    "Vertical integration by OEMs",
+    "Accelera/electrolyzer impairments ($458M charge in 2025)",
+    "Data center power demand sustainability"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:59.551836"
+  }
+}

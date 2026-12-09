@@ -221,6 +221,50 @@
       "hypothesis": "If the CRWD-ZS pending acquisition collaboration expands, then joint revenue or product announcements follow within 12 months.",
       "source": "CrowdStrike Q3 FY2027 earnings release, 2026-11-23, https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
       "confidence": "high"
+    },
+    {
+      "counterparty": "RPD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rapid7 competes with CrowdStrike in MDR, exposure management and next-gen SIEM.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CrowdStrike Falcon Next-Gen SIEM wins >=10% of Rapid7 SIEM renewals, then Rapid7 ARR growth turns negative within 4 quarters.",
+      "source": "Industry competitor lists; CRWD 10-K does not name competitors (web search 2026-12)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TMICY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trend Micro competes in endpoint/XDR; named alongside CrowdStrike in Check Point and SentinelOne filings.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CrowdStrike wins Trend Micro enterprise endpoint accounts at >=5% rate, then Trend Micro endpoint revenue declines >=3% within 4 quarters.",
+      "source": "Check Point and SentinelOne filings (via web search 2026-12)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Gen Digital names CrowdStrike among providers its cybersecurity products compete against (consumer/SMB endpoint).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CrowdStrike launches a consumer/SMB bundle, then Gen Digital segment bookings growth slows >=2 pts within 4 quarters.",
+      "source": "Gen Digital 10-K 2023 competitor list (via web search)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VRNS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Varonis competes with CrowdStrike data security posture/identity modules (Falcon Data Protection).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If CrowdStrike data-protection ARR exceeds $500M, then Varonis net new ARR growth slows >=5 pts within 4 quarters.",
+      "source": "Industry knowledge; unverified",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "CrowdStrike historically reports no single end-customer accounting for more than 10% of total revenue (FY2026 total revenue was $4.8B, 95% subscription). Concentration risk sits primarily on the infrastructure and channel side—specifically heavy operational reliance on Amazon Web Services (AWS) for hosting the Falcon platform and >$5B in cumulative AWS Marketplace sales, alongside global channel distributors such as TD SYNNEX and Arrow Electronics.",

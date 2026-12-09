@@ -1,0 +1,61 @@
+{
+  "ticker": "PATH",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "UiPath integrated its agentic platform with Microsoft Azure AI Foundry and Copilot via MCP (Dec 2025) and added Microsoft Defender/Sentinel security automation (Mar 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft expands native Copilot agent/RPA features, then UiPath net new ARR growth decelerates within 3 quarters.",
+      "source": "UiPath press releases (Azure AI Foundry integration Dec 2025; Microsoft security collaboration 2026-03-18); Constellation Research",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "UiPath pairs NVIDIA Nemotron models and NIM microservices with its agents for regulated environments (announced 2025-09-30 at FUSION).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UiPath announces a production customer on NVIDIA Nemotron-based agents, then UiPath agentic ARR disclosure rises within 4 quarters.",
+      "source": "UiPath/NVIDIA press release 2025-09-30 (BusinessWire)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "UiPath announced a strategic collaboration with Snowflake on agentic automation (FUSION, 2025-09-30).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UiPath-Snowflake joint workflows reach GA, then co-sell referenced deals appear in UiPath earnings within 3 quarters.",
+      "source": "UiPath newsroom: NVIDIA, Microsoft, Google, OpenAI, Snowflake partnerships, 2025-09-30",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google was named among strategic partners for agentic automation integration at FUSION (2025-09-30).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UiPath lists Google Cloud Marketplace as a top-3 channel, then marketplace-sourced bookings rise within 4 quarters.",
+      "source": "UiPath newsroom 2025-09-30",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer disclosed in the FY2026 10-K excerpts; 357 customers with ARR >= $1M accounted for ~52% of revenue and 2,565 customers >= $100K ~89% (as of 2026-01-31). OpenAI (private) collaboration on ChatGPT connector.",
+  "key_risks": [
+    "Platform bundling by Microsoft and other suites",
+    "Agentic AI not expected to be material to FY2026 revenue per management",
+    "Channel partners non-exclusive",
+    "Private competitors (Automation Anywhere) not tracked"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:13+02:00"
+  }
+}

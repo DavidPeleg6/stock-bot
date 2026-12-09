@@ -1,0 +1,28 @@
+{
+  "ticker": "ENVX",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMPX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Weak, sector-inferred: Amprius is a US-listed silicon-anode battery maker serving overlapping drone and consumer markets; not confirmed as a named competitor in the filings fetched (the latest Enovix filing found is a 10-K/A exhibit-only amendment).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amprius announces a smartphone or large drone battery supply win at volume, then Enovix 2027 drone design-win announcements slow within 4 quarters.",
+      "source": "Enovix 10-K/A filed 2026-02-26 (exhibit-only); Enovix Q3 2026 results press release 2026-11-12 (drone and defense demand)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Lead smartphone customer is Honor (private, per Q3 2025 call coverage); a second smartphone customer is unnamed. Q3 2026 preliminary revenue ~$11M (+38% y/y) driven by drone and defense customers; 2027 revenue guidance $65-85M (company release 2026-11-12). Search found no confirmation of Samsung as a customer. Filing 10-K/A of 2026-02-26 only replaces the auditor consent, so no relationship text was available from filings.",
+  "key_risks": [
+    "Smartphone program timing (Honor) and Fab2 Penang ramp",
+    "Revenue small versus cash burn",
+    "Drone/defense customer concentration",
+    "Unconfirmed competitor set (low-confidence)"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:19"
+  }
+}

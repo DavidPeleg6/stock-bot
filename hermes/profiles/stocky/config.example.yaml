@@ -172,6 +172,9 @@ fallback_providers:
 cron:
   model: gemma-4-12b-it-Q6_K
   model_provider: llamacpp
+  max_parallel_jobs: 1
+delegation:
+  max_concurrent_children: 1
 model_overrides:
   llamacpp:
     gemma-4-12b-it-Q6_K:

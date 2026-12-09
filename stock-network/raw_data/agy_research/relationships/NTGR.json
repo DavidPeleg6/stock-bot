@@ -1,0 +1,116 @@
+{
+  "ticker": "NTGR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon is a key online retail channel for NETGEAR products and also competes via eero mesh WiFi.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon shifts shelf/ranking toward eero, then NETGEAR consumer WiFi sell-through falls within 2 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Risk: retailers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon owns eero, direct competitor in mesh WiFi.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If eero cuts mesh prices 15%+, then NETGEAR consumer ASPs/margins decline within 2 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cisco principal competitor in business networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco expands SMB switching bundles, then NETGEAR business revenue growth slows within 3 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ANET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Arista named in business-market competition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Arista moves down-market in campus switching, then NETGEAR AV/commercial wins decline within 4 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HPE (Aruba/Ruckus) competitor in business networking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE bundles Aruba aggressively post-Juniper, then NETGEAR enterprise share falls within 4 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Extreme Networks named in business competition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Extreme cuts SMB cloud pricing, then NETGEAR Insight revenue growth slows within 3 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fortinet named in business competition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Fortinet bundles WiFi/switching with security at SMBs, then NETGEAR SMB switching unit growth slows within 4 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nokia named in service-provider (fixed wireless/CPE) competition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nokia wins carrier FWA CPE programs, then NETGEAR service-provider revenue falls within 3 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dell sells networking to larger businesses.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Dell expands SMB networking, then NETGEAR enterprise share erodes within 4 quarters.",
+      "source": "NETGEAR FY2025 10-K filed 2026-02-13 (Competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Best Buy and Amazon are named major retail channels; retailers and service providers can cut inventory targets (happened 2022-2023). TP-Link, ASUS, D-Link private/non-US competitors.",
+  "key_risks": [
+    "Retail channel inventory swings",
+    "Sole-source chipsets",
+    "Tariffs (manufacturing in Thailand, Vietnam, Indonesia, Taiwan)",
+    "Amazon eero competition"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T06:38:15.168012Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "DSCSY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "KLIC",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Kulicke & Soffa named as a rival in public coverage of DISCO's assembly equipment markets.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If K&S launches competitive dicing/laser saw products, then DISCO share in back-end tools erodes within 4 quarters.",
+      "source": "Public company profiles via web search 2026 (low reliability)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DISCO says continued capital investment is expected in high-performance memory/HBM; DISCO supplies grinders, dicers, laser saws for HBM stacking. Micron not named by DISCO.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HBM capex from memory makers declines, then DISCO's shipments fall within 3 quarters.",
+      "source": "DISCO press release 'Laser Saw Shipments Exceed 4,000 Units' 2026-03-02",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Leading-edge logic/advanced packaging makers use DISCO dicing and grinding tools; TSMC not named by DISCO.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC CoWoS capacity additions slow, then DISCO advanced packaging tool orders fall within 3 quarters.",
+      "source": "DISCO corporate site business description (customers: cutting-edge device makers)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No SEC filing available (Japanese issuer, OTC ADR); no named customers in public sources found. Third-party claim of >70% share in dicing saws/grinders is unverified.",
+  "key_risks": [
+    "Semiconductor equipment cycle",
+    "HBM/advanced packaging capex",
+    "Competitors (Accretech/Tokyo Seimitsu, K&S)",
+    "No SEC filing; data thin"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:20"
+  }
+}

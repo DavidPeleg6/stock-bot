@@ -221,6 +221,28 @@
       "hypothesis": "If the MDB-ACN systems integrator collaboration expands, then joint revenue or product announcements follow within 12 months.",
       "source": "MongoDB 10-K filed 2026-03-11",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "CGEMY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Capgemini is a strategic MongoDB systems-integrator partner (MAAP program, RAISE generative-AI ecosystem) co-selling app modernization and AI workloads on MongoDB Atlas.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Capgemini scales MongoDB-based legacy modernization programs, then MongoDB's SI-sourced Atlas new-workload count will grow >15% YoY within 3 quarters.",
+      "source": "Capgemini and MongoDB partner pages (capgemini.com/about-us/partnerships/mongodb; mongodb.com/company/partners/capgemini), retrieved 2026-12",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PRGS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Progress Software's MarkLogic multi-model/document database competes with MongoDB in enterprise document and search workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If MongoDB's enterprise Atlas bookings keep growing >20% YoY, then Progress's MarkLogic/Data Platform revenue will decline YoY within 4 quarters.",
+      "source": "Industry knowledge (MarkLogic is a document database competitor); not verified by search",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "No single customer exceeded 10% of FY2026 revenue; 65,200+ customers in 100+ countries; net ARR expansion rate 121% in Q4 FY2026. Atlas hosted on AWS, GCP and Azure (hosting costs flow to those hyperscalers). Private partners (Anthropic, Voyage AI acquired 2025, Databricks) not edges.",

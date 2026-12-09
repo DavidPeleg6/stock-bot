@@ -1,0 +1,95 @@
+{
+ "ticker": "ROK",
+ "as_of": "2026-12-09",
+ "relationships": [
+  {
+   "counterparty": "SIEGY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Siemens AG is a named major competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Siemens wins share in discrete automation, then Rockwell organic sales growth lags within 4 quarters.",
+   "source": "Rockwell Automation 10-K filed 2026-11-12 (Major competitors include Siemens AG, ABB, Schneider, Emerson)",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "ABBNY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "ABB Ltd is a named competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If ABB gains drives/motion share, then Rockwell Intelligent Devices growth slows within 4 quarters.",
+   "source": "Rockwell Automation 10-K filed 2026-11-12",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "SBGSY",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Schneider Electric SE is a named competitor.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Schneider expands software-defined automation, then Rockwell Software & Control growth slows within 4 quarters.",
+   "source": "Rockwell Automation 10-K filed 2026-11-12",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "EMR",
+   "direction": "competes_with",
+   "type": "competitor",
+   "what": "Emerson Electric is a named competitor; Emerson's AspenTech/NI deals expand overlap.",
+   "revenue_exposure": "unknown",
+   "strength": "strong",
+   "hypothesis": "If Emerson wins hybrid/process automation share, then Rockwell Lifecycle Services growth slows within 4 quarters.",
+   "source": "Rockwell Automation 10-K filed 2026-11-12",
+   "confidence": "high"
+  },
+  {
+   "counterparty": "CSCO",
+   "direction": "partners_with",
+   "type": "networking",
+   "what": "Rockwell-Cisco strategic collaboration on manufacturing (India) and long-standing network alliance.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If Cisco-Rockwell joint offerings expand, then Rockwell cites Cisco-attributed orders within 4 quarters.",
+   "source": "Rockwell press release (Cisco collaboration, undated in search)",
+   "confidence": "medium"
+  },
+  {
+   "counterparty": "PTC",
+   "direction": "partners_with",
+   "type": "software",
+   "what": "Strategic technology partnership in industrial software.",
+   "revenue_exposure": "unknown",
+   "strength": "moderate",
+   "hypothesis": "If PTC reduces Rockwell integration, then Rockwell software attach weakens within 4 quarters.",
+   "source": "Analyst knowledge; not verified this session",
+   "confidence": "low"
+  },
+  {
+   "counterparty": "NVDA",
+   "direction": "partners_with",
+   "type": "other",
+   "what": "Industrial AI/digital-twin collaboration.",
+   "revenue_exposure": "unknown",
+   "strength": "weak",
+   "hypothesis": "If Nvidia Omniverse adoption rises in factories, then Rockwell cites it within 4 quarters.",
+   "source": "Analyst knowledge; not verified",
+   "confidence": "low"
+  }
+ ],
+ "customer_concentration_note": "Sold largely through distributors (10-K cites dependence on distributors); no single customer disclosed above 10%. Sensia JV dissolved 2026-04-01 (US$40m cash from partner). Private/non-tracked: Augury (partnership 2026-07-23), AGILOX (acquisition agreed 2026-11-18), Tekna/Prometeon.",
+ "key_risks": [
+  "Industrial capex cycle",
+  "Distributor dependence",
+  "Sensia JV wind-down",
+  "Tariffs/supply chain",
+  "AI-driven software competition"
+ ],
+ "_meta": {
+  "model": "claude-sonnet (scheduled weekly expansion)",
+  "researched_at": "2026-12-09T08:38:59"
+ }
+}

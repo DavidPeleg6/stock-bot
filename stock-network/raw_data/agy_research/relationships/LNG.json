@@ -1,0 +1,39 @@
+{
+  "ticker": "LNG",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "KMI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Kinder Morgan provides firm gas transportation and storage to Corpus Christi; also serves Sabine Pass.",
+      "revenue_exposure": "unknown (550 MMcf/d firm transport, 3 Bcf storage per 2014 deals)",
+      "strength": "strong",
+      "hypothesis": "If KMI pipeline outages restrict feedgas, then Cheniere cargo output falls within 1 quarter.",
+      "source": "KMI/Cheniere agreements (OGJ; Hart Energy)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Venture Global US LNG competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Venture Global ramps Plaquemines, then Cheniere spot margins compress within 2 quarters.",
+      "source": "Cheniere FY2025 10-K (competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No customer reached 10% of consolidated 2025 revenue (Cheniere FY2025 10-K). Customers include CPC (Taiwan; new 1.2 mtpa SPA Feb 2026) and QatarEnergy (reported purchase agreement; private/state). Cheniere owns 48.6% of CQP.",
+  "key_risks": [
+    "LNG price cycles",
+    "Expansion FIDs and costs",
+    "Regulatory (FERC/DOE)",
+    "Counterparty credit"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:47"
+  }
+}

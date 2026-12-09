@@ -1,0 +1,39 @@
+{
+  "ticker": "AEHR",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ATEYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Advantest is the main alternative supplier of burn-in/test capacity for AI processors (not named in the Aehr 10-K excerpt; inferred from sector).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Advantest wins a lead AI-processor burn-in qualification that Aehr was targeting, then Aehr FOX-XP order intake falls below $10M in the next quarter.",
+      "source": "Inference only; Aehr 10-K filed 2026-07-27 names no competitor in retrieved excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TER",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Teradyne is an alternative wafer-level test supplier (inferred; not named in Aehr excerpt).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Teradyne launches wafer-level burn-in at a lead AI customer, then Aehr guides FY2027 revenue lower within 2 quarters.",
+      "source": "Inference only; Aehr 10-K filed 2026-07-27 names no competitor in retrieved excerpt",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Five largest customers were ~70% of FY2026 revenue (77% FY2025, 93% FY2024). FY2026: three customers at ~26%, 14%, 11%. None are named in the 10-K. Web reports (Nasdaq/SeekingAlpha press releases, undated in results) describe a lead AI-processor customer (initial $10M order Dec 2024, then $14M) and a silicon-photonics hyperscale-datacenter customer with a FOX-XP follow-on; customers unnamed. China rival Suzhou Semight is in patent litigation (suit filed 2024-10-16; partial invalidation upheld; infringement case suspended).",
+  "key_risks": [
+    "Extreme customer concentration; unnamed lead AI customer",
+    "Lumpy order timing",
+    "China patent dispute with Semight",
+    "Dependence on non-US component suppliers and tariffs"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

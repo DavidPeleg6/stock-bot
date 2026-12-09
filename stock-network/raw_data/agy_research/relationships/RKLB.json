@@ -1,0 +1,50 @@
+{
+  "ticker": "RKLB",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "RDW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Redwire's 10-K names Rocket Lab as a competitor in space components; overlap in solar arrays/spacecraft components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Rocket Lab's space-systems revenue grows more than 30% y/y, then Redwire commercial space-component bookings face pricing pressure within 2 quarters.",
+      "source": "Redwire 10-K filed 2026-02-27 (Item 1 Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Lockheed Martin for SDA/Space Force satellite constellation awards (Rocket Lab holds SDA awards totalling over $1.3B per press).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SDA awards the next tranche mostly to LMT-class primes rather than Rocket Lab, then RKLB's space-systems backlog growth stalls within 2 quarters.",
+      "source": "NASASpaceflight 2025-12 Rocket Lab overview; nasdaq.com 2026 SDA award coverage",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "FLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Firefly Aerospace (US-listed) competes in small/medium launch and in-space/lunar services.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Firefly's Alpha or Eclipse flies successfully ahead of Neutron, then RKLB loses at least one announced medium-launch award within 4 quarters.",
+      "source": "Rocket Lab 10-K filed 2026-02-26 (diverse competition in launch/spacecraft)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "FY2025: top five customers about 49% of revenue and about 77% of backlog (10-K filed 2026-02-26); names not disclosed. 2026 deals: Space Force SB-AMTI ($397M, US government); SDA Tranche 3 Tracking (up to $816M); Synspective 20 Electron launches signed 2026-09-30 (Synspective is listed in Tokyo, not US); confidential customer 5 Neutron + 3 Electron (2026-05). SpaceX private competitor.",
+  "key_risks": [
+    "Neutron first launch slipping beyond 2026",
+    "Fixed-price SB-AMTI overrun risk",
+    "Customer concentration (top five 49%)",
+    "Sole-source suppliers"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

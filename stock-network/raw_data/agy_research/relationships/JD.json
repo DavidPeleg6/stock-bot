@@ -1,0 +1,72 @@
+{
+  "ticker": "JD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "BABA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alibaba (Tmall/Taobao) is JD's primary China e-commerce competitor; 20-F lists major e-commerce operators as competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alibaba escalates instant-retail subsidies, then JD's retail operating margin falls at least 100 bps within 2 quarters.",
+      "source": "JD 20-F filed 2026-04-16 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PDD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PDD's discount-focused Pinduoduo competes for Chinese value-seeking shoppers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PDD grows domestic GMV faster than JD, then JD's active-customer growth slows within 2 quarters.",
+      "source": "JD 20-F filed 2026-04-16 (Competition)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Walmart sold its JD stake in 2024 (about $3.6B) but said it would keep a commercial relationship (Sam's Club China on JD).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Walmart China sales through JD fall, then JD third-party fulfilment revenue is affected within 2 quarters (low materiality).",
+      "source": "Fortune/The Register 2024-08-21/22",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Electronics and home appliances were RMB605.1bn of JD net product revenue in 2025; Apple is a leading phone brand sold on JD.",
+      "revenue_exposure": "Electronics and home appliances = RMB605,131m in 2025 (20-F); Apple share unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple iPhone China unit sales fall 10%+, then JD electronics revenue growth drops below 5% within 2 quarters.",
+      "source": "JD 20-F filed 2026-04-16 (Note: product revenues)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Tencent (WeChat) is a strategic traffic/payment partner and shareholder of JD.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tencent changes WeChat traffic terms to JD, then JD marketplace new-customer acquisition costs rise within 2 quarters.",
+      "source": "JD 20-F filed 2026-04-16 (related parties/strategic partners)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No customer concentration (consumers). Suppliers on one-year framework agreements with no guarantee of supply (20-F filed 2026-04-16). Product revenue 2025: electronics/appliances RMB605.1bn; general merchandise RMB418bn+.",
+  "key_risks": [
+    "China consumer demand and price war with BABA/PDD/Douyin",
+    "Antitrust/platform regulation",
+    "Reliance on own logistics",
+    "Supplier terms renewed annually"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

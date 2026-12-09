@@ -1,0 +1,72 @@
+{
+  "ticker": "BBY",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Apple is one of five suppliers that together made up ~55% of FY2026 merchandise purchases.",
+      "revenue_exposure": "Part of ~55% of BBY purchases for Apple, Samsung, HP, LG, Sony combined (FY2026 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Apple cuts channel allocation or shifts to direct sales, then Best Buy comparable sales in computing/mobile decline within 2 quarters.",
+      "source": "Best Buy FY2026 10-K filed 2026-03-18 (Risk Factors: key suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPQ",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "HP is one of the five largest suppliers (computing) within ~55% of purchases.",
+      "revenue_exposure": "Part of ~55% combined for top five suppliers",
+      "strength": "strong",
+      "hypothesis": "If HP PC shipments to retail fall >10%, then Best Buy computing revenue falls within 2 quarters.",
+      "source": "Best Buy FY2026 10-K filed 2026-03-18",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sony is one of the five largest suppliers (TVs, gaming, cameras).",
+      "revenue_exposure": "Part of ~55% combined for top five suppliers",
+      "strength": "strong",
+      "hypothesis": "If Sony cuts retail allocations, then Best Buy gaming/TV sales decline within 2 quarters.",
+      "source": "Best Buy FY2026 10-K filed 2026-03-18",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon is a principal online competitor in consumer electronics.",
+      "revenue_exposure": "n/a",
+      "strength": "strong",
+      "hypothesis": "If Amazon undercuts Best Buy on top electronics SKUs, then Best Buy comp sales decline within 2 quarters.",
+      "source": "Best Buy FY2026 10-K filed 2026-03-18 (Competition; named from filing knowledge, not shown in excerpt)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes in consumer electronics.",
+      "revenue_exposure": "n/a",
+      "strength": "moderate",
+      "hypothesis": "If Walmart expands electronics assortment, then Best Buy comp sales decline within 2 quarters.",
+      "source": "Best Buy FY2026 10-K filed 2026-03-18 (Competition; not verified in excerpt)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Top 20 suppliers ~80% of FY2026 merchandise purchased; Apple, Samsung, HP, LG, Sony ~55%. Samsung and LG are non-US-ticker or not in universe so not included as links. Memory cost inflation flagged by management as a computing cost/supply risk; FY27 revenue guidance raised to $43.0-43.3B (Q3 FY27 report).",
+  "key_risks": [
+    "Supplier concentration (top five ~55% of purchases)",
+    "Memory/component cost inflation",
+    "Tariffs",
+    "Online competition and consumer demand cyclicality"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ticker": "AMBQ",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Ambiq is fabless and relies on a single third-party wafer supplier (identified in its S-1 era disclosures as TSMC; the 10-K excerpt does not name it).",
+      "revenue_exposure": "unknown (Ambiq is a tiny customer of the foundry)",
+      "strength": "critical",
+      "hypothesis": "If the sole wafer supplier cannot allocate capacity at Ambiq's process node, then Ambiq quarterly revenue misses guidance within 2 quarters.",
+      "source": "Ambiq Micro FY2025 10-K filed 2026-03-05 (Risk Factors: single third-party supplier for wafers); supplier identity per S-1 filed 2025-07-03, not confirmed in the excerpt",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "FY2025 10-K filed 2026-03-05: three end customers each >=10% of 2025 net sales (not named); >200 end customers via distributors. Distributor B ~21% and Distributor C ~20% of 2025 net sales (unnamed). Huawei (Entity List, not a tradable US ticker) was ~41% of 2024 sales and 0.1% of 2025; mainland China fell to 8.6% of 2025 net sales from 50% in 2024. Competitors and named OEM customers were not found in sourced material, so none are asserted.",
+  "key_risks": [
+    "Single wafer supplier dependency",
+    "Customer and distributor concentration (3 end customers >=10%; two distributors ~41% combined)",
+    "Huawei/China exposure collapse and Entity List compliance",
+    "Design-win cadence in wearables and edge AI; expected opex rise of ~$30M in 2026"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:15+02:00"
+  }
+}

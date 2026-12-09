@@ -1,0 +1,128 @@
+{
+  "ticker": "VOD",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Ten-year strategic partnership (about $1.5B) moving Vodafone to Azure and generative AI for customer service.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure capacity or terms change, then Vodafone cloud and AI migration milestones slip within 4 quarters.",
+      "source": "itpro report on Vodafone-Microsoft deal; Vodafone FY26 20-F filed 2026-05-22",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "May 2026 multi-year collaboration with AWS for a European sovereign cloud for German businesses and public authorities; May 2026 AWS trial for IoT core apps on Nokia.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS European Sovereign Cloud launches on schedule in Germany, then Vodafone Business Germany announces sovereign-cloud customers within 4 quarters.",
+      "source": "Vodafone newsroom 2026-05-07 and 2026-05-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Vodafone Business partners with Google Cloud for AI and cybersecurity tools.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud terms shift, then Vodafone Business cloud product launches are delayed within 4 quarters.",
+      "source": "Vodafone Business release (general mention); not in filing excerpt",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Primary vendor for VodafoneThree UK RAN (over 10,000 sites) under an eight-year, 2bn-plus pound contract.",
+      "revenue_exposure": "unknown (supplier-side; part of 11bn pound UK plan)",
+      "strength": "strong",
+      "hypothesis": "If VodafoneThree defers RAN rollout, then Ericsson UK RAN sales are lower within 4 quarters.",
+      "source": "VodafoneThree press release 2025-09-22; Express and Star",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia covers about 7,000 UK sites; in Feb 2026 Nokia was also licensed to sell Vodafone network APIs via Network as Code.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VodafoneThree meets its 5G SA site targets, then Nokia recognizes UK RAN revenue as guided within 4 quarters.",
+      "source": "VodafoneThree press release 2025-09-22; Vodafone newsroom 2026-02-17",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CKHUY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CK Hutchison owns the 49% stake in VodafoneThree (Vodafone 51%), the UK merger of Vodafone UK and Three UK.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VodafoneThree misses synergy targets, then CKHUY impairs the carrying value within 4 quarters.",
+      "source": "Vodafone merger announcements 2025; Vodafone FY26 20-F filed 2026-05-22",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LBTYA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Joint venture partner in VodafoneZiggo (Netherlands); Vodafone announced sale of its interests with about 1bn euro cash proceeds.",
+      "revenue_exposure": "~1bn euro cash proceeds (announced)",
+      "strength": "moderate",
+      "hypothesis": "If the VodafoneZiggo sale closes, then Vodafone reduces net debt by about 1bn euros within 4 quarters.",
+      "source": "Vodafone FY26 20-F filed 2026-05-22 (strategy page: announced sale of interests in VodafoneZiggo)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Deutsche Telekom is the main German rival; Vodafone Germany markets gigabit to about 75% of homes.",
+      "revenue_exposure": "Germany ~25% of Vodafone revenue (20-F market-share graphic, approximate)",
+      "strength": "strong",
+      "hypothesis": "If Deutsche Telekom cuts German broadband prices, then Vodafone Germany broadband net adds stay negative within 2 quarters.",
+      "source": "Vodafone FY26 20-F filed 2026-05-22 (Strategy: positions in three-player markets)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TEF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Telefonica competes in Germany (O2), Spain-adjacent and UK markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If O2 undercuts on mobile pricing, then Vodafone Germany mobile service growth falls below 3% within 2 quarters.",
+      "source": "Vodafone FY26 20-F filed 2026-05-22 (three-player market structure)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORAN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Orange competes in Spain, Romania, Europe business markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Orange raises Spain prices, then Vodafone Spain ARPU holds within 2 quarters.",
+      "source": "Vodafone FY26 20-F filed 2026-05-22 (Europe market competition)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "No single customer concentration (consumer and enterprise telecom). 1&1 (German, not US-listed) moved 12 million-plus customers onto Vodafone's network in FY26, a wholesale customer. Vodacom (Africa) is a majority-owned listed subsidiary; Safaricom is a non-controlled associate.",
+  "key_risks": [
+    "German broadband customer losses (gigabit down 136k in FY26)",
+    "ARPU pressure in Europe and FX in Africa/Turkiye",
+    "Vendor concentration for RAN (Ericsson/Nokia)",
+    "Debt and capex burden from VodafoneThree UK rollout",
+    "Regulatory and sovereign-risk exposure in Africa"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:39:23+02:00"
+  }
+}

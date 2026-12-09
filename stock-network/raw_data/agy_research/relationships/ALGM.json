@@ -1,0 +1,61 @@
+{
+  "ticker": "ALGM",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "UMC is a primary wafer foundry for Allegro IC products.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If UMC wafer pricing rises more than 10%, then Allegro gross margin falls at least 100 bps within 2 quarters.",
+      "source": "ALGM 10-K filed 2026-05-21 (Risk factors: wafer fabrication)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSEM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Tower Semiconductor is a primary wafer foundry for Allegro.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tower suffers a fab disruption, then Allegro shipments of affected ICs decline within 1 quarter.",
+      "source": "ALGM 10-K filed 2026-05-21 (Risk factors: wafer fabrication)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is a primary wafer foundry for Allegro.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC raises mature-node pricing, then Allegro gross margin declines within 2 quarters.",
+      "source": "ALGM 10-K filed 2026-05-21 (Risk factors: wafer fabrication)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "6282.TW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Acbel Polytech integrated Allegro high-speed current sensors into AI data center power solutions (Allegro release 2026-10-27).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Acbel ships 800V AI power shelves at volume, then Allegro data-center revenue grows quarter over quarter within 3 quarters.",
+      "source": "Allegro press release 2026-10-27 (datacentremagazine/globenewswire)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "No end customer exceeded 10% of net sales in FY2024-FY2026; top 20 customers about half. Distributors were ~55.0% of FY2026 net sales; largest non-affiliated distributor 9.4%. Polar Semiconductor (US fab, private) is also a wafer source. Allegro projects a $1.7B AI data-center SAM by FY2031.",
+  "key_risks": [
+    "Reliance on few third-party foundries",
+    "Automotive/EV demand cyclicality",
+    "Distributor concentration",
+    "Competition from larger analog/power vendors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:09"
+  }
+}

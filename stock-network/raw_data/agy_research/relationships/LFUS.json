@@ -1,0 +1,105 @@
+{
+  "ticker": "LFUS",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Arrow Electronics is Littelfuse's largest customer (distributor).",
+      "revenue_exposure": "9.5% of FY2025 net sales (10-K filed 2026-02-19); 9.4% FY2024; 11.2% FY2023",
+      "strength": "critical",
+      "hypothesis": "If Arrow cuts Littelfuse inventory by 10%+, then Littelfuse Electronics segment sales fall within 1-2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eaton (Bussmann) is a named Electronics-segment competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eaton wins data-center circuit protection awards, then Littelfuse data-center growth guidance is lowered within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "onsemi is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If onsemi wins SiC/protection design-ins, then Littelfuse semiconductor revenue lags within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Infineon is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infineon ramps SiC share, then Littelfuse power semiconductor pricing declines within 3 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "STMicroelectronics is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ST gains discrete/TVS share, then Littelfuse Electronics segment growth lags within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vishay is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Vishay gains discretes share, then Littelfuse Electronics sales growth lags within 2 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTDKY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TDK is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TDK expands protection offerings, then Littelfuse passive/protection pricing weakens within 3 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SMTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Semtech is a named competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Semtech wins TVS design-ins, then Littelfuse losses share in ESD within 3 quarters.",
+      "source": "Littelfuse 10-K filed 2026-02-19 (Competition)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Sales to Arrow 9.5% of FY2025 net sales; no other customer above 10%; over 4,000 customers; 65% of sales outside US, 24% to China (10-K filed 2026-02-19). Data-center design win in 800V systems with an unnamed market leader (Q1 2026 call, 2026-05-06). Basler Electric acquired (about $350M, closed Dec 2025).",
+  "key_risks": [
+    "Distributor inventory swings (Arrow)",
+    "China exposure (24%)",
+    "Auto and industrial cyclicality",
+    "Integration of Basler"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:32"
+  }
+}

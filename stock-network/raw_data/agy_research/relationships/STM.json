@@ -199,6 +199,50 @@
       "hypothesis": "If HP Inc. Printing segment hardware and supplies volumes decline by more than 5% year-over-year, then STM's legacy MEMS and custom ASIC printhead revenue will contract within 2 quarters.",
       "source": "STMicroelectronics FY2025 Form 20-F (filed Feb 26, 2026)",
       "confidence": "high"
+    },
+    {
+      "counterparty": "ROHCY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rohm competes in SiC MOSFETs and power ICs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rohm SiC price cuts exceed 10%, then STM SiC gross margin declines within two quarters.",
+      "source": "STMicroelectronics 20-F filed 2026-02-26 (competition/suppliers)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVTS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Navitas competes in GaN/SiC power devices.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Navitas wins a major Nvidia 800V HVDC slot, then STM power-discrete share declines within 12 months.",
+      "source": "STMicroelectronics 20-F filed 2026-02-26 (competition/suppliers)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SLOIY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Soitec supplies SOI and SmartSiC engineered substrates to STMicroelectronics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Soitec reports SmartSiC volume ramps, then STM SiC substrate cost per wafer falls within 12 months.",
+      "source": "STMicroelectronics 20-F filed 2026-02-26 (competition/suppliers); Soitec press releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QRVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Qorvo competes in RF front-end/power and UWB.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Qorvo UWB wins increase, then STM RF revenue falls within 12 months.",
+      "source": "STMicroelectronics 20-F filed 2026-02-26 (competition/suppliers)",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "High customer concentration: per STM's FY2025 Form 20-F (filed Feb 26, 2026), its top 10 customers accounted for approximately 81% of total net revenues (up from ~79% in 2024), led by Apple at 17.7% (up from 14.5% in 2024 and 12.3% in 2023), plus two distributor customers each exceeding 10% of revenue. Other disclosed Top-10 OEM customers include Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla, and Vitesco.",

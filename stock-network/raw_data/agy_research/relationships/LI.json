@@ -1,0 +1,61 @@
+{
+  "ticker": "LI",
+  "as_of": "2026-12-09",
+  "relationships": [
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Filing says Tesla holds a dominant position in NEVs above RMB200,000.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla China cuts prices on Model Y/new SUVs, then Li Auto L-series deliveries and ASP weaken within 2 quarters.",
+      "source": "LI 20-F filed 2026-04-10 (competition/suppliers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NIO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Premium China NEV competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NIO ES-series China deliveries beat guidance, then Li Auto share in RMB300k+ SUVs declines within 2 quarters.",
+      "source": "LI 20-F filed 2026-04-10 (competition/suppliers) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "XPEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "China smart-EV peer; Mona/G-series compete in mid-high segment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If XPeng monthly deliveries top 40k for 2 months, then Li Auto monthly deliveries lose share within 2 quarters.",
+      "source": "LI 20-F filed 2026-04-10 (competition/suppliers) (competition, general)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Li Auto used NVIDIA Thor-U in 2025 i6; 2026 models move to in-house Mach M100.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Li Auto extends Mach M100 to all new 2027 models, then Li's NVIDIA Thor purchases fall within 4 quarters.",
+      "source": "Gasgoo 2026 Li i6/L9 supplier overview",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Customers are retail consumers in China, no concentration. Battery cells: CATL (HK/Shenzhen listed; 5-year strategic agreement Sep 2025 per press), Sunwoda, CALB (all non-US-listed); filing flags industry-wide advanced battery cell shortage since 2H 2025. Huawei HIMA and Xiaomi are named competitors (not US-listed); BYD named dominant under RMB200k (BYDDY OTC).",
+  "key_risks": [
+    "China NEV price war and subsidy phase-out",
+    "Battery cell shortage",
+    "Single-source suppliers",
+    "Regulation/VIE structure"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (scheduled weekly expansion)",
+    "researched_at": "2026-12-09T08:38:07"
+  }
+}
