@@ -642,7 +642,7 @@ def build(live):
 <div class="actors">
 <div><h4 style="color:var(--copper)">Claude Code</h4><p>Owns the code and every decision. Checks Stocky's notes at 06:00 daily; adds supply-chain companies every Wednesday.</p></div>
 <div><h4 style="color:#7AA6F0">agy (Gemini)</h4><p>Link research, the monthly post-mortem, and one of the three forecaster slots in the v6 tournament (with Claude Opus and Sonnet).</p></div>
-<div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports. Its deep-dive lanes add sourced facts to company notes, one run at a time on local Gemma 4 12B (solar-mini as fallback). Plain code does the routine part: picking and claiming the ticker, gathering the data already collected, checking every bullet and dropping repeats. The model only researches and writes. Never decides.</p></div>
+<div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports. Its deep-dive lanes add sourced facts to company notes, one run at a time on Claude Haiku 5.5, falling back to local Gemma 4 12B and then free solar-mini. Every dive starts from agy (Gemini 4 Hydrogen) research leads, with claude -p as agy's fallback. Plain code does the routine part: picking and claiming the ticker, gathering the data already collected, checking every bullet and dropping repeats. The model only researches and writes. Never decides.</p></div>
 <div><h4 style="color:#B79BE8">Obsidian</h4><p>One note per company with its links, classical analysis and signals, rebuilt after every daily run.</p></div>
 </div></section>
 
