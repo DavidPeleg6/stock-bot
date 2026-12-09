@@ -14,13 +14,19 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 import stocky_dd_lib as L  # noqa: E402
 
 RECENT_BULLETS = 20
+ANALYST_DAYS = 45
+NEWS_MAX = 15
+NAME_STOP = {"inc.", "corp", "corporation", "company", "holdings", "group", "limited", "technologies",
+             "technology", "systems", "international", "global", "the", "plc", "n.v."}
 BULLET_CHARS = 150
+PROJECT_PY = r"C:\Users\David\AppData\Local\Programs\Python\Python312\python.exe"
 
 
 def candidates(min_age_days: int):
@@ -38,6 +44,62 @@ def candidates(min_age_days: int):
     return [s for _, s in never] + [s for _, _, s in stale]
 
 
+def _jload(rel):
+    try:
+        return json.loads((L.NET / "raw_data" / rel).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+_ANALYST_CODE = r'''
+import sys, pandas as pd
+a = pd.read_parquet(sys.argv[1]); t = sys.argv[2]; days = int(sys.argv[3])
+a = a[(a["ticker"] == t) & (pd.to_datetime(a["GradeDate"]) >= pd.Timestamp.now() - pd.Timedelta(days, unit="D"))]
+for _, r in a.sort_values("GradeDate", ascending=False).head(12).iterrows():
+    print(f"analyst (yfinance): {str(r['GradeDate'])[:10]} {r['Firm']} {r['Action']} -> {r['ToGrade']}, target {r['currentPriceTarget']}")
+'''
+
+
+def analyst_actions(t: str) -> list[str]:
+    """Recent analyst actions from collectors/analyst_targets.py output. Run in the project Python
+    (it has pandas/pyarrow; Hermes' script interpreter may not)."""
+    import subprocess
+    try:
+        r = subprocess.run([PROJECT_PY, "-c", _ANALYST_CODE, str(L.NET / "raw_data" / "analyst_history.parquet"),
+                            t, str(ANALYST_DAYS)], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=60)
+        return [ln for ln in r.stdout.splitlines() if ln.startswith("analyst")]
+    except Exception:
+        return []
+
+
+def project_data(t: str, company: str, existing: list[str]) -> list[str]:
+    """Facts the collectors already have for this ticker, so the agent need not search for them.
+    News headlines are filtered by a static relevance rule (ticker or company-name token in the
+    title) and by TF-IDF against bullets already in the note, so only new, on-topic leads remain."""
+    out = []
+    ev = _jload("events.json").get("tickers", {}).get(t)
+    if ev:
+        out.append("events.json: " + ", ".join(f"{k}={v}" for k, v in ev.items() if v not in (None, "")))
+    sec = _jload("sec_signals.json").get("tickers", {}).get(t)
+    if sec:
+        ins = sec.get("insider") or {}
+        out.append(f"sec_signals.json: last 10-K {sec.get('last_10k')}, last 10-Q {sec.get('last_10q')}, "
+                   f"Form 4 filings {ins.get('form4_filings')}, insider buys {ins.get('buy_count')} / sells {ins.get('sell_count')}")
+    out += analyst_actions(t)
+    news = _jload("news.json").get("tickers", {}).get(t) or []
+    words = {w for w in re.findall(r"[a-z]{4,}", company.lower()) if w not in NAME_STOP}
+    rel = [n for n in news if re.search(r"\b" + re.escape(t) + r"\b", n.get("title", ""))
+           or words & set(re.findall(r"[a-z]{4,}", n.get("title", "").lower()))]
+    dups = L.near_duplicates([n.get("title", "") for n in rel], existing, threshold=0.6)
+    kept = [n for i, n in enumerate(rel) if i not in dups][:NEWS_MAX]
+    for n in kept:
+        out.append(f"news lead: {n.get('published', '')[:10]} {n.get('publisher')}: {n.get('title')} {n.get('link')}")
+    if news:
+        out.append(f"(news.json: {len(news)} headlines, {len(news) - len(rel)} off-topic and {len(dups)} already in the note were dropped)")
+    return out
+
+
 def context_block(st: dict, company: str) -> str:
     deep = [s for s in st["sections"] if s["deep"]]
     recent = [b for s in deep for b in s["bullets"]][-RECENT_BULLETS:]
@@ -50,6 +112,11 @@ def context_block(st: dict, company: str) -> str:
         f"already recorded (latest {len(recent)} bullets, truncated; do not repeat these facts):",
     ]
     lines += ["  " + b[:BULLET_CHARS] + ("…" if len(b) > BULLET_CHARS else "") for b in recent] or ["  (none)"]
+    allb = [b for s in st["sections"] for b in s["bullets"]]
+    pdata = project_data(st["ticker"], company, allb)
+    if pdata:
+        lines.append("PROJECT DATA already collected (use for '(our data: X as of DATE)' and as leads; verify before citing):")
+        lines += ["  " + x for x in pdata]
     return "\n".join(lines)
 
 

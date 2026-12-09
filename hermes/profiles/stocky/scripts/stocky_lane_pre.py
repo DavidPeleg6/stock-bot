@@ -30,6 +30,28 @@ def gate_admits(kind: str = "lane") -> bool:
         return True
 
 
+def agy_leads(ticker: str, company: str) -> str:
+    """David (2026-12-08): use agy with Hydrogen in every dive. Run it here, in code, so a small
+    local model can't skip it; stocky_agy.py falls back to claude -p when agy is out of usage."""
+    import subprocess
+    prompt = (f"{company} ({ticker}): list the material events of the last 90 days - news, press releases, "
+              "SEC filings, earnings date and guidance, deals, customers, suppliers, partners, product launches, "
+              "management changes, regulatory actions, analyst rating changes (firm + date). Give publisher, "
+              "date and URL for every item. Plain bullet list, no preamble.")
+    try:
+        r = subprocess.run([sys.executable, str(HERE / "stocky_agy.py"), "--label", ticker, "--timeout", "300",
+                            "--prompt", prompt], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=420)
+        out = (r.stdout or "").strip()
+    except Exception as exc:
+        out = f"(agy step failed: {type(exc).__name__}: {exc})"
+    if len(out) > 12000:
+        out = out[:12000] + "\n...(truncated; full answer in the saved file named on the first line)"
+    return ("\nAGY HYDROGEN LEADS (already fetched for you by the pre-run script; these are LEADS, not sources: "
+            "verify each against its URL or an independent source before writing, drop what you cannot verify):\n"
+            + (out or "(agy returned nothing)"))
+
+
 def main() -> int:
     owner = f"lane-{os.getpid()}-{int(time.time())}"
     names = L.company_names()
@@ -48,6 +70,7 @@ def main() -> int:
         return 0
     L.ledger({"event": "claim", "ticker": t, "owner": owner})
     print(P.context_block(picked, names.get(t, "")))
+    print(agy_leads(t, names.get(t, "") or t))
     print(f"\nWRITE STEP: put your bullets (one per line, starting '- [TAG]') in "
           f"D:/Hermes/profiles/stocky/cache/scratch/dd_{t}.md, then run:\n"
           f"  python \"{APPEND}\" --ticker {t} --owner {owner} --bullets "
