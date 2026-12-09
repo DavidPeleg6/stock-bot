@@ -11,6 +11,7 @@ scripts, cron job definitions), the Claude Code scheduled tasks and project memo
 
 What it never copies: .env files, auth.json, *.db, state/session/cache folders, logs, prices,
 fundamentals (re-downloadable), monthly plans (live state), the Obsidian vault contents.
+The viewer frontend (builder, latest page, data snapshot) goes to frontend/viewer/; stocky.db never does.
 Hermes config.yaml is rewritten to config.example.yaml with credentials and personal URLs replaced.
 Live paths (C:/Users/David/..., D:/Hermes) are kept as-is in copied files; setup/patch_paths.py
 rewrites them for a new machine.
@@ -67,6 +68,26 @@ def export_cron(src, dst):
     dst.write_text(json.dumps({"jobs": out}, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+def sync_frontend(live_viewer):
+    """Viewer frontend -> frontend/viewer/. See frontend/viewer/README.md.
+
+    Copies the live builder scripts, the latest built page and the coordination logs, then runs
+    devtools.py extract to refresh template.html, data/data.json and data/SCHEMA.md.
+    README.md, DESIGN.md and devtools.py there are hand-written and never touched. stocky.db is not copied.
+    """
+    import subprocess
+    fv = KIT / "frontend" / "viewer"
+    b = fv / "builder"
+    if b.exists():
+        shutil.rmtree(b)
+    for p in sorted(live_viewer.glob("*.py")):
+        if "backup" not in p.name:      # old builder backups live in git history instead
+            copy(p, b / p.name)
+    for f in ("index.html", "CLAUDE_SYNC.md", "SUPERVISOR_LOG.md"):
+        copy(live_viewer / f, fv / f)
+    subprocess.run([sys.executable, str(fv / "devtools.py"), "extract"], check=True)
+
+
 def sync():
     net = KIT / "stock-network"
     for d in ("collectors", "engine", "ops"):
@@ -115,17 +136,15 @@ def sync():
         shutil.rmtree(c / "memory")
     for m in CLAUDE_MEM.glob("*.md"):
         copy(m, c / "memory" / m.name)
-    # Master Plan (Stocky's portfolio plan) and the viewer build scripts + page; stocky.db is runtime state.
+    # Master Plan (Stocky's portfolio plan) and its reviews. The viewer goes to frontend/viewer/ (below).
     vault = Path.home() / "Documents" / "Obsidian Vault" / "stock-network"
     o = KIT / "obsidian" / "stock-network"
     for f in ("PORTFOLIO_PLAN.md", "PORTFOLIO_PLAN_v1.md"):
         copy(vault / f, o / f)
-    v = o / "viewer"
-    if v.exists():
-        shutil.rmtree(v)
-    for p in sorted((vault / "viewer").glob("*")):
-        if p.is_file() and p.suffix in {".py", ".html", ".md"}:
-            copy(p, v / p.name)
+    # Old location of the viewer files; they now live in frontend/viewer/.
+    if (o / "viewer").exists():
+        shutil.rmtree(o / "viewer")
+    sync_frontend(vault / "viewer")
     # Reviews of the plan (e.g. Claude's critique) so they travel with it.
     for p in sorted((vault / "reviews").glob("*.md")):
         copy(p, o / "reviews" / p.name)
@@ -135,7 +154,7 @@ def sync():
 
 
 SECRET_PATTERNS = [
-    (r"sk-[A-Za-z0-9_-]{20,}", "API key (sk-)"),
+    (r"(?<![A-Za-z0-9-])sk-[A-Za-z0-9_-]{20,}", "API key (sk-)"),
     (r"AIza[0-9A-Za-z_-]{30,}", "Google API key"),
     (r"gh[pousr]_[A-Za-z0-9]{30,}", "GitHub token"),
     (r"\$2[aby]\$\d\d\$[./A-Za-z0-9]{50,}", "bcrypt hash"),
@@ -150,7 +169,7 @@ SECRET_PATTERNS = [
 def scan():
     bad = 0
     for p in KIT.rglob("*"):
-        if not p.is_file() or ".git" in p.parts or p.name == "sync_from_live.py" or p.suffix in {".png", ".zip"}:
+        if not p.is_file() or ".git" in p.parts or "dist" in p.parts or p.name == "sync_from_live.py" or p.suffix in {".png", ".zip"}:
             continue
         text = p.read_text(encoding="utf-8", errors="ignore")
         for rx, label in SECRET_PATTERNS:

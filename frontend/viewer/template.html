@@ -1,736 +1,4 @@
-import json, os, re, sqlite3, collections, datetime, hashlib
-
-BASE = r"C:/Users/David/Desktop/stock-bot/stock-network"
-VAULT = r"C:/Users/David/Documents/Obsidian Vault/stock-network"
-OUT = os.path.join(VAULT, "viewer")
-os.makedirs(OUT, exist_ok=True)
-now = datetime.datetime.now().isoformat(timespec="seconds")
-
-uni = json.load(open(BASE + "/raw_data/universe.json", encoding="utf-8"))
-core = list(uni.get("core", [])); tickers = list(uni.get("tickers", []))
-graph = json.load(open(BASE + "/raw_data/graph.json", encoding="utf-8"))
-edges = graph.get("edges", []) or []
-plan = json.load(open(BASE + "/monthly_recommendations/current.json", encoding="utf-8"))
-
-degree = collections.Counter(); etypes = collections.Counter(); estrength = collections.Counter()
-for e in edges:
-    if isinstance(e, dict):
-        a, b = e.get("from"), e.get("to")
-        if a: degree[a] += 1
-        if b: degree[b] += 1
-        etypes[str(e.get("type", "?"))] += 1
-        estrength[str(e.get("strength", "?"))] += 1
-
-notes_dir = os.path.join(VAULT, "companies")
-sec_re = re.compile(r"^### New data collected — (\d{4}-\d{2}-\d{2})", re.M)
-comp_re = re.compile(r'^company:\s*"?([^"\n]+)"?', re.M)
-TIERS = ["CONFIRMED", "REPORTED", "UNCONFIRMED", "RUMOR", "UNRESOLVED"]
-info = {}
-tier_total = collections.Counter()
-for t in tickers:
-    path = os.path.join(notes_dir, f"{t}.md")
-    rec = {"ticker": t, "company": "", "note": False, "lines": 0, "sections": 0, "last": "", "validation": 0, "tiers": {}}
-    if os.path.exists(path):
-        try:
-            txt = open(path, encoding="utf-8", errors="replace").read()
-        except Exception:
-            txt = ""
-        rec["note"] = True
-        rec["lines"] = txt.count("\n") + 1
-        m = comp_re.search(txt[:2000])
-        if m: rec["company"] = m.group(1).strip()
-        dates = sec_re.findall(txt)
-        rec["sections"] = len(dates)
-        rec["last"] = max(dates) if dates else ""
-        rec["validation"] = txt.count("(validation)")
-        for tier in TIERS:
-            c = txt.count("[" + tier)
-            if c: rec["tiers"][tier] = c; tier_total[tier] += c
-    if not rec["company"]:
-        fp = os.path.join(BASE, "raw_data", "fundamentals", f"{t}.json")
-        try:
-            fj = json.load(open(fp, encoding="utf-8"))
-            rec["company"] = str((fj.get("profile") or {}).get("name") or fj.get("name") or "")
-        except Exception:
-            pass
-    rec["degree"] = degree.get(t, 0)
-    rec["bucket"] = "core" if t in core else "supply_chain"
-    info[t] = rec
-
-positions = plan.get("positions", []) or []
-pos_by_ticker = {p.get("ticker"): p for p in positions if isinstance(p, dict)}
-for t in tickers:
-    info[t]["in_plan"] = t in pos_by_ticker
-
-db_path = os.path.join(OUT, "stocky.db")
-if os.path.exists(db_path): os.remove(db_path)
-con = sqlite3.connect(db_path)
-cur = con.cursor()
-cur.execute("CREATE TABLE tickers (ticker TEXT PRIMARY KEY, company TEXT, bucket TEXT, degree INTEGER, note INTEGER, last_section TEXT)")
-cur.execute("CREATE TABLE edges (src TEXT, dst TEXT, rel_type TEXT, strength TEXT)")
-cur.execute("CREATE TABLE plan_positions (month TEXT, ticker TEXT, weight REAL, dollars REAL, shares REAL, composite REAL, scores_json TEXT, position_json TEXT, actual_weight REAL, entry_price REAL, entry_date TEXT, conviction REAL, cluster INTEGER, thesis TEXT, catalyst TEXT, risk TEXT, in_llm_call INTEGER, reviewed_by_llm INTEGER)")
-# DB-DEPTH step 2 (PORTFOLIO_PLAN §9 #2): import live current.json fully so
-# the DB alone answers why-in / why-out (e.g. MU in, SNDK despite negative
-# spillover, NVDA out). Structured rationale columns on plan_positions plus
-# plan_meta / plan_candidates / plan_excluded / plan_hypotheses tables;
-# position_json retained verbatim for backward compatibility.
-cur.execute("CREATE TABLE plan_meta (month TEXT, asof TEXT, created_at TEXT, capital REAL, simulated INTEGER, cash REAL, invested REAL, model_config_json TEXT, llm_review_json TEXT)")
-cur.execute("CREATE TABLE plan_candidates (ticker TEXT, rank INTEGER, composite0 REAL, composite REAL, conviction REAL, cluster INTEGER, in_llm_call INTEGER, excluded INTEGER, selected INTEGER, scores_json TEXT, candidate_json TEXT)")
-cur.execute("CREATE TABLE plan_excluded (ticker TEXT, conviction REAL, reason TEXT)")
-cur.execute("CREATE TABLE plan_hypotheses (ticker TEXT, idx INTEGER, text TEXT, check_text TEXT, test_json TEXT)")
-cur.execute("CREATE TABLE sections (ticker TEXT, section_date TEXT, validation INTEGER)")
-cur.execute("CREATE TABLE batches (source TEXT, rows INTEGER, imported_at TEXT)")
-# DB-DEPTH step 1 (PORTFOLIO_PLAN §9): claims parsed from notes survive rebuilds
-# (this script deletes/recreates the DB each run, so claims are regenerated here
-# deterministically; standalone import_claims.py uses identical keys/logic).
-# dedupe_key = sha1(ticker|source_url|normalized-text-prefix160): same URL +
-# same text = duplicate (skipped). supersedes_claim_id links a claim to the
-# most recent prior claim for the same ticker+URL when BOTH hold: word-set
-# Jaccard >=0.8 AND identical first-6-token subject opener (a revised
-# re-statement of the same fact). URL alone, or template similarity alone,
-# is not supersession (e.g. Q4 guidance vs FY guidance in one release).
-# Sections are processed in date order so supersedes chains follow chronology
-# even though note sections may appear out of order in the file.
-cur.execute("""CREATE TABLE claims (
-    claim_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    ticker TEXT, section_date TEXT, published_at TEXT, tier TEXT,
-    text TEXT, has_source INTEGER, source_url TEXT,
-    dedupe_key TEXT UNIQUE, supersedes_claim_id INTEGER, imported_at TEXT)""")
-cur.execute("CREATE INDEX idx_claims_ticker ON claims(ticker)")
-cur.execute("CREATE INDEX idx_claims_dedupe ON claims(dedupe_key)")
-# DB-DEPTH step 3 (PORTFOLIO_PLAN §9 #3): nightly outcome/test evaluation from prices.
-# Price source: raw_data/ohlcv/<T>.csv daily closes (pipeline price files).
-# status.json prices are NOT used: for current positions they equal entry_price
-# exactly (stale 2026-12-04 snapshot), which would fabricate 0% returns.
-# Anchor: position entry_date/entry_price from current.json; universe/candidate
-# benchmarks anchor at the plan-asof close (exact-date close required).
-# Endpoint: latest available close per series. Tests resolve only at/after
-# their check_date (derived: hypothesis text/check say "1-month"/"next month"
-# -> entry_date + 1 calendar month, stored in check_date); before that they
-# are PENDING with an interim observed value and is_pass NULL (never scored
-# early). Expired with no resolving price = EXPIRED_UNRESOLVED, is_pass 0
-# (counts as a miss) per PORTFOLIO_PLAN §4.
-import csv, calendar
-cur.execute("CREATE TABLE prices (ticker TEXT, date TEXT, close REAL)")
-cur.execute("CREATE INDEX idx_prices_ticker_date ON prices(ticker, date)")
-cur.execute("CREATE TABLE position_outcomes (ticker TEXT, entry_date TEXT, entry_price REAL, latest_date TEXT, latest_close REAL, return_since_entry REAL, weight REAL, contribution REAL)")
-cur.execute("CREATE TABLE test_outcomes (ticker TEXT, idx INTEGER, test_type TEXT, a TEXT, b TEXT, op TEXT, threshold REAL, check_date TEXT, status TEXT, is_pass INTEGER, a_return REAL, b_return REAL, observed REAL, evaluated_date TEXT)")
-cur.execute("CREATE TABLE plan_outcome (asof TEXT, entry_date TEXT, latest_date TEXT, portfolio_return REAL, ew_universe_return REAL, ew_n INTEGER, soxx_return REAL, spy_return REAL, qqq_return REAL, ranks13_30_return REAL, n_tests INTEGER, n_resolved INTEGER, n_pending INTEGER)")
-# DB-DEPTH step 4 (PORTFOLIO_PLAN §9 #4): decision pages + calibration dashboard.
-# decisions = one row per candidate considered (IN / OUT_EXCLUDED / OUT_NOT_SELECTED),
-# materialised from plan_candidates + plan_positions + plan_excluded so the DB
-# alone answers why-in/why-out per ticker. calibration_metrics = descriptive
-# build-time aggregates (tests, conviction buckets, claims tiers, coverage);
-# rows carry n and a note; pending tests are never scored as passes/fails.
-cur.execute("CREATE TABLE decisions (ticker TEXT, rank INTEGER, decision TEXT, composite0 REAL, composite REAL, conviction REAL, cluster INTEGER, weight REAL, scores_json TEXT, thesis TEXT, catalyst TEXT, risk TEXT, reason TEXT, return_since_entry REAL, latest_date TEXT)")
-cur.execute("CREATE TABLE calibration_metrics (metric TEXT, value TEXT, n INTEGER, note TEXT)")
-# C-20261208-15 (PORTFOLIO_PLAN §7 item 2): tests parsed from claims'
-# "Falsifiable:" lines. Parsed at claim-insert time from the FULL bullet
-# (claims.text is truncated at 600 chars, which loses many falsifiable
-# tails). status: pending/pass/fail/unresolvable. Only unambiguous
-# close-to-close band tests are price-graded (see grading block below);
-# non-price lines stay pending (hand-check with a source only, never
-# guessed). lane is NULL: lanes do not sign note sections, so by-lane
-# reporting is an explicit "unknown" bucket, not an inference.
-cur.execute("CREATE TABLE tests (test_id INTEGER PRIMARY KEY AUTOINCREMENT, claim_id INTEGER, ticker TEXT, tier TEXT, lane TEXT, text TEXT, check_date TEXT, kind TEXT, status TEXT, observed TEXT, evaluated_date TEXT)")
-cur.execute("CREATE INDEX idx_tests_claim ON tests(claim_id)")
-cur.execute("CREATE INDEX idx_tests_ticker ON tests(ticker)")
-ohlcv_dir = os.path.join(BASE, "raw_data", "ohlcv")
-closes = {}
-if os.path.isdir(ohlcv_dir):
-    for _fn in os.listdir(ohlcv_dir):
-        if not _fn.endswith(".csv"):
-            continue
-        _tkf = _fn[:-4]
-        _series = []
-        try:
-            with open(os.path.join(ohlcv_dir, _fn), encoding="utf-8", errors="replace", newline="") as _fh:
-                for _row in csv.DictReader(_fh):
-                    try:
-                        _series.append((_row["Date"], float(_row["Close"])))
-                    except Exception:
-                        continue
-        except Exception:
-            pass
-        if _series:
-            _series.sort()
-            closes[_tkf] = _series
-def _close_on_or_before(_tk, _date):
-    _s = closes.get(_tk)
-    if not _s or not _date:
-        return None, None
-    _out = (None, None)
-    for _d, _c in _s:
-        if _d <= _date:
-            _out = (_d, _c)
-        else:
-            break
-    return _out
-def _ret_to(_tk, _start_price, _end_date):
-    _d, _c = _close_on_or_before(_tk, _end_date)
-    if _c is None or not _start_price:
-        return None, _d, _c
-    return _c / _start_price - 1.0, _d, _c
-def _start_close(_tk, _date):
-    _d, _c = _close_on_or_before(_tk, _date)
-    return (_c if _d == _date else None), _d
-def _add_months(_dstr, _months):
-    _y, _m, _d = int(_dstr[:4]), int(_dstr[5:7]), int(_dstr[8:10])
-    _m2 = _m + _months
-    _y += (_m2 - 1) // 12
-    _m = (_m2 - 1) % 12 + 1
-    _d = min(_d, calendar.monthrange(_y, _m)[1])
-    return f"{_y:04d}-{_m:02d}-{_d:02d}"
-def _apply_op(_obs, _op, _thr):
-    if _obs is None or _thr is None:
-        return None
-    if _op == ">":
-        return int(_obs > _thr)
-    if _op == ">=":
-        return int(_obs >= _thr)
-    if _op == "<":
-        return int(_obs < _thr)
-    if _op == "<=":
-        return int(_obs <= _thr)
-    return None
-_entry_anchor = str(plan.get("asof") or "")
-_latest_global = max((_s[-1][0] for _s in closes.values()), default="")
-_price_tickers = set(tickers)
-for _p in positions:
-    if isinstance(_p, dict):
-        if _p.get("ticker"):
-            _price_tickers.add(_p["ticker"])
-        for _h in (_p.get("hypotheses") or []):
-            _t = (_h.get("test") or {}) if isinstance(_h, dict) else {}
-            if _t.get("a"):
-                _price_tickers.add(_t["a"])
-            if _t.get("b"):
-                _price_tickers.add(_t["b"])
-for _c in (plan.get("candidates_considered") or []):
-    if isinstance(_c, dict) and _c.get("ticker"):
-        _price_tickers.add(_c["ticker"])
-_price_tickers |= {k for k in (plan.get("benchmarks") or {}) if k in closes}
-_prices_inserted = 0
-for _tkp in sorted(_price_tickers):
-    for _d, _c in closes.get(_tkp, []):
-        cur.execute("INSERT INTO prices VALUES (?,?,?)", (_tkp, _d, _c))
-        _prices_inserted += 1
-_pos_out = []
-_wsum = 0.0
-_csum = 0.0
-for _p in positions:
-    if not isinstance(_p, dict):
-        continue
-    _tk = _p.get("ticker")
-    _ed = str(_p.get("entry_date") or _entry_anchor)
-    _ep = _p.get("entry_price")
-    if _ep is None:
-        _ep = _close_on_or_before(_tk, _ed)[1]
-    _r, _ld, _lc = _ret_to(_tk, _ep, _latest_global)
-    _w = _p.get("actual_weight")
-    if _w is None:
-        _w = _p.get("weight")
-    _contrib = (_w * _r) if (_r is not None and _w is not None) else None
-    if _r is not None and _w is not None:
-        _wsum += _w
-        _csum += _contrib
-    _pos_out.append({"ticker": _tk, "entry_date": _ed, "entry_price": _ep, "latest_date": _ld or "", "latest_close": _lc, "return": _r, "weight": _w, "contribution": _contrib})
-    cur.execute("INSERT INTO position_outcomes VALUES (?,?,?,?,?,?,?,?)", (_tk, _ed, _ep, _ld, _lc, _r, _w, _contrib))
-_portfolio_return = (_csum / _wsum) if _wsum else None
-def _ew_return(_tk_list, _anchor):
-    _rs = []
-    for _tk in _tk_list:
-        _sp, _sd = _start_close(_tk, _anchor)
-        if _sp is None:
-            continue
-        _r, _ld, _lc = _ret_to(_tk, _sp, _latest_global)
-        if _r is not None:
-            _rs.append(_r)
-    return ((sum(_rs) / len(_rs)) if _rs else None, len(_rs))
-_ew_ret, _ew_n = _ew_return(tickers, _entry_anchor)
-def _bench_ret(_tk):
-    _sp, _sd = _start_close(_tk, _entry_anchor)
-    if _sp is None:
-        return None
-    _r, _ld, _lc = _ret_to(_tk, _sp, _latest_global)
-    return _r
-_soxx_ret = _bench_ret("SOXX")
-_spy_ret = _bench_ret("SPY")
-_qqq_ret = _bench_ret("QQQ")
-_cand_tickers = [c.get("ticker") for c in (plan.get("candidates_considered") or []) if isinstance(c, dict) and c.get("ticker")]
-_ranks_ret, _ranks_n = _ew_return(_cand_tickers[12:30], _entry_anchor)
-_test_out = []
-for _p in positions:
-    if not isinstance(_p, dict):
-        continue
-    _tk = _p.get("ticker")
-    _ed = str(_p.get("entry_date") or _entry_anchor)
-    _ep = _p.get("entry_price")
-    if _ep is None:
-        _ep = _close_on_or_before(_tk, _ed)[1]
-    for _hi, _h in enumerate(_p.get("hypotheses") or []):
-        if not isinstance(_h, dict):
-            continue
-        _t = _h.get("test") or {}
-        _type = _t.get("type", "")
-        _a = _t.get("a", _tk)
-        _b = _t.get("b")
-        _op = _t.get("op", ">")
-        _thr = _t.get("value")
-        _txtlow = ((_h.get("text", "") + " " + _h.get("check", "")).lower())
-        _check = _add_months(_ed, 1) if ("month" in _txtlow and _ed) else ""
-        _a_start = _ep if _a == _tk else _start_close(_a, _ed)[0]
-        _b_start = _start_close(_b, _ed)[0] if _b else None
-        _a_ret0, _a_ld0, _tmpa = _ret_to(_a, _a_start, _latest_global)
-        _b_ret0, _b_ld0, _tmpb = _ret_to(_b, _b_start, _latest_global) if _b else (None, None, None)
-        _eval_end = _latest_global
-        if _a_ld0 and _b_ld0:
-            _eval_end = min(_a_ld0, _b_ld0)
-        elif _a_ld0:
-            _eval_end = _a_ld0
-        elif _b_ld0:
-            _eval_end = _b_ld0
-        _a_ret, _a_ld, _a_lc = _ret_to(_a, _a_start, _eval_end)
-        _b_ret, _b_ld, _b_lc = _ret_to(_b, _b_start, _eval_end) if _b else (None, None, None)
-        if _type == "relative_return":
-            _obs = (_a_ret - _b_ret) if (_a_ret is not None and _b_ret is not None) else None
-            _cmp_thr = 0.0
-        else:
-            _obs = _a_ret
-            _cmp_thr = _thr
-        _resolved_now = bool(_check and _eval_end >= _check and _obs is not None)
-        _expired = bool(_check and _latest_global >= _check and not _resolved_now)
-        if _resolved_now:
-            _status = "RESOLVED"
-            _pass = _apply_op(_obs, _op, _cmp_thr)
-        elif _expired:
-            _status = "EXPIRED_UNRESOLVED"
-            _pass = 0
-        elif _obs is None:
-            _status = "NO_DATA"
-            _pass = None
-        else:
-            _status = "PENDING"
-            _pass = None
-        cur.execute("INSERT INTO test_outcomes VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (_tk, _hi, _type, _a, _b, _op, _thr, _check, _status, _pass, _a_ret, _b_ret, _obs, _eval_end if _obs is not None else ""))
-        _test_out.append({"ticker": _tk, "idx": _hi, "type": _type, "a": _a, "b": _b, "op": _op, "threshold": _thr, "check_date": _check, "status": _status, "is_pass": _pass, "a_return": _a_ret, "b_return": _b_ret, "observed": _obs, "evaluated_date": _eval_end})
-_n_res = sum(1 for _x in _test_out if _x["status"] == "RESOLVED")
-_n_pen = sum(1 for _x in _test_out if _x["status"] == "PENDING")
-_n_exp = sum(1 for _x in _test_out if _x["status"] == "EXPIRED_UNRESOLVED")
-_n_nodata = sum(1 for _x in _test_out if _x["status"] == "NO_DATA")
-cur.execute("INSERT INTO plan_outcome VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", (_entry_anchor, _entry_anchor, _latest_global, _portfolio_return, _ew_ret, _ew_n, _soxx_ret, _spy_ret, _qqq_ret, _ranks_ret, len(_test_out), _n_res, _n_pen))
-cur.execute("INSERT INTO batches VALUES (?,?,?)", ("ohlcv prices + outcomes", _prices_inserted, now))
-for t in tickers:
-    r = info[t]
-    cur.execute("INSERT INTO tickers VALUES (?,?,?,?,?,?)", (t, r["company"], r["bucket"], r["degree"], int(r["note"]), r["last"]))
-for e in edges:
-    if isinstance(e, dict):
-        cur.execute("INSERT INTO edges VALUES (?,?,?,?)", (e.get("from"), e.get("to"), str(e.get("type", "")), str(e.get("strength", ""))))
-for p in positions:
-    if isinstance(p, dict):
-        cur.execute("INSERT INTO plan_positions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (str(plan.get("month", "")), p.get("ticker"), p.get("weight"), p.get("dollars"), p.get("shares"), p.get("composite"), json.dumps(p.get("scores", {})), json.dumps(p), p.get("actual_weight"), p.get("entry_price"), p.get("entry_date"), p.get("conviction"), p.get("cluster"), p.get("thesis"), p.get("catalyst"), p.get("risk"), int(bool(p.get("in_llm_call"))), int(bool(p.get("reviewed_by_llm")))))
-        for hi, h in enumerate(p.get("hypotheses", []) or []):
-            if isinstance(h, dict):
-                cur.execute("INSERT INTO plan_hypotheses VALUES (?,?,?,?,?)", (p.get("ticker"), hi, h.get("text", ""), h.get("check", ""), json.dumps(h.get("test", {}))))
-cur.execute("INSERT INTO plan_meta VALUES (?,?,?,?,?,?,?,?,?)", (str(plan.get("month", "")), str(plan.get("asof", "")), str(plan.get("created_at", "")), plan.get("capital"), int(bool(plan.get("simulated"))), plan.get("cash"), plan.get("invested"), json.dumps(plan.get("model_config_snapshot", {})), json.dumps(plan.get("llm_review", {}))))
-for rank, c in enumerate(plan.get("candidates_considered", []) or []):
-    if isinstance(c, dict):
-        cur.execute("INSERT INTO plan_candidates VALUES (?,?,?,?,?,?,?,?,?,?,?)", (c.get("ticker"), rank, c.get("composite0"), c.get("composite"), c.get("conviction"), c.get("cluster"), int(bool(c.get("in_llm_call"))), int(bool(c.get("excluded"))), int(bool(c.get("selected"))), json.dumps(c.get("scores", {})), json.dumps(c)))
-for x in plan.get("excluded_by_conviction", []) or []:
-    if isinstance(x, dict):
-        cur.execute("INSERT INTO plan_excluded VALUES (?,?,?)", (x.get("ticker"), x.get("conviction"), x.get("reason", "")))
-for t in tickers:
-    path = os.path.join(notes_dir, f"{t}.md")
-    if os.path.exists(path):
-        txt = open(path, encoding="utf-8", errors="replace").read()
-        for d in sec_re.findall(txt):
-            cur.execute("INSERT INTO sections VALUES (?,?,?)", (t, d, 1 if "(validation)" in txt else 0))
-tier_re = re.compile(r"\[(CONFIRMED|REPORTED|UNCONFIRMED|RUMOR|UNRESOLVED)")
-url_re = re.compile(r"https?://[^\s)]+")
-def _published_at(s, section_date=None):
-    # C-20261208-9: publication date from the bullet's Source: part
-    # ("Source: <publisher>, YYYY-MM-DD"); NULL when absent/invalid.
-    # Guard: a date after the section (collection) date cannot be a
-    # publication date (it is an event/contested date in the Source text).
-    idx = s.find("Source:")
-    if idx < 0:
-        return None
-    m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", s[idx:])
-    if not m:
-        return None
-    try:
-        datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
-    except ValueError:
-        return None
-    if section_date and m.group(0) > section_date:
-        return None
-    return m.group(0)
-claims_inserted = claims_skipped = claims_superseding = 0
-_test_candidates = []
-claims_tier = collections.Counter()
-def _toks(x):
-    return set(re.findall(r"[a-z0-9]+", x.lower()))
-def _subj(x):
-    return tuple(re.findall(r"[a-z0-9]+", x.lower())[:6])
-hist_by_ticker_url = {}
-for t in tickers:
-    path = os.path.join(notes_dir, f"{t}.md")
-    if not os.path.exists(path):
-        continue
-    txt = open(path, encoding="utf-8", errors="replace").read()
-    parts = sec_re.split(txt)
-    sections = sorted([(parts[i], parts[i + 1]) for i in range(1, len(parts) - 1, 2)])
-    for date, body in sections:
-        for line in body.splitlines():
-            s = line.strip()
-            if not s.startswith("-"):
-                continue
-            m = tier_re.search(s)
-            tier = m.group(1) if m else "UNTAGGED"
-            has_src = 1 if "Source:" in s else 0
-            um = url_re.search(s)
-            url = um.group(0) if um else ""
-            norm_text = re.sub(r"\s+", " ", s[:160].lower())
-            dkey = hashlib.sha1(f"{t}|{url}|{norm_text}".encode("utf-8")).hexdigest()
-            sup = None
-            if url:
-                tk = _toks(s); subj = _subj(s)
-                for pid, ptoks, psubj in reversed(hist_by_ticker_url.get((t, url), [])):
-                    if psubj != subj:
-                        continue
-                    union = tk | ptoks
-                    if union and len(tk & ptoks) / len(union) >= 0.8:
-                        sup = pid
-                        break
-            cur.execute("INSERT OR IGNORE INTO claims (ticker, section_date, published_at, tier, text, has_source, source_url, dedupe_key, supersedes_claim_id, imported_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                        (t, date, _published_at(s, date), tier, s[:600], has_src, url, dkey, sup, now))
-            if cur.rowcount:
-                claims_inserted += 1
-                claims_tier[tier] += 1
-                if "Falsifiable" in s:
-                    _test_candidates.append((cur.lastrowid, t, tier, s, date))
-                if sup: claims_superseding += 1
-                if url:
-                    h = hist_by_ticker_url.setdefault((t, url), [])
-                    h.append((cur.lastrowid, _toks(s), _subj(s)))
-                    del h[:-20]
-            else:
-                claims_skipped += 1
-# C-20261208-15: parse + grade falsifiable-line tests (nightly = every
-# build_viewer rebuild recomputes grading from closes, latest to
-# _latest_global). check_date: first ISO date in the segment that is
-# >= section_date (earlier ISO dates are past references), else a
-# month-day ("Dec 18" / "December 18") at the section year, rolled +1y
-# if before the section. Bare months/"next earnings"/"mid-2027" = NULL.
-# Price grading is deliberately narrow: only "close-to-close" segments
-# with a parseable % band (±X-Y% or X%-Y% band) grade pass/fail from
-# daily closes on the check_date; once a price check_date is reached
-# without a band/close the row is unresolvable. Everything else stays
-# pending. Brier is None: claims state no probability and tier is a
-# certainty tag, not p(event) -- inventing p from tier would fabricate it.
-_MON = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
-def _fals_seg(_s):
-    _m = re.search(r"Falsifiable(?:\s+line)?\s*[:\-]?\s*", _s, re.I)
-    if not _m:
-        return ""
-    _seg = _s[_m.end():]
-    _cut = re.search(r"\s+Sources?:\s", _seg)
-    if _cut:
-        _seg = _seg[:_cut.start()]
-    return re.sub(r"\s+", " ", _seg).strip()
-def _fals_check(_seg, _sec):
-    for _mm in re.finditer(r"\b(\d{4})-(\d{2})-(\d{2})\b", _seg):
-        try:
-            datetime.date(int(_mm.group(1)), int(_mm.group(2)), int(_mm.group(3)))
-        except ValueError:
-            continue
-        if not _sec or _mm.group(0) >= _sec:
-            return _mm.group(0)
-    _mm = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b", _seg, re.I)
-    if _mm and _sec:
-        _mon = _MON.get(_mm.group(1)[:3].lower())
-        _day = int(_mm.group(2))
-        _yr = int(_sec[:4])
-        try:
-            _d = datetime.date(_yr, _mon, _day)
-        except (ValueError, TypeError):
-            return None
-        if _d.isoformat() < _sec:
-            try:
-                _d = datetime.date(_yr + 1, _mon, _day)
-            except ValueError:
-                return None
-        return _d.isoformat()
-    return None
-def _price_band(_seg):
-    _m = re.search(r"±\s*(\d+(?:\.\d+)?)\s*[-–—]\s*(\d+(?:\.\d+)?)\s*%", _seg)
-    if _m:
-        return float(_m.group(1)), float(_m.group(2))
-    _m = re.search(r"(\d+(?:\.\d+)?)\s*%\s*[-–—]\s*(\d+(?:\.\d+)?)\s*%\s*band", _seg, re.I)
-    if _m:
-        return float(_m.group(1)), float(_m.group(2))
-    return None
-def _ct_new():
-    return {"total": 0, "price": 0, "pending": 0, "pass": 0, "fail": 0, "unresolvable": 0, "with_check_date": 0, "graded": 0, "hit_rate": None, "brier": None}
-_claim_tests = {"total": 0, "price": 0, "pending": 0, "pass": 0, "fail": 0, "unresolvable": 0, "with_check_date": 0, "latest_price_date": _latest_global, "by_tier": {}, "by_lane": {"unknown": _ct_new()}, "brier_note": "not computable: claims state no probability; tier is a certainty tag, not p(event)"}
-for _cid, _ctk, _ctier, _cs, _csec in _test_candidates:
-    _seg = _fals_seg(_cs)
-    _chk = _fals_check(_seg, _csec) if _seg else None
-    _kind = "price" if re.search(r"close-to-close", _seg, re.I) else "non_price"
-    _status = "pending"; _obs = ""; _eval = ""
-    if _kind == "price" and _chk:
-        _series = closes.get(_ctk) or []
-        _latest_tk = _series[-1][0] if _series else ""
-        if _latest_tk and _latest_tk >= _chk:
-            _eval = _latest_tk
-            _band = _price_band(_seg)
-            _idxmap = {_d: _i for _i, (_d, _c) in enumerate(_series)}
-            _idx = _idxmap.get(_chk)
-            if _band and _idx is not None and _idx > 0 and _series[_idx - 1][1]:
-                _mv = _series[_idx][1] / _series[_idx - 1][1] - 1.0
-                _pct = abs(_mv) * 100.0
-                _status = "pass" if _band[0] <= _pct <= _band[1] else "fail"
-                _obs = f"close-to-close {_chk} {_mv * 100:.2f}% vs band {_band[0]:g}-{_band[1]:g}% (prices to {_latest_tk})"
-            else:
-                _status = "unresolvable"
-                _obs = "price check_date reached but no parseable band and/or no close on check_date in prices"
-    elif len(_seg) < 10:
-        _status = "unresolvable"; _obs = "falsifiable segment empty/too short after parse"
-    cur.execute("INSERT INTO tests VALUES (?,?,?,?,?,?,?,?,?,?,?)", (None, _cid, _ctk, _ctier, None, (_seg or _cs)[:600], _chk or "", _kind, _status, _obs, _eval))
-    _claim_tests["total"] += 1
-    if _kind == "price": _claim_tests["price"] += 1
-    if _chk: _claim_tests["with_check_date"] += 1
-    _claim_tests[_status if _status in ("pending", "pass", "fail") else "unresolvable"] += 1
-    _bt = _claim_tests["by_tier"].setdefault(_ctier, _ct_new())
-    _bl = _claim_tests["by_lane"]["unknown"]
-    for _agg in (_bt, _bl):
-        _agg["total"] += 1
-        if _kind == "price": _agg["price"] += 1
-        if _chk: _agg["with_check_date"] += 1
-        _agg[_status if _status in ("pending", "pass", "fail") else "unresolvable"] += 1
-for _agg in list(_claim_tests["by_tier"].values()) + list(_claim_tests["by_lane"].values()):
-    _agg["graded"] = _agg["pass"] + _agg["fail"]
-    _agg["hit_rate"] = (_agg["pass"] / _agg["graded"]) if _agg["graded"] else None
-# DB-DEPTH step 4: decisions + calibration (computed here, after claims, so
-# every input table/list above is populated; inserted before commit).
-_decisions = []
-_excl_reason = {x.get("ticker"): (x.get("reason") or "") for x in (plan.get("excluded_by_conviction") or []) if isinstance(x, dict)}
-_pos_ret = {x.get("ticker"): x for x in _pos_out}
-for _rank, _c in enumerate(plan.get("candidates_considered") or [], 1):
-    if not isinstance(_c, dict):
-        continue
-    _tk = _c.get("ticker")
-    _p = pos_by_ticker.get(_tk) or {}
-    if _c.get("selected"):
-        _dec = "IN"; _reason = ""
-    elif _c.get("excluded"):
-        _dec = "OUT_EXCLUDED"; _reason = _excl_reason.get(_tk, "")
-    else:
-        _dec = "OUT_NOT_SELECTED"; _reason = "not in positions and not in excluded_by_conviction"
-    _scores = _p.get("scores") if _p.get("scores") else (_c.get("scores") or {})
-    _ro = _pos_ret.get(_tk) or {}
-    _w = _p.get("actual_weight")
-    if _w is None:
-        _w = _p.get("weight")
-    _drow = {"ticker": _tk, "rank": _rank, "decision": _dec, "composite0": _c.get("composite0"), "composite": (_p.get("composite") if _p.get("composite") is not None else _c.get("composite")), "conviction": _c.get("conviction"), "cluster": _c.get("cluster"), "weight": _w, "scores": _scores, "thesis": _p.get("thesis") or "", "catalyst": _p.get("catalyst") or "", "risk": _p.get("risk") or "", "reason": _reason, "return": _ro.get("return"), "latest_date": _ro.get("latest_date") or ""}
-    _decisions.append(_drow)
-    cur.execute("INSERT INTO decisions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (_tk, _rank, _dec, _c.get("composite0"), _drow["composite"], _c.get("conviction"), _c.get("cluster"), _w, json.dumps(_scores), _drow["thesis"], _drow["catalyst"], _drow["risk"], _reason, _ro.get("return"), _ro.get("latest_date") or ""))
-_resolved_scored = [x for x in _test_out if x["status"] == "RESOLVED" and x["is_pass"] is not None]
-_tests_pass = sum(1 for x in _resolved_scored if x["is_pass"] == 1)
-_tests_fail = sum(1 for x in _resolved_scored if x["is_pass"] == 0)
-_pass_rate = (_tests_pass / len(_resolved_scored)) if _resolved_scored else None
-_pending = [x for x in _test_out if x["status"] == "PENDING"]
-_interim_vals = [_apply_op(x["observed"], x["op"], 0.0 if x["type"] == "relative_return" else x["threshold"]) for x in _pending]
-_interim_pass = sum(1 for v in _interim_vals if v == 1)
-_interim_rate = (_interim_pass / len(_pending)) if _pending else None
-_conv_buckets = []
-for _label, _lo, _hi in ((">=0.40", 0.40, None), ("0.20-0.39", 0.20, 0.40), ("<0.20", None, 0.20)):
-    _rs = []
-    for _p in positions:
-        if not isinstance(_p, dict):
-            continue
-        _cv = _p.get("conviction")
-        _r = (_pos_ret.get(_p.get("ticker")) or {}).get("return")
-        if _cv is None or _r is None:
-            continue
-        if (_lo is None or _cv >= _lo) and (_hi is None or _cv < _hi):
-            _rs.append(_r)
-    _conv_buckets.append({"bucket": _label, "n": len(_rs), "mean_return": (sum(_rs) / len(_rs)) if _rs else None})
-_claims_src, _claims_tot = cur.execute("SELECT COALESCE(SUM(has_source),0), COUNT(*) FROM claims").fetchone()
-_calibration = {
-    "asof": _entry_anchor, "latest_date": _latest_global,
-    "tests": {"total": len(_test_out), "resolved": _n_res, "pass": _tests_pass, "fail": _tests_fail, "pending": _n_pen, "expired_unresolved": _n_exp, "no_data": _n_nodata, "pass_rate_resolved": _pass_rate, "interim_pass": _interim_pass, "interim_n": len(_pending), "interim_rate": _interim_rate},
-    "returns": {"portfolio": _portfolio_return, "ew_universe": _ew_ret, "ew_n": _ew_n, "soxx": _soxx_ret, "spy": _spy_ret, "qqq": _qqq_ret, "ranks13_30": _ranks_ret, "ranks_n": _ranks_n},
-    "conviction_buckets": _conv_buckets,
-    "claims": {"total": _claims_tot, "by_tier": dict(claims_tier), "sourced": _claims_src, "sourced_pct": (round(100.0 * _claims_src / _claims_tot, 1) if _claims_tot else None), "superseding": claims_superseding},
-    "coverage": {"dived": sum(1 for t in tickers if info[t]["sections"] > 0), "total": len(tickers), "pct": round(100.0 * sum(1 for t in tickers if info[t]["sections"] > 0) / max(1, len(tickers)), 1)},
-    "decisions": {"in": sum(1 for d in _decisions if d["decision"] == "IN"), "out_excluded": sum(1 for d in _decisions if d["decision"] == "OUT_EXCLUDED"), "out_not_selected": sum(1 for d in _decisions if d["decision"] == "OUT_NOT_SELECTED"), "total": len(_decisions)},
-    "claim_tests": _claim_tests,
-}
-_cal_rows = [
-    ("tests_total", str(len(_test_out)), len(_test_out), "hypothesis tests from plan_positions"),
-    ("tests_resolved_pass", str(_tests_pass), len(_resolved_scored), "RESOLVED with is_pass=1"),
-    ("tests_resolved_fail", str(_tests_fail), len(_resolved_scored), "RESOLVED with is_pass=0"),
-    ("tests_pass_rate_resolved", str(_pass_rate), len(_resolved_scored), "RESOLVED scored tests only; pending/excluded not scored"),
-    ("tests_pending_interim_pass_rate", str(_interim_rate), len(_pending), "interim direction only, NOT scored"),
-    ("portfolio_return", str(_portfolio_return), len(_pos_out), "weighted ex-cash since entry to latest close " + _latest_global),
-    ("ew_universe_return", str(_ew_ret), _ew_n, "equal-weight universe since plan asof " + _entry_anchor),
-    ("ranks13_30_return", str(_ranks_ret), _ranks_n, "equal-weight candidates ranks 13-30 since plan asof"),
-    ("soxx_return", str(_soxx_ret), 1, "benchmark since plan asof"),
-    ("spy_return", str(_spy_ret), 1, "benchmark since plan asof"),
-    ("claims_total", str(_claims_tot), _claims_tot, "deduped claims from notes"),
-    ("claims_sourced_pct", str(_calibration["claims"]["sourced_pct"]), _claims_tot, "share of claims with Source:"),
-    ("coverage_dived_pct", str(_calibration["coverage"]["pct"]), len(tickers), "tickers with a dated New data collected section"),
-    ("decisions_in", str(_calibration["decisions"]["in"]), len(_decisions), "candidates selected into positions"),
-    ("decisions_out_excluded", str(_calibration["decisions"]["out_excluded"]), len(_decisions), "candidates excluded_by_conviction"),
-    ("decisions_out_not_selected", str(_calibration["decisions"]["out_not_selected"]), len(_decisions), "not in positions and not in excluded_by_conviction"),
-]
-for _tn in ("CONFIRMED", "REPORTED"):
-    _ta = _claim_tests["by_tier"].get(_tn) or _ct_new()
-    _cal_rows.append(("claim_tests_" + _tn + "_total", str(_ta["total"]), _ta["total"], "Falsifiable-line tests (DB tests) by tier"))
-    _cal_rows.append(("claim_tests_" + _tn + "_graded", str(_ta["graded"]), _ta["graded"], "price-graded pass+fail only; pending/unresolvable not scored"))
-    _cal_rows.append(("claim_tests_" + _tn + "_hit_rate", str(_ta["hit_rate"]), _ta["graded"], "pass/(pass+fail); None when nothing graded yet"))
-    _cal_rows.append(("claim_tests_" + _tn + "_brier", str(_ta["brier"]), _ta["graded"], "not computable: claims state no probability; tier is a certainty tag, not p(event)"))
-_cal_rows.append(("claim_tests_total", str(_claim_tests["total"]), _claim_tests["total"], "tests parsed from Falsifiable lines in full claim bullets"))
-_cal_rows.append(("claim_tests_price", str(_claim_tests["price"]), _claim_tests["price"], "close-to-close price tests; only banded ones grade from prices"))
-_cal_rows.append(("claim_tests_pending", str(_claim_tests["pending"]), _claim_tests["pending"], "not yet checkable (check_date future/unstated, or non-price)"))
-_cal_rows.append(("claim_tests_unresolvable", str(_claim_tests["unresolvable"]), _claim_tests["unresolvable"], "price check_date reached with no band/close, or empty segment"))
-_cal_rows.append(("claim_tests_lane_unknown_graded", str(_claim_tests["by_lane"]["unknown"]["graded"]), _claim_tests["by_lane"]["unknown"]["graded"], "lanes do not sign sections; by-lane = unknown bucket"))
-for _b in _conv_buckets:
-    _cal_rows.append(("conviction_bucket_" + _b["bucket"] + "_mean_return", str(_b["mean_return"]), _b["n"], "descriptive only; n small, not a calibration claim"))
-for _m, _v, _n, _note in _cal_rows:
-    cur.execute("INSERT INTO calibration_metrics VALUES (?,?,?,?)", (_m, _v, _n, _note))
-cur.execute("INSERT INTO batches VALUES (?,?,?)", ("universe+graph+plan+notes snapshot", len(tickers), now))
-con.commit()
-counts = {tname: cur.execute(f"SELECT COUNT(*) FROM {tname}").fetchone()[0] for tname in ("tickers", "edges", "plan_positions", "plan_meta", "plan_candidates", "plan_excluded", "plan_hypotheses", "sections", "claims", "prices", "position_outcomes", "test_outcomes", "plan_outcome", "decisions", "calibration_metrics", "tests")}
-print("decisions:", counts.get("decisions"), "| calibration_metrics:", counts.get("calibration_metrics"))
-print("claims superseding:", claims_superseding, "| duplicates skipped:", claims_skipped, "| by tier:", dict(claims_tier))
-print("outcomes: latest", _latest_global, "| portfolio", _portfolio_return, "| SOXX", _soxx_ret, "| SPY", _spy_ret, "| EW universe", _ew_ret, f"(n={_ew_n})", "| ranks13-30", _ranks_ret, f"(n={_ranks_n})", "| tests resolved/pending/expired/nodata:", _n_res, _n_pen, _n_exp, _n_nodata, "| prices rows:", _prices_inserted)
-con.close()
-print("db:", db_path, counts)
-
-dived = sum(1 for t in tickers if info[t]["sections"] > 0)
-DATA = {
-    "generated": now,
-    "uni_count": len(tickers), "core": core,
-    "plan_meta": {k: plan.get(k) for k in ("month", "asof", "created_at", "capital", "simulated", "cash", "invested", "candidates_considered")},
-    "positions": positions,
-    "candidates": plan.get("candidates_considered", []),
-    "excluded": plan.get("excluded_by_conviction", []),
-    "data_gaps": plan.get("data_gaps", []),
-    "model_config": plan.get("model_config_snapshot", {}),
-    "tickers": [info[t] for t in tickers],
-    "coverage": {"dived": dived, "pct": round(100.0 * dived / max(1, len(tickers)), 1), "tiers": dict(tier_total)},
-    "claims": {"total": claims_inserted, "duplicates_skipped": claims_skipped, "superseding": claims_superseding, "by_tier": dict(claims_tier)},
-    "outcomes": {"asof": _entry_anchor, "latest_date": _latest_global, "portfolio_return": _portfolio_return, "ew_universe_return": _ew_ret, "ew_n": _ew_n, "soxx_return": _soxx_ret, "spy_return": _spy_ret, "qqq_return": _qqq_ret, "ranks13_30_return": _ranks_ret, "ranks_n": _ranks_n, "n_tests": len(_test_out), "n_resolved": _n_res, "n_pending": _n_pen, "n_expired_unresolved": _n_exp, "n_no_data": _n_nodata, "interim_pass": sum(1 for _x in _test_out if _x["status"] == "PENDING" and _apply_op(_x["observed"], _x["op"], 0.0 if _x["type"] == "relative_return" else _x["threshold"])), "positions": _pos_out, "tests": _test_out},
-    "graph": {"edges": len(edges), "types": dict(etypes.most_common(12)), "strengths": dict(estrength), "top_degree": degree.most_common(25)},
-    "decisions": _decisions,
-    "calibration": _calibration,
-}
-# --- Viewer v2 extras (visual redesign, display-only; nothing here touches the DB) ---
-# edge_list: compact [from, to, type, strength, role] for the interactive network.
-# node_meta: per-ticker industry / market cap / rating / returns from graph.json nodes.
-# spark: recent daily closes on a shared date axis for sparklines and the basket chart.
-_edge_list = []
-for _e in edges:
-    if isinstance(_e, dict) and _e.get("from") and _e.get("to"):
-        _role = str(_e.get("role") or _e.get("what") or "")
-        _edge_list.append([_e.get("from"), _e.get("to"), str(_e.get("type", "")), str(_e.get("strength", "")), _role[:170]])
-_node_meta = {}
-_gnodes = graph.get("nodes") or {}
-if isinstance(_gnodes, list):
-    _gnodes = {(_n.get("ticker") or _n.get("id")): _n for _n in _gnodes if isinstance(_n, dict)}
-for _tk, _n in (_gnodes.items() if isinstance(_gnodes, dict) else []):
-    if not isinstance(_n, dict):
-        continue
-    _sg = _n.get("signals") or {}
-    _an = _n.get("analyst") or {}
-    _node_meta[_tk] = {"ind": _n.get("industry") or "", "sec": _n.get("sector") or "", "mc": _n.get("market_cap"),
-                       "rating": _n.get("rating") or "", "up": _an.get("upside_pct"), "r1m": _sg.get("ret_1m"),
-                       "r3m": _sg.get("ret_3m"), "r12m": _sg.get("ret_12m"), "rsi": _sg.get("rsi14"), "fpe": _n.get("forward_pe")}
-_axis_src = closes.get("SPY") or (max(closes.values(), key=len) if closes else [])
-_axis = [_d for _d, _c in _axis_src[-70:]]
-_spark_c = {}
-_want = set(tickers) | {"SOXX", "SPY", "QQQ"}
-for _p in positions:
-    if isinstance(_p, dict) and _p.get("ticker"):
-        _want.add(_p["ticker"])
-for _tk in _want:
-    _m = dict(closes.get(_tk) or [])
-    if not _m:
-        continue
-    _row = [(round(_m[_d], 2) if _d in _m else None) for _d in _axis]
-    if any(_x is not None for _x in _row):
-        _spark_c[_tk] = _row
-DATA["edge_list"] = _edge_list
-DATA["node_meta"] = _node_meta
-DATA["spark"] = {"dates": _axis, "c": _spark_c}
-
-# --- Paper books / trade / forecast display data (C-20261208-6/7; display-only, DB schema unchanged) ---
-_pb = plan.get("paper_books") or {}
-_pb_books = {}
-for _name, _b in ((_pb.get("books") or {}).items() if isinstance(_pb.get("books"), dict) else []):
-    if not isinstance(_b, dict):
-        continue
-    _plist = _b.get("positions") or []
-    _pb_books[_name] = {"desc": _b.get("desc") or "", "conservative_pct": _b.get("conservative_pct"),
-        "dd_test": _b.get("dd_test") or "", "n": len(_plist),
-        "positions": [{"ticker": _q.get("ticker"), "weight": _q.get("weight")} for _q in _plist if isinstance(_q, dict)]}
-DATA["paper_books"] = {"asof": _pb.get("asof"), "entry_date": _pb.get("entry_date"), "note": _pb.get("note") or "", "books": _pb_books}
-_books_live = {}
-try:
-    _bf = json.load(open(BASE + "/monthly_recommendations/" + str(plan.get("month", "")) + ".books.json", encoding="utf-8"))
-    for _name, _b in ((_bf.get("books") or {}).items() if isinstance(_bf, dict) and isinstance(_bf.get("books"), dict) else []):
-        if isinstance(_b, dict):
-            _books_live[_name] = {k: _b.get(k) for k in ("return_pct", "max_drawdown_pct", "gross", "n_positions", "n_stopped", "sleeve_dd")}
-    _books_meta = {k: _bf.get(k) for k in ("month", "entry_date", "as_of", "finalized", "main_book_pct", "spy_pct", "updated_at")} if isinstance(_bf, dict) else {}
-except Exception:
-    _books_meta = {}
-DATA["books_live"] = {"meta": _books_meta, "books": _books_live}
-_ls = plan.get("long_short") or {}
-def _ls_rows(_rows):
-    _out = []
-    for _q in (_rows or []):
-        if not isinstance(_q, dict):
-            continue
-        _t = _q.get("trade") or {}
-        _out.append({"ticker": _q.get("ticker"), "weight": _q.get("weight"), "dollars": _q.get("dollars"),
-                     "shares": _q.get("shares"), "composite": _q.get("composite"), "why": _q.get("why") or "",
-                     "entry_limit": _t.get("entry_limit"), "entry_valid_trading_days": _t.get("entry_valid_trading_days"),
-                     "stop_loss": _t.get("stop_loss"), "stop_loss_pct": _t.get("stop_loss_pct"),
-                     "stop_order": _t.get("stop_order") or "", "order": _t.get("order") or ""})
-    return _out
-DATA["long_short"] = {"name": _ls.get("name") or "", "asof": _ls.get("asof"), "capital": _ls.get("capital"),
-    "long_gross": _ls.get("long_gross"), "short_gross": _ls.get("short_gross"), "net_exposure": _ls.get("net_exposure"),
-    "construction": _ls.get("construction") or "", "evidence": _ls.get("evidence") or "",
-    "expected_month_return_pct": _ls.get("expected_month_return_pct"),
-    "longs": _ls_rows(_ls.get("longs")), "shorts": _ls_rows(_ls.get("shorts"))}
-DATA["trade_rules"] = plan.get("trade_rules") or {}
-DATA["forecast_1m_portfolio"] = plan.get("forecast_1m_portfolio") or {}
-
-# --- model_config v5 / target_revision display data (C-20261208-11; display-only, DB schema unchanged) ---
-# The frozen snapshot in DATA["model_config"] is what the current plan was built with;
-# engine/model_config.json is what the NEXT build will use (read-only here, never written).
-try:
-    _mc_next = json.load(open(BASE + "/engine/model_config.json", encoding="utf-8"))
-except Exception:
-    _mc_next = {}
-DATA["model_config_next"] = {"version": _mc_next.get("version"), "updated": _mc_next.get("updated") or "",
-    "signal_weights": _mc_next.get("signal_weights") or {}}
-try:
-    _astudy = json.load(open(BASE + "/engine/output/analyst_study.json", encoding="utf-8"))
-except Exception:
-    _astudy = {}
-_ic = _astudy.get("ic") or {}
-def _ic_row(_k):
-    _r = _ic.get(_k) or {}
-    return {"mean": _r.get("mean"), "t_stat": _r.get("t_stat"), "n": _r.get("n")}
-DATA["analyst_study"] = {"period": _astudy.get("period") or [], "months": _astudy.get("months"),
-    "analyst_upside": _ic_row("analyst_upside"), "target_revision": _ic_row("target_revision")}
-
-payload = json.dumps(DATA).replace("</script", "<\\/script")
-
-HTML = r"""<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stocky · Portfolio Viewer</title>
@@ -857,6 +125,21 @@ h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gr
 .pc.open .more{max-height:900px}
 .pc .more p{margin:10px 0 0}.pc .more b{color:var(--cy);font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.1em}
 .badge-ev{position:absolute;top:12px;right:50%;transform:translateX(50%);font:10px var(--mono);color:var(--am)}
+/* summary tab */
+.sumban{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;border:1px solid rgba(251,191,36,.35);background:rgba(251,191,36,.07);margin-bottom:16px;font-size:13.5px;color:#e6ebff}
+.sumban.ok{border-color:rgba(52,245,164,.4);background:rgba(52,245,164,.07)}
+.sumban .ic{font:800 18px var(--mono);color:var(--am)}.sumban.ok .ic{color:var(--up)}
+.skpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.skpis div{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.skpis b{display:block;font:800 22px var(--mono)}.skpis>div>span{color:var(--mut);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em}
+.tl{position:relative;margin-left:8px;padding-left:22px;border-left:1px solid var(--line2)}
+.tl .ev{position:relative;padding:0 0 16px}
+.tl .ev::before{content:"";position:absolute;left:-28px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--grad);box-shadow:0 0 10px rgba(167,139,250,.7)}
+.tl .d{font:600 11px var(--mono);color:var(--cy);letter-spacing:.08em;text-transform:uppercase}
+.tl .t{font-weight:700;margin:2px 0}.tl .x{color:#c9d2ee;font-size:12.8px}
+.stopbar{position:relative;height:6px;width:110px;border-radius:4px;background:rgba(255,255,255,.07);display:inline-block;vertical-align:middle}
+.stopbar i{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#fff;box-shadow:0 0 8px #fff}
+.ul{margin:0;padding-left:18px;color:#c9d2ee;font-size:13px}.ul li{margin:5px 0}
 /* tables */
 .tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
 .tbl th{background:rgba(10,14,28,.96);color:var(--mut);font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.1em;text-align:left;padding:10px 10px;border-bottom:1px solid var(--line2);cursor:pointer;white-space:nowrap;user-select:none}
@@ -942,6 +225,7 @@ pre{white-space:pre-wrap;word-break:break-word;font:11.5px/1.5 var(--mono);color
 </header>
 <nav id="tabs"><span class="ink" id="ink"></span></nav>
 <main>
+<section id="s-summary"></section>
 <section id="s-plan"></section>
 <section id="s-books"></section>
 <section id="s-decisions"></section>
@@ -1059,7 +343,7 @@ $("planmeta").innerHTML = "Engine plan <b>" + esc(pm.month || "") + "</b> · as 
 })();
 
 /* tabs */
-const TABS = [["plan","Current plan"],["books","Paper books"],["decisions","Decisions"],["calibration","Calibration"],["tickers","Tickers"],["coverage","Coverage & signals"],["graph","Network"]];
+const TABS = [["summary","Summary"],["plan","Current plan"],["books","Paper books"],["decisions","Decisions"],["calibration","Calibration"],["tickers","Tickers"],["coverage","Coverage & signals"],["graph","Network"]];
 const RENDER = {}, DONE = {};
 TABS.forEach(([id, label], i) => { const b = document.createElement("button"); b.id = "tab-" + id; b.innerHTML = esc(label) + "<kbd>" + (i + 1) + "</kbd>"; b.onclick = () => show(id); $("tabs").appendChild(b); });
 let current = null;
@@ -1233,6 +517,116 @@ RENDER.books = s => {
       '<div style="margin-top:10px"><span class="mut" style="font-size:12px">Longs (main plan scaled ' + esc(LS.long_gross || "1.3") + '×): </span>' + (LS.longs || []).map(x => '<span class="chip click" data-tk="' + esc(x.ticker) + '">' + esc(x.ticker) + " " + (x.weight == null ? "" : (x.weight * 100).toFixed(1) + "%") + '</span>').join("") + '</div>' +
       (LS.evidence ? '<div class="mut" style="font-size:12px;margin-top:8px">' + esc(LS.evidence) + '</div>' : '') + '</div>';
   }
+  s.innerHTML = h;
+  s.querySelectorAll("[data-tk]").forEach(c => c.onclick = () => openDrawer(c.dataset.tk));
+};
+
+/* ---------- SUMMARY (Claude 2026-12-08) ---------- */
+RENDER.summary = s => {
+  const SM = D.summary || {}, TRK = SM.tracking || {}, BM = TRK.benchmarks_pct || {};
+  const BL = D.books_live || {}, BLB = BL.books || {}, BLM = BL.meta || {}, LS = D.long_short || {}, FP = D.forecast_1m_portfolio || {};
+  const pc = v => v == null || isNaN(v) ? "—" : (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+  const pcc = v => '<span class="' + cls(v) + '">' + pc(v) + '</span>';
+  const created = String(SM.created_at || "");
+  const fromReplan = created >= "2026-12-10";
+  const today = String(D.generated || "").slice(0, 10);
+  let h = '<h2>What Stocky built · <span class="g">summary &amp; current picks</span></h2><p class="lede">Stocky moved to low capacity on 8 Dec 2026. This tab records what it and the Claude threads built, what is live in the simulation now, and what still runs on its own. Paper simulation only: nothing here places trades or is investment advice.</p>';
+
+  // ---- current recommendation ----
+  h += '<div class="card glow reveal"><h3>Current recommendation · ' + esc(SM.month || "") + ' monthly pick set</h3>';
+  h += '<div class="sumban' + (fromReplan ? ' ok' : '') + '"><span class="ic">' + (fromReplan ? '●' : '!') + '</span><div>' +
+    (fromReplan
+      ? '<b>New pick set.</b> Built ' + esc(created.replace("T", " ")) + ' by the funding-day re-plan (prices as of ' + esc(SM.asof || "") + '). The previous set is archived in monthly_recommendations/_superseded/.'
+      : '<b>No new weekly or monthly pick set yet.</b> The live set is the December plan: prices as of <b>' + esc(SM.asof || "") + '</b>, built ' + esc(created.replace("T", " ")) + ' under model v4 (max expected monthly return). There is no weekly pick list: the Monday job only refreshes signals, and weekly reviews can only trim (±2pp), never add names. <b>Next new set:</b> the funding-day re-plan, scheduled for <b>Thu 10 Dec 2026, 08:00 Israel time</b> (fresh prices, model v5 weights). After that, the monthly run on <b>1 Jan 2027, 08:00</b>.') +
+    '</div></div>';
+  const ls3 = LS.expected_month_return_pct;
+  h += '<div class="skpis">' +
+    '<div><b class="' + cls(FP.exp_return_pct) + '">' + pc(FP.exp_return_pct) + '</b><span>Forecast, 1 month (long book)</span></div>' +
+    '<div><b class="' + cls(ls3) + '">' + pc(ls3) + '</b><span>Forecast, 1 month (130/30)</span></div>' +
+    '<div><b class="' + cls(TRK.pnl_pct) + '">' + pc(TRK.pnl_pct) + '</b><span>Live since entry · ' + esc(TRK.as_of || "—") + '</span></div>' +
+    '<div><b class="' + cls(BM.SPY) + '">' + pc(BM.SPY) + '</b><span>SPY same period</span></div>' +
+    '<div><b class="' + cls(BM.TECH100) + '">' + pc(BM.TECH100) + '</b><span>TECH100 same period</span></div>' +
+    '<div><b>' + money(TRK.value) + '</b><span>Paper value of ' + money(TRK.capital || pm.capital) + '</span></div></div>';
+  h += '<div style="overflow-x:auto"><table class="tbl"><tr><th>Long</th><th class="num">Weight</th><th class="num">Entry (fill)</th><th class="num">Buy limit</th><th class="num">Stop-loss</th><th class="num">Review</th><th class="num">Forecast 1m</th><th class="num">80% range</th><th class="num">P(beat SPY)</th><th class="num">Last</th><th class="num">Live P&amp;L</th><th>Room to stop</th></tr>' +
+    (SM.positions || []).map(p => {
+      const lv = p.live || {}, last = lv.last;
+      let room = '—';
+      if (last != null && p.stop != null && p.entry != null && p.entry > p.stop){
+        const k = Math.max(0, Math.min(1, (last - p.stop) / (p.entry - p.stop)));
+        room = '<span class="stopbar" title="stop $' + fmt(p.stop) + ' · entry $' + fmt(p.entry) + '"><i style="left:' + (k * 100).toFixed(0) + '%;background:' + (k < .35 ? '#ff5c7a' : '#34f5a4') + '"></i></span> <span class="mono mut" style="font-size:11px">' + ((last / p.stop - 1) * 100).toFixed(1) + '% above</span>';
+      }
+      return '<tr class="rw" data-tk="' + esc(p.ticker) + '" title="' + esc((p.catalyst ? "Catalyst: " + p.catalyst : "") + (p.risk ? "\nRisk: " + p.risk : "")) + '"><td class="tk" style="color:' + (COLOR[p.ticker] || "#fff") + '">' + esc(p.ticker) + '</td><td class="num">' + (p.w == null ? "—" : (p.w * 100).toFixed(1) + "%") + '</td><td class="num">$' + fmt(p.entry) + '<div class="mut" style="font-size:11px">' + esc(p.shares) + ' sh</div></td><td class="num">$' + fmt(p.limit) + '</td><td class="num dn">$' + fmt(p.stop) + '<div class="mut" style="font-size:11px">' + (p.stop_pct == null ? "" : p.stop_pct + "%") + '</div></td><td class="num">$' + fmt(p.review) + '</td><td class="num ' + cls(p.exp) + '">' + pc(p.exp) + '</td><td class="num">' + (p.p10 == null ? "—" : p.p10 + "% … +" + p.p90 + "%") + '</td><td class="num">' + (p.pbeat == null ? "—" : (p.pbeat * 100).toFixed(0) + "%") + '</td><td class="num">' + (last == null ? "—" : "$" + fmt(last)) + '</td><td class="num">' + pcc(lv.pnl_pct) + '</td><td>' + room + '</td></tr>';
+    }).join("") + '</table></div>';
+  if ((LS.shorts || []).length){
+    h += '<h3 style="margin-top:18px">Short leg · 130/30 paper book</h3><div style="overflow-x:auto"><table class="tbl"><tr><th>Short</th><th class="num">Weight</th><th class="num">Sell-short limit</th><th class="num">Cover stop</th><th>Why</th></tr>' +
+      LS.shorts.map(x => '<tr class="rw" data-tk="' + esc(x.ticker) + '"><td class="tk dn">' + esc(x.ticker) + '</td><td class="num">' + (x.weight == null ? "—" : (x.weight * 100).toFixed(1) + "%") + '</td><td class="num">$' + fmt(x.entry_limit) + '</td><td class="num">$' + fmt(x.stop_loss) + '</td><td style="font-size:12.5px;color:#c9d2ee">' + esc(x.why || "") + '</td></tr>').join("") + '</table></div>';
+  }
+  h += '<div class="mut" style="font-size:12px;margin-top:10px">Buy limit = last close + 0.25 daily sigma, good for 3 trading days. Stop-loss = 2 × one-month sigma, clamped to 8–30%. Review level = re-check the thesis, not an automatic sell. No take-profit (the backtest showed take-profits cut return). Forecasts are graded at month end. Hover a row for its catalyst and risk; click it for the company drawer.</div></div>';
+
+  // ---- paper books scoreboard ----
+  const order = [["main", null, "Main plan (max-return)"], ["main_with_stops"], ["engine_no_ai"], ["momentum_top12"], ["sleeves_30_70"], ["long_short_130_30"], ["ew_universe"]];
+  const rows = order.map(([n, v, label]) => [label || n, n === "main" ? (BLM.main_book_pct == null ? null : BLM.main_book_pct / 100) : (BLB[n] && BLB[n].return_pct != null ? BLB[n].return_pct / 100 : null), n === "main"]).filter(r => r[1] != null);
+  const best = rows.slice().sort((a, b) => b[1] - a[1])[0];
+  rows.push(["SPY", BLM.spy_pct == null ? null : BLM.spy_pct / 100, false]);
+  const ai = (BLM.main_book_pct != null && BLB.engine_no_ai && BLB.engine_no_ai.return_pct != null) ? BLM.main_book_pct - BLB.engine_no_ai.return_pct : null;
+  const sd = (BLB.sleeves_30_70 || {}).sleeve_dd || {};
+  h += '<div class="row r2"><div class="card reveal"><h3>Paper books race · entry ' + esc(BLM.entry_date || "") + ' → ' + esc(BLM.as_of || "—") + '</h3>' + race(rows) +
+    '<ul class="ul" style="margin-top:14px">' +
+    '<li>Best paper book so far: <b>' + esc(best ? best[0] : "—") + '</b> (' + (best ? pct(best[1]) : "—") + ').</li>' +
+    (ai == null ? '' : '<li>AI review effect (main − no-AI control): <b class="' + cls(ai) + '">' + (ai > 0 ? "+" : "") + ai.toFixed(2) + ' pp</b>. One week is noise; the test is the 12-month check.</li>') +
+    (sd.dd_ratio == null ? '' : '<li>30/70 sleeves drawdown test: ratio ' + Number(sd.dd_ratio).toFixed(2) + ' vs limit 0.60 → <b class="' + (sd.dd_test_pass ? "up" : "dn") + '">' + (sd.dd_test_pass ? "PASS" : "FAIL so far") + '</b>.</li>') +
+    '<li>DP decision (8 Dec): track the max-return book and the 30/70 sleeves side by side and choose after about 3 months (around March 2027).</li></ul></div>';
+  h += '<div class="card reveal"><h3>Honest read · first week</h3><ul class="ul">' +
+    (fromReplan ? '' : '<li>The December book is concentrated in semis, memory and storage (MU, SNDK, WDC, STX, AMD, MRVL, ASX, LITE) because v4 removed the correlation penalty and cluster caps to maximise expected return. That made it fall harder than the market in the early-December chip selloff (SOXX ' + pc(BM.SOXX) + ').</li>') +
+    '<li>The engine’s own 1-month forecast is modest (' + pc(FP.exp_return_pct) + ') with wide ranges (roughly −40% to +50% per name), so a bad first week is within the expected spread, not a verdict.</li>' +
+    (fromReplan ? '' : '<li>Catalysts on the plan’s own watchlist: the Fed meeting on 8–9 Dec and MU earnings on 17 Dec.</li>') +
+    '<li>The strategy has pre-set ways to be proven wrong: losing to SPY / the equal-weight universe over 36 months (warning check at 12), losing to the plain momentum shadow, or the AI review failing to beat the no-AI control.</li>' +
+    '</ul>' + (SM.rationale ? '<details><summary>Engine rationale for this month</summary><p style="color:#c9d2ee;font-size:12.8px">' + esc(SM.rationale) + '</p></details>' : '') + '</div></div>';
+
+  // ---- latest findings ----
+  const LF = SM.latest_findings || [];
+  if (LF.length){
+    h += '<div class="card reveal"><h3>Latest findings on the picks · last 10 days</h3><p class="lede" style="margin:0 0 12px">Newest sourced facts from Stocky’s research lanes on each long and short (CONFIRMED = filing or company release; REPORTED = two independent outlets). Up to two distinct items per name, newest first. Click a ticker for the full drawer.</p><div class="row r2">' +
+      LF.map(f => '<div style="border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.025)"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><span class="tk chip click" data-tk="' + esc(f.ticker) + '" style="font-weight:800">' + esc(f.ticker) + '</span><span class="mut mono" style="font-size:11px">' + esc(f.n) + ' recent claims</span></div>' +
+        f.items.map(it => '<div style="font-size:12.6px;color:#c9d2ee;margin:7px 0;line-height:1.45"><span class="pill ' + (it.tier === "CONFIRMED" ? "p-in" : "p-core") + '" style="margin-right:6px">' + esc(it.tier) + '</span><span class="mono mut" style="font-size:11px">' + esc(it.d) + '</span> ' + esc(it.t) + (/^https?:\/\//.test(it.u || "") ? ' <a href="' + esc(it.u) + '" target="_blank" rel="noopener" style="color:var(--cy);font-size:11px">source ↗</a>' : '') + '</div>').join("") + '</div>').join("") + '</div></div>';
+  }
+
+  // ---- timeline ----
+  const EV = [
+    ["4 Dec", "First December plan", "v1 built from a 100-ticker universe; tracked one day (+2.19%) before being replaced."],
+    ["5 Dec", "Data audit and plan v2", "Universe expanded to 166 companies with a full data audit; a premature January plan Stocky wrote by hand was archived."],
+    ["6 Dec", "Model v4: maximum expected return", "Per DP, the correlation penalty and cluster caps were removed; the December plan was re-issued on 4 Dec prices (the live set)."],
+    ["7 Dec", "Stocky’s Master Plan v2", "100 hourly enrichment lanes writing sourced, tier-tagged deep dives; universe expansion waves to 306 names; SQLite DB and viewer v1."],
+    ["8 Dec", "Claude review: B−, then fixes (plan v2.1)", "Removed stale cluster-cap rules, switched benchmarks to SPY + equal-weight universe, 36-month falsification with a 12-month early warning, universe frozen at ~306 until 3 months of live signal data exist."],
+    ["8 Dec", "Entry, stop-loss and forecast per pick", "Every pick has a buy limit, a stop-loss, a review level and a 1-month forecast with an 80% range, graded at month end."],
+    ["8 Dec", "Paper books, including 130/30 long/short", "Six books tracked daily: main with stops, 30/70 sleeves, momentum shadow, no-AI control, 130/30 long/short (6 shorts with cover-stops), equal-weight universe."],
+    ["8 Dec", "Analyst signal swap (model v5, next build)", "Point-in-time study over 59 months: analyst upside had no edge (IC −0.02) and was cut from 22% to 5%; analyst target revisions (IC +0.03, not yet significant) now carry 17%."],
+    ["8 Dec", "AI conviction gets a control", "The 30% AI-conviction weight can’t be backtested honestly, so the no-AI paper book measures what it adds, live. Run-to-run repeatability: rank correlation 0.68–0.92."],
+    ["8 Dec", "Foreign listings rule", "USD-priced ADRs only, with 3-month average daily volume ≥ $20M; never local suffixed tickers."],
+    ["8 Dec", "Stocky’s notes feed the picks", "Up to 2 recent CONFIRMED/REPORTED facts per candidate go into the AI review; 10,900+ sourced claims and falsifiable tests are in the DB."],
+    ["8 Dec", "Viewer v2 and speed fix", "Neon redesign with charts, company drawer and supply-chain network; removed the animated blur that made it slow."],
+    ["8 Dec", "Rebuild kit on GitHub", "Everything needed to rebuild the bot is synced to DavidPeleg6/stock-bot."]
+  ];
+  h += '<div class="row r21"><div class="card reveal"><h3>Timeline · what got built</h3><div class="tl">' + EV.map(([d, t, x]) => '<div class="ev"><div class="d">' + esc(d) + ' 2026</div><div class="t">' + esc(t) + '</div><div class="x">' + esc(x) + '</div></div>').join("") + '</div></div>';
+  h += '<div><div class="card reveal"><h3>By the numbers</h3><div class="skpis" style="grid-template-columns:1fr 1fr">' +
+    '<div><b>' + cnt(D.uni_count || 0) + '</b><span>tickers tracked</span></div>' +
+    '<div><b>' + cnt((D.graph || {}).edges || 0) + '</b><span>supply-chain links</span></div>' +
+    '<div><b>' + cnt((D.claims || {}).total || 0) + '</b><span>sourced claims</span></div>' +
+    '<div><b>' + cnt(((D.coverage || {}).pct) || 0, {dec: 1, suf: "%"}) + '</b><span>deep-dive coverage</span></div>' +
+    '<div><b>6</b><span>paper books</span></div><div><b>v5</b><span>model for next build</span></div></div></div>';
+  h += '<div class="card reveal"><h3>Still runs on its own</h3><ul class="ul">' +
+    '<li>Daily prices, tracking and stop checks: Tue–Sat 07:00</li>' +
+    '<li>Intraday alerts: Mon–Fri 17:30 and 21:30</li>' +
+    '<li>Weekly signal refresh: Mon 08:00 (no new picks)</li>' +
+    '<li><b>Funding-day re-plan: Thu 10 Dec 08:00</b></li>' +
+    '<li>Monthly close → learn → new plan: 1st of the month, 08:00</li>' +
+    '<li>Supervisor and this page’s rebuild: every 20–40 min</li></ul><div class="mut" style="font-size:11.5px;margin-top:8px">Times are Israel time, from the Hermes cron setup as of 8 Dec. All of these except the supervisor are plain scripts, so they keep running even with Stocky at low capacity, as long as the PC and Hermes scheduler are on.</div></div>';
+  h += '<div class="card reveal"><h3>Open questions</h3><ul class="ul">' +
+    '<li>Max-return book vs 30/70 sleeves: decide around March 2027.</li>' +
+    '<li>Does AI conviction add anything? Watch main vs no-AI control.</li>' +
+    '<li>Universe growth stays frozen at ~306 until 3 months of live signal data.</li>' +
+    '<li>Learner starts moving weights only after 3 months of live IC.</li></ul></div></div></div>';
+
   s.innerHTML = h;
   s.querySelectorAll("[data-tk]").forEach(c => c.onclick = () => openDrawer(c.dataset.tk));
 };
@@ -1447,12 +841,6 @@ $("scrim").onclick = closeDrawer;
 
 $("foot").textContent = "Stocky viewer · generated " + String(D.generated || "").replace("T", " ") + " · " + D.uni_count + " tickers · " + ((D.graph || {}).edges || 0) + " links · paper simulation only, nothing here places trades or is investment advice";
 const start = (location.hash || "").slice(1);
-show(TABS.some(t => t[0] === start) ? start : "plan");
+show(TABS.some(t => t[0] === start) ? start : "summary");
 })();
 </script></body></html>
-"""
-html_out = HTML.replace("__DATA_JSON__", payload)
-with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
-    f.write(html_out)
-print("viewer:", os.path.join(OUT, "index.html"), "| bytes:", len(html_out))
-print("coverage dived:", dived, "/", len(tickers), "| tiers:", dict(tier_total))
