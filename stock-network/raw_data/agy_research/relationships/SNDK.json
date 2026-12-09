@@ -11,7 +11,8 @@
       "strength": "critical",
       "hypothesis": "If Kioxia experiences a fab disruption at Yokkaichi or Kitakami, then Sandisk's bit shipments and gross margins will decline materially within 1-2 quarters.",
       "source": "Sandisk Corporation FY2026 Form 10-K (filed August 17, 2026) and Kioxia JV extension announcement (January 2026), https://www.sec.gov",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "KXIAY"
     },
     {
       "counterparty_ticker": "WDC",
@@ -22,7 +23,8 @@
       "strength": "moderate",
       "hypothesis": "If Sandisk completes migration off all remaining Western Digital IT and back-office systems, then TSA-related transition expenses will drop to zero within 2 quarters.",
       "source": "Sandisk Corporation FY2026 Form 10-K (filed August 17, 2026) and WDC separation filings (February 21, 2025), https://www.sec.gov",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "WDC"
     },
     {
       "counterparty_ticker": "MU",
@@ -33,7 +35,8 @@
       "strength": "strong",
       "hypothesis": "If Micron aggressively expands NAND wafer starts and enterprise QLC SSD capacity, then Sandisk's enterprise SSD ASPs and gross margins will compress within 2-3 quarters.",
       "source": "Moomoo / Nasdaq / ClearThesis industry analyses (2025-2026), https://www.nasdaq.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "MU"
     },
     {
       "counterparty_ticker": "STX",
@@ -44,7 +47,8 @@
       "strength": "strong",
       "hypothesis": "If Seagate delays high-capacity HAMR HDD ramps or raises nearline HDD prices, then hyperscalers will accelerate substitution toward Sandisk enterprise QLC SSDs within 2 quarters.",
       "source": "MarketWise / Finviz storage sector comparisons (2025-2026), https://finviz.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "STX"
     },
     {
       "counterparty_ticker": "NVDA",
@@ -55,7 +59,8 @@
       "strength": "strong",
       "hypothesis": "If NVIDIA's Vera Rubin rack-scale architecture mandates higher per-rack NVMe SSD attach rates for AI inference caching, then Sandisk's data center bit shipments will accelerate within 2-3 quarters.",
       "source": "Seeking Alpha / Western Digital & Sandisk press releases (2025-2026), https://seekingalpha.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "NVDA"
     },
     {
       "counterparty_ticker": "META",
@@ -66,7 +71,8 @@
       "strength": "strong",
       "hypothesis": "If Meta's Spring 2027 standalone VR glasses launch achieves strong unit sell-through, then Sandisk's consumer/edge microSD Express revenue will show measurable sequential growth within 2 quarters of launch.",
       "source": "Sandisk press release and UploadVR (October 2026), https://www.sandisk.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "META"
     },
     {
       "counterparty_ticker": "MSFT",
@@ -77,7 +83,8 @@
       "strength": "strong",
       "hypothesis": "If Microsoft reduces Azure AI infrastructure capex growth, then Sandisk's enterprise SSD bit demand and LTA renewal pricing will soften within 2-3 quarters.",
       "source": "Sandisk FY2026 Form 10-K (August 17, 2026) and Investing.com / TradingView hyperscale LTA reports (2026), https://www.investing.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "MSFT"
     },
     {
       "counterparty_ticker": "AMZN",
@@ -88,7 +95,8 @@
       "strength": "strong",
       "hypothesis": "If AWS increases data center server deployments for AI inference and vector databases, then Sandisk's data center revenue mix will expand further within 2 quarters.",
       "source": "TradingView / Forbes AI storage demand analyses (2025-2026), https://www.forbes.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "AMZN"
     },
     {
       "counterparty_ticker": "GOOGL",
@@ -99,7 +107,8 @@
       "strength": "moderate",
       "hypothesis": "If Google adopts OCP-standardized High Bandwidth Flash in next-generation TPU servers, then Sandisk's HBF qualification pipeline will convert to commercial revenue by 2027-2028.",
       "source": "Tom's Hardware / SK hynix & Sandisk HBF OCP announcements (2026), https://www.tomshardware.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "GOOGL"
     },
     {
       "counterparty_ticker": "AAPL",
@@ -110,7 +119,8 @@
       "strength": "moderate",
       "hypothesis": "If Apple increases baseline NAND storage tiers across flagship iPhone and Mac models, then Sandisk's client and consumer bit demand will rise within 1-2 quarters.",
       "source": "TradingView / Apple App Store & Sandisk product disclosures (2025-2026), https://www.sandisk.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "AAPL"
     },
     {
       "counterparty_ticker": "SIMO",
@@ -121,7 +131,8 @@
       "strength": "moderate",
       "hypothesis": "If Silicon Motion faces controller supply bottlenecks or raises SM2508 pricing, then Sandisk's flagship PCIe Gen5 consumer SSD shipments or margins will be constrained within 1-2 quarters.",
       "source": "TechPowerUp / StorageReview / Tom's Hardware SN8100 teardowns (2025-2026), https://www.techpowerup.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "SIMO"
     },
     {
       "counterparty_ticker": "TSM",
@@ -132,7 +143,8 @@
       "strength": "moderate",
       "hypothesis": "If TSMC increases 6nm wafer pricing or allocates capacity away from storage controllers toward AI accelerators, then Sandisk's Gen5 SSD controller BOM costs will rise within 2 quarters.",
       "source": "Silicon Motion / StorageReview SM2508 specifications (2025-2026), https://www.storagereview.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "TSM"
     },
     {
       "counterparty_ticker": "LRCX",
@@ -143,7 +155,8 @@
       "strength": "moderate",
       "hypothesis": "If Lam Research experiences delivery delays on cryogenic etch tools for BiCS8/BiCS9 NAND upgrades, then Sandisk's node transition timeline at Flash Ventures will slip by 1-2 quarters.",
       "source": "Sandisk FY2026 Form 10-K (August 17, 2026) and 24/7 Wall St. / Investing.com WFE reports (2026), https://www.investing.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "LRCX"
     },
     {
       "counterparty_ticker": "AMKR",
@@ -154,7 +167,8 @@
       "strength": "moderate",
       "hypothesis": "If OSAT packaging capacity tightens due to AI GPU/HBM overflow, then Sandisk's backend assembly lead times and unit packaging costs will increase within 1-2 quarters.",
       "source": "Sandisk FY2026 Form 10-K risk factors (August 17, 2026), https://www.sandisk.com",
-      "confidence": "low"
+      "confidence": "low",
+      "counterparty": "AMKR"
     },
     {
       "counterparty_ticker": "INTC",
@@ -165,7 +179,8 @@
       "strength": "weak",
       "hypothesis": "If Intel accelerates enterprise server and AI PC platform refresh cycles, then Sandisk's PCIe Gen5 client and enterprise SSD attach rates will improve within 2 quarters.",
       "source": "Sandisk product validation announcements (2025-2026), https://www.sandisk.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "INTC"
     },
     {
       "counterparty_ticker": "AMD",
@@ -176,7 +191,8 @@
       "strength": "weak",
       "hypothesis": "If AMD gains further server CPU market share in AI-adjacent hyperscale nodes, then Sandisk's qualified enterprise Gen5 SSD deployments on EPYC platforms will grow within 2 quarters.",
       "source": "Sandisk product validation announcements (2025-2026), https://www.sandisk.com",
-      "confidence": "medium"
+      "confidence": "medium",
+      "counterparty": "AMD"
     },
     {
       "counterparty_ticker": "SSNLF",
@@ -187,7 +203,8 @@
       "strength": "critical",
       "hypothesis": "If Samsung aggressively increases NAND fab utilization and capex in 2027, then industry NAND contract prices and Sandisk's gross margins will decline within 2-3 quarters.",
       "source": "ClearThesis / Moomoo NAND market analyses (2025-2026), https://www.moomoo.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "SSNLF"
     },
     {
       "counterparty_ticker": "HXSCL",
@@ -198,7 +215,19 @@
       "strength": "strong",
       "hypothesis": "If Sandisk and SK hynix's joint HBF standard achieves commercial GPU integration in 2027, then both companies will capture a new AI inference memory tier without cannibalizing core HBM.",
       "source": "SK hynix / Sandisk HBF OCP standardization announcements (2026), https://www.skhynix.com",
-      "confidence": "high"
+      "confidence": "high",
+      "counterparty": "HXSCL"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "standards consortium",
+      "what": "Google joined the OCP High Bandwidth Flash consortium led with Sandisk and SK hynix as primary contributors",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the SNDK-GOOGL standards consortium collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "Sandisk press release 2026-08-03",
+      "confidence": "low"
     }
   ],
   "customer_concentration_note": "Per Sandisk's FY2026 Form 10-K (filed August 17, 2026), no single customer accounted for more than 10% of net revenue ($20.25B in FY2026), while the top 10 customers collectively represented 44% of net revenue in FY2026 (up from 40% in FY2025 and 41% in FY2024).",

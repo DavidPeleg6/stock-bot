@@ -265,6 +265,61 @@
       "hypothesis": "If Judge Brinkema's Sept 2026 behavioral remedies forcing Prebid interoperability at Google AdX take full effect, then The Trade Desk's win rates on Google-served publisher inventory will increase within 3 quarters.",
       "source": "DOJ Google Ad Tech Antitrust Remedies Ruling (September 2026); TTD executive trial testimony",
       "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "GPU supplier",
+      "what": "Google Cloud offers A5X instances built on NVIDIA Vera Rubin NVL72",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA cannot meet GPU supplier demand, then GOOGL output or margins are hurt within 2 quarters.",
+      "source": "RTTNews, 2026-10-21, https://www.rttnews.com/3701185/google-cloud-nvidia-to-make-vera-rubin-powered-a5x-instances-generally-available-next-month.aspx?type=corp",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "TPU system delivery",
+      "what": "Partnership to deliver TPU systems announced with Oracle",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the GOOGL-ORCL TPU system delivery collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "Alphabet Q3 2026 earnings call transcript (Motley Fool), https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "AI compute / TPU customer",
+      "what": "Apple named among TPU customers on the Q3 2026 call (system sale vs cloud use unclear)",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AAPL cuts spending on AI compute / TPU customer by 10%+, then GOOGL related revenue declines within 2 quarters.",
+      "source": "Alphabet Q3 2026 earnings call transcript (Motley Fool), https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "AI infrastructure",
+      "what": "Google Cloud offers A5X instances built on NVIDIA Vera Rubin NVL72; GA 2026-11-06",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVDA cannot meet AI infrastructure demand, then GOOGL output or margins are hurt within 2 quarters.",
+      "source": "NVIDIA blog, https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "cloud_gpu_instances",
+      "what": "Google Cloud A5X instances on NVIDIA Vera Rubin NVL72, announced 2026-10-21, GA planned Nov 2026",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the GOOGL-NVDA cloud_gpu_instances collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "NVIDIA blog 2026-10-21",
+      "confidence": "high"
     }
   ],
   "customer_concentration_note": "Alphabet Inc. (GOOGL) has a highly diversified advertising and cloud customer base with no single end-customer exceeding 10% of its $402.84B FY2025 consolidated revenue. However, Alphabet exhibits major channel and infrastructure supplier concentration: it relies heavily on key search distribution partners—most notably Apple (~$20B/yr TAC) and OEMs—and on a concentrated AI hardware supply chain led by Broadcom (TPU ASIC co-design), TSMC (3nm wafer & CoWoS packaging), and Celestica (~32% of CLS revenue from Google TPU server integration). On the Cloud side, large multi-year commitments such as Meta ($10B+ over 6 years) and Anthropic (multi-gigawatt TPU commitments) represent growing enterprise concentration.",

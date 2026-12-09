@@ -155,6 +155,116 @@
       "hypothesis": "If MRVL experiences supply constraints on 3nm 1.6T optical DSPs, then hyperscale customer deployments of ANET's 1.6T Ethernet switches will be delayed within 2 quarters.",
       "source": "OFC Conference & Optical Ecosystem Disclosures (2025-2026)",
       "confidence": "low"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Open Ethernet rack-scale AI architectures",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-ARM technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Open Ethernet rack-scale AI architectures",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-QCOM technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Rack-scale AI fabrics",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-AMD technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Rack-scale AI fabrics",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-AVGO technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Rack-scale AI fabrics; Maia accelerator networking",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-MSFT technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "technology",
+      "what": "Rack-scale AI fabrics; MTIA accelerator networking",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the ANET-META technology collaboration expands, then joint revenue or product announcements follow within 12 months.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "switch silicon",
+      "what": "Tomahawk 6 in 7060XE7 1.6T switches",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AVGO cannot meet switch silicon demand, then ANET output or margins are hurt within 2 quarters.",
+      "source": "Arista press release 2026-06-09",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "Arista fabrics for OCI RDMA AI clusters (Oracle statement)",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ORCL cuts spending on networking by 10%+, then ANET related revenue declines within 2 quarters.",
+      "source": "Arista press release 2026-06-09",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "AI cluster networking",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META cuts spending on networking by 10%+, then ANET related revenue declines within 2 quarters.",
+      "source": "Arista press release 2026-06-09",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "networking",
+      "what": "1.6T Ethernet for Azure Maia and Fairwater",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT cuts spending on networking by 10%+, then ANET related revenue declines within 2 quarters.",
+      "source": "Arista press release 2026-06-09",
+      "confidence": "high"
     }
   ],
   "customer_concentration_note": "ANET exhibits high customer concentration: Microsoft (26%) and Meta Platforms (16%) together accounted for 42% of FY2025 total revenue ($9.006B), up from lower combined shares in prior years, making ANET's growth and order timing highly sensitive to hyperscale AI capex cycles and potential shifts toward white-box networking.",

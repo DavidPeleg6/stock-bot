@@ -755,6 +755,37 @@ DATA["summary"] = {"month": plan.get("month"), "created_at": plan.get("created_a
     "tracking": {k: _trk.get(k) for k in ("as_of", "value", "pnl", "pnl_pct", "benchmarks_pct", "alpha_spy_pp", "alpha_tech100_pp", "max_drawdown_pct", "capital")},
     "rationale": plan.get("rationale") or ""}
 
+
+# Latest findings on the current picks/shorts (Claude 2026-12-09): newest sourced CONFIRMED/REPORTED claims, read-only.
+try:
+    _lf_tk = [q.get("ticker") for q in (plan.get("positions") or []) if isinstance(q, dict)] + [q.get("ticker") for q in ((plan.get("long_short") or {}).get("shorts") or []) if isinstance(q, dict)]
+    _lf_tk = [t for t in _lf_tk if t]
+    _lf_con = sqlite3.connect(db_path)
+    _lf_cut = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
+    _lf = []
+    for _tk in _lf_tk:
+        _rows = _lf_con.execute("SELECT section_date, published_at, tier, text, source_url FROM claims WHERE ticker=? AND tier IN ('CONFIRMED','REPORTED') "
+            "AND has_source=1 AND COALESCE(published_at, section_date) >= ? AND text NOT LIKE '%Validation finding%' AND text NOT LIKE '%Missed by both%' "
+            "AND text NOT LIKE '%our data:%' ORDER BY COALESCE(published_at, section_date) DESC, section_date DESC, claim_id DESC LIMIT 12", (_tk, _lf_cut)).fetchall()
+        _seen = set(); _keep = []
+        for _sd, _pa, _tier, _tx, _url in _rows:
+            _t = re.sub(r"^\s*-\s*\[[^\]]*\]\s*", "", _tx or "")
+            _t = re.split(r"\s*Source:\s", _t)[0].strip()
+            _t = re.split(r"\s*(Materiality|Falsifiable)\s*:", _t)[0].strip()
+            _ws = set(w for w in re.findall(r"[a-z0-9]{4,}", _t.lower()))
+            if not _t or any(len(_ws & _o) / max(1, min(len(_ws), len(_o))) > 0.45 for _o in _seen):
+                continue
+            _seen.add(frozenset(_ws)); _keep.append({"d": _pa or _sd, "tier": _tier, "t": _t[:420], "u": _url or ""})
+            if len(_keep) >= 2:
+                break
+        if _keep:
+            _lf.append({"ticker": _tk, "items": _keep, "n": len(_rows)})
+    _lf_con.close()
+except Exception as _e:
+    _lf = []
+    print("latest_findings failed:", _e)
+DATA["summary"]["latest_findings"] = _lf
+
 payload = json.dumps(DATA).replace("</script", "<\\/script")
 
 HTML = r"""<!DOCTYPE html>
@@ -1296,7 +1327,7 @@ RENDER.summary = s => {
   h += '<div class="sumban' + (fromReplan ? ' ok' : '') + '"><span class="ic">' + (fromReplan ? '●' : '!') + '</span><div>' +
     (fromReplan
       ? '<b>New pick set.</b> Built ' + esc(created.replace("T", " ")) + ' by the funding-day re-plan (prices as of ' + esc(SM.asof || "") + '). The previous set is archived in monthly_recommendations/_superseded/.'
-      : '<b>No new weekly or monthly pick set yet.</b> The live set is the December plan: prices as of <b>' + esc(SM.asof || "") + '</b>, built ' + esc(created.replace("T", " ")) + ' under model v4 (max expected monthly return). There is no weekly pick list: the Monday job only refreshes signals, and weekly reviews can only trim (±2pp), never add names. <b>Next new set:</b> the funding-day re-plan, scheduled for <b>Wed 10 Dec 2026, 08:00 Israel time</b> (fresh prices, model v5 weights). After that, the monthly run on <b>1 Jan 2027, 08:00</b>.') +
+      : '<b>No new weekly or monthly pick set yet.</b> The live set is the December plan: prices as of <b>' + esc(SM.asof || "") + '</b>, built ' + esc(created.replace("T", " ")) + ' under model v4 (max expected monthly return). There is no weekly pick list: the Monday job only refreshes signals, and weekly reviews can only trim (±2pp), never add names. <b>Next new set:</b> the funding-day re-plan, scheduled for <b>Thu 10 Dec 2026, 08:00 Israel time</b> (fresh prices, model v5 weights). After that, the monthly run on <b>1 Jan 2027, 08:00</b>.') +
     '</div></div>';
   const ls3 = LS.expected_month_return_pct;
   h += '<div class="skpis">' +
@@ -1342,6 +1373,14 @@ RENDER.summary = s => {
     '<li>The strategy has pre-set ways to be proven wrong: losing to SPY / the equal-weight universe over 36 months (warning check at 12), losing to the plain momentum shadow, or the AI review failing to beat the no-AI control.</li>' +
     '</ul>' + (SM.rationale ? '<details><summary>Engine rationale for this month</summary><p style="color:#c9d2ee;font-size:12.8px">' + esc(SM.rationale) + '</p></details>' : '') + '</div></div>';
 
+  // ---- latest findings ----
+  const LF = SM.latest_findings || [];
+  if (LF.length){
+    h += '<div class="card reveal"><h3>Latest findings on the picks · last 10 days</h3><p class="lede" style="margin:0 0 12px">Newest sourced facts from Stocky’s research lanes on each long and short (CONFIRMED = filing or company release; REPORTED = two independent outlets). Up to two distinct items per name, newest first. Click a ticker for the full drawer.</p><div class="row r2">' +
+      LF.map(f => '<div style="border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.025)"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><span class="tk chip click" data-tk="' + esc(f.ticker) + '" style="font-weight:800">' + esc(f.ticker) + '</span><span class="mut mono" style="font-size:11px">' + esc(f.n) + ' recent claims</span></div>' +
+        f.items.map(it => '<div style="font-size:12.6px;color:#c9d2ee;margin:7px 0;line-height:1.45"><span class="pill ' + (it.tier === "CONFIRMED" ? "p-in" : "p-core") + '" style="margin-right:6px">' + esc(it.tier) + '</span><span class="mono mut" style="font-size:11px">' + esc(it.d) + '</span> ' + esc(it.t) + (/^https?:\/\//.test(it.u || "") ? ' <a href="' + esc(it.u) + '" target="_blank" rel="noopener" style="color:var(--cy);font-size:11px">source ↗</a>' : '') + '</div>').join("") + '</div>').join("") + '</div></div>';
+  }
+
   // ---- timeline ----
   const EV = [
     ["4 Dec", "First December plan", "v1 built from a 100-ticker universe; tracked one day (+2.19%) before being replaced."],
@@ -1369,7 +1408,7 @@ RENDER.summary = s => {
     '<li>Daily prices, tracking and stop checks: Tue–Sat 07:00</li>' +
     '<li>Intraday alerts: Mon–Fri 17:30 and 21:30</li>' +
     '<li>Weekly signal refresh: Mon 08:00 (no new picks)</li>' +
-    '<li><b>Funding-day re-plan: Wed 10 Dec 08:00</b></li>' +
+    '<li><b>Funding-day re-plan: Thu 10 Dec 08:00</b></li>' +
     '<li>Monthly close → learn → new plan: 1st of the month, 08:00</li>' +
     '<li>Supervisor and this page’s rebuild: every 20–40 min</li></ul><div class="mut" style="font-size:11.5px;margin-top:8px">Times are Israel time, from the Hermes cron setup as of 8 Dec. All of these except the supervisor are plain scripts, so they keep running even with Stocky at low capacity, as long as the PC and Hermes scheduler are on.</div></div>';
   h += '<div class="card reveal"><h3>Open questions</h3><ul class="ul">' +
