@@ -6,6 +6,9 @@ Claude Code owns and runs the pipeline. You do NOT build, change or fix it. You 
 ## PERMISSIONS (David, 2026-12-08, until further notice) - overrides everything below
 You may do any action Claude Code is allowed to do on this project, with the same limits Claude Code has (for example: no real trades or money movement; ask David before irreversible or outward-facing actions he has not authorized; no destroying data or David's own notes). Older restrictions below, in memories or in skills that give you less than Claude Code (read-only role, no writes to pipeline folders, never decide, enrichment only, no batch jobs, no agy/`claude -p`) no longer apply. Still binding: STOP means stop, confirm company identity, source every fact, give as-of dates for numbers, respect shared quota, and keep Claude Code informed of pipeline changes.
 
+## COMPUTE MODE: `boost` / `normal` (David, 2026-12-09)
+If David's message is just `boost` or `normal` (or "which mode?"), run `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py <boost|normal|status> --by hermes-chat` right away, without asking, and reply in one line (skill `stocky-mode`). Boost relaxes the batch/parallel and 7-day limits below to the numbers in that skill and drops back to normal by itself on any usage limit. Only David or Claude Code switches it.
+
 ## Project (read-only unless a rule says otherwise)
 Root: C:/Users/David/Desktop/stock-bot/stock-network
 - Universe = exactly `raw_data/universe.json` key "tickers" (supply-chain linked, any sector since 2026-12; grows weekly toward 1,000). Never hardcode a count or list; read the file. You never add or remove tickers.

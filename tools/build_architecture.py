@@ -562,6 +562,63 @@ difference counts, and every answer is scored when the month ends, so a better m
 </section>"""
 
 
+def mode_html():
+    """Compute mode section (boost / normal, DP 2026-12-09), generated from the live stocky_mode.py and mode.json."""
+    import runpy
+    try:
+        m = runpy.run_path(r"D:\Hermes\profiles\stocky\scripts\stocky_mode.py", run_name="stocky_mode_lib")
+        modes, flag = m["MODES"], m["_read_flag"]()
+    except Exception:
+        return ""
+    n, b = modes["normal"], modes["boost"]
+    rows = [("Stocky jobs at once (Hermes pool)", "max_parallel_jobs"), ("Agent runs admitted by the model gate", "gate_max_active"),
+            ("Deep-dive rule: skip a name dived in the last N days", "dd_min_age_days"), ("Follow-up agy calls per dive", "lane_agy_followups"),
+            ("Validator sections per run", "validator_max_per_run"), ("agy calls per day", "agy_daily_cap"),
+            ("Busy agy slot: wait, or send the prompt to claude -p", "agy_busy_to_claude"), ("claude -p fallback calls per day", "claude_p_daily_cap"),
+            ("Forecast samples per model slot", "forecast_samples_per_slot"), ("Forecast calls in parallel per slot", "forecast_max_parallel"),
+            ("Forecaster daily caps", "forecast_cap_mult"), ("Extra expansion wave (names, daily except Wed)", "expand_wave")]
+    def fmt(k, v):
+        if k == "agy_busy_to_claude":
+            return "claude -p" if v else "wait"
+        if k == "forecast_cap_mult":
+            return f"x{v}"
+        if v is None:
+            return "2 (config)" if k == "forecast_samples_per_slot" else "config"
+        if k == "expand_wave" and not v:
+            return "off"
+        return f"{v:,}" if isinstance(v, int) else str(v)
+    tr = "".join(f"<tr><td>{E(lbl)}</td><td>{E(fmt(k, n[k]))}</td><td>{E(fmt(k, b[k]))}</td></tr>" for lbl, k in rows)
+    queue = [("PIT replay", "Replay v6 forecasts on past months with point-in-time dossiers only (strictly no lookahead) to measure forecast skill quickly."),
+             ("Distillation", "Train a small XGBoost-style model on boost-mode Opus forecasts so normal mode gets most of the signal for almost no tokens."),
+             ("Red team", "Agents attack each current pick and log the strongest case against it."),
+             ("Filings, deep", "Full earnings-call transcripts and 10-K year-over-year diffs across the graph."),
+             ("New question types", "Models propose new resolvable forecast questions and test them on the ledger before any are used."),
+             ("Link refresh", "Wide supply-chain link discovery (discover_links, 80 names, short cooldown)."),
+             ("Expansion wave", "A 40-name graph-driven wave toward 1,000 companies, not on Wednesdays (Claude's weekly task runs then).")]
+    import os
+    built = {"Link refresh": True, "Expansion wave": True}
+    for lbl, f in (("PIT replay", "pit_replay"), ("Distillation", "distill"), ("Red team", "red_team"),
+                   ("Filings, deep", "filings_deep"), ("New question types", "question_types")):
+        built[lbl] = os.path.exists(rf"C:\Users\David\Desktop\stock-bot\stock-network\engine\boost\{f}.py")
+    ql = "".join(f"<li><b>{i}. {E(a)}</b>{E(t)}{'' if built.get(a) else ' <i>(queued, not built yet)</i>'}</li>"
+                 for i, (a, t) in enumerate(queue, 1))
+    since = f" since {E(str(flag.get('since')))}" if flag.get("since") else ""
+    return f"""<style>.bq{{list-style:none;padding:0;margin:8px 0}}.bq li{{padding:8px 0;border-bottom:1px solid var(--trace);color:#C9D6E6;font-size:14px}}.bq b{{display:block;color:var(--ink);margin-bottom:2px}}.bq i{{color:var(--fog)}}</style>
+<section class="v6" id="mode"><p class="kick">Compute mode, added 2026-12-09. Now: {E(flag['mode'].upper())}{since}</p>
+<h2>Two words: <code>boost</code> and <code>normal</code></h2>
+<p class="lede">David switches the whole fleet with one word, typed to Stocky in the Hermes app (or <code>/boost</code>, <code>/normal</code>, <code>/mode</code>)
+or in the Claude project chat. Normal is the frugal setup: plain-code pre-steps, the 7-day rule, one model run at a time and capped fallbacks.
+Boost spends tokens freely. It falls back to normal by itself the moment any usage limit shows up: agy out of usage, a claude -p limit,
+an engine forecaster cooldown, or Hermes runs hitting a 429 or falling off Claude Haiku.</p>
+<div class="two"><div><h3>What changes</h3><table class="num"><thead><tr><th>Knob</th><th>Normal</th><th>Boost</th></tr></thead><tbody>{tr}</tbody></table></div>
+<div><h3>Where boost compute goes, in order</h3><ol class="bq">{ql}</ol>
+<p class="lede" style="margin-top:14px">The hourly Boost worker runs one due item per tick and is silent in normal mode. Research lanes, forecast samples and the
+model gate are boosted inside their own jobs. One flag file, <code>D:/Hermes/profiles/stocky/mode.json</code>, written only by
+<code>python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost|normal|status</code>; every job reads it, and a read error means normal.</p></div></div>
+</section>
+"""
+
+
 def build(live):
     graph = load(live / "raw_data/graph.json")
     cur = load(live / "monthly_recommendations/current.json", {}) or {}
@@ -615,6 +672,7 @@ def build(live):
         ("A daily auditor", "ops/validate_data.py writes ops/logs/validation_report.md; problems are reported, not patched by hand."),
         ("Weekly vault backup", "A zip with per-file hashes; a run that deletes or halves notes is flagged."),
         ("Code before the model", "Stocky's crons run a plain-code pre-step first (stocky_lane_pre, stocky_dd_validate_pre, stocky_supervisor_pre). It picks the work, rejects bullets without a tag, source or URL, drops repeats by TF-IDF, and skips the model entirely when nothing is due."),
+        ("Boost drops itself", "Boost mode (more parallel runs, samples and research) switches back to normal on the first usage-limit signal; only David or Claude Code turns it on."),
         ("Stop means stop", "A stop request from David or Claude applies to every session until David lifts it."),
     ]
     rules_html = "".join(f"<li><b>{E(a)}</b><span>{E(b)}</span></li>" for a, b in rules)
@@ -633,6 +691,7 @@ def build(live):
 <p class="facts">Ringed: this month's holdings. Hover any company to trace its links.</p></div>
 </header>
 {v6_html(live)}
+{mode_html()}
 {"".join(f'<input type="radio" name="tab" class="tab" id="t{i + 1}"{" checked" if i == 0 else ""}>' for i in range(6))}
 <nav class="tabs" aria-label="Sections">{"".join(f'<label for="t{i + 1}" tabindex="0">{E(t)}</label>' for i, t in enumerate(tabs))}</nav>
 <main>

@@ -131,13 +131,16 @@ def sync():
         copy(STOCKY / f, p / f)
     for f in ("MEMORY.md", "USER.md"):
         copy(STOCKY / "memories" / f, p / "memories" / f)
-    for rel in ("research/stock-analysis/SKILL.md", "note-taking/obsidian/SKILL.md"):
+    for rel in ("research/stock-analysis/SKILL.md", "note-taking/obsidian/SKILL.md", "productivity/stocky-mode/SKILL.md"):
         copy(STOCKY / "skills" / rel, p / "skills" / rel)
     copy_tree(STOCKY / "scripts", p / "scripts")
     sanitize_hermes_config(STOCKY / "config.yaml", p / "config.example.yaml")
     export_cron(STOCKY / "cron" / "jobs.json", h / "cron" / "jobs.stocky-profile.json")
     export_cron(HERMES / "cron" / "jobs.json", h / "cron" / "jobs.default-profile.json")
     copy(HERMES / "SOUL.md", h / "default-profile" / "SOUL.md")
+    for f in sorted((HERMES / "scripts").glob("stocky_cron_*.py")):   # default-profile cron wrappers (incl. the boost worker)
+        copy(f, h / "default-profile" / "scripts" / f.name)
+    copy(STOCKY / "mode.json", p / "mode.json")   # current compute mode (boost/normal)
 
     c = KIT / "claude-code"
     for t in ("stocknet-daily-enrichment-correction", "stocknet-weekly-expansion"):

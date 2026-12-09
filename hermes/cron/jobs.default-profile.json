@@ -118,6 +118,23 @@
       "deliver": "origin",
       "model": null,
       "provider": null
+    },
+    {
+      "id": "7352ead3a604",
+      "name": "Stocky Boost worker (silent in normal mode)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "40 * * * *",
+        "display": "40 * * * *"
+      },
+      "enabled": true,
+      "script": "stocky_cron_boost.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
     }
   ]
 }

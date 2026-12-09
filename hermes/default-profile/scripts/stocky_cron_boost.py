@@ -1,0 +1,95 @@
+"""Hermes cron wrapper: Stocky BOOST worker (script-only, hourly at :40; managed by Claude Code).
+
+Silent and free in NORMAL mode. In BOOST mode it runs the next due task from the boost queue below,
+one task per tick, in DP's priority order (2026-12-09):
+  1. pit_replay         point-in-time replay of v6 forecasts on past months (strictly no lookahead)
+  2. distill            distil boost-mode Opus forecasts into a cheap model that normal mode uses
+  3. red_team           red-team agents attacking each current pick
+  4. filings_deep       full earnings-call transcripts + 10-K diffs across the graph
+  5. new_question_types models propose and test new forecast question types
+  then: link_refresh (collectors/discover_links.py, wide), expand_wave (cron_entry expand, bigger wave,
+  not on Wednesdays when Claude's weekly expansion task runs). Research lanes, forecast samples and the
+  shortlist are boosted inside their own jobs (stocky_mode.py settings), not here.
+A task whose script does not exist yet is listed as "not built" and skipped. Every engine/collector
+script it calls keeps its own quota guards; boost drops to normal on any usage-limit signal.
+"""
+import datetime as dt
+import json
+import os
+import runpy
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+NET = Path(r"C:\Users\David\Desktop\stock-bot\stock-network")
+MODE_LIB = r"D:\Hermes\profiles\stocky\scripts\stocky_mode.py"
+STATE = Path(r"D:\Hermes\profiles\stocky\cache\mode\boost_queue.json")
+LOCK = STATE.with_suffix(".lock")
+
+# (id, script relative to NET (None = not built yet), args, min hours between runs, timeout s, extra rule)
+QUEUE = [
+    ("pit_replay", "engine/boost/pit_replay.py", [], 24, 6 * 3600, None),
+    ("distill", "engine/boost/distill.py", [], 24, 3 * 3600, None),
+    ("red_team", "engine/boost/red_team.py", [], 24, 4 * 3600, None),
+    ("filings_deep", "engine/boost/filings_deep.py", [], 12, 4 * 3600, None),
+    ("new_question_types", "engine/boost/question_types.py", [], 48, 3 * 3600, None),
+    ("link_refresh", "collectors/discover_links.py", ["--top", "80", "--cooldown", "30", "--workers", "6"], 20, 4 * 3600, None),
+    ("expand_wave", "ops/cron_entry.py", ["expand"], 20, 6 * 3600, "not_wednesday"),
+]
+
+
+def main():
+    try:
+        mode = runpy.run_path(MODE_LIB, run_name="stocky_mode_lib")
+        ms = mode["settings"]()
+    except Exception:
+        return  # fail frugal: silent
+    if ms.get("mode") != "boost":
+        return  # normal mode: silent, no work
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        if time.time() - LOCK.stat().st_mtime < 7 * 3600:
+            return  # previous boost task still running
+        LOCK.unlink(missing_ok=True)
+        fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    try:
+        st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+        now = time.time()
+        not_built = []
+        for tid, script, args, every_h, timeout, rule in QUEUE:
+            if script is None or not (NET / script).exists():
+                not_built.append(tid)
+                continue
+            if rule == "not_wednesday" and dt.date.today().weekday() == 2:
+                continue
+            if now - st.get(tid, {}).get("last", 0) < every_h * 3600:
+                continue
+            env = dict(os.environ, STOCKNET_WAVE=str(ms.get("expand_wave") or 20), STOCKY_MODE="boost")
+            t0 = time.time()
+            try:
+                r = subprocess.run([sys.executable, str(NET / script), *args], cwd=str(NET), env=env,
+                                   capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
+                rc, out = r.returncode, (r.stdout or "") + (r.stderr or "")
+            except subprocess.TimeoutExpired:
+                rc, out = 124, f"timed out after {timeout}s"
+            st[tid] = {"last": now, "rc": rc, "secs": round(time.time() - t0)}
+            STATE.write_text(json.dumps(st, indent=1), encoding="utf-8")
+            sig = mode["auto_check"](force=True)
+            tail = "\n".join(out.strip().splitlines()[-12:])
+            print(f"## ⚡ Boost task {tid} — rc {rc} in {st[tid]['secs']}s\n{tail}"
+                  + (f"\n\nBoost auto-dropped to NORMAL: {'; '.join(sig)}" if sig else ""))
+            return
+        if not_built and not st.get("_warned_not_built_" + dt.date.today().isoformat()):
+            st["_warned_not_built_" + dt.date.today().isoformat()] = True
+            STATE.write_text(json.dumps(st, indent=1), encoding="utf-8")
+            print(f"⚡ Boost worker: nothing due. Not built yet: {', '.join(not_built)}.")
+    finally:
+        os.close(fd)
+        LOCK.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    main()

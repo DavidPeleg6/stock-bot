@@ -120,6 +120,16 @@ def main(argv=None) -> int:
     lines = [f"- {now} Jerusalem supervisor (script): lanes {f['ok']} ok / {f['error']} error of {f['lanes']}; "
              f"{f['rate_limited']} rate-limited; {f['streak2']} with streak>=2; validator {f['validator']}; "
              f"{f['paused_jobs']} paused jobs."]
+    try:  # compute mode (boost/normal); in boost this also runs the usage-limit check that drops to normal
+        import runpy as _rp
+        _m = _rp.run_path(str(Path(__file__).parent / "stocky_mode.py"), run_name="stocky_mode_lib")
+        _sig = [] if a.dry_run else _m["auto_check"](force=True)
+        _flag = _m["_read_flag"]()
+        lines.append(f"- Mode: {_flag['mode'].upper()}"
+                     + (f" since {_flag.get('since')} (by {_flag.get('set_by')})" if _flag.get("since") else "")
+                     + (f"; AUTO-DROPPED to normal now: {'; '.join(_sig)}. Tell David in your log." if _sig else ""))
+    except Exception as _exc:
+        lines.append(f"- Mode check failed: {type(_exc).__name__}: {_exc}")
     if f["mostly_erroring"]:
         lines.append("- no-op: most lanes erroring (streak>=2); no optional work this wake.")
         print("\n".join(lines))

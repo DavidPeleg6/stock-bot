@@ -117,7 +117,13 @@ def main(argv=None) -> int:
             if not a.dry_run:
                 seen[k] = L.today()
     thin.sort(key=lambda x: (x[0], x[1]))
-    todo = thin[:MAX_PER_RUN]
+    try:
+        import runpy as _rp
+        _max = int(_rp.run_path(str(Path(__file__).parent / "stocky_mode.py"),
+                                run_name="stocky_mode_lib")["setting"]("validator_max_per_run"))
+    except Exception:
+        _max = MAX_PER_RUN
+    todo = thin[:_max]
     if not a.dry_run:
         for *_, k in todo:
             seen[k] = L.today()

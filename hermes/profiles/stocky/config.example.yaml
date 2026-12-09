@@ -190,3 +190,13 @@ model_overrides:
 agent:
   max_turns: 80
   budget_warning_ratio: 0.75
+quick_commands:
+  boost:
+    type: exec
+    command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost --by hermes-slash
+  normal:
+    type: exec
+    command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py normal --by hermes-slash
+  mode:
+    type: exec
+    command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py status

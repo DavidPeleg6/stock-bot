@@ -41,7 +41,26 @@ USAGE_RX = re.compile(r"quota|rate.?limit|resource.?exhausted|usage limit|out of
                       r"limit (reached|exceeded)|too many requests|\b429\b|exhausted", re.I)
 
 
+def mode_settings():
+    """Boost/normal knobs from stocky_mode.py (David, 2026-12-09). Any error means the normal values."""
+    try:
+        import runpy
+        return runpy.run_path(str(Path(__file__).parent / "stocky_mode.py"), run_name="stocky_mode_lib")["settings"]()
+    except Exception:
+        return {"mode": "normal"}
+
+
+MS = mode_settings()
+DAILY_CAP = int(MS.get("agy_daily_cap", DAILY_CAP))
+MIN_GAP_S = int(MS.get("agy_min_gap_s", MIN_GAP_S))
+LOCK_WAIT_S = int(MS.get("agy_lock_wait_s", LOCK_WAIT_S))
+CLAUDE_DAILY_CAP = int(MS.get("claude_p_daily_cap", CLAUDE_DAILY_CAP))
+BUSY_TO_CLAUDE = bool(MS.get("agy_busy_to_claude", False))
+CLAUDE_LIMIT = ROOT / "claude_out_of_usage"   # read by stocky_mode.auto_check (boost -> normal)
+
+
 def acquire():
+    """Take the serialized agy slot. Returns None in boost when agy stays busy (prompt goes to claude -p)."""
     ROOT.mkdir(parents=True, exist_ok=True)
     deadline = time.time() + LOCK_WAIT_S
     while True:
@@ -55,6 +74,8 @@ def acquire():
             except FileNotFoundError:
                 continue
             if time.time() > deadline:
+                if BUSY_TO_CLAUDE:
+                    return None
                 print("agy busy: another Stocky run held the agy lock for 15 min. Continue with web_search.")
                 sys.exit(3)
             time.sleep(2)
@@ -86,11 +107,12 @@ def main():
     fd = acquire()
     try:
         count = int(count_file.read_text()) if count_file.exists() else 0
-        if LAST.exists():
+        if fd is not None and LAST.exists():
             gap = time.time() - LAST.stat().st_mtime
             if gap < MIN_GAP_S:
                 time.sleep(MIN_GAP_S - gap)
-        agy_out_of_usage = count >= DAILY_CAP or in_cooldown()
+        agy_busy = fd is None   # boost: agy slot stayed busy, so this prompt goes to claude -p in parallel
+        agy_out_of_usage = agy_busy or count >= DAILY_CAP or in_cooldown()
         if not agy_out_of_usage:
             try:
                 r = subprocess.run([AGY, "-p", prompt, "--model", MODEL, "--print-timeout", f"{a.timeout}s"],
@@ -110,7 +132,7 @@ def main():
                 print(f"agy is out of usage and the claude -p fallback hit its daily cap {CLAUDE_DAILY_CAP}. "
                       "Continue with web_search.")
                 sys.exit(4)
-            engine = f"claude -p {CLAUDE_MODEL} (agy out of usage)"
+            engine = f"claude -p {CLAUDE_MODEL} ({'agy busy, boost mode' if agy_busy else 'agy out of usage'})"
             try:
                 r = subprocess.run([CLAUDE, "-p", "--model", CLAUDE_MODEL, "--allowedTools", "WebSearch,WebFetch"],
                                    input=prompt, capture_output=True, text=True, encoding="utf-8",
@@ -119,9 +141,13 @@ def main():
             except subprocess.TimeoutExpired:
                 out, code = f"claude -p timed out after {a.timeout}s", 124
             claude_file.write_text(str(ccount + 1))
-        LAST.write_text(today)
+            if code != 0 and USAGE_RX.search(out[:2000]):
+                CLAUDE_LIMIT.write_text(out[-500:], encoding="utf-8")   # boost -> normal (stocky_mode)
+        if fd is not None:
+            LAST.write_text(today)
     finally:
-        release(fd)
+        if fd is not None:
+            release(fd)
 
     label = re.sub(r"[^A-Za-z0-9_.-]", "_", a.label)[:40]
     path = day_dir / f"{dt.datetime.now():%H%M%S}_{label}.md"

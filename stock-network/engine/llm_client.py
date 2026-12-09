@@ -39,9 +39,34 @@ def _find_claude():
 CLAUDE_BIN = _find_claude()
 
 
+STOCKY_MODE = Path(r"D:\Hermes\profiles\stocky\scripts\stocky_mode.py")
+
+
+def mode_settings():
+    """Stocky compute mode (boost/normal, DP 2026-12-09). Any error means normal (no overrides)."""
+    try:
+        import runpy
+        return runpy.run_path(str(STOCKY_MODE), run_name="stocky_mode_lib")["settings"]()
+    except Exception:
+        return {"mode": "normal"}
+
+
 def load_cfg(path=None):
     p = Path(path) if path else SLOTS_PATH
-    return json.loads(p.read_text(encoding="utf-8"))
+    cfg = json.loads(p.read_text(encoding="utf-8"))
+    if path is None:   # boost: more samples, more parallelism, higher per-slot daily caps (file itself unchanged)
+        ms = mode_settings()
+        if ms.get("forecast_samples_per_slot"):
+            cfg["samples_per_slot"] = int(ms["forecast_samples_per_slot"])
+        if ms.get("forecast_max_parallel"):
+            cfg["max_parallel"] = int(ms["forecast_max_parallel"])
+        mult = int(ms.get("forecast_cap_mult") or 1)
+        if mult > 1:
+            for s in cfg.get("slots", []):
+                if s.get("daily_cap"):
+                    s["daily_cap"] = int(s["daily_cap"]) * mult
+        cfg["_mode"] = ms.get("mode", "normal")
+    return cfg
 
 
 def load_slots(path=None, enabled_only=True, ids=None):

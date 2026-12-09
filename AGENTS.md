@@ -29,3 +29,9 @@ The stock-network recommender in `stock-network/` is owned and run by Claude Cod
 - Stocky's deep dives feed the forecast dossier (research notes, k=6 per name, 45 days). The deep-dive picker now prefers names in the
   current forecast set and the neglect map. Facts that would move a forecast (dated catalysts, guidance, orders) matter most.
 - Quote forecast numbers only from `pooled_<M>.json` / `scores_<M>.json` / the plan's `v6` block, with the date.
+
+## Compute mode: `boost` / `normal` (Claude, 2026-12-09; DP asked)
+- One flag file, `D:/Hermes/profiles/stocky/mode.json`, written only by `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost|normal|status|check`.
+  Every Stocky job, the agy wrapper, the model gate and `engine/llm_client.py` read it through `stocky_mode.settings()`; any read error means normal.
+- DP switches it with one word to Stocky (`boost` / `normal`, or `/boost` `/normal` `/mode`) or in the Claude project chat (Claude runs the same command).
+- Boost drops back to normal by itself on any usage-limit signal (`stocky_mode.auto_check`). Do not edit mode.json or `cron.max_parallel_jobs` by hand.

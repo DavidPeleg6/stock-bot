@@ -172,8 +172,22 @@ def priority_queued():
     return out
 
 
+def _mode():
+    """Boost/normal knobs from stocky_mode.py (fails frugal: normal values)."""
+    try:
+        import runpy as _rp
+        m = _rp.run_path(str(STOCKY / "scripts" / "stocky_mode.py"), run_name="stocky_mode_lib")
+        return m["settings"]()
+    except Exception as exc:
+        log(f"mode read failed, using normal: {type(exc).__name__}: {exc}")
+        return {"mode": "normal", "gate_max_active": MAX_ACTIVE, "lane_wait_s": LANE_WAIT_S,
+                "lanes_yield_to_priority": True}
+
+
 def run(kind):
-    if kind == "lane":
+    ms = _mode()
+    max_active = int(ms.get("gate_max_active", MAX_ACTIVE))
+    if kind == "lane" and ms.get("lanes_yield_to_priority", True):
         try:
             waiting = priority_queued()
         except Exception as exc:
@@ -182,7 +196,7 @@ def run(kind):
         if waiting:
             log(f"YIELD lane: priority job(s) queued: {', '.join(waiting)[:200]}")
             return False
-    wait_s = PRIORITY_WAIT_S if kind == "priority" else LANE_WAIT_S
+    wait_s = PRIORITY_WAIT_S if kind == "priority" else int(ms.get("lane_wait_s", LANE_WAIT_S))
     me = {"pid": os.getpid(), "kind": kind, "ts": time.time()}
     mine = WAITING / f"{me['pid']}.json"
     WAITING.mkdir(parents=True, exist_ok=True)
@@ -199,14 +213,14 @@ def run(kind):
                 # admit within RECENT_ADMIT_S of the last one.
                 try:
                     if time.time() - LAST_ADMIT.stat().st_mtime < RECENT_ADMIT_S:
-                        admitted_others = max(admitted_others, MAX_ACTIVE)
+                        admitted_others = max(admitted_others, max_active) if max_active == 1 else admitted_others
                 except FileNotFoundError:
                     pass
                 first = min(ws, key=queue_key)["pid"] == me["pid"] if ws else True
-                if admitted_others < MAX_ACTIVE and first:
+                if admitted_others < max_active and (first or max_active > 1):
                     LAST_ADMIT.write_text(str(me["pid"]), encoding="utf-8")
                     mine.unlink(missing_ok=True)
-                    log(f"ADMIT {kind} active={active} waiters={len(ws)} admitted_others={admitted_others}")
+                    log(f"ADMIT {kind} mode={ms.get('mode')} active={active} waiters={len(ws)} admitted_others={admitted_others}")
                     return True
             if time.time() >= deadline:
                 log(f"SKIP {kind} after {wait_s}s: active={active} waiters={len(ws)} "

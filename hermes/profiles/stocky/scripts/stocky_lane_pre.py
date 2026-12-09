@@ -52,11 +52,20 @@ def agy_leads(ticker: str, company: str) -> str:
             + (out or "(agy returned nothing)"))
 
 
+def mode_settings() -> dict:
+    """Boost/normal knobs (stocky_mode.py); any error means normal."""
+    try:
+        return runpy.run_path(str(HERE / "stocky_mode.py"), run_name="stocky_mode_lib")["settings"]()
+    except Exception:
+        return {"mode": "normal", "dd_min_age_days": L.MIN_AGE_DAYS, "lane_agy_followups": 2}
+
+
 def main() -> int:
     owner = f"lane-{os.getpid()}-{int(time.time())}"
+    ms = mode_settings()
     names = L.company_names()
     picked = None
-    for st in P.candidates(L.MIN_AGE_DAYS):
+    for st in P.candidates(int(ms.get("dd_min_age_days", L.MIN_AGE_DAYS))):
         if L.claim(st["ticker"], owner):
             picked = st
             break
@@ -77,7 +86,13 @@ def main() -> int:
           f"\"D:/Hermes/profiles/stocky/cache/scratch/dd_{t}.md\"\n"
           f"It lints, drops near-duplicates of existing note text and appends at EOF. Exit 2 = fix the "
           f"listed bullets and re-run; exit 3 = stop without writing.")
-    print("Model gate: admitted. You have the local model slot to yourself for this run.")
+    if ms.get("mode") == "boost":
+        print(f"\nMODE: BOOST (David's switch; tokens are not the constraint). The {ms['dd_min_age_days']}-day rule "
+              f"applies instead of 7 days, and you may run up to {ms['lane_agy_followups']} follow-up agy calls "
+              "(this overrides 'up to 2' in the prompt). Be exhaustive: chase every customer, supplier, order, "
+              "guidance and dated-catalyst thread; facts that would move a 1-month forecast matter most. "
+              "Same sourcing and write rules.")
+    print(f"Model gate: admitted ({ms.get('mode', 'normal')} mode).")
     print(json.dumps({"wakeAgent": True}))
     return 0
 
