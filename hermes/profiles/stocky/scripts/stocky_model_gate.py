@@ -91,7 +91,9 @@ def active_agent_runs():
     con = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True, timeout=10)
     try:
         rows = con.execute(
-            "SELECT job_id, claimed_at FROM executions WHERE status IN ('claimed','running')").fetchall()
+            # 'claimed' rows are only queued in the scheduler pool (cron.max_parallel_jobs) and use no
+            # model yet; counting them deadlocked the gate on 2026-12-09.
+            "SELECT job_id, claimed_at FROM executions WHERE status = 'running'").fetchall()
     finally:
         con.close()
     n = 0
