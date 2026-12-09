@@ -269,7 +269,7 @@ def schedule_svg(jobs):
         y = T + i * rowh
         p.append(f'<text class="ax" x="0" y="{y + rowh / 2 + 4:.1f}">{d}</text>'
                  f'<rect class="band" x="{L}" y="{y + rowh / 2 - 3:.1f}" width="{W - L - 30}" height="6" rx="3">'
-                 f'<title>Stocky enrichment every 20 minutes, all day</title></rect>')
+                 f'<title>Stocky deep-dive lanes, staggered through every hour</title></rect>')
     col = {"hermes": "#4FC0B6", "claude": "#E2A65A", "agy": "#7AA6F0"}
     for label, runner, ds, hh, mm, paused in jobs:
         for d in ds:
@@ -325,6 +325,7 @@ TOOLS = [
         ("pandas and numpy", "Tables and arrays", "Returns, features, z-scores and the equal-weight TECH index.", "every collector and the engine", "BSD-3-Clause", "2.2.3 / 2.5.5", "https://pandas.pydata.org"),
         ("SciPy", "Scientific computing", "Hierarchical clustering of the correlation matrix, so the picks cannot all come from one crowded cluster.", "engine/recommend", "BSD-3-Clause", "1.18.1", "https://scipy.org"),
         ("PyPortfolioOpt", "Portfolio optimisation", "Black-Litterman with Idzorek confidences, Ledoit-Wolf covariance, cluster caps and whole-share allocation.", "engine/sizing", "MIT", "1.6.0", "https://github.com/robertmartin8/PyPortfolioOpt"),
+        ("TF-IDF (stocky_dd_lib)", "Term-weighted text similarity, pure Python", "Spots near-duplicate note bullets and filters news headlines already recorded, so Stocky's model never re-writes or re-reads known facts.", "Stocky pre-run scripts: dd_append, dd_pick, dd_validate_pre", "Own code", "", "https://en.wikipedia.org/wiki/Tf%E2%80%93idf"),
         ("NetworkX", "Graph algorithms", "Holds the company graph so neighbours, paths and clusters can be queried; also lays out the network on this page.", "build_graph, engine", "BSD-3-Clause", "3.4.2", "https://networkx.org"),
         ("Cohen and Frazzini (2008)", "Economic Links and Predictable Returns", "Customers' returns predict their suppliers' returns: the basis of the customer-spillover feature. Weak in our backtest, so its weight sits near the floor.", "engine/features", "Academic paper", "", "https://doi.org/10.1111/j.1540-6261.2008.01379.x"),
         ("Classical fundamentals", "DuPont, Piotroski F-score, Altman Z, DCF and reverse DCF", "Quality scores and a check on what each price already assumes.", "collectors/fundamentals", "Textbook methods", "", "https://en.wikipedia.org/wiki/Piotroski_F-score"),
@@ -548,6 +549,7 @@ def build(live):
         ("Quota guard", "agy research stops below 30% of the weekly Gemini quota so the monthly review always has room."),
         ("A daily auditor", "ops/validate_data.py writes ops/logs/validation_report.md; problems are reported, not patched by hand."),
         ("Weekly vault backup", "A zip with per-file hashes; a run that deletes or halves notes is flagged."),
+        ("Code before the model", "Stocky's crons run a plain-code pre-step first (stocky_lane_pre, stocky_dd_validate_pre, stocky_supervisor_pre). It picks the work, rejects bullets without a tag, source or URL, drops repeats by TF-IDF, and skips the model entirely when nothing is due."),
         ("Stop means stop", "A stop request from David or Claude applies to every session until David lifts it."),
     ]
     rules_html = "".join(f"<li><b>{E(a)}</b><span>{E(b)}</span></li>" for a, b in rules)
@@ -574,7 +576,7 @@ def build(live):
 <div class="actors">
 <div><h4 style="color:var(--copper)">Claude Code</h4><p>Owns the code and every decision. Checks Stocky's notes at 06:00 daily; adds supply-chain companies every Wednesday.</p></div>
 <div><h4 style="color:#7AA6F0">agy (Gemini)</h4><p>The reasoning inside the pipeline: link research, the review of each month's candidates, and the post-mortem.</p></div>
-<div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports; adds sourced facts to notes every 20 minutes. Never decides.</p></div>
+<div><h4 style="color:var(--teal)">Hermes, Stocky</h4><p>Runs the scheduled jobs and delivers their reports. Its deep-dive lanes add sourced facts to company notes, one run at a time on local Gemma 4 12B (solar-mini as fallback). Plain code does the routine part: picking and claiming the ticker, gathering the data already collected, checking every bullet and dropping repeats. The model only researches and writes. Never decides.</p></div>
 <div><h4 style="color:#B79BE8">Obsidian</h4><p>One note per company with its links, classical analysis and signals, rebuilt after every daily run.</p></div>
 </div></section>
 
@@ -591,7 +593,7 @@ def build(live):
 <div><h3>Read with care</h3>{caveats}</div></div></section>
 
 <section class="panel" id="p4"><h2>When things run</h2>
-<p class="lede">Local time on the PC. The faint band behind every day is Stocky's 20-minute enrichment.</p>
+<p class="lede">Local time on the PC. The faint band behind every day is Stocky's deep-dive lanes, staggered across each hour; a lane wakes the model only when a ticker's last deep-dive is over 7 days old.</p>
 {schedule_svg(jobs)}
 <ul class="keys"><li><span class="dot" style="background:#4FC0B6"></span>Hermes job</li><li><span class="dot" style="background:#E2A65A"></span>Claude scheduled task</li><li><span class="dot" style="border:1px dashed var(--fog)"></span>Paused</li></ul>
 <h3 style="margin-top:34px">Every week</h3><ul class="monthly">{wlist}</ul>

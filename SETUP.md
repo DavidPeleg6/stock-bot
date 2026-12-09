@@ -102,8 +102,9 @@ Check: `monthly_recommendations/current.json` has 12 positions, `reports/index.h
    python setup\create_hermes_jobs.py --apply
    hermes cron list ; hermes -p stocky cron list ; hermes cron status
    ```
-   Result: six script-only jobs (`--no-agent`, the script's stdout is the delivered message) plus the
-   20-minute enrichment agent job:
+   Result: six script-only jobs (`--no-agent`, the script's stdout is the delivered message) plus
+   Stocky's agent jobs (deep-dive lanes, validator, supervisor). Each agent job runs a plain-code
+   pre-step first, which does the routine work and skips the model when nothing is due:
 
    | Job | Profile | Schedule (local) | Runs |
    |---|---|---|---|
@@ -114,7 +115,9 @@ Check: `monthly_recommendations/current.json` has 12 positions, `reports/index.h
    | Universe Expansion Wave | default | Wed 03:00, **paused** | `cron_entry.py expand` (replaced by the Claude task) |
    | Monthly Close → Learn → Recommend | stocky | 1st 08:00 | `cron_entry.py monthly` |
    | Weekly Obsidian vault backup | stocky | Sun 03:00 | `stocky_vault_backup.py` |
-   | Enrichment keep-alive | stocky | every 20 min | agent + `stock-analysis` skill |
+   | Deep-dive enrichment lanes | stocky | hourly, staggered | `stocky_lane_pre.py` (picks + claims a ticker, 7-day rule, adds collected data) -> agent writes bullets via `stocky_dd_append.py` (lint + TF-IDF dedupe) |
+   | Deep-dive validator | stocky | every 2 h | `stocky_validate_gate.py` (model only for thin sections) |
+   | 20-min supervisor | stocky | every 20 min | `stocky_supervisor_gate.py` (fleet, viewer, log in code; model for sync items, retirements, DB depth) |
 
    `--deliver origin` sends output back where the job was created; change it to `telegram`, `discord`
    or `local` to suit your setup. The vault backup writes to `%HERMES_HOME%\backups\obsidian_vault`.
