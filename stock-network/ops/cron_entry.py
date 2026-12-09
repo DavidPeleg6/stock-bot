@@ -71,6 +71,32 @@ def tracking_line():
     return " ".join(bits)
 
 
+def monthly_due():
+    """The monthly loop is due when the live plan is for an earlier month than today's (close -> learn -> recommend not done yet)."""
+    cur = load("monthly_recommendations/current.json") or {}
+    return str(cur.get("month") or "") < f"{datetime.now():%Y-%m}"
+
+
+def run_monthly_loop():
+    """Close -> learn -> recommend, then rebuild notes/report/viewer + email. Guarded by a lock so the scheduled run on the 1st and a
+    catch-up from the daily job never overlap; a lock older than 6 h (process killed by a Hermes restart) is taken over."""
+    import os
+    lock = LOGS / "monthly.lock"
+    if lock.exists() and time.time() - lock.stat().st_mtime < 6 * 3600:
+        return "Monthly loop already running (lock " + str(lock) + "); skipped."
+    lock.write_text(f"{os.getpid()} {datetime.now().isoformat(timespec='seconds')}", encoding="utf-8")
+    try:
+        run("engine/run_monthly.py", timeout=3 * 3600)
+        run("ops/build_obsidian.py", "--no-backup", timeout=1800)
+        run("ops/build_report.py", timeout=600)
+        run("ops/learner_email.py", "--mark", timeout=1800)  # Claude 2026-12-09: rebuild viewer + queue email to DP after every learner run
+    finally:
+        lock.unlink(missing_ok=True)
+    cur = load("monthly_recommendations/current.json") or {}
+    md = ROOT / "monthly_recommendations" / f"{cur.get('month', '')}.md"
+    return md.read_text(encoding="utf-8") if md.exists() else "Monthly run finished but no report was produced."
+
+
 def footer():
     return f"\n\n⚠️ Failed steps: {', '.join(failures)} — log: {LOG}" if failures else ""
 
@@ -88,7 +114,11 @@ if MODE == "daily":
     if n_err:
         alert += "\n\n🧪 Data validator: " + str(n_err) + " ERROR findings — see ops/logs/validation_report.md"
     line = tracking_line()
-    print("\n\n".join(x for x in [alert, line] if x) + footer())
+    catch = ""
+    if datetime.now().day >= 2 and monthly_due():
+        # Self-healing (Claude 2026-12-09): the 1st-of-month loop was missed (PC off, Hermes restart killed it): run it now.
+        catch = "## Catch-up: monthly close -> learn -> recommend\n\n" + run_monthly_loop()
+    print("\n\n".join(x for x in [alert, line, catch] if x) + footer())
 
 elif MODE == "intraday":
     run("collectors/universe.py")
@@ -186,13 +216,11 @@ elif MODE == "replan":
     print(head + (md.read_text(encoding="utf-8") if md.exists() else "Re-plan ran but produced no report.") + footer())
 
 elif MODE == "monthly":
-    run("engine/run_monthly.py", timeout=3 * 3600)
-    run("ops/build_obsidian.py", "--no-backup", timeout=1800)
-    run("ops/build_report.py", timeout=600)
-    run("ops/learner_email.py", "--mark", timeout=1800)  # Claude 2026-12-09: rebuild viewer + queue email to DP after every learner run
-    cur = load("monthly_recommendations/current.json") or {}
-    md = ROOT / "monthly_recommendations" / f"{cur.get('month', '')}.md"
-    print((md.read_text(encoding="utf-8") if md.exists() else "Monthly run finished but no report was produced.") + footer())
+    if not monthly_due() and "--force" not in sys.argv:
+        print("Monthly loop already done for this month; nothing to do.")
+        sys.exit(0)
+    run("collectors/refresh_prices.py", timeout=1800)   # close the month and pick at the latest prices
+    print(run_monthly_loop() + footer())
 
 else:
     print(f"unknown mode {MODE}")

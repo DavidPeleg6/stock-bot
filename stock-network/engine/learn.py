@@ -376,9 +376,9 @@ def write_lessons_md(ctx, month, r):
         if sync.exists() and refs:
             iid = f"C-{datetime.now():%Y%m%d}-L{month.replace('-', '')}"
             body = sync.read_text(encoding="utf-8")
-            if iid not in body:
-                item = (f"\n### {iid} (to Stocky, from the monthly learner {month})\n"
-                        f"Apply these skill refinements to your enrichment/deep-dive, relationship and expansion skills (keep a backup of each skill "
+            if f"-L{month.replace('-', '')} " not in body:   # one hand-off per reviewed month, even if the loop re-runs
+                item = (f"\n### {datetime.now():%Y-%m-%d %H:%M} (Claude, monthly learner)\n\n"
+                        f"**{iid} (REQUEST, skill refinements from the {month} review)** Apply these skill refinements to your enrichment/deep-dive, relationship and expansion skills (keep a backup of each skill "
                         f"file you change), then reply DONE with the files changed. Full review: stock-network/LEARNER_LESSONS.md.\n"
                         + _items(refs, lambda x: f'[{x.get("target")}] {x.get("change")} (why: {x.get("reason")})') + "\n")
                 marker = "## Stocky replies"
