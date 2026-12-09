@@ -146,7 +146,42 @@ def queue_key(w):
     return (0 if w["kind"] == "priority" else 1, w["ts"], w["pid"])
 
 
+def priority_queued():
+    """Names of non-lane jobs (supervisor, validator, script jobs such as the daily email or the
+    monthly close) that are claimed and waiting in the scheduler queue. With cron.max_parallel_jobs=1
+    the queue is FIFO, so lanes yield to these instead of taking the slot ahead of them."""
+    jobs = json.loads((STOCKY / "cron" / "jobs.json").read_text(encoding="utf-8"))["jobs"]
+    prio = {j["id"]: j.get("name") or j["id"] for j in jobs
+            if "deep-dive enrichment" not in (j.get("name") or "")}
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=STALE_HOURS)
+    db = STOCKY / "cron" / "executions.db"
+    con = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True, timeout=10)
+    try:
+        rows = con.execute("SELECT job_id, claimed_at FROM executions WHERE status IN ('claimed','running')").fetchall()
+    finally:
+        con.close()
+    out = []
+    for job_id, claimed in rows:
+        if job_id in prio:
+            try:
+                if dt.datetime.fromisoformat(claimed) < cutoff:
+                    continue
+            except (TypeError, ValueError):
+                pass
+            out.append(prio[job_id])
+    return out
+
+
 def run(kind):
+    if kind == "lane":
+        try:
+            waiting = priority_queued()
+        except Exception as exc:
+            waiting = []
+            log(f"priority check failed: {type(exc).__name__}: {exc}")
+        if waiting:
+            log(f"YIELD lane: priority job(s) queued: {', '.join(waiting)[:200]}")
+            return False
     wait_s = PRIORITY_WAIT_S if kind == "priority" else LANE_WAIT_S
     me = {"pid": os.getpid(), "kind": kind, "ts": time.time()}
     mine = WAITING / f"{me['pid']}.json"
