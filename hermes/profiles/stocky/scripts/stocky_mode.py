@@ -1,6 +1,7 @@
 """Stocky compute mode: one flag file that every Stocky job and the stock-network engine read.
 
     python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost      # spend tokens freely
+    python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost --until 2026-12-11T00:00   # boost, then normal (PC local time)
     python D:/Hermes/profiles/stocky/scripts/stocky_mode.py normal     # back to the frugal setup
     python D:/Hermes/profiles/stocky/scripts/stocky_mode.py status     # print mode + effective settings
     python D:/Hermes/profiles/stocky/scripts/stocky_mode.py check      # run the usage-limit check now
@@ -132,13 +133,24 @@ def _set_parallel(n: int) -> bool:
     return True
 
 
-def set_mode(mode: str, set_by: str = "manual", reason: str = "") -> dict:
+def _parse_until(until):
+    """'2026-12-11', '2026-12-11T00:00', '2026-12-11 00:00' (PC local time, Israel) -> ISO string, or None."""
+    if not until:
+        return None
+    u = str(until).strip().replace(" ", "T")
+    d = dt.datetime.fromisoformat(u if "T" in u else u + "T00:00")
+    return d.isoformat(timespec="minutes")
+
+
+def set_mode(mode: str, set_by: str = "manual", reason: str = "", until=None) -> dict:
     mode = WORDS.get(mode.strip().lower(), mode.strip().lower())
     if mode not in MODES:
         raise SystemExit(f"unknown mode {mode!r}; use one of: {', '.join(MODES)}")
     prev = _read_flag()
     rec = {"mode": mode, "since": dt.datetime.now().isoformat(timespec="seconds"),
            "since_epoch": time.time(), "set_by": set_by, "reason": reason}
+    if mode == "boost" and until:
+        rec["until"] = _parse_until(until)   # auto_check switches to normal at this local time
     if prev.get("mode") == mode and mode == "boost":
         rec["since"], rec["since_epoch"] = prev.get("since", rec["since"]), prev.get("since_epoch", rec["since_epoch"])
     STATE.mkdir(parents=True, exist_ok=True)
@@ -146,7 +158,7 @@ def set_mode(mode: str, set_by: str = "manual", reason: str = "") -> dict:
     tmp.write_text(json.dumps(rec, indent=1), encoding="utf-8")
     os.replace(tmp, FLAG)
     ok = _set_parallel(MODES[mode]["max_parallel_jobs"])
-    _log({"event": "set", "from": prev.get("mode"), "to": mode, "set_by": set_by, "reason": reason,
+    _log({"event": "set", "from": prev.get("mode"), "to": mode, "set_by": set_by, "reason": reason, "until": rec.get("until"),
           "config_parallel_ok": ok})
     return rec
 
@@ -216,6 +228,13 @@ def auto_check(force: bool = False) -> list[str]:
     if flag["mode"] != "boost":
         return []
     STATE.mkdir(parents=True, exist_ok=True)
+    if flag.get("until"):
+        try:
+            if dt.datetime.now() >= dt.datetime.fromisoformat(flag["until"]):
+                set_mode("normal", set_by="auto", reason=f"boost expired ({flag['until']})")
+                return [f"boost expired at {flag['until']}"]
+        except ValueError:
+            pass
     if not force:
         try:
             if time.time() - CHECK_STAMP.stat().st_mtime < CHECK_EVERY_S:
@@ -233,6 +252,8 @@ def describe() -> str:
     f = _read_flag()
     s = MODES[f["mode"]]
     head = f"Stocky mode: {f['mode'].upper()}"
+    if f.get("until"):
+        head += f" until {f['until']}"
     if f.get("since"):
         head += f" since {f['since']} (set by {f.get('set_by', '?')}{': ' + f['reason'] if f.get('reason') else ''})"
     return head + "\n" + "\n".join(f"  {k} = {v}" for k, v in s.items())
@@ -252,7 +273,8 @@ def main(argv=None) -> int:
         print(("Limit signals: " + "; ".join(sig) + " -> switched to NORMAL") if sig else "No usage-limit signals.")
         print(describe())
     elif cmd in MODES or cmd in WORDS:
-        set_mode(cmd, set_by=by, reason="requested")
+        until = argv[argv.index("--until") + 1] if "--until" in argv else None
+        set_mode(cmd, set_by=by, reason="requested", until=until)
         print(describe())
     else:
         print(__doc__)

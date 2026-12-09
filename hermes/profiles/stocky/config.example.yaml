@@ -70,10 +70,10 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: claude-haiku-5-5
-  provider: anthropic
-  base_url: https://api.anthropic.com
-  api_mode: anthropic_messages
+  default: gemma-4-12b-it-Q6_K
+  provider: llamacpp
+  base_url: http://127.0.0.1:18434/v1
+  api_mode: chat_completions
 telemetry:
   shared_metrics:
     enabled: false

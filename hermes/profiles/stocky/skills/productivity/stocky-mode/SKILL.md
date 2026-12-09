@@ -13,6 +13,7 @@ David switches the whole stock-network fleet with ONE word. Do not ask him to co
 |---|---|
 | `boost` (alone, or "go boost", "boost mode") | `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost --by hermes-chat` |
 | `normal` (alone, or "back to normal", "normal mode") | `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py normal --by hermes-chat` |
+| "boost until <date/time>" (e.g. "boost until december 11") | `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost --until 2026-12-11T00:00 --by hermes-chat` (local Israel time; a bare date means 00:00 that day) |
 | "which mode?", "mode", "status" | `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py status` |
 
 Slash shortcuts that run the same command without the model: `/boost`, `/normal`, `/mode`.

@@ -178,7 +178,11 @@ def _run_claude(prompt, slot, tag, attempt, timeout):
     LOGS.mkdir(parents=True, exist_ok=True)
     cwd = Path(tempfile.gettempdir()) / "stocknet_llm"
     cwd.mkdir(exist_ok=True)
-    cmd = [CLAUDE_BIN, "-p", "--model", slot["model"], "--allowedTools", "WebSearch,WebFetch", "--output-format", "json"]
+    if slot.get("no_tools"):   # point-in-time replay (engine/boost/pit_replay.py): no web, no files, nothing after asof
+        cmd = [CLAUDE_BIN, "-p", "--model", slot["model"], "--disallowedTools",
+               "WebSearch,WebFetch,Bash,Read,Glob,Grep,Edit,Write,NotebookEdit,Task,TodoWrite", "--output-format", "json"]
+    else:
+        cmd = [CLAUDE_BIN, "-p", "--model", slot["model"], "--allowedTools", "WebSearch,WebFetch", "--output-format", "json"]
     t0 = time.time()
     model_id, text, rc = None, "", None
     env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
