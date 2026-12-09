@@ -94,7 +94,6 @@ def run_monthly_loop():
         run("ops/build_obsidian.py", "--no-backup", timeout=1800)
         run("ops/build_report.py", timeout=600)
         run("ops/learner_email.py", "--mark", timeout=1800)  # Claude 2026-12-09: rebuild viewer + queue email to DP after every learner run
-        run("ops/smtp_send.py", "learner", timeout=1200)  # direct Gmail SMTP; no-op until credentials exist
     finally:
         lock.unlink(missing_ok=True)
     cur = load("monthly_recommendations/current.json") or {}
@@ -164,8 +163,6 @@ if MODE == "daily":
     if datetime.now().day >= 2 and monthly_due():
         # Self-healing (Claude 2026-12-09): the 1st-of-month loop was missed (PC off, Hermes restart killed it): run it now.
         catch = "## Catch-up: monthly close -> learn -> recommend\n\n" + run_monthly_loop()
-    run("ops/smtp_send.py", "daily", timeout=1200)    # Claude 2026-12-09: direct Gmail SMTP; no-op until credentials exist
-    run("ops/smtp_send.py", "learner", timeout=2400)
     print("\n\n".join(x for x in [alert, line, catch] if x) + footer())
 
 elif MODE == "intraday":

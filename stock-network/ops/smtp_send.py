@@ -5,7 +5,7 @@
 
 Credentials (never in the repo): D:/Hermes/.env or environment variables
   STOCKY_SMTP_USER=<gmail address>   STOCKY_SMTP_APP_PASSWORD=<16-char Gmail app password>   STOCKY_EMAIL_TO=<recipient>
-Without them this script logs "no SMTP credentials" and exits 0, so the Claude-run email trigger stays the sender.
+Not wired into any job (DP declined an app password, 2026-12-09); kept for later. Without credentials it exits 0.
 Sent markers: reports/daily_email/smtp_sent.json — a sender that sees today's date there must not send again.
 """
 import datetime as dt
