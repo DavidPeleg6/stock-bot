@@ -11,19 +11,19 @@ Root: C:/Users/David/Desktop/stock-bot/stock-network. SOUL.md hard rules apply a
 Claude Code runs the pipeline. You read files and explain. You do NOT collect data, run analyses, build plans or create notes.
 
 ## Do NOT
-- Run `claude -p`, yfinance, or any batch/parallel job. Call agy.exe directly or with any model other than Hydrogen (agy itself is wanted: see "agy with Hydrogen").
+- Run `claude -p`, yfinance, or any batch/parallel job. Do not call agy.exe or any model other than tencent/hy4 (Hy4 itself is wanted: see "Hy4 via Nous").
 - Write to raw_data/, monthly_recommendations/, engine/, collectors/, ops/, monthly_learner/, status.json.
 - Create company notes.
 - Touch cron jobs only when David explicitly asks. Sanctioned after his explicit asks: model/provider/name edits, cloning the consolidated deep-dive lane into staggered hourly lanes, and adding a validator lane. Do not restructure Claude-owned script jobs (monthly close, weekly expansion) or any other job unprompted.
 - Write analyses_summary.json, company_overview*.json, or any ratings/targets/allocation.
 
-## agy with Hydrogen (David, 2026-12-08: use it frequently)
-- Run `python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label <T> --prompt "..."` from the terminal. The script fixes the model to Gemini 4 Hydrogen (Medium), serializes calls across all Stocky runs, spaces them, logs a daily count (cap 400) and saves every answer under `D:/Hermes/profiles/stocky/cache/agy/<date>/`.
-- Use it in every deep dive (one call per ticker, up to 2 follow-ups), in validator passes, and whenever the supervisor needs outside research or a second opinion.
-- Its answer is a set of leads, not a source. Check each item against the URL it cites or another independent source before writing it; drop what you cannot verify.
-- When agy is out of usage (quota error, one in the last hour, or the daily cap) the script sends the same prompt to `claude -p` (sonnet, WebSearch/WebFetch, 150/day) and says so in its first line (David, 2026-12-09). Never call `claude -p` yourself.
-- Exit 3 (busy, failed, timed out) or 4 (agy and the claude -p fallback both out of usage): carry on with web_search alone.
-- If the claude -p fallback's saved answer is only the quota/5-hour-limit text (no bullets), treat it as no leads and continue with web_search; do not re-call the same ticker until the quota resets.
+## Hy4 via Nous (replaces agy)
+- Run `python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label <T> --prompt "..."` from the terminal. The script calls Tencent Hy4 (`tencent/hy4`) on the Nous Portal inference endpoint, serializes calls across all Stocky runs with a lock, spaces them, logs a daily count (cap 400 normal / 2,000 boost) and saves every answer under `D:/Hermes/profiles/stocky/cache/hy4/<date>/`.
+- Use it in every deep dive (one call per ticker, up to 6 follow-ups in boost), in validator passes, and whenever the supervisor needs outside research or a second opinion.
+- Hy4 has no web-search tool here: its answer is a set of leads from its own knowledge, not a source. Check each item against the URL it cites or another independent source before writing it; drop what you cannot verify.
+- Exit 3 (busy, failed, timed out) or 4 (usage limit or daily cap): carry on with web_search alone. There is no fallback model.
+- If a saved answer is only quota/rate-limit text (no bullets), treat it as no leads and continue with web_search; do not re-call the same ticker until it clears.
+
 
 ## Answering a question
 1. Read `monthly_recommendations/current.json` (note `asof`, `positions`) and check `ops/logs/validation_report.md` for flags on the ticker.
@@ -37,7 +37,7 @@ Claude Code runs the pipeline. You read files and explain. You do NOT collect da
 ## Commentary in a note (only when David asks)
 Append 1-5 short lines under the note's final `## Stocky notes` heading. Touch nothing above it. Start with the date. No numbers unless taken from the files above.
 
-## Enrichment duty (regular runs; always when Claude/agy are unavailable)
+## Enrichment duty (regular runs; always when Claude/Hy4 are unavailable)
 Add NEW facts to an existing universe note without overriding anything (see SOUL.md ENRICHMENT DUTY).
 
 ### Procedure
@@ -94,16 +94,16 @@ David explicitly wants depth over speed on one company — multiple search round
 David runs the enrichment fleet and universe waves through Stocky directly. Standing rules:
 
 - **Universe durability:** `universe.json` is generated (seed + `raw_data/universe_additions.json`); never edit it directly — a rebuild wipes direct edits. Append to the additions file (tickers + wave record), rebuild, verify. Procedure + asserts: `references/fleet-operations.md`.
-- **Audit before apply:** every expansion wave gets two independent subagent audits (profile model chain) plus an agy Hydrogen cross-check (validity: listed / not acquired away / not already in; skeptic: scope, quality bar, retirement) before anything is applied. After every bulk append, assert the count landed and spot-check per-ticker presence — a fused/typo'd token silently drops one name and invents a fake one.
+- **Audit before apply:** every expansion wave gets two independent subagent audits (profile model chain) plus a Hy4 cross-check (validity: listed / not acquired away / not already in; skeptic: scope, quality bar, retirement) before anything is applied. After every bulk append, assert the count landed and spot-check per-ticker presence — a fused/typo'd token silently drops one name and invents a fake one.
 - **Scope:** expansion is NOT tech-only — any best-improving investable stock qualifies (David). The weekly pipeline job's own waves stay tech/link-only (its rule); Stocky waves carry the broader mandate via the additions file. Never edit the weekly job's logic.
-- **Lanes and models (2026-12-08):** tinsel-alpha was removed. Every agent job is UNPINNED. Cron model chain (2026-12-09, David): cron.model claude-haiku-5-5 (anthropic, David's Claude Code subscription) -> fallback_providers local gemma-4-12b-it-Q6_K -> solar-mini-4-5:free. Previously: primary local gemma-4-12b-it-Q6_K (llamacpp router, 127.0.0.1:18434, one request at a time; the router holds one model, so the default profile's Gemma and this Gemma swap in and out), fallback upstage/solar-mini-4-5:free via nous (free tier, heavily rate-limited; Hermes applies its 429/Retry-After cooldowns). Never pin a job: a pinned job loses the fallback chain. Every agent job has a pre-run gate script (`stocky_gate_lane.py` for lanes/probes, `stocky_gate_priority.py` for supervisor/validator) that admits one run at a time onto Gemma; lanes that find it busy skip the tick silently (`wakeAgent=false`), which is normal. Gate log: `cache/model_gate/gate.log`. First HTTP 429 in jobs.json = solar throttle onset; report counts, trim only when David says. Change the profile default with `hermes config set` (direct config.yaml edits are refused) and unset stale `model.base_url` when switching providers. Detail: `references/fleet-operations.md`.
+- **Lanes and models (2026-12-08):** tinsel-alpha was removed. Every agent job is UNPINNED. Cron model chain (2026-12-09, David): cron.model upstage/solar-mini-4-5:free (nous) -> fallback local gemma-4-12b-it-Q6_K. Free solar is heavily rate-limited and auto-drops the fleet to NORMAL on usage limits; Hy4 (tencent/hy4) is the paid research route at $0.17/$0.50 per 1M. Previously: primary local gemma-4-12b-it-Q6_K (llamacpp router, 127.0.0.1:18434, one request at a time; the router holds one model, so the default profile's Gemma and this Gemma swap in and out), fallback upstage/solar-mini-4-5:free via nous (free tier, heavily rate-limited; Hermes applies its 429/Retry-After cooldowns). Never pin a job: a pinned job loses the fallback chain. Every agent job has a pre-run gate script (`stocky_gate_lane.py` for lanes/probes, `stocky_gate_priority.py` for supervisor/validator) that admits one run at a time onto Gemma; lanes that find it busy skip the tick silently (`wakeAgent=false`), which is normal. Gate log: `cache/model_gate/gate.log`. First HTTP 429 in jobs.json = solar throttle onset; report counts, trim only when David says. Change the profile default with `hermes config set` (direct config.yaml edits are refused) and unset stale `model.base_url` when switching providers. Detail: `references/fleet-operations.md`.
 - **<5-minute rule:** a dive that appended in under 5 minutes is presumed cursory → independent re-validation (validator lane or a fresh subagent). Fast runs that appended nothing (already-enriched skips) are honest, not suspect. Measurement + correction format: `references/fleet-operations.md`; tagging rules: `references/signal-triage.md`.
 - **Viewer deliverables:** standalone single-file HTML (embedded data, no fetch) + SQLite DB in the vault `viewer/` folder; open it in the preview pane and QA the rendered output before reporting it works. Lanes never write the DB directly — importer batches only.
 
 ### Growth gates (policy, not code)
 - Hard cap 1,000. Before applying a wave, check the count: at 800+ it becomes one-in-one-out; at 950+ no net adds without a same-wave retirement. `expand_universe.py` enforces only its own `--cap`/`--min-cap` — check these gates yourself.
 - Cadence: cron `expand` waves are 20 by default; boost sets `STOCKNET_WAVE=40` (`stocky_cron_boost.py`). Wednesday is Claude's weekly expansion task — don't stack a Stocky wave on it.
-- agy research is quota-guarded: a wave is skipped when the family's weekly agy usage is below the 30% floor (or under 10% in 5 hours) — those names wait for the next wave.
+- Stocky lane research is Hy4 (cap 400 normal / 2,000 boost per day); expansion-wave quota guards still apply wherever collectors use agy.
 - One wave at a time; manual Stocky waves stay ≤25 tickers, after a clean validator pass and the 14-day cooldown.
 
 ## Anomaly alerts

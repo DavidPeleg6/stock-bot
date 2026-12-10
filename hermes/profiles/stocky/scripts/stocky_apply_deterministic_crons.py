@@ -26,7 +26,7 @@ LANE_PROMPT = """Deep-dive enrichment run for the ONE ticker named under DEEP-DI
 
 (3) Write the bullets with the WRITE STEP in the Script Output (it lints, drops near-duplicates of existing note text and appends at the end under '## Stocky notes'). Exit 2: fix exactly the bullets it lists and re-run. Exit 3: stop without writing. Never edit the note directly. Write NOWHERE else: no raw_data/, engine/, collectors/, ops/, monthly_recommendations/, status.json, plan files, new company notes, or cron changes.
 
-AGY HYDROGEN (David, 2026-12-08: use agy with the Hydrogen model frequently): the pre-run script already ran one agy Hydrogen call for this ticker; its answer is under AGY HYDROGEN LEADS above. Start from those leads and verify every one with web_search / web_extract against the URL it cites or another independent source before writing it; drop anything you cannot verify. For follow-up threads you may run up to 2 more calls, one at a time: python "D:/Hermes/profiles/stocky/scripts/stocky_agy.py" --label <TICKER> --timeout 300 --prompt "...". Never call agy.exe or claude directly."""
+HY4 (David, 2026-12-10: Tencent Hy4 on Nous replaces agy): the pre-run script already ran one Hy4 call for this ticker; its answer is under HY4 LEADS above. Start from those leads and verify every one with web_search / web_extract against the URL it cites or another independent source before writing it; drop anything you cannot verify. For follow-up threads you may run up to 2 more calls, one at a time: python "D:/Hermes/profiles/stocky/scripts/stocky_agy.py" --label <TICKER> --timeout 300 --prompt "...". Never call agy.exe or claude directly."""
 
 VALIDATOR_PROMPT = """You are Stocky's deep-dive validator. A pre-run script already scanned every deep-dive section written in the last 3 hours, linted it (bullet count, tags, Source with URL and date, duplication of older sections by TF-IDF), and appended the 'dive adequate' line itself for fast-but-clean dives. The Script Output above lists ONLY the THIN sections (max 3) with their exact defects and bullets. Do not re-scan runs, notes or output files.
 
@@ -61,7 +61,7 @@ def main():
             run(base + [j["id"], "--script", "stocky_lane_pre.py", "--prompt", LANE_PROMPT], a.dry_run)
         elif n == "Stocky deep-dive validator":
             cur = j["prompt"]
-            i = cur.find("AGY HYDROGEN")
+            i = cur.find("HY4 LEADS")
             tail = ("\n\n" + cur[i:]) if i >= 0 else ""
             run(base + [j["id"], "--script", "stocky_validate_gate.py", "--prompt", VALIDATOR_PROMPT + tail], a.dry_run)
         elif n == "Stocky 20-min supervisor":

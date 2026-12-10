@@ -1,48 +1,49 @@
-"""Run one agy research call with Gemini 4 Hydrogen (Medium) for Stocky, one call at a time.
+"""Run one Tencent Hy4 call via the Nous Portal for Stocky, one call at a time.
 
     python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label NVDA --prompt "..."
     python D:/Hermes/profiles/stocky/scripts/stocky_agy.py --label NVDA --prompt-file C:/path/prompt.txt
 
-David's standing preference: agy always runs with the Hydrogen model (never heavy-duty models).
-The model is fixed here so no caller can drift. Calls are serialized across all Stocky runs with a
-lock and a minimum gap, and logged with a daily count, to respect the shared Antigravity quota.
-The full answer is printed and saved under cache/agy/<date>/. agy output is a research lead, not a
-source: every fact taken from it must be checked against the URL it cites before it is written.
-When agy is out of usage (quota error, a quota error in the last hour, or the daily cap) the same prompt
-goes to `claude -p` (sonnet, WebSearch/WebFetch only), capped at 150 calls a day.
-Exit codes: 0 ok, 2 bad args, 3 failed or timed out, 4 agy and the claude -p fallback both out of usage.
+David, 2026-12-10: agy (Gemini 4 Hydrogen) is fully replaced by Tencent Hy4
+(``tencent/hy4``) on the Nous Portal inference endpoint, using the Portal OAuth
+credential already held by Hermes (D:/Hermes/shared/nous_auth.json, refreshed here
+if it is within 2 minutes of expiry). The model is fixed so no caller can drift.
+Calls are serialized across all Stocky runs with a lock and a minimum gap, logged
+with a daily count, and saved under cache/hy4/<date>/.
+
+Hy4 has no web-search tool here: the answer comes from its own knowledge, so treat
+it as a lead, not a source. Check every fact against the URL/source it gives (or an
+independent source) before writing it into a note.
+Exit codes: 0 ok, 2 bad args, 3 failed/timed out, 4 usage limit or daily cap
+(callers should continue with web_search).
 """
 import argparse
 import datetime as dt
+import json
 import os
 import re
-import subprocess
 import sys
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
-AGY = r"C:\Users\David\AppData\Local\agy\bin\agy.exe"
-MODEL = "Gemini 4 Hydrogen (Medium)"
-ROOT = Path(r"D:\Hermes\profiles\stocky\cache\agy")
-LOCK = ROOT / "agy.lock"
+MODEL = "tencent/hy4"
+INFERENCE_URL = "https://inference-api.nousresearch.com/v1/chat/completions"
+ROOT = Path(r"D:/Hermes/profiles/stocky/cache/hy4")
+LOCK = ROOT / "hy4.lock"
 LAST = ROOT / "last_call"
+AUTH = Path(r"D:/Hermes/shared/nous_auth.json")
+TOKEN_LOCK = ROOT / "nous_auth.lock"
 MIN_GAP_S = 10
 DAILY_CAP = 400
 LOCK_WAIT_S = 15 * 60
-
-# Fallback when agy is out of usage (David, 2026-12-09): its quota error, a recent quota error
-# (COOLDOWN_S), or DAILY_CAP reached -> the same prompt goes to `claude -p` with web tools.
-CLAUDE = r"C:\Users\David\AppData\Roaming\npm\claude.cmd"
-CLAUDE_MODEL = "sonnet"
-CLAUDE_DAILY_CAP = 150
-COOLDOWN = ROOT / "agy_out_of_usage"
-COOLDOWN_S = 60 * 60
-USAGE_RX = re.compile(r"quota|rate.?limit|resource.?exhausted|usage limit|out of (usage|credits)|"
-                      r"limit (reached|exceeded)|too many requests|\b429\b|exhausted", re.I)
+MAX_TOKENS = 16000
+REFRESH_SKEW_S = 120
 
 
 def mode_settings():
-    """Boost/normal knobs from stocky_mode.py (David, 2026-12-09). Any error means the normal values."""
+    """Boost/normal knobs from stocky_mode.py (David, 2026-12-09). Any error means normal."""
     try:
         import runpy
         return runpy.run_path(str(Path(__file__).parent / "stocky_mode.py"), run_name="stocky_mode_lib")["settings"]()
@@ -54,13 +55,87 @@ MS = mode_settings()
 DAILY_CAP = int(MS.get("agy_daily_cap", DAILY_CAP))
 MIN_GAP_S = int(MS.get("agy_min_gap_s", MIN_GAP_S))
 LOCK_WAIT_S = int(MS.get("agy_lock_wait_s", LOCK_WAIT_S))
-CLAUDE_DAILY_CAP = int(MS.get("claude_p_daily_cap", CLAUDE_DAILY_CAP))
-BUSY_TO_CLAUDE = bool(MS.get("agy_busy_to_claude", False))
-CLAUDE_LIMIT = ROOT / "claude_out_of_usage"   # read by stocky_mode.auto_check (boost -> normal)
+
+
+def _read_auth():
+    return json.loads(AUTH.read_text(encoding="utf-8"))
+
+
+def _write_auth(d):
+    tmp = AUTH.with_suffix(AUTH.suffix + ".tmp")
+    tmp.write_text(json.dumps(d, indent=2), encoding="utf-8")
+    os.replace(tmp, AUTH)
+
+
+def _token_lock():
+    ROOT.mkdir(parents=True, exist_ok=True)
+    deadline = time.time() + 30
+    while True:
+        try:
+            return os.open(TOKEN_LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            try:
+                if time.time() - TOKEN_LOCK.stat().st_mtime > 60:
+                    TOKEN_LOCK.unlink()
+                    continue
+            except FileNotFoundError:
+                continue
+            if time.time() > deadline:
+                raise TimeoutError("nous auth lock busy")
+            time.sleep(0.2)
+
+
+def _refresh(d):
+    body = urllib.parse.urlencode(
+        {"grant_type": "refresh_token", "client_id": d.get("client_id", "")}).encode()
+    req = urllib.request.Request(
+        d["portal_base_url"].rstrip("/") + "/api/oauth/token", data=body,
+        headers={"x-nous-refresh-token": d["refresh_token"],
+                 "Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        r = urllib.request.urlopen(req, timeout=30)
+        p = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"token refresh HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+    out = dict(d)
+    out["access_token"] = p["access_token"]
+    out["expires_at"] = dt.datetime.fromtimestamp(
+        time.time() + int(p.get("expires_in", 3600)), dt.timezone.utc).isoformat()
+    if p.get("refresh_token"):
+        out["refresh_token"] = p["refresh_token"]
+    _write_auth(out)
+    return out["access_token"]
+
+
+def get_token():
+    d = _read_auth()
+    try:
+        exp = dt.datetime.fromisoformat(d["expires_at"])
+        if exp.tzinfo is None:
+            exp = exp.replace(tzinfo=dt.timezone.utc)
+        if time.time() < exp.timestamp() - REFRESH_SKEW_S:
+            return d["access_token"]
+    except Exception:
+        pass
+    fd = _token_lock()
+    try:
+        d = _read_auth()  # re-read: someone may have refreshed
+        try:
+            exp = dt.datetime.fromisoformat(d["expires_at"])
+            if exp.tzinfo is None:
+                exp = exp.replace(tzinfo=dt.timezone.utc)
+            if time.time() < exp.timestamp() - REFRESH_SKEW_S:
+                return d["access_token"]
+        except Exception:
+            pass
+        return _refresh(d)
+    finally:
+        os.close(fd)
+        TOKEN_LOCK.unlink(missing_ok=True)
 
 
 def acquire():
-    """Take the serialized agy slot. Returns None in boost when agy stays busy (prompt goes to claude -p)."""
+    """Take the serialized Hy4 slot. Exits 4 if busy past the wait."""
     ROOT.mkdir(parents=True, exist_ok=True)
     deadline = time.time() + LOCK_WAIT_S
     while True:
@@ -68,22 +143,57 @@ def acquire():
             return os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
         except FileExistsError:
             try:
-                if time.time() - LOCK.stat().st_mtime > 20 * 60:   # stale: holder was killed
+                if time.time() - LOCK.stat().st_mtime > 20 * 60:  # stale: holder was killed
                     LOCK.unlink()
                     continue
             except FileNotFoundError:
                 continue
             if time.time() > deadline:
-                if BUSY_TO_CLAUDE:
-                    return None
-                print("agy busy: another Stocky run held the agy lock for 15 min. Continue with web_search.")
-                sys.exit(3)
+                print("Hy4 busy: another Stocky run held the lock. Continue with web_search.")
+                sys.exit(4)
             time.sleep(2)
 
 
 def release(fd):
     os.close(fd)
     LOCK.unlink(missing_ok=True)
+
+
+def call_hy4(prompt, timeout):
+    body = {"model": MODEL,
+            "messages": [{"role": "user", "content": prompt}],
+            "max_tokens": MAX_TOKENS}
+    last = ""
+    for attempt in range(2):
+        try:
+            token = get_token()
+        except Exception as e:
+            return "", 4, f"auth: {e}"
+        req = urllib.request.Request(
+            INFERENCE_URL, data=json.dumps(body).encode(),
+            headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"})
+        try:
+            r = urllib.request.urlopen(req, timeout=timeout + 120)
+            j = json.loads(r.read())
+            msg = j["choices"][0]["message"]
+            out = msg.get("content") or ""
+            if not out.strip():
+                out = msg.get("reasoning_content") or ""
+            return out, 0, json.dumps(j.get("usage") or {})
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}"
+            if e.code == 401 and attempt == 0:
+                continue  # token rotated elsewhere; refresh and retry once
+            if e.code == 429 or re.search(r"quota|usage limit|rate.?limit|exhausted", last, re.I):
+                return "", 4, last
+            return "", 3, last
+        except urllib.error.URLError as e:
+            return "", 3, f"network: {e}"
+        except TimeoutError:
+            return "", 3, f"timeout after {timeout}s"
+        except Exception as e:
+            return "", 3, f"{type(e).__name__}: {e}"
+    return "", 3, last
 
 
 def main():
@@ -102,47 +212,19 @@ def main():
     day_dir = ROOT / today
     day_dir.mkdir(parents=True, exist_ok=True)
     count_file = day_dir / "count"
-    claude_file = day_dir / "claude_count"
-    engine = f"agy {MODEL}"
     fd = acquire()
+    engine = f"{MODEL} via Nous"
     try:
         count = int(count_file.read_text()) if count_file.exists() else 0
         if fd is not None and LAST.exists():
             gap = time.time() - LAST.stat().st_mtime
             if gap < MIN_GAP_S:
                 time.sleep(MIN_GAP_S - gap)
-        agy_busy = fd is None   # boost: agy slot stayed busy, so this prompt goes to claude -p in parallel
-        agy_out_of_usage = agy_busy or count >= DAILY_CAP or in_cooldown()
-        if not agy_out_of_usage:
-            try:
-                r = subprocess.run([AGY, "-p", prompt, "--model", MODEL, "--print-timeout", f"{a.timeout}s"],
-                                   capture_output=True, text=True, encoding="utf-8", errors="replace",
-                                   timeout=a.timeout + 60)
-                out, code = (r.stdout or "") + (("\n[stderr]\n" + r.stderr) if r.returncode and r.stderr else ""), r.returncode
-            except subprocess.TimeoutExpired:
-                out, code = f"agy timed out after {a.timeout}s", 124
-            count_file.write_text(str(count + 1))
-            if code != 0 and USAGE_RX.search(out):
-                agy_out_of_usage = True
-                COOLDOWN.write_text(out[-500:], encoding="utf-8")   # skip agy for COOLDOWN_S
-        if agy_out_of_usage:
-            # David, 2026-12-09: when agy runs out of usage, fall back to `claude -p`.
-            ccount = int(claude_file.read_text()) if claude_file.exists() else 0
-            if ccount >= CLAUDE_DAILY_CAP:
-                print(f"agy is out of usage and the claude -p fallback hit its daily cap {CLAUDE_DAILY_CAP}. "
-                      "Continue with web_search.")
-                sys.exit(4)
-            engine = f"claude -p {CLAUDE_MODEL} ({'agy busy, boost mode' if agy_busy else 'agy out of usage'})"
-            try:
-                r = subprocess.run([CLAUDE, "-p", "--model", CLAUDE_MODEL, "--allowedTools", "WebSearch,WebFetch"],
-                                   input=prompt, capture_output=True, text=True, encoding="utf-8",
-                                   errors="replace", timeout=a.timeout + 60)
-                out, code = (r.stdout or "") + (("\n[stderr]\n" + r.stderr) if r.returncode and r.stderr else ""), r.returncode
-            except subprocess.TimeoutExpired:
-                out, code = f"claude -p timed out after {a.timeout}s", 124
-            claude_file.write_text(str(ccount + 1))
-            if code != 0 and USAGE_RX.search(out[:2000]):
-                CLAUDE_LIMIT.write_text(out[-500:], encoding="utf-8")   # boost -> normal (stocky_mode)
+        if count >= DAILY_CAP:
+            print(f"Hy4 daily cap {DAILY_CAP} reached. Continue with web_search.")
+            sys.exit(4)
+        out, code, usage = call_hy4(prompt, a.timeout)
+        count_file.write_text(str(count + 1))
         if fd is not None:
             LAST.write_text(today)
     finally:
@@ -151,18 +233,11 @@ def main():
 
     label = re.sub(r"[^A-Za-z0-9_.-]", "_", a.label)[:40]
     path = day_dir / f"{dt.datetime.now():%H%M%S}_{label}.md"
-    path.write_text(f"# {engine} | {label} | exit {code}\n\n## Prompt\n{prompt}\n\n## Answer\n{out}\n",
-                    encoding="utf-8")
+    path.write_text(f"# {engine} | {label} | exit {code} | usage {usage}\n\n"
+                    f"## Prompt\n{prompt}\n\n## Answer\n{out}\n", encoding="utf-8")
     print(f"[{engine} | exit {code} | saved {path}]")
     print(out)
-    sys.exit(0 if code == 0 else 3)
-
-
-def in_cooldown():
-    try:
-        return time.time() - COOLDOWN.stat().st_mtime < COOLDOWN_S
-    except FileNotFoundError:
-        return False
+    sys.exit(0 if code == 0 else code)
 
 
 if __name__ == "__main__":

@@ -45,6 +45,10 @@ QUEUE = [
 
 def main():
     try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # cp1252 consoles choke on the emoji header
+    except Exception:
+        pass
+    try:
         mode = runpy.run_path(MODE_LIB, run_name="stocky_mode_lib")
         ms = mode["settings"]()
     except Exception:

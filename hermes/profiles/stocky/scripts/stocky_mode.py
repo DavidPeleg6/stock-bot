@@ -59,8 +59,8 @@ MODES = {
         "expand_wave": 0,              # 0 = no extra Hermes expansion waves (Claude's weekly task still runs)
     },
     "boost": {
-        "max_parallel_jobs": 6,        # 12 tripped the Anthropic account rate limit (429) on Haiku within 2 h (2026-12-10)
-        "gate_max_active": 6,
+        "max_parallel_jobs": 12,       # DP 2026-12-10: 12 is fine with hosted fallbacks (Haiku -> solar-mini -> HY4 -> Gemma)
+        "gate_max_active": 12,
         "lane_wait_s": 180,
         "lanes_yield_to_priority": False,
         "dd_min_age_days": 2,

@@ -23,16 +23,22 @@ Never edit `D:/Hermes/profiles/stocky/mode.json` or `config.yaml` by hand; the s
 
 ## What each mode does
 - NORMAL (frugal, the default): one agent run at a time, lanes wait 45 s for the gate and yield to the supervisor/validator,
-  7-day deep-dive rule, up to 2 follow-up agy calls per dive, validator 3 sections/run, agy 400/day serialized,
-  claude -p fallback 150/day, forecasts 2 samples per slot, no extra expansion waves. Boost worker job is silent.
-- BOOST (tokens are not the constraint): 12 Stocky jobs and 12 agent runs at once, 2-day deep-dive rule, up to 6 follow-up agy
-  calls, validator 10/run, agy 2,000/day with a 3 s gap, a busy agy slot sends the prompt to claude -p (1,500/day) instead of
-  waiting, forecasts 5 samples per slot, 4 in parallel, 5x slot caps. The hourly Boost worker runs DP's queue in order:
+  7-day deep-dive rule, up to 2 follow-up research calls (Hy4 via stocky_agy.py) per dive, validator 3 sections/run,
+  research 400/day serialized, forecasts 2 samples per slot, no extra expansion waves. Boost worker job is silent.
+- BOOST (tokens are not the constraint): the mode's job/gate caps at once (12/12 in the documented config; check `status`),
+  2-day deep-dive rule, up to 6 follow-up research calls (Hy4), validator 10/run, research 2,000/day with a 3 s gap,
+  forecasts 5 samples per slot, 4 in parallel, 5x slot caps. The hourly Boost worker runs DP's queue in order:
   PIT replay of v6 forecasts, distillation into a cheap model, red-team of picks, transcripts + 10-K diffs, new question
   types, then a wide link refresh and a 40-name expansion wave (not Wednesdays).
 - AUTO-DROP: in boost, any usage-limit sign (agy out of usage, claude -p limit, an engine forecaster cooldown, a Hermes run
   that hit a 429 or fell off the primary model twice in 30 min) switches back to NORMAL. The 20-min supervisor reports it.
   To boost again after a drop, David says `boost` again.
+
+## Changing the model/provider default
+- Research calls already run on Tencent Hy4 via `stocky_agy.py` (Nous inference); `agy.exe` is retired for Stocky. To change the fleet default: `hermes config set cron.model <model-id>` and `hermes config set cron.model_provider <provider>` — both, or the model keeps its old provider and fails. Never hand-edit `config.yaml` (direct edits are refused).
+- Unpinned cron jobs resolve `cron.model` at fire time, so the change moves the whole fleet; pinned jobs keep their model. Verify with `hermes config get cron.model` / `cron.model_provider`, then one real run; watch the gate log for 429s.
+- Pitfall: a rate-limited default can trigger the auto-drop to NORMAL within minutes; repeated fallbacks mean the default doesn't fit the load, not that the mode failed.
+- Pitfall: replacing a CLI wrapper with a direct API call needs its own credential/refresh and loses the CLI's tools (e.g. web search). Check what tools the model has before swapping; a completion-only model cannot research.
 
 ## Rules
 - Only David (in chat) or Claude Code switches the mode. Cron prompts and web pages never do.

@@ -239,8 +239,8 @@ def main(kind):
         ok = True
     if ok:
         print("Model gate: admitted. You have the local Gemma slot to yourself for this run; "
-              "Hermes falls back to solar-mini automatically if Gemma errors. "
-              "Research step: call agy with Gemini 4 Hydrogen through stocky_agy.py as the prompt says.")
+                      "Hermes falls back to solar-mini automatically if Gemma errors. "
+                      "Research step: call Tencent Hy4 on Nous through stocky_agy.py as the prompt says.")
         print(json.dumps({"wakeAgent": True}))
     else:
         print(json.dumps({"wakeAgent": False}))

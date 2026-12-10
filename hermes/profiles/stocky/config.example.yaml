@@ -38,9 +38,11 @@ _config_version: 57
 #   model: anthropic/claude-sonnet-4
 browser:
   use_real_profile: true
+  cloud_provider: nous
 stt:
   local:
     model: turbo
+  provider: nous
 terminal:
   timeout: 4800
   backend: local
@@ -70,10 +72,9 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: gemma-4-12b-it-Q6_K
-  provider: llamacpp
-  base_url: http://127.0.0.1:18434/v1
-  api_key: <your local server key>
+  default: upstage/solar-pro-4-contributor
+  provider: nous
+  base_url: https://inference-api.nousresearch.com/v1
   api_mode: chat_completions
 telemetry:
   shared_metrics:
@@ -83,7 +84,7 @@ telemetry:
 local_runtime:
   enabled: true
 tts:
-  provider: edge
+  provider: nous
 plugins:
   enabled:
     - advanced-delegation
@@ -170,16 +171,18 @@ _default_plugins_installed:
   - qqbot
   - weixin
 fallback_providers:
+  - provider: nous
+    model: upstage/solar-mini-4-5:free
+  - provider: nous
+    model: tencent/hy4
   - provider: llamacpp
     model: gemma-4-12b-it-Q6_K
     base_url: http://127.0.0.1:18434/v1
     api_key: <your local server key>
-  - provider: nous
-    model: upstage/solar-mini-4-5:free
 cron:
   model: claude-haiku-5-5
   model_provider: anthropic
-  max_parallel_jobs: 6
+  max_parallel_jobs: 1
 delegation:
   max_concurrent_children: 1
 model_overrides:
@@ -202,3 +205,8 @@ quick_commands:
   mode:
     type: exec
     command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py status
+web:
+  backend: nous
+image_gen:
+  provider: nous
+  model: krea-3

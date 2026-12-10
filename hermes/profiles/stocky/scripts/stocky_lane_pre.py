@@ -31,8 +31,8 @@ def gate_admits(kind: str = "lane") -> bool:
 
 
 def agy_leads(ticker: str, company: str) -> str:
-    """David (2026-12-08): use agy with Hydrogen in every dive. Run it here, in code, so a small
-    local model can't skip it; stocky_agy.py falls back to claude -p when agy is out of usage."""
+    """David (2026-12-10): Tencent Hy4 on Nous replaces agy. Run it here, in code, so a small
+        local model can't skip it; stocky_agy.py calls the Nous inference endpoint directly."""
     import subprocess
     prompt = (f"{company} ({ticker}): list the material events of the last 90 days - news, press releases, "
               "SEC filings, earnings date and guidance, deals, customers, suppliers, partners, product launches, "
@@ -44,12 +44,13 @@ def agy_leads(ticker: str, company: str) -> str:
                            errors="replace", timeout=420)
         out = (r.stdout or "").strip()
     except Exception as exc:
-        out = f"(agy step failed: {type(exc).__name__}: {exc})"
+        out = f"(Hy4 step failed: {type(exc).__name__}: {exc})"
     if len(out) > 12000:
         out = out[:12000] + "\n...(truncated; full answer in the saved file named on the first line)"
-    return ("\nAGY HYDROGEN LEADS (already fetched for you by the pre-run script; these are LEADS, not sources: "
-            "verify each against its URL or an independent source before writing, drop what you cannot verify):\n"
-            + (out or "(agy returned nothing)"))
+    return ("\nHY4 LEADS (already fetched for you by the pre-run script via Tencent Hy4 on Nous; "
+            "these are LEADS, not sources: verify each against its URL or an independent source "
+            "before writing, drop what you cannot verify):\n"
+            + (out or "(Hy4 returned nothing)"))
 
 
 def mode_settings() -> dict:
