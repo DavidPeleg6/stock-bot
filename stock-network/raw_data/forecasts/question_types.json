@@ -1,0 +1,206 @@
+{
+  "note": "Proposed question types and their point-in-time tests (engine/boost/question_types.py). Not used by the live ledger until Claude adds a class on purpose.",
+  "types": {
+    "beat_linked_peers": {
+      "name": "beat_linked_peers",
+      "text": "Will {T} outperform the average of its supply-chain-linked companies this month?",
+      "metric": "rel_links",
+      "op": ">",
+      "threshold": 0.0,
+      "units": "abs",
+      "why": "Isolates company-specific share shifts, pricing power and bottleneck position from the chain-wide move (est. base rate ~50%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 384,
+        "months_tested": 5,
+        "coverage": 0.96,
+        "base_rate": 0.453,
+        "brier_model": 0.2782,
+        "brier_base": 0.2502,
+        "gain_ci90": [
+          -0.03958,
+          -0.01645
+        ],
+        "skill": -0.1119,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:51"
+    },
+    "sharp_lag_vs_links": {
+      "name": "sharp_lag_vs_links",
+      "text": "Will {T} trail the average of its supply-chain-linked companies by more than 0.75 of its typical monthly volatility?",
+      "metric": "rel_links",
+      "op": "<",
+      "threshold": -0.75,
+      "units": "sigma",
+      "why": "Customer loss, design-outs, inventory gluts or supply disruption often hit one node while its neighbors hold up (est. ~20%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 384,
+        "months_tested": 5,
+        "coverage": 0.96,
+        "base_rate": 0.192,
+        "brier_model": 0.1301,
+        "brier_base": 0.1215,
+        "gain_ci90": [
+          -0.01588,
+          -0.00177
+        ],
+        "skill": -0.0708,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:52"
+    },
+    "deep_intramonth_drawdown": {
+      "name": "deep_intramonth_drawdown",
+      "text": "Will {T} suffer a peak-to-trough drawdown deeper than 1.5 times its typical monthly volatility during the month?",
+      "metric": "max_dd",
+      "op": "<",
+      "threshold": -1.5,
+      "units": "sigma",
+      "why": "News on tariffs, export controls, disruptions or customer warnings can flag path risk even when the month-end return recovers (est. ~25%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 400,
+        "months_tested": 5,
+        "coverage": 1.0,
+        "base_rate": 0.143,
+        "brier_model": 0.1263,
+        "brier_base": 0.1077,
+        "gain_ci90": [
+          -0.02669,
+          -0.01065
+        ],
+        "skill": -0.1727,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:52"
+    },
+    "orderly_month": {
+      "name": "orderly_month",
+      "text": "Will {T} get through the month with no drawdown deeper than 0.8 of its typical monthly volatility?",
+      "metric": "max_dd",
+      "op": ">",
+      "threshold": -0.8,
+      "units": "sigma",
+      "why": "Backlog visibility, recently reaffirmed guidance and a light catalyst calendar should favor a smooth path (est. ~30%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 400,
+        "months_tested": 5,
+        "coverage": 1.0,
+        "base_rate": 0.466,
+        "brier_model": 0.3112,
+        "brier_base": 0.2546,
+        "gain_ci90": [
+          -0.07252,
+          -0.04336
+        ],
+        "skill": -0.2223,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:52"
+    },
+    "volatility_flare": {
+      "name": "volatility_flare",
+      "text": "Will {T}'s realized volatility this month exceed 1.3 times its trailing 63-day level?",
+      "metric": "vol_ratio",
+      "op": ">",
+      "threshold": 1.3,
+      "units": "abs",
+      "why": "Scheduled earnings, policy deadlines and developing supply shocks are partly foreseeable (est. ~20%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 400,
+        "months_tested": 5,
+        "coverage": 1.0,
+        "base_rate": 0.239,
+        "brier_model": 0.171,
+        "brier_base": 0.1611,
+        "gain_ci90": [
+          -0.01814,
+          -0.00138
+        ],
+        "skill": -0.0615,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:53"
+    },
+    "volatility_calms": {
+      "name": "volatility_calms",
+      "text": "Will {T}'s realized volatility this month fall below 0.8 times its trailing 63-day level?",
+      "metric": "vol_ratio",
+      "op": "<",
+      "threshold": 0.8,
+      "units": "abs",
+      "why": "Resolved uncertainty after guidance or a disruption, with no near-term catalyst, points to compression (est. ~35%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 400,
+        "months_tested": 5,
+        "coverage": 1.0,
+        "base_rate": 0.277,
+        "brier_model": 0.2648,
+        "brier_base": 0.2656,
+        "gain_ci90": [
+          -0.01346,
+          0.01479
+        ],
+        "skill": 0.003,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:53"
+    },
+    "consensus_target_cut": {
+      "name": "consensus_target_cut",
+      "text": "Will the analyst consensus price target for {T} fall by more than 2% this month?",
+      "metric": "pt_change",
+      "op": "<",
+      "threshold": -0.02,
+      "units": "abs",
+      "why": "Weak signals from customers and suppliers often precede analyst cuts; assumes pt_change is fractional (est. ~20%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 289,
+        "months_tested": 5,
+        "coverage": 0.724,
+        "base_rate": 0.25,
+        "brier_model": 0.1638,
+        "brier_base": 0.2006,
+        "gain_ci90": [
+          0.02001,
+          0.05372
+        ],
+        "skill": 0.1834,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:53"
+    },
+    "consensus_target_jump": {
+      "name": "consensus_target_jump",
+      "text": "Will the analyst consensus price target for {T} rise by more than 5% this month?",
+      "metric": "pt_change",
+      "op": ">",
+      "threshold": 0.05,
+      "units": "abs",
+      "why": "Capex announcements and strong guidance from linked customers can foreshadow large upgrades, a stricter event than any upward revision (est. ~20%).",
+      "proposed_at": "2026-12-10T02:18:26",
+      "test": {
+        "n": 289,
+        "months_tested": 5,
+        "coverage": 0.724,
+        "base_rate": 0.203,
+        "brier_model": 0.1374,
+        "brier_base": 0.1329,
+        "gain_ci90": [
+          -0.01753,
+          0.00737
+        ],
+        "skill": -0.0339,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-10T02:18:54"
+    }
+  },
+  "updated_at": "2026-12-10T02:18:54"
+}

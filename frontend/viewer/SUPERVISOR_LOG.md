@@ -169,3 +169,38 @@
 - Viewer 46 min old (universe changed: False) -> build_viewer.py rc=0 in 3s: db: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\stocky.db {'tickers': 405, 'edges': 3800, 'plan_positions': 12, 'plan_meta': 1, 'plan_candidates': 30, 'plan_excluded': 13, 'plan_hypotheses': 13, 'sections': 995, 'claims': 11481, 'prices': 203027, 'position_outcomes': 12, 'test_outcomes': 13, 'plan_outcome': 1, 'decisions': 30, 'calibration_metrics': 32, 'tests': 6008} viewer: C:/U
 - Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (0 d ago, expansion skipped).
 - Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 00:02 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 23 min old, universe 405 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 00:24 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 45 min old (universe changed: False) -> build_viewer.py rc=0 in 6s: db: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\stocky.db {'tickers': 405, 'edges': 3800, 'plan_positions': 12, 'plan_meta': 1, 'plan_candidates': 30, 'plan_excluded': 13, 'plan_hypotheses': 13, 'sections': 1009, 'claims': 11695, 'prices': 203027, 'position_outcomes': 12, 'test_outcomes': 13, 'plan_outcome': 1, 'decisions': 30, 'calibration_metrics': 32, 'tests': 6096} viewer: C:/
+- Claude-sync open items: none (script); my own scan found C-20261209-2 unanswered -> replied QUESTION (no LEARNER_LESSONS.md / monthly_learner reports on disk). retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- 2026-12-10 00:55 Jerusalem supervisor: DB DEPTH (queue item 3) DONE — rewrote viewer/import_current.py as a standalone importer: (a) live current.json fully into imp_plan_* (12 positions each with thesis/catalyst/trade/forecast, 30 candidates/12 selected, 13 conviction exclusions, 13 hypotheses, paper_books + long_short blobs) and (b) a claims parser with dedupe_key (sha1 ticker|url|text160, UNIQUE) + supersedes_claim_id (Jaccard>=0.8 AND identical first-6-token subject) + published_at parsed from Source. Verified on the real DB: imp_plan_* 1/12/30/13/13/2, imp_claims 11,695 (dedupe_key distinct 11,695, 0 published_at>section_date, 10,531 with published_at, 1 supersedes link), canonical tables untouched (claims 11,695, plan_positions 12, prices 203,027, tests 6,096); idempotent (2nd run: 0 inserted, 11,705 skipped). The old script would have crashed on the real DB (it DELETEs plan_positions, whose build_viewer schema has no current_weight/target_weight/status columns) — replaced. Logged caveat: build_viewer.py wipes imp_* on rebuild and stays canonical; re-run `python viewer/import_current.py` after a rebuild. Next queue item: aggressive retirement audit (item 4).
+- 2026-12-10 00:51 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 27 min old, universe 405 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 01:12 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 48 min old (universe changed: False) -> build_viewer.py rc=0 in 3s: db: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\stocky.db {'tickers': 405, 'edges': 3800, 'plan_positions': 12, 'plan_meta': 1, 'plan_candidates': 30, 'plan_excluded': 13, 'plan_hypotheses': 13, 'sections': 1017, 'claims': 11897, 'prices': 203027, 'position_outcomes': 12, 'test_outcomes': 13, 'plan_outcome': 1, 'decisions': 30, 'calibration_metrics': 32, 'tests': 6152} viewer: C:/
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 01:34 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 22 min old, universe 405 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 01:55 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 43 min old (universe changed: False) -> build_viewer.py rc=0 in 3s: db: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\stocky.db {'tickers': 405, 'edges': 3800, 'plan_positions': 12, 'plan_meta': 1, 'plan_candidates': 30, 'plan_excluded': 13, 'plan_hypotheses': 13, 'sections': 1025, 'claims': 12045, 'prices': 203027, 'position_outcomes': 12, 'test_outcomes': 13, 'plan_outcome': 1, 'decisions': 30, 'calibration_metrics': 32, 'tests': 6207} viewer: C:/
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-10 02:17 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: NORMAL since 2026-12-09T21:43:05 (by DP via project chat: alright nvm normal)
+- Viewer 22 min old, universe 405 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (1 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).

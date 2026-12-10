@@ -588,11 +588,11 @@ def mode_html():
             return "off"
         return f"{v:,}" if isinstance(v, int) else str(v)
     tr = "".join(f"<tr><td>{E(lbl)}</td><td>{E(fmt(k, n[k]))}</td><td>{E(fmt(k, b[k]))}</td></tr>" for lbl, k in rows)
-    queue = [("PIT replay", "Replay v6 forecasts on past months with point-in-time dossiers only (strictly no lookahead) to measure forecast skill quickly."),
-             ("Distillation", "Train a small XGBoost-style model on boost-mode Opus forecasts so normal mode gets most of the signal for almost no tokens."),
-             ("Red team", "Agents attack each current pick and log the strongest case against it."),
-             ("Filings, deep", "Full earnings-call transcripts and 10-K year-over-year diffs across the graph."),
-             ("New question types", "Models propose new resolvable forecast questions and test them on the ledger before any are used."),
+    queue = [("PIT replay", "Opus re-forecasts past months with no tools and a point-in-time dossier (prices, analyst targets, earnings history and link types dated before the window). Only months that start after the model's training cutoff (June 2026) are allowed, so it cannot remember outcomes. Scored against the market q and as a stock picker. Output: raw_data/forecasts/pit/, separate from the live ledger."),
+             ("Distillation", "A gradient-boosted model learns to reproduce Opus's forecasts from cheap point-in-time features. It stays a shadow until it beats the market q out of sample (300+ resolved questions, 90% interval above zero); then normal mode can use it for almost no tokens."),
+             ("Red team", "Opus, with web search, builds the strongest case that each pick lags SPY this month, with kill triggers and a probability that is scored at month end. Evidence only: the plan never changes because of it."),
+             ("Filings, deep", "Year-over-year 10-K sentence diffs (customers, suppliers, risks, capacity) cut out in code and summarised by Sonnet, plus the latest earnings-call transcript read with web search. New links go to a candidates file for the graph jobs to verify."),
+             ("New question types", "Sonnet proposes new yes/no question types in a small checkable format; code tests each on past months for learnable structure before Claude would ever add one to the live ledger."),
              ("Link refresh", "Wide supply-chain link discovery (discover_links, 80 names, short cooldown)."),
              ("Expansion wave", "A 40-name graph-driven wave toward 1,000 companies, not on Wednesdays (Claude's weekly task runs then).")]
     import os
