@@ -15,6 +15,10 @@ Design:
     >= 0.8 AND an identical first-6-token subject opener, so URL sharing or
     template wording alone never supersedes (Q4 guidance vs FY guidance in one
     release are different facts).
+  * supersedes_claim_id points from a newer restatement to the prior claim it
+    replaces; superseded_by is the reverse ('next') back-pointer, so
+    `superseded_by IS NULL` identifies the current claim in a chain and the
+    imp_claims_current view is a query-ready current-only set.
   * published_at = date parsed from the bullet's 'Source: <publisher>, YYYY-MM-DD'
     part; NULL when absent/invalid or later than the collection (section) date.
   * Live current.json is imported in full into imp_plan_* (positions, the 30
@@ -105,9 +109,36 @@ def create_schema(cur):
         claim_id INTEGER PRIMARY KEY AUTOINCREMENT,
         ticker TEXT, section_date TEXT, published_at TEXT, tier TEXT,
         text TEXT, has_source INTEGER, source_url TEXT,
-        dedupe_key TEXT UNIQUE, supersedes_claim_id INTEGER, imported_at TEXT)""")
+        dedupe_key TEXT UNIQUE, supersedes_claim_id INTEGER,
+        superseded_by INTEGER, imported_at TEXT)""")
     cur.execute("CREATE INDEX IF NOT EXISTS idx_imp_claims_ticker ON imp_claims(ticker)")
     cur.execute("CREATE INDEX IF NOT EXISTS idx_imp_claims_dedupe ON imp_claims(dedupe_key)")
+
+
+def migrate_imp_schema(cur):
+    """Add superseded_by (the 'next' back-pointer) to an existing imp_claims."""
+    cols = [r[1] for r in cur.execute("PRAGMA table_info(imp_claims)")]
+    if "superseded_by" not in cols:
+        cur.execute("ALTER TABLE imp_claims ADD COLUMN superseded_by INTEGER")
+    # Backfill from the parent pointer. Few links, so a Python loop avoids a
+    # per-row correlated scan over the whole claims table.
+    for child_id, parent_id in cur.execute(
+            "SELECT claim_id, supersedes_claim_id FROM imp_claims "
+            "WHERE supersedes_claim_id IS NOT NULL").fetchall():
+        cur.execute(
+            "UPDATE imp_claims SET superseded_by = ? "
+            "WHERE claim_id = ? AND superseded_by IS NULL",
+            (child_id, parent_id))
+    cur.execute("CREATE INDEX IF NOT EXISTS idx_imp_claims_next ON imp_claims(superseded_by)")
+
+
+def create_imp_views(cur):
+    cur.execute("DROP VIEW IF EXISTS imp_claims_current")
+    cur.execute("DROP VIEW IF EXISTS imp_claims_superseded")
+    cur.execute("""CREATE VIEW imp_claims_current AS
+        SELECT * FROM imp_claims WHERE superseded_by IS NULL""")
+    cur.execute("""CREATE VIEW imp_claims_superseded AS
+        SELECT * FROM imp_claims WHERE superseded_by IS NOT NULL""")
 
 
 def import_plan(cur, current_path, now):
@@ -259,13 +290,20 @@ def import_claims(cur, notes_dir, now):
                 cur.execute(
                     "INSERT OR IGNORE INTO imp_claims "
                     "(ticker, section_date, published_at, tier, text, has_source, "
-                    " source_url, dedupe_key, supersedes_claim_id, imported_at) "
-                    "VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    " source_url, dedupe_key, supersedes_claim_id, superseded_by, imported_at) "
+                    "VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                     (t, date, _published_at(s, date), tier, s[:600], has_src, url,
-                     dkey, sup, now))
+                     dkey, sup, None, now))
                 if cur.rowcount:
                     inserted += 1
+                    new_id = cur.lastrowid
                     if sup:
+                        # 'next' back-pointer on the replaced claim: the head of
+                        # the chain (current claim) is the one with superseded_by IS NULL.
+                        cur.execute(
+                            "UPDATE imp_claims SET superseded_by = ? "
+                            "WHERE claim_id = ? AND superseded_by IS NULL",
+                            (new_id, sup))
                         superseding += 1
                     if url:
                         h = hist.setdefault((t, url), [])
@@ -290,20 +328,25 @@ def main():
     con = sqlite3.connect(args.db)
     cur = con.cursor()
     create_schema(cur)
+    migrate_imp_schema(cur)
 
     n_pos = import_plan(cur, args.current, now)
     ins, skip, sup = import_claims(cur, args.notes, now)
+    create_imp_views(cur)
     con.commit()
 
     total_claims = cur.execute("SELECT COUNT(*) FROM imp_claims").fetchone()[0]
     sup_links = cur.execute("SELECT COUNT(*) FROM imp_claims WHERE supersedes_claim_id IS NOT NULL").fetchone()[0]
+    next_links = cur.execute("SELECT COUNT(*) FROM imp_claims WHERE superseded_by IS NOT NULL").fetchone()[0]
+    current = cur.execute("SELECT COUNT(*) FROM imp_claims WHERE superseded_by IS NULL").fetchone()[0]
     by_tier = dict(cur.execute("SELECT tier, COUNT(*) FROM imp_claims GROUP BY tier").fetchall())
     meta = cur.execute("SELECT month, asof FROM imp_plan_meta LIMIT 1").fetchone()
     con.close()
 
     print(f"plan: {n_pos} positions imported (month={meta[0] if meta else None}, asof={meta[1] if meta else None})")
     print(f"claims: inserted={ins} duplicates skipped={skip} superseding_links={sup} | "
-          f"imp_claims total={total_claims} supersedes_links_total={sup_links} | by tier={by_tier}")
+          f"imp_claims total={total_claims} supersedes_links={sup_links} "
+          f"next_links={next_links} current={current} | by tier={by_tier}")
 
 
 if __name__ == "__main__":

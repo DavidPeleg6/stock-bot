@@ -23,6 +23,10 @@ import time
 from pathlib import Path
 
 NET = Path(r"C:\Users\David\Desktop\stock-bot\stock-network")
+# The project interpreter (pandas, numpy, sklearn, edgartools). Hermes runs this wrapper with its own venv python,
+# which has none of them (2026-12-10: every task failed with "No module named numpy").
+PY = r"C:\Users\David\AppData\Local\Programs\Python\Python312\python.exe"
+RETRY_FAILED_S = 3600   # a failed task is retried after an hour, not after its full interval
 MODE_LIB = r"D:\Hermes\profiles\stocky\scripts\stocky_mode.py"
 STATE = Path(r"D:\Hermes\profiles\stocky\cache\mode\boost_queue.json")
 LOCK = STATE.with_suffix(".lock")
@@ -65,12 +69,14 @@ def main():
                 continue
             if rule == "not_wednesday" and dt.date.today().weekday() == 2:
                 continue
-            if now - st.get(tid, {}).get("last", 0) < every_h * 3600:
+            prev = st.get(tid, {})
+            wait = every_h * 3600 if prev.get("rc", 0) == 0 else RETRY_FAILED_S
+            if now - prev.get("last", 0) < wait:
                 continue
             env = dict(os.environ, STOCKNET_WAVE=str(ms.get("expand_wave") or 20), STOCKY_MODE="boost")
             t0 = time.time()
             try:
-                r = subprocess.run([sys.executable, str(NET / script), *args], cwd=str(NET), env=env,
+                r = subprocess.run([PY, str(NET / script), *args], cwd=str(NET), env=env,
                                    capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
                 rc, out = r.returncode, (r.stdout or "") + (r.stderr or "")
             except subprocess.TimeoutExpired:

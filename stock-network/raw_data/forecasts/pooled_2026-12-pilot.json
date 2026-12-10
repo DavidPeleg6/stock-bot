@@ -1,7 +1,11 @@
 {
   "month": "2026-12-pilot",
-  "generated_at": "2026-12-09T21:16:05",
-  "weights": {},
+  "generated_at": "2026-12-10T08:22:09",
+  "weights": {
+    "claude-opus@claude-opus-5-5": 0.3333,
+    "claude-sonnet@claude-sonnet-5-5": 0.3333,
+    "gemini-neon@gemini-4-neon-medium": 0.3333
+  },
   "questions": {
     "2026-12-pilot|KXIAY|ret_up": {
       "ticker": "KXIAY",
@@ -186,16 +190,16 @@
     "2026-12-pilot|AXTI|ret_up": {
       "ticker": "AXTI",
       "class": "ret_up",
-      "p_pool": 0.423,
+      "p_pool": 0.4214,
       "q": 0.25,
       "q_src": "options_digital",
-      "dispersion": 0.0309,
-      "agreement": 0.8764,
-      "n_rows": 3,
+      "dispersion": 0.0277,
+      "agreement": 0.8891,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.44,
         "claude-opus@claude-opus-5-5": 0.38,
-        "gemini-neon@gemini-4-neon-medium": 0.45
+        "gemini-neon@gemini-4-neon-medium": 0.445
       },
       "sigma_h": 0.27694,
       "sigma_rel": 0.3893,
@@ -204,16 +208,16 @@
     "2026-12-pilot|AXTI|beat_spy": {
       "ticker": "AXTI",
       "class": "beat_spy",
-      "p_pool": 0.46,
+      "p_pool": 0.4583,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0141,
-      "agreement": 0.9434,
-      "n_rows": 3,
+      "dispersion": 0.0122,
+      "agreement": 0.951,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.47,
         "claude-opus@claude-opus-5-5": 0.44,
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.465
       },
       "sigma_h": 0.27694,
       "sigma_rel": 0.3893,
@@ -222,16 +226,16 @@
     "2026-12-pilot|AXTI|tail_up": {
       "ticker": "AXTI",
       "class": "tail_up",
-      "p_pool": 0.1498,
+      "p_pool": 0.1512,
       "q": 0.1375,
       "q_src": "options_digital",
-      "dispersion": 0.0272,
-      "agreement": 0.8913,
-      "n_rows": 3,
+      "dispersion": 0.0315,
+      "agreement": 0.874,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.135,
         "claude-opus@claude-opus-5-5": 0.13,
-        "gemini-neon@gemini-4-neon-medium": 0.19
+        "gemini-neon@gemini-4-neon-medium": 0.195
       },
       "sigma_h": 0.27694,
       "sigma_rel": 0.3893,
@@ -240,16 +244,16 @@
     "2026-12-pilot|AXTI|tail_dn": {
       "ticker": "AXTI",
       "class": "tail_dn",
-      "p_pool": 0.1705,
+      "p_pool": 0.169,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.0225,
-      "agreement": 0.9101,
-      "n_rows": 3,
+      "dispersion": 0.021,
+      "agreement": 0.9159,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.145,
         "claude-opus@claude-opus-5-5": 0.17,
-        "gemini-neon@gemini-4-neon-medium": 0.2
+        "gemini-neon@gemini-4-neon-medium": 0.195
       },
       "sigma_h": 0.27694,
       "sigma_rel": 0.3893,
@@ -261,9 +265,9 @@
       "p_pool": 0.4365,
       "q": 0.4,
       "q_src": "options_digital",
-      "dispersion": 0.0262,
-      "agreement": 0.895,
-      "n_rows": 3,
+      "dispersion": 0.0249,
+      "agreement": 0.9005,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.45,
         "claude-opus@claude-opus-5-5": 0.4,
@@ -276,16 +280,16 @@
     "2026-12-pilot|MXL|beat_spy": {
       "ticker": "MXL",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4667,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0082,
-      "agreement": 0.9673,
-      "n_rows": 3,
+      "dispersion": 0.0083,
+      "agreement": 0.9668,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.47,
         "claude-opus@claude-opus-5-5": 0.46,
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.47
       },
       "sigma_h": 0.2422,
       "sigma_rel": 0.32559,
@@ -297,9 +301,9 @@
       "p_pool": 0.194,
       "q": 0.225,
       "q_src": "options_digital",
-      "dispersion": 0.0227,
-      "agreement": 0.9091,
-      "n_rows": 3,
+      "dispersion": 0.0236,
+      "agreement": 0.9057,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.17,
         "claude-opus@claude-opus-5-5": 0.19,
@@ -312,16 +316,16 @@
     "2026-12-pilot|MXL|tail_dn": {
       "ticker": "MXL",
       "class": "tail_dn",
-      "p_pool": 0.2513,
+      "p_pool": 0.2528,
       "q": 0.5167,
       "q_src": "options_digital",
-      "dispersion": 0.0377,
-      "agreement": 0.8492,
-      "n_rows": 3,
+      "dispersion": 0.0363,
+      "agreement": 0.8547,
+      "n_rows": 4,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.2,
         "claude-opus@claude-opus-5-5": 0.28,
-        "gemini-neon@gemini-4-neon-medium": 0.28
+        "gemini-neon@gemini-4-neon-medium": 0.285
       },
       "sigma_h": 0.2422,
       "sigma_rel": 0.32559,
@@ -330,15 +334,16 @@
     "2026-12-pilot|RNG|ret_up": {
       "ticker": "RNG",
       "class": "ret_up",
-      "p_pool": 0.52,
+      "p_pool": 0.5133,
       "q": 0.5,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.51,
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-opus@claude-opus-5-5": 0.5
       },
       "sigma_h": 0.14625,
       "sigma_rel": 0.17469,
@@ -347,15 +352,16 @@
     "2026-12-pilot|RNG|beat_spy": {
       "ticker": "RNG",
       "class": "beat_spy",
-      "p_pool": 0.51,
+      "p_pool": 0.5067,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.5,
-        "gemini-neon@gemini-4-neon-medium": 0.52
+        "gemini-neon@gemini-4-neon-medium": 0.52,
+        "claude-opus@claude-opus-5-5": 0.5
       },
       "sigma_h": 0.14625,
       "sigma_rel": 0.17469,
@@ -364,15 +370,16 @@
     "2026-12-pilot|RNG|tail_up": {
       "ticker": "RNG",
       "class": "tail_up",
-      "p_pool": 0.1096,
+      "p_pool": 0.1097,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.1,
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.11
       },
       "sigma_h": 0.14625,
       "sigma_rel": 0.17469,
@@ -386,10 +393,11 @@
       "q_src": "normal0:options:2026-12-31",
       "dispersion": 0.0,
       "agreement": 1.0,
-      "n_rows": 2,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.11,
-        "gemini-neon@gemini-4-neon-medium": 0.11
+        "gemini-neon@gemini-4-neon-medium": 0.11,
+        "claude-opus@claude-opus-5-5": 0.11
       },
       "sigma_h": 0.14625,
       "sigma_rel": 0.17469,
@@ -398,15 +406,16 @@
     "2026-12-pilot|RNG|pt_rev_up": {
       "ticker": "RNG",
       "class": "pt_rev_up",
-      "p_pool": 0.5051,
+      "p_pool": 0.4765,
       "q": 0.5,
       "q_src": "pt_rev_rate_14m",
-      "dispersion": 0.055,
-      "agreement": 0.78,
-      "n_rows": 2,
+      "dispersion": 0.0602,
+      "agreement": 0.7593,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.45,
-        "gemini-neon@gemini-4-neon-medium": 0.56
+        "gemini-neon@gemini-4-neon-medium": 0.56,
+        "claude-opus@claude-opus-5-5": 0.42
       },
       "sigma_h": 0.14625,
       "sigma_rel": 0.17469,
@@ -415,15 +424,16 @@
     "2026-12-pilot|AMD|ret_up": {
       "ticker": "AMD",
       "class": "ret_up",
-      "p_pool": 0.475,
+      "p_pool": 0.4633,
       "q": 0.445,
       "q_src": "options_digital",
-      "dispersion": 0.005,
-      "agreement": 0.98,
-      "n_rows": 2,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.48,
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.44
       },
       "sigma_h": 0.18372,
       "sigma_rel": 0.17069,
@@ -432,15 +442,16 @@
     "2026-12-pilot|AMD|beat_spy": {
       "ticker": "AMD",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.5,
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.47
       },
       "sigma_h": 0.18372,
       "sigma_rel": 0.17069,
@@ -449,15 +460,16 @@
     "2026-12-pilot|AMD|tail_up": {
       "ticker": "AMD",
       "class": "tail_up",
-      "p_pool": 0.1597,
+      "p_pool": 0.1598,
       "q": 0.17,
       "q_src": "options_digital",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.15,
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.16
       },
       "sigma_h": 0.18372,
       "sigma_rel": 0.17069,
@@ -466,15 +478,16 @@
     "2026-12-pilot|AMD|tail_dn": {
       "ticker": "AMD",
       "class": "tail_dn",
-      "p_pool": 0.1012,
+      "p_pool": 0.0973,
       "q": 0.075,
       "q_src": "options_digital",
-      "dispersion": 0.0175,
-      "agreement": 0.93,
-      "n_rows": 2,
+      "dispersion": 0.0155,
+      "agreement": 0.9382,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.085,
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.09
       },
       "sigma_h": 0.18372,
       "sigma_rel": 0.17069,
@@ -483,15 +496,16 @@
     "2026-12-pilot|AMD|pt_rev_up": {
       "ticker": "AMD",
       "class": "pt_rev_up",
-      "p_pool": 0.5251,
+      "p_pool": 0.5234,
       "q": 0.6786,
       "q_src": "pt_rev_rate_22m",
-      "dispersion": 0.025,
-      "agreement": 0.9,
-      "n_rows": 2,
+      "dispersion": 0.0205,
+      "agreement": 0.9178,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.55,
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.52
       },
       "sigma_h": 0.18372,
       "sigma_rel": 0.17069,
@@ -500,15 +514,16 @@
     "2026-12-pilot|DELL|ret_up": {
       "ticker": "DELL",
       "class": "ret_up",
-      "p_pool": 0.535,
+      "p_pool": 0.53,
       "q": 0.54,
       "q_src": "options_digital",
-      "dispersion": 0.005,
-      "agreement": 0.98,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.53,
-        "gemini-neon@gemini-4-neon-medium": 0.54
+        "gemini-neon@gemini-4-neon-medium": 0.54,
+        "claude-opus@claude-opus-5-5": 0.52
       },
       "sigma_h": 0.19022,
       "sigma_rel": 0.19871,
@@ -517,15 +532,16 @@
     "2026-12-pilot|DELL|beat_spy": {
       "ticker": "DELL",
       "class": "beat_spy",
-      "p_pool": 0.495,
+      "p_pool": 0.4967,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.005,
-      "agreement": 0.98,
-      "n_rows": 2,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.49,
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5
       },
       "sigma_h": 0.19022,
       "sigma_rel": 0.19871,
@@ -534,15 +550,16 @@
     "2026-12-pilot|DELL|tail_up": {
       "ticker": "DELL",
       "class": "tail_up",
-      "p_pool": 0.1173,
+      "p_pool": 0.1182,
       "q": 0.125,
       "q_src": "options_digital",
-      "dispersion": 0.0075,
-      "agreement": 0.97,
-      "n_rows": 2,
+      "dispersion": 0.0062,
+      "agreement": 0.9751,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.11,
-        "gemini-neon@gemini-4-neon-medium": 0.125
+        "gemini-neon@gemini-4-neon-medium": 0.125,
+        "claude-opus@claude-opus-5-5": 0.12
       },
       "sigma_h": 0.19022,
       "sigma_rel": 0.19871,
@@ -551,15 +568,16 @@
     "2026-12-pilot|DELL|tail_dn": {
       "ticker": "DELL",
       "class": "tail_dn",
-      "p_pool": 0.1473,
+      "p_pool": 0.1515,
       "q": 0.155,
       "q_src": "options_digital",
-      "dispersion": 0.0075,
-      "agreement": 0.97,
-      "n_rows": 2,
+      "dispersion": 0.0085,
+      "agreement": 0.966,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.14,
-        "gemini-neon@gemini-4-neon-medium": 0.155
+        "gemini-neon@gemini-4-neon-medium": 0.155,
+        "claude-opus@claude-opus-5-5": 0.16
       },
       "sigma_h": 0.19022,
       "sigma_rel": 0.19871,
@@ -568,15 +586,16 @@
     "2026-12-pilot|DELL|pt_rev_up": {
       "ticker": "DELL",
       "class": "pt_rev_up",
-      "p_pool": 0.41,
+      "p_pool": 0.393,
       "q": 0.64,
       "q_src": "pt_rev_rate_19m",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.4,
-        "gemini-neon@gemini-4-neon-medium": 0.42
+        "gemini-neon@gemini-4-neon-medium": 0.42,
+        "claude-opus@claude-opus-5-5": 0.36
       },
       "sigma_h": 0.19022,
       "sigma_rel": 0.19871,
@@ -590,10 +609,11 @@
       "q_src": "options_digital",
       "dispersion": 0.0,
       "agreement": 1.0,
-      "n_rows": 2,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.53,
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-opus@claude-opus-5-5": 0.53
       },
       "sigma_h": 0.256,
       "sigma_rel": 0.24735,
@@ -602,15 +622,16 @@
     "2026-12-pilot|BAND|beat_spy": {
       "ticker": "BAND",
       "class": "beat_spy",
-      "p_pool": 0.485,
+      "p_pool": 0.4833,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.015,
-      "agreement": 0.94,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.5,
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48
       },
       "sigma_h": 0.256,
       "sigma_rel": 0.24735,
@@ -619,15 +640,16 @@
     "2026-12-pilot|BAND|tail_up": {
       "ticker": "BAND",
       "class": "tail_up",
-      "p_pool": 0.1249,
+      "p_pool": 0.1233,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.005,
-      "agreement": 0.98,
-      "n_rows": 2,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.13,
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.12
       },
       "sigma_h": 0.256,
       "sigma_rel": 0.24735,
@@ -641,10 +663,11 @@
       "q_src": "normal0:hist_vol_63d",
       "dispersion": 0.0,
       "agreement": 1.0,
-      "n_rows": 2,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.13,
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.13
       },
       "sigma_h": 0.256,
       "sigma_rel": 0.24735,
@@ -653,15 +676,16 @@
     "2026-12-pilot|BAND|pt_rev_up": {
       "ticker": "BAND",
       "class": "pt_rev_up",
-      "p_pool": 0.3113,
+      "p_pool": 0.3335,
       "q": 0.4615,
       "q_src": "pt_rev_rate_7m",
-      "dispersion": 0.065,
-      "agreement": 0.74,
-      "n_rows": 2,
+      "dispersion": 0.0613,
+      "agreement": 0.7549,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.38,
-        "gemini-neon@gemini-4-neon-medium": 0.25
+        "gemini-neon@gemini-4-neon-medium": 0.25,
+        "claude-opus@claude-opus-5-5": 0.38
       },
       "sigma_h": 0.256,
       "sigma_rel": 0.24735,
@@ -670,15 +694,16 @@
     "2026-12-pilot|AEHR|ret_up": {
       "ticker": "AEHR",
       "class": "ret_up",
-      "p_pool": 0.44,
+      "p_pool": 0.391,
       "q": 0.25,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.066,
+      "agreement": 0.736,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.44,
-        "gemini-neon@gemini-4-neon-medium": 0.44
+        "gemini-neon@gemini-4-neon-medium": 0.44,
+        "claude-opus@claude-opus-5-5": 0.3
       },
       "sigma_h": 0.27779,
       "sigma_rel": 0.31857,
@@ -687,15 +712,16 @@
     "2026-12-pilot|AEHR|beat_spy": {
       "ticker": "AEHR",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4667,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.47,
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.46
       },
       "sigma_h": 0.27779,
       "sigma_rel": 0.31857,
@@ -704,15 +730,16 @@
     "2026-12-pilot|AEHR|tail_up": {
       "ticker": "AEHR",
       "class": "tail_up",
-      "p_pool": 0.1597,
+      "p_pool": 0.1564,
       "q": 0.15,
       "q_src": "options_digital",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.15,
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.15
       },
       "sigma_h": 0.27779,
       "sigma_rel": 0.31857,
@@ -721,15 +748,16 @@
     "2026-12-pilot|AEHR|tail_dn": {
       "ticker": "AEHR",
       "class": "tail_dn",
-      "p_pool": 0.1544,
+      "p_pool": 0.1563,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.015,
-      "agreement": 0.94,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.14,
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.16
       },
       "sigma_h": 0.27779,
       "sigma_rel": 0.31857,
@@ -738,15 +766,16 @@
     "2026-12-pilot|AEHR|pt_rev_up": {
       "ticker": "AEHR",
       "class": "pt_rev_up",
-      "p_pool": 0.258,
+      "p_pool": 0.2958,
       "q": 0.5,
       "q_src": "pt_rev_rate_2m",
-      "dispersion": 0.04,
-      "agreement": 0.84,
-      "n_rows": 2,
+      "dispersion": 0.0653,
+      "agreement": 0.7387,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.3,
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-opus@claude-opus-5-5": 0.38
       },
       "sigma_h": 0.27779,
       "sigma_rel": 0.31857,
@@ -755,15 +784,16 @@
     "2026-12-pilot|SNDK|ret_up": {
       "ticker": "SNDK",
       "class": "ret_up",
-      "p_pool": 0.48,
+      "p_pool": 0.4733,
       "q": 0.48,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.48,
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.48,
+        "claude-opus@claude-opus-5-5": 0.46
       },
       "sigma_h": 0.25722,
       "sigma_rel": 0.27235,
@@ -772,15 +802,16 @@
     "2026-12-pilot|SNDK|beat_spy": {
       "ticker": "SNDK",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4666,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.02,
-      "agreement": 0.92,
-      "n_rows": 2,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.49,
-        "gemini-neon@gemini-4-neon-medium": 0.45
+        "gemini-neon@gemini-4-neon-medium": 0.45,
+        "claude-opus@claude-opus-5-5": 0.46
       },
       "sigma_h": 0.25722,
       "sigma_rel": 0.27235,
@@ -792,12 +823,13 @@
       "p_pool": 0.2599,
       "q": 0.28,
       "q_src": "options_digital",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.27,
-        "gemini-neon@gemini-4-neon-medium": 0.25
+        "gemini-neon@gemini-4-neon-medium": 0.25,
+        "claude-opus@claude-opus-5-5": 0.26
       },
       "sigma_h": 0.25722,
       "sigma_rel": 0.27235,
@@ -806,15 +838,16 @@
     "2026-12-pilot|SNDK|tail_dn": {
       "ticker": "SNDK",
       "class": "tail_dn",
-      "p_pool": 0.2039,
+      "p_pool": 0.2091,
       "q": 0.2,
       "q_src": "options_digital",
-      "dispersion": 0.025,
-      "agreement": 0.9,
-      "n_rows": 2,
+      "dispersion": 0.0216,
+      "agreement": 0.9136,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.18,
-        "gemini-neon@gemini-4-neon-medium": 0.23
+        "gemini-neon@gemini-4-neon-medium": 0.23,
+        "claude-opus@claude-opus-5-5": 0.22
       },
       "sigma_h": 0.25722,
       "sigma_rel": 0.27235,
@@ -823,15 +856,16 @@
     "2026-12-pilot|SNDK|pt_rev_up": {
       "ticker": "SNDK",
       "class": "pt_rev_up",
-      "p_pool": 0.3245,
+      "p_pool": 0.24,
       "q": 0.7083,
       "q_src": "pt_rev_rate_18m",
-      "dispersion": 0.115,
-      "agreement": 0.54,
-      "n_rows": 2,
+      "dispersion": 0.1382,
+      "agreement": 0.4473,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.45,
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-opus@claude-opus-5-5": 0.12
       },
       "sigma_h": 0.25722,
       "sigma_rel": 0.27235,
@@ -840,15 +874,16 @@
     "2026-12-pilot|PENG|ret_up": {
       "ticker": "PENG",
       "class": "ret_up",
-      "p_pool": 0.475,
+      "p_pool": 0.4733,
       "q": 0.49,
       "q_src": "options_digital",
-      "dispersion": 0.015,
-      "agreement": 0.94,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.49,
-        "gemini-neon@gemini-4-neon-medium": 0.46
+        "gemini-neon@gemini-4-neon-medium": 0.46,
+        "claude-opus@claude-opus-5-5": 0.47
       },
       "sigma_h": 0.25107,
       "sigma_rel": 0.22303,
@@ -857,15 +892,16 @@
     "2026-12-pilot|PENG|beat_spy": {
       "ticker": "PENG",
       "class": "beat_spy",
-      "p_pool": 0.475,
+      "p_pool": 0.4733,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.015,
-      "agreement": 0.94,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.49,
-        "gemini-neon@gemini-4-neon-medium": 0.46
+        "gemini-neon@gemini-4-neon-medium": 0.46,
+        "claude-opus@claude-opus-5-5": 0.47
       },
       "sigma_h": 0.25107,
       "sigma_rel": 0.22303,
@@ -874,15 +910,16 @@
     "2026-12-pilot|PENG|tail_up": {
       "ticker": "PENG",
       "class": "tail_up",
-      "p_pool": 0.2447,
+      "p_pool": 0.2465,
       "q": 0.27,
       "q_src": "options_digital",
-      "dispersion": 0.015,
-      "agreement": 0.94,
-      "n_rows": 2,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.26,
-        "gemini-neon@gemini-4-neon-medium": 0.23
+        "gemini-neon@gemini-4-neon-medium": 0.23,
+        "claude-opus@claude-opus-5-5": 0.25
       },
       "sigma_h": 0.25107,
       "sigma_rel": 0.22303,
@@ -894,12 +931,13 @@
       "p_pool": 0.1698,
       "q": 0.16,
       "q_src": "options_digital",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.16,
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.17
       },
       "sigma_h": 0.25107,
       "sigma_rel": 0.22303,
@@ -908,15 +946,16 @@
     "2026-12-pilot|PENG|pt_rev_up": {
       "ticker": "PENG",
       "class": "pt_rev_up",
-      "p_pool": 0.3245,
+      "p_pool": 0.3489,
       "q": 0.6111,
       "q_src": "pt_rev_rate_12m",
-      "dispersion": 0.115,
-      "agreement": 0.54,
-      "n_rows": 2,
+      "dispersion": 0.0988,
+      "agreement": 0.6049,
+      "n_rows": 3,
       "by_version": {
         "claude-sonnet@claude-sonnet-5-5": 0.45,
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-opus@claude-opus-5-5": 0.4
       },
       "sigma_h": 0.25107,
       "sigma_rel": 0.22303,
@@ -925,15 +964,16 @@
     "2026-12-pilot|SIMO|ret_up": {
       "ticker": "SIMO",
       "class": "ret_up",
-      "p_pool": 0.45,
+      "p_pool": 0.4399,
       "q": 0.43,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
         "gemini-neon@gemini-4-neon-medium": 0.45,
-        "claude-sonnet@claude-sonnet-5-5": 0.45
+        "claude-sonnet@claude-sonnet-5-5": 0.45,
+        "claude-opus@claude-opus-5-5": 0.42
       },
       "sigma_h": 0.20227,
       "sigma_rel": 0.22773,
@@ -945,12 +985,13 @@
       "p_pool": 0.47,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.01,
-      "agreement": 0.96,
-      "n_rows": 2,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
         "gemini-neon@gemini-4-neon-medium": 0.46,
-        "claude-sonnet@claude-sonnet-5-5": 0.48
+        "claude-sonnet@claude-sonnet-5-5": 0.48,
+        "claude-opus@claude-opus-5-5": 0.47
       },
       "sigma_h": 0.20227,
       "sigma_rel": 0.22773,
@@ -959,15 +1000,16 @@
     "2026-12-pilot|SIMO|tail_up": {
       "ticker": "SIMO",
       "class": "tail_up",
-      "p_pool": 0.23,
+      "p_pool": 0.2266,
       "q": 0.23,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 2,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
         "gemini-neon@gemini-4-neon-medium": 0.23,
-        "claude-sonnet@claude-sonnet-5-5": 0.23
+        "claude-sonnet@claude-sonnet-5-5": 0.23,
+        "claude-opus@claude-opus-5-5": 0.22
       },
       "sigma_h": 0.20227,
       "sigma_rel": 0.22773,
@@ -976,15 +1018,16 @@
     "2026-12-pilot|SIMO|tail_dn": {
       "ticker": "SIMO",
       "class": "tail_dn",
-      "p_pool": 0.2193,
+      "p_pool": 0.2162,
       "q": 0.2033,
       "q_src": "options_digital",
-      "dispersion": 0.02,
-      "agreement": 0.92,
-      "n_rows": 2,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
         "gemini-neon@gemini-4-neon-medium": 0.24,
-        "claude-sonnet@claude-sonnet-5-5": 0.2
+        "claude-sonnet@claude-sonnet-5-5": 0.2,
+        "claude-opus@claude-opus-5-5": 0.21
       },
       "sigma_h": 0.20227,
       "sigma_rel": 0.22773,
@@ -993,14 +1036,16 @@
     "2026-12-pilot|OKTA|ret_up": {
       "ticker": "OKTA",
       "class": "ret_up",
-      "p_pool": 0.48,
+      "p_pool": 0.47,
       "q": 0.455,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.46,
+        "claude-opus@claude-opus-5-5": 0.47
       },
       "sigma_h": 0.16885,
       "sigma_rel": 0.17779,
@@ -1009,14 +1054,16 @@
     "2026-12-pilot|OKTA|beat_spy": {
       "ticker": "OKTA",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.48,
+        "claude-opus@claude-opus-5-5": 0.49
       },
       "sigma_h": 0.16885,
       "sigma_rel": 0.17779,
@@ -1025,14 +1072,16 @@
     "2026-12-pilot|OKTA|tail_up": {
       "ticker": "OKTA",
       "class": "tail_up",
-      "p_pool": 0.12,
+      "p_pool": 0.1178,
       "q": 0.1605,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0245,
+      "agreement": 0.902,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.09,
+        "claude-opus@claude-opus-5-5": 0.15
       },
       "sigma_h": 0.16885,
       "sigma_rel": 0.17779,
@@ -1041,14 +1090,16 @@
     "2026-12-pilot|OKTA|tail_dn": {
       "ticker": "OKTA",
       "class": "tail_dn",
-      "p_pool": 0.15,
+      "p_pool": 0.1551,
       "q": 0.215,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.15
+        "gemini-neon@gemini-4-neon-medium": 0.15,
+        "claude-sonnet@claude-sonnet-5-5": 0.13,
+        "claude-opus@claude-opus-5-5": 0.19
       },
       "sigma_h": 0.16885,
       "sigma_rel": 0.17779,
@@ -1057,14 +1108,16 @@
     "2026-12-pilot|OKTA|pt_rev_up": {
       "ticker": "OKTA",
       "class": "pt_rev_up",
-      "p_pool": 0.9,
+      "p_pool": 0.9406,
       "q": 0.6522,
       "q_src": "pt_rev_rate_17m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0377,
+      "agreement": 0.8492,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.9
+        "gemini-neon@gemini-4-neon-medium": 0.9,
+        "claude-sonnet@claude-sonnet-5-5": 0.98,
+        "claude-opus@claude-opus-5-5": 0.9
       },
       "sigma_h": 0.16885,
       "sigma_rel": 0.17779,
@@ -1073,14 +1126,16 @@
     "2026-12-pilot|ASX|ret_up": {
       "ticker": "ASX",
       "class": "ret_up",
-      "p_pool": 0.58,
+      "p_pool": 0.5336,
       "q": 0.64,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0591,
+      "agreement": 0.7637,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.58
+        "gemini-neon@gemini-4-neon-medium": 0.58,
+        "claude-sonnet@claude-sonnet-5-5": 0.45,
+        "claude-opus@claude-opus-5-5": 0.57
       },
       "sigma_h": 0.15822,
       "sigma_rel": 0.15325,
@@ -1089,14 +1144,16 @@
     "2026-12-pilot|ASX|beat_spy": {
       "ticker": "ASX",
       "class": "beat_spy",
-      "p_pool": 0.55,
+      "p_pool": 0.5034,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0368,
+      "agreement": 0.8527,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.55
+        "gemini-neon@gemini-4-neon-medium": 0.55,
+        "claude-sonnet@claude-sonnet-5-5": 0.46,
+        "claude-opus@claude-opus-5-5": 0.5
       },
       "sigma_h": 0.15822,
       "sigma_rel": 0.15325,
@@ -1105,14 +1162,16 @@
     "2026-12-pilot|ASX|tail_up": {
       "ticker": "ASX",
       "class": "tail_up",
-      "p_pool": 0.28,
+      "p_pool": 0.1761,
       "q": 0.31,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0927,
+      "agreement": 0.6291,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.28
+        "gemini-neon@gemini-4-neon-medium": 0.28,
+        "claude-sonnet@claude-sonnet-5-5": 0.07,
+        "claude-opus@claude-opus-5-5": 0.25
       },
       "sigma_h": 0.15822,
       "sigma_rel": 0.15325,
@@ -1121,14 +1180,16 @@
     "2026-12-pilot|ASX|tail_dn": {
       "ticker": "ASX",
       "class": "tail_dn",
-      "p_pool": 0.22,
+      "p_pool": 0.1782,
       "q": 0.16,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0294,
+      "agreement": 0.8822,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-sonnet@claude-sonnet-5-5": 0.15,
+        "claude-opus@claude-opus-5-5": 0.17
       },
       "sigma_h": 0.15822,
       "sigma_rel": 0.15325,
@@ -1137,14 +1198,16 @@
     "2026-12-pilot|BOX|ret_up": {
       "ticker": "BOX",
       "class": "ret_up",
-      "p_pool": 0.575,
+      "p_pool": 0.5767,
       "q": 0.575,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0024,
+      "agreement": 0.9906,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.575
+        "gemini-neon@gemini-4-neon-medium": 0.575,
+        "claude-sonnet@claude-sonnet-5-5": 0.58,
+        "claude-opus@claude-opus-5-5": 0.575
       },
       "sigma_h": 0.09869,
       "sigma_rel": 0.10412,
@@ -1153,14 +1216,16 @@
     "2026-12-pilot|BOX|beat_spy": {
       "ticker": "BOX",
       "class": "beat_spy",
-      "p_pool": 0.53,
+      "p_pool": 0.5333,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-sonnet@claude-sonnet-5-5": 0.54,
+        "claude-opus@claude-opus-5-5": 0.53
       },
       "sigma_h": 0.09869,
       "sigma_rel": 0.10412,
@@ -1169,14 +1234,16 @@
     "2026-12-pilot|BOX|tail_up": {
       "ticker": "BOX",
       "class": "tail_up",
-      "p_pool": 0.21,
+      "p_pool": 0.2181,
       "q": 0.305,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0579,
+      "agreement": 0.7683,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.21
+        "gemini-neon@gemini-4-neon-medium": 0.21,
+        "claude-sonnet@claude-sonnet-5-5": 0.16,
+        "claude-opus@claude-opus-5-5": 0.3
       },
       "sigma_h": 0.09869,
       "sigma_rel": 0.10412,
@@ -1185,14 +1252,16 @@
     "2026-12-pilot|BOX|tail_dn": {
       "ticker": "BOX",
       "class": "tail_dn",
-      "p_pool": 0.12,
+      "p_pool": 0.1063,
       "q": 0.1,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.1,
+        "claude-opus@claude-opus-5-5": 0.1
       },
       "sigma_h": 0.09869,
       "sigma_rel": 0.10412,
@@ -1201,14 +1270,16 @@
     "2026-12-pilot|BOX|pt_rev_up": {
       "ticker": "BOX",
       "class": "pt_rev_up",
-      "p_pool": 0.94,
+      "p_pool": 0.9538,
       "q": 0.6667,
       "q_src": "pt_rev_rate_12m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.94
+        "gemini-neon@gemini-4-neon-medium": 0.94,
+        "claude-sonnet@claude-sonnet-5-5": 0.98,
+        "claude-opus@claude-opus-5-5": 0.92
       },
       "sigma_h": 0.09869,
       "sigma_rel": 0.10412,
@@ -1217,14 +1288,16 @@
     "2026-12-pilot|MGNI|ret_up": {
       "ticker": "MGNI",
       "class": "ret_up",
-      "p_pool": 0.55,
+      "p_pool": 0.54,
       "q": 0.55,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.55
+        "gemini-neon@gemini-4-neon-medium": 0.55,
+        "claude-sonnet@claude-sonnet-5-5": 0.52,
+        "claude-opus@claude-opus-5-5": 0.55
       },
       "sigma_h": 0.131,
       "sigma_rel": 0.14928,
@@ -1233,14 +1306,16 @@
     "2026-12-pilot|MGNI|beat_spy": {
       "ticker": "MGNI",
       "class": "beat_spy",
-      "p_pool": 0.53,
+      "p_pool": 0.51,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0216,
+      "agreement": 0.9136,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-sonnet@claude-sonnet-5-5": 0.48,
+        "claude-opus@claude-opus-5-5": 0.52
       },
       "sigma_h": 0.131,
       "sigma_rel": 0.14928,
@@ -1249,14 +1324,16 @@
     "2026-12-pilot|MGNI|tail_up": {
       "ticker": "MGNI",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1223,
       "q": 0.1587,
       "q_src": "normal0:options:2027-01-15",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-sonnet@claude-sonnet-5-5": 0.1,
+        "claude-opus@claude-opus-5-5": 0.14
       },
       "sigma_h": 0.131,
       "sigma_rel": 0.14928,
@@ -1265,14 +1342,16 @@
     "2026-12-pilot|MGNI|tail_dn": {
       "ticker": "MGNI",
       "class": "tail_dn",
-      "p_pool": 0.11,
+      "p_pool": 0.0959,
       "q": 0.01,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.11
+        "gemini-neon@gemini-4-neon-medium": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.1,
+        "claude-opus@claude-opus-5-5": 0.08
       },
       "sigma_h": 0.131,
       "sigma_rel": 0.14928,
@@ -1281,14 +1360,16 @@
     "2026-12-pilot|MGNI|pt_rev_up": {
       "ticker": "MGNI",
       "class": "pt_rev_up",
-      "p_pool": 0.68,
+      "p_pool": 0.6969,
       "q": 0.55,
       "q_src": "pt_rev_rate_14m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.68
+        "gemini-neon@gemini-4-neon-medium": 0.68,
+        "claude-sonnet@claude-sonnet-5-5": 0.69,
+        "claude-opus@claude-opus-5-5": 0.72
       },
       "sigma_h": 0.131,
       "sigma_rel": 0.14928,
@@ -1297,14 +1378,16 @@
     "2026-12-pilot|AAOI|ret_up": {
       "ticker": "AAOI",
       "class": "ret_up",
-      "p_pool": 0.45,
+      "p_pool": 0.44,
       "q": 0.475,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.45
+        "gemini-neon@gemini-4-neon-medium": 0.45,
+        "claude-sonnet@claude-sonnet-5-5": 0.43,
+        "claude-opus@claude-opus-5-5": 0.44
       },
       "sigma_h": 0.28572,
       "sigma_rel": 0.35911,
@@ -1313,14 +1396,16 @@
     "2026-12-pilot|AAOI|beat_spy": {
       "ticker": "AAOI",
       "class": "beat_spy",
-      "p_pool": 0.44,
+      "p_pool": 0.4333,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.44
+        "gemini-neon@gemini-4-neon-medium": 0.44,
+        "claude-sonnet@claude-sonnet-5-5": 0.42,
+        "claude-opus@claude-opus-5-5": 0.44
       },
       "sigma_h": 0.28572,
       "sigma_rel": 0.35911,
@@ -1329,14 +1414,16 @@
     "2026-12-pilot|AAOI|tail_up": {
       "ticker": "AAOI",
       "class": "tail_up",
-      "p_pool": 0.14,
+      "p_pool": 0.1228,
       "q": 0.125,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.14
+        "gemini-neon@gemini-4-neon-medium": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.11,
+        "claude-opus@claude-opus-5-5": 0.12
       },
       "sigma_h": 0.28572,
       "sigma_rel": 0.35911,
@@ -1345,14 +1432,16 @@
     "2026-12-pilot|AAOI|tail_dn": {
       "ticker": "AAOI",
       "class": "tail_dn",
-      "p_pool": 0.2,
+      "p_pool": 0.2099,
       "q": 0.2,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.2
+        "gemini-neon@gemini-4-neon-medium": 0.2,
+        "claude-sonnet@claude-sonnet-5-5": 0.22,
+        "claude-opus@claude-opus-5-5": 0.21
       },
       "sigma_h": 0.28572,
       "sigma_rel": 0.35911,
@@ -1361,14 +1450,16 @@
     "2026-12-pilot|AAOI|pt_rev_up": {
       "ticker": "AAOI",
       "class": "pt_rev_up",
-      "p_pool": 0.2,
+      "p_pool": 0.1297,
       "q": 0.5714,
       "q_src": "pt_rev_rate_8m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.1115,
+      "agreement": 0.5542,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.2
+        "gemini-neon@gemini-4-neon-medium": 0.2,
+        "claude-sonnet@claude-sonnet-5-5": 0.03,
+        "claude-opus@claude-opus-5-5": 0.3
       },
       "sigma_h": 0.28572,
       "sigma_rel": 0.35911,
@@ -1377,14 +1468,16 @@
     "2026-12-pilot|WDC|ret_up": {
       "ticker": "WDC",
       "class": "ret_up",
-      "p_pool": 0.48,
+      "p_pool": 0.4364,
       "q": 0.325,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0309,
+      "agreement": 0.8764,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.42,
+        "claude-opus@claude-opus-5-5": 0.41
       },
       "sigma_h": 0.18439,
       "sigma_rel": 0.19692,
@@ -1393,14 +1486,16 @@
     "2026-12-pilot|WDC|beat_spy": {
       "ticker": "WDC",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4632,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0287,
+      "agreement": 0.8853,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.43,
+        "claude-opus@claude-opus-5-5": 0.46
       },
       "sigma_h": 0.18439,
       "sigma_rel": 0.19692,
@@ -1409,14 +1504,16 @@
     "2026-12-pilot|WDC|tail_up": {
       "ticker": "WDC",
       "class": "tail_up",
-      "p_pool": 0.2,
+      "p_pool": 0.1523,
       "q": 0.175,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0497,
+      "agreement": 0.8013,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.2
+        "gemini-neon@gemini-4-neon-medium": 0.2,
+        "claude-sonnet@claude-sonnet-5-5": 0.09,
+        "claude-opus@claude-opus-5-5": 0.19
       },
       "sigma_h": 0.18439,
       "sigma_rel": 0.19692,
@@ -1425,14 +1522,16 @@
     "2026-12-pilot|WDC|tail_dn": {
       "ticker": "WDC",
       "class": "tail_dn",
-      "p_pool": 0.24,
+      "p_pool": 0.2421,
       "q": 0.41,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0573,
+      "agreement": 0.7706,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.24
+        "gemini-neon@gemini-4-neon-medium": 0.24,
+        "claude-sonnet@claude-sonnet-5-5": 0.18,
+        "claude-opus@claude-opus-5-5": 0.32
       },
       "sigma_h": 0.18439,
       "sigma_rel": 0.19692,
@@ -1441,14 +1540,16 @@
     "2026-12-pilot|WDC|pt_rev_up": {
       "ticker": "WDC",
       "class": "pt_rev_up",
-      "p_pool": 0.22,
+      "p_pool": 0.1212,
       "q": 0.6538,
       "q_src": "pt_rev_rate_20m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0698,
+      "agreement": 0.721,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-sonnet@claude-sonnet-5-5": 0.05,
+        "claude-opus@claude-opus-5-5": 0.15
       },
       "sigma_h": 0.18439,
       "sigma_rel": 0.19692,
@@ -1457,14 +1558,16 @@
     "2026-12-pilot|S|ret_up": {
       "ticker": "S",
       "class": "ret_up",
-      "p_pool": 0.53,
+      "p_pool": 0.5033,
       "q": 0.5,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0309,
+      "agreement": 0.8764,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-sonnet@claude-sonnet-5-5": 0.46,
+        "claude-opus@claude-opus-5-5": 0.52
       },
       "sigma_h": 0.16153,
       "sigma_rel": 0.14237,
@@ -1473,14 +1576,16 @@
     "2026-12-pilot|S|beat_spy": {
       "ticker": "S",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4933,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.47,
+        "claude-opus@claude-opus-5-5": 0.51
       },
       "sigma_h": 0.16153,
       "sigma_rel": 0.14237,
@@ -1489,14 +1594,16 @@
     "2026-12-pilot|S|tail_up": {
       "ticker": "S",
       "class": "tail_up",
-      "p_pool": 0.11,
+      "p_pool": 0.1144,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.11
+        "gemini-neon@gemini-4-neon-medium": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.09,
+        "claude-opus@claude-opus-5-5": 0.15
       },
       "sigma_h": 0.16153,
       "sigma_rel": 0.14237,
@@ -1505,14 +1612,16 @@
     "2026-12-pilot|S|tail_dn": {
       "ticker": "S",
       "class": "tail_dn",
-      "p_pool": 0.08,
+      "p_pool": 0.099,
       "q": 0.1,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.08
+        "gemini-neon@gemini-4-neon-medium": 0.08,
+        "claude-sonnet@claude-sonnet-5-5": 0.11,
+        "claude-opus@claude-opus-5-5": 0.11
       },
       "sigma_h": 0.16153,
       "sigma_rel": 0.14237,
@@ -1521,14 +1630,16 @@
     "2026-12-pilot|S|pt_rev_up": {
       "ticker": "S",
       "class": "pt_rev_up",
-      "p_pool": 0.95,
+      "p_pool": 0.9566,
       "q": 0.4,
       "q_src": "pt_rev_rate_14m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0245,
+      "agreement": 0.902,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.95
+        "gemini-neon@gemini-4-neon-medium": 0.95,
+        "claude-sonnet@claude-sonnet-5-5": 0.98,
+        "claude-opus@claude-opus-5-5": 0.92
       },
       "sigma_h": 0.16153,
       "sigma_rel": 0.14237,
@@ -1537,14 +1648,16 @@
     "2026-12-pilot|LNVGY|ret_up": {
       "ticker": "LNVGY",
       "class": "ret_up",
-      "p_pool": 0.53,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0294,
+      "agreement": 0.8822,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-sonnet@claude-sonnet-5-5": 0.46,
+        "claude-opus@claude-opus-5-5": 0.48
       },
       "sigma_h": 0.24111,
       "sigma_rel": 0.1751,
@@ -1553,14 +1666,16 @@
     "2026-12-pilot|LNVGY|beat_spy": {
       "ticker": "LNVGY",
       "class": "beat_spy",
-      "p_pool": 0.52,
+      "p_pool": 0.4833,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0287,
+      "agreement": 0.8853,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.52
+        "gemini-neon@gemini-4-neon-medium": 0.52,
+        "claude-sonnet@claude-sonnet-5-5": 0.45,
+        "claude-opus@claude-opus-5-5": 0.48
       },
       "sigma_h": 0.24111,
       "sigma_rel": 0.1751,
@@ -1569,14 +1684,16 @@
     "2026-12-pilot|LNVGY|tail_up": {
       "ticker": "LNVGY",
       "class": "tail_up",
-      "p_pool": 0.12,
+      "p_pool": 0.0913,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0205,
+      "agreement": 0.9178,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.07,
+        "claude-opus@claude-opus-5-5": 0.09
       },
       "sigma_h": 0.24111,
       "sigma_rel": 0.1751,
@@ -1585,14 +1702,16 @@
     "2026-12-pilot|LNVGY|tail_dn": {
       "ticker": "LNVGY",
       "class": "tail_dn",
-      "p_pool": 0.11,
+      "p_pool": 0.0997,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.11
+        "gemini-neon@gemini-4-neon-medium": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.1,
+        "claude-opus@claude-opus-5-5": 0.09
       },
       "sigma_h": 0.24111,
       "sigma_rel": 0.1751,
@@ -1601,14 +1720,16 @@
     "2026-12-pilot|STX|ret_up": {
       "ticker": "STX",
       "class": "ret_up",
-      "p_pool": 0.49,
+      "p_pool": 0.4428,
       "q": 0.33,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0464,
+      "agreement": 0.8143,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.49
+        "gemini-neon@gemini-4-neon-medium": 0.49,
+        "claude-opus@claude-opus-5-5": 0.38,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.20875,
       "sigma_rel": 0.1853,
@@ -1617,14 +1738,16 @@
     "2026-12-pilot|STX|beat_spy": {
       "ticker": "STX",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4766,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.46,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.20875,
       "sigma_rel": 0.1853,
@@ -1633,14 +1756,16 @@
     "2026-12-pilot|STX|tail_up": {
       "ticker": "STX",
       "class": "tail_up",
-      "p_pool": 0.18,
+      "p_pool": 0.1847,
       "q": 0.37,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0785,
+      "agreement": 0.6862,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.3,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.20875,
       "sigma_rel": 0.1853,
@@ -1649,14 +1774,16 @@
     "2026-12-pilot|STX|tail_dn": {
       "ticker": "STX",
       "class": "tail_dn",
-      "p_pool": 0.17,
+      "p_pool": 0.1631,
       "q": 0.15,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.17,
+        "claude-sonnet@claude-sonnet-5-5": 0.15
       },
       "sigma_h": 0.20875,
       "sigma_rel": 0.1853,
@@ -1665,14 +1792,16 @@
     "2026-12-pilot|STX|pt_rev_up": {
       "ticker": "STX",
       "class": "pt_rev_up",
-      "p_pool": 0.18,
+      "p_pool": 0.105,
       "q": 0.75,
       "q_src": "pt_rev_rate_18m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0602,
+      "agreement": 0.7593,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.15,
+        "claude-sonnet@claude-sonnet-5-5": 0.04
       },
       "sigma_h": 0.20875,
       "sigma_rel": 0.1853,
@@ -1681,14 +1810,16 @@
     "2026-12-pilot|VSAT|ret_up": {
       "ticker": "VSAT",
       "class": "ret_up",
-      "p_pool": 0.47,
+      "p_pool": 0.4733,
       "q": 0.47,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.22908,
       "sigma_rel": 0.19614,
@@ -1697,14 +1828,16 @@
     "2026-12-pilot|VSAT|beat_spy": {
       "ticker": "VSAT",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4933,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.48
       },
       "sigma_h": 0.22908,
       "sigma_rel": 0.19614,
@@ -1713,14 +1846,16 @@
     "2026-12-pilot|VSAT|tail_up": {
       "ticker": "VSAT",
       "class": "tail_up",
-      "p_pool": 0.18,
+      "p_pool": 0.1776,
       "q": 0.23,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0327,
+      "agreement": 0.8694,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.22,
+        "claude-sonnet@claude-sonnet-5-5": 0.14
       },
       "sigma_h": 0.22908,
       "sigma_rel": 0.19614,
@@ -1729,14 +1864,16 @@
     "2026-12-pilot|VSAT|tail_dn": {
       "ticker": "VSAT",
       "class": "tail_dn",
-      "p_pool": 0.17,
+      "p_pool": 0.1686,
       "q": 0.22,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0245,
+      "agreement": 0.902,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.2,
+        "claude-sonnet@claude-sonnet-5-5": 0.14
       },
       "sigma_h": 0.22908,
       "sigma_rel": 0.19614,
@@ -1745,14 +1882,16 @@
     "2026-12-pilot|VSAT|pt_rev_up": {
       "ticker": "VSAT",
       "class": "pt_rev_up",
-      "p_pool": 0.5,
+      "p_pool": 0.6579,
       "q": 0.625,
       "q_src": "pt_rev_rate_10m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.1226,
+      "agreement": 0.5097,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.64,
+        "claude-sonnet@claude-sonnet-5-5": 0.8
       },
       "sigma_h": 0.22908,
       "sigma_rel": 0.19614,
@@ -1761,14 +1900,16 @@
     "2026-12-pilot|ATEN|ret_up": {
       "ticker": "ATEN",
       "class": "ret_up",
-      "p_pool": 0.44,
+      "p_pool": 0.4483,
       "q": 0.455,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0062,
+      "agreement": 0.9751,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.44
+        "gemini-neon@gemini-4-neon-medium": 0.44,
+        "claude-opus@claude-opus-5-5": 0.455,
+        "claude-sonnet@claude-sonnet-5-5": 0.45
       },
       "sigma_h": 0.15465,
       "sigma_rel": 0.10805,
@@ -1777,14 +1918,16 @@
     "2026-12-pilot|ATEN|beat_spy": {
       "ticker": "ATEN",
       "class": "beat_spy",
-      "p_pool": 0.43,
+      "p_pool": 0.4566,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0189,
+      "agreement": 0.9246,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.43
+        "gemini-neon@gemini-4-neon-medium": 0.43,
+        "claude-opus@claude-opus-5-5": 0.47,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.15465,
       "sigma_rel": 0.10805,
@@ -1793,14 +1936,16 @@
     "2026-12-pilot|ATEN|tail_up": {
       "ticker": "ATEN",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1138,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.08
       },
       "sigma_h": 0.15465,
       "sigma_rel": 0.10805,
@@ -1809,14 +1954,16 @@
     "2026-12-pilot|ATEN|tail_dn": {
       "ticker": "ATEN",
       "class": "tail_dn",
-      "p_pool": 0.22,
+      "p_pool": 0.1952,
       "q": 0.22,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.22
+        "gemini-neon@gemini-4-neon-medium": 0.22,
+        "claude-opus@claude-opus-5-5": 0.21,
+        "claude-sonnet@claude-sonnet-5-5": 0.16
       },
       "sigma_h": 0.15465,
       "sigma_rel": 0.10805,
@@ -1825,14 +1972,16 @@
     "2026-12-pilot|ATEN|pt_rev_up": {
       "ticker": "ATEN",
       "class": "pt_rev_up",
-      "p_pool": 0.88,
+      "p_pool": 0.9076,
       "q": 0.6,
       "q_src": "pt_rev_rate_4m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0694,
+      "agreement": 0.7222,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.88
+        "gemini-neon@gemini-4-neon-medium": 0.88,
+        "claude-opus@claude-opus-5-5": 0.8,
+        "claude-sonnet@claude-sonnet-5-5": 0.97
       },
       "sigma_h": 0.15465,
       "sigma_rel": 0.10805,
@@ -1841,14 +1990,16 @@
     "2026-12-pilot|LITE|ret_up": {
       "ticker": "LITE",
       "class": "ret_up",
-      "p_pool": 0.46,
+      "p_pool": 0.4162,
       "q": 0.17,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0368,
+      "agreement": 0.8527,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.46
+        "gemini-neon@gemini-4-neon-medium": 0.46,
+        "claude-opus@claude-opus-5-5": 0.42,
+        "claude-sonnet@claude-sonnet-5-5": 0.37
       },
       "sigma_h": 0.20328,
       "sigma_rel": 0.24029,
@@ -1857,14 +2008,16 @@
     "2026-12-pilot|LITE|beat_spy": {
       "ticker": "LITE",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4465,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.46,
+        "claude-sonnet@claude-sonnet-5-5": 0.41
       },
       "sigma_h": 0.20328,
       "sigma_rel": 0.24029,
@@ -1873,14 +2026,16 @@
     "2026-12-pilot|LITE|tail_up": {
       "ticker": "LITE",
       "class": "tail_up",
-      "p_pool": 0.14,
+      "p_pool": 0.0844,
       "q": 0.01,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0356,
+      "agreement": 0.8576,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.14
+        "gemini-neon@gemini-4-neon-medium": 0.14,
+        "claude-opus@claude-opus-5-5": 0.07,
+        "claude-sonnet@claude-sonnet-5-5": 0.06
       },
       "sigma_h": 0.20328,
       "sigma_rel": 0.24029,
@@ -1889,14 +2044,16 @@
     "2026-12-pilot|LITE|tail_dn": {
       "ticker": "LITE",
       "class": "tail_dn",
-      "p_pool": 0.2,
+      "p_pool": 0.1718,
       "q": 0.23,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.2
+        "gemini-neon@gemini-4-neon-medium": 0.2,
+        "claude-opus@claude-opus-5-5": 0.18,
+        "claude-sonnet@claude-sonnet-5-5": 0.14
       },
       "sigma_h": 0.20328,
       "sigma_rel": 0.24029,
@@ -1905,14 +2062,16 @@
     "2026-12-pilot|LITE|pt_rev_up": {
       "ticker": "LITE",
       "class": "pt_rev_up",
-      "p_pool": 0.18,
+      "p_pool": 0.1432,
       "q": 0.7778,
       "q_src": "pt_rev_rate_21m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0785,
+      "agreement": 0.6862,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.25,
+        "claude-sonnet@claude-sonnet-5-5": 0.06
       },
       "sigma_h": 0.20328,
       "sigma_rel": 0.24029,
@@ -1921,14 +2080,16 @@
     "2026-12-pilot|CRWD|ret_up": {
       "ticker": "CRWD",
       "class": "ret_up",
-      "p_pool": 0.515,
+      "p_pool": 0.5,
       "q": 0.515,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0212,
+      "agreement": 0.9151,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.515
+        "gemini-neon@gemini-4-neon-medium": 0.515,
+        "claude-opus@claude-opus-5-5": 0.515,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.15928,
       "sigma_rel": 0.14765,
@@ -1937,14 +2098,16 @@
     "2026-12-pilot|CRWD|beat_spy": {
       "ticker": "CRWD",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4866,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0189,
+      "agreement": 0.9246,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.15928,
       "sigma_rel": 0.14765,
@@ -1953,14 +2116,16 @@
     "2026-12-pilot|CRWD|tail_up": {
       "ticker": "CRWD",
       "class": "tail_up",
-      "p_pool": 0.11,
+      "p_pool": 0.0865,
       "q": 0.092,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0184,
+      "agreement": 0.9264,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.11
+        "gemini-neon@gemini-4-neon-medium": 0.11,
+        "claude-opus@claude-opus-5-5": 0.09,
+        "claude-sonnet@claude-sonnet-5-5": 0.065
       },
       "sigma_h": 0.15928,
       "sigma_rel": 0.14765,
@@ -1969,14 +2134,16 @@
     "2026-12-pilot|CRWD|tail_dn": {
       "ticker": "CRWD",
       "class": "tail_dn",
-      "p_pool": 0.19,
+      "p_pool": 0.1961,
       "q": 0.245,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.19
+        "gemini-neon@gemini-4-neon-medium": 0.19,
+        "claude-opus@claude-opus-5-5": 0.22,
+        "claude-sonnet@claude-sonnet-5-5": 0.18
       },
       "sigma_h": 0.15928,
       "sigma_rel": 0.14765,
@@ -1985,14 +2152,16 @@
     "2026-12-pilot|CRWD|pt_rev_up": {
       "ticker": "CRWD",
       "class": "pt_rev_up",
-      "p_pool": 0.82,
+      "p_pool": 0.8958,
       "q": 0.64,
       "q_src": "pt_rev_rate_19m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0998,
+      "agreement": 0.6009,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.82
+        "gemini-neon@gemini-4-neon-medium": 0.82,
+        "claude-opus@claude-opus-5-5": 0.74,
+        "claude-sonnet@claude-sonnet-5-5": 0.98
       },
       "sigma_h": 0.15928,
       "sigma_rel": 0.14765,
@@ -2001,14 +2170,16 @@
     "2026-12-pilot|HPE|ret_up": {
       "ticker": "HPE",
       "class": "ret_up",
-      "p_pool": 0.515,
+      "p_pool": 0.4966,
       "q": 0.515,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0259,
+      "agreement": 0.8963,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.515
+        "gemini-neon@gemini-4-neon-medium": 0.515,
+        "claude-opus@claude-opus-5-5": 0.515,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.15845,
       "sigma_rel": 0.15157,
@@ -2017,14 +2188,16 @@
     "2026-12-pilot|HPE|beat_spy": {
       "ticker": "HPE",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4799,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0283,
+      "agreement": 0.8869,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.44
       },
       "sigma_h": 0.15845,
       "sigma_rel": 0.15157,
@@ -2033,14 +2206,16 @@
     "2026-12-pilot|HPE|tail_up": {
       "ticker": "HPE",
       "class": "tail_up",
-      "p_pool": 0.19,
+      "p_pool": 0.1544,
       "q": 0.255,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0634,
+      "agreement": 0.7463,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.19
+        "gemini-neon@gemini-4-neon-medium": 0.19,
+        "claude-opus@claude-opus-5-5": 0.23,
+        "claude-sonnet@claude-sonnet-5-5": 0.08
       },
       "sigma_h": 0.15845,
       "sigma_rel": 0.15157,
@@ -2049,14 +2224,16 @@
     "2026-12-pilot|HPE|tail_dn": {
       "ticker": "HPE",
       "class": "tail_dn",
-      "p_pool": 0.15,
+      "p_pool": 0.1314,
       "q": 0.01,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0236,
+      "agreement": 0.9057,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.15
+        "gemini-neon@gemini-4-neon-medium": 0.15,
+        "claude-opus@claude-opus-5-5": 0.1,
+        "claude-sonnet@claude-sonnet-5-5": 0.15
       },
       "sigma_h": 0.15845,
       "sigma_rel": 0.15157,
@@ -2065,14 +2242,16 @@
     "2026-12-pilot|HPE|pt_rev_up": {
       "ticker": "HPE",
       "class": "pt_rev_up",
-      "p_pool": 0.35,
+      "p_pool": 0.2308,
       "q": 0.6364,
       "q_src": "pt_rev_rate_16m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.1452,
+      "agreement": 0.4191,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.35
+        "gemini-neon@gemini-4-neon-medium": 0.35,
+        "claude-opus@claude-opus-5-5": 0.4,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.15845,
       "sigma_rel": 0.15157,
@@ -2081,14 +2260,16 @@
     "2026-12-pilot|VICR|ret_up": {
       "ticker": "VICR",
       "class": "ret_up",
-      "p_pool": 0.49,
+      "p_pool": 0.4767,
       "q": 0.49,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.49
+        "gemini-neon@gemini-4-neon-medium": 0.49,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.23906,
       "sigma_rel": 0.23804,
@@ -2097,14 +2278,16 @@
     "2026-12-pilot|VICR|beat_spy": {
       "ticker": "VICR",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4666,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.45
       },
       "sigma_h": 0.23906,
       "sigma_rel": 0.23804,
@@ -2113,14 +2296,16 @@
     "2026-12-pilot|VICR|tail_up": {
       "ticker": "VICR",
       "class": "tail_up",
-      "p_pool": 0.19,
+      "p_pool": 0.168,
       "q": 0.24,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0579,
+      "agreement": 0.7683,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.19
+        "gemini-neon@gemini-4-neon-medium": 0.19,
+        "claude-opus@claude-opus-5-5": 0.24,
+        "claude-sonnet@claude-sonnet-5-5": 0.1
       },
       "sigma_h": 0.23906,
       "sigma_rel": 0.23804,
@@ -2129,14 +2314,16 @@
     "2026-12-pilot|VICR|tail_dn": {
       "ticker": "VICR",
       "class": "tail_dn",
-      "p_pool": 0.18,
+      "p_pool": 0.1733,
       "q": 0.1587,
       "q_src": "normal0:options:2027-01-15",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.17,
+        "claude-sonnet@claude-sonnet-5-5": 0.17
       },
       "sigma_h": 0.23906,
       "sigma_rel": 0.23804,
@@ -2225,14 +2412,16 @@
     "2026-12-pilot|TWLO|ret_up": {
       "ticker": "TWLO",
       "class": "ret_up",
-      "p_pool": 0.52,
+      "p_pool": 0.5033,
       "q": 0.5,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.52
+        "gemini-neon@gemini-4-neon-medium": 0.52,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.49
       },
       "sigma_h": 0.14086,
       "sigma_rel": 0.15441,
@@ -2241,14 +2430,16 @@
     "2026-12-pilot|TWLO|beat_spy": {
       "ticker": "TWLO",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.49,
+        "claude-sonnet@claude-sonnet-5-5": 0.48
       },
       "sigma_h": 0.14086,
       "sigma_rel": 0.15441,
@@ -2257,14 +2448,16 @@
     "2026-12-pilot|TWLO|tail_up": {
       "ticker": "TWLO",
       "class": "tail_up",
-      "p_pool": 0.115,
+      "p_pool": 0.1019,
       "q": 0.135,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0255,
+      "agreement": 0.898,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.115
+        "gemini-neon@gemini-4-neon-medium": 0.115,
+        "claude-opus@claude-opus-5-5": 0.13,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.14086,
       "sigma_rel": 0.15441,
@@ -2273,14 +2466,16 @@
     "2026-12-pilot|TWLO|tail_dn": {
       "ticker": "TWLO",
       "class": "tail_dn",
-      "p_pool": 0.135,
+      "p_pool": 0.1322,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0184,
+      "agreement": 0.9264,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.135
+        "gemini-neon@gemini-4-neon-medium": 0.135,
+        "claude-opus@claude-opus-5-5": 0.155,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.14086,
       "sigma_rel": 0.15441,
@@ -2289,14 +2484,16 @@
     "2026-12-pilot|TWLO|pt_rev_up": {
       "ticker": "TWLO",
       "class": "pt_rev_up",
-      "p_pool": 0.72,
+      "p_pool": 0.5848,
       "q": 0.76,
       "q_src": "pt_rev_rate_19m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.1233,
+      "agreement": 0.5068,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.72
+        "gemini-neon@gemini-4-neon-medium": 0.72,
+        "claude-opus@claude-opus-5-5": 0.6,
+        "claude-sonnet@claude-sonnet-5-5": 0.42
       },
       "sigma_h": 0.14086,
       "sigma_rel": 0.15441,
@@ -2305,14 +2502,16 @@
     "2026-12-pilot|GTLB|ret_up": {
       "ticker": "GTLB",
       "class": "ret_up",
-      "p_pool": 0.48,
+      "p_pool": 0.4733,
       "q": 0.45,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.48,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.13101,
       "sigma_rel": 0.14595,
@@ -2326,9 +2525,11 @@
       "q_src": "drift0_relative",
       "dispersion": 0.0,
       "agreement": 1.0,
-      "n_rows": 1,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.5
       },
       "sigma_h": 0.13101,
       "sigma_rel": 0.14595,
@@ -2337,14 +2538,16 @@
     "2026-12-pilot|GTLB|tail_up": {
       "ticker": "GTLB",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1261,
       "q": 0.1587,
       "q_src": "normal0:options:2026-12-31",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.13101,
       "sigma_rel": 0.14595,
@@ -2353,14 +2556,16 @@
     "2026-12-pilot|GTLB|tail_dn": {
       "ticker": "GTLB",
       "class": "tail_dn",
-      "p_pool": 0.1,
+      "p_pool": 0.1032,
       "q": 0.1,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.1
+        "gemini-neon@gemini-4-neon-medium": 0.1,
+        "claude-opus@claude-opus-5-5": 0.1,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.13101,
       "sigma_rel": 0.14595,
@@ -2369,14 +2574,16 @@
     "2026-12-pilot|GTLB|pt_rev_up": {
       "ticker": "GTLB",
       "class": "pt_rev_up",
-      "p_pool": 0.88,
+      "p_pool": 0.9367,
       "q": 0.381,
       "q_src": "pt_rev_rate_15m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0432,
+      "agreement": 0.8272,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.88
+        "gemini-neon@gemini-4-neon-medium": 0.88,
+        "claude-opus@claude-opus-5-5": 0.9,
+        "claude-sonnet@claude-sonnet-5-5": 0.98
       },
       "sigma_h": 0.13101,
       "sigma_rel": 0.14595,
@@ -2385,14 +2592,16 @@
     "2026-12-pilot|MIELY|ret_up": {
       "ticker": "MIELY",
       "class": "ret_up",
-      "p_pool": 0.54,
+      "p_pool": 0.5267,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0125,
+      "agreement": 0.9501,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.54
+        "gemini-neon@gemini-4-neon-medium": 0.54,
+        "claude-opus@claude-opus-5-5": 0.53,
+        "claude-sonnet@claude-sonnet-5-5": 0.51
       },
       "sigma_h": 0.11476,
       "sigma_rel": 0.0901,
@@ -2401,14 +2610,16 @@
     "2026-12-pilot|MIELY|beat_spy": {
       "ticker": "MIELY",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.5067,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.52,
+        "claude-sonnet@claude-sonnet-5-5": 0.5
       },
       "sigma_h": 0.11476,
       "sigma_rel": 0.0901,
@@ -2417,14 +2628,16 @@
     "2026-12-pilot|MIELY|tail_up": {
       "ticker": "MIELY",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1129,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0357,
+      "agreement": 0.8573,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.155,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.11476,
       "sigma_rel": 0.0901,
@@ -2433,14 +2646,16 @@
     "2026-12-pilot|MIELY|tail_dn": {
       "ticker": "MIELY",
       "class": "tail_dn",
-      "p_pool": 0.12,
+      "p_pool": 0.1205,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0184,
+      "agreement": 0.9264,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.145,
+        "claude-sonnet@claude-sonnet-5-5": 0.1
       },
       "sigma_h": 0.11476,
       "sigma_rel": 0.0901,
@@ -2449,14 +2664,16 @@
     "2026-12-pilot|THLLY|ret_up": {
       "ticker": "THLLY",
       "class": "ret_up",
-      "p_pool": 0.47,
+      "p_pool": 0.4833,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0189,
+      "agreement": 0.9246,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.47,
+        "claude-sonnet@claude-sonnet-5-5": 0.51
       },
       "sigma_h": 0.06991,
       "sigma_rel": 0.08007,
@@ -2465,14 +2682,16 @@
     "2026-12-pilot|THLLY|beat_spy": {
       "ticker": "THLLY",
       "class": "beat_spy",
-      "p_pool": 0.46,
+      "p_pool": 0.4866,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0309,
+      "agreement": 0.8764,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.46
+        "gemini-neon@gemini-4-neon-medium": 0.46,
+        "claude-opus@claude-opus-5-5": 0.47,
+        "claude-sonnet@claude-sonnet-5-5": 0.53
       },
       "sigma_h": 0.06991,
       "sigma_rel": 0.08007,
@@ -2481,14 +2700,16 @@
     "2026-12-pilot|THLLY|tail_up": {
       "ticker": "THLLY",
       "class": "tail_up",
-      "p_pool": 0.12,
+      "p_pool": 0.115,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0205,
+      "agreement": 0.9178,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.09
       },
       "sigma_h": 0.06991,
       "sigma_rel": 0.08007,
@@ -2497,14 +2718,16 @@
     "2026-12-pilot|THLLY|tail_dn": {
       "ticker": "THLLY",
       "class": "tail_dn",
-      "p_pool": 0.1587,
+      "p_pool": 0.1441,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.026,
+      "agreement": 0.8959,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.1587
+        "gemini-neon@gemini-4-neon-medium": 0.1587,
+        "claude-opus@claude-opus-5-5": 0.17,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.06991,
       "sigma_rel": 0.08007,
@@ -2513,14 +2736,16 @@
     "2026-12-pilot|ATEYY|ret_up": {
       "ticker": "ATEYY",
       "class": "ret_up",
-      "p_pool": 0.56,
+      "p_pool": 0.5101,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0374,
+      "agreement": 0.8503,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.56
+        "gemini-neon@gemini-4-neon-medium": 0.56,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.25216,
       "sigma_rel": 0.18547,
@@ -2529,14 +2754,16 @@
     "2026-12-pilot|ATEYY|beat_spy": {
       "ticker": "ATEYY",
       "class": "beat_spy",
-      "p_pool": 0.54,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0374,
+      "agreement": 0.8503,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.54
+        "gemini-neon@gemini-4-neon-medium": 0.54,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.45
       },
       "sigma_h": 0.25216,
       "sigma_rel": 0.18547,
@@ -2545,14 +2772,16 @@
     "2026-12-pilot|ATEYY|tail_up": {
       "ticker": "ATEYY",
       "class": "tail_up",
-      "p_pool": 0.18,
+      "p_pool": 0.1025,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0589,
+      "agreement": 0.7645,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.04
       },
       "sigma_h": 0.25216,
       "sigma_rel": 0.18547,
@@ -2561,14 +2790,16 @@
     "2026-12-pilot|ATEYY|tail_dn": {
       "ticker": "ATEYY",
       "class": "tail_dn",
-      "p_pool": 0.14,
+      "p_pool": 0.1195,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0309,
+      "agreement": 0.8764,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.14
+        "gemini-neon@gemini-4-neon-medium": 0.14,
+        "claude-opus@claude-opus-5-5": 0.15,
+        "claude-sonnet@claude-sonnet-5-5": 0.08
       },
       "sigma_h": 0.25216,
       "sigma_rel": 0.18547,
@@ -2577,14 +2808,16 @@
     "2026-12-pilot|DSCSY|ret_up": {
       "ticker": "DSCSY",
       "class": "ret_up",
-      "p_pool": 0.5,
+      "p_pool": 0.4866,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0189,
+      "agreement": 0.9246,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.21798,
       "sigma_rel": 0.15542,
@@ -2593,14 +2826,16 @@
     "2026-12-pilot|DSCSY|beat_spy": {
       "ticker": "DSCSY",
       "class": "beat_spy",
-      "p_pool": 0.47,
+      "p_pool": 0.4599,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0216,
+      "agreement": 0.9136,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.43
       },
       "sigma_h": 0.21798,
       "sigma_rel": 0.15542,
@@ -2609,14 +2844,16 @@
     "2026-12-pilot|DSCSY|tail_up": {
       "ticker": "DSCSY",
       "class": "tail_up",
-      "p_pool": 0.12,
+      "p_pool": 0.0869,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0245,
+      "agreement": 0.902,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.09,
+        "claude-sonnet@claude-sonnet-5-5": 0.06
       },
       "sigma_h": 0.21798,
       "sigma_rel": 0.15542,
@@ -2625,14 +2862,16 @@
     "2026-12-pilot|DSCSY|tail_dn": {
       "ticker": "DSCSY",
       "class": "tail_dn",
-      "p_pool": 0.14,
+      "p_pool": 0.1156,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.14
+        "gemini-neon@gemini-4-neon-medium": 0.14,
+        "claude-opus@claude-opus-5-5": 0.1,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.21798,
       "sigma_rel": 0.15542,
@@ -2641,14 +2880,16 @@
     "2026-12-pilot|LSRCY|ret_up": {
       "ticker": "LSRCY",
       "class": "ret_up",
-      "p_pool": 0.5,
+      "p_pool": 0.4766,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.49,
+        "claude-sonnet@claude-sonnet-5-5": 0.44
       },
       "sigma_h": 0.26922,
       "sigma_rel": 0.18533,
@@ -2657,14 +2898,16 @@
     "2026-12-pilot|LSRCY|beat_spy": {
       "ticker": "LSRCY",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4665,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.034,
+      "agreement": 0.864,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.42
       },
       "sigma_h": 0.26922,
       "sigma_rel": 0.18533,
@@ -2673,14 +2916,16 @@
     "2026-12-pilot|LSRCY|tail_up": {
       "ticker": "LSRCY",
       "class": "tail_up",
-      "p_pool": 0.12,
+      "p_pool": 0.0639,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0368,
+      "agreement": 0.8527,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.07,
+        "claude-sonnet@claude-sonnet-5-5": 0.03
       },
       "sigma_h": 0.26922,
       "sigma_rel": 0.18533,
@@ -2689,14 +2934,16 @@
     "2026-12-pilot|LSRCY|tail_dn": {
       "ticker": "LSRCY",
       "class": "tail_dn",
-      "p_pool": 0.13,
+      "p_pool": 0.0903,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.08,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.26922,
       "sigma_rel": 0.18533,
@@ -2705,14 +2952,16 @@
     "2026-12-pilot|SHECY|ret_up": {
       "ticker": "SHECY",
       "class": "ret_up",
-      "p_pool": 0.52,
+      "p_pool": 0.5,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0163,
+      "agreement": 0.9347,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.52
+        "gemini-neon@gemini-4-neon-medium": 0.52,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.48
       },
       "sigma_h": 0.09671,
       "sigma_rel": 0.09045,
@@ -2721,14 +2970,16 @@
     "2026-12-pilot|SHECY|beat_spy": {
       "ticker": "SHECY",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.49,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.09671,
       "sigma_rel": 0.09045,
@@ -2737,14 +2988,16 @@
     "2026-12-pilot|SHECY|tail_up": {
       "ticker": "SHECY",
       "class": "tail_up",
-      "p_pool": 0.18,
+      "p_pool": 0.1409,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0287,
+      "agreement": 0.8853,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.09671,
       "sigma_rel": 0.09045,
@@ -2753,14 +3006,16 @@
     "2026-12-pilot|SHECY|tail_dn": {
       "ticker": "SHECY",
       "class": "tail_dn",
-      "p_pool": 0.17,
+      "p_pool": 0.1595,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0141,
+      "agreement": 0.9434,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.14,
+        "claude-sonnet@claude-sonnet-5-5": 0.17
       },
       "sigma_h": 0.09671,
       "sigma_rel": 0.09045,
@@ -2769,14 +3024,16 @@
     "2026-12-pilot|MRAAY|ret_up": {
       "ticker": "MRAAY",
       "class": "ret_up",
-      "p_pool": 0.53,
+      "p_pool": 0.5067,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0262,
+      "agreement": 0.895,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-opus@claude-opus-5-5": 0.52,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.22781,
       "sigma_rel": 0.18183,
@@ -2785,14 +3042,16 @@
     "2026-12-pilot|MRAAY|beat_spy": {
       "ticker": "MRAAY",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4833,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0236,
+      "agreement": 0.9057,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.45
       },
       "sigma_h": 0.22781,
       "sigma_rel": 0.18183,
@@ -2801,14 +3060,16 @@
     "2026-12-pilot|MRAAY|tail_up": {
       "ticker": "MRAAY",
       "class": "tail_up",
-      "p_pool": 0.14,
+      "p_pool": 0.0953,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0386,
+      "agreement": 0.8457,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.14
+        "gemini-neon@gemini-4-neon-medium": 0.14,
+        "claude-opus@claude-opus-5-5": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.05
       },
       "sigma_h": 0.22781,
       "sigma_rel": 0.18183,
@@ -2817,14 +3078,16 @@
     "2026-12-pilot|MRAAY|tail_dn": {
       "ticker": "MRAAY",
       "class": "tail_dn",
-      "p_pool": 0.13,
+      "p_pool": 0.1198,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.22781,
       "sigma_rel": 0.18183,
@@ -2833,14 +3096,16 @@
     "2026-12-pilot|RNECY|ret_up": {
       "ticker": "RNECY",
       "class": "ret_up",
-      "p_pool": 0.47,
+      "p_pool": 0.4733,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.47
       },
       "sigma_h": 0.18252,
       "sigma_rel": 0.16053,
@@ -2852,11 +3117,13 @@
       "p_pool": 0.47,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.47
+        "gemini-neon@gemini-4-neon-medium": 0.47,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.46
       },
       "sigma_h": 0.18252,
       "sigma_rel": 0.16053,
@@ -2865,14 +3132,16 @@
     "2026-12-pilot|RNECY|tail_up": {
       "ticker": "RNECY",
       "class": "tail_up",
-      "p_pool": 0.17,
+      "p_pool": 0.1217,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0368,
+      "agreement": 0.8527,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.17
+        "gemini-neon@gemini-4-neon-medium": 0.17,
+        "claude-opus@claude-opus-5-5": 0.13,
+        "claude-sonnet@claude-sonnet-5-5": 0.08
       },
       "sigma_h": 0.18252,
       "sigma_rel": 0.16053,
@@ -2881,14 +3150,16 @@
     "2026-12-pilot|RNECY|tail_dn": {
       "ticker": "RNECY",
       "class": "tail_dn",
-      "p_pool": 0.18,
+      "p_pool": 0.1452,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0236,
+      "agreement": 0.9057,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.13,
+        "claude-sonnet@claude-sonnet-5-5": 0.13
       },
       "sigma_h": 0.18252,
       "sigma_rel": 0.16053,
@@ -2897,14 +3168,16 @@
     "2026-12-pilot|HTHIY|ret_up": {
       "ticker": "HTHIY",
       "class": "ret_up",
-      "p_pool": 0.53,
+      "p_pool": 0.5133,
       "q": 0.5,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.53
+        "gemini-neon@gemini-4-neon-medium": 0.53,
+        "claude-opus@claude-opus-5-5": 0.52,
+        "claude-sonnet@claude-sonnet-5-5": 0.49
       },
       "sigma_h": 0.1124,
       "sigma_rel": 0.09352,
@@ -2913,14 +3186,16 @@
     "2026-12-pilot|HTHIY|beat_spy": {
       "ticker": "HTHIY",
       "class": "beat_spy",
-      "p_pool": 0.52,
+      "p_pool": 0.5067,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0094,
+      "agreement": 0.9623,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.52
+        "gemini-neon@gemini-4-neon-medium": 0.52,
+        "claude-opus@claude-opus-5-5": 0.5,
+        "claude-sonnet@claude-sonnet-5-5": 0.5
       },
       "sigma_h": 0.1124,
       "sigma_rel": 0.09352,
@@ -2929,14 +3204,16 @@
     "2026-12-pilot|HTHIY|tail_up": {
       "ticker": "HTHIY",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1116,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.034,
+      "agreement": 0.864,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.15,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.1124,
       "sigma_rel": 0.09352,
@@ -2945,14 +3222,16 @@
     "2026-12-pilot|HTHIY|tail_dn": {
       "ticker": "HTHIY",
       "class": "tail_dn",
-      "p_pool": 0.12,
+      "p_pool": 0.1257,
       "q": 0.1587,
       "q_src": "normal0:hist_vol_63d",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.017,
+      "agreement": 0.932,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.15,
+        "claude-sonnet@claude-sonnet-5-5": 0.11
       },
       "sigma_h": 0.1124,
       "sigma_rel": 0.09352,
@@ -2961,14 +3240,16 @@
     "2026-12-pilot|MRVL|ret_up": {
       "ticker": "MRVL",
       "class": "ret_up",
-      "p_pool": 0.5,
+      "p_pool": 0.4615,
       "q": 0.465,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0327,
+      "agreement": 0.869,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.465,
+        "claude-sonnet@claude-sonnet-5-5": 0.42
       },
       "sigma_h": 0.19715,
       "sigma_rel": 0.20292,
@@ -2977,14 +3258,16 @@
     "2026-12-pilot|MRVL|beat_spy": {
       "ticker": "MRVL",
       "class": "beat_spy",
-      "p_pool": 0.5,
+      "p_pool": 0.4699,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0294,
+      "agreement": 0.8822,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.5
+        "gemini-neon@gemini-4-neon-medium": 0.5,
+        "claude-opus@claude-opus-5-5": 0.48,
+        "claude-sonnet@claude-sonnet-5-5": 0.43
       },
       "sigma_h": 0.19715,
       "sigma_rel": 0.20292,
@@ -2993,14 +3276,16 @@
     "2026-12-pilot|MRVL|tail_up": {
       "ticker": "MRVL",
       "class": "tail_up",
-      "p_pool": 0.13,
+      "p_pool": 0.1004,
       "q": 0.115,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0249,
+      "agreement": 0.9002,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.13
+        "gemini-neon@gemini-4-neon-medium": 0.13,
+        "claude-opus@claude-opus-5-5": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.07
       },
       "sigma_h": 0.19715,
       "sigma_rel": 0.20292,
@@ -3009,14 +3294,16 @@
     "2026-12-pilot|MRVL|tail_dn": {
       "ticker": "MRVL",
       "class": "tail_dn",
-      "p_pool": 0.12,
+      "p_pool": 0.1198,
       "q": 0.105,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0082,
+      "agreement": 0.9673,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.12
+        "gemini-neon@gemini-4-neon-medium": 0.12,
+        "claude-opus@claude-opus-5-5": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.13
       },
       "sigma_h": 0.19715,
       "sigma_rel": 0.20292,
@@ -3025,14 +3312,16 @@
     "2026-12-pilot|MRVL|pt_rev_up": {
       "ticker": "MRVL",
       "class": "pt_rev_up",
-      "p_pool": 0.08,
+      "p_pool": 0.0587,
       "q": 0.55,
       "q_src": "pt_rev_rate_14m",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0411,
+      "agreement": 0.8356,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.08
+        "gemini-neon@gemini-4-neon-medium": 0.08,
+        "claude-opus@claude-opus-5-5": 0.12,
+        "claude-sonnet@claude-sonnet-5-5": 0.02
       },
       "sigma_h": 0.19715,
       "sigma_rel": 0.20292,
@@ -3041,14 +3330,16 @@
     "2026-12-pilot|ALAB|ret_up": {
       "ticker": "ALAB",
       "class": "ret_up",
-      "p_pool": 0.45,
+      "p_pool": 0.4097,
       "q": 0.22,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0294,
+      "agreement": 0.8822,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.45
+        "gemini-neon@gemini-4-neon-medium": 0.45,
+        "claude-opus@claude-opus-5-5": 0.4,
+        "claude-sonnet@claude-sonnet-5-5": 0.38
       },
       "sigma_h": 0.24659,
       "sigma_rel": 0.24471,
@@ -3057,14 +3348,16 @@
     "2026-12-pilot|ALAB|beat_spy": {
       "ticker": "ALAB",
       "class": "beat_spy",
-      "p_pool": 0.48,
+      "p_pool": 0.4497,
       "q": 0.5,
       "q_src": "drift0_relative",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0356,
+      "agreement": 0.8576,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.48
+        "gemini-neon@gemini-4-neon-medium": 0.48,
+        "claude-opus@claude-opus-5-5": 0.47,
+        "claude-sonnet@claude-sonnet-5-5": 0.4
       },
       "sigma_h": 0.24659,
       "sigma_rel": 0.24471,
@@ -3073,14 +3366,16 @@
     "2026-12-pilot|ALAB|tail_up": {
       "ticker": "ALAB",
       "class": "tail_up",
-      "p_pool": 0.16,
+      "p_pool": 0.117,
       "q": 0.11,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0294,
+      "agreement": 0.8822,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.16
+        "gemini-neon@gemini-4-neon-medium": 0.16,
+        "claude-opus@claude-opus-5-5": 0.11,
+        "claude-sonnet@claude-sonnet-5-5": 0.09
       },
       "sigma_h": 0.24659,
       "sigma_rel": 0.24471,
@@ -3089,14 +3384,16 @@
     "2026-12-pilot|ALAB|tail_dn": {
       "ticker": "ALAB",
       "class": "tail_dn",
-      "p_pool": 0.18,
+      "p_pool": 0.1766,
       "q": 0.18,
       "q_src": "options_digital",
-      "dispersion": 0.0,
-      "agreement": 1.0,
-      "n_rows": 1,
+      "dispersion": 0.0047,
+      "agreement": 0.9811,
+      "n_rows": 3,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.18
+        "gemini-neon@gemini-4-neon-medium": 0.18,
+        "claude-opus@claude-opus-5-5": 0.17,
+        "claude-sonnet@claude-sonnet-5-5": 0.18
       },
       "sigma_h": 0.24659,
       "sigma_rel": 0.24471,
@@ -3105,17 +3402,99 @@
     "2026-12-pilot|ALAB|pt_rev_up": {
       "ticker": "ALAB",
       "class": "pt_rev_up",
-      "p_pool": 0.28,
+      "p_pool": 0.2207,
       "q": 0.76,
+      "q_src": "pt_rev_rate_19m",
+      "dispersion": 0.0806,
+      "agreement": 0.6778,
+      "n_rows": 3,
+      "by_version": {
+        "gemini-neon@gemini-4-neon-medium": 0.28,
+        "claude-opus@claude-opus-5-5": 0.3,
+        "claude-sonnet@claude-sonnet-5-5": 0.12
+      },
+      "sigma_h": 0.24659,
+      "sigma_rel": 0.24471,
+      "earn_move": null
+    },
+    "2026-12-pilot|TXN|ret_up": {
+      "ticker": "TXN",
+      "class": "ret_up",
+      "p_pool": 0.56,
+      "q": 0.56,
+      "q_src": "options_digital",
+      "dispersion": 0.0,
+      "agreement": 1.0,
+      "n_rows": 1,
+      "by_version": {
+        "claude-opus@claude-opus-5-5": 0.56
+      },
+      "sigma_h": 0.12197,
+      "sigma_rel": 0.1049,
+      "earn_move": null
+    },
+    "2026-12-pilot|TXN|beat_spy": {
+      "ticker": "TXN",
+      "class": "beat_spy",
+      "p_pool": 0.5,
+      "q": 0.5,
+      "q_src": "drift0_relative",
+      "dispersion": 0.0,
+      "agreement": 1.0,
+      "n_rows": 1,
+      "by_version": {
+        "claude-opus@claude-opus-5-5": 0.5
+      },
+      "sigma_h": 0.12197,
+      "sigma_rel": 0.1049,
+      "earn_move": null
+    },
+    "2026-12-pilot|TXN|tail_up": {
+      "ticker": "TXN",
+      "class": "tail_up",
+      "p_pool": 0.17,
+      "q": 0.172,
+      "q_src": "options_digital",
+      "dispersion": 0.0,
+      "agreement": 1.0,
+      "n_rows": 1,
+      "by_version": {
+        "claude-opus@claude-opus-5-5": 0.17
+      },
+      "sigma_h": 0.12197,
+      "sigma_rel": 0.1049,
+      "earn_move": null
+    },
+    "2026-12-pilot|TXN|tail_dn": {
+      "ticker": "TXN",
+      "class": "tail_dn",
+      "p_pool": 0.14,
+      "q": 0.14,
+      "q_src": "options_digital",
+      "dispersion": 0.0,
+      "agreement": 1.0,
+      "n_rows": 1,
+      "by_version": {
+        "claude-opus@claude-opus-5-5": 0.14
+      },
+      "sigma_h": 0.12197,
+      "sigma_rel": 0.1049,
+      "earn_move": null
+    },
+    "2026-12-pilot|TXN|pt_rev_up": {
+      "ticker": "TXN",
+      "class": "pt_rev_up",
+      "p_pool": 0.58,
+      "q": 0.52,
       "q_src": "pt_rev_rate_19m",
       "dispersion": 0.0,
       "agreement": 1.0,
       "n_rows": 1,
       "by_version": {
-        "gemini-neon@gemini-4-neon-medium": 0.28
+        "claude-opus@claude-opus-5-5": 0.58
       },
-      "sigma_h": 0.24659,
-      "sigma_rel": 0.24471,
+      "sigma_h": 0.12197,
+      "sigma_rel": 0.1049,
       "earn_move": null
     }
   }

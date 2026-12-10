@@ -23,12 +23,14 @@ Claude Code runs the pipeline. You read files and explain. You do NOT collect da
 - Its answer is a set of leads, not a source. Check each item against the URL it cites or another independent source before writing it; drop what you cannot verify.
 - When agy is out of usage (quota error, one in the last hour, or the daily cap) the script sends the same prompt to `claude -p` (sonnet, WebSearch/WebFetch, 150/day) and says so in its first line (David, 2026-12-09). Never call `claude -p` yourself.
 - Exit 3 (busy, failed, timed out) or 4 (agy and the claude -p fallback both out of usage): carry on with web_search alone.
+- If the claude -p fallback's saved answer is only the quota/5-hour-limit text (no bullets), treat it as no leads and continue with web_search; do not re-call the same ticker until the quota resets.
 
 ## Answering a question
 1. Read `monthly_recommendations/current.json` (note `asof`, `positions`) and check `ops/logs/validation_report.md` for flags on the ticker.
 2. Universe: `raw_data/universe.json` "tickers". If the ticker is not there, say it is out of scope.
 3. Name check: `status.json` "company" or `raw_data/fundamentals/<T>.json` profile.name (SIMO = Silicon Motion; ST = Sensata; STM = STMicroelectronics).
 4. Pull facts from: `status.json` (price, analyst), `raw_data/fundamentals/<T>.json`, `raw_data/classical/<T>.json` (classical analysis, verdict, flags), `raw_data/graph.json` (suppliers, customers, competitors, partners; edge `what` may be empty).
+   Engine/model questions (which model answers the 5 forecast questions, what boost changes) -> `references/forecast-engine.md`.
 5. Reply short. Cite file + as-of date for each number. Missing -> "not in our data".
 6. Odd data -> report to David/Claude (ticker, file, field, value). Do not fix.
 
@@ -84,6 +86,8 @@ David explicitly wants depth over speed on one company — multiple search round
 - **Fact contamination from recall:** during long research, reasoning accumulates "remembered" facts that never appeared in any search result — wrong dates, invented items, half-remembered deal sizes. Every enrichment bullet must trace to a retrieved result in context; re-search or drop anything that exists only in memory.
 - **Contested attribution:** when sources attribute the same announcement to different companies, record `[UNRESOLVED]` with both attributions and sources; do not pick the side that fits the narrative.
 - **Unverifiable numbers:** market-reaction figures (intraday moves, % changes) that cannot be cross-checked against our data, and snippet numbers with an unclear referent, are excluded entirely rather than written with a caveat.
+- **Don't grep the Hermes profile for project facts:** `D:/Hermes/profiles/stocky/sessions/` and `cache/` hold full request dumps and delegation transcripts; a broad search there floods context and repeats yourself. Search the project tree and `ops/logs` for project facts, and quote only the specific line you need.
+- **Don't sum wave sizes to get the universe count:** `raw_data/universe_additions.json` top-level `tickers` is the live net list — retired names are removed from it while their admitting waves keep the records — so 30 base + 375 live additions = 405. Recomputing from wave entries double-counts every retirement. Cross-check against `len(universe["core"]) + len(universe["supply_chain"])`.
 
 ## Fleet & expansion operations (David-authorized)
 
@@ -95,6 +99,12 @@ David runs the enrichment fleet and universe waves through Stocky directly. Stan
 - **Lanes and models (2026-12-08):** tinsel-alpha was removed. Every agent job is UNPINNED. Cron model chain (2026-12-09, David): cron.model claude-haiku-5-5 (anthropic, David's Claude Code subscription) -> fallback_providers local gemma-4-12b-it-Q6_K -> solar-mini-4-5:free. Previously: primary local gemma-4-12b-it-Q6_K (llamacpp router, 127.0.0.1:18434, one request at a time; the router holds one model, so the default profile's Gemma and this Gemma swap in and out), fallback upstage/solar-mini-4-5:free via nous (free tier, heavily rate-limited; Hermes applies its 429/Retry-After cooldowns). Never pin a job: a pinned job loses the fallback chain. Every agent job has a pre-run gate script (`stocky_gate_lane.py` for lanes/probes, `stocky_gate_priority.py` for supervisor/validator) that admits one run at a time onto Gemma; lanes that find it busy skip the tick silently (`wakeAgent=false`), which is normal. Gate log: `cache/model_gate/gate.log`. First HTTP 429 in jobs.json = solar throttle onset; report counts, trim only when David says. Change the profile default with `hermes config set` (direct config.yaml edits are refused) and unset stale `model.base_url` when switching providers. Detail: `references/fleet-operations.md`.
 - **<5-minute rule:** a dive that appended in under 5 minutes is presumed cursory → independent re-validation (validator lane or a fresh subagent). Fast runs that appended nothing (already-enriched skips) are honest, not suspect. Measurement + correction format: `references/fleet-operations.md`; tagging rules: `references/signal-triage.md`.
 - **Viewer deliverables:** standalone single-file HTML (embedded data, no fetch) + SQLite DB in the vault `viewer/` folder; open it in the preview pane and QA the rendered output before reporting it works. Lanes never write the DB directly — importer batches only.
+
+### Growth gates (policy, not code)
+- Hard cap 1,000. Before applying a wave, check the count: at 800+ it becomes one-in-one-out; at 950+ no net adds without a same-wave retirement. `expand_universe.py` enforces only its own `--cap`/`--min-cap` — check these gates yourself.
+- Cadence: cron `expand` waves are 20 by default; boost sets `STOCKNET_WAVE=40` (`stocky_cron_boost.py`). Wednesday is Claude's weekly expansion task — don't stack a Stocky wave on it.
+- agy research is quota-guarded: a wave is skipped when the family's weekly agy usage is below the 30% floor (or under 10% in 5 hours) — those names wait for the next wave.
+- One wave at a time; manual Stocky waves stay ≤25 tickers, after a clean validator pass and the 14-day cooldown.
 
 ## Anomaly alerts
 Use `raw_data/intraday.json` and `status.json` for holdings in current.json. Report: ticker, move, as-of, why it might matter (graph.json links), what to check. Do not recommend trades beyond explaining the current plan.

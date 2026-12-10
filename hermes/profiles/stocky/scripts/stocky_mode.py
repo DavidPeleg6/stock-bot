@@ -59,8 +59,8 @@ MODES = {
         "expand_wave": 0,              # 0 = no extra Hermes expansion waves (Claude's weekly task still runs)
     },
     "boost": {
-        "max_parallel_jobs": 12,
-        "gate_max_active": 12,
+        "max_parallel_jobs": 6,        # 12 tripped the Anthropic account rate limit (429) on Haiku within 2 h (2026-12-10)
+        "gate_max_active": 6,
         "lane_wait_s": 180,
         "lanes_yield_to_priority": False,
         "dd_min_age_days": 2,
@@ -214,12 +214,32 @@ def limit_signals(since: float) -> list[str]:
             continue
         if r.get("error") and LIMIT_RX.search(str(r["error"])):
             errs += 1
-        elif primary and r.get("model") and r["model"] != primary:
-            fallbacks += 1
+        # (2026-12-10) no longer counting runs on a non-primary model: the primary changes between
+        # Haiku / Gemma / solar-mini and a run on a free fallback is not a usage limit. That rule dropped boost
+        # to normal by mistake at 11:03 on 2026-12-10.
     if errs:
         out.append(f"{errs} Hermes run(s) hit a rate/usage limit")
-    if fallbacks >= 2:
-        out.append(f"{fallbacks} Hermes runs fell back off {primary}")
+    # Hermes logs provider 429s here even when the run then succeeds on a fallback model (usage_audit has no error then).
+    # Our own account limits only: free-tier "at capacity upstream" 429s are not ours and do not count.
+    try:
+        with open(STOCKY / "logs" / "errors.log", "rb") as f:
+            f.seek(0, 2)
+            f.seek(max(0, f.tell() - 300_000))
+            elog = f.read().decode("utf-8", "replace").splitlines()[1:]
+    except FileNotFoundError:
+        elog = []
+    hits = 0
+    for ln in elog:
+        if "RateLimitError" not in ln or "not your API key" in ln:
+            continue
+        try:
+            ts = dt.datetime.strptime(ln[:19], "%Y-%m-%d %H:%M:%S").timestamp()
+        except ValueError:
+            continue
+        if ts >= cutoff and ("exceed your account" in ln or "provider=anthropic" in ln):
+            hits += 1
+    if hits >= 3:
+        out.append(f"{hits} Anthropic rate-limit errors (429) in Stocky's runs")
     return out
 
 
