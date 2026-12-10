@@ -53,6 +53,29 @@ def agy_leads(ticker: str, company: str) -> str:
             + (out or "(Hy4 returned nothing)"))
 
 
+def gemini_leads(ticker: str, company: str) -> str:
+    """Claude, 2026-12-10 (DP: use every pool): a second, independent set of leads from Gemini 4 Hydrogen via agy
+    (web search on), next to the Hy4 leads. Skipped quietly when agy is busy or out of usage."""
+    import subprocess
+    prompt = (f"{company} ({ticker}): search the web and list the material events of the last 90 days - news, press "
+              "releases, SEC filings, earnings date and guidance, deals, customers, suppliers, partners, product launches, "
+              "management changes, regulatory actions, analyst rating changes (firm + date). Give publisher, date and URL "
+              "for every item. Plain bullet list, no preamble.")
+    try:
+        r = subprocess.run([sys.executable, str(HERE / "stocky_gemini.py"), "--label", ticker, "--timeout", "300",
+                            "--prompt", prompt], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=420)
+        out, rc = (r.stdout or "").strip(), r.returncode
+    except Exception as exc:
+        out, rc = f"(agy step failed: {type(exc).__name__}: {exc})", 3
+    if rc != 0:
+        return f"\nGEMINI (agy) LEADS: none this run ({out.splitlines()[0][:160] if out else 'no output'})."
+    if len(out) > 12000:
+        out = out[:12000] + "\n...(truncated; full answer in the saved file named on the first line)"
+    return ("\nGEMINI (agy, web search) LEADS (fetched by the pre-run script; LEADS, not sources: verify each against "
+            "its URL before writing, drop what you cannot verify):\n" + out)
+
+
 def mode_settings() -> dict:
     """Boost/normal knobs (stocky_mode.py); any error means normal."""
     try:
@@ -81,6 +104,7 @@ def main() -> int:
     L.ledger({"event": "claim", "ticker": t, "owner": owner})
     print(P.context_block(picked, names.get(t, "")))
     print(agy_leads(t, names.get(t, "") or t))
+    print(gemini_leads(t, names.get(t, "") or t))
     print(f"\nWRITE STEP: put your bullets (one per line, starting '- [TAG]') in "
           f"D:/Hermes/profiles/stocky/cache/scratch/dd_{t}.md, then run:\n"
           f"  python \"{APPEND}\" --ticker {t} --owner {owner} --bullets "

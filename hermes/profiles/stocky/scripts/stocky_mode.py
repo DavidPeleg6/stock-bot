@@ -263,7 +263,15 @@ def auto_check(force: bool = False) -> list[str]:
             pass
     CHECK_STAMP.write_text(str(time.time()), encoding="utf-8")
     sig = limit_signals(float(flag.get("since_epoch") or 0))
-    if sig:
+    # DP 2026-12-10: "an agent that never sleeps ... choose models dynamically". A single pool at its limit
+    # (agy, claude -p, an engine forecaster slot, Anthropic 429s that Hermes routes to solar-mini/Hy4) only pauses
+    # that pool: each already cools down on its own. Boost drops only when Stocky's runs themselves fail on limits,
+    # i.e. the whole fallback chain is exhausted. Pool signals are logged for the watchdog / router.
+    fatal = [s for s in sig if "Hermes run(s) hit a rate/usage limit" in s and int(s.split()[0]) >= 3]
+    if sig and not fatal:
+        _log({"event": "pool_limited", "signals": sig})
+        return []
+    if fatal:
         set_mode("normal", set_by="auto", reason="usage limit: " + "; ".join(sig))
     return sig
 

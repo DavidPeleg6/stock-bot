@@ -33,7 +33,7 @@ LOCK = STATE.with_suffix(".lock")
 
 # (id, script relative to NET (None = not built yet), args, min hours between runs, timeout s, extra rule)
 QUEUE = [
-    ("pit_replay", "engine/boost/pit_replay.py", [], 24, 6 * 3600, None),
+    ("pit_replay", "engine/boost/pit_replay.py", [], 3, 3 * 3600, None),   # 40 Opus calls per run (shares DP Claude plan)
     ("distill", "engine/boost/distill.py", [], 24, 3 * 3600, None),
     ("red_team", "engine/boost/red_team.py", [], 24, 4 * 3600, None),
     ("filings_deep", "engine/boost/filings_deep.py", [], 12, 4 * 3600, None),

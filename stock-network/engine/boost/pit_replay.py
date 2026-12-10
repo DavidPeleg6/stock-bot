@@ -115,7 +115,7 @@ def load_rows():
     return [json.loads(x) for x in ROWS.read_text(encoding="utf-8").splitlines() if x.strip()] if ROWS.exists() else []
 
 
-def generate(months, n_names, slot_ids, samples, max_parallel):
+def generate(months, n_names, slot_ids, samples, max_parallel, max_calls=None):
     PIT_DIR.mkdir(parents=True, exist_ok=True)
     px = MI.prices()
     nb, names = PC.graph_neighbours()
@@ -141,6 +141,9 @@ def generate(months, n_names, slot_ids, samples, max_parallel):
                     if any((q["qid"], s["id"], k) not in done for q in qs):
                         jobs.append((m, t, qs, pr, s, k))
     print(f"[pit] {len(jobs)} calls pending over {months}", flush=True)
+    if max_calls and len(jobs) > max_calls:   # spread Opus use over many hourly ticks (it shares DP's Claude plan)
+        jobs = jobs[:max_calls]
+        print(f"[pit] this run: first {max_calls}", flush=True)
     stop = {"flag": False}
 
     def one(m, t, qs, pr, slot, k):
@@ -276,6 +279,7 @@ def main():
     ap.add_argument("--samples", type=int, default=1)
     ap.add_argument("--max-parallel", type=int, default=4)
     ap.add_argument("--score-only", action="store_true")
+    ap.add_argument("--max-calls", type=int, default=40, help="per run; the boost worker reruns it until done")
     a = ap.parse_args()
     if not a.score_only:
         cut = min(KNOWLEDGE_CUTOFF.values())
@@ -283,7 +287,7 @@ def main():
         bad = [m for m in months if PC.window(m)[0] < cut]
         if bad:
             sys.exit(f"refused (window starts before the earliest model cutoff {cut}): {bad}")
-        generate(months, a.names, a.slots, a.samples, a.max_parallel)
+        generate(months, a.names, a.slots, a.samples, a.max_parallel, a.max_calls)
     s = score()
     print(json.dumps({k: s[k] for k in ("n_resolved", "overall", "picker")}, indent=1, default=str)[:3000])
 
