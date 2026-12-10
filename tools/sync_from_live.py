@@ -54,6 +54,7 @@ def sanitize_hermes_config(src, dst):
     text = re.sub(r"(password_hash:\s*).+", r"\1<bcrypt hash from `hermes dashboard set-password` or leave blank>", text)
     text = re.sub(r"(\bsecret:\s*).+", r"\1<random string, e.g. python -c \"import secrets;print(secrets.token_hex(32))\">", text)
     text = re.sub(r"(username:\s*).+", r"\1<your-dashboard-user>", text)
+    text = re.sub(r"(\bapi_key:\s*).+", r"\1<your local server key>", text)   # llama.cpp key (2026-12-10)
     text = re.sub(r"(public_url:\s*).+", r"\1https://<your-machine>.<your-tailnet>.ts.net", text)
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text("# Sanitized copy of the live stocky profile config.yaml. Fill the <...> values.\n" + text, encoding="utf-8")
