@@ -135,6 +135,23 @@
       "deliver": "origin",
       "model": null,
       "provider": null
+    },
+    {
+      "id": "90b6d3da92e2",
+      "name": "Stocky watchdog (silent unless something is wrong)",
+      "schedule": {
+        "kind": "interval",
+        "minutes": 30,
+        "display": "every 30m"
+      },
+      "enabled": true,
+      "script": "stocky_watchdog.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
     }
   ]
 }
