@@ -35,3 +35,16 @@ The stock-network recommender in `stock-network/` is owned and run by Claude Cod
   Every Stocky job, the agy wrapper, the model gate and `engine/llm_client.py` read it through `stocky_mode.settings()`; any read error means normal.
 - DP switches it with one word to Stocky (`boost` / `normal`, or `/boost` `/normal` `/mode`) or in the Claude project chat (Claude runs the same command).
 - Boost drops back to normal by itself on any usage-limit signal (`stocky_mode.auto_check`). Do not edit mode.json or `cron.max_parallel_jobs` by hand.
+
+## Capacity router: AUTO mode (Claude, 2026-12-10; DP asked: "never sleeps, no manual switching, max every quota")
+- Four pools, read live by `python D:/Hermes/profiles/stocky/scripts/stocky_pools.py` (status in `D:/Hermes/profiles/stocky/cache/pools/status.json`):
+  claude (DP's Claude Code plan: 5 h + weekly %), agy_gemini and agy_claude (Antigravity's two buckets, `agy usage`),
+  nous (Nous Portal Hermes Plus day/week/month gauges; included usage only, free or >= 50%-off models only), gemma (local llama.cpp).
+- The governor (`D:/Hermes/scripts/stocky_governor.py`, main-profile Hermes job every 5 min, also runs the watchdog) writes
+  `cache/pools/governor.json`: per-pool lane caps, total parallel (<= 12), re-dive interval, router slots, cron model. Mode `auto` is the default;
+  `boost` / `normal` stay as overrides (`stocky_mode.py auto|boost|normal`). Do not edit governor.json, mode.json or cron.* in config.yaml by hand.
+- Lanes are pinned by pool: lanes 2-40 Claude Haiku (`stocky_lane_pre_claude.py`), the rest Nous Hy4 (`stocky_lane_pre_nous.py`).
+  Single-shot model calls go through `stocky_router.py` (classes research / reasoning / bulk / no_tools); `stocky_agy.py` is now a router wrapper.
+- engine/llm_client.py: a claude_cli slot with tools runs inside agy (same Claude model, agy's bucket) while DP's Claude plan is over its weekly pace;
+  no_tools (point-in-time) slots never move. Limit errors are reported to the pools (`cache/pools/signals.jsonl`).
+

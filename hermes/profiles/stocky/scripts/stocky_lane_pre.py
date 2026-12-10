@@ -31,26 +31,27 @@ def gate_admits(kind: str = "lane") -> bool:
 
 
 def agy_leads(ticker: str, company: str) -> str:
-    """David (2026-12-10): Tencent Hy4 on Nous replaces agy. Run it here, in code, so a small
-        local model can't skip it; stocky_agy.py calls the Nous inference endpoint directly."""
+    """Routed leads (Claude, 2026-12-10): stocky_router.py class "research" picks the pool with room in quality order
+    (agy Claude Sonnet with web search > claude -p sonnet > Nous Hy4 > Gemma). Gemini (agy) is excluded here because
+    gemini_leads() below already asks it, so the two lead sets come from different models."""
     import subprocess
-    prompt = (f"{company} ({ticker}): list the material events of the last 90 days - news, press releases, "
-              "SEC filings, earnings date and guidance, deals, customers, suppliers, partners, product launches, "
-              "management changes, regulatory actions, analyst rating changes (firm + date). Give publisher, "
-              "date and URL for every item. Plain bullet list, no preamble.")
+    prompt = (f"{company} ({ticker}): search the web and list the material events of the last 90 days - news, press "
+              "releases, SEC filings, earnings date and guidance, deals, customers, suppliers, partners, product launches, "
+              "management changes, regulatory actions, analyst rating changes (firm + date). Give publisher, date and URL "
+              "for every item. Plain bullet list, no preamble.")
     try:
-        r = subprocess.run([sys.executable, str(HERE / "stocky_agy.py"), "--label", ticker, "--timeout", "300",
-                            "--prompt", prompt], capture_output=True, text=True, encoding="utf-8",
-                           errors="replace", timeout=420)
+        r = subprocess.run([sys.executable, str(HERE / "stocky_router.py"), "run", "--class", "research", "--exclude",
+                            "agy_gemini", "--label", ticker, "--timeout", "300", "--prompt", prompt],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
         out = (r.stdout or "").strip()
     except Exception as exc:
-        out = f"(Hy4 step failed: {type(exc).__name__}: {exc})"
+        out = f"(router step failed: {type(exc).__name__}: {exc})"
     if len(out) > 12000:
         out = out[:12000] + "\n...(truncated; full answer in the saved file named on the first line)"
-    return ("\nHY4 LEADS (already fetched for you by the pre-run script via Tencent Hy4 on Nous; "
-            "these are LEADS, not sources: verify each against its URL or an independent source "
-            "before writing, drop what you cannot verify):\n"
-            + (out or "(Hy4 returned nothing)"))
+    return ("\nROUTED LEADS (fetched by the pre-run script; the first line names the model and pool that answered. "
+            "A Nous or Gemma answer had no web search. LEADS, not sources: verify each against its URL or an "
+            "independent source before writing, drop what you cannot verify):\n"
+            + (out or "(the router returned nothing)"))
 
 
 def gemini_leads(ticker: str, company: str) -> str:
@@ -111,8 +112,8 @@ def main() -> int:
           f"\"D:/Hermes/profiles/stocky/cache/scratch/dd_{t}.md\"\n"
           f"It lints, drops near-duplicates of existing note text and appends at EOF. Exit 2 = fix the "
           f"listed bullets and re-run; exit 3 = stop without writing.")
-    if ms.get("mode") == "boost":
-        print(f"\nMODE: BOOST (David's switch; tokens are not the constraint). The {ms['dd_min_age_days']}-day rule "
+    if ms.get("mode") == "boost" or int(ms.get("lane_agy_followups", 2)) > 2:
+        print(f"\nMODE: {str(ms.get('mode')).upper()} (spare capacity right now). The {ms['dd_min_age_days']}-day rule "
               f"applies instead of 7 days, and you may run up to {ms['lane_agy_followups']} follow-up agy calls "
               "(this overrides 'up to 2' in the prompt). Be exhaustive: chase every customer, supplier, order, "
               "guidance and dated-catalyst thread; facts that would move a 1-month forecast matter most. "

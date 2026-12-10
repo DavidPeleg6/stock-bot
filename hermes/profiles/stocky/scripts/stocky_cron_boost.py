@@ -43,6 +43,11 @@ QUEUE = [
 ]
 
 
+# which pool each task spends (governor gate): claude = DP's Claude plan, agy = Antigravity Gemini, local = no LLM quota
+TASK_POOL = {"pit_replay": "claude", "red_team": "claude", "filings_deep": "claude", "new_question_types": "claude",
+             "distill": "local", "link_refresh": "agy", "expand_wave": "agy"}
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # cp1252 consoles choke on the emoji header
@@ -53,8 +58,12 @@ def main():
         ms = mode["settings"]()
     except Exception:
         return  # fail frugal: silent
-    if ms.get("mode") != "boost":
-        return  # normal mode: silent, no work
+    # Claude, 2026-12-10: in AUTO the governor decides which kinds of background task have a pool with room
+    # (ms["boost_worker"]: claude_tasks = Opus/Sonnet on DP's Claude plan, agy_tasks = Gemini research); BOOST runs
+    # whatever its pools allow too; NORMAL stays silent.
+    bw = ms.get("boost_worker") or ({"claude_tasks": True, "agy_tasks": True} if ms.get("mode") == "boost" else {})
+    if ms.get("mode") == "normal" or not any(bw.values()):
+        return  # nothing has room (or normal mode): silent, no work
     STATE.parent.mkdir(parents=True, exist_ok=True)
     try:
         fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
@@ -73,11 +82,14 @@ def main():
                 continue
             if rule == "not_wednesday" and dt.date.today().weekday() == 2:
                 continue
+            kind = TASK_POOL.get(tid, "local")
+            if kind == "claude" and not bw.get("claude_tasks") or kind == "agy" and not bw.get("agy_tasks"):
+                continue   # its pool has no room right now (governor)
             prev = st.get(tid, {})
             wait = every_h * 3600 if prev.get("rc", 0) == 0 else RETRY_FAILED_S
             if now - prev.get("last", 0) < wait:
                 continue
-            env = dict(os.environ, STOCKNET_WAVE=str(ms.get("expand_wave") or 20), STOCKY_MODE="boost")
+            env = dict(os.environ, STOCKNET_WAVE=str(ms.get("expand_wave") or 20), STOCKY_MODE=str(ms.get("mode")))
             t0 = time.time()
             try:
                 r = subprocess.run([PY, str(NET / script), *args], cwd=str(NET), env=env,

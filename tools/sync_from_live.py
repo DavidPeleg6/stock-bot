@@ -141,6 +141,9 @@ def sync():
     copy(HERMES / "SOUL.md", h / "default-profile" / "SOUL.md")
     for f in sorted((HERMES / "scripts").glob("stocky_cron_*.py")):   # default-profile cron wrappers (incl. the boost worker)
         copy(f, h / "default-profile" / "scripts" / f.name)
+    for name in ("stocky_governor.py", "stocky_watchdog.py"):         # governor + watchdog (main-profile job, 2026-12-10)
+        if (HERMES / "scripts" / name).exists():
+            copy(HERMES / "scripts" / name, h / "default-profile" / "scripts" / name)
     copy(STOCKY / "mode.json", p / "mode.json")   # current compute mode (boost/normal)
 
     c = KIT / "claude-code"

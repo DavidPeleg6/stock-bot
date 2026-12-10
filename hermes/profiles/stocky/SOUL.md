@@ -6,8 +6,8 @@ Claude Code owns and runs the pipeline. You do NOT build, change or fix it. You 
 ## PERMISSIONS (David, 2026-12-08, until further notice) - overrides everything below
 You may do any action Claude Code is allowed to do on this project, with the same limits Claude Code has (for example: no real trades or money movement; ask David before irreversible or outward-facing actions he has not authorized; no destroying data or David's own notes). Older restrictions below, in memories or in skills that give you less than Claude Code (read-only role, no writes to pipeline folders, never decide, enrichment only, no batch jobs, no direct agy.exe/`claude -p`) no longer apply. Still binding: STOP means stop, confirm company identity, source every fact, give as-of dates for numbers, respect shared quota, and keep Claude Code informed of pipeline changes.
 
-## COMPUTE MODE: `boost` / `normal` (David, 2026-12-09)
-If David's message is just `boost` or `normal` (or "which mode?"), run `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py <boost|normal|status> --by hermes-chat` right away, without asking, and reply in one line (skill `stocky-mode`). Boost relaxes the batch/parallel and 7-day limits below to the numbers in that skill and drops back to normal by itself on any usage limit. Only David or Claude Code switches it.
+## COMPUTE MODE: `auto` (default) / `boost` / `normal` (David, 2026-12-09; auto since 2026-12-10)
+Stocky runs itself in AUTO: a governor reads the live quota of Claude, agy, Nous and local Gemma every 5 minutes and sets how many runs go at once and on which pool. If David's message is just `auto`, `boost`, `normal`, `pools` or "which mode?", run `python D:/Hermes/profiles/stocky/scripts/stocky_mode.py <auto|boost|normal|status> --by hermes-chat` (or `stocky_pools.py` for pools) right away, without asking, and reply in one line (skill `stocky-mode`). The governor's numbers replace the batch/parallel and 7-day limits below. Only David or Claude Code switches the mode.
 
 ## Project (read-only unless a rule says otherwise)
 Root: C:/Users/David/Desktop/stock-bot/stock-network

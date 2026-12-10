@@ -25,7 +25,7 @@ too early starves the rest of the window. For each window we compute where usage
 even across the window (elapsed fraction x cap), plus a small lead; `room` is that target minus actual use.
   short windows (5 h, day): use-it-or-lose-it, target = cap
   long windows (week, month): target = min(cap, elapsed x cap + LEAD)
-Pool state from the tightest window: plenty (room >= 0.10), ok (room > 0), conserve (over pace on a long window),
+Pool state from the tightest window: plenty (room >= 0.04), ok (room > 0), conserve (over pace on a long window),
 out (short window spent, or a limit error in the last LIMIT_FRESH_S), down (cannot reach it).
 """
 from __future__ import annotations
@@ -117,13 +117,20 @@ def classify(windows, limit_hit=None):
     if tight["room"] <= 0:
         return "conserve", (f"{tight['name']} {tight['used']:.0%} used vs {tight['target']:.0%} pace target, "
                             f"resets {tight['resets_at']}")
-    if tight["room"] < 0.10:
+    if tight["room"] < 0.04:
         return "ok", f"{tight['name']} {tight['used']:.0%} used, {tight['room']:.0%} room to pace"
     return "plenty", f"{tight['name']} {tight['used']:.0%} used, {tight['room']:.0%} room to pace"
 
 
 def recent_signal(pool):
     """A limit error the router or engine reported for this pool in the last LIMIT_FRESH_S."""
+    if pool == "agy_gemini":   # stocky_gemini.py marks agy out this way (pauses agy for an hour)
+        try:
+            f = STOCKY / "cache" / "agy" / "agy_out_of_usage"
+            if time.time() - f.stat().st_mtime < 3600:
+                return "stocky_gemini.py: agy out of usage " + f.read_text(encoding="utf-8", errors="replace")[:120]
+        except (FileNotFoundError, OSError):
+            pass
     try:
         with open(SIGNALS, "rb") as f:
             f.seek(0, 2)

@@ -244,6 +244,55 @@ def _run_agy(prompt, slot, tag, attempt, timeout):
     return out, rc, raw, slot["model"]
 
 
+# ------------------------------------------------------------------ Stocky pools (Claude, 2026-12-10, DP: route work by quota)
+STOCKY_POOLS = Path(r"D:\Hermes\profiles\stocky\scripts\stocky_pools.py")
+# claude -p alias -> the same model inside agy (Antigravity's separate Claude bucket, also has web search)
+AGY_EQUIV = {"opus": "claude-opus-5-5-high", "sonnet": "claude-sonnet-5-5-medium", "haiku": "claude-sonnet-5-5-low"}
+_pool_cache = {"t": 0, "lib": None}
+
+
+def _pools_lib():
+    if time.time() - _pool_cache["t"] > 60:
+        try:
+            import runpy
+            _pool_cache["lib"] = runpy.run_path(str(STOCKY_POOLS), run_name="stocky_pools_lib")
+        except Exception:
+            _pool_cache["lib"] = None
+        _pool_cache["t"] = time.time()
+    return _pool_cache["lib"]
+
+
+def pool_state(pool):
+    lib = _pools_lib()
+    try:
+        return lib["state_of"](pool, max_age_s=6 * 3600) if lib else "unknown"
+    except Exception:
+        return "unknown"
+
+
+def _claude_via_agy(slot):
+    """A claude_cli slot runs inside agy (same Claude model) when DP's Claude subscription is over its weekly pace
+    or out, and agy's Claude bucket has room. Point-in-time (no_tools) slots never move: agy always has tools."""
+    if slot.get("kind") != "claude_cli" or slot.get("no_tools"):
+        return None
+    alias = str(slot.get("model", "")).lower()
+    target = next((v for k, v in AGY_EQUIV.items() if k in alias), None)
+    if not target or pool_state("claude") not in ("conserve", "out"):
+        return None
+    return target if pool_state("agy_claude") in ("plenty", "ok") else None
+
+
+def _report_limit(slot, text):
+    lib = _pools_lib()
+    pool = "claude" if slot.get("kind") == "claude_cli" else (
+        "agy_claude" if str(slot.get("model", "")).startswith("claude") else "agy_gemini")
+    try:
+        if lib:
+            lib["report_limit"](pool, f"engine slot {slot['id']}: {(text or '')[:200]}")
+    except Exception:
+        pass
+
+
 def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
     """-> (obj | None, info). info: slot, model (resolved id), attempts, raw_files, ok, seconds, capped."""
     info = {"slot": slot["id"], "model": None, "attempts": 0, "raw_files": [], "ok": False, "seconds": 0, "capped": False}
@@ -255,7 +304,11 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
             return None, info
         info["attempts"] += 1
         t0 = time.time()
-        if slot["kind"] == "claude_cli":
+        via = _claude_via_agy(slot)
+        if via:
+            info["via"] = f"agy:{via}"
+            text, rc, raw, mid = _run_agy(prompt, {**slot, "model": via}, tag, attempt, timeout)
+        elif slot["kind"] == "claude_cli":
             text, rc, raw, mid = _run_claude(prompt, slot, tag, attempt, timeout)
         elif slot["kind"] == "agy":
             text, rc, raw, mid = _run_agy(prompt, slot, tag, attempt, timeout)
@@ -269,6 +322,7 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
         limit_hit = obj is None and bool(LIMIT_RX.search((text or "")[:600]))
         _bump(slot["id"], obj is not None, dt, limit_hit)
         if limit_hit:   # stop hammering: the slot pauses for COOLDOWN_S (other slots keep going); generate resumes later
+            _report_limit({**slot, "model": via or slot.get("model"), "kind": "agy" if via else slot["kind"]}, text)
             _cooldown_path(slot["id"]).write_text(f"{datetime.now().isoformat(timespec='seconds')} {(text or '')[:200]}", encoding="utf-8")
             print(f"[llm:{slot['id']}:{tag}] usage limit hit; slot paused {COOLDOWN_S // 60} min: {(text or '')[:120]}", flush=True)
             info["capped"] = True

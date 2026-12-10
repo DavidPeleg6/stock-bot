@@ -182,7 +182,7 @@ fallback_providers:
 cron:
   model: claude-haiku-5-5
   model_provider: anthropic
-  max_parallel_jobs: 12
+  max_parallel_jobs: 14
 delegation:
   max_concurrent_children: 1
 model_overrides:
@@ -205,6 +205,12 @@ quick_commands:
   mode:
     type: exec
     command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py status
+  auto:
+    type: exec
+    command: python D:/Hermes/profiles/stocky/scripts/stocky_mode.py auto --by hermes-slash
+  pools:
+    type: exec
+    command: python D:/Hermes/profiles/stocky/scripts/stocky_pools.py --cached
 web:
   backend: nous
 image_gen:

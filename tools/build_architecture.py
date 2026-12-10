@@ -563,58 +563,70 @@ difference counts, and every answer is scored when the month ends, so a better m
 
 
 def mode_html():
-    """Compute mode section (boost / normal, DP 2026-12-09), generated from the live stocky_mode.py and mode.json."""
-    import runpy
+    """Capacity router section (Claude, 2026-12-10): pools, governor, router, overrides. Generated from the live
+    stocky_pools status, the governor decision and stocky_mode.py."""
+    import runpy, os
     try:
         m = runpy.run_path(r"D:\Hermes\profiles\stocky\scripts\stocky_mode.py", run_name="stocky_mode_lib")
-        modes, flag = m["MODES"], m["_read_flag"]()
+        flag = m["_read_flag"]()
+        st = json.load(open(r"D:\Hermes\profiles\stocky\cache\pools\status.json", encoding="utf-8"))
+        gov = json.load(open(r"D:\Hermes\profiles\stocky\cache\pools\governor.json", encoding="utf-8"))
+        R = runpy.run_path(r"D:\Hermes\profiles\stocky\scripts\stocky_router.py", run_name="stocky_router_lib")
     except Exception:
         return ""
-    n, b = modes["normal"], modes["boost"]
-    rows = [("Stocky jobs at once (Hermes pool)", "max_parallel_jobs"), ("Agent runs admitted by the model gate", "gate_max_active"),
-            ("Deep-dive rule: skip a name dived in the last N days", "dd_min_age_days"), ("Follow-up agy calls per dive", "lane_agy_followups"),
-            ("Validator sections per run", "validator_max_per_run"), ("agy calls per day", "agy_daily_cap"),
-            ("Busy agy slot: wait, or send the prompt to claude -p", "agy_busy_to_claude"), ("claude -p fallback calls per day", "claude_p_daily_cap"),
-            ("Forecast samples per model slot", "forecast_samples_per_slot"), ("Forecast calls in parallel per slot", "forecast_max_parallel"),
-            ("Forecaster daily caps", "forecast_cap_mult"), ("Extra expansion wave (names, daily except Wed)", "expand_wave")]
-    def fmt(k, v):
-        if k == "agy_busy_to_claude":
-            return "claude -p" if v else "wait"
-        if k == "forecast_cap_mult":
-            return f"x{v}"
-        if v is None:
-            return "2 (config)" if k == "forecast_samples_per_slot" else "config"
-        if k == "expand_wave" and not v:
-            return "off"
-        return f"{v:,}" if isinstance(v, int) else str(v)
-    tr = "".join(f"<tr><td>{E(lbl)}</td><td>{E(fmt(k, n[k]))}</td><td>{E(fmt(k, b[k]))}</td></tr>" for lbl, k in rows)
-    queue = [("PIT replay", "Opus re-forecasts past months with no tools and a point-in-time dossier (prices, analyst targets, earnings history and link types dated before the window). Only months that start after the model's training cutoff (June 2026) are allowed, so it cannot remember outcomes. Scored against the market q and as a stock picker. Output: raw_data/forecasts/pit/, separate from the live ledger."),
-             ("Distillation", "A gradient-boosted model learns to reproduce Opus's forecasts from cheap point-in-time features. It stays a shadow until it beats the market q out of sample (300+ resolved questions, 90% interval above zero); then normal mode can use it for almost no tokens."),
-             ("Red team", "Opus, with web search, builds the strongest case that each pick lags SPY this month, with kill triggers and a probability that is scored at month end. Evidence only: the plan never changes because of it."),
-             ("Filings, deep", "Year-over-year 10-K sentence diffs (customers, suppliers, risks, capacity) cut out in code and summarised by Sonnet, plus the latest earnings-call transcript read with web search. New links go to a candidates file for the graph jobs to verify."),
-             ("New question types", "Sonnet proposes new yes/no question types in a small checkable format; code tests each on past months for learnable structure before Claude would ever add one to the live ledger."),
-             ("Link refresh", "Wide supply-chain link discovery (discover_links, 80 names, short cooldown)."),
-             ("Expansion wave", "A 40-name graph-driven wave toward 1,000 companies, not on Wednesdays (Claude's weekly task runs then).")]
-    import os
-    built = {"Link refresh": True, "Expansion wave": True}
-    for lbl, f in (("PIT replay", "pit_replay"), ("Distillation", "distill"), ("Red team", "red_team"),
-                   ("Filings, deep", "filings_deep"), ("New question types", "question_types")):
-        built[lbl] = os.path.exists(rf"C:\Users\David\Desktop\stock-bot\stock-network\engine\boost\{f}.py")
-    ql = "".join(f"<li><b>{i}. {E(a)}</b>{E(t)}{'' if built.get(a) else ' <i>(queued, not built yet)</i>'}</li>"
-                 for i, (a, t) in enumerate(queue, 1))
-    since = f" since {E(str(flag.get('since')))}" if flag.get("since") else ""
-    return f"""<style>.bq{{list-style:none;padding:0;margin:8px 0}}.bq li{{padding:8px 0;border-bottom:1px solid var(--trace);color:#C9D6E6;font-size:14px}}.bq b{{display:block;color:var(--ink);margin-bottom:2px}}.bq i{{color:var(--fog)}}</style>
-<section class="v6" id="mode"><p class="kick">Compute mode, added 2026-12-09. Now: {E(flag['mode'].upper())}{since}</p>
-<h2>Two words: <code>boost</code> and <code>normal</code></h2>
-<p class="lede">David switches the whole fleet with one word, typed to Stocky in the Hermes app (or <code>/boost</code>, <code>/normal</code>, <code>/mode</code>)
-or in the Claude project chat. Normal is the frugal setup: plain-code pre-steps, the 7-day rule, one model run at a time and capped fallbacks.
-Boost spends tokens freely. It falls back to normal by itself the moment any usage limit shows up: agy out of usage, a claude -p limit,
-an engine forecaster cooldown, or Hermes runs hitting a 429 or falling off Claude Haiku.</p>
-<div class="two"><div><h3>What changes</h3><table class="num"><thead><tr><th>Knob</th><th>Normal</th><th>Boost</th></tr></thead><tbody>{tr}</tbody></table></div>
-<div><h3>Where boost compute goes, in order</h3><ol class="bq">{ql}</ol>
-<p class="lede" style="margin-top:14px">The hourly Boost worker runs one due item per tick and is silent in normal mode. Research lanes, forecast samples and the
-model gate are boosted inside their own jobs. One flag file, <code>D:/Hermes/profiles/stocky/mode.json</code>, written only by
-<code>python D:/Hermes/profiles/stocky/scripts/stocky_mode.py boost|normal|status</code>; every job reads it, and a read error means normal.</p></div></div>
+    how = {"claude": ("DP's Claude Code plan: claude -p, and Hermes' anthropic provider (Haiku lanes). 15% of the week is kept for DP.",
+                      "hermes usage --provider anthropic (Anthropic's OAuth usage endpoint)"),
+           "agy_gemini": ("Antigravity, Gemini bucket: Gemini 4 Hydrogen / Neon with web search.", "agy usage"),
+           "agy_claude": ("Antigravity, Claude + GPT bucket: Claude Sonnet / Opus 5.5 inside agy, with web search. About 1% of its week per research call.", "agy usage"),
+           "nous": ("Nous Portal, Hermes Plus: included usage only, never paid credits. Free or 50%-off models only (Hy4 80% off first, solar as failover).",
+                    "Portal /api/oauth/account usage gauges; /v1/models for live discounts"),
+           "gemma": ("Local Gemma 4 12B on llama.cpp: one slot, free, slow, no web search.", "llama.cpp /health and /slots, nvidia-smi")}
+    color = {"plenty": "#4FC0B6", "ok": "#9BD37A", "conserve": "#E8B04A", "busy": "#E8B04A", "out": "#E26D5C", "down": "#E26D5C"}
+    rows = []
+    for k, pl in st.get("pools", {}).items():
+        what, src = how.get(k, (pl.get("label", k), pl.get("source", "")))
+        ws = "<br>".join(f"{E(w['name'])}: {w['used']:.0%} used, pace {w['target']:.0%}" + (f", resets {E(str(w['resets_at'])[5:16].replace('T', ' '))}" if w.get('resets_at') else "")
+                         for w in pl.get("windows", [])) or E(pl.get("why", ""))
+        s = pl.get("state", "?")
+        rows.append(f"<tr><td><b>{E(k)}</b></td><td>{E(what)}</td><td><code>{E(src)}</code></td>"
+                    f"<td><b style='color:{color.get(s, '#C9D6E6')}'>{E(s.upper())}</b></td><td>{ws}</td></tr>")
+    deals = ", ".join(f"{E(d['id'])} ({'free' if d['free'] else '-' + format(d['discount'], '.0%')})"
+                      for d in st.get("pools", {}).get("nous", {}).get("deals", [])[:6])
+    cls = "".join(f"<li><b>{E(c)}</b>{' &gt; '.join(E(b) for b, _ in v)}</li>" for c, v in R["CLASSES"].items())
+    caps = gov.get("lane_caps", {})
+    queue = [("PIT replay", "Opus re-forecasts past months with no tools and a point-in-time dossier. Only months after the model's training cutoff. Runs when Claude has room."),
+             ("Distillation", "A gradient-boosted model learns to reproduce Opus's forecasts from cheap features; shadow until it beats the market q out of sample."),
+             ("Red team", "Opus with web search argues each pick lags SPY this month; scored at month end, never changes the plan."),
+             ("Filings, deep", "10-K sentence diffs and earnings-call transcripts summarised by Sonnet."),
+             ("New question types", "Sonnet proposes new forecast question types; code tests them on past months."),
+             ("Link refresh", "Wide supply-chain link discovery (agy)."),
+             ("Expansion wave", "A 40-name graph-driven wave toward 1,000 companies, not on Wednesdays (agy).")]
+    ql = "".join(f"<li><b>{i}. {E(a)}</b>{E(b)}</li>" for i, (a, b) in enumerate(queue, 1))
+    return f"""<style>.bq{{list-style:none;padding:0;margin:8px 0}}.bq li{{padding:8px 0;border-bottom:1px solid var(--trace);color:#C9D6E6;font-size:14px}}.bq b{{display:block;color:var(--ink);margin-bottom:2px}}.pt td{{vertical-align:top;font-size:13px}}</style>
+<section class="v6" id="mode"><p class="kick">Capacity router, added 2026-12-10. Mode now: {E(flag['mode'].upper())}. Governor {E(str(gov.get('decided_at', ''))[11:16])}: {E(gov.get('summary', ''))}</p>
+<h2>Four quotas, one governor: Stocky never sleeps</h2>
+<p class="lede">Stocky can spend four separate quotas: DP's Claude Code plan, the two Antigravity buckets (Gemini, and Claude/GPT),
+the Nous Portal Plus plan, and the local Gemma model. Every 5 minutes a governor reads each one's live usage and paces it:
+a window should be used in step with the time elapsed, so nothing is left over at reset and nothing runs dry early.
+From that it sets how many deep-dives run at once on each pool (up to 12), which model the supervisor uses, and how often
+names are re-researched, so spare capacity always has work. Single model calls go through a router that tries the best
+model whose pool has room and fails over by itself when one hits a limit. DP does not switch anything; <code>auto</code> is the default.</p>
+<table class="num pt"><thead><tr><th>Pool</th><th>What it is</th><th>How it is read</th><th>Now</th><th>Windows</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
+<p class="stat">Nous deals right now: {deals or 'none'}. Lanes at once now: Claude {caps.get('claude', '?')}, Nous {caps.get('nous', '?')} (total {gov.get('total', '?')}); re-dive every {gov.get('settings', {}).get('dd_min_age_days', '?')} days.</p>
+<div class="two"><div><h3>How a run finds its model</h3><ol class="bq">
+<li><b>1. Lanes are split by pool</b>Lanes 2-40 run on Claude Haiku, the other 60 on the best Nous deal (Hy4). The model gate admits a lane only while its pool is under the governor's cap.</li>
+<li><b>2. Caps follow the pace</b>Claude: plenty 4, ok 2, over its weekly pace 0. Nous: plenty 12, ok 8, over pace 2. A limit error marks the pool out at once.</li>
+<li><b>3. Work never runs out</b>When the 7-day rule leaves too few names for the open slots, the re-dive interval drops to 5, 3, 2, then 1 day.</li>
+<li><b>4. Research leads use the router</b>Every dive gets Gemini leads (agy) and a second set from the router, in this order by room:</li></ol>
+<ul class="bq">{cls}</ul>
+<p class="lede">The engine's Claude forecasters move into agy (same Claude model) while DP's Claude plan is over its weekly pace; point-in-time replays never move (agy always has tools).</p></div>
+<div><h3>Three words, as overrides</h3><ol class="bq">
+<li><b>auto</b>The default. The governor decides everything above.</li>
+<li><b>boost</b>12 at once now; Claude lanes up to 6 unless Claude is over pace (1) or out (0). Ends on auto/normal, at its --until time, or if Stocky's own runs keep failing.</li>
+<li><b>normal</b>The old frugal setup: one run at a time, 7-day rule.</li></ol>
+<p class="lede">Typed to Stocky (<code>/auto</code> <code>/boost</code> <code>/normal</code> <code>/mode</code> <code>/pools</code>) or in the Claude project chat.
+Background tasks run when their pool has room, one per hour:</p><ol class="bq">{ql}</ol></div></div>
+<p class="stat">Files: D:/Hermes/profiles/stocky/scripts/stocky_pools.py, stocky_router.py, stocky_mode.py, stocky_model_gate.py; D:/Hermes/scripts/stocky_governor.py (main-profile job, every 5 min, runs the watchdog every 30 min). State: D:/Hermes/profiles/stocky/cache/pools/.</p>
 </section>
 """
 

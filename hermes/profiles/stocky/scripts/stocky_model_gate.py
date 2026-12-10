@@ -77,11 +77,57 @@ class FileLock:
             pass
 
 
-def agent_job_ids():
+PROVIDER_POOL = {"anthropic": "claude", "nous": "nous", "llamacpp": "gemma", "custom": "gemma"}
+
+
+def cron_provider():
+    import re
+    txt = (STOCKY / "config.yaml").read_text(encoding="utf-8")
+    m = re.search(r"(?m)^cron:\n((?:[ \t]+.*\n)+)", txt)
+    k = re.search(r"(?m)^[ \t]+model_provider:[ \t]*(\S+)", m.group(1)) if m else None
+    return k.group(1) if k else "anthropic"
+
+
+def job_pools():
+    """Every agent job id -> the pool its model runs on (pinned provider, else the profile's cron provider).
+    Claude, 2026-12-10: lanes are pinned per pool (lanes 2-40 Claude Haiku, the rest Nous) and the governor caps
+    each pool (cache/pools/governor.json lane_caps)."""
     jobs = json.loads((STOCKY / "cron" / "jobs.json").read_text(encoding="utf-8"))["jobs"]
-    # Only unpinned agent jobs use the local model; a job pinned to a cloud model never touches the slot.
-    pinned = lambda j: any(isinstance(j.get(k), str) and j[k].strip() for k in ("model", "provider", "base_url"))
-    return {j["id"] for j in jobs if not j.get("no_agent") and not pinned(j)}
+    default = PROVIDER_POOL.get(cron_provider(), "claude")
+    out = {}
+    for j in jobs:
+        if j.get("no_agent"):
+            continue
+        prov = (j.get("provider") or "").strip()
+        out[j["id"]] = PROVIDER_POOL.get(prov, default) if prov else default
+    return out
+
+
+def agent_job_ids():
+    return set(job_pools())
+
+
+def active_by_pool():
+    """{pool: running agent executions} (status 'running', younger than STALE_HOURS)."""
+    pools = job_pools()
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=STALE_HOURS)
+    db = STOCKY / "cron" / "executions.db"
+    con = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True, timeout=10)
+    try:
+        rows = con.execute("SELECT job_id, claimed_at FROM executions WHERE status = 'running'").fetchall()
+    finally:
+        con.close()
+    out = {}
+    for job_id, claimed in rows:
+        if job_id not in pools:
+            continue
+        try:
+            if dt.datetime.fromisoformat(claimed) < cutoff:
+                continue
+        except (TypeError, ValueError):
+            pass
+        out[pools[job_id]] = out.get(pools[job_id], 0) + 1
+    return out
 
 
 def active_agent_runs():
@@ -187,6 +233,12 @@ def _mode():
 def run(kind):
     ms = _mode()
     max_active = int(ms.get("gate_max_active", MAX_ACTIVE))
+    # Per-pool cap (governor). A lane's pool comes from its pre-run wrapper (STOCKY_POOL); other jobs use the cron model.
+    pool = os.environ.get("STOCKY_POOL") or PROVIDER_POOL.get(cron_provider(), "claude")
+    pool_cap = (ms.get("pool_lane_caps") or {}).get(pool)
+    if kind == "lane" and pool_cap is not None and int(pool_cap) <= 0:
+        log(f"SKIP lane pool={pool}: governor cap 0 ({ms.get('mode')})")
+        return False
     if kind == "lane" and ms.get("lanes_yield_to_priority", True):
         try:
             waiting = priority_queued()
@@ -197,7 +249,7 @@ def run(kind):
             log(f"YIELD lane: priority job(s) queued: {', '.join(waiting)[:200]}")
             return False
     wait_s = PRIORITY_WAIT_S if kind == "priority" else int(ms.get("lane_wait_s", LANE_WAIT_S))
-    me = {"pid": os.getpid(), "kind": kind, "ts": time.time()}
+    me = {"pid": os.getpid(), "kind": kind, "ts": time.time(), "pool": pool}
     mine = WAITING / f"{me['pid']}.json"
     WAITING.mkdir(parents=True, exist_ok=True)
     mine.write_text(json.dumps(me), encoding="utf-8")
@@ -217,10 +269,16 @@ def run(kind):
                 except FileNotFoundError:
                     pass
                 first = min(ws, key=queue_key)["pid"] == me["pid"] if ws else True
-                if admitted_others < max_active and (first or max_active > 1):
+                pool_ok = True
+                if kind == "lane" and pool_cap is not None:
+                    # running rows include every waiter (this one too); admitted = running - waiters, per pool
+                    in_pool = active_by_pool().get(pool, 0) - sum(1 for w in ws if w.get("pool") == pool)
+                    pool_ok = max(0, in_pool) < int(pool_cap)
+                if admitted_others < max_active and pool_ok and (first or max_active > 1):
                     LAST_ADMIT.write_text(str(me["pid"]), encoding="utf-8")
                     mine.unlink(missing_ok=True)
-                    log(f"ADMIT {kind} mode={ms.get('mode')} active={active} waiters={len(ws)} admitted_others={admitted_others}")
+                    log(f"ADMIT {kind} pool={pool} cap={pool_cap} mode={ms.get('mode')} active={active} waiters={len(ws)} "
+                        f"admitted_others={admitted_others}")
                     return True
             if time.time() >= deadline:
                 log(f"SKIP {kind} after {wait_s}s: active={active} waiters={len(ws)} "
@@ -238,9 +296,9 @@ def main(kind):
         log(f"FAIL-OPEN {kind}: {type(exc).__name__}: {exc}")
         ok = True
     if ok:
-        print("Model gate: admitted. You have the local Gemma slot to yourself for this run; "
-                      "Hermes falls back to solar-mini automatically if Gemma errors. "
-                      "Research step: call Tencent Hy4 on Nous through stocky_agy.py as the prompt says.")
+        print("Model gate: admitted (pool " + (os.environ.get("STOCKY_POOL") or "cron model") + "). Hermes falls back to "
+              "solar-mini, Hy4, then local Gemma by itself if this model errors. Research follow-ups: stocky_agy.py "
+              "(the router picks the pool with room).")
         print(json.dumps({"wakeAgent": True}))
     else:
         print(json.dumps({"wakeAgent": False}))
