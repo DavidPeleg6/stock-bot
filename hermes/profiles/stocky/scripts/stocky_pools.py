@@ -378,6 +378,42 @@ def state_of(pool, max_age_s=1800):
     return (p or {}).get("state", "unknown")
 
 
+def throughput(minutes=60):
+    """Tokens Stocky actually used in the last `minutes`, per model: Hermes agent runs (agent.log API call lines; the Hermes
+    dashboard does not count cron runs) plus direct router calls (agy / Nous / Gemma outside Hermes, counted as calls)."""
+    import collections
+    now = dt.datetime.now()
+    tok, calls = collections.defaultdict(int), collections.Counter()
+    rx = re.compile(r"^(\S+ \S+),\d+ .*API call #\d+: model=(\S+) provider=\S+ in=(\d+) out=(\d+)")
+    try:
+        with open(STOCKY / "logs" / "agent.log", "rb") as f:
+            f.seek(0, 2)
+            f.seek(max(0, f.tell() - 8_000_000))
+            lines = f.read().decode("utf-8", "replace").splitlines()[1:]
+    except FileNotFoundError:
+        lines = []
+    for ln in lines:
+        m = rx.search(ln)
+        if not m:
+            continue
+        try:
+            t = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S")
+        except ValueError:
+            continue
+        if (now - t).total_seconds() <= minutes * 60:
+            tok[m.group(2)] += int(m.group(3)) + int(m.group(4))
+            calls[m.group(2)] += 1
+    rcalls = collections.Counter()
+    try:
+        for ln in open(STATE / "router_log.jsonl", encoding="utf-8"):
+            r = json.loads(ln)
+            if r.get("ok") and (now - dt.datetime.fromisoformat(r["ts"])).total_seconds() <= minutes * 60:
+                rcalls[r.get("model") or r.get("backend")] += 1
+    except (FileNotFoundError, ValueError):
+        pass
+    return {"minutes": minutes, "hermes_tokens": dict(tok), "hermes_calls": dict(calls), "router_calls": dict(rcalls)}
+
+
 def table(st):
     lines = [f"Stocky capacity pools, checked {st['checked_at']} (PC local time)"]
     for k, p in st["pools"].items():
@@ -393,6 +429,14 @@ def table(st):
         if k == "gemma" and p.get("gpu"):
             g = p["gpu"]
             lines.append(f"   GPU {g['util_pct']}% busy, {g['mem_used_mb']}/{g['mem_total_mb']} MB")
+    try:
+        tp = throughput(60)
+        total = sum(tp["hermes_tokens"].values())
+        lines.append(f"\nStocky's own use, last 60 min: {total / 1e6:.1f}M tokens in Hermes runs ("
+                     + ", ".join(f"{k} {v / 1e6:.1f}M" for k, v in sorted(tp["hermes_tokens"].items(), key=lambda x: -x[1]))
+                     + "); direct router calls: " + (", ".join(f"{k} {v}" for k, v in tp["router_calls"].items()) or "none"))
+    except Exception as e:
+        lines.append(f"(throughput unavailable: {e})")
     return "\n".join(lines)
 
 

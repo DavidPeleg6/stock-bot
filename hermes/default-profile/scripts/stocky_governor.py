@@ -13,7 +13,7 @@ values to every reader while the mode is AUTO, and the lane caps also apply in B
   lane_caps     deep-dive lanes running at once per pool. Lanes 2-40 run on Claude Haiku (DP's Claude plan),
                 the other lanes on the best Nous deal (Hy4 80% off; Plus included usage). The model gate admits a
                 lane only while its pool is under its cap and the total is under gate_max_active.
-                  claude: plenty 4, ok 2, over weekly pace 0, out 0   (boost: 6 / 6 / 1 / 0; 12 Haiku runs hit 429)
+                  claude: plenty 4, ok 2, over weekly pace 0, out 0   (boost: 6 / 6 / 0 / 0; 12 Haiku runs hit 429)
                   nous:   plenty 12, ok 8, over pace 2, out 0          (boost: 12 unless out)
   total         auto: min(12, sum of caps); boost: 12; normal: 1 (old frugal setup)
   router_slots  concurrent single-shot calls per pool for stocky_router.py (research leads, engine fallbacks)
@@ -45,7 +45,7 @@ WATCHDOG_EVERY_S = 30 * 60
 MAX_TOTAL = 12
 HAIKU = ("claude-haiku-5-5", "anthropic")
 
-CLAUDE_CAP = {"auto": {"plenty": 4, "ok": 2}, "boost": {"plenty": 6, "ok": 6, "conserve": 1}}
+CLAUDE_CAP = {"auto": {"plenty": 4, "ok": 2}, "boost": {"plenty": 6, "ok": 6}}   # over weekly pace: 0 even in boost (DP keeps 15%)
 NOUS_CAP = {"auto": {"plenty": 12, "ok": 8, "conserve": 2, "unknown": 4},
             "boost": {"plenty": 12, "ok": 12, "conserve": 6, "unknown": 8}}
 ROUTER_SLOTS = {"plenty": 4, "ok": 2, "conserve": 1, "busy": 1, "unknown": 1}
@@ -71,6 +71,15 @@ def decide(st, mode):
             pass
     m = "boost" if mode == "boost" else "auto"
     caps = {"claude": CLAUDE_CAP[m].get(s.get("claude"), 0), "nous": NOUS_CAP[m].get(s.get("nous"), 0)}
+    # Nous lanes: the deal model (Hy4) while Nous usage is under pace; past pace (or out) they switch to the FREE model,
+    # which Nous never counts against the plan's limits, so the lanes keep running all night at full width.
+    R = lib("stocky_router.py")
+    deal, free = R["nous_model"]("best"), R["nous_model"]("free")
+    if s.get("nous") in ("plenty", "ok") or not free:
+        nous_lane_model = deal or free
+    else:
+        nous_lane_model = free
+        caps["nous"] = NOUS_CAP[m]["plenty"]
     reasons = [f"{k}: {v}" for k, v in s.items()]
     if mode == "normal":
         total = 1
@@ -126,13 +135,12 @@ def decide(st, mode):
     if s.get("claude") in ("plenty", "ok"):
         cron_model = HAIKU
     elif s.get("nous") not in ("out", "down"):
-        R = lib("stocky_router.py")
-        cron_model = (R["nous_model"]("best") or "upstage/solar-mini-4-5:free", "nous")
+        cron_model = (nous_lane_model or "upstage/solar-mini-4-5:free", "nous")
     else:
         cron_model = HAIKU   # Hermes' fallback chain (solar-mini, Hy4, Gemma) takes over on errors
     summary = (f"{mode.upper()}: {total} at once (Claude lanes {caps['claude']}, Nous lanes {caps['nous']}), "
                f"re-dive every {age} d ({due.get(age, '?')} due), cron model {cron_model[0]}")
-    return {"mode": mode, "decided_at": dt.datetime.now().isoformat(timespec="seconds"), "epoch": time.time(),
+    return {"nous_lane_model": nous_lane_model, "mode": mode, "decided_at": dt.datetime.now().isoformat(timespec="seconds"), "epoch": time.time(),
             "pool_states": s, "lane_caps": caps, "total": total, "router_slots": router_slots,
             "due": due, "cron_model": list(cron_model), "settings": settings, "summary": summary, "reasons": reasons}
 
@@ -175,6 +183,35 @@ def apply_config(d):
     return changed
 
 
+REPIN_LOCK = STATE / "repin.lock"
+
+
+def repin_nous_lanes(model):
+    """Re-pin the Nous lanes to `model` in a detached process (hermes cron edit, ~3 s per lane), when they differ.
+    Needs the same choice on two governor runs in a row; one re-pin at a time; at most every 30 min."""
+    jobs = json.loads((STOCKY / "cron" / "jobs.json").read_text(encoding="utf-8"))["jobs"]
+    todo = [j["id"] for j in jobs if j.get("script") == "stocky_lane_pre_nous.py" and j.get("model") != model]
+    if not todo:
+        return None
+    try:
+        if time.time() - REPIN_LOCK.stat().st_mtime < 30 * 60:
+            return None
+    except FileNotFoundError:
+        pass
+    REPIN_LOCK.write_text(f"{model} {dt.datetime.now().isoformat(timespec='seconds')}", encoding="utf-8")
+    import subprocess
+    code = ("import subprocess,os,sys,json\n"
+            "env=dict(os.environ,HERMES_HOME=r'D:\\Hermes\\profiles\\stocky')\n"
+            f"ids={todo!r}\n"
+            "log=open(r'D:/Hermes/profiles/stocky/cache/pools/pin_lanes.log','a',encoding='utf-8')\n"
+            "for i in ids:\n"
+            f"  r=subprocess.run([r'D:\\Hermes\\bin\\hermes.exe','cron','edit',i,'--model',{model!r},'--provider','nous'],capture_output=True,text=True,env=env)\n"
+            f"  log.write(i+' -> '+{model!r}+' rc='+str(r.returncode)+'\\n'); log.flush()\n")
+    subprocess.Popen([sys.executable, "-c", code], creationflags=0x00000008 | 0x00000200,   # DETACHED, NEW_PROCESS_GROUP
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, close_fds=True)
+    return f"re-pinning {len(todo)} Nous lanes to {model}"
+
+
 def decide_and_apply(probe=True, dry=False):
     global POOLS
     POOLS = lib("stocky_pools.py")
@@ -185,6 +222,14 @@ def decide_and_apply(probe=True, dry=False):
     if dry:
         return d, []
     changed = apply_config(d)
+    try:
+        prev = json.loads(GOV.read_text(encoding="utf-8"))
+    except Exception:
+        prev = {}
+    if d.get("nous_lane_model") and prev.get("nous_lane_model") == d["nous_lane_model"]:
+        rp = repin_nous_lanes(d["nous_lane_model"])
+        if rp:
+            changed.append(rp)
     d["applied"] = changed
     STATE.mkdir(parents=True, exist_ok=True)
     tmp = GOV.with_suffix(".tmp")
@@ -215,6 +260,40 @@ def main(argv):
         return 1
     if dry or "--verbose" in argv:
         print(json.dumps(d, indent=1))
+    # morning report (once a day, first run after 07:30 local): what Stocky used overnight, per model and pool
+    today = dt.date.today().isoformat()
+    mstamp = STATE / "morning_report_day"
+    if not dry and dt.datetime.now().hour * 60 + dt.datetime.now().minute >= 7 * 60 + 30 and \
+            (not mstamp.exists() or mstamp.read_text(encoding="utf-8").strip() != today):
+        mstamp.write_text(today, encoding="utf-8")
+        try:
+            P = lib("stocky_pools.py")
+            since = dt.datetime.combine(dt.date.today() - dt.timedelta(days=1), dt.time(22, 0))
+            tp = P["throughput"](int((dt.datetime.now() - since).total_seconds() // 60))
+            # per finished run (usage_audit.jsonl survives agent.log rotation)
+            import collections
+            toks, runs = collections.defaultdict(int), collections.Counter()
+            for ln in open(STOCKY / "cron" / "usage_audit.jsonl", encoding="utf-8", errors="replace"):
+                try:
+                    r = json.loads(ln)
+                    ts = dt.datetime.fromisoformat(r["ts"].replace("Z", "+00:00")).astimezone().replace(tzinfo=None)
+                except Exception:
+                    continue
+                if ts >= since:
+                    toks[r.get("model")] += int(r.get("total_tokens") or 0)
+                    runs[r.get("model")] += 1
+            tp["hermes_tokens"], tp["hermes_calls"] = dict(toks), dict(runs)
+            tot = sum(toks.values())
+            st = P["load"]() or {}
+            pl = "; ".join(f"{k} {v.get('state')} (" + ", ".join(f"{w['name']} {w['used']:.0%}" for w in v.get("windows", [])) + ")"
+                           for k, v in st.get("pools", {}).items())
+            print(f"## Stocky overnight (since 22:00): {tot / 1e6:.0f}M tokens in agent runs\n- "
+                  + "\n- ".join(f"{k}: {v / 1e6:.1f}M tokens, {tp['hermes_calls'].get(k, 0)} finished runs"
+                                for k, v in sorted(tp["hermes_tokens"].items(), key=lambda x: -x[1]))
+                  + "\n- direct router calls: " + (", ".join(f"{k} {v}" for k, v in tp["router_calls"].items()) or "none")
+                  + f"\n- pools now: {pl}\n- governor: {d.get('summary')}")
+        except Exception as e:
+            print(f"## Stocky overnight report failed: {type(e).__name__}: {e}")
     # watchdog checks every 30 min (silent unless something is wrong)
     stamp = STATE / "watchdog_last"
     if not dry and (not stamp.exists() or time.time() - stamp.stat().st_mtime >= WATCHDOG_EVERY_S):

@@ -1924,15 +1924,15 @@
         "display": "57 * * * *"
       },
       "enabled": true,
-      "script": "stocky_lane_pre.py",
+      "script": "stocky_lane_pre_nous.py",
       "no_agent": false,
       "prompt": "Deep-dive enrichment run for the ONE ticker named under DEEP-DIVE TARGET in the Script Output above. A pre-run script already picked it (universe order, 7-day rule), claimed it so no other lane takes it, confirmed its note exists and its company name from status.json, and listed the latest bullets already recorded. Do NOT read universe.json, status.json, other notes, or the whole note, and do not write scanner scripts. If there is no DEEP-DIVE TARGET, reply [SILENT].\n\n(1) Research exhaustively with web search: recent news, press releases, SEC/EDGAR filings, earnings dates and guidance, customer/supplier/partner/deal changes, product launches, management changes, regulatory actions, analyst rating changes (firm, rating, old -> new target, date), supply-chain chatter. Skip facts already in the recorded list. Triangulate every claim: state it only with 2+ independent sources, or tag it UNRESOLVED and spell out the disagreement.\n\n(2) Bullets only. Each bullet starts '- [CONFIRMED · T1] ', '- [REPORTED · T2] ', '- [UNCONFIRMED · T3] ', '- [RUMOR · T4] ' or '- [UNRESOLVED] ' and ends with 'Source: <publisher or filing name + date + URL>'. Forward-looking claims get 'Materiality: ...' and 'Falsifiable: ...'. If a number conflicts with project data, write it with '(our data: X as of DATE)'. Record any new supply-chain relationship (supplier/customer/competitor/partner) as a bullet with its source.\n\n(3) Write the bullets with the WRITE STEP in the Script Output (it lints, drops near-duplicates of existing note text and appends at the end under '## Stocky notes'). Exit 2: fix exactly the bullets it lists and re-run. Exit 3: stop without writing. Never edit the note directly. Write NOWHERE else: no raw_data/, engine/, collectors/, ops/, monthly_recommendations/, status.json, plan files, new company notes, or cron changes.\n\nAGY HYDROGEN (David, 2026-12-08: use agy with the Hydrogen model frequently): the pre-run script already ran one agy Hydrogen call for this ticker; its answer is under AGY HYDROGEN LEADS above. Start from those leads and verify every one with web_search / web_extract against the URL it cites or another independent source before writing it; drop anything you cannot verify. For follow-up threads you may run up to 2 more calls, one at a time: python \"D:/Hermes/profiles/stocky/scripts/stocky_agy.py\" --label <TICKER> --timeout 300 --prompt \"...\". Never call agy.exe or claude directly.",
       "skills": [
         "stock-analysis"
       ],
       "deliver": "local",
-      "model": null,
-      "provider": null
+      "model": "tencent/hy4",
+      "provider": "nous"
     },
     {
       "id": "3750120fde0f",
@@ -1943,15 +1943,15 @@
         "display": "0 * * * *"
       },
       "enabled": true,
-      "script": "stocky_lane_pre.py",
+      "script": "stocky_lane_pre_nous.py",
       "no_agent": false,
       "prompt": "Deep-dive enrichment run for the ONE ticker named under DEEP-DIVE TARGET in the Script Output above. A pre-run script already picked it (universe order, 7-day rule), claimed it so no other lane takes it, confirmed its note exists and its company name from status.json, and listed the latest bullets already recorded. Do NOT read universe.json, status.json, other notes, or the whole note, and do not write scanner scripts. If there is no DEEP-DIVE TARGET, reply [SILENT].\n\n(1) Research exhaustively with web search: recent news, press releases, SEC/EDGAR filings, earnings dates and guidance, customer/supplier/partner/deal changes, product launches, management changes, regulatory actions, analyst rating changes (firm, rating, old -> new target, date), supply-chain chatter. Skip facts already in the recorded list. Triangulate every claim: state it only with 2+ independent sources, or tag it UNRESOLVED and spell out the disagreement.\n\n(2) Bullets only. Each bullet starts '- [CONFIRMED · T1] ', '- [REPORTED · T2] ', '- [UNCONFIRMED · T3] ', '- [RUMOR · T4] ' or '- [UNRESOLVED] ' and ends with 'Source: <publisher or filing name + date + URL>'. Forward-looking claims get 'Materiality: ...' and 'Falsifiable: ...'. If a number conflicts with project data, write it with '(our data: X as of DATE)'. Record any new supply-chain relationship (supplier/customer/competitor/partner) as a bullet with its source.\n\n(3) Write the bullets with the WRITE STEP in the Script Output (it lints, drops near-duplicates of existing note text and appends at the end under '## Stocky notes'). Exit 2: fix exactly the bullets it lists and re-run. Exit 3: stop without writing. Never edit the note directly. Write NOWHERE else: no raw_data/, engine/, collectors/, ops/, monthly_recommendations/, status.json, plan files, new company notes, or cron changes.\n\nAGY HYDROGEN (David, 2026-12-08: use agy with the Hydrogen model frequently): the pre-run script already ran one agy Hydrogen call for this ticker; its answer is under AGY HYDROGEN LEADS above. Start from those leads and verify every one with web_search / web_extract against the URL it cites or another independent source before writing it; drop anything you cannot verify. For follow-up threads you may run up to 2 more calls, one at a time: python \"D:/Hermes/profiles/stocky/scripts/stocky_agy.py\" --label <TICKER> --timeout 300 --prompt \"...\". Never call agy.exe or claude directly.",
       "skills": [
         "stock-analysis"
       ],
       "deliver": "local",
-      "model": null,
-      "provider": null
+      "model": "tencent/hy4",
+      "provider": "nous"
     },
     {
       "id": "ce8c994e7b02",
