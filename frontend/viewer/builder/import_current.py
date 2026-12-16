@@ -5469,6 +5469,298 @@ def create_step25_views(cur):
         FROM agg a CROSS JOIN pos p CROSS JOIN snap s""")
 
 
+# --- DB-DEPTH step 26: plan universe funnel / decision-bucket census --------
+def create_step26_views(cur):
+    """DB-DEPTH step 26: the DESCRIPTIVE plan-universe funnel surface closing
+    §9 item 2 ("Import live current.json fully; viewer must answer from DB
+    alone: why is MU in, why SNDK despite negative spillover, why is NVDA
+    out?") at the decided-name grain, plus §4/§8's decision-bucket census.
+
+    Six frozen-plan bucket tables were completely unsurfaced (0 of the 56
+    pre-step-26 imp_ views referenced them): imp_plan_selection (12),
+    imp_plan_top_buys (3), imp_plan_avoid (3), imp_plan_excluded (0),
+    imp_plan_candidates (42), imp_plan_positions (12). Step 11's
+    imp_decision_chain is a 12-row per-position readout, step 7's
+    imp_decisions carries the verbatim IN/OUT reason/thesis/catalyst/risk,
+    but NO view exposed which bucket each name landed in with its verbatim
+    reason strings alongside candidate/position/decision metadata. Step 26
+    adds four query-time views over imp_* ONLY, pinned to the single
+    imp_plan_snapshot_current sha256/asof:
+
+    imp_plan_funnel: 1 row per (plan_sha256, ticker) at the 45-ticker anchor
+      grain (DISTINCT union of the six bucket tables). Six 0/1 presence flags
+      (in_selection/in_top_buys/in_avoid/in_excluded/is_candidate/in_plan),
+      VERBATIM numeric/text metadata from each 1:1 bucket leg (selection
+      cluster/composite/mean_corr/adjusted/hold_band; top_buys/avoid
+      composite + reason; excluded conviction + reason; candidate
+      rank/composite0/composite/conviction/cluster/in_llm_call/excluded/
+      selected; position weight/actual_weight/composite/conviction/cluster;
+      decision decision/reason/thesis/catalyst/risk), two 1:N legs collapsed
+      in their OWN CTEs (n_claims from imp_claim_provenance GROUP BY ticker;
+      n_graph_edges from a UNION ALL of imp_edges src+dst GROUP BY ticker),
+      plus descriptive completeness (n_buckets, has_reason). Text is
+      NULLIF(TRIM()) -> NULL never ''/0.0; COALESCE-to-0 on counts only.
+
+    imp_plan_funnel_census: one bucket per (structure_dim, structure_token)
+      over a FIXED ORDERED 12-dim vocabulary via UNION ALL of 1:1 per-row
+      dimension tags (NO 1:N join/fanout); the NULL-token bucket IS the
+      missing-value census (never ''/'NONE'/0.0). Structural counts +
+      verbatim-field sums/min/max only.
+
+    imp_plan_funnel_conservation: 1 row per dim with signed rows_delta vs
+      the 45-row corpus (every dim conserved).
+
+    imp_plan_funnel_summary: 1 structural row of counts/extremes + the
+      bucket-preservation delta (no AVG rollup, no verdict).
+
+    NO stance, score, weight (beyond VERBATIM frozen weight), verdict,
+    severity, sizing/firewall pass, IC/beta/Sharpe/drawdown, correlation/
+    p-value, brier/base_rate/lane, churn/cost-drag/turnover, date('now'),
+    revalidation policy or invented relationship. §4's 'strongest opposing
+    claim', §5's sizing/turnover, §7's grading and §8's narrative
+    regeneration stay with Claude / the engine / <month>.books.json. All
+    decision/reason/thesis fields are VERBATIM engine metadata, not a new
+    judgement. Guardrails (agy Hydrogen design 2nd opinion 2026-12-16;
+    checked against §4/§5/§7/§8/§9 in PORTFOLIO_PLAN.md -- files win;
+    its #1 premise of a link-role column and its #3 premise of per-rating
+    date/firm columns were REJECTED after probing the live DB, so the
+    funnel (#2) was chosen and adapted to the real 1:1/1:N schema):
+    imp_*-only, pinned sha256/asof, NEVER date('now')/CURRENT_DATE,
+    every 1:N leg in its OWN CTE, COALESCE-to-0 on counts only,
+    no CAST of text to REAL, DROP VIEW before CREATE, UNION ALL not UNION,
+    brier/base_rate/lane OUT (step-13..25 parity).
+    """
+    cur.execute("DROP VIEW IF EXISTS imp_plan_funnel")
+    cur.execute("""CREATE VIEW imp_plan_funnel AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        anchor AS (
+            SELECT DISTINCT ticker FROM (
+                SELECT ticker FROM imp_plan_selection
+                UNION ALL SELECT ticker FROM imp_plan_top_buys
+                UNION ALL SELECT ticker FROM imp_plan_avoid
+                UNION ALL SELECT ticker FROM imp_plan_excluded
+                UNION ALL SELECT ticker FROM imp_plan_candidates
+                UNION ALL SELECT ticker FROM imp_plan_positions
+            )
+        ),
+        sel AS (SELECT ticker, cluster AS sel_cluster,
+                       composite AS sel_composite, mean_corr AS sel_mean_corr,
+                       adjusted AS sel_adjusted, hold_band AS sel_hold_band
+                FROM imp_plan_selection),
+        tb AS (SELECT ticker, composite AS tb_composite,
+                      NULLIF(TRIM(reason),'') AS tb_reason
+               FROM imp_plan_top_buys),
+        av AS (SELECT ticker, composite AS av_composite,
+                      NULLIF(TRIM(reason),'') AS av_reason
+               FROM imp_plan_avoid),
+        ex AS (SELECT ticker, conviction AS ex_conviction,
+                      NULLIF(TRIM(reason),'') AS ex_reason
+               FROM imp_plan_excluded),
+        cand AS (SELECT ticker, rank AS cand_rank,
+                        composite0 AS cand_composite0,
+                        composite AS cand_composite,
+                        conviction AS cand_conviction,
+                        cluster AS cand_cluster,
+                        in_llm_call AS cand_in_llm_call,
+                        excluded AS cand_excluded, selected AS cand_selected
+                 FROM imp_plan_candidates),
+        pos AS (SELECT ticker, weight AS pos_weight,
+                       actual_weight AS pos_actual_weight,
+                       composite AS pos_composite,
+                       conviction AS pos_conviction, cluster AS pos_cluster
+                FROM imp_plan_positions),
+        dec AS (SELECT ticker, decision AS dec_decision,
+                       NULLIF(TRIM(reason),'') AS dec_reason,
+                       NULLIF(TRIM(thesis),'') AS dec_thesis,
+                       NULLIF(TRIM(catalyst),'') AS dec_catalyst,
+                       NULLIF(TRIM(risk),'') AS dec_risk
+                FROM imp_decisions),
+        claims_leg AS (SELECT ticker, COUNT(*) AS n_claims
+                       FROM imp_claim_provenance GROUP BY ticker),
+        edge_leg AS (
+            SELECT ticker, COUNT(*) AS n_graph_edges FROM (
+                SELECT src AS ticker FROM imp_edges
+                UNION ALL SELECT dst AS ticker FROM imp_edges
+            ) GROUP BY ticker
+        )
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               a.ticker,
+               CASE WHEN sel.ticker  IS NOT NULL THEN 1 ELSE 0 END AS in_selection,
+               CASE WHEN tb.ticker   IS NOT NULL THEN 1 ELSE 0 END AS in_top_buys,
+               CASE WHEN av.ticker   IS NOT NULL THEN 1 ELSE 0 END AS in_avoid,
+               CASE WHEN ex.ticker   IS NOT NULL THEN 1 ELSE 0 END AS in_excluded,
+               CASE WHEN cand.ticker IS NOT NULL THEN 1 ELSE 0 END AS is_candidate,
+               CASE WHEN pos.ticker  IS NOT NULL THEN 1 ELSE 0 END AS in_plan,
+               sel.sel_cluster, sel.sel_composite, sel.sel_mean_corr,
+               sel.sel_adjusted, sel.sel_hold_band,
+               tb.tb_composite, tb.tb_reason,
+               av.av_composite, av.av_reason,
+               ex.ex_conviction, ex.ex_reason,
+               cand.cand_rank, cand.cand_composite0, cand.cand_composite,
+               cand.cand_conviction, cand.cand_cluster,
+               cand.cand_in_llm_call, cand.cand_excluded, cand.cand_selected,
+               pos.pos_weight, pos.pos_actual_weight, pos.pos_composite,
+               pos.pos_conviction, pos.pos_cluster,
+               dec.dec_decision, dec.dec_reason, dec.dec_thesis,
+               dec.dec_catalyst, dec.dec_risk,
+               COALESCE(cl.n_claims, 0) AS n_claims,
+               COALESCE(e.n_graph_edges, 0) AS n_graph_edges,
+               (CASE WHEN sel.ticker  IS NOT NULL THEN 1 ELSE 0 END
+                + CASE WHEN tb.ticker   IS NOT NULL THEN 1 ELSE 0 END
+                + CASE WHEN av.ticker   IS NOT NULL THEN 1 ELSE 0 END
+                + CASE WHEN ex.ticker   IS NOT NULL THEN 1 ELSE 0 END
+                + CASE WHEN cand.ticker IS NOT NULL THEN 1 ELSE 0 END
+                + CASE WHEN pos.ticker  IS NOT NULL THEN 1 ELSE 0 END)
+                   AS n_buckets,
+               CASE WHEN dec.dec_reason IS NOT NULL OR tb.tb_reason IS NOT NULL
+                         OR av.av_reason IS NOT NULL OR ex.ex_reason IS NOT NULL
+                    THEN 1 ELSE 0 END AS has_reason
+        FROM anchor a
+        CROSS JOIN snap s
+        LEFT JOIN sel  ON sel.ticker  = a.ticker
+        LEFT JOIN tb   ON tb.ticker   = a.ticker
+        LEFT JOIN av   ON av.ticker   = a.ticker
+        LEFT JOIN ex   ON ex.ticker   = a.ticker
+        LEFT JOIN cand ON cand.ticker = a.ticker
+        LEFT JOIN pos  ON pos.ticker  = a.ticker
+        LEFT JOIN dec  ON dec.ticker  = a.ticker
+        LEFT JOIN claims_leg cl ON cl.ticker = a.ticker
+        LEFT JOIN edge_leg e   ON e.ticker   = a.ticker""")
+
+    # 1:1 row tags: each funnel row appears once per dimension. The token is
+    # NULL when the metadata is missing (kept visible as its own bucket).
+    DIMS = [
+        ("all", "'all'"),
+        ("in_selection", "CAST(in_selection AS TEXT)"),
+        ("in_top_buys", "CAST(in_top_buys AS TEXT)"),
+        ("in_avoid", "CAST(in_avoid AS TEXT)"),
+        ("in_excluded", "CAST(in_excluded AS TEXT)"),
+        ("is_candidate", "CAST(is_candidate AS TEXT)"),
+        ("in_plan", "CAST(in_plan AS TEXT)"),
+        ("cand_selected", "CAST(cand_selected AS TEXT)"),
+        ("sel_hold_band", "CAST(sel_hold_band AS TEXT)"),
+        ("dec_decision", "dec_decision"),
+        ("has_reason", "CAST(has_reason AS TEXT)"),
+        ("n_buckets", "CASE WHEN n_buckets=1 THEN '1' "
+                      "WHEN n_buckets=2 THEN '2' ELSE '3+' END"),
+    ]
+    tagged = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS structure_dim, %s AS structure_token, "
+        "ticker, in_plan, is_candidate, has_reason, cand_composite0, "
+        "cand_rank, n_claims, n_graph_edges, n_buckets "
+        "FROM imp_plan_funnel" % (dim, tok)
+        for dim, tok in DIMS)
+
+    cur.execute("DROP VIEW IF EXISTS imp_plan_funnel_census")
+    cur.execute(f"""CREATE VIEW imp_plan_funnel_census AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        tagged AS (
+{tagged}
+        ),
+        agg AS (
+            SELECT structure_dim, structure_token,
+                   COUNT(*) AS n_rows,
+                   COUNT(DISTINCT ticker) AS n_distinct_tickers,
+                   SUM(CASE WHEN in_plan=1 THEN 1 ELSE 0 END) AS n_in_plan,
+                   SUM(CASE WHEN is_candidate=1 THEN 1 ELSE 0 END)
+                       AS n_is_candidate,
+                   SUM(CASE WHEN has_reason=1 THEN 1 ELSE 0 END)
+                       AS n_with_reason,
+                   SUM(n_claims) AS sum_n_claims,
+                   SUM(n_graph_edges) AS sum_n_graph_edges,
+                   SUM(n_buckets) AS sum_n_buckets,
+                   MIN(cand_composite0) AS min_cand_composite0,
+                   MAX(cand_composite0) AS max_cand_composite0,
+                   MIN(cand_rank) AS min_cand_rank,
+                   MAX(cand_rank) AS max_cand_rank
+            FROM tagged GROUP BY structure_dim, structure_token
+        )
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               a.structure_dim, a.structure_token,
+               a.n_rows, a.n_distinct_tickers, a.n_in_plan,
+               a.n_is_candidate, a.n_with_reason,
+               a.sum_n_claims, a.sum_n_graph_edges, a.sum_n_buckets,
+               a.min_cand_composite0, a.max_cand_composite0,
+               a.min_cand_rank, a.max_cand_rank
+        FROM agg a CROSS JOIN snap s""")
+
+    cur.execute("DROP VIEW IF EXISTS imp_plan_funnel_conservation")
+    cur.execute("""CREATE VIEW imp_plan_funnel_conservation AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        d AS (
+            SELECT structure_dim, COUNT(*) AS n_buckets,
+                   SUM(n_rows) AS sum_n_rows,
+                   MIN(n_rows) AS min_bucket_n_rows,
+                   MAX(n_rows) AS max_bucket_n_rows,
+                   SUM(CASE WHEN structure_token IS NULL THEN 1 ELSE 0 END)
+                       AS n_null_token_buckets
+            FROM imp_plan_funnel_census GROUP BY structure_dim
+        ),
+        corpus AS (SELECT COUNT(*) AS n_rows FROM imp_plan_funnel)
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               d.structure_dim, d.n_buckets, d.sum_n_rows,
+               d.min_bucket_n_rows, d.max_bucket_n_rows,
+               d.n_null_token_buckets,
+               c.n_rows AS corpus_n_rows,
+               d.sum_n_rows - c.n_rows AS rows_delta
+        FROM d CROSS JOIN corpus c CROSS JOIN snap s""")
+
+    cur.execute("DROP VIEW IF EXISTS imp_plan_funnel_summary")
+    cur.execute("""CREATE VIEW imp_plan_funnel_summary AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        l AS (
+            SELECT COUNT(*) AS n_tickers,
+                   COUNT(DISTINCT ticker) AS n_distinct_tickers,
+                   SUM(CASE WHEN in_plan=1 THEN 1 ELSE 0 END) AS n_in_plan,
+                   SUM(CASE WHEN is_candidate=1 THEN 1 ELSE 0 END)
+                       AS n_is_candidate,
+                   SUM(CASE WHEN in_selection=1 THEN 1 ELSE 0 END)
+                       AS n_in_selection,
+                   SUM(CASE WHEN in_top_buys=1 THEN 1 ELSE 0 END)
+                       AS n_in_top_buys,
+                   SUM(CASE WHEN in_avoid=1 THEN 1 ELSE 0 END) AS n_in_avoid,
+                   SUM(CASE WHEN in_excluded=1 THEN 1 ELSE 0 END)
+                       AS n_in_excluded,
+                   SUM(CASE WHEN has_reason=1 THEN 1 ELSE 0 END)
+                       AS n_with_reason,
+                   SUM(n_buckets) AS sum_n_buckets,
+                   SUM(n_claims) AS total_n_claims,
+                   SUM(n_graph_edges) AS total_n_graph_edges,
+                   MIN(cand_rank) AS min_cand_rank,
+                   MAX(cand_rank) AS max_cand_rank,
+                   MIN(cand_composite0) AS min_cand_composite0,
+                   MAX(cand_composite0) AS max_cand_composite0
+            FROM imp_plan_funnel
+        ),
+        b AS (SELECT COUNT(*) AS n_census_buckets,
+                     COUNT(DISTINCT structure_dim) AS n_census_dims
+              FROM imp_plan_funnel_census),
+        v AS (SELECT COUNT(*) AS n_conservation_dims,
+                     SUM(CASE WHEN rows_delta=0 THEN 1 ELSE 0 END)
+                         AS n_dims_conserved
+              FROM imp_plan_funnel_conservation)
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               l.n_tickers, l.n_distinct_tickers, l.n_in_plan,
+               l.n_is_candidate, l.n_in_selection, l.n_in_top_buys,
+               l.n_in_avoid, l.n_in_excluded, l.n_with_reason,
+               l.sum_n_buckets,
+               l.sum_n_buckets - (l.n_in_selection + l.n_in_top_buys
+                                  + l.n_in_avoid + l.n_in_excluded
+                                  + l.n_is_candidate + l.n_in_plan)
+                   AS bucket_delta,
+               l.total_n_claims, l.total_n_graph_edges,
+               l.min_cand_rank, l.max_cand_rank,
+               l.min_cand_composite0, l.max_cand_composite0,
+               b.n_census_buckets, b.n_census_dims,
+               v.n_conservation_dims, v.n_dims_conserved
+        FROM l CROSS JOIN b CROSS JOIN v CROSS JOIN snap s""")
+
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -5526,6 +5818,7 @@ def main():
     create_step24_views(cur)                       # step 24 (query-time only)
     pbp = import_paper_book_positions(cur, now)     # step 25 (materialized from imp_plan_books)
     create_step25_views(cur)                       # step 25 (query-time only)
+    create_step26_views(cur)                       # step 26 (query-time only)
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]
@@ -5540,6 +5833,8 @@ def main():
     mlc_buckets = cur.execute("SELECT COUNT(*) FROM imp_membership_lifecycle_census").fetchone()[0]
     cf_rows = cur.execute("SELECT COUNT(*) FROM imp_coverage_freshness").fetchone()[0]
     cf_buckets = cur.execute("SELECT COUNT(*) FROM imp_coverage_freshness_census").fetchone()[0]
+    fn_rows = cur.execute("SELECT COUNT(*) FROM imp_plan_funnel").fetchone()[0]
+    fn_buckets = cur.execute("SELECT COUNT(*) FROM imp_plan_funnel_census").fetchone()[0]
     rid, arow = _log_ingestion(
         cur, args.db, started, args.notes, args.current, cal, mem,
         extra=f"edges={ed['edges']} ended={ed['ended']} "
@@ -5576,7 +5871,8 @@ def main():
               f"paper_book_positions={pbp['rows']}/{pbp['n_books']}/"
               f"{pbp['inserted']}/{pbp['updated']}/{pbp['skipped']}/"
               f"{pbp['stale_deleted']} paper_books_oos={pbo_rows} "
-              f"paper_book_sleeves={pbs_rows}")
+              f"paper_book_sleeves={pbs_rows} "
+              f"plan_funnel={fn_rows} funnel_buckets={fn_buckets}")
     print(f"ingestion: run_id={rid} notes_files={arow[3]} notes_bytes={arow[4]} "
           f"notes_sha={arow[5][:12]} current_sha={arow[6][:12]} runtime={arow[16]:.1f}s")
     con.commit()

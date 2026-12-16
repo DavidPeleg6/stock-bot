@@ -2126,3 +2126,8 @@ Next queue item: §9 incremental importer depth (or the aggressive retirement au
 - Viewer 20 min old, universe 405 unchanged -> no rebuild.
 - Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (7 d ago, expansion skipped).
 - Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-16 11:46 Jerusalem supervisor (script): lanes 76 ok / 24 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 47 min old (universe changed: False) -> build_viewer.py rc=0 in 170s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1365643 coverage dived: 405 / 405 | tiers: {'CONFIRMED': 12494, 'REPORTED': 5280, 'UNCONFIRMED': 212, 'UNRESOLVED': 1102, 'RUMOR': 6}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (7 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
