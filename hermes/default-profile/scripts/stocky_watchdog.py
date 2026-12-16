@@ -148,7 +148,8 @@ def main():
     try:
         jobs = json.loads((MAIN / "cron" / "jobs.json").read_text(encoding="utf-8"))["jobs"]
         bad = [f"{j['name']}: {str(j.get('last_error'))[:160]}" for j in jobs
-               if j.get("enabled") and j.get("last_status") not in (None, "ok") and j.get("id") != "watchdog"]
+               if j.get("enabled") and j.get("last_status") not in (None, "ok") and j.get("id") != "watchdog"
+               and not (j.get("last_status") == "delivery_failed" and not j.get("last_error"))]  # manual runs have no chat to deliver to
         info["script_jobs_failing"] = bad
         if bad:
             problems.append(("script_jobs", "Script jobs failing: " + " | ".join(bad)))
@@ -216,12 +217,11 @@ def main():
                                        capture_output=True, text=True, timeout=20)
                     alive = "python" in r.stdout.lower()
                 if not alive:
-                    py = r"D:\Hermes\tools\python-3.14.9+20261021-win32-x64\pythonw.exe"
-                    args = [py, "-I", r"D:\Hermes\scripts\stocky_gemma_keeper.py"]
-                    try:   # DETACHED | NEW_GROUP | BREAKAWAY_FROM_JOB; a job without breakaway rights refuses the last flag
-                        subprocess.Popen(args, close_fds=True, creationflags=0x00000008 | 0x00000200 | 0x01000000)
-                    except PermissionError:
-                        subprocess.Popen(args, close_fds=True, creationflags=0x00000008 | 0x00000200)
+                    # via WMI so the keeper is not inside this script job's process tree (Hermes kills that tree when the
+                    # job ends) and runs console python hidden (pythonw makes Hermes's bootstrap relaunch and exit).
+                    r2 = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
+                                         r"D:\Hermes\scripts\start_gemma_keeper.ps1"], capture_output=True, text=True, timeout=60)
+                    info["gemma_keeper_start"] = (r2.stdout or r2.stderr).strip()[:120]
                     started = True
             except Exception as e2:
                 info["gemma_keeper_error"] = repr(e2)[:200]
