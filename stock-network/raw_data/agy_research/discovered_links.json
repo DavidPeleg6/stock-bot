@@ -440,5 +440,302 @@
       ],
       "score": 0.8651
     }
+  },
+  {
+    "ticker": "RBRK",
+    "counterparty": "SAIL",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Rubrik's Identity Intelligence Fabric integrates with SailPoint's identity governance platform to cross-reference approved access requests and entitlements during identity provider recovery.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Rubrik Identity Resilience and Identity Roll Forward adoption accelerates among enterprise SailPoint customers, then joint identity-recovery attachment rates will rise within 2 quarters.",
+    "source": "Rubrik Identity Resilience & Identity Intelligence Fabric documentation (2025-2026), https://www.rubrik.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.653,
+      "excess_corr_3m": 0.708,
+      "lead_lag": {
+        "leader": "RBRK",
+        "lag": 3,
+        "r": 0.1613
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "IBM",
+        "MSFT",
+        "ORCL",
+        "PANW",
+        "VRNS"
+      ],
+      "score": 1.0011
+    }
+  },
+  {
+    "ticker": "OKTA",
+    "counterparty": "RBRK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Rubrik partners with Okta via Rubrik Okta Recovery (announced at Oktane 2025) to provide automated immutable backup and granular recovery for Okta Identity Provider tenants.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise demand for Okta tenant resilience rises following identity-based breaches, then Rubrik Okta Recovery attach rates among Okta enterprise customers will increase within 2 quarters.",
+    "source": "Rubrik press release at Oktane 2025 (September 24, 2025) and Okta Integration Network, https://www.rubrik.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.707,
+      "excess_corr_3m": 0.81,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "PANW",
+        "VRNS",
+        "ZS"
+      ],
+      "score": 0.9986
+    }
+  },
+  {
+    "ticker": "SAIL",
+    "counterparty": "NTSK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "SailPoint and Netskope maintain a certified technology integration connecting SailPoint identity governance workflows with Netskope SSE policy enforcement and SCIM provisioning.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If zero-trust SSE adoption drives enterprises to automate access revocation from cloud DLP alerts, then joint SailPoint-Netskope deployments will expand within 2 to 4 quarters.",
+    "source": "Netskope & SailPoint certified integration documentation (active 2025-2026), https://www.netskope.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.617,
+      "excess_corr_3m": 0.748,
+      "lead_lag": {
+        "leader": "NTSK",
+        "lag": 3,
+        "r": 0.1276
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "MSFT",
+        "NOW",
+        "OKTA",
+        "PANW",
+        "VRNS"
+      ],
+      "score": 0.9862
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "UiPath partners with Salesforce as an AgentExchange ecosystem partner, launching the UiPath Maestro Connector and UiPath CX Companion to integrate UiPath orchestration and RPA with Salesforce Agentforce and Flows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Salesforce reports accelerated enterprise adoption of Agentforce and AgentExchange in its next two earnings releases, then UiPath will cite increased AgentExchange-sourced pipeline or joint enterprise deal expansion within 2 quarters.",
+    "source": "UiPath AgentExchange Launch Announcement (April 2026), uipath.com / salesforce.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.664,
+      "excess_corr_3m": 0.665,
+      "lead_lag": {
+        "leader": "PATH",
+        "lag": 1,
+        "r": 0.1383
+      },
+      "shared_counterparties": [
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "SNOW"
+      ],
+      "score": 0.9738
+    }
+  },
+  {
+    "ticker": "RBRK",
+    "counterparty": "NTSK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Netskope and Rubrik maintain a technology integration via the Netskope Cloud Exchange Threat Exchange Rubrik Plugin, enabling automated sharing of MD5/SHA256 threat indicators from Netskope into Rubrik Threat Hunt.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Netskope significantly expands Cloud Exchange Threat Exchange enterprise adoption over the next 2 quarters, then joint security workflow integrations with Rubrik Threat Hunt will see higher customer attach rates without materially moving standalone revenue.",
+    "source": "Netskope Cloud Exchange Documentation - Rubrik Plugin for Threat Exchange (2025-2026), netskope.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.666,
+      "excess_corr_3m": 0.783,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "INGM",
+        "MSFT",
+        "PANW",
+        "VRNS",
+        "ZS"
+      ],
+      "score": 0.9645
+    }
+  },
+  {
+    "ticker": "NVT",
+    "counterparty": "JCI",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "Both compete in AI data center liquid cooling equipment, specifically Coolant Distribution Units (CDUs) via nVent's RackChiller/modular CDU portfolio and Johnson Controls' Silent-Aire CDU platform.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Johnson Controls accelerates Silent-Aire CDU and Accelsius two-phase liquid cooling wins at hyperscalers, then nVent's data center liquid cooling order growth or margins will face incremental pricing pressure within 2 quarters.",
+    "source": "Johnson Controls Silent-Aire CDU launch (Sep 2025, https://www.johnsoncontrols.com) and nVent SC25/SC26 liquid cooling announcements (2025-2026, https://www.nvent.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.584,
+      "excess_corr_3m": 0.682,
+      "lead_lag": {
+        "leader": "JCI",
+        "lag": 2,
+        "r": -0.1685
+      },
+      "shared_counterparties": [
+        "NVDA",
+        "VRT",
+        "WCC"
+      ],
+      "score": 0.9573
+    }
+  },
+  {
+    "ticker": "ETN",
+    "counterparty": "JCI",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "Both compete in AI data center thermal management and liquid cooling equipment (CDUs and chip-to-chiller systems) following Eaton's $9.5B acquisition of Boyd Thermal and JCI's Silent-Aire CDU launch.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Eaton's Boyd Thermal integration captures bundled power-and-liquid-cooling contracts at hyperscalers, then Johnson Controls' data center thermal and CDU order growth will decelerate relative to facility capex within 2 quarters.",
+    "source": "Eaton acquisition of Boyd Thermal announcement and closing (Nov 3, 2025 / Mar 12, 2026, https://www.eaton.com) and Johnson Controls Silent-Aire CDU launch (Sep 2025, https://www.johnsoncontrols.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.623,
+      "excess_corr_3m": 0.651,
+      "lead_lag": {
+        "leader": "ETN",
+        "lag": 2,
+        "r": -0.1477
+      },
+      "shared_counterparties": [
+        "HON",
+        "NVDA",
+        "SBGSY",
+        "TT",
+        "VRT",
+        "WCC"
+      ],
+      "score": 0.9508
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "GLOB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct competitors in enterprise digital transformation, AI-driven operations, and IT/business services, with Globant explicitly listing Genpact among its competitors in its Form 20-F.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise IT budgets favor Globant's AI Studios over Genpact's agentic AI operations in discretionary digital transformation RFPs, then Genpact's Advanced Technology Solutions growth will lag Globant's within 2 quarters.",
+    "source": "Globant S.A. Form 20-F for FY2025 (filed Feb 27, 2026, https://www.sec.gov/edgar/browse/?CIK=0001557860)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.661,
+      "excess_corr_3m": 0.592,
+      "lead_lag": {
+        "leader": "G",
+        "lag": 4,
+        "r": -0.1589
+      },
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "GOOGL",
+        "INFY",
+        "WIT"
+      ],
+      "score": 0.9459
+    }
+  },
+  {
+    "ticker": "APLD",
+    "counterparty": "IREN",
+    "direction": "competes_with",
+    "type": "cloud",
+    "what": "Both companies pivoted from crypto mining to developing liquid-cooled AI data centers and NVIDIA-based cloud capacity, competing for hyperscaler and neocloud compute contracts and grid power.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If IREN wins a major multi-hundred-megawatt US hyperscaler AI data center lease, then Applied Digital's win-rate expectations for uncontracted power capacity will decline within 30 days.",
+    "source": "Applied Digital Polaris Forge announcements & IREN Microsoft AI Cloud release (2025-2026), https://www.applieddigital.com / https://iren.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.678,
+      "excess_corr_3m": 0.727,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWV",
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "score": 0.943
+    }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "QLYS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zscaler and Qualys maintain a technology alliance integrating Qualys VMDR asset and vulnerability telemetry into Zscaler Unified Vulnerability Management (UVM).",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Zscaler deprecates third-party VMDR ingestion in favor of native scanning within Zscaler UVM, then Qualys enterprise attach rates among joint Zscaler customers will decline within 2 quarters.",
+    "source": "Zscaler UVM and Qualys Deployment Guide / Qualys Technology Partner listing (2025-2026), https://www.zscaler.com / https://www.qualys.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-16",
+    "evidence": {
+      "excess_corr_1y": 0.604,
+      "excess_corr_3m": 0.617,
+      "lead_lag": {
+        "leader": "ZS",
+        "lag": 3,
+        "r": 0.1546
+      },
+      "shared_counterparties": [
+        "CRWD",
+        "GOOGL",
+        "PANW"
+      ],
+      "score": 0.9278
+    }
   }
 ]

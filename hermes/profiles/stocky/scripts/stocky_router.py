@@ -355,7 +355,7 @@ def order(cls):
     ranked = []
     for i, (backend, pool) in enumerate(CLASSES[cls]):
         s = P["state_of"](pool, max_age_s=6 * 3600)
-        if s in ("out", "down"):
+        if s in ("out", "down") or (pool == "claude" and s == "conserve"):   # DP 2026-12-16: Claude only within Stocky's share
             ranked.append((99, i, backend, pool, s))
             continue
         if backend.startswith("nous") and not nous_model("free" if backend.endswith("free") else "best"):

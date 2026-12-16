@@ -340,6 +340,13 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
         info["attempts"] += 1
         t0 = time.time()
         via = _claude_via_agy(slot)
+        # DP 2026-12-16: Stocky may use at most 20% of each Claude 5-hour window. When DP's Claude plan is out for Stocky
+        # and the call cannot move to agy, the slot waits (capped) instead of spending Claude.
+        if not via and slot.get("kind") == "claude_cli" and pool_state("claude") == "out":
+            info["capped"] = True
+            info["cooldown"] = True
+            info["reason"] = "claude pool out (Stocky cap: 20% of the 5-hour window)"
+            return None, info
         if via:
             info["via"] = f"agy:{via}"
             text, rc, raw, mid = _run_agy(prompt, {**slot, "model": via}, tag, attempt, timeout)

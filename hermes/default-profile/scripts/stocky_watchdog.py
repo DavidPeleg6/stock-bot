@@ -185,6 +185,18 @@ def main():
     except Exception as e:
         info["pipeline_check_error"] = repr(e)[:200]
 
+    # GitHub auto-push (Claude 2026-12-16: it aborted silently Dec 10-16)
+    try:
+        apl = Path(r"C:\Users\David\Desktop\stock-bot\stock-network\rebuild-kit\tools\auto_push.log")
+        lines = apl.read_text(encoding="utf-8", errors="replace").strip().splitlines()
+        good = [l for l in lines if " pushed:" in l or " no changes" in l]
+        info["auto_push_last_ok"] = good[-1][:16] if good else None
+        if lines and ("ABORT" in lines[-1] or "FAILED" in lines[-1]) and (
+                not good or (now - dt.datetime.strptime(good[-1][:16], "%Y-%m-%d %H:%M").timestamp()) > 24 * 3600):
+            problems.append(("auto_push", f"GitHub auto-push has not succeeded since {info['auto_push_last_ok']}: {lines[-1][17:200]}"))
+    except Exception as e:
+        info["auto_push_check_error"] = repr(e)[:200]
+
     # Gemma
     try:
         urllib.request.urlopen("http://127.0.0.1:18434/health", timeout=5)
@@ -193,7 +205,31 @@ def main():
         code = getattr(e, "code", None)
         info["gemma"] = "up" if code in (401, 403, 404) else f"down ({type(e).__name__})"
         if info["gemma"].startswith("down"):
-            problems.append(("gemma", "The local Gemma server (127.0.0.1:18434), Stocky's fallback model, is not answering."))
+            # Claude 2026-12-16: start the keeper (boots Hermes's managed llama-server and keeps it up) instead of only alerting
+            started = False
+            try:
+                import subprocess
+                pidf = STOCKY / "cache" / "gemma_keeper.pid"
+                alive = False
+                if pidf.exists():
+                    r = subprocess.run(["tasklist", "/FI", f"PID eq {pidf.read_text().strip()}", "/NH"],
+                                       capture_output=True, text=True, timeout=20)
+                    alive = "python" in r.stdout.lower()
+                if not alive:
+                    py = r"D:\Hermes\tools\python-3.14.9+20261021-win32-x64\pythonw.exe"
+                    args = [py, "-I", r"D:\Hermes\scripts\stocky_gemma_keeper.py"]
+                    try:   # DETACHED | NEW_GROUP | BREAKAWAY_FROM_JOB; a job without breakaway rights refuses the last flag
+                        subprocess.Popen(args, close_fds=True, creationflags=0x00000008 | 0x00000200 | 0x01000000)
+                    except PermissionError:
+                        subprocess.Popen(args, close_fds=True, creationflags=0x00000008 | 0x00000200)
+                    started = True
+            except Exception as e2:
+                info["gemma_keeper_error"] = repr(e2)[:200]
+            if started:
+                fixes.append("Local Gemma server was down; started the Gemma keeper to boot it and keep it up.")
+            else:
+                problems.append(("gemma", "The local Gemma server (127.0.0.1:18434), Stocky's fallback model, is not answering "
+                                          "(keeper is running or failed to start; see profiles/stocky/logs/gemma_keeper.log)."))
 
     info["checked_at"] = dt.datetime.now().isoformat(timespec="seconds")
     info["problems"] = [p for _, p in problems]

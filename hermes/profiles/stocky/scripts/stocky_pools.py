@@ -60,10 +60,15 @@ CATALOG_EVERY_S = 3600
 
 # Caps: the share of each window Stocky may use. The rest is kept for DP's own use and the engine.
 CAPS = {
-    "claude": {"five_hour": 0.90, "week": 0.85},        # DP uses Claude interactively + monthly engine runs
+    # DP 2026-12-16: "be frugal ... stocky should only take up to 20% of the 5 hour limit every time" and last the week.
+    # The usage API reports the whole account (DP's own use included), so Stocky stops all Claude work once the 5-hour
+    # window is at 20% and keeps to half the week, paced (the other half is DP's).
+    "claude": {"five_hour": 0.20, "week": 0.50},
     "agy_gemini": {"five_hour": 0.95, "week": 0.90},    # engine's gemini-neon forecaster + plan reviews
     "agy_claude": {"five_hour": 0.95, "week": 0.95},
-    "nous": {"day": 0.90, "week": 0.90, "month": 0.90},  # DP's Hermes chat also draws on it
+    # DP 2026-12-16: "I don't mind the usage in the Hermes account going wild": no pacing, use it all; past a limit the
+    # governor moves the Nous lanes to the free model, which Nous never counts.
+    "nous": {"day": 1.00, "week": 1.00, "month": 1.00},
 }
 LENGTH_S = {"five_hour": 5 * 3600, "day": 86400, "week": 7 * 86400, "month": 30 * 86400}
 SHORT = {"five_hour", "day"}
@@ -96,7 +101,7 @@ def window(name, used, resets_at, cap):
     if resets_at:
         start = resets_at - dt.timedelta(seconds=length)
         elapsed = min(1.0, max(0.0, (now - start).total_seconds() / length))
-    if name in SHORT or elapsed is None:
+    if name in SHORT or elapsed is None or cap >= 1.0:   # cap 1.0 = unpaced: spend freely up to the limit
         target = cap
     else:
         target = min(cap, elapsed * cap + LEAD)
