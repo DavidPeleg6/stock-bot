@@ -792,6 +792,13 @@ def create_schema(cur):
         sleeve TEXT, weight REAL, entry_price REAL, stop REAL,
         vol20_daily_pct REAL, traded REAL, imported_at TEXT,
         PRIMARY KEY (plan_sha256, book_name, ticker, side))""")
+    # DB-DEPTH step 28: materialized daily CLOSE path inside the frozen OOS
+    # window (date > asof_price_date) for the frozen positions only. Read from
+    # canonical `prices` in Python (read-only), so the step-28 views stay
+    # imp_*-only. One row per (plan sha, ticker, date); VERBATIM close.
+    cur.execute("""CREATE TABLE IF NOT EXISTS imp_position_close_path (
+        plan_sha256 TEXT, ticker TEXT, date TEXT, close REAL,
+        imported_at TEXT, PRIMARY KEY (plan_sha256, ticker, date))""")
 
 
 def migrate_imp_schema(cur):
@@ -5862,6 +5869,328 @@ def create_step27_views(cur):
     """)
 
 
+# --- DB-DEPTH step 28: frozen-position OOS close path vs stop / review --------
+def import_position_close_path(cur, now):
+    """DB-DEPTH step 28: materialize the DAILY CLOSES of each frozen position
+    strictly after asof_price_date (the same OOS window as step 15's
+    n_oos_bars), read READ-ONLY from canonical `prices`.
+
+    Why materialized: the step-28 views must stay imp_*-only (step 22
+    convention), and canonical `prices` cannot sit in a view FROM/JOIN. Per
+    (ticker,date) a duplicate canonical row keeps the LAST inserted rowid, the
+    same tie-break as step 15's window. Idempotent upsert keyed on
+    (plan_sha256, ticker, date); rows of other snapshots and vanished bars are
+    pruned. Canonical untouched. Close values are VERBATIM (no adjustment).
+    """
+    snap = cur.execute(
+        "SELECT sha256, asof FROM imp_plan_snapshot_current").fetchone()
+    sha, asof = (snap[0], snap[1]) if snap else ("", "")
+    asof_price_date = cur.execute(
+        "SELECT MAX(date) FROM prices WHERE date <= ?", (asof,)).fetchone()[0]
+    tickers = [r[0] for r in cur.execute(
+        "SELECT DISTINCT ticker FROM imp_plan_positions "
+        "WHERE ticker IS NOT NULL ORDER BY ticker")]
+    rows = {}
+    if asof_price_date and tickers:
+        ph = ",".join("?" for _ in tickers)
+        for t, d, c in cur.execute(
+                "SELECT ticker, date, close FROM prices WHERE ticker IN (" + ph +
+                ") AND close IS NOT NULL AND date > ? ORDER BY rowid",
+                tuple(tickers) + (asof_price_date,)):
+            rows[(t, d)] = c   # later rowid overwrites an earlier duplicate
+    stale_other = cur.execute(
+        "DELETE FROM imp_position_close_path WHERE plan_sha256 IS NOT ?",
+        (sha,)).rowcount
+    existing = {(r[0], r[1]): r[2] for r in cur.execute(
+        "SELECT ticker, date, close FROM imp_position_close_path "
+        "WHERE plan_sha256 = ?", (sha,))}
+    inserted = updated = skipped = 0
+    seen = set()
+    for (t, d), c in rows.items():
+        seen.add((t, d))
+        if (t, d) not in existing:
+            cur.execute("INSERT INTO imp_position_close_path "
+                        "(plan_sha256, ticker, date, close, imported_at) "
+                        "VALUES (?,?,?,?,?)", (sha, t, d, c, now))
+            inserted += 1
+        elif existing[(t, d)] != c:
+            cur.execute("UPDATE imp_position_close_path SET close=?, "
+                        "imported_at=? WHERE plan_sha256=? AND ticker=? "
+                        "AND date=?", (c, now, sha, t, d))
+            updated += 1
+        else:
+            skipped += 1
+    stale = sorted(set(existing) - seen)
+    for t, d in stale:
+        cur.execute("DELETE FROM imp_position_close_path WHERE plan_sha256=? "
+                    "AND ticker=? AND date=?", (sha, t, d))
+    return {"rows": len(rows), "tickers": len(tickers),
+            "asof_price_date": asof_price_date, "inserted": inserted,
+            "updated": updated, "skipped": skipped,
+            "stale_deleted": len(stale), "other_sha_deleted": stale_other}
+
+
+def create_step28_views(cur):
+    """DB-DEPTH step 28: the DESCRIPTIVE close-path surface that step 27
+    deferred ('whether a stop or review level was touched inside the OOS
+    window', needs the daily close path).
+
+    imp_position_path_levels: 1 row per frozen position (12), 1:1 on the
+      PRIMARY KEY ticker of imp_position_trade_levels. Per position, over the
+      DAILY CLOSES strictly after asof_price_date (imp_position_close_path):
+      n_path_closes (COUNT of closes, COALESCE-to-0), path min/max close with
+      their first dates, closes below stop_loss and at/above review_level
+      (counts and first dates), two 0/1 flags any_close_below_stop_in_oos /
+      any_close_at_or_above_review_in_oos, and path_bars_delta = n_path_closes
+      minus imp_oos_window.n_oos_bars (conservation, expected 0).
+
+    STATED SEMANTICS (the view is misread without these):
+      - CLOSE-BASED, NOT INTRADAY. A close below stop_loss does not say a
+        SELL STOP order would have filled (the order is on price, intraday);
+        intraday lows/highs are not in our data.
+      - stop_loss is an ABSOLUTE price, frozen as entry_limit * (1 - 30%)
+        (the trade_json stop_loss_pct); it is NOT anchored to asof_close.
+      - review_level is a thesis re-check level (trade_json review_note),
+        NOT an automatic sell and NOT a take-profit; take_profit is verbatim.
+      - The 0/1 flags are NULL when there is no close path or no level,
+        and 0 when a path exists and no close crossed the level. NULL stays
+        NULL, never 0.0; counts are COALESCE-to-0 only when a path exists.
+
+    imp_position_path_levels_summary: 1 structural row (rows vs
+      imp_plan_positions rows_delta, positions with a path, closes total,
+      path/bar mismatches, flag counts). No AVG rollup, no verdict.
+
+    NO stop-hit rate, drawdown, slippage/fill model, stop-policy or sizing
+    verdict, severity, IC/beta/Sharpe, stance or invented relationship.
+    Those stay with the engine / <month>.books.json (§5, §7, §11).
+    Guardrails: imp_*-only views pinned to imp_plan_snapshot_current sha256,
+    NEVER date('now'), every 1:N leg collapsed in its OWN GROUP BY ticker CTE,
+    NULLIF on the denominators, no CAST text-to-REAL, DROP VIEW before CREATE,
+    UNION-free. Rejected premise: none (probed: imp_position_trade_levels
+    carries stop/review/asof_close/last_bar_* and imp_oos_window carries
+    n_oos_bars; canonical prices is (ticker, date, close)).
+    """
+    cur.execute("DROP VIEW IF EXISTS imp_position_path_levels_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_position_path_levels")
+    cur.execute("""CREATE VIEW imp_position_path_levels AS
+        WITH
+        pth AS (
+            SELECT ticker, date, close FROM imp_position_close_path
+            WHERE plan_sha256 = (SELECT sha256 FROM imp_plan_snapshot_current)
+        ),
+        agg AS (
+            SELECT ticker, COUNT(close) AS n_path_closes,
+                   MIN(close) AS path_min_close, MAX(close) AS path_max_close,
+                   MIN(date) AS path_first_date, MAX(date) AS path_last_date
+            FROM pth GROUP BY ticker
+        ),
+        mn_d AS (
+            SELECT p.ticker, MIN(p.date) AS path_min_close_date
+            FROM pth p JOIN agg a ON a.ticker = p.ticker
+                                 AND p.close = a.path_min_close
+            GROUP BY p.ticker
+        ),
+        mx_d AS (
+            SELECT p.ticker, MIN(p.date) AS path_max_close_date
+            FROM pth p JOIN agg a ON a.ticker = p.ticker
+                                 AND p.close = a.path_max_close
+            GROUP BY p.ticker
+        ),
+        stp AS (
+            SELECT p.ticker,
+                   SUM(CASE WHEN p.close < t.stop_loss THEN 1 ELSE 0 END)
+                       AS n_below_stop,
+                   MIN(CASE WHEN p.close < t.stop_loss THEN p.date END)
+                       AS first_below_stop_date
+            FROM pth p JOIN imp_position_trade_levels t ON t.ticker = p.ticker
+            WHERE t.stop_loss IS NOT NULL
+            GROUP BY p.ticker
+        ),
+        rvw AS (
+            SELECT p.ticker,
+                   SUM(CASE WHEN p.close >= t.review_level THEN 1 ELSE 0 END)
+                       AS n_at_or_above_review,
+                   MIN(CASE WHEN p.close >= t.review_level THEN p.date END)
+                       AS first_at_or_above_review_date
+            FROM pth p JOIN imp_position_trade_levels t ON t.ticker = p.ticker
+            WHERE t.review_level IS NOT NULL
+            GROUP BY p.ticker
+        )
+        SELECT tl.plan_sha256, tl.ticker,
+               tl.entry_limit, tl.stop_loss, tl.review_level, tl.take_profit,
+               tl.asof_close, tl.last_close, tl.last_price_date, tl.n_oos_bars,
+               COALESCE(a.n_path_closes, 0) AS n_path_closes,
+               a.path_first_date, a.path_last_date,
+               a.path_min_close, mn.path_min_close_date,
+               a.path_max_close, mx.path_max_close_date,
+               CASE WHEN a.path_min_close IS NULL OR tl.stop_loss IS NULL THEN NULL
+                    ELSE a.path_min_close / NULLIF(tl.stop_loss, 0) - 1
+               END AS path_min_close_vs_stop_pct,
+               CASE WHEN a.path_max_close IS NULL OR tl.review_level IS NULL THEN NULL
+                    ELSE a.path_max_close / NULLIF(tl.review_level, 0) - 1
+               END AS path_max_close_vs_review_pct,
+               CASE WHEN COALESCE(a.n_path_closes, 0) = 0 OR tl.stop_loss IS NULL
+                    THEN NULL ELSE COALESCE(stp.n_below_stop, 0) END
+                   AS n_closes_below_stop,
+               stp.first_below_stop_date,
+               CASE WHEN COALESCE(a.n_path_closes, 0) = 0 OR tl.stop_loss IS NULL
+                    THEN NULL
+                    WHEN COALESCE(stp.n_below_stop, 0) > 0 THEN 1 ELSE 0
+               END AS any_close_below_stop_in_oos,
+               CASE WHEN COALESCE(a.n_path_closes, 0) = 0 OR tl.review_level IS NULL
+                    THEN NULL ELSE COALESCE(rvw.n_at_or_above_review, 0) END
+                   AS n_closes_at_or_above_review,
+               rvw.first_at_or_above_review_date,
+               CASE WHEN COALESCE(a.n_path_closes, 0) = 0 OR tl.review_level IS NULL
+                    THEN NULL
+                    WHEN COALESCE(rvw.n_at_or_above_review, 0) > 0 THEN 1 ELSE 0
+               END AS any_close_at_or_above_review_in_oos,
+               tl.last_bar_below_stop, tl.last_bar_at_or_above_review,
+               CASE WHEN tl.n_oos_bars IS NULL THEN NULL
+                    ELSE COALESCE(a.n_path_closes, 0) - tl.n_oos_bars
+               END AS path_bars_delta
+        FROM imp_position_trade_levels tl
+        LEFT JOIN agg a ON a.ticker = tl.ticker
+        LEFT JOIN mn_d mn ON mn.ticker = tl.ticker
+        LEFT JOIN mx_d mx ON mx.ticker = tl.ticker
+        LEFT JOIN stp ON stp.ticker = tl.ticker
+        LEFT JOIN rvw ON rvw.ticker = tl.ticker
+    """)
+    cur.execute("""CREATE VIEW imp_position_path_levels_summary AS
+        SELECT COUNT(*) AS n_rows,
+               (SELECT COUNT(*) FROM imp_plan_positions) AS n_positions,
+               COUNT(*) - (SELECT COUNT(*) FROM imp_plan_positions) AS rows_delta,
+               COALESCE(SUM(CASE WHEN n_path_closes > 0 THEN 1 ELSE 0 END), 0)
+                   AS n_with_path,
+               COALESCE(SUM(n_path_closes), 0) AS n_path_closes_total,
+               COALESCE(SUM(CASE WHEN path_bars_delta <> 0 THEN 1 ELSE 0 END), 0)
+                   AS n_path_bars_mismatch,
+               COALESCE(SUM(CASE WHEN any_close_below_stop_in_oos = 1
+                                 THEN 1 ELSE 0 END), 0)
+                   AS n_any_close_below_stop,
+               COALESCE(SUM(CASE WHEN any_close_at_or_above_review_in_oos = 1
+                                 THEN 1 ELSE 0 END), 0)
+                   AS n_any_close_at_or_above_review,
+               COALESCE(SUM(CASE WHEN last_bar_below_stop = 1
+                                 THEN 1 ELSE 0 END), 0) AS n_last_bar_below_stop,
+               COALESCE(SUM(CASE WHEN last_bar_at_or_above_review = 1
+                                 THEN 1 ELSE 0 END), 0)
+                   AS n_last_bar_at_or_above_review
+        FROM imp_position_path_levels
+    """)
+
+
+def create_step29_views(cur):
+    """DB-DEPTH step 29: DESCRIPTIVE full tier mix of the claims linked to each
+    frozen position. Step 9 (imp_position_claim_coverage) counts only the
+    sizing-eligible classes; the T3/T4/UNRESOLVED/UNTAGGED links were visible
+    only inside n_claims. This breaks every linked claim down by its
+    firewall_class, so the viewer can show what sits under a position without
+    implying that it is sized.
+
+    imp_position_claim_tier_mix: 1 row per frozen position (LEFT JOIN from
+      imp_plan_positions, so a position with no links still shows with
+      has_links=0 and zero counts). Six per-class counts plus n_other_class
+      (any class outside the six-value vocabulary, incl. NULL, so unknown tags
+      stay visible), n_links, the is_current / expired / within_window /
+      sizing_eligible counts, and mix_delta = sum of the seven class counts
+      minus n_links (conservation, expected 0). The 1:N leg is collapsed in its
+      OWN GROUP BY ticker CTE. plan_sha256 = imp_plan_snapshot_current sha256.
+    imp_position_claim_tier_mix_summary: 1 structural row (positions vs rows,
+      links total vs imp_position_claim_links, mix_delta total, class totals).
+
+    STATED SEMANTICS:
+      - The class is the claim's own tier tag mapped to firewall_class (step 9):
+        CONFIRMED->T1_PRIMARY, REPORTED->T2_REPORTED, UNCONFIRMED->T3_UNCONFIRMED,
+        RUMOR->T4_RUMOR, UNRESOLVED, UNTAGGED. Verbatim tag, not re-graded.
+      - A class count is NOT a sizing or firewall verdict. The T2 two-domain
+        check and sizing_eligible stay in imp_position_claim_coverage and with
+        §5 / the engine. No weighting, score, stance, IC or invented relationship.
+      - Counts only; COALESCE-to-0 on counts; no CAST text-to-REAL; NEVER
+        date('now'). DROP VIEW before CREATE; imp_*-only; UNION-free.
+    Rejected/adapted premise: imp_plan_positions has no plan_sha256 column
+    (PRIMARY KEY ticker), so the snapshot pin is a subselect on
+    imp_plan_snapshot_current. Probed live: imp_position_claim_links carries
+    ticker, claim_id, tier, firewall_class, is_current, expired, within_window,
+    sizing_eligible.
+    """
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_tier_mix_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_tier_mix")
+    cur.execute("""CREATE VIEW imp_position_claim_tier_mix AS
+        WITH
+        lk AS (
+            SELECT ticker,
+                   COUNT(*) AS n_links,
+                   SUM(CASE WHEN firewall_class = 'T1_PRIMARY' THEN 1 ELSE 0 END)
+                       AS n_t1_primary,
+                   SUM(CASE WHEN firewall_class = 'T2_REPORTED' THEN 1 ELSE 0 END)
+                       AS n_t2_reported,
+                   SUM(CASE WHEN firewall_class = 'T3_UNCONFIRMED' THEN 1 ELSE 0 END)
+                       AS n_t3_unconfirmed,
+                   SUM(CASE WHEN firewall_class = 'T4_RUMOR' THEN 1 ELSE 0 END)
+                       AS n_t4_rumor,
+                   SUM(CASE WHEN firewall_class = 'UNRESOLVED' THEN 1 ELSE 0 END)
+                       AS n_unresolved,
+                   SUM(CASE WHEN firewall_class = 'UNTAGGED' THEN 1 ELSE 0 END)
+                       AS n_untagged,
+                   SUM(CASE WHEN firewall_class IS NULL OR firewall_class NOT IN
+                            ('T1_PRIMARY','T2_REPORTED','T3_UNCONFIRMED',
+                             'T4_RUMOR','UNRESOLVED','UNTAGGED')
+                            THEN 1 ELSE 0 END) AS n_other_class,
+                   SUM(CASE WHEN is_current = 1 THEN 1 ELSE 0 END) AS n_current,
+                   SUM(CASE WHEN expired = 1 THEN 1 ELSE 0 END) AS n_expired,
+                   SUM(CASE WHEN within_window = 1 THEN 1 ELSE 0 END)
+                       AS n_within_window,
+                   SUM(CASE WHEN sizing_eligible = 1 THEN 1 ELSE 0 END)
+                       AS n_sizing_eligible
+            FROM imp_position_claim_links
+            GROUP BY ticker
+        )
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current) AS plan_sha256,
+               p.ticker, p.weight,
+               CASE WHEN lk.ticker IS NULL THEN 0 ELSE 1 END AS has_links,
+               COALESCE(lk.n_links, 0) AS n_links,
+               COALESCE(lk.n_t1_primary, 0) AS n_t1_primary,
+               COALESCE(lk.n_t2_reported, 0) AS n_t2_reported,
+               COALESCE(lk.n_t3_unconfirmed, 0) AS n_t3_unconfirmed,
+               COALESCE(lk.n_t4_rumor, 0) AS n_t4_rumor,
+               COALESCE(lk.n_unresolved, 0) AS n_unresolved,
+               COALESCE(lk.n_untagged, 0) AS n_untagged,
+               COALESCE(lk.n_other_class, 0) AS n_other_class,
+               COALESCE(lk.n_current, 0) AS n_current,
+               COALESCE(lk.n_expired, 0) AS n_expired,
+               COALESCE(lk.n_within_window, 0) AS n_within_window,
+               COALESCE(lk.n_sizing_eligible, 0) AS n_sizing_eligible,
+               (COALESCE(lk.n_t1_primary, 0) + COALESCE(lk.n_t2_reported, 0)
+                + COALESCE(lk.n_t3_unconfirmed, 0) + COALESCE(lk.n_t4_rumor, 0)
+                + COALESCE(lk.n_unresolved, 0) + COALESCE(lk.n_untagged, 0)
+                + COALESCE(lk.n_other_class, 0)) - COALESCE(lk.n_links, 0)
+                   AS mix_delta
+        FROM imp_plan_positions p
+        LEFT JOIN lk ON lk.ticker = p.ticker
+    """)
+    cur.execute("""CREATE VIEW imp_position_claim_tier_mix_summary AS
+        SELECT COUNT(*) AS n_rows,
+               (SELECT COUNT(*) FROM imp_plan_positions) AS n_positions,
+               COUNT(*) - (SELECT COUNT(*) FROM imp_plan_positions) AS rows_delta,
+               COALESCE(SUM(has_links), 0) AS n_positions_with_links,
+               COALESCE(SUM(n_links), 0) AS n_links_total,
+               (SELECT COUNT(*) FROM imp_position_claim_links) AS n_links_table,
+               COALESCE(SUM(n_links), 0)
+                   - (SELECT COUNT(*) FROM imp_position_claim_links) AS links_delta,
+               COALESCE(SUM(mix_delta), 0) AS mix_delta_total,
+               COALESCE(SUM(n_t1_primary), 0) AS n_t1_primary,
+               COALESCE(SUM(n_t2_reported), 0) AS n_t2_reported,
+               COALESCE(SUM(n_t3_unconfirmed), 0) AS n_t3_unconfirmed,
+               COALESCE(SUM(n_t4_rumor), 0) AS n_t4_rumor,
+               COALESCE(SUM(n_unresolved), 0) AS n_unresolved,
+               COALESCE(SUM(n_untagged), 0) AS n_untagged,
+               COALESCE(SUM(n_other_class), 0) AS n_other_class,
+               COALESCE(SUM(n_sizing_eligible), 0) AS n_sizing_eligible
+        FROM imp_position_claim_tier_mix
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -5921,6 +6250,9 @@ def main():
     create_step25_views(cur)                       # step 25 (query-time only)
     create_step26_views(cur)                       # step 26 (query-time only)
     create_step27_views(cur)                       # step 27 (query-time only)
+    pcp = import_position_close_path(cur, now)     # step 28 (materialized from canonical prices RO)
+    create_step28_views(cur)                       # step 28 (query-time only)
+    create_step29_views(cur)                       # step 29 (query-time only)
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]
@@ -5999,6 +6331,9 @@ def main():
           f"pending={ev['pending']} | upsert inserted={ev['inserted']} "
           f"updated={ev['updated']} skipped={ev['skipped']}")
     print(f"position outcomes: {n_pos_out}")
+    print(f"path levels (step 28): closes_rows={pcp['rows']} tickers={pcp['tickers']} "
+          f"asof_price_date={pcp['asof_price_date']} ins={pcp['inserted']} upd={pcp['updated']} "
+          f"skip={pcp['skipped']} stale={pcp['stale_deleted']} other_sha={pcp['other_sha_deleted']}")
     n_due = cur.execute("SELECT COUNT(*) FROM imp_test_due").fetchone()[0]
     n_due_week = cur.execute("SELECT COUNT(*) FROM imp_test_due WHERE resolves_this_week=1").fetchone()[0]
     n_risk = cur.execute("SELECT COUNT(*) FROM imp_plan_position_risks").fetchone()[0]
