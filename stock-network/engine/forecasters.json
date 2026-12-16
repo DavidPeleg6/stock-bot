@@ -29,6 +29,26 @@
       "timeout_s": 1300,
       "status": "probation",
       "max_parallel": 1
+    },
+    {
+      "id": "hy4",
+      "kind": "nous",
+      "model": "tencent/hy4",
+      "enabled": true,
+      "daily_cap": 60,
+      "timeout_s": 900,
+      "status": "probation",
+      "max_parallel": 1
+    },
+    {
+      "id": "solar-mini",
+      "kind": "nous",
+      "model": "upstage/solar-mini-4-5",
+      "enabled": true,
+      "daily_cap": 120,
+      "timeout_s": 900,
+      "status": "probation",
+      "max_parallel": 1
     }
   ],
   "pooling": {

@@ -33,7 +33,8 @@ def main():
             f.write("\ntools/auto_push.log\n")
     rc, out = sh(PY, str(KIT / "tools" / "sync_from_live.py"), timeout=3600)
     if rc != 0:
-        log("ABORT: sync/secret scan failed, nothing pushed: " + " | ".join(out.strip().splitlines()[-5:]))
+        log("ABORT: sync/secret scan failed, nothing pushed: " + " | ".join(  # never log the matched values
+            l.split(" -> ")[0] for l in out.strip().splitlines()[-5:]))
         return 1
     sh(GIT, "add", "-A")
     rc, _ = sh(GIT, "diff", "--cached", "--quiet")

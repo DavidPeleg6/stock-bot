@@ -69,6 +69,13 @@ ledger = load(MR + "/ledger.json")
 today = dt.date.today()
 trk_pos = {p.get("ticker"): p for p in (trk.get("positions") or []) if isinstance(p, dict)}
 bm = trk.get("benchmarks_pct") or {}
+# Stocky may re-plan mid-month (e.g. funding day). If tracking.json still describes the old plan,
+# do not mix its P&L into the new picks.
+_plan_tk = {q.get("ticker") for q in (plan.get("positions") or []) if isinstance(q, dict)}
+_plan_entry = next((q.get("entry_date") for q in (plan.get("positions") or []) if isinstance(q, dict) and q.get("entry_date")), None)
+stale_plan = bool(trk) and (set(trk_pos) != _plan_tk or (_plan_entry and trk.get("entry_date") != _plan_entry))
+if stale_plan:
+    trk_pos = {}
 
 # ---- positions -------------------------------------------------------------
 rows, alerts, earnings = [], [], []
@@ -124,11 +131,17 @@ race.sort(key=lambda r: -(r[1] if r[1] is not None else -999))
 # ---- calendar --------------------------------------------------------------
 notes = []
 asof = trk.get("as_of") or books.get("as_of")
+if stale_plan:
+    notes.insert(0, f"Stocky re-planned on {str(plan.get('created_at') or '')[:10]}: new picks entered at the {plan.get('asof')} close "
+                 f"(entry {_plan_entry}). Live P&L for the new plan hasn't been tracked yet, so the P&L columns are blank "
+                 f"and the books race below still shows the old plan.")
 if asof:
     try:
-        age = (today - dt.date.fromisoformat(str(asof)[:10])).days
-        if age > 3:
-            notes.append(f"Price marks are {age} days old (as of {asof}). Stocky's tracking job may be stalled.")
+        d0 = dt.date.fromisoformat(str(asof)[:10])
+        missed = sum(1 for i in range(1, (today - d0).days) if (d0 + dt.timedelta(days=i)).weekday() < 5)
+        if missed >= 1:
+            notes.append(f"Price marks are from the {asof} close and {missed} newer trading day{'s' if missed != 1 else ''} "
+                         f"{'have' if missed != 1 else 'has'} no marks. Stocky's tracking job may be stalled or the PC was off.")
     except Exception:
         pass
 created = str(plan.get("created_at") or "")[:10]
@@ -143,8 +156,10 @@ except Exception:
     pass
 
 # ---- HTML ------------------------------------------------------------------
-pnl_pct = trk.get("pnl_pct")
-alpha = trk.get("alpha_spy_pp")
+pnl_pct = None if stale_plan else trk.get("pnl_pct")
+alpha = None if stale_plan else trk.get("alpha_spy_pp")
+if stale_plan:
+    trk = dict(trk, value=None, entry_date=_plan_entry)
 fc = (plan.get("forecast_1m_portfolio") or {}).get("exp_return_pct")
 S = "font-family:Segoe UI,Helvetica,Arial,sans-serif;"
 TD = "padding:6px 8px;border-bottom:1px solid #e2e8f0;font-size:13px;"
@@ -164,7 +179,7 @@ h.append(f'<div style="background:linear-gradient(120deg,#0e7490,#6d28d9,#be185d
          f'<div style="font-size:13px;opacity:.9;">Plan {esc(month)} &middot; entered {esc(trk.get("entry_date") or "")} &middot; marks as of {esc(asof)} close &middot; paper simulation</div></div>')
 h.append('<table role="presentation" cellspacing="8" style="width:100%;margin:10px 0;"><tr>')
 h.append(kpi("Main book", num(pnl_pct, 2, True, "%"), col(pnl_pct)))
-h.append(kpi("Value of $" + num(trk.get("capital") or plan.get("capital"), 0), "$" + num(trk.get("value"), 0)))
+h.append(kpi("Value of $" + num(trk.get("capital") or plan.get("capital"), 0), ("$" + num(trk.get("value"), 0)) if trk.get("value") is not None else "&mdash;"))
 h.append(kpi("SPY", num(bm.get("SPY"), 2, True, "%"), col(bm.get("SPY"))))
 h.append(kpi("vs SPY", num(alpha, 2, True, " pp"), col(alpha)))
 h.append(kpi("1-month forecast", num(fc, 2, True, "%"), col(fc)))
@@ -221,7 +236,7 @@ h.append(f'<p style="margin:18px 8px 4px;font-size:12px;color:#94a3b8;">Full int
          f'Generated {dt.datetime.now().strftime("%Y-%m-%d %H:%M")} Jerusalem from Stocky\'s live files. Paper simulation only; no trades are placed and nothing here is investment advice.</p></div>')
 
 body = "".join(h)
-subject = (f"Stocky {today.strftime('%a %b %d')}: book {num(pnl_pct, 2, True, '%')} vs SPY {num(bm.get('SPY'), 2, True, '%')}"
+subject = (f"Stocky {today.strftime('%a %b %d')}: " + (f"new plan, {len(rows)} picks (tracking pending)" if stale_plan else f"book {num(pnl_pct, 2, True, '%')} vs SPY {num(bm.get('SPY'), 2, True, '%')}")
            + (f" | {len(alerts)} alert{'s' if len(alerts) != 1 else ''}" if alerts else ""))
 text = [subject, ""] + [f"- {a}" for a in alerts] + [f"- {n}" for n in notes] + [""] + [
     f"{r['tk']}: entry {num(r['entry'])}, stop {num(r['stop'])}, last {num(r['last'])}, P&L {num(r['pnl'], 2, True, '%')}" for r in rows]

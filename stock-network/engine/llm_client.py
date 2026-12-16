@@ -212,6 +212,40 @@ def _run_claude(prompt, slot, tag, attempt, timeout):
     return text, rc, raw, model_id
 
 
+STOCKY_AGY_SCRIPT = Path(r"D:\Hermes\profiles\stocky\scripts\stocky_agy.py")
+NOUS_EXCLUDE = "agy_claude,agy_gemini,claude,gemma"
+
+
+def _run_nous(prompt, slot, tag, attempt, timeout):
+    """Hermes-only path: Hy4/solar on Nous through the router, no web, no claude/agy (via stocky_agy.py)."""
+    LOGS.mkdir(parents=True, exist_ok=True)
+    fd, pf = tempfile.mkstemp(suffix=".txt", prefix="stocknet_nous_")
+    os.close(fd)
+    Path(pf).write_text(prompt, encoding="utf-8")
+    cmd = [sys.executable, str(STOCKY_AGY_SCRIPT), "--label", f"llm_{slot['id']}_{tag}",
+           "--class", "reasoning", "--exclude", NOUS_EXCLUDE,
+           "--prompt-file", pf, "--timeout", str(int(timeout))]
+    t0 = time.time()
+    out, err, rc = "", "", None
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=int(timeout) + 120)
+        out, err, rc = p.stdout, p.stderr, p.returncode
+    except subprocess.TimeoutExpired as e:
+        def _txt(x):
+            return x if isinstance(x, str) else (x or b"").decode("utf-8", "replace")
+        out, err, rc = _txt(e.stdout), _txt(e.stderr), -1
+    finally:
+        try:
+            os.unlink(pf)
+        except OSError:
+            pass
+    seconds = time.time() - t0
+    raw = LOGS / f"llm_{slot['id']}_{tag}_{datetime.now():%Y%m%d_%H%M%S}_{os.getpid()}_{threading.get_ident() % 10000}_try{attempt}.txt"
+    raw.write_text(f"# rc={rc} seconds={seconds:.0f} prompt_chars={len(prompt)} backend=nous(router)\n# PROMPT:\n{prompt}\n\n# OUTPUT:\n{out}\n"
+                   + (f"\n[stderr]\n{err}" if err else ""), encoding="utf-8")
+    return out, rc, raw, "nous"
+
+
 def _agy_spacing():
     """Honour Stocky's agy lock only for spacing (take it briefly, never hold it during our call: that would stall its lanes)."""
     lock, last = STOCKY_AGY_DIR / "agy.lock", STOCKY_AGY_DIR / "last_call"
@@ -285,7 +319,8 @@ def _claude_via_agy(slot):
 def _report_limit(slot, text):
     lib = _pools_lib()
     pool = "claude" if slot.get("kind") == "claude_cli" else (
-        "agy_claude" if str(slot.get("model", "")).startswith("claude") else "agy_gemini")
+        "agy_claude" if str(slot.get("model", "")).startswith("claude") else (
+            "nous" if slot.get("kind") == "nous" else "agy_gemini"))
     try:
         if lib:
             lib["report_limit"](pool, f"engine slot {slot['id']}: {(text or '')[:200]}")
@@ -312,6 +347,8 @@ def ask_json(prompt, slot, tag, require_keys=None, retries=1, timeout=None):
             text, rc, raw, mid = _run_claude(prompt, slot, tag, attempt, timeout)
         elif slot["kind"] == "agy":
             text, rc, raw, mid = _run_agy(prompt, slot, tag, attempt, timeout)
+        elif slot["kind"] == "nous":
+            text, rc, raw, mid = _run_nous(prompt, slot, tag, attempt, timeout)
         else:
             raise ValueError(f"unknown slot kind {slot['kind']}")
         dt = time.time() - t0

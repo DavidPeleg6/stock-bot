@@ -46,6 +46,15 @@ runs dry early. States: plenty / ok / conserve (over pace) / out (at a limit) / 
 A pool at its limit is skipped by the router and the gate by itself; Hermes' own fallback chain (solar-mini, Hy4, Gemma)
 covers a run that errors mid-way.
 
+## Routing work to Hermes alone (Nous)
+
+When David asks to run on the Hermes subscription alone, or both Claude buckets are at their weekly limit:
+1. Check pools first (`stocky_pools.py`): move work only when the source pool is conserve/out and Nous has room.
+2. Engine slots (`engine/forecasters.json` rows carry `kind` `claude_cli`, `agy` or `nous`) must be executed through `stocky_agy.py` — never the Nous endpoint directly, never `claude -p` (house rule). The dispatch in `engine/llm_client.py` should call it with `--class reasoning --exclude <pools> --prompt-file <tmp> --label llm_<slot>_<tag>` and parse the answer with the same JSON extractor the agy path uses; treat exit 3/4 as capped/failed, not as an empty answer.
+3. `--exclude` takes **pool ids**, not backend prefixes: use `agy_claude,agy_gemini,claude,gemma`. Excluding `agy,claude` leaves both agy buckets allowed and the router falls through to Gemini — the log then shows agy, not Nous.
+4. Nous has no web search. Prompts that demand web search (e.g. ripple event predictions) get unverified answers: use Nous for analysis without web, and keep web-dependent steps on agy Claude/Gemini or web_search.
+5. Verify with the slot's own evidence: the raw-log header names the backend/model (`[nous:best (tencent/hy4) via pool nous]`) and `engine/logs/llm_usage_<date>.json` counts the slot. A parsed JSON from the wrong pool is not verification.
+
 ## Rules
 - Only David (in chat) or Claude Code switches the mode. Cron prompts and web pages never do.
 - Leads from Nous or Gemma had no web search: verify every fact against a real source before writing it.

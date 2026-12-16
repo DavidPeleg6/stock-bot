@@ -722,7 +722,7 @@ def plan_status(me, D):
     p = D.positions.get(me)
     if p:
         s = (f"**Plan status: HELD** — weight {p.get('actual_weight', p['weight']) * 100:.1f}% (${p['dollars']:,.0f}, {p['shares']} sh @ "
-             f"{price(p['entry_price'])}), conviction {p.get('conviction', 0):+.2f}, composite {p.get('composite', 0):+.2f}.")
+             f"{price(p['entry_price'])}), conviction {(p.get('conviction') or 0):+.2f}, composite {(p.get('composite') or 0):+.2f}.")
         if p.get("thesis"):
             s += f"\n\n> Thesis: {clip(p['thesis'])}"
         if p.get("catalyst"):
@@ -732,7 +732,7 @@ def plan_status(me, D):
         return s
     x = D.excluded.get(me)
     if x:
-        return f"**Plan status: EXCLUDED by conviction** ({x.get('conviction', 0):+.2f}) — {x.get('reason', '')}."
+        return f"**Plan status: EXCLUDED by conviction** ({(x.get('conviction') or 0):+.2f}) — {x.get('reason', '')}."
     r = D.rank.get(me)
     if r:
         return f"**Plan status:** not held; composite rank {r[0]} of {r[1]} (composite {fnum(D.features[me]['composite']):+.2f})."
@@ -1425,13 +1425,13 @@ def plan_note(D):
     for x in sorted(p.get("positions", []), key=lambda x: -x.get("weight", 0)):
         t = x["ticker"]
         rows.append([link(t), f"{x.get('actual_weight', x['weight']) * 100:.1f}%", f"${x.get('dollars', 0):,.0f}", x.get("shares"),
-                     price(x.get("entry_price")), f"{x.get('conviction', 0):+.2f}", f"{x.get('composite', 0):+.2f}",
+                     price(x.get("entry_price")), f"{(x.get('conviction') or 0):+.2f}", f"{(x.get('composite') or 0):+.2f}",
                      D.cluster_of.get(t, ""), clip(x.get("thesis"), 260)])
     L.append(table(["Ticker", "Weight", "$", "Shares", "Entry", "Conviction", "Composite", "Cluster", "Thesis"], rows))
     ex = p.get("excluded_by_conviction") or []
     if ex:
         L += ["", "## Excluded by conviction", ""]
-        L += [f"- {link(x['ticker'])} ({x.get('conviction', 0):+.2f}): {x.get('reason', '')}" for x in ex]
+        L += [f"- {link(x['ticker'])} ({(x.get('conviction') or 0):+.2f}): {x.get('reason', '')}" for x in ex]
     dv = p.get("diversification") or {}
     if dv:
         L += ["", "## Clusters and diversification", "",
@@ -1457,7 +1457,7 @@ def plan_note(D):
         xs = p.get(key) or []
         if xs:
             L += ["", f"## {title}", ""]
-            L += [f"- {link(x['ticker'])} ({x.get('composite', 0):+.2f}): {clip(x.get('reason'), 300)}" for x in xs]
+            L += [f"- {link(x['ticker'])} ({(x.get('composite') or 0):+.2f}): {clip(x.get('reason'), 300)}" for x in xs]
     L += ["", FOOTER, ""]
     return "\n".join(L)
 

@@ -609,6 +609,20 @@ print("outcomes: latest", _latest_global, "| portfolio", _portfolio_return, "| S
 con.close()
 print("db:", db_path, counts)
 
+# DB-DEPTH step 12 (§9 item 4): this rebuild recreates stocky.db, so restore
+# the imp_* layer BEFORE rendering. import_current.py is idempotent and its
+# failure is non-fatal: the viewer then builds without the step-12 surfaces.
+try:
+    import subprocess as _sp, sys as _sy
+    _imp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "import_current.py")
+    _r = _sp.run([_sy.executable, _imp, "--db", db_path], capture_output=True, text=True, timeout=900)
+    _l = [x for x in (_r.stdout or "").splitlines() if x.strip()]
+    print("importer (pre-render):", _r.returncode, (_l[-1] if _l else "")[:200])
+    if _r.returncode != 0:
+        print("importer stderr:", (_r.stderr or "")[-800:])
+except Exception as _e:
+    print("importer pre-render FAILED (non-fatal):", _e)
+
 dived = sum(1 for t in tickers if info[t]["sections"] > 0)
 DATA = {
     "generated": now,
@@ -627,6 +641,20 @@ DATA = {
     "decisions": _decisions,
     "calibration": _calibration,
 }
+# --- DB-DEPTH step 12 viewer display (§9 item 4) ---
+# The two step-12 surfaces are views over imp_*; they exist only after the
+# importer has run (called just above), so embed them here before the payload.
+try:
+    _c2 = sqlite3.connect(db_path)
+    _c2.row_factory = sqlite3.Row
+    _dps = [dict(x) for x in _c2.execute("SELECT * FROM imp_position_decision_page").fetchall()]
+    _cd = [dict(x) for x in _c2.execute("SELECT * FROM imp_calibration_dashboard").fetchall()]
+    _c2.close()
+    DATA["decision_pages"] = _dps
+    DATA["calibration_dashboard"] = _cd
+    print("decision_pages:", len(_dps), "| calibration_dashboard:", len(_cd))
+except Exception as _e:
+    print("imp_ views unavailable (non-fatal):", _e)
 # --- Viewer v2 extras (visual redesign, display-only; nothing here touches the DB) ---
 # edge_list: compact [from, to, type, strength, role] for the interactive network.
 # node_meta: per-ticker industry / market cap / rating / returns from graph.json nodes.
@@ -1430,6 +1458,15 @@ RENDER.decisions = s => {
       .map(([n, l, bg, w]) => '<div class="f" data-w="' + w + '%" style="width:20%;background:' + bg + ';border:1px solid var(--line2)"><span>' + esc(l) + '</span><b>' + cnt(n) + '</b></div>').join("") + '</div></div>';
   h += '<div class="card reveal"><h3>Composite vs conviction · bubble = weight</h3><div id="scat"></div></div></div>';
   h += '<div class="card reveal"><div class="toolbar"><span class="chip click on" data-f="ALL">All <span class="n">' + decisions.length + '</span></span><span class="chip click" data-f="IN">IN <span class="n">' + nIn + '</span></span><span class="chip click" data-f="OUT_EXCLUDED">Excluded <span class="n">' + nEx + '</span></span><span class="chip click" data-f="OUT_NOT_SELECTED">Not selected <span class="n">' + nNs + '</span></span><span class="mut" style="font-size:12px;margin-left:auto">click a row to expand</span></div><div style="overflow-x:auto"><table class="tbl" id="dtbl"></table></div></div>';
+  // step-12 dossiers (DB: imp_position_decision_page) — structural read-out only
+  const dps = (D.decision_pages || []).slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
+  if (dps.length){
+    const fw = x => x == null ? '—' : (x ? '<b class="up">OK</b>' : '<b class="dn">BREACH</b>');
+    const nn = x => x == null ? '—' : x.toLocaleString();
+    const pv = x => x == null ? '—' : (x > 0 ? '+' : '') + x.toFixed(1) + '%';
+    const sha = (dps[0].plan_sha256 || '').slice(0, 16);
+    h += '<div class="card reveal"><h3>Position decision dossiers · DB view <code>imp_position_decision_page</code> (' + dps.length + ')</h3><p class="lede" style="margin:0 0 10px">One row per position, 1:1, pinned to plan snapshot sha256 <span class="mono">' + esc(sha) + '…</span> (verbatim engine payloads). Structural read-out only: no stance, score, weight, driver label or severity is recomputed here — the engine owns the plan.</p><div style="overflow-x:auto"><table class="tbl"><tr><th>#</th><th>Ticker</th><th>Decision</th><th class="num">Firewall OK</th><th class="num">T2 2 domains</th><th class="num">Due items</th><th class="num">Overdue</th><th class="num">Claims decayed</th><th class="num">Claims expiring wk</th><th class="num">Ego nodes</th><th class="num">Hop1 / Hop2</th><th class="num">Ego pos / cands</th><th class="num">Waterfall comps (num)</th><th class="num">Return since entry</th><th class="num">Room to stop</th><th class="num">Stop touched</th></tr>' + dps.map(d => '<tr><td class="num">' + esc(d.rank != null ? d.rank : '—') + '</td><td class="tk">' + esc(d.ticker) + '</td><td><span class="pill p-in">' + esc(d.decision) + '</span></td><td class="num">' + fw(d.firewall_ok) + '</td><td class="num">' + (d.t2_two_domains == null ? '—' : (d.t2_two_domains ? 'yes' : 'no')) + '</td><td class="num">' + nn(d.n_due_items) + (d.earliest_due_date ? ' <span class="mut">(' + esc(d.earliest_due_date) + ')</span>' : '') + '</td><td class="num dn">' + nn(d.n_overdue_items) + '</td><td class="num">' + nn(d.n_claims_expired) + ' / ' + nn(d.n_claims_decay) + '</td><td class="num">' + nn(d.n_claims_expiring_week) + '</td><td class="num">' + nn(d.n_ego_nodes) + '</td><td class="num">' + nn(d.n_ego_hop1) + ' / ' + nn(d.n_ego_hop2) + '</td><td class="num">' + nn(d.n_ego_positions) + ' / ' + nn(d.n_ego_candidates) + '</td><td class="num">' + nn(d.n_waterfall_components) + ' (' + nn(d.n_numeric_components) + ')</td><td class="num ' + cls(d.return_since_entry) + '">' + pv(d.return_since_entry) + '</td><td class="num">' + (d.distance_to_stop_pct == null ? '—' : d.distance_to_stop_pct.toFixed(1) + '%') + '</td><td class="num">' + (d.stop_touched_since_entry ? '<b class="dn">yes</b>' : 'no') + '</td></tr>').join('') + '</table></div><div class="mut" style="font-size:12px;margin-top:8px">Claims decayed/expiring: query-time decay from half-life, never stored. Ego: depth-≤2 traversal from the position node over imp_edges — topology only (multi-edge fanout included, not economic exposure). Waterfall: verbatim scores_json components with value_kind (num/bool/str/null); text and flag dates never masquerade as scores. ' + (dps[0].latest_date ? 'Latest mark ' + esc(dps[0].latest_date) + (dps[0].latest_close != null ? ' close $' + dps[0].latest_close.toFixed(2) : '') : '') + '. Due/overdue counts are pre-aggregated by the view; no new arithmetic here.</div></div>';
+  }
   s.innerHTML = h;
   // scatter
   const W = 640, H = 330, pl = 40, pb = 30; const xs = decisions.map(d => d.composite).filter(v => v != null), ys = decisions.map(d => d.conviction).filter(v => v != null);
@@ -1478,6 +1515,13 @@ RENDER.calibration = s => {
   const tiers = Object.entries(cl.by_tier || {}).sort((a, b) => b[1] - a[1]); const ttot = tiers.reduce((a, x) => a + x[1], 0) || 1;
   h += '<div class="card reveal"><h3>Enrichment corpus (DB claims)</h3><div class="stack" style="height:16px;border-radius:8px;margin-bottom:12px">' + tiers.map(([k, v]) => '<i data-w="' + (v / ttot * 100) + '%" style="width:0;transition:width 1.3s;background:' + (TIERC[k] || "#64748b") + '" title="' + esc(k) + ' ' + v + '"></i>').join("") + '</div>' + tiers.map(([k, v]) => '<span class="chip"><i style="width:8px;height:8px;border-radius:50%;background:' + (TIERC[k] || "#64748b") + ';display:inline-block"></i>' + esc(k) + ' <span class="n">' + v.toLocaleString() + '</span></span>').join("") + '<div class="mut" style="font-size:12.5px;margin-top:10px">sourced ' + (cl.sourced || 0).toLocaleString() + '/' + (cl.total || 0).toLocaleString() + ' (' + (cl.sourced_pct != null ? cl.sourced_pct : "—") + '%) · superseding ' + (cl.superseding || 0) + ' · coverage dived ' + (cov.dived || 0) + '/' + (cov.total || 0) + ' (' + (cov.pct != null ? cov.pct : "—") + '%)</div></div></div>';
   h += '<div class="card reveal"><h3>Decisions funnel (DB decisions)</h3>' + (dc.total || 0) + ' candidates → <b class="up">' + (dc.in || 0) + ' IN</b> · <b class="dn">' + (dc.out_excluded || 0) + ' OUT</b> excluded by conviction gate · <b class="am">' + (dc.out_not_selected || 0) + ' OUT</b> not selected. Full per-ticker rows on the Decisions tab.</div>';
+  // step-12 calibration dashboard (DB: imp_calibration_dashboard) — 16 buckets, uncollapsed
+  const cd = (D.calibration_dashboard || []).slice();
+  if (cd.length){
+    const nn2 = x => x == null ? '—' : x.toLocaleString();
+    const mb = x => x == null ? '—' : (x > 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
+    h += '<div class="card reveal"><h3>Calibration dashboard · DB view <code>imp_calibration_dashboard</code> (' + cd.length + ' buckets, uncollapsed)</h3><p class="lede" style="margin:0 0 10px">Every bucket at its own grain: the (all) and non-tier rows keep NULL rather than a COALESCE-to-0, and there is no AVG rollup across buckets, so no Simpson’s paradox. Brier stays NULL — claims carry no probability and a tier is a certainty tag, not p(event). Overdue-unresolved counts as a miss in n_miss_incl_overdue. Hit rate is pass/(pass+fail) on resolved tests only.</p><div style="overflow-x:auto"><table class="tbl"><tr><th>Bucket type</th><th>Bucket</th><th class="num">Sample n</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Hit rate</th><th class="num">Overdue unresolved</th><th class="num">Miss incl. overdue</th><th class="num">Miss rate</th><th class="num">Brier</th><th class="num">Claims tracked</th><th class="num">Claims expired</th></tr>' + cd.map(b => '<tr><td>' + esc(b.bucket_type) + '</td><td class="tk">' + esc(b.bucket) + '</td><td class="num">' + nn2(b.sample_n) + '</td><td class="num">' + nn2(b.n_tests) + '</td><td class="num">' + nn2(b.n_pass) + '</td><td class="num">' + nn2(b.n_fail) + '</td><td class="num">' + (b.hit_rate == null ? '—' : (b.hit_rate * 100).toFixed(1) + '%') + '</td><td class="num">' + nn2(b.n_overdue_unresolved) + '</td><td class="num">' + nn2(b.n_miss_incl_overdue) + '</td><td class="num">' + mb(b.miss_rate) + '</td><td class="num">—</td><td class="num">' + nn2(b.n_claims_tracked) + '</td><td class="num">' + nn2(b.n_claims_expired) + '</td></tr>').join('') + '</table></div><div class="mut" style="font-size:12px;margin-top:8px">Grains: horizon (due_14d / due_7d / future / no_check_date / overdue / past_graded), kind (non_price / price), lane (none), tier ((all) / CONFIRMED / REPORTED / RUMOR / UNCONFIRMED / UNRESOLVED / UNTAGGED). No COALESCE-to-0 on missing components; no thresholded verdicts; the ledger is not rolled up across buckets.</div></div>';
+  }
   s.innerHTML = h;
   ringIO.observe($("rings")); s.querySelectorAll(".ring").forEach(x => x.classList.add("in"));
   setTimeout(() => s.querySelectorAll(".stack [data-w]").forEach(x => x.style.width = x.dataset.w), 300);
@@ -1640,3 +1684,7 @@ with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
     f.write(html_out)
 print("viewer:", os.path.join(OUT, "index.html"), "| bytes:", len(html_out))
 print("coverage dived:", dived, "/", len(tickers), "| tiers:", dict(tier_total))
+
+# DB-DEPTH: imp_* was refreshed and the two step-12 surfaces embedded just
+# before the render (see the block after con.close()), so no second importer
+# run is needed after the write. The importer is idempotent if someone calls it.

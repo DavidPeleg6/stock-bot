@@ -177,7 +177,22 @@ def sync():
         copy(LIVE_NET / "reports" / "index.html", KIT / "docs" / name)
     except Exception as e:
         print(f"plan page not copied: {e!r}")
+    redact_emails()
     print("sync done")
+
+
+def redact_emails():
+    """Personal addresses in copied prompts/jobs become a placeholder (Claude 2026-12-16; they blocked auto-push Dec 10-16)."""
+    rx = re.compile(r"[A-Za-z0-9._%+-]+@(gmail|outlook|hotmail|yahoo)\.com")
+    for p in KIT.rglob("*"):
+        if not p.is_file() or ".git" in p.parts or "tools" in p.parts or p.suffix not in {".md", ".json", ".yaml", ".yml", ".py", ".txt", ".html"}:
+            continue
+        try:
+            t = p.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        if rx.search(t):
+            p.write_text(rx.sub("<your-email>", t), encoding="utf-8")
 
 
 SECRET_PATTERNS = [
@@ -196,7 +211,7 @@ SECRET_PATTERNS = [
 def scan():
     bad = 0
     for p in KIT.rglob("*"):
-        if not p.is_file() or ".git" in p.parts or "dist" in p.parts or p.name == "sync_from_live.py" or p.suffix in {".png", ".zip"}:
+        if not p.is_file() or ".git" in p.parts or "dist" in p.parts or p.name in ("sync_from_live.py", "auto_push.log") or p.suffix in {".png", ".zip"}:
             continue
         text = p.read_text(encoding="utf-8", errors="ignore")
         for rx, label in SECRET_PATTERNS:

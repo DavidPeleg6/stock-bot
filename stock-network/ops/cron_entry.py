@@ -16,6 +16,18 @@ try:  # Claude 2026-12-09: emoji in alerts must never crash the run on a cp1252 
 except Exception:
     pass
 
+# 2026-12-14: some cron runners use a Python without numpy (forecast_ledger import fails).
+# Re-exec under the project interpreter once, guarded.
+import os as _os
+if "STOCKNET_UNDER_PY312" not in _os.environ:
+    try:
+        import numpy  # noqa: F401
+    except Exception:
+        _py312 = r"C:\Users\David\AppData\Local\Programs\Python\Python312\python.exe"
+        if _os.path.exists(_py312) and sys.executable != _py312:
+            _os.environ["STOCKNET_UNDER_PY312"] = "1"
+            _os.execv(_py312, [_py312, __file__, *sys.argv[1:]])
+
 ROOT = Path(__file__).resolve().parent.parent
 PY = r"C:\Users\David\AppData\Local\Programs\Python\Python312\python.exe"
 LOGS = ROOT / "ops" / "logs"

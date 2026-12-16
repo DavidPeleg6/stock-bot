@@ -4,7 +4,7 @@ display:
     enabled: false
     slug: paperclip
     scale: 0.35
-_config_version: 57
+_config_version: 59
 
 # ── Security ──────────────────────────────────────────────────────────
 # Secret redaction is ON by default — strings that look like API keys,
@@ -72,7 +72,7 @@ moa:
   fanout: user_turn
   enabled: true
 model:
-  default: upstage/solar-pro-4-contributor
+  default: upstage/solar-mini-4-5:free
   provider: nous
   base_url: https://inference-api.nousresearch.com/v1
   api_mode: chat_completions
@@ -173,14 +173,14 @@ _default_plugins_installed:
 fallback_providers:
   - provider: nous
     model: upstage/solar-mini-4-5:free
-  - provider: nous
-    model: tencent/hy4
   - provider: llamacpp
     model: gemma-4-12b-it-Q6_K
     base_url: http://127.0.0.1:18434/v1
     api_key: <your local server key>
+  - provider: nous
+    model: tencent/hy4
 cron:
-  model: tencent/hy4
+  model: upstage/solar-mini-4-5:free
   model_provider: nous
   max_parallel_jobs: 14
 delegation:
@@ -195,6 +195,7 @@ model_overrides:
 agent:
   max_turns: 80
   budget_warning_ratio: 0.75
+  reasoning_effort: high
 quick_commands:
   boost:
     type: exec
@@ -216,3 +217,5 @@ web:
 image_gen:
   provider: nous
   model: krea-3
+voice:
+  voice_chat_mode: chained

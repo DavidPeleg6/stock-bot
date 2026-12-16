@@ -48,7 +48,10 @@ def run(month=None, close=False, ctx=None):
     if tr.get("finalized") and not close:
         log(f"[track] {month} already finalized; skipping")
         return tr
-    series = {r["date"]: r for r in tr.get("series", []) if not r.get("intraday")}
+    # Claude 2026-12-12: after a re-plan the stored series holds the old picks; keep only rows that price every current pick
+    # from this plan's entry on (missing rows are recomputed from price_data below).
+    series = {r["date"]: r for r in tr.get("series", []) if not r.get("intraday") and r["date"] >= str(entry.date())
+              and all(t in (r.get("positions") or {}) for t in tickers)}
     capital, cash = plan["capital"], plan["cash"]
     ent = {p["ticker"]: p for p in plan["positions"]}
     b0 = plan["benchmarks"]

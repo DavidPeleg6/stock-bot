@@ -34,6 +34,8 @@ def main():
     ap.add_argument("--prompt")
     ap.add_argument("--prompt-file")
     ap.add_argument("--timeout", type=int, default=300)
+    ap.add_argument("--class", dest="cls", default="research")
+    ap.add_argument("--exclude", default="")
     a = ap.parse_args()
     try:
         ms = runpy.run_path(str(HERE / "stocky_mode.py"), run_name="stocky_mode_lib")["settings"]()
@@ -46,7 +48,9 @@ def main():
         print(f"Research-lead daily cap {cap} reached ({ms.get('mode', 'normal')} mode). Continue with web_search.")
         return 4
     R = runpy.run_path(str(HERE / "stocky_router.py"), run_name="stocky_router_lib")
-    args = ["run", "--class", "research", "--label", a.label, "--timeout", str(a.timeout)]
+    args = ["run", "--class", a.cls, "--label", a.label, "--timeout", str(a.timeout)]
+    if a.exclude:
+        args += ["--exclude", a.exclude]
     args += ["--prompt-file", a.prompt_file] if a.prompt_file else ["--prompt", a.prompt or ""]
     return R["main"](args)
 

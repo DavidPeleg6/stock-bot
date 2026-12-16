@@ -6,7 +6,7 @@ Files raw_data/ripple/: events.jsonl, predictions.jsonl (append-only), scores.js
                     5.02 / 1.01 / 1.02, events.json last_earnings today/yesterday; news.json headlines attached as context.
                     event_id = sha1(ticker|date|kind); held names first, then |move| x graph degree; max 8 per day.
   neighborhood(t)   BFS over graph edges, 2 hops, hop 2 only through strong edges, <= 25 nodes.
-  predict(event)    one LLM call (slot claude-opus by default): per neighbour sign, expected 20-trading-day excess return vs SPY (bps),
+  predict(event)    one LLM call (slot hy4 = Nous Hy4 by default since 2026-12-14; claude-opus if asked): per neighbour sign, expected 20-trading-day excess return vs SPY (bps),
                     priced_fraction_so_far, confidence, causal chain. "Already priced" uses closes BEFORE the prediction (A4).
   residual(asof)    sum conf * pred * (1 - priced) * 0.5**(age/10) minus realized excess since the prediction; never flips sign.
   score(asof)       predictions >= 20 trading days old: sign hit rate and rank IC by hop and slot; ripple_sign rows for the tournament (q = 0.5).
@@ -156,7 +156,7 @@ def _ret_since(px, t, d0, d1):
     return float(b.iloc[-1] / a.iloc[-1] - 1) if len(a) and len(b) else None
 
 
-def predict(event, slot_id="claude-opus", dry_run=False):
+def predict(event, slot_id="hy4", dry_run=False):
     import llm_client as LC
     px = load_prices(None, include_benchmarks=True)
     asof = str(px.index[-1].date())       # closes up to the last price date, i.e. before this prediction
@@ -293,7 +293,7 @@ if __name__ == "__main__":
     ap.add_argument("--residual", action="store_true")
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--asof", default=None)
-    ap.add_argument("--slot", default="claude-opus")
+    ap.add_argument("--slot", default="hy4")
     ap.add_argument("--max-events", type=int, default=8)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()

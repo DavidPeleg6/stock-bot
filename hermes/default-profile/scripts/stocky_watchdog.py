@@ -155,6 +155,36 @@ def main():
     except Exception as e:
         info["jobs_error"] = repr(e)[:200]
 
+    # Pipeline freshness (Claude 2026-12-12): a script job can report "ok" while a step inside it failed
+    # (tracking stalled Dec 10-12 on a KeyError after the re-plan and nobody was told).
+    try:
+        import glob
+        import re
+        SN = Path(r"C:\Users\David\Desktop\stock-bot\stock-network")
+        cur = json.loads((SN / "monthly_recommendations" / "current.json").read_text(encoding="utf-8"))
+        trk = json.loads((SN / "monthly_recommendations" / f"{cur['month']}.tracking.json").read_text(encoding="utf-8"))
+        bars = json.loads((SN / "raw_data" / "price_data.json").read_text(encoding="utf-8"))
+        tk = bars.get("tickers") or {}
+        ref = tk.get("SPY") or tk.get("AAPL") or {}   # {date: close}
+        last_bar = max(ref) if isinstance(ref, dict) and ref else None
+        as_of = str(trk.get("as_of") or "")[:10]
+        info["tracking_as_of"], info["last_price_bar"] = as_of, last_bar
+        if last_bar and as_of and as_of < str(last_bar)[:10]:
+            problems.append(("tracking_stale", f"Plan tracking stopped at {as_of} although prices run to {str(last_bar)[:10]} "
+                                               f"(engine/run_daily.py / track.py failing?)."))
+        logs = sorted(glob.glob(str(SN / "ops" / "logs" / "daily_20*.log")))
+        if logs:
+            txt = Path(logs[-1]).read_text(encoding="utf-8", errors="replace")
+            failed = sorted(set(re.findall(r"^### (\S+)[^\n]*exit=(?!0\b)\d+", txt, re.M)))
+            info["daily_failed_steps"] = failed
+            age_h = (now - Path(logs[-1]).stat().st_mtime) / 3600
+            if failed:
+                problems.append(("daily_steps", f"Last daily run ({Path(logs[-1]).name}) had failing steps: {', '.join(failed)}."))
+            if age_h > 80:   # Tue-Sat schedule: Sat -> Tue is the longest normal gap (~72 h)
+                problems.append(("daily_missing", f"No daily pipeline run for {age_h:.0f} h (last {Path(logs[-1]).name})."))
+    except Exception as e:
+        info["pipeline_check_error"] = repr(e)[:200]
+
     # Gemma
     try:
         urllib.request.urlopen("http://127.0.0.1:18434/health", timeout=5)
