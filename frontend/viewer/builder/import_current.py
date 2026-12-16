@@ -5761,6 +5761,107 @@ def create_step26_views(cur):
 
 
 
+# --- DB-DEPTH step 27: position trade levels vs the OOS last bar -------------
+def create_step27_views(cur):
+    """DB-DEPTH step 27: the DESCRIPTIVE trade-level surface for §11's
+    stop / review / entry-limit levels (PORTFOLIO_PLAN.md §11, C-20261208-7).
+
+    Before step 27 the frozen per-position `trade_json` (BUY LIMIT entry,
+    SELL STOP stop_loss, review_level, take_profit, sigma, max loss) was
+    stored in imp_plan_positions but NO view exposed it, and nothing put the
+    levels next to the realized OOS window (imp_oos_window). Two query-time
+    views over imp_* ONLY, pinned to the imp_plan_snapshot_current sha256/asof:
+
+    imp_position_trade_levels: 1 row per frozen position (12). VERBATIM
+      trade_json fields via json_extract (order, entry_limit,
+      entry_valid_trading_days, stop_loss, stop_loss_pct, stop_order,
+      review_level, review_note, take_profit, sigma_month_pct,
+      max_loss_if_stopped_dollars); VERBATIM imp_oos_window endpoints
+      (asof_close, last_close, last_price_date, oos_return, n_oos_bars)
+      joined 1:1 on the PRIMARY KEY ticker. Plain level-vs-price distances
+      (entry_limit vs asof_close, stop_loss vs last_close, review_level vs
+      last_close): NULL when either leg is NULL, NULLIF on the denominator.
+      last_bar_below_stop / last_bar_at_or_above_review are 0/1 comparisons
+      of the LAST BAR ONLY against the frozen level (NULL when either leg is
+      missing). They are NOT a triggered order, NOT a path event, and NOT a
+      verdict.
+
+    imp_position_trade_levels_summary: 1 structural row of counts (rows vs
+      imp_plan_positions with rows_delta, order/stop/review/take-profit
+      presence, priced-last-bar and last-bar level-comparison counts).
+
+    Deliberately NOT computed here (deferred, needs the daily close path):
+    whether a stop or review level was touched inside the OOS window (path
+    min/max), max drawdown, stop hit-rate, sizing or any stop/trade policy.
+    Those stay with the engine/<month>.books.json and §11's grading.
+
+    NO stance, score, weight beyond the frozen trade fields, verdict,
+    severity, IC/beta/Sharpe/drawdown, churn/cost-drag or invented
+    relationship. Guardrails: imp_*-only, pinned sha256/asof, NEVER
+    date('now'), every 1:1 leg joined on its PK, COALESCE-to-0 on counts only,
+    NULLIF on every denominator, NULLIF(TRIM()) text (NULL never ''/0.0),
+    no CAST of text to REAL, DROP VIEW before CREATE, UNION ALL not UNION.
+    Rejected premise: none this step (the trade levels and OOS window both
+    exist as imp_ columns; probed before building).
+    """
+    cur.execute("DROP VIEW IF EXISTS imp_position_trade_levels_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_position_trade_levels")
+    cur.execute("""CREATE VIEW imp_position_trade_levels AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        tl AS (
+            SELECT ticker, weight, entry_price, entry_date,
+                   json_extract(trade_json, '$.order') AS order_type,
+                   json_extract(trade_json, '$.entry_limit') AS entry_limit,
+                   json_extract(trade_json, '$.entry_valid_trading_days') AS entry_valid_trading_days,
+                   json_extract(trade_json, '$.stop_loss') AS stop_loss,
+                   json_extract(trade_json, '$.stop_loss_pct') AS stop_loss_pct,
+                   NULLIF(TRIM(json_extract(trade_json, '$.stop_order')), '') AS stop_order,
+                   json_extract(trade_json, '$.review_level') AS review_level,
+                   NULLIF(TRIM(json_extract(trade_json, '$.review_note')), '') AS review_note,
+                   json_extract(trade_json, '$.take_profit') AS take_profit,
+                   json_extract(trade_json, '$.sigma_month_pct') AS sigma_month_pct,
+                   json_extract(trade_json, '$.max_loss_if_stopped_dollars') AS max_loss_if_stopped_dollars
+            FROM imp_plan_positions
+        )
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               tl.ticker, tl.weight, tl.entry_price, tl.entry_date,
+               tl.order_type, tl.entry_limit, tl.entry_valid_trading_days,
+               tl.stop_loss, tl.stop_loss_pct, tl.stop_order,
+               tl.review_level, tl.review_note, tl.take_profit,
+               tl.sigma_month_pct, tl.max_loss_if_stopped_dollars,
+               w.asof_price_date, w.asof_close,
+               w.last_price_date, w.last_close, w.oos_return, w.n_oos_bars,
+               CASE WHEN tl.entry_limit IS NULL OR w.asof_close IS NULL THEN NULL
+                    ELSE tl.entry_limit / NULLIF(w.asof_close, 0) - 1 END AS entry_limit_vs_asof_close_pct,
+               CASE WHEN tl.stop_loss IS NULL OR w.last_close IS NULL THEN NULL
+                    ELSE tl.stop_loss / NULLIF(w.last_close, 0) - 1 END AS stop_vs_last_close_pct,
+               CASE WHEN tl.review_level IS NULL OR w.last_close IS NULL THEN NULL
+                    ELSE tl.review_level / NULLIF(w.last_close, 0) - 1 END AS review_vs_last_close_pct,
+               CASE WHEN tl.stop_loss IS NULL OR w.last_close IS NULL THEN NULL
+                    WHEN w.last_close < tl.stop_loss THEN 1 ELSE 0 END AS last_bar_below_stop,
+               CASE WHEN tl.review_level IS NULL OR w.last_close IS NULL THEN NULL
+                    WHEN w.last_close >= tl.review_level THEN 1 ELSE 0 END AS last_bar_at_or_above_review
+        FROM tl
+        LEFT JOIN snap s ON 1=1
+        LEFT JOIN imp_oos_window w ON w.ticker = tl.ticker
+    """)
+    cur.execute("""CREATE VIEW imp_position_trade_levels_summary AS
+        SELECT COUNT(*) AS n_rows,
+               (SELECT COUNT(*) FROM imp_plan_positions) AS n_positions,
+               COUNT(*) - (SELECT COUNT(*) FROM imp_plan_positions) AS rows_delta,
+               COALESCE(SUM(CASE WHEN order_type IS NOT NULL THEN 1 ELSE 0 END), 0) AS n_with_order,
+               COALESCE(SUM(CASE WHEN order_type = 'BUY LIMIT' THEN 1 ELSE 0 END), 0) AS n_buy_limit,
+               COALESCE(SUM(CASE WHEN stop_loss IS NOT NULL THEN 1 ELSE 0 END), 0) AS n_with_stop,
+               COALESCE(SUM(CASE WHEN review_level IS NOT NULL THEN 1 ELSE 0 END), 0) AS n_with_review,
+               COALESCE(SUM(CASE WHEN take_profit IS NOT NULL THEN 1 ELSE 0 END), 0) AS n_with_take_profit,
+               COALESCE(SUM(CASE WHEN last_close IS NOT NULL THEN 1 ELSE 0 END), 0) AS n_priced_last_bar,
+               COALESCE(SUM(CASE WHEN last_bar_below_stop = 1 THEN 1 ELSE 0 END), 0) AS n_last_bar_below_stop,
+               COALESCE(SUM(CASE WHEN last_bar_at_or_above_review = 1 THEN 1 ELSE 0 END), 0) AS n_last_bar_at_or_above_review
+        FROM imp_position_trade_levels
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -5819,6 +5920,7 @@ def main():
     pbp = import_paper_book_positions(cur, now)     # step 25 (materialized from imp_plan_books)
     create_step25_views(cur)                       # step 25 (query-time only)
     create_step26_views(cur)                       # step 26 (query-time only)
+    create_step27_views(cur)                       # step 27 (query-time only)
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]
