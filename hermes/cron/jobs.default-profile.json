@@ -152,6 +152,23 @@
       "deliver": "origin",
       "model": null,
       "provider": null
+    },
+    {
+      "id": "8534c9b5bfe7",
+      "name": "Stocky prescreen (non-Claude first pass over new notes + links)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 1,13 * * *",
+        "display": "30 1,13 * * *"
+      },
+      "enabled": true,
+      "script": "stocky_cron_prescreen.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "local",
+      "model": null,
+      "provider": null
     }
   ]
 }

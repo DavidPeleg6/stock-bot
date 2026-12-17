@@ -6304,6 +6304,223 @@ def create_step30_views(cur):
     """)
 
 
+# --- DB-DEPTH step 31: v6 forecast-config provenance + current.json extras ---
+def create_step31_views(cur):
+    """DB-DEPTH step 31: DESCRIPTIVE provenance of the v6 forecast-engine
+    configuration and an inventory of the captured current.json extras blocks
+    (§9 item 2 'Import live current.json fully; viewer must answer from DB
+    alone', §11 forecast grading, §8 'Next' decision chain). Before step 31
+    ZERO imp_* views referenced imp_plan_v6, imp_plan_meta,
+    imp_plan_llm_review, imp_plan_extras or imp_plan_hypotheses, so the engine's
+    forecast configuration (tournament weights, ripple residuals, hold-band
+    kept names) and which extras blocks were captured were unqueryable from the
+    DB alone.
+
+    Six query-time views over imp_* objects ONLY, pinned to the single
+    imp_plan_snapshot_current sha256/month/asof:
+
+    imp_plan_v6_config: 1 row (v6 CTE LIMIT 1), VERBATIM active /
+      forecast_month / n_forecasts / gap_mom_corr / ripple_mom_corr / note and
+      the four JSON blobs verbatim; has_* 0/1 presence flags; NULL-guarded
+      json_array_length entry counts (NULL, never 0.0, when the blob is not an
+      array); VERBATIM diagnostics ripple_n / n_forecasts via json_extract;
+      n_extras_blocks count.
+    imp_v6_tournament_weights: UNION ALL of a FIXED ORDERED 3-key model
+      vocabulary (verified against the live tournament_weights_json); an absent
+      key is filtered, never backfilled. tournament_weight is VERBATIM
+      json_extract on the numeric JSON literal (REAL, no CAST text-to-REAL).
+    imp_v6_ripple_top: UNION ALL of a FIXED ORDERED 25-index vocabulary (=
+      diagnostics ripple_n) over ripple_top_json; in_plan / is_candidate from
+      DISTINCT-ticker CTEs (descriptive membership flags, NO new relationship).
+    imp_v6_hold_band_kept: UNION ALL of a FIXED ORDERED 12-index vocabulary
+      over hold_band_kept_json; in_plan / is_candidate plus the VERBATIM
+      hold_band flag from a 1:1 imp_plan_forecasts CTE.
+    imp_plan_extras_inventory: 9 rows, 1:1 with imp_plan_extras; VERBATIM
+      block / n_rows, descriptive json_kind (json_type), json_chars (length),
+      has_json 0/1, NULL-guarded n_json_items (arrays only).
+    imp_plan_v6_config_summary: 1 structural row of counts/extremes + signed
+      rows_delta conservation checks (no AVG rollup, no verdict).
+
+    STATED SEMANTICS:
+      - Verbatim config metadata only. gap_mom_corr / ripple_mom_corr / residual
+        / tournament_weight / hold_band are upstream engine diagnostics kept
+        verbatim, NOT recomputed correlations, scores, weights or grades.
+      - NO stance, score, verdict, severity, IC/correlation computed, beta,
+        Sharpe, drawdown, Brier/grading, pinball, interval coverage, hit rate,
+        churn/cost-drag/turnover, revalidation policy, firewall/sizing pass or
+        invented relationship. §7's interval-coverage/pinball/Brier GRADING,
+        §4's strongest opposing claim and §5 sizing stay with Claude / the
+        engine / <month>.books.json.
+      - Guardrails: imp_*-only FROM/JOIN (CTE-aware), pinned sha256/asof,
+        NEVER date('now')/CURRENT_DATE; no CAST of text to REAL; no json_each
+        in a FROM/JOIN (JSON unpacked via json_extract in SELECT + the Python
+        fixed vocabularies, step-22/25 convention); every 1:N leg in its OWN
+        CTE; COALESCE-to-0 on counts only; UNION ALL not UNION; DROP VIEW
+        before CREATE; brier/base_rate/lane OUT (step-13..18/23 parity).
+      - Rejected premise: none. Probed live first (imp_plan_v6 1 row,
+        imp_plan_extras 9 blocks, imp_plan_hypotheses 0 rows, tournament keys
+        carry '@' and '-' -> quoted JSON paths, sqlite 3.53.1 json_extract /
+        json_type / json_array_length verified). Hy4 design 2nd opinion was
+        requested (stocky_agy.py --label step31-design) but returned exit 4
+        (research-lead daily cap 400 reached, auto mode); the live schema and
+        PORTFOLIO_PLAN.md are the authority, files win.
+    """
+    TOURNAMENT_KEYS = ["claude-opus@claude-opus-5-5",
+                       "claude-sonnet@claude-sonnet-5-5",
+                       "gemini-neon@gemini-4-neon-medium"]
+    RIPPLE_IDX = list(range(25))
+    HOLD_IDX = list(range(12))
+
+    cur.execute("DROP VIEW IF EXISTS imp_plan_v6_config_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_plan_extras_inventory")
+    cur.execute("DROP VIEW IF EXISTS imp_v6_hold_band_kept")
+    cur.execute("DROP VIEW IF EXISTS imp_v6_ripple_top")
+    cur.execute("DROP VIEW IF EXISTS imp_v6_tournament_weights")
+    cur.execute("DROP VIEW IF EXISTS imp_plan_v6_config")
+
+    cur.execute("""CREATE VIEW imp_plan_v6_config AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        v6 AS (SELECT * FROM imp_plan_v6 LIMIT 1)
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               v.active, v.forecast_month, v.n_forecasts,
+               v.gap_mom_corr, v.ripple_mom_corr, v.note,
+               v.tournament_weights_json, v.ripple_top_json,
+               v.hold_band_kept_json, v.diagnostics_json,
+               CASE WHEN v.tournament_weights_json IS NULL THEN 0 ELSE 1 END
+                   AS has_tournament_weights,
+               CASE WHEN v.ripple_top_json IS NULL THEN 0 ELSE 1 END
+                   AS has_ripple_top,
+               CASE WHEN v.hold_band_kept_json IS NULL THEN 0 ELSE 1 END
+                   AS has_hold_band_kept,
+               CASE WHEN v.diagnostics_json IS NULL THEN 0 ELSE 1 END
+                   AS has_diagnostics,
+               CASE WHEN json_type(v.ripple_top_json) = 'array'
+                    THEN json_array_length(v.ripple_top_json) END
+                   AS n_ripple_top_entries,
+               CASE WHEN json_type(v.hold_band_kept_json) = 'array'
+                    THEN json_array_length(v.hold_band_kept_json) END
+                   AS n_hold_band_kept_entries,
+               json_extract(v.diagnostics_json, '$.ripple_n')
+                   AS diagnostics_ripple_n,
+               json_extract(v.diagnostics_json, '$.n_forecasts')
+                   AS diagnostics_n_forecasts,
+               (SELECT COUNT(*) FROM imp_plan_extras) AS n_extras_blocks
+        FROM v6 v CROSS JOIN snap s
+    """)
+
+    tw_legs = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS model_key, "
+        "json_extract(tournament_weights_json, '$.\"%s\"') AS tournament_weight "
+        "FROM v6" % (k, k) for k in TOURNAMENT_KEYS)
+    cur.execute(f"""CREATE VIEW imp_v6_tournament_weights AS
+        WITH
+        snap AS (SELECT sha256 FROM imp_plan_snapshot_current),
+        v6 AS (SELECT * FROM imp_plan_v6 LIMIT 1),
+        q AS (
+{tw_legs}
+        )
+        SELECT s.sha256 AS plan_sha256, q.model_key, q.tournament_weight
+        FROM q CROSS JOIN snap s
+        WHERE q.tournament_weight IS NOT NULL
+    """)
+
+    rt_legs = "\n            UNION ALL\n".join(
+        "            SELECT %d AS ripple_idx, "
+        "json_extract(ripple_top_json, '$[%d].ticker') AS ticker, "
+        "json_extract(ripple_top_json, '$[%d].residual') AS residual "
+        "FROM v6" % (i, i, i) for i in RIPPLE_IDX)
+    cur.execute(f"""CREATE VIEW imp_v6_ripple_top AS
+        WITH
+        snap AS (SELECT sha256 FROM imp_plan_snapshot_current),
+        v6 AS (SELECT * FROM imp_plan_v6 LIMIT 1),
+        q AS (
+{rt_legs}
+        ),
+        pp AS (SELECT DISTINCT ticker FROM imp_plan_positions),
+        pc AS (SELECT DISTINCT ticker FROM imp_plan_candidates)
+        SELECT s.sha256 AS plan_sha256, q.ripple_idx, q.ticker, q.residual,
+               CASE WHEN pp.ticker IS NULL THEN 0 ELSE 1 END AS in_plan,
+               CASE WHEN pc.ticker IS NULL THEN 0 ELSE 1 END AS is_candidate
+        FROM q CROSS JOIN snap s
+        LEFT JOIN pp ON pp.ticker = q.ticker
+        LEFT JOIN pc ON pc.ticker = q.ticker
+        WHERE q.ticker IS NOT NULL
+    """)
+
+    hb_legs = "\n            UNION ALL\n".join(
+        "            SELECT %d AS hold_idx, "
+        "json_extract(hold_band_kept_json, '$[%d]') AS ticker "
+        "FROM v6" % (i, i) for i in HOLD_IDX)
+    cur.execute(f"""CREATE VIEW imp_v6_hold_band_kept AS
+        WITH
+        snap AS (SELECT sha256 FROM imp_plan_snapshot_current),
+        v6 AS (SELECT * FROM imp_plan_v6 LIMIT 1),
+        q AS (
+{hb_legs}
+        ),
+        pp AS (SELECT DISTINCT ticker FROM imp_plan_positions),
+        pc AS (SELECT DISTINCT ticker FROM imp_plan_candidates),
+        f AS (SELECT DISTINCT ticker, hold_band FROM imp_plan_forecasts)
+        SELECT s.sha256 AS plan_sha256, q.hold_idx, q.ticker,
+               f.hold_band,
+               CASE WHEN pp.ticker IS NULL THEN 0 ELSE 1 END AS in_plan,
+               CASE WHEN pc.ticker IS NULL THEN 0 ELSE 1 END AS is_candidate
+        FROM q CROSS JOIN snap s
+        LEFT JOIN pp ON pp.ticker = q.ticker
+        LEFT JOIN pc ON pc.ticker = q.ticker
+        LEFT JOIN f ON f.ticker = q.ticker
+        WHERE q.ticker IS NOT NULL
+    """)
+
+    cur.execute("""CREATE VIEW imp_plan_extras_inventory AS
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current) AS plan_sha256,
+               e.block, e.n_rows,
+               json_type(e.json) AS json_kind,
+               length(e.json) AS json_chars,
+               CASE WHEN e.json IS NULL THEN 0 ELSE 1 END AS has_json,
+               CASE WHEN json_type(e.json) = 'array'
+                    THEN json_array_length(e.json) END AS n_json_items
+        FROM imp_plan_extras e
+    """)
+
+    cur.execute("""CREATE VIEW imp_plan_v6_config_summary AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        cfg AS (SELECT COUNT(*) AS n_rows FROM imp_plan_v6_config),
+        tw AS (SELECT COUNT(*) AS n_rows FROM imp_v6_tournament_weights),
+        rt AS (SELECT COUNT(*) AS n_rows FROM imp_v6_ripple_top),
+        hb AS (SELECT COUNT(*) AS n_rows FROM imp_v6_hold_band_kept),
+        ex AS (SELECT COUNT(*) AS n_rows,
+                      COALESCE(SUM(n_rows), 0) AS sum_declared_rows,
+                      COALESCE(SUM(has_json), 0) AS n_with_json
+               FROM imp_plan_extras_inventory)
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               cfg.n_rows AS n_config_rows,
+               tw.n_rows AS n_tournament_weight_rows,
+               rt.n_rows AS n_ripple_top_rows,
+               hb.n_rows AS n_hold_band_kept_rows,
+               ex.n_rows AS n_extras_blocks,
+               ex.sum_declared_rows, ex.n_with_json,
+               (SELECT COUNT(*) FROM imp_plan_v6) AS n_v6_table_rows,
+               (SELECT COUNT(*) FROM imp_plan_meta) AS n_plan_meta_rows,
+               (SELECT COUNT(*) FROM imp_plan_llm_review) AS n_llm_review_rows,
+               (SELECT COUNT(*) FROM imp_plan_extras) AS n_extras_table_rows,
+               (SELECT COUNT(*) FROM imp_plan_hypotheses) AS n_hypotheses_rows,
+               (SELECT n_ripple_top_entries FROM imp_plan_v6_config)
+                   AS config_n_ripple_top_entries,
+               (SELECT n_hold_band_kept_entries FROM imp_plan_v6_config)
+                   AS config_n_hold_band_kept_entries,
+               rt.n_rows - (SELECT n_ripple_top_entries FROM imp_plan_v6_config)
+                   AS ripple_rows_delta,
+               hb.n_rows - (SELECT n_hold_band_kept_entries FROM imp_plan_v6_config)
+                   AS hold_rows_delta,
+               ex.n_rows - (SELECT COUNT(*) FROM imp_plan_extras) AS extras_rows_delta
+        FROM cfg CROSS JOIN tw CROSS JOIN rt CROSS JOIN hb CROSS JOIN ex
+             CROSS JOIN snap s
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -6367,6 +6584,12 @@ def main():
     create_step28_views(cur)                       # step 28 (query-time only)
     create_step29_views(cur)                       # step 29 (query-time only)
     create_step30_views(cur)                       # step 30 (query-time only)
+    create_step31_views(cur)                       # step 31 (query-time only)
+    v6_cfg = cur.execute("SELECT COUNT(*) FROM imp_plan_v6_config").fetchone()[0]
+    v6_tw = cur.execute("SELECT COUNT(*) FROM imp_v6_tournament_weights").fetchone()[0]
+    v6_rt = cur.execute("SELECT COUNT(*) FROM imp_v6_ripple_top").fetchone()[0]
+    v6_hb = cur.execute("SELECT COUNT(*) FROM imp_v6_hold_band_kept").fetchone()[0]
+    v6_ex = cur.execute("SELECT COUNT(*) FROM imp_plan_extras_inventory").fetchone()[0]
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]
@@ -6420,7 +6643,9 @@ def main():
               f"{pbp['inserted']}/{pbp['updated']}/{pbp['skipped']}/"
               f"{pbp['stale_deleted']} paper_books_oos={pbo_rows} "
               f"paper_book_sleeves={pbs_rows} "
-              f"plan_funnel={fn_rows} funnel_buckets={fn_buckets}")
+              f"plan_funnel={fn_rows} funnel_buckets={fn_buckets} "
+              f"v6_config={v6_cfg} v6_tournament={v6_tw} v6_ripple={v6_rt} "
+              f"v6_hold_band={v6_hb} v6_extras={v6_ex}")
     print(f"ingestion: run_id={rid} notes_files={arow[3]} notes_bytes={arow[4]} "
           f"notes_sha={arow[5][:12]} current_sha={arow[6][:12]} runtime={arow[16]:.1f}s")
     con.commit()

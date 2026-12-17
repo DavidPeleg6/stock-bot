@@ -254,7 +254,13 @@ def call_nous(kind, prompt, timeout):
         token, _ = nous_token()
         try:
             return _chat_http(NOUS_CHAT, {"Authorization": "Bearer " + token},
-                              {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 16000},
+                              dict({"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 16000},
+                                   # STOCKY_NOUS_REASONING=off|<tokens>|low|medium|high (ops/weekly_prescreen.py sets off: Hy4 ignores token caps)
+                                   **({"reasoning": ({"enabled": False} if os.environ["STOCKY_NOUS_REASONING"] == "off"
+                                                     else {"max_tokens": int(os.environ["STOCKY_NOUS_REASONING"])}
+                                                     if os.environ["STOCKY_NOUS_REASONING"].isdigit()
+                                                     else {"effort": os.environ["STOCKY_NOUS_REASONING"]})}
+                                      if os.environ.get("STOCKY_NOUS_REASONING") else {})),
                               timeout)
         except RuntimeError as e:
             if "HTTP 401" in str(e) and attempt == 0:
