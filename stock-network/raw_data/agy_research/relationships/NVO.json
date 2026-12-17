@@ -1,0 +1,216 @@
+{
+  "ticker": "NVO",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "US pharmaceutical wholesale distribution of Novo Nordisk's diabetes, obesity (Ozempic/Wegovy), and rare disease products across retail and institutional channels.",
+      "revenue_exposure": "~23% of NVO global net sales (FY2025 Form 20-F, largest of three anonymized US wholesalers; ~55% combined across top three)",
+      "strength": "critical",
+      "hypothesis": "If McKesson experiences a multi-week cold-chain distribution disruption or contract dispute with Novo Nordisk, then NVO's US quarterly GLP-1 net sales will miss consensus by >5% within one quarter.",
+      "source": "Novo Nordisk Form 20-F for FY2025 (filed Feb 4, 2026), https://www.novonordisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "US pharmaceutical wholesale distribution of Novo Nordisk's incretin, insulin, and rare disease portfolios to pharmacies and health systems.",
+      "revenue_exposure": "~18% of NVO global net sales (FY2025 Form 20-F, second-largest of three anonymized US wholesalers)",
+      "strength": "critical",
+      "hypothesis": "If Cencora reduces GLP-1 inventory days-on-hand by 15% due to working-capital optimization, then NVO's reported US sequential revenue growth will decelerate by >300 bps within one quarter.",
+      "source": "Novo Nordisk Form 20-F for FY2025 (filed Feb 4, 2026), https://www.novonordisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "US pharmaceutical wholesale distribution of Novo Nordisk's diabetes, obesity, and specialty products to retail and hospital networks.",
+      "revenue_exposure": "~14% of NVO global net sales (FY2025 Form 20-F, third-largest of three anonymized US wholesalers)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health loses a major national retail pharmacy distribution contract, then NVO's wholesaler channel mix will shift toward McKesson and Cencora without a >2% net sales loss within two quarters.",
+      "source": "Novo Nordisk Form 20-F for FY2025 (filed Feb 4, 2026), https://www.novonordisk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct duopoly rival in GLP-1/incretin obesity and type 2 diabetes therapies (Wegovy/Ozempic and oral Wegovy vs. Zepbound/Mounjaro and oral Foundayo, plus CagriSema vs. retatrutide).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Eli Lilly's oral GLP-1 or next-generation retatrutide captures >55% of new-to-brand US obesity prescriptions in 2027, then NVO's Obesity Care constant-exchange-rate revenue growth will slow by >500 bps within two quarters.",
+      "source": "LifeScienceDaily / BioSpace / FiercePharma 2025-2026 GLP-1 market coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Commercial PBM formulary placement (CVS Caremark) and retail pharmacy/MinuteClinic cash-pay fulfillment for Wegovy and Ozempic.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark removes Wegovy from preferred commercial template formulary status in favor of multi-product parity, then NVO's US commercial Wegovy prescription share will decline by >400 bps within two quarters.",
+      "source": "CVS Health / PR Newswire / FiercePharma formulary announcements (mid-2025 to 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "US retail pharmacy partnership offering discounted out-of-pocket cash-pay pricing (~$499/month) and member perks for Wegovy and Ozempic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Costco expands its cash-pay GLP-1 program to include oral Wegovy across all US warehouse pharmacies, then NVO's self-pay volume share will rise by >5% within two quarters.",
+      "source": "Fast Company / OptiMantra Costco-Novo Nordisk partnership reports (Oct 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major US retail pharmacy fulfillment channel for Novo Nordisk's copay savings and structured cash-pay programs for semaglutide products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart expands in-store and Sam's Club cash-pay GLP-1 pricing tiers for competitors while holding NVO pricing flat, then NVO's retail cash-pay script growth at mass merchandisers will slow within two quarters.",
+      "source": "Everyday Health / HealthDay retail GLP-1 access coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Global strategic cloud and AI partnership naming AWS as NVO's preferred cloud provider (London AI Co-Innovation Hub, Amazon Bio Discovery, Bedrock), paired with Amazon Pharmacy/One Medical distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVO's AWS Bedrock and Bio Discovery workflows reduce preclinical-to-IND timelines as targeted, then NVO's R&D pipeline progression rate from discovery to Phase 1 will increase measurably within four quarters.",
+      "source": "Amazon / BioPharm International / Drug Discovery Trends press releases (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AI drug-discovery collaboration using Nvidia BioNeMo, NIM/NeMo microservices, and Denmark's Gefion DGX SuperPOD supercomputer to build custom biomedical LLMs and agentic workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVO scales custom BioNeMo foundation models on Gefion across its cardiometabolic discovery programs, then NVO will announce at least two AI-designed clinical candidates within four quarters.",
+      "source": "Nvidia GTC Paris announcement / FierceBiotech / Pharmaphorum (June 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Enterprise and R&D cloud/AI infrastructure utilizing Microsoft Azure AI, custom regulatory/clinical agents, and enterprise-wide Copilot deployment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVO consolidates primary R&D cloud workloads onto AWS under its Aug 2026 preferred-cloud pact, then NVO's incremental Azure AI spend growth will moderate relative to AWS within four quarters.",
+      "source": "Microsoft / DDW Online / IMD enterprise AI case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Life-sciences commercial CRM (Veeva Vault CRM with agentic AI) adopted by NVO International Operations alongside Veeva Development Cloud for clinical operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVO completes its International Operations migration to Veeva Vault CRM on schedule, then Veeva will report higher enterprise Vault CRM seat expansion in Europe/International within two quarters.",
+      "source": "Veeva Systems press release (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise resource planning (ERP) backbone and SAP Enterprise Support for multi-system global cloud migrations across manufacturing and finance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVO's multi-site Catalent integration requires accelerated ERP harmonization on SAP S/4HANA Cloud, then NVO's IT/digitalization capex and operating expense will remain elevated over the next four quarters.",
+      "source": "SAP Enterprise Support case documentation (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Strategic collaboration with Siemens Healthineers (majority-owned by Siemens AG) to expand MASLD/MASH disease awareness and non-invasive blood testing access.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If the Siemens Healthineers-NVO diagnostic screening initiative increases MASH diagnosis rates in pilot markets, then Wegovy MASH-indication prescription volume will accelerate within four quarters.",
+      "source": "BioSpace Siemens Healthineers-Novo Nordisk MASH collaboration report (Sept 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "External CDMO fill-finish manufacturing of Wegovy injection pens via Thermo Fisher's Patheon facility in Greenville, North Carolina.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Thermo Fisher's Greenville facility faces renewed FDA inspection remediation or line downtime, then NVO's US Wegovy injectable supply buffer will tighten within one quarter.",
+      "source": "BioProcess International / FiercePharma / SEC filings (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HIMS",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Direct telehealth distribution partner for FDA-approved brand-name Wegovy following the resolution of 2025 compounded semaglutide disputes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hims & Hers shifts telehealth subscribers from compounded alternatives to NVO's brand-name Wegovy subscription program, then HIMS gross margins will compress while NVO direct-to-consumer volume rises within two quarters.",
+      "source": "PR Newswire / FiercePharma / BioPharma Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerging obesity competitor advancing MariTide (AMG 133), a differentiated monthly GLP-1/GIP candidate, in the Phase 3 MARITIME program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amgen's Phase 3 MARITIME trials demonstrate >=20% weight loss with monthly dosing and acceptable tolerability, then NVO's long-term weekly injectable obesity market-share projections will face downward consensus revisions within two quarters of readout.",
+      "source": "Corstrate / Morningstar 2025-2026 obesity pipeline coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Re-emerging obesity competitor after acquiring Metsera for up to $10B in late 2025 to build a portfolio of oral and injectable incretin candidates.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pfizer's Metsera-derived oral or injectable incretin assets advance into Phase 3 with competitive weight-loss efficacy, then long-term pricing and market-share assumptions for NVO's post-2028 obesity franchise will compress within two quarters.",
+      "source": "J.P. Morgan / Morningstar / NewMarketPitch (late 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerging metabolic competitor scaling its Carmot Therapeutics incretin portfolio and partnering with Zealand Pharma on petrelintide.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Roche reports positive Phase 2/3 data for its Carmot-derived dual/triple agonists or petrelintide, then NVO's CagriSema and amycretin differentiation premium will narrow within two quarters of data release.",
+      "source": "Morningstar / Remy Research 2025-2026 obesity competition reports",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Novo Nordisk's FY2025 Form 20-F (filed February 4, 2026), three major US wholesalers accounted for 23%, 18%, and 14% of global net sales (DKK 309,064 million total; US net sales of DKK 173,166 million, or ~56% of global total), representing 55% of total company revenue combined. While the 20-F anonymizes the three distributors, industry disclosures identify them as McKesson (MCK), Cencora (COR), and Cardinal Health (CAH).",
+  "key_risks": [
+    "Extreme US wholesaler concentration (55% of global net sales across three distributors) and US geographic concentration (~56% of global net sales), exposing NVO to inventory destocking, PBM rebate/formulary shifts, and US drug-pricing policy (IRA/Medicare negotiation).",
+    "Intensifying duopoly competition from Eli Lilly (LLY), which captured >60% US injectable incretin share via tirzepatide (Zepbound/Mounjaro) following superior head-to-head SURMOUNT-5 efficacy, alongside next-generation entrants (Amgen MariTide, Pfizer/Metsera, Roche/Carmot).",
+    "Sterile fill-finish capacity and integration execution risk across newly absorbed ex-Catalent sites (Bloomington, Anagni, Brussels) and external CDMOs (Thermo Fisher Greenville) as NVO scales both injectables and the newly launched oral Wegovy pill.",
+    "International patent expirations and generic/biosimilar entry in markets such as India, Canada, and Brazil, alongside residual regulatory and commercial friction from compounded GLP-1 alternatives and cash-pay price compression ($499/month retail/telehealth tiers)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:53:34",
+    "seconds": 79
+  }
+}

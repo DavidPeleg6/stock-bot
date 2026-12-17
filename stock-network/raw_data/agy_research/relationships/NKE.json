@@ -1,0 +1,216 @@
+{
+  "ticker": "NKE",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "DKS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DICK'S Sporting Goods (including Foot Locker, acquired in late 2025) is a premier North American wholesale retail partner distributing Nike footwear and apparel.",
+      "revenue_exposure": "~18%+ of NKE North America wholesale revenue; NKE accounts for ~25% of DKS merchandise costs (2025-2026 retail disclosures)",
+      "strength": "critical",
+      "hypothesis": "If DKS reduces Nike shelf space or slows post-Foot Locker inventory restocking, then NKE North America wholesale revenue growth will decelerate by at least 200 bps within 2 quarters.",
+      "source": "Modern Retail / S&P Global / Moomoo analysis of DKS-Foot Locker acquisition and NKE FY2026 wholesale recovery (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Amazon resumed a direct wholesale retail relationship with Nike in fall 2025 (reversing Nike's 2019 exit) to sell Nike apparel, footwear, and gear directly on Amazon.com.",
+      "revenue_exposure": "unknown (ramping from 2025 relaunch)",
+      "strength": "strong",
+      "hypothesis": "If AMZN expands Nike's direct wholesale assortment into core footwear franchises, then NKE wholesale revenue will grow faster than NIKE Direct over the next 4 quarters.",
+      "source": "Modern Retail, Nike-Amazon wholesale resumption reports (mid-2025 / fall 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) provides core cloud compute, storage, and microservices infrastructure powering Nike's global e-commerce and consumer mobile apps.",
+      "revenue_exposure": "unknown (immaterial to AMZN total revenue)",
+      "strength": "strong",
+      "hypothesis": "If a major AWS US-West or global region outage disrupts Nike App and SNKRS traffic during a peak launch window, then NKE digital sales will drop measurably within that quarter.",
+      "source": "AWS / Nike engineering architecture disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Alibaba's Tmall hosts Nike's official China flagship storefront and serves as one of three consolidated authorized online platforms in Greater China following Nike's 2026-2027 distributor overhaul.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If consumer traffic on Tmall declines or Nike's Dec 2026 Tmall discount outlet closure fails to shift buyers to full-price flagships, then NKE Greater China digital revenue will decline within 2 quarters.",
+      "source": "Straits Times / SGI Europe / SGB Online, Nike China digital restructuring reports (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "JD.com operates an official Nike flagship store and logistics-backed e-commerce channel, retained as one of Nike's core authorized China online partners effective Jan 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nike's termination of ~2,000 third-party online distributor storefronts shifts demand to authorized flagships, then JD's share of NKE Greater China digital sales will rise within 2 quarters.",
+      "source": "Straits Times / BigGo, Nike China online distribution consolidation reports (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Nike partnered with Google in June 2026 as a flagship launch partner for Universal Cart and Agentic Commerce, integrating Nike product catalogs and UCP checkout directly into Gemini AI search.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AI-assisted shopping via Google Gemini and Universal Cart gains consumer adoption, then NKE digital conversion rates and referral traffic from Google will increase within 3 quarters.",
+      "source": "Google Blog / Consumer Goods Technology / Global Brands Magazine, Nike-Google Universal Cart launch (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple and Nike maintain deep ecosystem software integration between Apple Watch/iOS and Nike Run Club, reinforced by Apple CEO Tim Cook serving on Nike's board of directors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple introduces new native fitness hardware or OS-level workout tracking that bypasses third-party apps, then NKE Nike Run Club active user engagement on iOS will decline within 2 quarters.",
+      "source": "Sole Retriever / SlashGear / Nike governance disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Disney and Nike maintain an active co-branded merchandise licensing collaboration, expanding in 2025-2026 with Mickey and Minnie Mouse performance golf and Dri-FIT apparel.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Disney theme park and resort retail traffic slows sharply, then NKE licensed co-branded golf and lifestyle apparel sell-through will soften within 2 quarters.",
+      "source": "Variety / Hypebeast, Nike x Disney apparel expansion (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Spotify and Nike expanded their 'Make Moves' campaign globally in September 2025 inside Spotify's EQUAL hub to drive youth brand engagement through music and movement.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nike expands co-branded audio-fitness campaigns on Spotify into paid membership bundles, then NKE brand engagement among Gen Z female consumers will rise within 3 quarters.",
+      "source": "Beyond Sport / RouteNote, Nike & Spotify global Make Moves expansion (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RBLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Roblox hosts NIKELAND, Nike's persistent virtual world used for digital apparel drops, mini-games, and youth metaverse brand engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Roblox daily active user growth among 13-24 year-olds stalls, then NKE digital brand engagement metrics in NIKELAND will decline within 2 quarters.",
+      "source": "Nike.com / NIKELAND platform disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP S/4HANA serves as Nike's core enterprise resource planning (ERP) backbone for global financials, inventory management, and wholesale/DTC supply chain logistics.",
+      "revenue_exposure": "unknown (immaterial to SAP total revenue)",
+      "strength": "strong",
+      "hypothesis": "If Nike experiences delays or integration defects in ongoing S/4HANA cloud modules, then NKE inventory visibility and fulfillment working capital efficiency will deteriorate within 2 quarters.",
+      "source": "Apps Run The World / The Stack, Nike SAP S/4HANA ERP deployment reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce provides CRM and customer engagement software supporting Nike's direct-to-consumer membership ecosystem and personalized marketing.",
+      "revenue_exposure": "unknown (immaterial to CRM total revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Nike shifts marketing spend away from direct digital member acquisition back toward wholesale partners, then NKE seat and usage expansion on CRM Marketing Cloud will slow within 3 quarters.",
+      "source": "Enterprise software case analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure cloud services, Microsoft 365 productivity tools, and enterprise identity management across Nike's global corporate operations.",
+      "revenue_exposure": "unknown (immaterial to MSFT total revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft raises enterprise M365 and Azure AI licensing tiers at renewal, then NKE corporate SG&A IT overhead will increase within 4 quarters.",
+      "source": "Enterprise IT architecture disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Simon Property Group leases premier mall and outlet retail space to Nike for its physical NIKE-owned stores globally.",
+      "revenue_exposure": "unknown (immaterial to SPG total revenue)",
+      "strength": "moderate",
+      "hypothesis": "If SPG sustains ~17% higher retail lease renewal spreads, then NKE's physical store occupancy costs within NIKE Direct ($9.1B store sales) will rise within 4 quarters.",
+      "source": "Simon Property Group earnings commentary / SEC filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADDYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adidas is explicitly named in Nike's FY2026 Form 10-K as a primary global competitor across athletic footwear, apparel, and equipment.",
+      "revenue_exposure": "unknown (direct market share competitor)",
+      "strength": "critical",
+      "hypothesis": "If Adidas sustains strong lifestyle terrace and running footwear momentum in North America and Europe, then NKE footwear revenue growth will lag overall athletic market growth over the next 4 quarters.",
+      "source": "NIKE, Inc. FY2026 Form 10-K (filed July 15, 2026), Item 1 - Competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LULU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "lululemon athletica is explicitly named in Nike's FY2026 Form 10-K as a key competitor in athletic and leisure apparel, directly challenging Nike and NikeSKIMS.",
+      "revenue_exposure": "unknown (direct market share competitor)",
+      "strength": "strong",
+      "hypothesis": "If NikeSKIMS global expansion in 2026-2027 captures significant women's activewear share, then LULU North America comparable sales growth will decelerate within 3 quarters.",
+      "source": "NIKE, Inc. FY2026 Form 10-K (filed July 15, 2026), Item 1 - Competition; NikeSKIMS 2025-2026 launch disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ONON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "On Holding is explicitly named in Nike's FY2026 Form 10-K as a fast-growing performance footwear competitor taking share in running and lifestyle categories.",
+      "revenue_exposure": "unknown (direct market share competitor)",
+      "strength": "strong",
+      "hypothesis": "If ONON expands wholesale door counts at shared retailers like DKS, then NKE performance running shelf share at North American specialty and sporting goods chains will decline within 3 quarters.",
+      "source": "NIKE, Inc. FY2026 Form 10-K (filed July 15, 2026), Item 1 - Competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DECK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Deckers Outdoor (parent of HOKA) is explicitly named in Nike's FY2026 Form 10-K as a key competitor in performance running and athletic footwear.",
+      "revenue_exposure": "unknown (direct market share competitor)",
+      "strength": "strong",
+      "hypothesis": "If HOKA maintains double-digit wholesale sell-through growth in road and trail running, then NKE running footwear wholesale reorders will face margin and volume pressure within 2 quarters.",
+      "source": "NIKE, Inc. FY2026 Form 10-K (filed July 15, 2026), Item 1 - Competition",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per NIKE, Inc.'s FY2026 Form 10-K (filed July 15, 2026, FY ended May 31, 2026), total revenues were $46,398M ($46.4B), split between Nike Brand wholesale ($27.5B, +6% YoY) and NIKE Direct ($17.7B, -6% YoY). Nike's three largest U.S. customers accounted for ~29% of total U.S. sales, and its three largest non-U.S. customers accounted for ~16% of total non-U.S. sales. On the supply side, Nike owns no manufacturing facilities; ~95% of Nike Brand footwear is produced in Vietnam (~52%), Indonesia (~27%), and China (~16%), with the top 4 footwear contractors accounting for ~59% of footwear production and the top 5 apparel contractors accounting for ~51% of apparel production.",
+  "key_risks": [
+    "Heavy overseas manufacturing concentration (~95% of footwear in Vietnam, Indonesia, and China) creates acute exposure to U.S. and international tariff increases, customs rule changes, and regional factory disruptions.",
+    "Wholesale channel re-expansion ($27.5B) increases reliance on consolidated retail partners (notably DKS post-Foot Locker acquisition), raising vulnerability to order cancellations, extended terms, and promotional discounting.",
+    "Greater China digital restructuring (terminating ~2,000 third-party online distributor storefronts effective Jan 1, 2027 and closing the Tmall discount outlet in Dec 2026) risks near-term revenue contraction while defending pricing integrity.",
+    "Sustained market share pressure in performance running and women's athleisure from named 10-K competitors (Adidas, Lululemon, On Holding, Deckers/HOKA) weighs on NIKE Direct (-6% YoY in FY2026) and gross margins."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:52:55",
+    "seconds": 94
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "ticker": "UBS",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as UBS's primary public cloud platform, powering core workload migrations, Microsoft 365 Copilot, Azure OpenAI internal assistants ('Red'), and the co-developed Azure Carbon Optimizer.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure experiences a multi-day regional outage or major price hike, then UBS will experience disrupted wealth/risk application availability and higher IT infrastructure costs within 1-2 quarters.",
+      "source": "UBS Group AG Form 20-F for FY2025 (filed March 9, 2026); BankingNewsAI & Fintech Futures coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "UBS partnered with MSCI in July 2026 as an early adopter to expand MSCI's AI-powered private markets platform, integrating fund discovery, portfolio analytics, and benchmarking across UBS's alternatives franchise.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSCI's private markets platform achieves broad institutional adoption via UBS's wealth and asset management channels, then MSCI's private-asset analytics recurring revenue will accelerate within 4 quarters.",
+      "source": "UBS & MSCI Joint Press Release, July 9, 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "UBS Investment Bank joined a six-bank consortium committing $100M in strategic equity to KKR-majority-owned post-trade derivatives infrastructure provider OSTTRA in February 2026, alongside capital markets coverage ties.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OSTTRA expands into new asset classes under KKR and the bank consortium's roadmap, then UBS's post-trade derivatives processing efficiency will improve within 4-6 quarters.",
+      "source": "OSTTRA Press Release, February 2026; Securities Finance Times, February 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "UBS distributes Blackstone alternatives such as the Blackstone Private Credit Fund across its Global Wealth Management platform and provides syndicated first-lien loan financing for Blackstone-led buyouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If private credit demand among UBS ultra-high-net-worth clients slows sharply, then Blackstone's wealth-channel net inflows will decelerate within 2 quarters.",
+      "source": "UBS Global Wealth Management product disclosures & Briefs.co deal reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apollo manages the carved-out former Credit Suisse Securitized Products Group (Atlas SP) and remains a recurring counterparty to UBS's non-core legacy asset unwind and private credit market activity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS accelerates the wind-down of remaining Credit Suisse non-core securitized assets, then Apollo's fee-generating assets tied to Atlas SP servicing will adjust within 2-4 quarters.",
+      "source": "UBS Form 20-F & Investor Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock competes directly with UBS Asset Management in institutional mandates and ETFs, while UBS also phased out Credit Suisse's CHF 50M-100M BlackRock Aladdin contract by the end of 2025.",
+      "revenue_exposure": "<1% of BLK revenue (terminated legacy Credit Suisse Aladdin contract)",
+      "strength": "strong",
+      "hypothesis": "If UBS captures greater European and global passive/active fund flows post-Credit Suisse integration, then BlackRock's EMEA institutional net inflows will face incremental share pressure within 4 quarters.",
+      "source": "WealthManagement.com & Caproasia reports on Aladdin phase-out, July 2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa serves as a core payment network partner for UBS's US wealth management credit cards (UBS Visa Infinite and Visa Signature) and Swiss/international debit and credit card issuance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS expands US wealth management client card penetration post-integration, then UBS-issued Visa payment volume will grow within 2-4 quarters.",
+      "source": "UBS US & Swiss Card Product Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard is a primary payment network partner for UBS's Swiss and international cardholders, absorbing legacy Credit Suisse card portfolios migrated onto UBS proprietary platforms starting in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS completes migration of legacy Credit Suisse cardholders onto its proprietary Mastercard/Visa issuing platforms, then UBS card fee revenue will stabilize within 2 quarters.",
+      "source": "Fintech Futures & Finews.asia Swisscard transition reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Accenture acts as a tier-1 global technology and consulting partner supporting UBS's regulated cloud/AI transformation and Credit Suisse IT integration workstreams.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS completes substantial Credit Suisse IT decommissioning by end-2026, then Accenture's integration-related consulting billings from UBS will normalize downward within 2 quarters.",
+      "source": "UBS Form 20-F (March 2026); Economic Times / IT services industry coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CTSH",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cognizant is a historical IT services and application outsourcing vendor to UBS and Credit Suisse undergoing contract rationalization as UBS shuts down ~90% of legacy Credit Suisse IT applications.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UBS maintains its insourcing and vendor consolidation drive post-Credit Suisse integration, then Cognizant's European banking BFSI revenue from UBS will face headwinds within 2-4 quarters.",
+      "source": "Economic Times & Staffing Industry Analysts reports on UBS vendor consolidation (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Infosys is a legacy IT and BPO/KPO vendor linked to UBS and Credit Suisse back-office operations amid UBS's 2025-2026 post-merger vendor consolidation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UBS shifts more back-office and technology functions in-house to hit its ~$13.7B gross cost-savings target, then Infosys's contract renewal scope with UBS will shrink within 2-4 quarters.",
+      "source": "Economic Times & CorpPE IT services reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WIT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Wipro has historical IT outsourcing and managed-services ties to UBS and Credit Suisse that are subject to aggressive contractor and vendor rationalization through 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UBS finalizes decommissioning of remaining Credit Suisse applications by end-2026, then Wipro's legacy application-maintenance revenue from UBS will decline within 2 quarters.",
+      "source": "Economic Times & IT outsourcing coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley is UBS's closest direct global rival in Global Wealth Management scale, US financial advisor recruiting, ultra-high-net-worth client assets, and bulge-bracket investment banking.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Morgan Stanley accelerates US advisor recruiting or wealth margin expansion, then UBS Americas Global Wealth Management will face advisor attrition or higher compensation costs within 2-4 quarters.",
+      "source": "UBS Form 20-F for FY2025 (filed March 9, 2026); Global Wealth Management industry filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase competes directly with UBS across global private banking, UHNW lending, equity/debt capital markets, and M&A advisory.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If J.P. Morgan Private Bank expands international UHNW market share in Europe and APAC, then UBS Global Wealth Management net new asset growth will face pressure within 2-4 quarters.",
+      "source": "UBS Form 20-F for FY2025 (filed March 9, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Goldman Sachs competes head-to-head with UBS Investment Bank in global M&A advisory, equities trading, ECM, and ultra-high-net-worth private wealth management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs captures higher European ECM and M&A wallet share, then UBS Investment Bank advisory fee growth will underperform peers within 2 quarters.",
+      "source": "UBS Form 20-F for FY2025 (filed March 9, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of America competes with UBS in US wealth management (Merrill / BofA Private Bank) and global capital markets, while also co-investing alongside UBS in the February 2026 OSTTRA consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bank of America increases Merrill advisor payout competitiveness in the US, then UBS's US wealth management advisor retention costs will rise within 2-4 quarters.",
+      "source": "UBS Form 20-F (March 2026); OSTTRA Press Release (February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes with UBS in cross-border private banking, FX, and institutional capital markets, and is a co-investor with UBS in the February 2026 OSTTRA post-trade consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup's restructured Wealth division gains traction in APAC and EMEA cross-border banking, then UBS's international wealth fee margins will face competitive pressure within 4 quarters.",
+      "source": "UBS Form 20-F (March 2026); OSTTRA Press Release (February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes with UBS in US retail and mass-affluent wealth management and brokerage custody.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Charles Schwab expands high-net-worth advisory services at lower fee tiers, then UBS US wealth management will face fee compression in mass-affluent segments within 4 quarters.",
+      "source": "UBS Form 20-F & US Wealth Management market coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GLXY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: UBS partnered with Galaxy Digital in December 2026 to enable US wealth management clients to transition self-custodied crypto into spot crypto ETPs via an in-kind lending structure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS US wealth clients adopt the Galaxy Digital crypto-to-ETP transition program at scale, then Galaxy Digital's institutional lending and ETP facilitation volumes will increase within 2-4 quarters.",
+      "source": "Galaxy Digital & The Paypers Press Coverage, December 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: American Express acquired UBS's inherited 50% stake in the Swisscard joint venture in 2025, transitioning legacy Credit Suisse cardholders onto UBS's own platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If American Express retains former Swisscard corporate and premium spend post-split, then UBS's Swiss card issuing share will stabilize without cannibalizing Amex's Swiss volumes within 2-4 quarters.",
+      "source": "Fintech Futures & Finews.asia Swisscard reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Deutsche Bank competes directly with UBS in European wealth management, corporate banking, and continental European capital markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deutsche Bank expands German and European wealth management inflows following domestic market consolidation, then UBS's EMEA wealth net new money growth will face headwinds within 2-4 quarters.",
+      "source": "UBS Form 20-F & European banking peer comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Barclays competes with UBS Investment Bank in European ECM, leveraged finance, and equities, while co-investing alongside UBS in the February 2026 OSTTRA consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Barclays gains European investment banking fee share, then UBS's non-US investment banking revenue growth will face incremental pressure within 2-4 quarters.",
+      "source": "UBS Form 20-F (March 2026); OSTTRA Press Release (February 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a global universal bank, wealth manager, and asset manager, UBS has no single-customer concentration exceeding 10% of total revenues; its revenue base is broadly diversified across millions of Global Wealth Management, Personal & Corporate Banking, Asset Management, and Investment Bank clients. However, UBS discloses meaningful operational and technology vendor concentration in public cloud infrastructure (primarily Microsoft Azure) and market-data/post-trade infrastructure providers.",
+  "key_risks": [
+    "Credit Suisse integration execution risk through end-2026, including completing the final ~10% of legacy IT application decommissioning and realizing the targeted ~$13.7B in gross cost savings without client attrition.",
+    "Third-party technology, cloud, and cybersecurity concentration risk—particularly reliance on Microsoft Azure for core cloud workloads, AI assistants, and migrated banking systems.",
+    "Capital, regulatory, and Swiss 'too-big-to-fail' policy risk, including maintaining CET1 capital ratios (14.4% at FY2025) and potential higher Swiss capital requirements.",
+    "Macroeconomic, interest-rate, and FX volatility impacting net interest income, wealth client transaction volumes, and investment banking fee pools.",
+    "Intense competition for US and global ultra-high-net-worth financial advisor talent against Morgan Stanley, JPMorgan Chase, and Bank of America."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:55:47",
+    "seconds": 93
+  }
+}

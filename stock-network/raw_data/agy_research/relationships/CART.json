@@ -1,0 +1,304 @@
+{
+  "ticker": "CART",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "KR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Kroger uses Instacart for same-day grocery fulfillment across nearly 2,700 stores and is an early adopter of Instacart's AI-powered Cart Assistant.",
+      "revenue_exposure": "unknown (top 3 retailers = ~43% of CART FY2025 GTV; unnamed Customer B = 17% and Customer A = 11% of CART FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If Kroger shifts a majority of its ~2,700-store delivery volume away from Instacart to an in-house or rival platform, then Instacart's annual GTV growth will decelerate by more than 400 bps within 2 quarters.",
+      "source": "Maplebear Inc. FY2025 Form 10-K (Feb 2026); Kroger / Instacart partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Costco partners with Instacart as a flagship warehouse club on the Instacart Marketplace and enterprise delivery network, though Costco has also expanded with DoorDash and Uber Eats.",
+      "revenue_exposure": "unknown (top 3 retailers = ~43% of CART FY2025 GTV; unnamed Customer B = 17% and Customer A = 11% of CART FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If Costco expands exclusive promotional pricing or member perks on DoorDash or Uber Eats at the expense of Instacart, then Instacart's club-channel order frequency will decline measurably within 2 quarters.",
+      "source": "Maplebear Inc. FY2025 Form 10-K (Feb 2026); DoorDash Costco announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "DoorDash competes directly with Instacart in US third-party grocery and convenience delivery, and on October 29, 2026 announced a definitive $17B ($65/share) agreement to acquire Instacart pending regulatory approval.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If US antitrust regulators block DoorDash's proposed $17B acquisition of Instacart, then CART's share price will re-rate downward toward standalone grocery-marketplace multiples within 5 trading days of the challenge.",
+      "source": "DoorDash & Instacart definitive merger announcement (Oct 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Instacart hosts its core marketplace, search, logistics, and enterprise platforms primarily on Amazon Web Services (AWS), warning in its 10-K that migrating off AWS would be costly and disruptive.",
+      "revenue_exposure": "unknown (<1% of AMZN AWS revenue)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a multi-hour US-East outage during peak weekend grocery hours, then Instacart's order completion rate and daily GTV will suffer immediate disruption within 24 hours.",
+      "source": "Maplebear Inc. FY2025 Form 10-K, Risk Factors (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes structurally against Instacart in US online grocery and same-day delivery through Amazon Fresh, Whole Foods Market, and Amazon Same-Day Delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon eliminates grocery delivery fees for Prime members across Whole Foods and Amazon Fresh nationwide, then Instacart's net new Instacart+ subscriber additions will slow within 2 quarters.",
+      "source": "Maplebear Inc. FY2025 Form 10-K (Feb 2026); industry reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart is Instacart's largest structural competitor in US online grocery and retail media, leveraging its closed-loop store fulfillment network, Walmart+, and Walmart Connect.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Walmart expands Walmart+ InHome and sub-2-hour express grocery delivery coverage by 15% YoY, then Instacart's share of US online grocery GTV will compress within 4 quarters.",
+      "source": "Maplebear Inc. FY2025 Form 10-K (Feb 2026); industry reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber Eats powers the dedicated Restaurants tab inside the Instacart app (handling courier fulfillment and checkout) while also competing with Instacart in third-party grocery delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Uber Eats terminates or fails to renew its embedded restaurant-tab integration on Instacart, then Instacart+ member engagement and order frequency will decline within 2 quarters.",
+      "source": "Instacart & Uber Eats product documentation and news (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Instacart deploys Nvidia Jetson Orin NX modules in its AI-powered Caper Carts for edge sensor fusion and uses Nvidia Hopper GPUs to accelerate ad-ranking and ML workloads.",
+      "revenue_exposure": "unknown (<1% of NVDA revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia delays Jetson Orin NX module shipments by more than 1 quarter, then Instacart's physical Caper Cart deployment cadence across grocery partners will slip within 2 quarters.",
+      "source": "NVIDIA / Instacart technical case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Instacart became Google's first grocery partner integrated directly into Gemini and Google Search AI Mode for conversational shopping and connects first-party data with Google Shopping ads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google scales AI Mode conversational grocery shopping across US Search users, then Instacart's top-of-funnel customer acquisition from Google referrals will increase within 2 quarters.",
+      "source": "Instacart press releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target competes with Instacart in US same-day grocery and general merchandise delivery primarily through its wholly owned subsidiary Shipt.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Target bundles Shipt same-day delivery at a lower annual Target Circle 360 price point, then Instacart's customer acquisition in overlapping suburban markets will slow within 2 quarters.",
+      "source": "Industry reporting on US grocery delivery competition (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Instacart uses Snowflake as its central cloud data warehouse for analytics, machine learning feature stores, and retail media ad-tech workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Instacart's GTV and Carrot Ads query volumes grow 20% YoY, then Instacart's Snowflake compute consumption will expand within 2 quarters unless offset by query optimization.",
+      "source": "Snowflake & Instacart engineering disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Instacart uses Datadog for cloud infrastructure observability, microservices health tracking, and log and security monitoring across its AWS environment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Instacart expands its microservices footprint for AI shopping assistants and Carrot Ads, then its Datadog monitoring seat and host spend will increase within 2 quarters.",
+      "source": "Datadog / Instacart engineering talks (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Instacart partners with The Trade Desk so advertisers can target first-party Instacart purchase segments programmatically across CTV, audio, and display with closed-loop ROAS measurement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CPG advertisers shift more off-site programmatic budgets to retail media audiences on The Trade Desk, then Instacart's off-site advertising revenue contribution will grow within 2 quarters.",
+      "source": "Instacart & The Trade Desk retail media announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Instacart integrates its first-party grocery purchase data into Meta's ad platform to power off-site CPG brand campaigns that funnel shoppers to Instacart for checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Meta restricts third-party retail data matching or attribution APIs, then Instacart's off-site CPG ad campaign ROAS on Meta will decline within 1 quarter.",
+      "source": "Instacart Ads off-site partnership documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Instacart and Pinterest partner on shoppable ad formats and closed-loop attribution, letting consumers turn recipe and product pins directly into Instacart grocery orders.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pinterest expands shoppable Instacart ad placements across US recipe pins, then Instacart's referral traffic from social discovery will increase within 2 quarters.",
+      "source": "Instacart & Pinterest partnership announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase issues the co-branded Instacart Mastercard, driving Instacart+ membership acquisition and repeat order frequency via 5% cash back rewards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Chase cuts the 5% cash back reward or Instacart+ perks on the co-branded card, then Instacart's cardholder order frequency will decline within 2 quarters.",
+      "source": "Chase & Instacart co-branded credit card program terms (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard serves as the exclusive payment network for the co-branded Instacart credit card and runs standalone Instacart+ membership promotions for eligible US Mastercard holders.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mastercard ends its complimentary Instacart+ trial promotions for US cardholders, then Instacart's gross subscriber additions will dip within 1 quarter.",
+      "source": "Instacart & Mastercard promotional terms (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Instacart integrates PayPal and Venmo as digital wallet checkout options across its app and website to improve checkout conversion.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Instacart runs co-funded Venmo checkout discounts during peak holiday quarters, then Venmo's share of Instacart checkout volume will rise within 1 quarter.",
+      "source": "Instacart payment methods documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CVS Health partners with Instacart to offer same-day delivery of pharmacy, health, and convenience items across its US store network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CVS shifts same-day health and convenience delivery volume toward DoorDash or Uber Eats, then Instacart's non-grocery convenience GTV growth will slow within 2 quarters.",
+      "source": "Instacart Marketplace retail partner listings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy utilizes Instacart's marketplace and delivery network to provide same-day consumer electronics delivery from local stores.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Best Buy experiences higher holiday electronics demand on same-day delivery, then Instacart's average order value in non-grocery categories will rise within 1 quarter.",
+      "source": "Instacart Marketplace retail partner listings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "PepsiCo is a major CPG advertiser on Instacart Ads and Carrot Ads, contributing to Instacart's $1.065B FY2025 advertising and other revenue stream.",
+      "revenue_exposure": "unknown (part of >9,000 CPG brands driving $1.065B CART FY2025 ads & other revenue)",
+      "strength": "moderate",
+      "hypothesis": "If major CPG brands like PepsiCo trim digital trade and retail media budgets by 10% during margin pressure, then Instacart's advertising revenue growth will decelerate within 2 quarters.",
+      "source": "Maplebear Inc. FY2025 results ($1.065B ad revenue) and CPG campaign announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Dollar General launched a nationwide same-day delivery partnership with Instacart in September-November 2026 across ~20,000 Dollar General and pOpshelf stores in 48 states (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dollar General's ~20,000-store rollout achieves average rural/suburban basket adoption, then Instacart's 2027 order volume in value-retail categories will accelerate within 2 quarters.",
+      "source": "Instacart & Dollar General press releases (Sep-Nov 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SFM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Sprouts Farmers Market is a key specialty grocer on the Instacart Marketplace and an anchor retail media partner using Instacart's Carrot Ads platform (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sprouts expands its store count and e-commerce penetration via Instacart and Carrot Ads, then Instacart's white-label retail media impressions will grow within 2 quarters.",
+      "source": "Instacart Carrot Ads MRC accreditation announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Albertsons Companies is a major national US grocery chain partnering with Instacart for same-day marketplace delivery and enterprise fulfillment (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Albertsons renegotiates marketplace fee rates downward upon contract renewal, then Instacart's transaction revenue take rate will compress within 2 quarters.",
+      "source": "Industry reporting on US grocery partnerships (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Adyen serves as a strategic payment processor for Instacart alongside Stripe, providing PINless debit and checkout authorization optimization (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Instacart routes a higher share of debit transactions through Adyen's PINless debit rails, then Instacart's payment processing cost per order will decline within 2 quarters.",
+      "source": "Adyen / Instacart payment processing case study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TOST",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Toast partnered with Instacart in 2025-2026 on B2B retail-to-restaurant integrations to streamline supply and inventory ordering for restaurants (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Toast expands Instacart B2B ordering across its US restaurant base, then Instacart's non-consumer B2B GTV contribution will increase within 3 quarters.",
+      "source": "Instacart & Toast partnership announcement (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Maplebear Inc.'s FY2025 Form 10-K (filed Feb 2026), Instacart's top three retail partners accounted for approximately 43% of total GTV in FY2025 (vs. 42% in FY2024 and 43% in FY2023). In revenue concentration footnotes, unnamed Customer B accounted for 17% of FY2025 revenue (up from 16% in 2024 and 15% in 2023) and unnamed Customer A accounted for 11% of FY2025 revenue (vs. 12% in 2024 and 2023).",
+  "key_risks": [
+    "High retailer concentration (top 3 retailers represent ~43% of FY2025 GTV; two unnamed customers represent 28% of FY2025 revenue) with non-exclusive contracts as grocers like Costco multi-home on DoorDash and Uber Eats.",
+    "Regulatory and antitrust review risk surrounding DoorDash's October 29, 2026 definitive agreement to acquire Instacart for ~$17B ($65/share), expected to close in late 2027 or H1 2028.",
+    "Structural competition from closed-loop omni-channel giants Amazon (Fresh/Whole Foods) and Walmart (Walmart+/Connect) as well as Target (Shipt).",
+    "Heavy cloud infrastructure dependency on Amazon Web Services (AWS), creating operational outage risk and high switching costs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:50:02",
+    "seconds": 85
+  }
+}

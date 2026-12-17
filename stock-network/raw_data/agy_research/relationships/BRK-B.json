@@ -1,0 +1,228 @@
+{
+  "ticker": "BRK-B",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Berkshire Hathaway subsidiary McLane Company provides wholesale grocery and foodservice distribution to Walmart, representing McLane's largest single customer.",
+      "revenue_exposure": "~17.2% of McLane revenue / ~2.4% of BRK-B consolidated revenue (BRK FY2025 Form 10-K: ~$8.77B of $51.0B McLane revenue and $371.44B total BRK revenue)",
+      "strength": "strong",
+      "hypothesis": "If Walmart shifts 20% or more of its U.S. grocery and convenience distribution volume away from McLane to self-distribution, then McLane's annual revenue will decline by more than 3% within 4 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Berkshire Hathaway subsidiary Precision Castparts Corp. (PCC) is a Tier-1 supplier of complex investment castings, forgings, and structural fasteners for Boeing commercial aircraft.",
+      "revenue_exposure": "unknown (PCC generated $10.8B total revenue in FY2025 across all aerospace/power customers per BRK FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Boeing cuts 737 MAX or 787 monthly production rates by 15% or more due to FAA or supply-chain constraints, then PCC's aerospace revenue growth will decelerate by at least 300 bps within 2 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Precision Castparts Corp. (PCC) supplies critical high-temperature airfoils, structural castings, and forgings for GE Aerospace commercial jet engines including the CFM LEAP program.",
+      "revenue_exposure": "unknown (part of PCC's $10.8B FY2025 revenue; GE Aerospace also announced an $11.75B acquisition of competitor CPP to secure casting capacity)",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace vertically integrates more casting volume through Consolidated Precision Products (CPP) and reduces external sourcing, then PCC's engine-casting order backlog will grow slower than CFM LEAP deliveries within 4 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026); GE Aerospace CPP acquisition announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Precision Castparts Corp. (PCC) supplies precision aerospace castings, forgings, and fasteners to RTX's Pratt & Whitney and Collins Aerospace divisions.",
+      "revenue_exposure": "unknown (part of PCC's $10.8B FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If RTX's Pratt & Whitney accelerates GTF engine shop visits and new engine deliveries by 15% YoY, then PCC's aerospace aftermarket and OEM fastener shipments will increase sequentially within 2 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026); RTX Corp. Form 10-K disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Precision Castparts Corp. (PCC) supplies structural aerostructure components, castings, and fasteners to Airbus for commercial airframe assembly.",
+      "revenue_exposure": "unknown (part of PCC's $10.8B FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Airbus misses its narrowbody A320neo family delivery targets by more than 10% in a fiscal year, then PCC's European aerostructures and fastener revenue will underperform consensus industrial growth within 2 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Berkshire Hathaway Energy (BHE) utilities MidAmerican Energy (Iowa) and NV Energy (Nevada) supply grid and bundled wind power to Google's hyperscale data centers.",
+      "revenue_exposure": "unknown (part of BHE's $26.30B FY2025 revenue; BHE has ~11 GW of data center load in-service or under development)",
+      "strength": "strong",
+      "hypothesis": "If Iowa or Nevada regulators approve MidAmerican and NV Energy's 2026 data-center cost-allocation tariffs requiring hyperscalers to fund dedicated grid upgrades, then Google's incremental data-center capex per MW in those regions will rise within 4 quarters.",
+      "source": "NV Energy 2026 Integrated Resource Plan (PUCN); MidAmerican Energy Iowa Utilities Commission tariff filing (late 2026); BRK FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "BHE's MidAmerican Energy supplies wind-backed electricity to Microsoft's Des Moines metro data center campuses, while NV Energy tracks Microsoft-linked load inquiries in Nevada.",
+      "revenue_exposure": "unknown (part of BHE's $26.30B FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft expands its Des Moines data center load above MidAmerican's 50 MW large-user tariff threshold under the 2026 proposed rules, then BHE's regulated transmission and generation capex recovery will increase without residential rate dilution within 4 quarters.",
+      "source": "MidAmerican Energy / Iowa Utilities Commission filings (2026); NV Energy 2026 IRP",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Berkshire Hathaway subsidiary GEICO historically relied on Microsoft Azure as its primary public cloud hyperscaler before executing a multi-year repatriation to private cloud infrastructure.",
+      "revenue_exposure": "unknown (GEICO previously spent >$300M/year across public cloud vendors prior to repatriation)",
+      "strength": "moderate",
+      "hypothesis": "If GEICO completes migration of its remaining steady-state policy and claims workloads off Microsoft Azure to on-premises OCP private cloud, then GEICO's IT infrastructure expense as a share of earned premiums will decline within 4 quarters.",
+      "source": "GEICO engineering disclosures & enterprise cloud repatriation case studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "BHE utilities MidAmerican Energy (Waukee, Iowa) and NV Energy (Nevada) provide regulated electricity and renewable power to Apple's regional data center operations.",
+      "revenue_exposure": "unknown (part of BHE's $26.30B FY2025 revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands its Waukee, Iowa or Reno-area data center capacity by >50 MW, then BHE will require incremental dedicated substation and wind/storage capex under its ratepayer-protection framework within 4 quarters.",
+      "source": "MidAmerican Energy disclosures; NV Energy 2026 IRP",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Berkshire Hathaway subsidiary TTI, Inc. acts as a premier authorized global distributor of Amphenol's electronic connectors and interconnect systems.",
+      "revenue_exposure": "unknown (TTI is reported within BRK's service group without standalone revenue breakout)",
+      "strength": "strong",
+      "hypothesis": "If Amphenol experiences a >10% surge in industrial and aerospace/defense connector book-to-bill, then TTI's specialty component distribution revenue and inventory turns will expand within 2 quarters.",
+      "source": "TTI, Inc. supplier partner disclosures and distributor award announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TTI, Inc. (BRK subsidiary) is TE Connectivity's Global Broadline Distributor of the Year, distributing TE's connectors, relays, and sensors across industrial and automotive end markets.",
+      "revenue_exposure": "unknown (TTI is embedded in BRK's service segment)",
+      "strength": "strong",
+      "hypothesis": "If TE Connectivity's industrial and transportation sensor orders contract by 10% YoY, then TTI's passive and interconnect distribution margins will compress due to lower volume rebates within 2 quarters.",
+      "source": "TTI, Inc. / TE Connectivity Global Broadline Distributor of the Year disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSH",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TTI, Inc. (BRK subsidiary) is Vishay Intertechnology's Global, Passive, Semi and Full-Service Distributor of the Year, stocking Vishay resistors, capacitors, and discrete semiconductors.",
+      "revenue_exposure": "unknown (TTI is embedded in BRK's service segment)",
+      "strength": "strong",
+      "hypothesis": "If Vishay extends lead times on automotive-grade passive components by more than 8 weeks, then TTI's working capital tied up in buffer inventory will increase within 2 quarters.",
+      "source": "TTI, Inc. / Vishay Distributor of the Year disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LFUS",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TTI, Inc. (BRK subsidiary) is a key authorized distributor and joint technical marketing partner for Littelfuse circuit protection and power control components.",
+      "revenue_exposure": "unknown (TTI is embedded in BRK's service segment)",
+      "strength": "moderate",
+      "hypothesis": "If Littelfuse's electronics and industrial power-management demand slows by 10% YoY, then TTI's North American circuit-protection sales will decline proportionally within 2 quarters.",
+      "source": "TTI, Inc. and Littelfuse joint technical outreach & distribution disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Caterpillar subsidiary Progress Rail supplies freight locomotives (including Tier 4 diesel and EMD Joule battery-electric units) and rail components to Berkshire's BNSF Railway.",
+      "revenue_exposure": "unknown (BNSF's total 2026 capital investment plan is $3.6B across track, facilities, and equipment)",
+      "strength": "strong",
+      "hypothesis": "If BNSF accelerates zero-emission yard and mainline locomotive replacements under California regulations, then Progress Rail's battery-electric and Tier 4 locomotive deliveries to BNSF will rise within 4 quarters.",
+      "source": "Progress Rail / Caterpillar announcements; BNSF 2026 capital plan & Progress Rail v. Wabtec settlement (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Union Pacific (expansion candidate) is BNSF Railway's primary Class I freight rail competitor across the Western United States.",
+      "revenue_exposure": "N/A (competitor; BNSF generated $23.42B FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If Union Pacific gains 100 bps of Western U.S. intermodal or agricultural carload share via aggressive pricing or service improvements, then BNSF's average revenue per unit or volume growth will lag industry peers within 2 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WAB",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Wabtec (expansion candidate) supplies long-haul freight locomotives, Tier 4 components, and Movement Planner/Auto Router dispatching software to BNSF Railway.",
+      "revenue_exposure": "unknown (part of BNSF's $3.6B 2026 capital plan and ongoing software/maintenance spend)",
+      "strength": "strong",
+      "hypothesis": "If the FRA imposes stricter safety or compliance mandates on Wabtec's Movement Planner dispatching software used by BNSF, then BNSF will incur higher operating expenses or software upgrade capex within 3 quarters.",
+      "source": "Trains.com / FRA dispatching investigation reporting (2025-2026); Progress Rail v. Wabtec settlement (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBHT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "J.B. Hunt Transport Services (expansion candidate) is BNSF's flagship domestic intermodal partner, utilizing BNSF's Western rail network for container freight.",
+      "revenue_exposure": "unknown (BNSF relies heavily on intermodal volumes within its $23.42B FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If J.B. Hunt's domestic intermodal load volumes on BNSF grow by >8% YoY as BNSF maintains lower terminal dwell times, then BNSF's consumer products freight revenue will expand within 2 quarters.",
+      "source": "BNSF Railway service & intermodal partner releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PGR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Progressive Corp. (expansion candidate) is GEICO's primary direct-to-consumer U.S. personal auto insurance competitor.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Progressive increases U.S. personal auto advertising spend and lowers telematics-adjusted rates by 5%, then GEICO's policy-in-force growth will decelerate within 2 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K (Insurance segment disclosures)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Chubb Limited (expansion candidate) competes directly with Berkshire Hathaway's commercial P&C and specialty reinsurance operations globally.",
+      "revenue_exposure": "N/A (competitor; BRK also holds a significant minority equity stake in Chubb)",
+      "strength": "strong",
+      "hypothesis": "If Chubb expands commercial property and casualty underwriting capacity into softening rate environments, then Berkshire Hathaway's commercial primary and reinsurance pricing margins will compress within 3 quarters.",
+      "source": "Berkshire Hathaway Inc. FY2025 Form 10-K",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "At the consolidated conglomerate level ($371.44B FY2025 revenue), Berkshire Hathaway has no single customer exceeding 10% of total revenue. However, significant subsidiary-level concentration exists: McLane Company ($51.0B FY2025 revenue) derives ~17.2% of its revenue from Walmart (plus ~13.3% each from 7-Eleven and Yum! Brands), and Precision Castparts Corp. ($10.8B FY2025 revenue) is heavily concentrated in commercial aerospace OEMs and engine primes (Boeing, Airbus, GE Aerospace, RTX).",
+  "key_risks": [
+    "Aerospace OEM production bottlenecks or quality pauses at Boeing, Airbus, or GE Aerospace directly impact Precision Castparts Corp.'s ($10.8B revenue) casting and fastener utilization.",
+    "Regulatory and ratepayer-protection friction at Berkshire Hathaway Energy (MidAmerican, NV Energy, PacifiCorp) as hyperscale AI data center load surges (~11 GW contracted/developing; 22 GW inquiries at NV Energy) require multi-billion-dollar grid and generation capex.",
+    "Loss or margin compression in McLane Company's top three retail/foodservice accounts (Walmart at 17.2%, 7-Eleven at 13.3%, Yum! Brands at 13.3%) totaling ~43.8% of McLane's $51.0B revenue.",
+    "Western U.S. freight rail price and service competition from Union Pacific alongside FRA regulatory scrutiny on automated dispatching systems at BNSF ($23.42B revenue).",
+    "Wholesale fuel price volatility and volume headwinds at Pilot Travel Centers ($42.2B FY2025 revenue, down 10% YoY) compressing downstream retail/wholesale energy margins."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:53:01",
+    "seconds": 99
+  }
+}

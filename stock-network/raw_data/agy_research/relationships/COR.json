@@ -1,0 +1,118 @@
+{
+  "ticker": "COR",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "CI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora distributes brand, generic, and specialty pharmaceuticals to Evernorth Health Services (The Cigna Group's health services subsidiary), its second-largest disclosed customer.",
+      "revenue_exposure": "~11% of COR revenue (FY2026 Form 10-K, filed Nov 24, 2026; ~13% in FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Evernorth Health Services shifts a material share of its mail-order or specialty pharmacy volume away from Cencora at contract renewal, then Cencora's U.S. Healthcare Solutions revenue growth will decelerate by at least 200 bps within 2 quarters.",
+      "source": "Cencora, Inc. FY2026 Form 10-K (filed November 24, 2026) & FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora purchases and distributes Gilead Sciences' HIV, liver disease, and oncology therapies across U.S. pharmacies and specialty providers.",
+      "revenue_exposure": "~21% of GILD revenue (FY2025 Form 10-K; 21% in FY2024, 22% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If Gilead Sciences expands direct-to-provider distribution or experiences a major supply disruption in its HIV portfolio, then Cencora's specialty pharmaceutical distribution volumes will decline measurably within 1-2 quarters.",
+      "source": "Gilead Sciences, Inc. FY2025 Form 10-K (Revenues from Major Customers)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora acts as one of three primary U.S. wholesale distributors for Eli Lilly's metabolic/GLP-1 (Zepbound, Mounjaro) and oncology portfolio, driving top-line volume.",
+      "revenue_exposure": "unknown (LLY FY2025 Form 10-K discloses Cencora, McKesson, and Cardinal Health as major wholesale customers)",
+      "strength": "critical",
+      "hypothesis": "If Eli Lilly shifts a greater share of U.S. GLP-1 volume to LillyDirect or cuts wholesale list prices without offsetting fee-for-service adjustments, then Cencora's U.S. Healthcare Solutions revenue growth will slow within 2 quarters.",
+      "source": "Eli Lilly and Company FY2025 Form 10-K (filed February 12, 2026) & Cencora FY2025-FY2026 earnings calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora is one of three U.S. wholesale distributors handling substantially all of AbbVie's U.S. pharmaceutical product sales, including immunology and oncology treatments.",
+      "revenue_exposure": "unknown (ABBV FY2025 Form 10-K states no individual wholesaler exceeded 43% of 2025 U.S. gross revenues)",
+      "strength": "strong",
+      "hypothesis": "If AbbVie experiences a sharp net-price erosion or supply interruption in its core immunology portfolio, then Cencora's U.S. pharmaceutical purchasing volume and gross profit dollars from AbbVie products will compress within 2 quarters.",
+      "source": "AbbVie Inc. FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora distributes Novo Nordisk's GLP-1 and diabetes therapies (Wegovy, Ozempic) through its temperature-controlled U.S. cold-chain wholesale network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Novo Nordisk reduces U.S. GLP-1 list prices under federal pricing agreements or expands direct cash-pay channels, then Cencora's GLP-1 revenue contribution will decelerate within 2 quarters.",
+      "source": "Novo Nordisk A/S FY2025 Form 20-F (filed February 2026) & Cencora FY2025-FY2026 earnings commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "McKesson is Cencora's largest direct competitor in U.S. pharmaceutical wholesale distribution, specialty drug logistics, and oncology provider networks.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If McKesson underbids Cencora on a major national retail or health-system prime vendor renewal, then Cencora's U.S. Healthcare Solutions market share and operating margin will decline within 2-4 quarters.",
+      "source": "Cencora, Inc. FY2026 Form 10-K & FY2025 Form 10-K (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cardinal Health competes directly with Cencora for national U.S. pharmaceutical distribution contracts across retail chains, hospitals, and specialty practices.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cardinal Health wins secondary or specialty distribution volumes from major retail pharmacy chains, then Cencora's U.S. wholesale volume growth will underperform industry prescription trends within 2-4 quarters.",
+      "source": "Cencora, Inc. FY2026 Form 10-K & FY2025 Form 10-K (Competition section)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cencora runs its core enterprise resource planning and supply-chain operations on SAP S/4HANA, SAP HANA, and SAP BTP.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cencora experiences a major disruption or delayed upgrade in its SAP S/4HANA distribution backbone, then order-fulfillment efficiency and working-capital turnover will deteriorate within 1 quarter.",
+      "source": "Cencora corporate technology disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Cencora hosts its modernized SAP platforms and enterprise collaboration/security infrastructure primarily on Microsoft Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If a prolonged Microsoft Azure regional outage or security incident affects Cencora's hosted ERP environment, then pharmaceutical order routing and billing will be disrupted within days.",
+      "source": "Cencora corporate technology disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Cencora exhibits high customer concentration. Per its FY2026 Form 10-K (filed Nov 24, 2026), Walgreens (taken private by Sycamore Partners in August 2025) accounted for ~23% of FY2026 revenue (down from ~25% for Walgreens and Boots in FY2025) and ~33% of net accounts receivable (~38% in FY2025), under a prime vendor agreement running through 2029 (though certain non-prime-vendor Walgreens volumes began transitioning away on July 1, 2026). Evernorth Health Services (CI) accounted for ~11% of FY2026 revenue (~13% in FY2025), and Cencora's top five customers collectively represented ~43% of FY2026 revenue (top ten represented ~66% in FY2025).",
+  "key_risks": [
+    "Heavy customer concentration in Walgreens (~23% of FY2026 revenue, ~33% of net AR) following its August 2025 LBO by Sycamore Partners and the July 2026 transition of certain non-prime-vendor volumes.",
+    "Loss or margin compression on Evernorth Health Services (CI, ~11% of FY2026 revenue) or other top-five customers (~43% of FY2026 revenue).",
+    "GLP-1 list-price reductions, manufacturer direct-to-consumer channels (e.g., LillyDirect), and federal drug pricing reforms pressuring wholesale distribution economics.",
+    "High supplier concentration (top 5 suppliers represented ~36% of FY2026 purchases; top 10 represented ~57% in FY2025) exposing Cencora to manufacturer supply disruptions and contract renegotiations.",
+    "Execution, regulatory, and compliance risks from expanding into physician-practice management and MSOs (e.g., OneOncology, Retina Consultants of America) and deploying agentic AI systems, alongside $1B in U.S. cold-chain/distribution center capex through 2030."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:48:33",
+    "seconds": 83
+  }
+}

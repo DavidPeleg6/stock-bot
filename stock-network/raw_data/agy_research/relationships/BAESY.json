@@ -1,0 +1,205 @@
+{
+  "ticker": "BAESY",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Sole-source supplier of the F-35 AN/ASQ-239 electronic warfare suite and Tier-1 producer of aft fuselage and empennage structures.",
+      "revenue_exposure": "unknown (not broken out in BAE Systems FY2025 Annual Report; sits within £9,299m Air sector and Electronic Systems; includes $1.2B Oct 2026 Lot 20-22 EW subcontract)",
+      "strength": "critical",
+      "hypothesis": "If Lockheed Martin receives a multiyear F-35 production cut or Block 4 delivery freeze of >15% in a fiscal year, then BAE Systems Air and Electronic Systems order intake will decline noticeably within 2-4 quarters.",
+      "source": "Lockheed Martin / BAE Systems $1.2B F-35 AN/ASQ-239 subcontract announcements (October 2026); BAE Systems Annual Report 2025 (early 2026, https://annualreport.baesystems.com/2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Teaming partner with Boeing and Saab to offer the T-7 advanced jet trainer for the UK Royal Air Force Hawk replacement, including a planned UK final assembly facility.",
+      "revenue_exposure": "unknown (pre-award bidding phase)",
+      "strength": "moderate",
+      "hypothesis": "If the UK Ministry of Defence selects the Boeing-Saab-BAE T-7 offering over competing trainers, then BAE Systems Air sector backlog will expand within 2 quarters of contract signature.",
+      "source": "BAE Systems / Boeing / Saab Letter of Intent (November 2025) and Farnborough Airshow teaming agreement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Joint venture partner holding 37.5% each in European missile maker MBDA (€5.8B FY2025 revenue) and co-partner in the Eurofighter Typhoon consortium.",
+      "revenue_exposure": "unknown (MBDA and Eurofighter contributions consolidated/equity-accounted across Air and Maritime/Electronic Systems)",
+      "strength": "critical",
+      "hypothesis": "If European NATO missile procurement slows or MBDA export deliveries slip by >10% year-over-year, then BAE Systems share of equity-accounted JV EBIT will fall within 2 quarters.",
+      "source": "BAE Systems Annual Report 2025 (https://annualreport.baesystems.com/2025); MBDA 2025 Performance Report (early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "THLLY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Collaborating under the late-2025 AUKUS Combat Systems Collaborative Team MoU to design a tri-national submarine combat system for SSN-AUKUS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AUKUS Pillar 1 submarine combat system funding is delayed or restructured by Australia, the UK, or the US, then joint engineering milestones at BAE Systems Maritime will slip within 2-4 quarters.",
+      "source": "AUKUS Combat Systems Collaborative Team MoU announcement at Indo Pacific International Maritime Expo (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Partner via Raytheon Australia in the SSN-AUKUS Combat Systems Collaborative Team MoU and co-participant in US DoD precision-munitions and seeker production ramp-up agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US DoD precision-guided munitions funding for THAAD and PrSM accelerates under 2026 framework agreements, then both BAE Systems Electronic Systems and RTX missile segment revenues will rise within 3-4 quarters.",
+      "source": "AUKUS Combat Systems MoU (late 2025); White House/DoD defense production ramp-up framework coverage (March-April 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly across US and allied electronic warfare, C4ISR, space electronics, and autonomous systems while sharing F-35 industrial base and 2026 DoD munitions ramp-up priorities.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Northrop Grumman wins a major US next-generation EW or space-sensing prime contract over BAE Systems, then BAE Systems Electronic Systems US organic growth will trail peers within 4 quarters.",
+      "source": "US DoD precision-munitions ramp-up coverage (March-April 2026); SIPRI Top 100 Defense Rankings (2025/2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head in tactical communications, airborne electronic warfare, space ISR payloads, and precision-guidance electronics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If L3Harris captures greater US DoD electronic warfare and missile-seeker share during the 2026 industrial-base surge, then BAE Systems Electronic Systems margin expansion will slow within 3-4 quarters.",
+      "source": "US DoD defense industrial base ramp-up reports (March-April 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GFS",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Manufactures radiation-hardened 12nm FinFET (12LP) semiconductors at its Malta, NY fab for BAE Systems RH12 Storefront space microelectronics.",
+      "revenue_exposure": "unknown (likely <1% of GFS revenue)",
+      "strength": "moderate",
+      "hypothesis": "If GlobalFoundries experiences yield delays or capacity constraints on 12LP at Malta, NY, then BAE Systems RH12 Storefront space microelectronics deliveries will be delayed within 2-3 quarters.",
+      "source": "GlobalFoundries and BAE Systems Space Partnership press release (November 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides domestic advanced multi-chip packaging prototypes to BAE Systems under the US DoD State-of-the-Art Heterogeneous Integration Prototype (SHIP) program.",
+      "revenue_exposure": "unknown (likely <1% of INTC Foundry revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry faces execution setbacks in DoD Secure Enclave or SHIP advanced packaging flows following RAMP-C completion, then BAE Systems defense microelectronics qualification timelines will extend within 2-4 quarters.",
+      "source": "Intel Foundry RAMP-C completion and DoD SHIP program coverage (July 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud architecture powering BAE Systems digital engineering, secure mission operations, and the Pioneer wargaming ecosystem.",
+      "revenue_exposure": "unknown (negligible share of MSFT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If UK or US defense accreditation rules restrict Azure sovereign cloud workloads, then BAE Systems digital engineering and Pioneer platform deployments will face migration costs within 2-3 quarters.",
+      "source": "BAE Systems and Microsoft Azure defense cloud partnership coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in Western defense AI, data-fabric, and battlefield decision-making software via Palantir AIP and Maven Smart System, alongside historical US Army analytics collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palantir AIP displaces traditional prime-led C4ISR software integrations across NATO ministries, then BAE Systems Intelligence & Security software-led growth will decelerate within 4 quarters.",
+      "source": "Defense tech AI and analytics market coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Identified in TTM Technologies Form 10-K filings as a competitor in Aerospace & Defense RF products and engineered systems.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If TTM Technologies expands its European A&D PCB and RF footprint via acquisitions such as Merlin, then BAE Systems will face heightened pricing competition on defense RF subsystems within 4 quarters.",
+      "source": "TTM Technologies Form 10-K (FY2025/FY2026) and Q2/Q3 2026 earnings disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Supplies sequence-critical heavy structural components (including a 2025 $11.5M order) for General Dynamics Electric Boat Columbia-class submarines and partners with GD Mission Systems on the SSN-AUKUS tri-national combat system.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list)",
+      "strength": "strong",
+      "hypothesis": "If General Dynamics Electric Boat Columbia-class build schedules slip further, then BAE Systems Maritime structural component deliveries at Louisville and Jacksonville will be deferred within 2-4 quarters.",
+      "source": "BAE Systems Columbia-class structural award coverage (2025); AUKUS Combat Systems Collaborative Team MoU (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FINMY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Core European defense partner holding 25% of MBDA, co-developing Eurofighter Typhoon, and co-leading the Edgewing industrial venture for the GCAP 6th-generation fighter.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list)",
+      "strength": "critical",
+      "hypothesis": "If UK-Italy-Japan GCAP intergovernmental funding is delayed or Edgewing workshare disputes arise, then BAE Systems Air sector long-term R&D and development revenue visibility will weaken within 3-4 quarters.",
+      "source": "BAE Systems Annual Report 2025 (https://annualreport.baesystems.com/2025); Leonardo Integrated Annual Report 2025; GCAP/Edgewing updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Supplies nuclear reactor propulsion systems for BAE Systems-built UK SSN-AUKUS submarines and leads propulsion for the Team Tempest / GCAP sixth-generation fighter.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list)",
+      "strength": "critical",
+      "hypothesis": "If Rolls-Royce Raynesway nuclear propulsion capacity expansion experiences bottlenecks, then BAE Systems Barrow-in-Furness SSN-AUKUS submarine integration milestones will slip within 4 quarters.",
+      "source": "BAE Systems Annual Report 2025; Rolls-Royce SSN-AUKUS and GCAP propulsion announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAABY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Teaming partner with BAE Systems and Boeing on the T-7 advanced jet trainer bid for the UK RAF Hawk replacement.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list)",
+      "strength": "moderate",
+      "hypothesis": "If the UK Ministry of Defence defers the Hawk replacement competition beyond 2027, then expected BAE Systems-Saab-Boeing UK assembly capex and initial trainer revenues will shift out by 4+ quarters.",
+      "source": "BAE Systems, Boeing, and Saab T-7 UK teaming agreement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HII",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Co-builds US Virginia- and Columbia-class submarines and holds US Navy SSN-AUKUS support contracts, overlapping with BAE Systems naval shipbuilding and submarine industrial base.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list)",
+      "strength": "moderate",
+      "hypothesis": "If US Navy SSN-AUKUS engineering and shipyard support funding shifts disproportionately toward US yards led by HII and GDEB, then BAE Systems share of trilateral AUKUS support work will grow more slowly within 4 quarters.",
+      "source": "HII $76.6B NAVSEA submarine modification and $56M SSN-AUKUS support contract announcements (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per BAE Systems' 2025 Annual Report, revenue is heavily concentrated in sovereign defense ministries: the United States accounts for 43% of sales, the United Kingdom 27% (70% combined US+UK), Europe 12%, the Kingdom of Saudi Arabia 9%, Australia 4%, and other international markets 5%—meaning roughly 69%-70% of group revenue is tied to the US DoD, UK MoD, and Saudi Arabia. In H1 2026 (ended June 30, 2026), sales rose 9% YoY to £15,772m with a record £84.0B order backlog (£83.6B at year-end 2025).",
+  "key_risks": [
+    "Sovereign budget and political dependency across the US (43% of sales), UK (27%), and Saudi Arabia (9%), where procurement delays or shifting defense priorities directly impact backlog conversion.",
+    "Supply chain bottlenecks, single-source component constraints, and raw material/labor inflation while rapidly scaling US munitions (Texas and New Hampshire) and combat aircraft production.",
+    "Execution, engineering, and fixed-price/cost-overrun risks across multi-decade, high-complexity programs including Dreadnought, SSN-AUKUS, GCAP/Tempest, and F-35 Block 4.",
+    "Significant GBP/USD foreign exchange sensitivity: management estimates a 5-cent move in the GBP/USD rate impacts annual sales by ~£500m, underlying EBIT by ~£70m, and EPS by ~1.4p."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:47:28",
+    "seconds": 96
+  }
+}

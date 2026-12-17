@@ -1,0 +1,205 @@
+{
+  "ticker": "MA",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly as the largest global general-purpose payment card network across consumer credit, debit, commercial payments, and value-added services, while sharing joint exposure to U.S. merchant interchange antitrust litigation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa reduces U.S. credit interchange or expands merchant routing incentives beyond the November 2025 settlement terms within the next 12 months, then Mastercard's U.S. payment volume growth or net pricing yield will compress within 2 quarters.",
+      "source": "Mastercard FY2025 Form 10-K (filed Feb 11, 2026) & November 2025 U.S. Merchant Class Settlement disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in global general-purpose credit, premium travel, and corporate/commercial card spend using a closed-loop issuing and acquiring model.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Express accelerates co-brand and small-business card acquisition (such as its late-2026 Fiserv Clover partnership) over the next 4 quarters, then Mastercard's U.S. commercial and affluent credit volume share will face measurable headwinds within 12 months.",
+      "source": "Mastercard FY2025 Form 10-K (filed Feb 11, 2026) & Fiserv/Amex partnership announcement (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mastercard provides card network switching, authorization, and settlement services to Capital One, which is migrating ~25 million debit cards to Discover in 2025-2026 while renewing a major portion of its credit card partnership with Mastercard in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One completes the migration of its ~25 million debit cards off Mastercard by late 2026 without offsetting credit portfolio growth, then Mastercard's U.S. debit switched volume growth will remain a headwind until the migration laps in 2027.",
+      "source": "Capital One / Discover closing & portfolio migration disclosures (May 2025-2026) and Mastercard early-2026 leadership commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mastercard supplies payment network rails, European B2B virtual card infrastructure (launched March 2026), and Multi-Token Network tokenization to JPMorgan Chase, which also agreed in January 2026 to assume the ~$20 billion Apple Card portfolio on Mastercard's network.",
+      "revenue_exposure": "unknown (part of top-5 customers totaling ~21% of MA FY2025 net revenue, or ~$6.9B)",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase accelerates commercial virtual card issuance in Europe and completes the ~$20 billion Apple Card transition smoothly over the 24-month window from January 2026, then Mastercard's cross-border and commercial credit volumes will see sustained support over the next 8 quarters.",
+      "source": "J.P. Morgan Payments & Mastercard European virtual card release (Mar 2026); Goldman Sachs/JPMorgan/Apple Card agreement (Jan 2026); JPMorgan Kinexys/MTN tokenized Treasury pilot (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mastercard provides global card network rails and Installment Services integration (supporting Citi Flex Pay at merchant checkout since late 2025) for Citigroup's branded credit card portfolios.",
+      "revenue_exposure": "unknown (potentially among top-5 customers totaling ~21% of MA FY2025 net revenue)",
+      "strength": "strong",
+      "hypothesis": "If Citigroup expands Citi Flex Pay adoption across Mastercard's online merchant network in 2026-2027, then Mastercard's installment-linked transaction volume and value-added services revenue will grow faster than base U.S. credit volume within 4 quarters.",
+      "source": "Mastercard & Citigroup Citi Flex Pay / Installment Services announcement (late 2025) and 2026 co-branded campaign disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mastercard operates as a core payment network for Bank of America consumer and commercial card issuing programs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bank of America shifts incremental consumer or commercial card issuance toward Mastercard from competing networks over the next 12 months, then Mastercard's U.S. gross dollar volume share will expand within 2-4 quarters.",
+      "source": "Mastercard FY2025 Form 10-K (filed Feb 11, 2026) & Bank of America / industry issuer disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Goldman Sachs acts as the transitioning issuer of the ~$20 billion Apple Card portfolio on the Mastercard network during a ~24-month handover to JPMorgan Chase announced in January 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs's Apple Card handover to JPMorgan Chase experiences operational delays or elevated portfolio runoff during 2026-2027, then Mastercard's co-brand credit volume growth from the Apple Card program could temporarily soften within 2-3 quarters.",
+      "source": "Goldman Sachs & JPMorgan Chase Apple Card transition announcement (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Mastercard serves as the global payment network for the Apple Card and provides network tokenization enabling Mastercard cards inside Apple Pay.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple Pay expands tap-to-pay and in-app checkout share globally while Apple Card remains on Mastercard rails through the JPMorgan transition, then Mastercard's tokenized digital transaction volume will grow faster than physical card-present volume over the next 4 quarters.",
+      "source": "JPMorgan Chase / Goldman Sachs Apple Card announcement (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Mastercard uses Amazon Web Services (AWS) to power its Cloud Edge connectivity platform in Asia Pacific and to host and distribute acquired fraud, identity, and open-banking platforms including Ekata, Ethoca, Finicity, and Brighterion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major regional cloud outage or raises enterprise cloud compute pricing in 2026-2027, then Mastercard's Cloud Edge onboarding velocity or value-added services gross margin could face pressure within 1-2 quarters.",
+      "source": "Mastercard Cloud Edge AWS partnership & AWS Marketplace solution listings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Mastercard integrates Mastercard Agent Pay and Agentic Tokens with Microsoft Copilot Studio, Azure OpenAI Service, and Copilot Checkout to enable AI-agent commerce, alongside multi-cloud enterprise workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Copilot Checkout achieves broad merchant adoption over the next 12 months, then Mastercard's Agentic Token transaction volume and value-added security service fees will show measurable commercial traction by late 2027.",
+      "source": "Mastercard Agentic Payments Program / Microsoft Copilot integration announcements (Apr 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Mastercard collaborates with Google on AI agentic payment standards, developer tooling (Agent Toolkit and Model Context Protocol), and multi-cloud ecosystem workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google embeds Mastercard's agentic payment standards as a default rail across Google shopping and AI assistant surfaces in 2026-2027, then Mastercard will capture higher digital wallet share in AI-initiated commerce within 4 quarters.",
+      "source": "Mastercard Agentic Payments & Google standards collaboration announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Mastercard integrates its Agent Pay and Verifiable Intent protocols with IBM watsonx Orchestrate to automate B2B AI-driven enterprise procurement and payment workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of IBM watsonx Orchestrate for procurement grows over the next 4 quarters, then Mastercard's commercial B2B tokenized payment volume will increase correspondingly within 12 months.",
+      "source": "Mastercard Agent Pay & Verifiable Intent / IBM watsonx Orchestrate announcements (Apr 2025-early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Mastercard embeds its B2B virtual card payment solutions natively into Oracle Fusion Cloud ERP to automate corporate supplier payments and reconciliation globally.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Fusion Cloud ERP customers expand adoption of embedded Mastercard virtual cards across additional geographies in 2026-2027, then Mastercard's commercial virtual card volume will accelerate within 4 quarters.",
+      "source": "Mastercard & Oracle Fusion Cloud ERP embedded B2B payments releases (late 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard partners with PayPal on Mastercard Agent Pay wallet integration (October 2025) and the One Credential initiative (June 2025), while also competing with PayPal's alternative wallet and checkout rails.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PayPal scales Mastercard Agent Pay and One Credential across its global wallet base in 2026-2027, then Mastercard's branded digital wallet transaction volume will rise even as PayPal promotes alternative funding sources.",
+      "source": "Mastercard & PayPal One Credential (Jun 2025) and Agent Pay integration (Oct 2025) press releases",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mastercard serves as the global payment network for Walmart's OnePay and Synchrony general-purpose and private-label credit card program launched in mid-2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart's OnePay credit card program ramps cardholder adoption across its U.S. retail base in 2026-2027, then Mastercard's U.S. co-brand credit volume will receive an incremental lift within 2-4 quarters.",
+      "source": "Mastercard / Walmart OnePay & Synchrony credit card program announcement (mid-2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify embeds Mastercard's network-native agentic payment technology into Shop Pay checkout and collaborates with Mastercard on crypto-to-fiat digital commerce flows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shop Pay's agentic checkout volume scales rapidly across Shopify merchants over the next 4 quarters, then Mastercard's tokenized e-commerce authorization volume will grow ahead of broader U.S. retail spend within 12 months.",
+      "source": "Shopify & Mastercard agentic commerce and crypto payments disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber joined Mastercard Commerce Media as a publishing partner in 2026 to connect brands with consumers using transaction-informed digital media, alongside its Uber Pro Card ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mastercard Commerce Media scales merchant ad spend across Uber's ride and delivery surfaces in 2026-2027, then Mastercard's value-added services data and media revenue will expand within 4 quarters.",
+      "source": "Mastercard Commerce Media / Uber partnership announcement (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Mastercard's FY2025 Form 10-K (filed Feb 11, 2026), total net revenue was $32,791 million (~$32.79B), and Mastercard's five largest customers accounted for approximately $6.9 billion, or ~21% of total net revenue. Individual customer names and exact single-customer shares are not disclosed in the 10-K.",
+  "key_risks": [
+    "Customer concentration and issuer migration risk, exemplified by Capital One migrating ~25 million debit cards off Mastercard onto the Discover network in 2025-2026.",
+    "Antitrust litigation and regulatory fee compression, including objections to the November 2025 U.S. merchant interchange class settlement (10 bps average effective credit interchange reduction and 1.25% standard cap), ATM access fee settlements, DOJ debit scrutiny, and Credit Card Competition Act legislative risk.",
+    "Disintermediation from alternative payment rails such as real-time account-to-account (A2A) systems (Pix, UPI, FedNow), closed-loop networks (AXP), digital wallets, and emerging stablecoin settlement layers.",
+    "Technology and cloud dependency risks across third-party hyperscalers (AWS, Azure, Google Cloud) supporting Cloud Edge, fraud/identity SaaS platforms, and emerging agentic commerce tokenization."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:52:59",
+    "seconds": 75
+  }
+}

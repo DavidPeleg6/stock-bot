@@ -1,0 +1,294 @@
+{
+  "ticker": "V",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "MA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mastercard is Visa's primary global four-party open-loop payment network rival competing across card issuance, merchant acceptance, transaction processing, and Value-Added Services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard wins a major U.S. co-brand or bank debit portfolio renewal away from Visa, then Visa's client incentives as a percentage of gross revenue (28.5% in FY2026) will rise further within two quarters to defend share.",
+      "source": "Visa Inc. FY2026 Form 10-K (for fiscal year ended September 30, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "JPMorgan Chase is one of the largest U.S. issuers of Visa credit and debit cards (including Amazon and United co-brands) and integrates VisaNet and Visa Direct for merchant acquiring and real-time push payments.",
+      "revenue_exposure": "unknown (not individually disclosed in V FY2026 10-K; V paid $18.32B total client incentives across all financial institution clients)",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase shifts a material share of its consumer credit or debit issuance volume away from VisaNet to competing rails, then Visa's U.S. payments volume growth will decelerate measurably within two quarters.",
+      "source": "Visa Inc. FY2026 Form 10-K & JPMorgan Chase / Visa Direct announcements (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Bank of America issues a large portfolio of Visa credit and debit cards (over 39 million total cards and $101B in balances) and relies on VisaNet rails for consumer and co-brand card processing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bank of America accelerates co-brand Visa card originations and checking-linked card adoption, then Visa's U.S. credit payments volume will grow faster than industry card receivables within two quarters.",
+      "source": "Banking Dive / Allegiant Air & Bank of America Visa co-brand extension (December 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Citigroup is a major global Visa issuer, notably issuing the exclusive U.S. Costco Anywhere Visa card, generating substantial U.S. retail purchase volume on Visa rails.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citigroup loses or fails to renew the Costco Anywhere Visa co-brand agreement, then Visa's U.S. retail credit purchase volume will face a step-down within two quarters of contract expiration.",
+      "source": "Citigroup / Costco Anywhere Visa program & Nilson Report midyear 2026 data",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Costco exclusively accepts Visa credit cards at its U.S. warehouses via its Citigroup co-brand partnership, anchoring a high-volume recurring retail spend channel for VisaNet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Costco opens its U.S. warehouse credit card acceptance to competing networks such as Mastercard or American Express, then Visa's U.S. domestic credit transaction volume growth will slow within one quarter of the policy change.",
+      "source": "Costco / Citigroup Anywhere Visa acceptance terms (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart is one of the largest global retail merchants accepting Visa cards while actively leading legal objections in late 2026 against the Visa/Mastercard interchange fee class-action settlement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart succeeds in blocking the Visa/Mastercard interchange settlement or forces lower regulated swipe fees, then Visa's effective U.S. data processing and service yield will compress within two quarters of a final court ruling.",
+      "source": "Payments Dive, Walmart interchange settlement objection filings in U.S. District Court Brooklyn (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Apple integrates Visa Token Service across Apple Pay (including fleet and commercial card data tag support), enabling tokenized contactless and in-app Visa transactions globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple restricts or alters third-party NFC and token provisioning economics for Apple Pay, then Visa's tokenized tap-to-pay transaction growth rate in iOS markets will slow within two quarters.",
+      "source": "Visa Inc. Digital Wallet & Tokenization updates (2025-2026), https://usa.visa.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google integrates Visa Token Service into Google Pay (including Visa Fleet tokenization) and collaborates with Visa on QR-code wallet interoperability such as Alipay+ in Singapore.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google expands Google Pay push-to-wallet and cross-border QR interoperability with Visa across additional APAC markets, then Visa's international mobile contactless and cross-border transaction volume will increase within two quarters.",
+      "source": "Visa Tokenization & Entrepreneur APAC Alipay+/Google Pay rollout reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) hosts Visa Intelligent Commerce on AWS Marketplace and co-developed Amazon Bedrock AgentCore blueprints for AI agentic commerce, while Amazon also drives major Visa co-brand volume via JPMorgan.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Visa Intelligent Commerce on AWS Marketplace accelerates across retail and travel merchants, then Visa's Value-Added Services revenue growth will exceed core payments volume growth over the next four quarters.",
+      "source": "About Amazon / AWS & Visa Intelligent Commerce announcement (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Microsoft is a foundational launch partner for Visa Intelligent Commerce, embedding Visa tokenized credentials and intent-capture authentication into Microsoft Copilot AI agentic shopping workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Copilot agentic checkout adoption scales among consumer and enterprise users, then Visa's tokenized e-commerce transaction count will increase within two to four quarters.",
+      "source": "FinTech Magazine / Visa Intelligent Commerce launch cohort (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal joined Visa's Agentic Ready program in November 2026 alongside 140+ ecosystem participants to authenticate AI-agent payments, while also competing with Visa in digital wallets and A2A checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PayPal steers a larger share of checkout funding from linked Visa cards to ACH/bank balances or stablecoins, then Visa's U.S. e-commerce debit and credit volume growth will moderate within two quarters.",
+      "source": "PYMNTS / Visa Agentic Ready program expansion (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify's global merchant checkout platform processes substantial Visa card volume and rolled out autonomous AI shopping agent checkout capabilities in 2026 intersecting with Visa's tokenization and anti-fraud rails.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify's AI agent checkout drives higher merchant conversion while relying on Visa tokenized credentials, then Visa's SMB e-commerce cross-border volume will rise within two quarters.",
+      "source": "StartupFortune / Shopify agentic commerce & Visa fraud/tokenization reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Akamai Technologies partnered with Visa in December 2025 to integrate Akamai's edge behavioral intelligence and bot protection with Visa's Trusted Agent Protocol to authenticate AI shopping agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If merchant adoption of Visa's Trusted Agent Protocol with Akamai edge authentication becomes standard for AI commerce, then Akamai's security revenue from payment and retail ecosystems will expand within three quarters.",
+      "source": "Akamai Technologies press release on Visa Trusted Agent Protocol (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cloudflare partnered with Visa in late 2025 to support the Trusted Agent Protocol using Web Bot Auth as an authentication layer for autonomous AI agent commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cloudflare's Web Bot Auth becomes a widely adopted verification layer for Visa-processed agentic transactions, then Visa's AI-initiated commerce fraud loss rates will remain below traditional e-commerce fraud rates over the next four quarters.",
+      "source": "Cloudflare blog / Visa Trusted Agent Protocol announcement (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow co-developed ServiceNow Disputes Management Built with Visa, integrating Visa Resolve Online (VROL) APIs to automate card dispute intake and resolution for financial institutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If major issuing banks adopt ServiceNow Disputes Management with VROL API integration, then Visa's Value-Added Services dispute-resolution attach rate will increase within three quarters.",
+      "source": "ServiceNow & Visa Financial Services Operations integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Snowflake provides cloud data platform infrastructure supporting Visa's enterprise data strategy and analytics workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Visa expands its AI-driven fraud analytics and Value-Added Services data products on Snowflake, then Visa's cloud data consumption spend with Snowflake will grow over the next four quarters.",
+      "source": "Snowflake customer/ecosystem technical enablement disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TD Bank issues a major suite of Canadian and U.S. Visa credit and debit cards and uses Visa B2B Connect via TD Securities for cross-border corporate payments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TD Securities scales corporate adoption of Visa B2B Connect for cross-border settlements, then Visa's commercial and cross-border B2B transaction volume in North America will increase within two quarters.",
+      "source": "Visa Canada / TD Securities Visa B2B Connect announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "UBS issues high-net-worth and business Visa Infinite and debit cards globally while serving as a major institutional venue for Visa's investor communications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS wealth management clients increase international travel spend on UBS Visa Infinite cards, then Visa's high-margin cross-border travel volume will benefit within one to two quarters.",
+      "source": "UBS Visa Infinite product disclosures & UBS Global Technology and AI Conference (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABNB",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Airbnb uses Visa Direct to power real-time host payouts alongside accepting Visa cards for global travel bookings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Airbnb expands instant host payout adoption via Visa Direct across additional international corridors, then Visa Direct transaction growth will remain above 20% year-over-year over the next two quarters.",
+      "source": "Airbnb host payout documentation & Visa Direct ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Uber integrates with Visa Commerce Network for rider loyalty offers and processes global ride and delivery payments on Visa rails.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber launches a new loyalty-focused credit card program on a competing network, then Visa's share of Uber's co-brand and wallet-linked payment volume could decline within two quarters of launch.",
+      "source": "Visa Commerce Network / Newsquawk Uber financial services reports (late 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "American Express (outside tracked list; expansion candidate) is Visa's largest closed-loop card network competitor, explicitly cited in Visa's FY2026 10-K for competing directly across affluent consumer and commercial spend.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Express captures additional premium co-brand or commercial B2B accounts from Visa-issuing banks, then Visa's U.S. commercial and affluent credit volume growth will lag Amex billed business growth within two quarters.",
+      "source": "Visa Inc. FY2026 Form 10-K Risk Factors & Nilson Report (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Capital One Financial (outside tracked list; expansion candidate) completed its $35B+ acquisition of Discover in May 2025 and began migrating ~25M debit cards and select credit cards off Visa/Mastercard onto Discover's proprietary network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One completes the migration of its debit and mass-market credit portfolios onto the Discover network, then Visa's U.S. debit and credit purchase volume growth will face a measurable headwind over the next four quarters.",
+      "source": "Capital One / Discover merger completion (May 18, 2025) & 2025-2026 card migration reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Fiserv (outside tracked list; expansion candidate) is a core merchant acquirer and issuer processor participating in Visa's Agentic Ready program (Nov 2026), though it also partnered with Amex in Dec 2026 for a Clover-branded small business card.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv's Clover ecosystem shifts more SMB card issuance and routing toward American Express or alternative debit rails, then Visa's U.S. SMB acquiring volume growth through Fiserv will slow within three quarters.",
+      "source": "PYMNTS Visa Agentic Ready (Nov 2026) & Fiserv/Amex strategic partnership (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen (outside tracked list; expansion candidate) is a major global omnichannel merchant acquirer and processor participating in Visa's Agentic Ready program to enable AI-agent and enterprise e-commerce Visa transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen rolls out Visa Intelligent Commerce and Agentic Ready capabilities across its enterprise merchant base, then Visa's European and North American e-commerce authorization rates will improve within two quarters.",
+      "source": "PYMNTS / Visa Agentic Ready program expansion (November 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Block (outside tracked list; expansion candidate) operates Square merchant acquiring and Cash App Visa debit cards, serving as both a Visa distribution partner and a peer-to-peer/merchant closed-loop alternative.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Block shifts Cash App Pay away from linked Visa debit cards toward direct Cash App balance and ACH rails, then Visa's fintech-driven U.S. debit transaction volume growth will decelerate within two quarters.",
+      "source": "Block Inc. ticker change & Cash App / Square ecosystem filings (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 and FY2026 Form 10-K filings (fiscal years ended September 30, 2025 and September 30, 2026), Visa Inc. does not disclose any single customer or financial institution (such as JPMorgan Chase, Bank of America, or Citigroup) as representing 10% or more of net revenue. Revenue is broadly distributed across thousands of issuing and acquiring financial institutions globally, though Visa paid $18.32 billion in client incentives (28.5% of $64.22 billion gross revenue) in FY2026 to secure and retain major bank partners, and discloses concentration risks around sponsor banks and daily settlement exposures averaging over $90 billion.",
+  "key_risks": [
+    "U.S. Department of Justice (DOJ) civil antitrust lawsuit filed September 2024 and ongoing in FY2025-FY2026 alleging illegal monopoly maintenance in U.S. debit network markets via exclusionary pricing and disincentives.",
+    "Escalating client incentives ($18.32 billion in FY2026, up 16.3% YoY to 28.5% of gross revenue) required to defend issuer market share against Mastercard and the newly combined Capital One-Discover network.",
+    "Merchant interchange fee litigation and late-2026 objections led by major retailers including Walmart challenging the multi-billion-dollar Visa/Mastercard settlement in Brooklyn federal court.",
+    "Legislative and regulatory threats such as the U.S. Credit Card Competition Act and global mandates for forced debit/credit routing, A2A real-time payment rails, and stablecoin/digital wallet disintermediation.",
+    "Capital One's May 2025 acquisition of Discover Financial Services creating a scaled fourth U.S. closed-loop competitor actively migrating ~25 million debit cards and select credit portfolios off Visa and Mastercard rails."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:48:56",
+    "seconds": 88
+  }
+}

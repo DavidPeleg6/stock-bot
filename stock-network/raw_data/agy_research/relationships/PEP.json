@@ -1,0 +1,217 @@
+{
+  "ticker": "PEP",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart and its affiliates (including Sam's Club) are PepsiCo's largest retail customer across snacks and beverages, including direct sales and independent bottler deliveries.",
+      "revenue_exposure": "~14% of PEP consolidated net revenue (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Walmart reduces shelf space or promotional support for PepsiCo brands by 10% in North America, then PepsiCo's consolidated net revenue growth will slow by at least 100 bps within 2 quarters.",
+      "source": "PepsiCo FY2025 Form 10-K (filed Feb 2, 2026), sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Costco is a high-volume warehouse club customer for PepsiCo snacks and packaged beverages, though it shifted its food court fountain contract back to Coca-Cola and launched Kirkland Signature prebiotic sodas competing with Poppi.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Costco expands Kirkland Signature functional beverage SKUs across all U.S. warehouses, then PepsiCo's club-channel beverage volume growth will decelerate within 3 quarters.",
+      "source": "NRF/Kantar 2025 U.S. Retail Sales; TradingView / HeyGotrade retail reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Kroger is a major U.S. grocery retail customer distributing PepsiCo's Frito-Lay snacks, Quaker foods, and beverage portfolio across physical stores and third-party delivery channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Kroger's U.S. grocery comparable-store unit volumes decline by 3% year-over-year, then PepsiCo's North America food and beverage retail sell-through will soften within 2 quarters.",
+      "source": "NRF/Kantar 2025 U.S. Retail Sales; Advan Research (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target is a key U.S. mass-merchandise retail customer for PepsiCo's snacks and beverages, where value-seeking consumer shifts have pressured discretionary basket traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Target's U.S. retail comparable sales remain negative for 2 consecutive quarters, then PepsiCo's North America convenience and impulse snack volumes at mass merchants will underperform within 2 quarters.",
+      "source": "NRF/Kantar 2025 U.S. Retail Sales (Target 2025 U.S. retail sales down 2.0%), nrf.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The Coca-Cola Company is PepsiCo's primary global beverage rival across carbonated soft drinks, hydration, and functional drinks, recently winning back Costco's food court fountain business.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Coca-Cola increases North American promotional price-pack intensity by 5% in carbonated soft drinks, then PepsiCo Beverages North America will lose at least 30 bps of category volume share within 2 quarters.",
+      "source": "PepsiCo FY2025 Form 10-K; Industry Market Share & Retail Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS serves as a strategic cloud and AI provider for PepsiCo under a May 2025 multi-year agreement integrating Amazon Bedrock into PepGenX and Amazon Connect, alongside Amazon's role as an e-commerce retail channel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage or delays Bedrock model deployments, then PepsiCo's PepGenX generative AI and supply chain analytics rollouts will be delayed within 1 quarter.",
+      "source": "AWS & PepsiCo Multi-Year Strategic Agreement Announcement (May 2025), aboutamazon.com / pepsico.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides core cloud infrastructure (Azure, Microsoft Fabric, Cosmos DB), Microsoft 365 Copilot, and Intune endpoint management across 220,000+ PepsiCo devices, and co-founded the ZET SCALE electric freight coalition with PepsiCo.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases Azure and M365 Copilot enterprise licensing fees by more than 10% at renewal, then PepsiCo's corporate SG&A IT expense will rise measurably within 4 quarters.",
+      "source": "Microsoft Customer Stories & Microsoft Build Architecture Blueprints (2025-2026), microsoft.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce supplies Agentforce autonomous AI agents, Data Cloud, Consumer Goods Cloud, Service Cloud, and Marketing Cloud to automate PepsiCo's B2B commerce, retail inventory tracking, and customer service.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PepsiCo pauses its Agentforce and Consumer Goods Cloud deployment due to integration complexity, then Salesforce's CPG enterprise seat expansion will slow within 2 quarters.",
+      "source": "Salesforce & PepsiCo Expanded Collaboration Announcement (June 2025), convenience.org",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides PepsiCo's core global S/4HANA ERP, Integrated Business Planning (IBP), and Business Network platforms, scaled to 32 TB capacity in North America to harmonize end-to-end supply chain planning.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PepsiCo encounters a major S/4HANA migration disruption in a core operating division, then order fulfillment rates and working capital efficiency will deteriorate within 1 quarter.",
+      "source": "SAP Innovation Awards & PepsiCo Case Study (2025-2026), sap.com / forbes.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA collaborates with PepsiCo and Siemens under a multi-year CES 2026 agreement using NVIDIA Omniverse libraries to build AI-powered industrial digital twins for plant and warehouse layouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PepsiCo's Omniverse-based digital twin simulations fail to reduce physical warehouse retrofit capex by at least 10%, then PepsiCo will curtail expansion of the program to additional plants within 4 quarters.",
+      "source": "PepsiCo CES 2026 Press Release (Jan 2026), pepsico.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Siemens partners with PepsiCo and NVIDIA using Siemens Digital Twin Composer to simulate, validate, and optimize manufacturing and warehousing facility designs prior to physical construction.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens' Digital Twin Composer delivers verified faster plant commissioning timelines in initial pilot sites, then PepsiCo will standardize the software across global capex projects within 4 quarters.",
+      "source": "PepsiCo CES 2026 Press Release (Jan 2026), pepsico.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Tesla supplies Class 8 electric Semi trucks to PepsiCo's California distribution fleet (35+ units) and was selected as primary OEM for a 2,500-truck ZET SCALE coalition order co-led by PepsiCo and Microsoft in Sept 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla delays volume production ramp at its Sparks, Nevada Semi factory by more than 6 months, then PepsiCo's fleet electrification deliveries under the ZET SCALE commitment will slip within 3 quarters.",
+      "source": "PepsiCo Fleet Reports & ZET SCALE Coalition Announcement (Sept 2026), freightwaves.com / pepsico.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Honeywell provides Pro-Watch enterprise security and access control systems across hundreds of PepsiCo warehouses and manufacturing plants.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Honeywell discontinues or suffers a critical vulnerability in its Pro-Watch access control platform, then PepsiCo will incur facility security upgrade costs within 2 quarters.",
+      "source": "Honeywell Case Study & Security Sales Reports (2025-2026), honeywell.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CELH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Celsius Holdings (expansion candidate) is PepsiCo's strategic U.S. energy lead managing Celsius, Alani Nu, and Rockstar Energy brands while PepsiCo (~11% equity stake after $585M investment) handles U.S. and Canada distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Celsius's U.S. retail velocity decelerates by 15% year-over-year, then PepsiCo's North American energy drink distribution revenue and equity investment value will decline within 2 quarters.",
+      "source": "PepsiCo / Celsius Holdings Strategic Agreement Reports (2025-2026), brewbound.com / cravath.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBUX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Starbucks (expansion candidate) operates the North American Coffee Partnership joint venture with PepsiCo to manufacture and distribute ready-to-drink Starbucks coffee and protein beverages.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Starbucks RTD coffee and protein launches underperform retail velocity targets, then PepsiCo's North American convenience-channel beverage margins will compress within 2 quarters.",
+      "source": "PepsiCo & Starbucks NACP Product Announcements (2025-2026), pepsico.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KDP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Keurig Dr Pepper (expansion candidate) competes directly with PepsiCo in North American liquid refreshment beverages (~10% market share) and is scaling its global coffee and beverage footprint via its JDE Peet's transaction.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KDP's expanded post-deal distribution network gains 50 bps of U.S. CSD shelf space, then PepsiCo Beverages North America's retail volume share will decline within 3 quarters.",
+      "source": "Industry Market Share & KDP Corporate Reports (2025-2026), keurigdrpepper.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MNST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Monster Beverage (expansion candidate) is a primary competitor to PepsiCo's distributed energy drink portfolio (Celsius, Alani Nu, Rockstar) in the high-growth U.S. and global energy category.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Monster Beverage captures 100 bps of incremental U.S. convenience-store energy share, then PepsiCo's energy distribution volume growth will slow within 2 quarters.",
+      "source": "Beverage Industry Market Cap & Share Reports (2025-2026), companiesmarketcap.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Archer-Daniels-Midland (expansion candidate) supplies agricultural ingredients and partners with PepsiCo and Mars on regenerative agriculture programs supporting core snack crops for Lay's and Doritos.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If North American corn or vegetable oil yields fall sharply due to adverse weather, then ADM's ingredient pass-through pricing will raise PepsiCo's snack COGS within 2 quarters.",
+      "source": "PepsiCo, Mars & ADM Regenerative Agriculture Reports (2025-2026), foodnavigator.com / procurementmag.com",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Walmart Inc. and its affiliates (including Sam's Club) accounted for approximately 14% of PepsiCo's consolidated net revenue in FY2025 (including direct sales and concentrate sales to independent bottlers for finished goods sold to Walmart). PepsiCo's FY2025 Form 10-K warns that losing Walmart would have a material adverse effect on FLNA, QFNA, and PBNA, though no credit losses have been experienced historically.",
+  "key_risks": [
+    "Customer concentration risk with Walmart (~14% of FY2025 consolidated net revenue) and rising private-label competition at warehouse clubs like Costco.",
+    "Evolving consumer demand headwinds explicitly cited in the FY2025 10-K, including increasing adoption of GLP-1 weight-loss medications, away-from-home shifts, and AI shopping agents.",
+    "Tariffs, taxes, and commodity/packaging cost volatility across corn, sweeteners, potatoes, vegetable oils, aluminum cans, and PET/polypropylene resins, including sole- or limited-source packaging dependencies.",
+    "Execution and complexity risk in large-scale supply chain, ERP (SAP S/4HANA), and AI/automation transformations (e.g., shelving a Texas unified food-and-beverage distribution pilot due to resource strain).",
+    "International and bottler network exposure (44% of FY2025 consolidated net revenue outside the U.S.) creating foreign exchange and third-party execution risks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:48:52",
+    "seconds": 75
+  }
+}

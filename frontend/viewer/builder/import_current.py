@@ -6191,6 +6191,119 @@ def create_step29_views(cur):
     """)
 
 
+# --- DB-DEPTH step 30: analyst-ratings coverage over the LIVE universe --------
+def create_step30_views(cur):
+    """DB-DEPTH step 30: DESCRIPTIVE coverage of the engine's per-ticker ratings
+    artifact (imp_plan_ratings) against the LIVE universe (imp_membership_current).
+    Before step 30 no view read imp_plan_ratings. The live universe has grown past
+    the ratings artifact: membership 445 live names vs 405 ratings rows, so 40 live
+    names have no ratings row at all. This makes that gap queryable.
+
+    imp_ratings_coverage: 1 row per LIVE membership name (LEFT JOIN from
+      imp_membership_current; retired names excluded by its valid_to IS NULL).
+      VERBATIM analyst_key / rec_mean / target_mean / upside_pct / analyst_n from
+      imp_plan_ratings (1:1 on ticker, checked by the summary), plus 0/1
+      presence flags (has_ratings, has_rec_mean, has_target_mean, has_analyst_n)
+      and in_plan / is_candidate from DISTINCT-ticker CTEs.
+    imp_ratings_coverage_census: buckets over a FIXED ORDERED 7-dim vocabulary
+      via UNION ALL of 1:1 per-row tags (no fanout). The NULL analyst_key bucket
+      is the no-ratings-row census, kept distinct from the literal 'none' token.
+    imp_ratings_coverage_conservation: per dim, sum of bucket counts vs corpus
+      rows (rows_delta expected 0).
+    imp_ratings_coverage_summary: 1 structural row of counts (live vs rows,
+      rows_delta, ratings rows not in the live set, rows with each field, in-plan
+      and candidate names without ratings).
+
+    STATED SEMANTICS:
+      - Verbatim values only. No consensus, target, upside or rating is computed,
+        re-derived or backfilled; a missing ratings row stays NULL, never 0.0.
+      - 'none' is the artifact's own analyst_key token (no analyst coverage), kept
+        verbatim and not mapped to NULL or to a verdict.
+      - Counts and presence flags only. No stance, score, weight, verdict,
+        severity, IC/beta/Sharpe, staleness, revalidation policy or relationship.
+      - Rejected premise: none. Probed live first (imp_plan_ratings 405 rows, 405
+        distinct tickers, 0 tickers outside the live universe, 40 live names
+        without a row, analyst_key tokens buy/hold/none/strong_buy/underperform).
+      - Snapshot pin = imp_plan_snapshot_current sha256. NEVER date('now').
+        DROP VIEW before CREATE; UNION ALL; COALESCE-to-0 on counts only; no CAST
+        text-to-REAL; imp_*-only FROM/JOIN.
+    """
+    cur.execute("DROP VIEW IF EXISTS imp_ratings_coverage_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_ratings_coverage_conservation")
+    cur.execute("DROP VIEW IF EXISTS imp_ratings_coverage_census")
+    cur.execute("DROP VIEW IF EXISTS imp_ratings_coverage")
+    cur.execute("""CREATE VIEW imp_ratings_coverage AS
+        WITH
+        pp AS (SELECT DISTINCT ticker FROM imp_plan_positions),
+        pc AS (SELECT DISTINCT ticker FROM imp_plan_candidates)
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current) AS plan_sha256,
+               m.ticker, m.valid_from, m.source_wave,
+               CASE WHEN r.ticker IS NULL THEN 0 ELSE 1 END AS has_ratings,
+               r.analyst_key, r.rec_mean, r.target_mean, r.upside_pct, r.analyst_n,
+               CASE WHEN r.rec_mean IS NULL THEN 0 ELSE 1 END AS has_rec_mean,
+               CASE WHEN r.target_mean IS NULL THEN 0 ELSE 1 END AS has_target_mean,
+               CASE WHEN r.analyst_n IS NULL THEN 0 ELSE 1 END AS has_analyst_n,
+               CASE WHEN pp.ticker IS NULL THEN 0 ELSE 1 END AS in_plan,
+               CASE WHEN pc.ticker IS NULL THEN 0 ELSE 1 END AS is_candidate
+        FROM imp_membership_current m
+        LEFT JOIN imp_plan_ratings r ON r.ticker = m.ticker
+        LEFT JOIN pp ON pp.ticker = m.ticker
+        LEFT JOIN pc ON pc.ticker = m.ticker
+    """)
+    cur.execute("""CREATE VIEW imp_ratings_coverage_census AS
+        SELECT 'in_plan' AS structure_dim, in_plan AS structure_token, COUNT(*) AS n_rows
+          FROM imp_ratings_coverage GROUP BY in_plan
+        UNION ALL
+        SELECT 'is_candidate', is_candidate, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY is_candidate
+        UNION ALL
+        SELECT 'has_ratings', has_ratings, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY has_ratings
+        UNION ALL
+        SELECT 'analyst_key', analyst_key, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY analyst_key
+        UNION ALL
+        SELECT 'has_rec_mean', has_rec_mean, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY has_rec_mean
+        UNION ALL
+        SELECT 'has_target_mean', has_target_mean, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY has_target_mean
+        UNION ALL
+        SELECT 'has_analyst_n', has_analyst_n, COUNT(*)
+          FROM imp_ratings_coverage GROUP BY has_analyst_n
+    """)
+    cur.execute("""CREATE VIEW imp_ratings_coverage_conservation AS
+        SELECT structure_dim,
+               COUNT(*) AS n_buckets,
+               COALESCE(SUM(n_rows), 0) AS sum_n_rows,
+               (SELECT COUNT(*) FROM imp_ratings_coverage) AS corpus_rows,
+               COALESCE(SUM(n_rows), 0) - (SELECT COUNT(*) FROM imp_ratings_coverage)
+                   AS rows_delta
+        FROM imp_ratings_coverage_census
+        GROUP BY structure_dim
+    """)
+    cur.execute("""CREATE VIEW imp_ratings_coverage_summary AS
+        SELECT (SELECT COUNT(*) FROM imp_membership_current) AS n_live,
+               COUNT(*) AS n_rows,
+               COUNT(*) - (SELECT COUNT(*) FROM imp_membership_current) AS rows_delta,
+               COALESCE(SUM(has_ratings), 0) AS n_with_ratings,
+               COUNT(*) - COALESCE(SUM(has_ratings), 0) AS n_without_ratings,
+               (SELECT COUNT(*) FROM imp_plan_ratings) AS n_ratings_table,
+               (SELECT COUNT(*) FROM imp_plan_ratings) - COALESCE(SUM(has_ratings), 0)
+                   AS n_ratings_not_live,
+               COALESCE(SUM(has_rec_mean), 0) AS n_with_rec_mean,
+               COALESCE(SUM(has_target_mean), 0) AS n_with_target_mean,
+               COALESCE(SUM(has_analyst_n), 0) AS n_with_analyst_n,
+               COALESCE(SUM(CASE WHEN analyst_key = 'none' THEN 1 ELSE 0 END), 0)
+                   AS n_analyst_key_none,
+               COALESCE(SUM(CASE WHEN in_plan = 1 AND has_ratings = 0 THEN 1 ELSE 0 END), 0)
+                   AS n_in_plan_without_ratings,
+               COALESCE(SUM(CASE WHEN is_candidate = 1 AND has_ratings = 0 THEN 1 ELSE 0 END), 0)
+                   AS n_candidates_without_ratings
+        FROM imp_ratings_coverage
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -6253,6 +6366,7 @@ def main():
     pcp = import_position_close_path(cur, now)     # step 28 (materialized from canonical prices RO)
     create_step28_views(cur)                       # step 28 (query-time only)
     create_step29_views(cur)                       # step 29 (query-time only)
+    create_step30_views(cur)                       # step 30 (query-time only)
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]

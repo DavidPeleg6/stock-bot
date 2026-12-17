@@ -1,0 +1,183 @@
+{
+  "ticker": "HOCPY",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Hoya supplies extreme ultraviolet (EUV) and advanced DUV mask blanks used by TSMC to fabricate sub-7nm, 3nm, and 2nm logic wafers.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed; no single customer >=10% per FY2025 Consolidated Financial Statements)",
+      "strength": "critical",
+      "hypothesis": "If TSMC accelerates 2nm and High-NA EUV wafer starts above guidance, then Hoya's Information Technology segment LSI revenue will grow double-digits year-over-year within 2 quarters.",
+      "source": "HOYA Integrated Report / FY2025-FY2026 Financial Disclosures & SemiEngineering (2025-2026), https://www.hoya.com/en/investor/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Hoya supplies EUV mask blanks, including advanced 6-inch blanks supporting Intel's early High-NA EUV (18A) lithography deployment.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Intel delays or scales back High-NA EUV production ramp at its 18A node, then Hoya's near-term High-NA EUV mask blank mix expansion will moderate within 2-4 quarters.",
+      "source": "ASML & HOYA EUV Supply Chain Reports (2025-2026), https://www.asml.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "memory",
+      "what": "Hoya supplies EUV mask blanks required for Micron's advanced DRAM and High-Bandwidth Memory (HBM) lithography layers.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Micron expands EUV layer counts on next-generation HBM/DRAM nodes, then Hoya's memory-related EUV blank shipments will increase sequentially within 2-3 quarters.",
+      "source": "DataIntelo & HOYA LSI Market Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLAB",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Hoya supplies raw photomask blanks to merchant photomask manufacturer Photronics for advanced optical and semiconductor mask fabrication.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Photronics increases capital expenditure and utilization on high-end IC photomasks for AI chips, then Hoya's merchant mask blank orders from Photronics will rise within 1-2 quarters.",
+      "source": "Photronics SEC 10-K & DataIntelo Photomask Supply Chain Report (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STX",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Hoya supplies 3.5-inch glass HDD substrates essential for Seagate's high-capacity HAMR (Mozaic) nearline enterprise hard drives.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed; IT segment represents ~36% of total FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If Seagate's HAMR nearline exabyte shipments grow faster than 20% year-over-year, then Hoya's HDD glass substrate revenue and Vietnam plant utilization will expand meaningfully within 1-2 quarters.",
+      "source": "HOYA FY2025-FY2026 Financial Results & Tom's Hardware HAMR Coverage (2025-2026), https://www.hoya.com/en/investor/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDC",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Hoya supplies 3.5-inch glass HDD substrates as Western Digital transitions high-capacity 40TB+ enterprise drives toward HAMR technology.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Western Digital accelerates commercial qualification and volume ramp of HAMR enterprise HDDs, then Hoya's HDD substrate revenue visibility through 2027 will strengthen within 2-4 quarters.",
+      "source": "Investing.com / Goldman Sachs Analyst Note & Tom's Hardware (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Hoya collaborates within the ASML lithography ecosystem to co-develop 6-inch and next-generation 12-inch High-NA EUV mask blank standards.",
+      "revenue_exposure": "unknown (ecosystem technology alignment, no direct material revenue exchange)",
+      "strength": "critical",
+      "hypothesis": "If ASML and leading foundries lock in a 12-inch photomask standard for High-NA EUV, then Hoya will commit incremental multi-billion yen capex to next-generation blank deposition and polishing lines within 4-8 quarters.",
+      "source": "Tom's Hardware & ASML High-NA Roadmap Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LSRCY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Hoya purchases Lasertec's specialized EUV mask blank defect-inspection systems (such as the MAGICS series) to certify zero-defect EUV blanks.",
+      "revenue_exposure": "unknown (capital equipment purchases by HOCPY)",
+      "strength": "critical",
+      "hypothesis": "If Hoya expands EUV blank production capacity in Japan and Singapore, then Lasertec will record higher orders and deliveries of EUV blank inspection tools within 2-4 quarters.",
+      "source": "Persistence Market Research & Global Market Insights (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VECO",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Hoya utilizes Veeco's Ion Beam Deposition (IBD) systems (such as Nexus IBD-LDD) to deposit ultra-uniform Mo/Si reflective multilayers on EUV mask blanks.",
+      "revenue_exposure": "unknown (capital equipment purchases by HOCPY)",
+      "strength": "strong",
+      "hypothesis": "If Hoya scales high-volume EUV blank capacity for sub-2nm and High-NA nodes, then Veeco's semiconductor IBD tool shipments to Japanese blank makers will increase within 2-4 quarters.",
+      "source": "Veeco Instruments Product Disclosures & SPIE Advanced Lithography Proceedings (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Corning produces ULE (Ultra-Low Expansion) titania-silicate glass substrates used as raw low-thermal-expansion material (LTEM) in EUV mask blanks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If global EUV mask blank demand outpaces LTEM glass supply, then Corning's specialty ULE glass shipments to blank processors like Hoya will increase within 2-3 quarters.",
+      "source": "SemiconductorX & PencilOfRays EUV Substrate Analysis (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASGLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AGC Inc. is Hoya's primary direct competitor in EUV mask blanks (~20-25% share vs. Hoya's ~70-75% share) and LTEM glass substrates.",
+      "revenue_exposure": "unknown (direct market share overlap in EUV blanks)",
+      "strength": "critical",
+      "hypothesis": "If AGC resolves EUV blank quality bottlenecks and gains qualification share at TSMC or Samsung, then Hoya's ~70-75% EUV blank market share and segment operating margins will face downward pressure within 2-4 quarters.",
+      "source": "The Elec EUV Mask Blank Market Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "supplies_to",
+      "type": "foundry",
+      "what": "Hoya supplies EUV mask blanks to Samsung Electronics for its advanced logic foundry nodes and EUV-enabled DRAM production.",
+      "revenue_exposure": "<10% of HOCPY consolidated revenue (exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Samsung increases EUV adoption in advanced DRAM and stabilizes 2nm/3nm foundry yields, then Hoya's EUV blank shipments to South Korea will grow within 2 quarters.",
+      "source": "The Elec & HOYA Investor Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ESLOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EssilorLuxottica competes directly with Hoya Vision Care in global ophthalmic eyeglass lenses, including myopia management products.",
+      "revenue_exposure": "unknown (direct competition within HOCPY's ¥550.9B FY2025 Life Care segment)",
+      "strength": "strong",
+      "hypothesis": "If EssilorLuxottica accelerates European and Asian rollouts of competing myopia-control lenses, then Hoya's MiYOSMART lens growth rate in Life Care will decelerate within 2-4 quarters.",
+      "source": "HOYA FY2025-FY2026 Earnings Disclosures & Industry Optical Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OCPNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Olympus is the global market leader in gastrointestinal flexible medical endoscopes, competing directly against Hoya's Pentax Medical division.",
+      "revenue_exposure": "unknown (direct competition in Life Care medical endoscopes)",
+      "strength": "strong",
+      "hypothesis": "If Olympus's EVIS X1 endoscopy platform and Canon ultrasound alliance capture additional hospital share, then Hoya's Pentax Medical revenue growth will trail the broader GI endoscopy market within 2-4 quarters.",
+      "source": "Canon Medical / Olympus Alliance Disclosures & Reescope Endoscopy Market Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FUJIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fujifilm competes directly with Hoya's Pentax Medical in flexible video endoscopes globally.",
+      "revenue_exposure": "unknown (direct competition in Life Care medical endoscopes)",
+      "strength": "moderate",
+      "hypothesis": "If Fujifilm expands hospital adoption of its ELUXEO endoscopy systems in key European and Asian markets, then Hoya's Pentax Medical pricing and market share will face pressure within 2-4 quarters.",
+      "source": "EndoWista & NIH Endoscopy Market Reviews (2025)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per HOYA Corporation's FY2025 Consolidated Financial Statements, no single customer accounts for 10% or more of consolidated revenue, and the group has no credit risk concentration exceeding 5% of total financial assets due to diversification across its Life Care (¥550.9B in FY2025) and Information Technology (¥311.1B in FY2025) segments. However, within the high-margin IT sub-segments, Hoya exhibits meaningful end-market concentration toward a small oligopoly of leading-edge semiconductor foundries/memory makers (TSMC, Intel, Samsung, Micron) for EUV mask blanks and enterprise HDD manufacturers (Seagate, Western Digital) for glass substrates.",
+  "key_risks": [
+    "Cybersecurity and IT infrastructure concentration risk following the March 2024 global server breach that disrupted production and order fulfillment across divisions.",
+    "Technology transition and capex execution risk as ASML, TSMC, Intel, and Samsung prepare to shift from 6-inch to 12-inch photomask standards for High-NA EUV.",
+    "Competitive encroachment from AGC Inc. (ASGLY) in EUV mask blanks and from Olympus/Canon Medical and EssilorLuxottica in Life Care.",
+    "Foreign exchange volatility (JPY vs. USD/EUR) and geopolitical/export-control risks affecting cross-border semiconductor and Asian manufacturing hubs (Japan, Singapore, Vietnam)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:53:57",
+    "seconds": 78
+  }
+}

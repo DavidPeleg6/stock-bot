@@ -1,0 +1,194 @@
+{
+  "ticker": "DE",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cummins supplies heavy-duty X15 diesel engines for Deere's largest 9R, 9RT, and 9RX tractor lines and holds Partner-level supplier status.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deere increases Production & Precision Ag large-tractor production volumes by 10% year-over-year, then Cummins' off-highway engine shipments to Deere will rise proportionally within 2 quarters.",
+      "source": "Powertrain International / Cummins Partner-level supplier disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "NVIDIA supplies ruggedized Jetson edge AI GPU modules that power real-time computer vision in Deere's See & Spray systems and second-generation autonomous tractor perception kits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deere expands factory installation of See & Spray and autonomous perception kits across its row-crop fleet by 25%, then Deere's edge-AI module procurement from NVIDIA will increase within 4 quarters.",
+      "source": "John Deere CES / NVIDIA & Global Ag Tech Initiative reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides core cloud infrastructure (AWS IoT, DynamoDB, Kinesis, S3) for the John Deere Operations Center, ingesting connected machine telemetry and hosting enterprise SAP workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the number of engaged acres and connected machines on the John Deere Operations Center grows by 15% annually, then Deere's AWS cloud consumption spend will increase within 4 quarters.",
+      "source": "AWS / John Deere enterprise cloud architecture case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides core ERP, autonomous supply chain planning, and factory-floor execution software across Deere's global manufacturing operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deere completes its North Carolina excavator plant and Indiana parts distribution center ramp-ups, then Deere will expand SAP supply-chain and factory-execution software seats within 4 quarters.",
+      "source": "SAP Sapphire 2026 enterprise AI & supply chain keynote (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Microsoft supplies Dynamics 365 for Deere's modernized dealer business systems alongside Azure OpenAI and Microsoft Fabric for enterprise AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Deere accelerates dealer network consolidation and AI-assisted service tools, then Microsoft Dynamics 365 and Azure AI usage across Deere dealers will grow within 4 quarters.",
+      "source": "PR Newswire / Microsoft & Bravent enterprise AI case studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Nokia supplies private cellular (LTE/5G) radio and core network equipment for Deere's CBRS-based smart factories, including Davenport Works, to connect AGVs, torque tools, and digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Deere migrates additional global factories from wired Ethernet to private 5G networks, then Nokia private wireless equipment deployments at Deere will expand within 4 quarters.",
+      "source": "Fierce Network / Private LTE & 5G industrial reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Eaton supplies hydraulic and hydrostatic motors (such as the AXE series) and collaborates with Deere on off-highway hybrid diesel-electric drivetrain efficiency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Deere shifts a higher mix of construction and ag equipment toward hybrid-electric powertrains, then Eaton Mobility Group component content per Deere machine will rise within 6 quarters.",
+      "source": "Mobility Engineering Tech / Deere & Eaton component disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TRMB",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Trimble partners with Deere to integrate Trimble Earthworks 3D GNSS grade control into Deere SmartGrade construction dozers, while competing in mixed-fleet precision ag via PTx Trimble.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Deere expands SmartGrade adoption across its Generation C construction equipment lineup, then Trimble Earthworks license attach rates on Deere machines will increase within 4 quarters.",
+      "source": "Trimble Dimensions / Construction Briefing (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Verizon provides certified 4G LTE cellular connectivity for Deere's JDLink M and R telematics modems and integrates machine telemetry with Verizon Connect.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If rural Starlink-backed JDLink Boost adoption accelerates primarily as a Wi-Fi bridge to cellular modems, then Verizon M2M LTE subscriptions for Deere equipment will remain stable or grow within 4 quarters.",
+      "source": "Verizon Open Development / Verizon Connect & Deere telematics documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Caterpillar (~15-16% global construction equipment share) competes directly against Deere's Construction & Forestry segment (~5.4% share) in earthmoving, excavators, dozers, and site-automation tech.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If North American infrastructure and data-center construction spending slows by 10%, then price competition and dealer discounting between Caterpillar and Deere Construction & Forestry will intensify within 2 quarters.",
+      "source": "KHL Yellow Table / Zacks & S&P Global industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KMTUY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Komatsu (~11% global construction equipment share) competes directly with Deere's Construction & Forestry division in excavators, wheel loaders, and smart-construction telematics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deere ramps domestic output of its Generation C excavators at its new North Carolina plant, then Deere will gain North American excavator share at the expense of Komatsu within 6 quarters.",
+      "source": "KHL Yellow Table / Manufacturing Today & Deere ConExpo releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CNH Industrial (Case IH, New Holland; ~9% global ag equipment share) is a primary direct competitor to Deere (~20% share) in large row-crop tractors, combines, and precision agriculture.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If U.S. net farm income declines by more than 10% year-over-year, then both Deere and CNH Industrial will experience high-single-digit or greater declines in large-ag retail unit sales within 2 quarters.",
+      "source": "Global Market Insights / S&P Global agricultural equipment analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AGCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AGCO (Fendt, Massey Ferguson, Valtra) competes directly with Deere in global agricultural machinery and targets Deere's installed base with mixed-fleet precision retrofits via its PTx Trimble JV.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AGCO's PTx Trimble precision retrofit kits gain traction among mixed-fleet North American farmers, then Deere's aftermarket precision-ag upgrade attach rates will face measurable pricing pressure within 4 quarters.",
+      "source": "AGCO Corp / AgroLatam precision ag reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KUBTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kubota (~8.7% global ag equipment share) competes directly against Deere's Small Agriculture & Turf segment in compact utility tractors, hay/forage equipment, and residential turf care.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. residential housing starts and hobby-farm demand recover by 10%, then Deere Small Ag & Turf and Kubota compact tractor retail volumes will rebound concurrently within 2 quarters.",
+      "source": "Global Market Insights / S&P Global ag machinery outlook (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "The Home Depot retails Deere's consumer-grade 100-series riding lawn tractors and select residential zero-turn mowers across North America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. spring lawn-and-garden retail traffic at The Home Depot falls by 10% year-over-year, then Deere's Small Ag & Turf consumer riding mower shipments will decline within 2 quarters.",
+      "source": "The Home Depot retail product listings & Deere 10-K channel disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lowe's retails Deere's consumer-grade 100-series riding lawn tractors and residential zero-turn mowers as a primary big-box channel partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lowe's increases seasonal outdoor power equipment promotional inventory ahead of spring, then Deere's Small Ag & Turf consumer equipment wholesale orders will rise within 1 quarter.",
+      "source": "Lowe's retail product listings & Deere 10-K channel disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Deere & Company's Form 10-K (FY2025 ended Nov 2, 2025) and John Deere Capital Corporation disclosures, Deere distributes equipment primarily through a broad, independent dealer network and major retail outlets, with no single customer or dealer representing a disproportionate concentration of revenue or credit risk.",
+  "key_risks": [
+    "Direct tariff exposure estimated at $1.0B-$1.2B pre-tax annually (partially offset by $383M in FY2026 tariff recoveries) and trade policy volatility impacting global component sourcing.",
+    "Reliance on single-source or proprietary component suppliers that cannot be replaced expeditiously, risking production delays or unrecovered cost inflation.",
+    "Cyclical downturns in global farm income, crop prices, and elevated interest rates suppressing large agricultural equipment demand (FY2026 worldwide net sales and revenues were $47.704B, net income $4.860B, down ~3% YoY).",
+    "Intensifying competition in precision agriculture and construction autonomy from traditional OEMs (CNH, AGCO, CAT, KMTUY) and lower-cost international manufacturers."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:55:26",
+    "seconds": 110
+  }
+}

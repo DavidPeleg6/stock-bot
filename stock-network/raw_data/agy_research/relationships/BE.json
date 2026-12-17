@@ -1,0 +1,184 @@
+{
+  "ticker": "BE",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "BAM",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Brookfield Asset Management provides a $25B AI infrastructure financing framework (expanded 5x from $5B in June 2026) and project-finance JVs that purchase and deploy BE's solid-oxide fuel cells for hyperscalers.",
+      "revenue_exposure": "~43% of BE FY2025 revenue (FY2025 10-K, Brookfield-affiliated Fund JVs) and ~26% of Q3 2026 revenue ($321.6M related-party revenue, Q3 2026 10-Q)",
+      "strength": "critical",
+      "hypothesis": "If Brookfield Asset Management slows or pauses capital deployment from its AI Infrastructure Fund into BE Fund JVs, then BE's quarterly product revenue and deferred revenue will decline by at least 20% within two quarters.",
+      "source": "Bloom Energy FY2025 Form 10-K; Q3 2026 Form 10-Q (filed Oct 22, 2026); Brookfield/BE Press Release (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AEP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "American Electric Power acts as a strategic utility buyer and project developer for BE's solid-oxide fuel cells, including a 1 GW framework and a ~$4B, 702 MW Wyoming fuel-cell project for Google.",
+      "revenue_exposure": "unknown (likely among top concentration customers; Q3 2026 10-Q top customer was 43% of revenue)",
+      "strength": "critical",
+      "hypothesis": "If AEP delays regulatory permitting or construction milestones on its 702 MW Cheyenne Fuel Cell project, then BE's 2027-2028 product shipment growth will decelerate by at least 15% within four quarters.",
+      "source": "AEP / Bloom Energy / Google Wyoming Project Announcement (late 2026); Bloom Energy 10-K/10-Q disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BE supplies onsite solid-oxide fuel cell systems to Oracle Cloud Infrastructure (OCI) data centers in the U.S. to deliver sub-90-day behind-the-meter power for AI workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle increases OCI AI data center capex beyond consensus in regions with multi-year grid queues, then BE's U.S. data center backlog will expand by at least 10% within two quarters.",
+      "source": "Bloom Energy / Oracle Partnership Announcement (July 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BE manufactures the 702 MW of solid-oxide fuel cells (operated via AEP with Tallgrass CCS) under a 20-year PPA powering Google's $17B Laramie County, Wyoming data center campus.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google accelerates commissioning phases at its Cheyenne, Wyoming AI campus ahead of the end-2028 target, then BE will recognize incremental product deliveries and service backlog within four quarters.",
+      "source": "Google / AEP / Bloom Energy Wyoming 702 MW Project Announcement (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTTYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BE signed a landmark 900 MW strategic agreement with NTT DATA to deploy onsite solid-oxide fuel cells as primary behind-the-meter power across NTT's global data center portfolio starting in 2027.",
+      "revenue_exposure": "unknown (shipments begin 2027)",
+      "strength": "strong",
+      "hypothesis": "If NTT DATA's global AI colocation buildout remains grid-constrained in 2027, then initial shipments under the 900 MW BE agreement will convert into >10% of BE's annual international revenue within four quarters of initial delivery.",
+      "source": "NTT DATA / Bloom Energy Strategic Agreement Press Release (November 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BE supplies onsite solid-oxide fuel cells to Equinix IBX data centers across 19 locations in six U.S. states, surpassing 100 MW of cumulative deployed and under-construction capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equinix expands U.S. xScale/IBX capacity in grid-constrained metro markets, then Equinix will place follow-on BE fuel cell orders beyond its 100 MW footprint within four quarters.",
+      "source": "Bloom Energy / Equinix Expansion Announcement (February 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BE supplies onsite solid-oxide fuel cell power for CoreWeave's high-density AI GPU clusters at partner data centers such as Chirisa Technology Parks in Volo, Illinois.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CoreWeave accelerates deployment of high-density GPU clusters in non-attainment or grid-delayed U.S. markets, then BE will win additional behind-the-meter microgrid orders from CoreWeave hosts within three quarters.",
+      "source": "Bloom Energy CoreWeave / Chirisa Deployment Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BE aligns its native direct-current solid-oxide fuel cells to output 800V DC directly for NVIDIA's next-generation Rubin Ultra and Kyber AI rack architectures, eliminating AC-to-DC conversion equipment.",
+      "revenue_exposure": "unknown (technical ecosystem alignment)",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA's 800V DC rack architecture achieves broad hyperscaler adoption in 2027, then BE's win rate in gigawatt-scale AI factory RFPs will increase measurably versus AC turbine alternatives within four quarters.",
+      "source": "Bloom Energy 800V DC Report & NVIDIA 800V DC Architecture Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BKR",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Baker Hughes (which completed its $13.6B acquisition of Chart Industries on July 16, 2026) partners with BE via Chart's carbon capture segment to process and sequester high-purity CO2 from BE fuel cells.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If hyperscalers mandate near-zero-carbon natural-gas fuel cell power for new 2027 data center RFPs, then joint BE and Baker Hughes/Chart carbon-capture deployments will grow within four quarters.",
+      "source": "Bloom Energy / Chart Industries Carbon Capture Partnership (Feb 2025); Baker Hughes Acquisition Close Release (July 16, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GE Vernova's heavy-duty gas turbines compete with BE for prime and bridge data center power, though GEV's multi-year turbine backlogs have driven customers toward BE's faster modular fuel cells.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Vernova shortens gas turbine delivery lead times below 18 months via capacity expansion, then BE's bridge-power data center order growth will decelerate within three quarters.",
+      "source": "Industry & Analyst Reports on AI Data Center Power Competition (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Caterpillar competes with BE in behind-the-meter data center prime and bridge power using natural gas and diesel reciprocating engines that have lower upfront capex but higher NOx emissions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If air-quality permitting rules tighten in major U.S. data center hubs, then BE will gain market share from Caterpillar's gas reciprocating gensets within three quarters.",
+      "source": "Data Center Onsite Power Market Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cummins competes with BE in data center onsite power generation via large-frame reciprocating engine gensets as well as hydrogen and fuel-cell/electrolyzer technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cummins experiences extended lead-time backlogs on its large-frame data center gensets, then colocation operators will shift incremental bridge-power orders to BE within two quarters.",
+      "source": "Data Center Onsite Power Market Analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GNRC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Generac competes at the commercial and industrial distributed/standby power tier, scaling heavy-duty industrial generators as grid reliability tightens.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If commercial and industrial facilities prioritize lower upfront capex over continuous low-emission baseload power, then Generac will capture smaller microgrid wins from BE within three quarters.",
+      "source": "Industrial & Standby Power Market Reports (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "FCEL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "FuelCell Energy competes with BE in stationary distributed fuel-cell power generation and carbon-capture microgrids using carbonate fuel-cell technology rather than BE's solid-oxide platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If FuelCell Energy secures a major hyperscale AI data center contract with its carbonate platform, then BE could face pricing pressure in future utility-scale fuel-cell RFPs within four quarters.",
+      "source": "Fuel Cell Industry Comparisons (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLUG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Plug Power competes in the broader fuel-cell and hydrogen ecosystem using PEM fuel cells and electrolyzers, though PLUG focuses more on material handling and green hydrogen than BE's natural-gas-capable SOFC data center power.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If U.S. green hydrogen subsidies and infrastructure buildouts accelerate sharply, then Plug Power could compete more directly with BE for zero-carbon stationary power budgets within four quarters.",
+      "source": "Fuel Cell Industry Comparisons (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Extreme contractual customer concentration: in FY2025 (10-K), BE's top three customers accounted for ~43%, ~13%, and ~12% of total revenue, with related-party revenue (primarily Brookfield-affiliated project-finance Fund JVs) reaching ~$892M out of $2,024M (~44.1%). In Q3 2026 (10-Q filed Oct 22, 2026), two customers represented ~43% and ~26% of quarterly revenue (69% combined), with the 26% customer being a Brookfield-affiliated related-party Fund JV ($321.6M related-party revenue in Q3 2026; $697.7M in 9M 2026). Separately, SK ecoplant sold 10M BE shares on July 10, 2025, ceasing to be a related party (2.5% stake at year-end 2025).",
+  "key_risks": [
+    "High customer and project-finance concentration: reliance on a handful of counterparties (Brookfield-affiliated Fund JVs, AEP, and mega-scale data center deals) creates lumpy revenue and receivables risk (top 3 AR customers were 31%, 24%, and 15% as of Sept 30, 2026).",
+    "Sole-source and specialized material dependencies: BE's high-temperature SOFC stacks rely on specialized ceramic electrolytes (e.g., scandia-stabilized zirconia), specialty metals, rare-earth-linked inputs, and tier-2/3 global electronic subassemblies where requalification takes extended time.",
+    "Commodity inflation and margin pass-through lag: fixed-price or long-term supply agreements limit BE's ability to immediately pass through raw material, tariff, and component cost increases.",
+    "Execution and permitting risk on mega-projects: large multi-hundred-MW deployments (such as the 702 MW Wyoming Google/AEP project with CCS and 900 MW NTT DATA rollout) face multi-year construction, natural gas pipeline, and carbon-sequestration execution risks.",
+    "Competitive response from incumbents: if GE Vernova, Caterpillar, or Cummins resolve turbine and large-frame engine backlogs, BE's higher upfront capex per kW could face stiffer price competition for AI bridge power."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:56:04",
+    "seconds": 98
+  }
+}

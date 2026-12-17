@@ -1,0 +1,272 @@
+{
+  "ticker": "BAC",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa serves as a primary payment network for Bank of America's consumer debit and credit card portfolios, including co-branded travel cards.",
+      "revenue_exposure": "unknown (network routing fees and issuer incentives are not broken out in BAC FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Visa increases U.S. debit or credit network assessment fees by 5% or more, then Bank of America will shift incremental co-brand or credit card issuance volume toward Mastercard within 4 quarters.",
+      "source": "Bank of America card disclosures & Visa product pages (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard operates as a core payment network for select Bank of America consumer credit card portfolios alongside Visa.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bank of America transitions additional co-branded credit card portfolios away from Mastercard to Visa as seen with Air France-KLM in 2026, then Mastercard's U.S. issuer volume share with BAC will decline measurably within 2 quarters.",
+      "source": "TravelPulse & Bank of America card product disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Bank of America deploys Microsoft 365 Copilot across roughly 200,000 employees and uses Microsoft Azure within its hybrid cloud stack.",
+      "revenue_exposure": "<1% of MSFT revenue (estimated enterprise seat and cloud spend)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft raises Microsoft 365 Copilot enterprise seat pricing by more than 15% at renewal, then Bank of America will curb seat expansion and route routine internal AI workflows to its in-house Orchestra layer within 4 quarters.",
+      "source": "Microsoft customer stories & BankingNewsAI (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Bank of America procures Nvidia GPUs and AI Factory enterprise software to run open-weight AI models on its private cloud infrastructure.",
+      "revenue_exposure": "<1% of NVDA revenue",
+      "strength": "moderate",
+      "hypothesis": "If Nvidia resolves MLOps and regulatory workflow integration friction for its AI Factory stack at BAC, then Bank of America will expand private-cloud GPU cluster purchases over the next 4 quarters.",
+      "source": "Business Insider report on BAC Nvidia AI Factory deployment (early 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Bank of America uses IBM enterprise infrastructure and was the anchor collaborator on IBM's Financial Services-ready public cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IBM mainframe or hybrid cloud licensing costs rise significantly during renewal cycles, then Bank of America will accelerate workload migration to its internal virtualized private cloud within 4 to 6 quarters.",
+      "source": "IBM & Fintech Futures / BofA Global Technology Conference coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Bank of America utilizes Amazon Web Services (AWS) as part of its multi-cloud architecture alongside internal private clouds.",
+      "revenue_exposure": "<1% of AMZN AWS revenue",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America's private-cloud cost optimization strategy under CTIO Hari Gopalkrishnan accelerates, then BAC's public cloud spend growth with AWS will decelerate relative to overall IT spend within 4 quarters.",
+      "source": "CIO.com interview with BAC CTIO Hari Gopalkrishnan (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Bank of America maintains a multi-cloud relationship with Google Cloud and integrates its cards with Google Pay.",
+      "revenue_exposure": "<1% of GOOGL Cloud revenue",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud introduces stricter financial-services compliance tooling parity with BAC's internal controls, then Bank of America will increase regulated workload deployment on GCP within 4 quarters.",
+      "source": "CIO.com & Bank of America digital wallet disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Bank of America uses Salesforce Sales Cloud and Tableau for client relationship management and wealth/commercial data visualization.",
+      "revenue_exposure": "<1% of CRM revenue",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Agentforce adoption proves compliant with banking data-governance rules, then Bank of America will expand CRM seat and AI add-on spend within 4 quarters.",
+      "source": "Enterprise software stack disclosures & BofA Global Research notes (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Bank of America uses ServiceNow for internal IT service management, operational tracking, and enterprise network monitoring workflows.",
+      "revenue_exposure": "<1% of NOW revenue",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America consolidates additional internal operational risk and IT ticketing workflows onto ServiceNow, then NOW's financial-services ACV expansion will remain resilient over the next 4 quarters.",
+      "source": "Enterprise IT stack disclosures & BofA Global Research coverage (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Bank of America incorporates Snowflake into its centralized data and analytics architecture for financial and consumer datasets.",
+      "revenue_exposure": "<1% of SNOW revenue",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America shifts more analytics workloads to on-premise private GPUs via its Orchestra layer, then BAC's Snowflake consumption growth will moderate within 4 quarters.",
+      "source": "Enterprise data stack disclosures & BofA Global Research (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Bank of America integrates its Visa and Mastercard debit and credit cards into Apple Pay for contactless mobile wallet transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple Pay captures a higher share of U.S. point-of-sale contactless volume, then Bank of America's card-present interchange economics will face modest margin pressure from wallet fee sharing within 4 quarters.",
+      "source": "Bank of America Apple Pay support & product disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Bank of America co-arranged the senior first-lien portion of a $63 billion SPV financing structure to lease Broadcom custom XPU AI accelerators to Anthropic.",
+      "revenue_exposure": "unknown (BAC earns investment banking/lending fees; AVGO supplies hardware with residual value support)",
+      "strength": "strong",
+      "hypothesis": "If Anthropic's 2027 Broadcom XPU deployment encounters delivery or credit delays, then Bank of America will face syndication or residual-risk exposure on its senior first-lien AI compute facility within 4 to 8 quarters.",
+      "source": "Blackstone & Bank of America $63B AI Compute Financing Announcement (Oct 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Bank of America partnered with Blackstone (second-lien provider) alongside Citi and Morgan Stanley on the $63 billion AI infrastructure SPV for Anthropic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If private credit appetite from Blackstone tightens on future hyperscale data center SPVs, then Bank of America's senior debt syndication pipeline for AI infrastructure will slow within 2 to 4 quarters.",
+      "source": "Blackstone Press Release (Oct 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase is Bank of America's primary U.S. money-center banking competitor across consumer deposits, credit cards, investment banking, and wealth management, while co-owning Early Warning Services (Zelle).",
+      "revenue_exposure": "N/A (competitor; BAC reported $113.1B FY2025 net revenue)",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase raises consumer deposit promotional yields or expands retail branch penetration in BAC core markets, then Bank of America's Consumer Banking net interest income growth will compress within 2 to 4 quarters.",
+      "source": "Bank of America FY2025 Form 10-K (filed Feb 25, 2026) & NY AG Zelle filings (Aug 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes directly with Bank of America in global markets, corporate/investment banking, and U.S. credit cards, while also co-arranging the $63B Anthropic AI compute debt facility.",
+      "revenue_exposure": "N/A (competitor and co-syndicator)",
+      "strength": "strong",
+      "hypothesis": "If Citigroup's corporate and institutional banking restructuring wins market share in U.S. investment-grade debt underwriting, then Bank of America's Global Banking fee share will decline within 4 quarters.",
+      "source": "Bank of America FY2025 Form 10-K (filed Feb 25, 2026) & Blackstone Oct 26, 2026 release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Goldman Sachs competes with Bank of America's Global Banking and Global Markets segments in M&A advisory, equity/debt underwriting, and FICC/equities trading.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs captures greater institutional FICC financing and M&A advisory share during 2027, then Bank of America's Global Banking and Markets revenue mix will lag peers within 2 to 4 quarters.",
+      "source": "Bank of America FY2025 Form 10-K (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes heavily with Bank of America's Merrill/GWIM wealth management franchise ($24.88B FY2025 segment revenue) and investment banking arm, while co-arranging the $63B AI compute deal.",
+      "revenue_exposure": "N/A (competitor and co-syndicator)",
+      "strength": "critical",
+      "hypothesis": "If Morgan Stanley's wealth management net new asset inflows outpace Merrill's client asset growth by >200 bps annually, then Bank of America's GWIM segment revenue growth will lag MS within 4 quarters.",
+      "source": "Bank of America FY2025 Form 10-K (filed Feb 25, 2026) & Blackstone Oct 26, 2026 release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes directly with Bank of America's Merrill Edge self-directed brokerage and advisory platform for retail and mass-affluent client assets.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab's cash-sorting headwinds abate and it steps up retail brokerage account incentives, then Bank of America's Merrill Edge net new asset velocity will slow within 2 to 4 quarters.",
+      "source": "J.D. Power & brokerage industry comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock competes with Bank of America's GWIM asset-allocation offerings while its iShares ETFs are widely distributed on Merrill platforms and benchmarked to ICE BofA indices.",
+      "revenue_exposure": "unknown (distribution and platform fees not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If BlackRock accelerates direct-to-investor active and model-portfolio ETF adoption, then Merrill's proprietary fee-based asset management margins will face fee compression within 4 quarters.",
+      "source": "BofA Securities Financial Services Conference & Morningstar/ETF.com (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes with Bank of America's co-owned Zelle network in digital P2P payments and online checkout while allowing users to link BAC accounts and cards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If state-level litigation (such as the Aug 2025 NY AG lawsuit against Early Warning Services) forces stricter P2P reimbursement mandates on Zelle, then PayPal's Venmo could gain P2P transaction share from BAC mobile banking users within 4 quarters.",
+      "source": "NY AG Press Release (Aug 13, 2025) & BofA digital wallet disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ALK",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Alaska Air Group (expansion candidate outside tracked list) has an extended multi-year exclusive co-branded credit card agreement with Bank of America for the unified Atmos Rewards (Alaska + Hawaiian) Visa portfolio.",
+      "revenue_exposure": "unknown (co-brand card fees/interchange shared between ALK and BAC)",
+      "strength": "strong",
+      "hypothesis": "If Alaska Air Group's Atmos Rewards program integration drives higher premium travel card sign-ups in 2026-2027, then Bank of America's consumer credit card purchase volume and fee income will see incremental lift within 2 to 4 quarters.",
+      "source": "Bank of America & Alaska Airlines Atmos Rewards Visa press releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WFC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Wells Fargo (expansion candidate outside tracked list) is a core U.S. consumer, commercial, and wealth banking rival and co-owner of Early Warning Services (Zelle).",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Wells Fargo expands commercial and consumer loan growth following the lifting of its regulatory growth constraints, then Bank of America will face heightened pricing competition in U.S. commercial lending and deposits within 4 quarters.",
+      "source": "Bank of America FY2025 Form 10-K (filed Feb 25, 2026) & Early Warning Services disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv (expansion candidate outside tracked list) dissolved its legacy Banc of America Merchant Services JV with BAC and now competes directly against BAC's proprietary Global Payment Solutions in SMB merchant acquiring.",
+      "revenue_exposure": "N/A (former JV partner, now direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv's Clover POS platform continues winning small-business acquiring share, then Bank of America will need to increase merchant-services bundling incentives in Business Advantage 360 within 4 quarters.",
+      "source": "Bank of America Global Payment Solutions & Fiserv disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Bank of America's FY2025 Form 10-K (filed Feb 25, 2026), total net revenue was $113.1B across Consumer Banking ($43.67B), GWIM ($24.88B), Global Banking, and Global Markets. No single customer accounts for a material concentration (>10%) of BAC revenue; however, BAC discloses material third-party vendor concentration risk in concentrated cloud, AI, and financial market utility providers.",
+  "key_risks": [
+    "Concentration and interconnectivity risk across a small pool of third-party cloud, AI, and financial infrastructure providers (BAC FY2025 Form 10-K, Item 1A)",
+    "Cybersecurity and operational resilience exposure across external vendor and fourth-party ecosystems beyond BAC's direct security perimeter",
+    "Regulatory and litigation risk surrounding bank-owned P2P infrastructure (Early Warning Services / Zelle), including the August 2025 NY Attorney General lawsuit",
+    "Execution and credit/residual-value risk on large-scale AI data center and compute debt syndications (e.g., $63B Anthropic/Broadcom SPV)",
+    "Net interest income compression and deposit beta competition from money-center peers (JPM, WFC, C) and wealth platforms (MS, SCHW)"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:51:44",
+    "seconds": 91
+  }
+}

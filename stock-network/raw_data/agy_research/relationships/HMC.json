@@ -1,0 +1,250 @@
+{
+  "ticker": "HMC",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "DNZOY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Major Tier-1 supplier providing thermal systems, electrification components, display audio, and powertrain parts across Honda's global vehicle lineup.",
+      "revenue_exposure": "~5-9% of DNZOY revenue (estimated; Toyota Group >50%, Honda is a key secondary OEM)",
+      "strength": "critical",
+      "hypothesis": "If Honda cuts North American and Chinese automobile production by 10% in FY2027, then DENSO's non-Toyota OEM revenue will decline by 2-4% within two quarters.",
+      "source": "DENSO Annual Disclosures & Honda North American Supplier Awards (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HTHIY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Co-owner of Tier-1 mega-supplier Astemo (~¥2.19T revenue); in Dec 2025 Hitachi agreed to sell a 21% Astemo stake to Honda, raising Honda's ownership from 40% to 61%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Honda completes consolidation of its 61% Astemo stake in early 2027, then Hitachi's equity-method earnings contribution from Astemo will drop by roughly half within two quarters.",
+      "source": "Hitachi, Ltd. & Honda Motor Co. Astemo Share Transfer Announcement (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-developing a 2,000 TOPS automotive SoC (announced Jan 2025) to centralize core ECUs for Honda's next-generation 0 Series software-defined EVs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Honda further delays or scales back its Honda 0 Series EV rollout beyond FY2026 restructuring, then Renesas's automotive SoC design-win ramp from Honda will slip by at least 12 months.",
+      "source": "Honda & Renesas CES 2025 Joint SoC Development Press Release (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Fabricates the co-developed Honda-Renesas 0 Series SoC on TSMC's 3-nm automotive chiplet process alongside a broader strategic automotive chip supply framework.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSMC experiences 3-nm automotive qualification delays or capacity bottlenecks, then Honda's 0 Series centralized ECU production schedule will be pushed back within 6-12 months.",
+      "source": "Honda Motor Co. CES 2025 Announcement & Strategic TSMC Collaboration Disclosures (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Strategic semiconductor partner under an MoU supplying power semiconductors, ADAS chips, and E/E architecture components for next-generation Honda EVs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda's hybrid vehicle mix outpaces BEV sales by more than 20% through 2027, then Infineon's power semiconductor shipments to Honda will shift toward HEV inverter components within two quarters.",
+      "source": "Infineon Technologies & Honda Strategic Collaboration MoU (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "50/50 joint venture Sony Honda Mobility (SHM) developing the Afeela 1 EV (late-2025 trial production in Ohio) and Afeela Prototype 2026, pairing Honda manufacturing with Sony software and sensors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony Honda Mobility delays Afeela 1 California customer deliveries by more than two quarters, then Honda's Ohio EV plant utilization targets for SHM will fall short in FY2027.",
+      "source": "Sony Honda Mobility CES 2025 & CES 2026 Announcements (January 2025 / January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "GM contract-manufactures the Honda Prologue and Acura ZDX on its Ultium/BEV3 platform (ending after MY2026), while both are dissolving their Michigan fuel-cell JV by end-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda concludes Prologue and ZDX production after MY2026 and exits the Michigan fuel-cell JV on schedule, then GM's contract-manufacturing EV volume from Honda will drop to zero within four quarters.",
+      "source": "Honda FY2026 Form 20-F (filed June 18, 2026) & Fuel Cell System Manufacturing LLC Dissolution Notice (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Google built-in (Android Automotive OS, Google Maps, voice/AI) across core Honda models including Accord, CR-V, Pilot, and Prologue.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda expands Google built-in to its global high-volume compact lineup over the next year, then Google's Android Automotive active vehicle footprint will grow measurably within 12 months.",
+      "source": "Honda News & Google Built-in EV Charging Integration Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS powers Honda's Digital Proving Ground cloud/IoT/AI platform for virtual SDV testing and OTA updates, and supports Sony Honda Mobility's Afeela cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda accelerates its in-house SDV software development with Nissan and SHM, then Honda's AWS cloud compute and simulation spend will rise over the next four quarters.",
+      "source": "AWS Automotive & Honda Digital Proving Ground / SHM Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Snapdragon Digital Chassis SoCs and AI accelerators used in next-generation connected cockpits and Sony Honda Mobility's Afeela ADAS/infotainment stack.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Afeela 1 and next-generation Honda connected cockpits ramp above 50,000 annual units, then Qualcomm's automotive QCT revenue from Honda/SHM will increase within two quarters of ramp.",
+      "source": "Qualcomm & Sony Honda Mobility Technology Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Long-term R&D MOU to co-develop brain-inspired (neuromorphic) computing and chiplet architectures aimed at cutting energy consumption in future SDVs.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Honda's in-house Renesas/TSMC SoC program meets its 20 TOPS/W efficiency target, then Honda is unlikely to commercialize IBM neuromorphic SDV chips before 2030.",
+      "source": "IBM & Honda Motor Co. Next-Gen SDV Computing MOU (May 2024, ongoing 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GRMN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies the customized Garmin G3000 flight deck and Garmin Autoland system (certified for HondaJet Elite II in 2026) for Honda's aviation unit.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda Aircraft Company increases HondaJet Elite II deliveries following 2026 Autoland certification, then Garmin's OEM aviation avionics shipments to Honda will rise within two quarters.",
+      "source": "Garmin Autoland HondaJet Elite II Certification Release (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "50/50 joint venture GE Honda Aero Engines develops, builds, and services the HF120 turbofan engines powering the HondaJet business jet family.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HondaJet fleet flight hours grow faster than 10% annually, then GE Honda Aero Engines' aftermarket service revenue will expand within two quarters.",
+      "source": "GE Honda Aero Engines 20th Anniversary & Service Network Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Honda in global EVs while also granting Honda EVs access to 23,500+ NACS Superchargers via adapters in 2025 ahead of native NACS ports.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla cuts Model Y prices by 8% or more in North America, then Honda will face higher EV incentives or slower BEV order intake within one quarter.",
+      "source": "Honda News NACS Supercharger Access Release (2025) & Honda FY2026 Form 20-F (June 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary Japanese and global automotive rival competing head-to-head across hybrids, compact/midsize sedans (Civic/Accord vs. Corolla/Camry), and SUVs (CR-V vs. RAV4).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Toyota expands hybrid production capacity faster than Honda in North America, then Honda's US hybrid market share will compress within two quarters.",
+      "source": "Honda Motor Co. FY2026 Form 20-F (June 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct North American competitor across SUVs, crossovers, and hybrid powertrains as both automakers pivot capital from pure BEVs back toward hybrids.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ford increases North American hybrid crossover incentives by >$1,500 per vehicle, then Honda's US CR-V Hybrid retail margins will face downward pressure within one quarter.",
+      "source": "Honda FY2026 Form 20-F (June 18, 2026) & WardsAuto Industry Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global multi-brand competitor vying with Honda in North American and European passenger cars, SUVs, and multi-energy powertrains.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Stellantis stabilizes North American dealer inventories with aggressive Jeep/Chrysler hybrid pricing, then Honda's US crossover share will face headwinds within two quarters.",
+      "source": "Honda FY2026 Form 20-F (June 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global volume rival in Europe, North America, and China as both legacy OEMs defend share against Chinese EV/PHEV competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Volkswagen accelerates cost-down ID-series EV launches in Europe and China, then Honda's regional BEV pricing power will weaken within two quarters.",
+      "source": "Honda FY2026 Form 20-F (June 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NSANY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate: Following the Feb 2025 termination of merger talks, Honda and Nissan signed a strategic SDV pact to standardize core ECUs, OS, and middleware for FY2029 vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Honda and Nissan fail to finalize shared E/E architecture specifications by 2027, then both automakers will face higher standalone SDV R&D costs in FY2028-FY2029.",
+      "source": "Honda & Nissan Merger Termination & SDV Joint Development Releases (February 2025 - 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BYDDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Vertically integrated Chinese EV/PHEV leader pressuring Honda's automobile sales and margins across China and Southeast Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BYD expands localized PHEV/BEV production in Southeast Asia by 20% over the next year, then Honda's ASEAN automobile unit sales will decline within two quarters.",
+      "source": "Honda FY2026 Form 20-F (June 18, 2026) & Global EV Market Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "YAMHF",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Expansion candidate: Honda supplies Class-1 electric scooters (EM1 e: and BENLY e: I platforms using Mobile Power Pack e: swappable batteries) to Yamaha on an OEM basis in Japan while competing globally in motorcycles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Japanese Class-1 electric scooter adoption accelerates under standardized swappable-battery infrastructure, then Honda's OEM two-wheeler unit deliveries to Yamaha will grow within two quarters.",
+      "source": "Honda & Yamaha Motor Electric Motorcycle OEM Supply Agreement (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Honda Motor Co.'s Form 20-F filings (FY2026 ended March 31, 2026), Honda sells automobiles, motorcycles, and power products through a fragmented global network of independent dealers, distributors, and retail customers, and has no single external customer accounting for 10% or more of consolidated revenue.",
+  "key_risks": [
+    "Multi-billion-dollar EV strategy reset and restructuring/impairment charges in FY2026 (¥1.4T-¥2.5T multi-year impact) amid slower-than-expected North American and European BEV demand, prompting cancellations/delays of BEV models and Canadian EV hub capex.",
+    "US and international tariff escalation on imported completed vehicles and auto parts, pressuring operating margins despite localized production and hybrid supply-chain shifts.",
+    "Intense competition in China and Southeast Asia from vertically integrated Chinese NEV makers such as BYD, eroding Honda's Asian automobile volumes and pricing power.",
+    "Semiconductor and battery supply-chain dependencies, including 3-nm automotive SoC execution risk with Renesas/TSMC and EV battery plant utilization pivots at the LG Energy Solution Ohio JV.",
+    "Foreign exchange volatility (USD/JPY and emerging-market currencies) and raw material cost inflation across steel, aluminum, precious metals, and battery minerals."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:51:24",
+    "seconds": 97
+  }
+}

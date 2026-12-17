@@ -1,0 +1,194 @@
+{
+  "ticker": "GE",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies sole-source LEAP-1B (via CFM JV), GEnx-1B, GE9X, and F110/T700/T901 engines powering Boeing 737 MAX, 787, 777X, and defense platforms.",
+      "revenue_exposure": "unknown (included within Commercial Engines & Services at ~73% of FY2025 GE revenue; Boeing not broken out separately in 10-K)",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace fails to qualify its Plan B mid-seal redesign for the GE9X engine in H1 2027, then Boeing will delay initial 777X commercial deliveries beyond mid-2027 and face lower widebody handover volumes within 2 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026), sec.gov; EBC / Air Data News (Q3-Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies LEAP-1A turbofan engines and aftermarket services through 50/50 JV CFM International for the Airbus A320neo family.",
+      "revenue_exposure": "unknown (included within Commercial Engines & Services at ~73% of FY2025 GE revenue)",
+      "strength": "critical",
+      "hypothesis": "If CFM International LEAP-1A deliveries fall short of Airbus single-aisle ramp schedules in 2027, then Airbus will miss its 70-75/month A320neo family production rate target within 4 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026), sec.gov; GE Aerospace / IndiGo Farnborough MOU press release (Jul 2026), geaerospace.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "50/50 joint venture partner in CFM International producing the CFM56 and LEAP narrowbody engines and developing the next-generation RISE open-fan architecture.",
+      "revenue_exposure": "unknown (non-consolidated 50/50 equity-method JV; CFM powers majority of narrowbody backlog)",
+      "strength": "critical",
+      "hypothesis": "If Safran experiences turbine or module production bottlenecks at its French facilities, then CFM LEAP engine deliveries and GE Aerospace Commercial Engines & Services equipment revenue growth will decelerate within 2 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026), sec.gov; Safran Annual Report / GE Aerospace (2025-2026), safran-group.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly through Pratt & Whitney on narrowbody (GTF vs. CFM LEAP on A320neo) and military engines, while also co-owning the 50/50 Engine Alliance JV for A380 GP7000 support.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Pratt & Whitney resolves GTF powdered-metal fleet grounding and ramps A320neo engine deliveries faster than expected in 2027, then CFM LEAP-1A share of new A320neo orders will decline by at least 5 percentage points within 4 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026), sec.gov; Air Data News / RTX Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary widebody turbofan competitor (Trent 1000 vs. GEnx on Boeing 787; exclusive Trent XWB/7000 on Airbus A350/A330neo) and next-gen UltraFan vs. CFM RISE rival.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Rolls-Royce achieves durability parity on its Trent 1000TEN upgrades for the Boeing 787 in 2027, then GE Aerospace's GEnx-1B win rate on new 787 orders will compress within 4 quarters.",
+      "source": "Aerospace Global News / TrendX Insights (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies F110 fighter engines (F-16), T700/T901 turboshafts (Sikorsky UH-60 Black Hawk), F-35 electrical/avionics PBLs, and co-develops hypersonic rotating detonation ramjet tech.",
+      "revenue_exposure": "unknown (part of GE Defense & Propulsion Technologies and 10% FY2025 U.S. Government revenue concentration)",
+      "strength": "strong",
+      "hypothesis": "If the U.S. Army delays T901 ITEP production funding following mid-2026 Preliminary Flight Rating, then GE Aerospace's Defense & Propulsion Technologies turboshaft revenue ramp will slip by at least 2 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026); Lockheed Martin & GE Aerospace T901/RDR announcements (2025-2026), lockheedmartin.com / geaerospace.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEV",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies aviation-derived engine cores and parts (LM2500/LM6000 aeroderivatives) to GE Vernova's Gas Power business alongside ongoing separation credit-support agreements.",
+      "revenue_exposure": "unknown (disclosed as ongoing intercompany/separation commercial supply in FY2025 10-Ks)",
+      "strength": "strong",
+      "hypothesis": "If data-center electricity demand drives a 15%+ increase in GE Vernova aeroderivative gas turbine orders in 2027, then GE Aerospace Defense & Propulsion Technologies aeroderivative core deliveries will rise within 2 quarters.",
+      "source": "GE Aerospace FY2025 Form 10-K (Jan 29, 2026); GE Vernova FY2025 Form 10-K (2026), sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Partners through the FADEC Alliance JV (with BAE/Safran JV FADEC International) as exclusive supplier of digital engine controls for LEAP, Passport, and GE9X, plus hybrid-electric flight tests.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FADEC Alliance experiences electronics or semiconductor controller shortages, then GE Aerospace LEAP and GE9X final engine assembly handovers will be delayed within 1-2 quarters.",
+      "source": "BAE Systems FADEC Alliance disclosures (2025-2026), baesystems.com; GE Aerospace hybrid-electric test releases, geaerospace.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HWM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Buys high-temperature turbine airfoils, structural investment castings, and seamless rings critical to commercial and military engine production ramps.",
+      "revenue_exposure": "unknown (Howmet is a top-tier independent casting supplier to GE engine programs)",
+      "strength": "strong",
+      "hypothesis": "If GE Aerospace closes its $11.75B acquisition of Consolidated Precision Products (CPP) and shifts incremental airfoil volume in-house, then Howmet Aerospace's GE-related casting revenue growth will moderate within 4 quarters after close.",
+      "source": "GE Aerospace CPP acquisition announcement (Sep 2026), geaerospace.com; TradingView / AeroMorning (Sep 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BRK-B",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Buys complex investment castings, forgings, and airfoils from Berkshire Hathaway subsidiary Precision Castparts Corp. (PCC) for commercial and defense turbofans.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PCC faces another foundry bottleneck or labor disruption in precision investment castings, then GE Aerospace's quarterly LEAP and GEnx engine delivery targets will miss guidance within 1-2 quarters.",
+      "source": "GE Aerospace supply-chain updates & AESQ Consortium / SAE AS13100A disclosures (2025-2026), geaerospace.com / sae-itc.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERJ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies CF34-8E turbofan engines and spare parts for Embraer E175 regional jets, including SkyWest's 60-aircraft engine order.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Aerospace fails to clear CF34-8E component constraints, then Embraer E175 regional jet deliveries will remain below customer demand schedules within 2 quarters.",
+      "source": "GE Aerospace SkyWest CF34-8E press release (Jul 2025), geaerospace.com; Air Data News (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in military rotorcraft propulsion (Honeywell/P&W ATEC JV lost U.S. Army ITEP to GE T901) and aerospace systems, while both participate in the Dec 2026 $16.1B USAF propulsion IDIQ.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell Aerospace secures a larger share of task orders under the $16.1B USAF Advanced Propulsion Enterprise IDIQ, then GE Aerospace's addressable auxiliary/smaller military propulsion share could face margin pressure within 4 quarters.",
+      "source": "Seeking Alpha USAF $16.1B propulsion IDIQ report (Dec 2026); Breaking Defense / Aviation Week (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HEI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in commercial engine aftermarket by manufacturing FAA-approved PMA replacement parts that undercut GE Aerospace OEM spare part pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If airlines accelerate adoption of HEICO PMA parts on mature CFM56 and CF6 fleets to offset MRO inflation, then GE Aerospace's Commercial Engines & Services aftermarket parts margin expansion will slow within 4 quarters.",
+      "source": "Envanter Medya / Industry PMA competitive analyses (2025-2026); GE Aerospace FY2025 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Deploys Palantir agentic AI and digital logistics platforms under a March 2026 expanded multi-year partnership for enterprise supply-chain optimization and USAF/DLA engine readiness.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Aerospace scales Palantir agentic AI workflows across Tier-1/Tier-2 suppliers in 2027, then GE's priority supplier material input growth will sustain double-digit gains and reduce shop-visit turnaround times within 4 quarters.",
+      "source": "GE Aerospace & Palantir partnership expansion release (Mar 2026), geaerospace.com / aeromorning.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Co-develops generative AI airline maintenance record and compliance tools on Microsoft cloud, reinforced by Microsoft EVP Judson Althoff joining GE Aerospace's Board in June 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GE Aerospace commercializes its Microsoft-backed GenAI asset-record assistant across major lessors in 2027, then GE's digital services attach rate on commercial MRO contracts will increase within 4 quarters.",
+      "source": "GE Aerospace press releases (2025-Jun 2026), geaerospace.com; Aviation Week (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates with GE Aerospace and Microsoft to build and deploy generative AI maintenance record review solutions for commercial airlines and aircraft lessors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Accenture-integrated GenAI maintenance tools reduce aircraft lease-return record review times from weeks to minutes at scale, then GE Aerospace's lessor MRO retention rates will improve within 4 quarters.",
+      "source": "GE Aerospace GenAI maintenance announcement (2025-2026), geaerospace.com; Aviation Week",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Jan 29, 2026), GE Aerospace reported $45.9B GAAP revenue ($42.3B adjusted) with Commercial Engines & Services (CES) representing ~73% of total revenue (~75% aftermarket services) and a ~$190B backlog. No single commercial airframer (Boeing or Airbus) is broken out as >10% in the 10-K concentration footnote, though both are explicitly named as primary CES equipment customers; U.S. Government agencies accounted for 10% of total revenue in FY2025 (down from 12% in FY2024 and 14% in FY2023).",
+  "key_risks": [
+    "Severe Tier-1/Tier-2 casting and airfoil bottlenecks across commercial and defense engine ramps, prompting vertical integration such as the $11.75B Consolidated Precision Products (CPP) acquisition in Sep 2026.",
+    "GE9X mid-seal durability test failure (Dec 2026) requiring a Plan B seal redesign, risking Boeing 777X certification delays beyond mid-2027.",
+    "Heavy concentration in the CFM International 50/50 joint venture with Safran for narrowbody growth (LEAP-1A/1B), creating joint execution and partner-supply dependency.",
+    "U.S. Government budget, contract-modification, and defense program timing risk (10% of FY2025 revenue), including T901 ITEP qualification and production funding."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:47:29",
+    "seconds": 98
+  }
+}

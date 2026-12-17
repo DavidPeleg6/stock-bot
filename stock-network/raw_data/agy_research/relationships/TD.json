@@ -1,0 +1,172 @@
+{
+  "ticker": "TD",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as TD Bank's primary enterprise cloud foundation, alongside Office 365, GitHub Copilot, and Azure-hosted OpenAI models for data intelligence and developer productivity.",
+      "revenue_exposure": "unknown (less than 1% of MSFT Intelligent Cloud revenue)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft experiences a prolonged multi-region Azure outage or significant cloud pricing increase, then TD's digital banking operations and technology operating expenses will face measurable disruption or cost inflation within 1-2 quarters.",
+      "source": "TD Bank Group FY2025/FY2026 Annual Reports & Form 40-F; BankingNewsAI (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "TD utilizes Google Cloud, including Google Kubernetes Engine (GKE), to run specialized workloads such as TD Securities Automated Trading.",
+      "revenue_exposure": "unknown (immaterial to GOOGL Google Cloud revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TD expands its multi-cloud trading and capital markets infrastructure on Google Cloud, then TD Securities' technology vendor spend with GOOGL will increase over the next 4 quarters.",
+      "source": "BankingNewsAI TD Cloud & AI Infrastructure Report (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SCHW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TD provides sweep deposit accounts to Charles Schwab clients under the amended 2023 Insured Deposit Account (IDA) Agreement (US$60B floor post-September 2025), though TD sold its remaining 10.1% equity stake in SCHW in February 2025.",
+      "revenue_exposure": "unknown (meaningful contributor to TD U.S. Retail net interest income and deposit base)",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab client cash sweep balances fall below or stay near the US$60B IDA floor while U.S. short-term rates decline, then TD's U.S. Retail deposit margin and fee income from the Schwab IDA will compress within 2 quarters.",
+      "source": "TD Bank Group Form 40-F & Press Release on Schwab Stake Exit (Feb 10-12, 2025); SEC Filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa is the primary payment network for TD's Canadian and U.S. consumer credit card portfolios, including flagship Aeroplan Visa and TD Cash Visa products.",
+      "revenue_exposure": "unknown (material to TD card fee revenue; low-single-digit % of V North America volume)",
+      "strength": "critical",
+      "hypothesis": "If Visa changes North American interchange or network assessment rules, then TD's card fee revenue and rewards economics will shift measurably within 2-4 quarters.",
+      "source": "TD Canada Trust & TD Bank, N.A. Card Product Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard provides payment network rails for select TD commercial/business cards and merchant acquiring interoperability through TD Merchant Solutions.",
+      "revenue_exposure": "unknown (immaterial to MA total revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TD shifts a major co-brand or commercial card portfolio toward Mastercard rails, then MA's Canadian commercial payment volume will see a measurable uptick within 2 quarters.",
+      "source": "Mastercard & TD Merchant Solutions Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TGT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "TD Bank is the exclusive U.S. issuer of Target's co-branded and private-label Target Circle credit cards under an agreement extended through 2030.",
+      "revenue_exposure": "unknown (significant driver of TD's U.S. credit card loan balances and partner-card revenue)",
+      "strength": "strong",
+      "hypothesis": "If Target U.S. comparable retail sales and Target Circle Card penetration slow sharply, then TD's U.S. consumer card loan growth and fee income will decelerate within 1-2 quarters.",
+      "source": "Target / TD Bank Credit Card Program Extension Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TD Bank integrated Amazon 'Shop with Points' in 2025 for eligible U.S. TD cash-back and rewards credit cardholders to redeem rewards directly at Amazon checkout.",
+      "revenue_exposure": "unknown (immaterial to AMZN revenue)",
+      "strength": "weak",
+      "hypothesis": "If TD U.S. cardholder adoption of Amazon Shop with Points increases checkout utilization, then TD's U.S. card purchase volume per active account will rise over 2-4 quarters.",
+      "source": "TD Bank U.S. Amazon Shop with Points Launch Announcement (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of America competes directly with TD across U.S. East Coast retail, commercial, and jumbo mortgage banking, and was reported as the buyer of TD's ~$9B U.S. jumbo mortgage portfolio in early 2025 as TD shrank assets under its U.S. asset cap.",
+      "revenue_exposure": "0% (direct competitor; one-time ~$9B loan portfolio divestiture)",
+      "strength": "strong",
+      "hypothesis": "If TD remains constrained by its ~$434B U.S. asset cap while BAC deploys balance sheet capacity into East Coast retail and jumbo mortgages, then BAC will capture deposit and mortgage share from TD over the next 4 quarters.",
+      "source": "Banking Dive & MPA Mag Reports on TD $9B Mortgage Portfolio Sale (Mar 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase is a primary U.S. competitor to TD Bank, N.A. in East Coast retail banking and credit cards, and to TD Securities / TD Cowen in North American investment banking and capital markets.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If JPM expands branch and card acquisition incentives across TD's U.S. East Coast footprint while TD operates under its U.S. asset cap, then TD's U.S. deposit and card share will face pressure within 2-4 quarters.",
+      "source": "TD Bank Group Form 40-F & North American Banking Market Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes with TD in U.S. retail credit cards, commercial banking, and institutional capital markets via TD Securities / TD Cowen.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Citi increases U.S. branded card promotional offers, then TD's U.S. consumer card acquisition costs will rise within 2 quarters.",
+      "source": "North American Banking Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "RY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Royal Bank of Canada is TD's primary domestic Big Six competitor across Canadian personal and commercial banking, wealth management, and wholesale capital markets.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If RY gains Canadian retail mortgage or wealth management market share following its HSBC Canada integration, then TD's Canadian P&C net interest margin and fee growth will trail RY over the next 2-4 quarters.",
+      "source": "TD Bank Group FY2025/FY2026 Form 40-F & Canadian Big Six Comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BMO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of Montreal competes directly with TD in both Canadian domestic banking and U.S. retail/commercial banking following BMO's U.S. expansion.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If BMO accelerates U.S. commercial loan growth while TD is capped at ~$434B in U.S. assets, then BMO will outgrow TD in U.S. commercial banking balances over the next 4 quarters.",
+      "source": "TD Bank Group Form 40-F & North American Peer Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BNS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of Nova Scotia (Scotiabank) is a core Canadian Big Six competitor in domestic retail banking, mortgages, and commercial lending.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If BNS aggressively prices Canadian residential mortgages or high-yield deposits, then TD's Canadian Personal & Commercial Banking net interest margin will compress within 1-2 quarters.",
+      "source": "Canadian Big Six Banking Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CIBC is a direct Canadian Big Six competitor in everyday banking, mortgages, and wealth management, and also competes alongside TD as a co-issuer of Aeroplan credit cards.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If CIBC increases Aeroplan card sign-up incentives in Canada, then TD's Canadian credit card acquisition share will soften within 2 quarters.",
+      "source": "TD & CIBC Aeroplan / Canadian Retail Banking Disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a diversified North American bank with C$2.1T in assets and 28.3 million clients (FY2026 Form 40-F), TD has no single commercial customer representing >10% of consolidated revenue; however, it has meaningful programmatic concentration in key U.S. partnerships—notably the Target Circle Card co-brand program and the Charles Schwab Insured Deposit Account (IDA) sweep relationship (US$60B floor)—as well as heavy operational concentration in Microsoft Azure for enterprise cloud infrastructure.",
+  "key_risks": [
+    "U.S. regulatory asset cap (~$434B) and multi-year BSA/AML remediation execution risk under independent monitor oversight following late-2024 consent orders.",
+    "Balance sheet and earnings drag from shrinking or divesting U.S. loan portfolios (such as the ~$9B jumbo mortgage sale) to remain below the U.S. asset ceiling.",
+    "Third-party cloud, cybersecurity, and supply-chain concentration risk tied to primary cloud and AI infrastructure vendors (notably Microsoft Azure and Google Cloud).",
+    "Macroeconomic, interest rate, and credit quality sensitivity across Canadian residential mortgages and North American commercial lending portfolios."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:49:47",
+    "seconds": 67
+  }
+}

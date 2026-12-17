@@ -1,0 +1,228 @@
+{
+  "ticker": "KMTUY",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Caterpillar is Komatsu's primary global rival across construction, mining, and utility equipment, competing head-to-head in autonomous mining (Cat MineStar vs. FrontRunner) and decarbonization.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Caterpillar aggressively discounts ultra-class mining trucks or accelerates MineStar autonomous fleet wins in North America or Latin America, then Komatsu's mining equipment market share and operating margins will contract within 2-4 quarters.",
+      "source": "KHL Yellow Table / TradingView & Steer.no industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Deere & Company competes with Komatsu globally in construction and earthmoving machinery, particularly in North American infrastructure and general construction markets.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Deere increases North American construction equipment dealer incentives during a U.S. infrastructure spending slowdown, then Komatsu's North American construction equipment order growth will decelerate within 2 quarters.",
+      "source": "KHL Yellow Table / Wayland Holding global construction equipment rankings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HTHIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hitachi, Ltd.'s affiliate Hitachi Construction Machinery is a top-tier global competitor to Komatsu in hydraulic excavators, mining machinery, and zero-emission fleet development.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Hitachi Construction Machinery completes its brand transition and expands autonomous haulage deployments in Oceania or Asia, then Komatsu will face increased pricing pressure on excavator and mining tenders within 3-4 quarters.",
+      "source": "Wayland Holding / Steer.no industry analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Cummins supplies high-horsepower diesel engines (such as QSK60 engines for ultra-class haul trucks) and signed a 2025 MOU with Komatsu to co-develop hybrid powertrains for surface mining haulage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cummins experiences production bottlenecks or cost inflation in heavy-duty mining engine components, then Komatsu's ultra-class haul truck delivery lead times will lengthen and mining segment margins will tighten within 1-2 quarters.",
+      "source": "Cummins press release & MOU announcement (2025), https://www.cummins.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASML",
+      "direction": "competes_with",
+      "type": "equipment",
+      "what": "Komatsu subsidiary Gigaphoton (a JV with Ushio) competes in a global duopoly with ASML's wholly owned subsidiary Cymer in DUV (KrF and ArF) excimer laser light sources for semiconductor lithography.",
+      "revenue_exposure": "~1.7% of KMTUY total net sales (Gigaphoton FY2025 sales of ¥69.6B out of ¥4,132.8B; ASML/Cymer overlap unknown)",
+      "strength": "moderate",
+      "hypothesis": "If ASML's Cymer captures higher DUV light-source share at leading-edge logic and memory fabs or accelerates EUV transitions away from DUV, then Gigaphoton's ¥87.7B FY2026 sales growth target will fall short within 2-4 quarters.",
+      "source": "Komatsu / Gigaphoton FY2025-FY2026 financial disclosures & EE Times / SemiEngineering (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Komatsu subsidiary Gigaphoton supplies DUV excimer laser light sources and pay-per-pulse maintenance services integrated into lithography scanners operated by leading foundries including TSMC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC increases DUV wafer starts or scales 2nm and advanced packaging capacity utilization, then Gigaphoton's recurring laser maintenance and light-source revenue will grow within 1-2 quarters.",
+      "source": "Komatsu Industrial Machinery / Gigaphoton disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Komatsu partners with NVIDIA on edge-AI (Jetson) and GPU infrastructure to power situational awareness, drone mapping, and safety solutions for its Smart Construction platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA delays next-generation Jetson edge-AI module availability or raises pricing, then Komatsu's rollout of AI-enabled Smart Construction hardware retrofits will slow within 2 quarters.",
+      "source": "Komatsu & NVIDIA Smart Construction partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Komatsu anchors its KOMTRAX equipment telemetry data infrastructure and operational analytics workloads on Microsoft Azure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft raises Azure enterprise cloud pricing or experiences regional data center outages, then Komatsu's digital services operating costs will rise or KOMTRAX telemetry latency will increase within 1-2 quarters.",
+      "source": "Microsoft & TimeXtender case studies on Komatsu (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Komatsu utilizes Amazon Web Services (AWS) alongside Microsoft Azure in a multi-cloud architecture for enterprise SAP workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Komatsu consolidates more enterprise SAP workloads onto AWS, then its multi-cloud migration and IT operating expenses will rise temporarily over 2-4 quarters before stabilizing.",
+      "source": "Protera enterprise cloud case study on Komatsu (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Komatsu uses SAP enterprise resource planning software across its global manufacturing and supply-chain operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP mandates higher cloud ERP licensing fees during Komatsu's ongoing digital transformation, then Komatsu's SG&A IT overhead will increase within 2-4 quarters.",
+      "source": "Protera enterprise cloud case study on Komatsu (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TRMB",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Komatsu's Smart Construction and KomConnect platforms integrate via APIs with Trimble Connect to support mixed-brand fleet interoperability on construction sites.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Trimble restricts API interoperability with KomConnect in favor of competing OEMs, then Komatsu's mixed-fleet Smart Construction adoption among North American contractors will decelerate within 2-3 quarters.",
+      "source": "Trade Earthmovers / Komatsu Smart Construction disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Komatsu and General Motors are co-developing a hydrogen fuel-cell power module using GM Hydrotec technology for Komatsu's 930E 320-ton electric-drive mining haul truck.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM scales back or delays Hydrotec fuel-cell commercialization milestones, then Komatsu's zero-emission hydrogen 930E mining truck commercial launch will be delayed by 2-4 quarters.",
+      "source": "General Motors & SAE International press releases (2024-2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Komatsu collaborates with Toyota on hydrogen fuel-cell systems for medium-sized hydraulic excavators and on Autonomous Light Vehicles (ALVs) integrated with Komatsu's Autonomous Haulage System.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota accelerates commercial delivery of hydrogen fuel-cell modules and ALV hardware for mine sites, then Komatsu's AHS fleet productivity and zero-emission excavator orders will increase within 3-4 quarters.",
+      "source": "Komatsu corporate news releases (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HMC",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Komatsu and Honda co-develop electric micro-excavators (PC01E-1 and PC05E-1) powered by Honda's swappable Mobile Power Pack e: batteries and eGX electrified power units.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda's Mobile Power Pack e: battery-sharing network achieves wider adoption at Japanese urban construction sites, then Komatsu's electric micro-excavator unit sales will expand within 2-4 quarters.",
+      "source": "Komatsu & Heavy Equipment Guide reports (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBNY",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Komatsu Mining partners with ABB (via ABB's eMine and FastCharge solutions) to develop and test high-power automated electric charging systems for heavy mining trucks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABB's eMine FastCharge infrastructure fails to meet uptime targets at pilot mine sites, then Komatsu's battery-electric haul truck adoption will shift toward diesel-hybrid or trolley alternatives within 2-4 quarters.",
+      "source": "Sustainability Magazine & ABB/Komatsu eMine disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VLVLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AB Volvo's Volvo Construction Equipment division is a major global competitor to Komatsu in construction machinery, quarry haulage, and electric equipment.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Volvo CE captures European or North American electric construction equipment market share faster than Komatsu, then Komatsu's European construction sales growth will lag peers within 2-4 quarters.",
+      "source": "KHL Yellow Table / Wayland Holding industry rankings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HTCMY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hitachi Construction Machinery is a direct top-10 global rival to Komatsu in hydraulic excavators, mining trucks, and autonomous haulage.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Hitachi Construction Machinery increases capital expenditure on autonomous mining software following its corporate restructuring, then Komatsu's FrontRunner win rate in Australia and Latin America will face margin pressure within 3-4 quarters.",
+      "source": "KHL Yellow Table / Steer.no industry analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KUBTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kubota competes with Komatsu in compact construction equipment, particularly mini excavators and compact track loaders for urban and residential jobsites.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Kubota expands compact track loader capacity in North America during a residential construction rebound, then Komatsu's compact utility equipment market share will face headwinds within 2-3 quarters.",
+      "source": "Construction Equipment industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NINOY",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Komatsu subsidiary Gigaphoton supplies merchant DUV excimer laser light sources integrated into Nikon's DUV lithography scanners.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Nikon loses additional DUV scanner market share to ASML or Canon, then Gigaphoton's merchant light-source shipments to Nikon will decline within 2-4 quarters.",
+      "source": "Komatsu / Gigaphoton & Semiconductor industry reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Komatsu sells construction, mining, and utility equipment through a global network of independent dealers and direct mining accounts, with industrial machinery (including Gigaphoton) sold to automotive and semiconductor OEMs/fabs; no single customer accounts for 10% or more of consolidated net sales (¥4,132.8B in FY2025 ended March 31, 2026).",
+  "key_risks": [
+    "U.S. tariff and trade barrier headwinds (including Section 232 steel/aluminum tariffs), which caused an estimated ¥81.6B negative operating impact in FY2025 and compressed operating margins by 2.3 percentage points to 13.7%.",
+    "Raw material and component cost inflation alongside regional supply-chain and transport bottlenecks.",
+    "Cyclicality and regional divergence in construction and mining capex, including order contractions in the Middle East and soft domestic demand in Japan.",
+    "Intense global competition from Caterpillar, Hitachi Construction Machinery, Volvo CE, Deere, and Chinese OEMs (Sany, XCMG) across pricing, autonomous mining systems, and fleet decarbonization.",
+    "Execution risk in transitioning heavy mining and construction fleets to software-defined vehicles and alternative powertrains (hybrid, battery-electric, and hydrogen fuel cells)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:55:41",
+    "seconds": 67
+  }
+}

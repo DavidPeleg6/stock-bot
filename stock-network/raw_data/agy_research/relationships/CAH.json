@@ -1,0 +1,195 @@
+{
+  "ticker": "CAH",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Primary wholesale pharmaceutical distribution of brand, generic, and specialty drugs to CVS retail pharmacies and mail-order facilities, extended via a binding LOI through June 30, 2032.",
+      "revenue_exposure": "28% of CAH revenue (FY2026 Form 10-K; 30% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If CVS Health experiences a 5% or greater decline in retail prescription volume or shifts specialty volume to self-distribution, then CAH's Pharmaceutical and Specialty Solutions segment revenue growth will decelerate by at least 150 bps within 2 quarters.",
+      "source": "Cardinal Health FY2026 Form 10-K (ended June 30, 2026) and Cardinal Health Press Release (Oct 1, 2026, cardinalhealth.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct national rival in the Big Three U.S. pharmaceutical wholesale oligopoly and medical-surgical distribution, competing on pricing, specialty scale, and pharmacy/health-system contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If McKesson wins a major national retail pharmacy or health-system GPO contract away from Cardinal Health, then CAH's Pharmaceutical segment volume growth will underperform MCK's U.S. Pharmaceutical segment by at least 200 bps within 4 quarters.",
+      "source": "Cardinal Health FY2026 Form 10-K (ended June 30, 2026) and SEC Form 10-K competitive disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct national rival in U.S. pharmaceutical and specialty drug wholesaling, manufacturer services, and oncology practice management networks.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cencora gains share in U.S. specialty oncology distribution through MSO acquisitions, then CAH's specialty pharmaceutical revenue growth will lag COR's U.S. Healthcare Solutions segment within 4 quarters.",
+      "source": "Cardinal Health FY2026 Form 10-K (ended June 30, 2026) and SEC Form 10-K competitive disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Wholesale procurement and U.S. distribution of Gilead's antiviral, HIV (e.g., Biktarvy), and oncology therapies to retail and institutional healthcare providers.",
+      "revenue_exposure": "29% of GILD gross product sales (Gilead 2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Gilead's U.S. HIV or oncology product sales fall by 10% or more due to generic entry or demand shifts, then CAH's Pharmaceutical segment brand-drug distribution revenue will face a measurable headwind within 2 quarters.",
+      "source": "Gilead Sciences 2025 Form 10-K (sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Wholesale procurement and distribution of AbbVie's immunology (e.g., Skyrizi, Rinvoq) and oncology pharmaceuticals across the U.S., where CAH is one of three wholesalers handling substantially all U.S. sales.",
+      "revenue_exposure": "unknown (ABBV 10-K states top 3 wholesalers handle substantially all U.S. sales, with no single wholesaler >43% of U.S. gross revenue)",
+      "strength": "strong",
+      "hypothesis": "If AbbVie modifies its wholesaler distribution service fees in response to Medicare Drug Price Negotiation Program pricing changes, then CAH's Pharmaceutical segment gross margin rate will shift within 2 quarters.",
+      "source": "AbbVie Form 10-K (abbvie.com) and FirstWord Pharma / Cardinal Health FY2026 updates",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Wholesale procurement and cold-chain distribution of Eli Lilly's brand and specialty drugs, including high-volume GLP-1 therapies (Mounjaro, Zepbound).",
+      "revenue_exposure": "unknown (LLY 10-K notes top 3 wholesalers each account for 16%-24% of consolidated revenue)",
+      "strength": "strong",
+      "hypothesis": "If Eli Lilly shifts a greater share of Zepbound or Mounjaro volume to its LillyDirect direct-to-patient channel, then CAH's Pharmaceutical segment top-line revenue growth will moderate within 2 to 3 quarters.",
+      "source": "Eli Lilly Form 10-K (sec.gov) and Cardinal Health FY2026 earnings commentary (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Wholesale procurement and cold-chain distribution of Novo Nordisk's GLP-1 diabetes and obesity medications (Ozempic, Wegovy) to U.S. pharmacies and health systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Novo Nordisk's U.S. GLP-1 supply volumes or pricing face sharp reductions from IRA negotiations or compounding competition, then CAH's Pharmaceutical segment revenue growth will slow within 2 quarters.",
+      "source": "Cardinal Health FY2025-FY2026 Pharmaceutical segment disclosures and industry supply-chain reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Enterprise cloud infrastructure (Google Cloud Large Memory Bare Metal Solution and BigQuery) hosting CAH's consolidated SAP S/4HANA pharmaceutical ERP and data warehouse.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health experiences a major migration delay or service disruption on Google Cloud Bare Metal Solution, then CAH's pharmaceutical order-to-cash fulfillment or SG&A technology costs will show adverse variance within 2 quarters.",
+      "source": "Google Cloud Customer Case Study & Transformation Updates (google.com, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise resource planning software (SAP S/4HANA) unifying Cardinal Health's pharmaceutical segment operations, inventory, and finance automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health completes additional pharmaceutical distribution center cutovers to SAP S/4HANA without disruption, then CAH's Pharmaceutical segment operating expense ratio will improve within 4 quarters.",
+      "source": "Google Cloud / Cardinal Health SAP S/4HANA Modernization Case Study (google.com, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Clinically integrated hospital supply-chain analytics platform built on Palantir Foundry, combining clinical diagnosis data with CAH pharmaceutical purchasing data to manage drug shortages.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If health-system adoption of the CAH-Palantir Foundry supply-chain tool accelerates across major hospital networks, then CAH's hospital pharmaceutical retention and specialty pull-through will improve over 4 quarters.",
+      "source": "Cardinal Health Press Release (cardinalhealth.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes at the margin in direct-to-consumer mail-order pharmacy (Amazon Pharmacy) and non-acute basic medical supplies, though lacking CAH's institutional cold-chain hospital network.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Amazon Pharmacy captures significant U.S. retail prescription share from traditional brick-and-mortar pharmacy chains supplied by CAH, then CAH's retail pharmacy distribution volumes will face downward pressure within 4 to 8 quarters.",
+      "source": "Industry pharmacy distribution analysis (Healthcare Dive / Supermarket News, 2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate: wholesale procurement and distribution of Pfizer's brand, vaccine, and specialty pharmaceutical portfolio across U.S. healthcare channels.",
+      "revenue_exposure": "13% of PFE total revenue (Pfizer Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Pfizer experiences a 10% or greater decline in U.S. product revenue or alters wholesaler fee structures, then CAH's Pharmaceutical segment distribution volume and fee-for-service revenue will be impacted within 2 quarters.",
+      "source": "Pfizer Form 10-K customer concentration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate: wholesale procurement and distribution of Amgen's biologics and specialty pharmaceuticals, with CAH among the top three wholesalers handling 77% of AMGN worldwide gross revenue.",
+      "revenue_exposure": ">10% of AMGN total revenue (Amgen Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Amgen's U.S. biosimilar or oncology product volumes decline materially or shift to direct distribution, then CAH's specialty pharmaceutical distribution growth will decelerate within 2 quarters.",
+      "source": "Amgen Form 10-K customer concentration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate: wholesale procurement and distribution of Merck's oncology (e.g., Keytruda), vaccine, and hospital specialty pharmaceuticals in the U.S.",
+      "revenue_exposure": "unknown (CAH represented 13% of MRK total accounts receivable in FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Merck's U.S. Keytruda or vaccine distribution volumes experience supply disruption or channel shifts, then CAH's Pharmaceutical segment specialty revenue will show measurable variance within 2 quarters.",
+      "source": "Merck & Co. FY2025 Form 10-K (ended Dec 31, 2025, merck.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: direct publicly traded competitor to CAH's Global Medical Products and Distribution (GMPD) segment in hospital and home-health medical-surgical supplies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Owens & Minor wins major hospital GPO medical-surgical contracts or expands home-health market share, then CAH's GMPD segment revenue growth and margin recovery will slow within 4 quarters.",
+      "source": "Medical-surgical distribution industry competitive analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HSIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: direct publicly traded competitor to CAH in non-acute medical-surgical supply distribution to physician offices and outpatient clinics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Henry Schein expands its non-acute medical distribution share through outpatient clinic consolidation, then CAH's alternate-site medical distribution growth will face pricing and share pressure within 4 quarters.",
+      "source": "Medical-surgical distribution industry competitive analysis (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "CVS Health is Cardinal Health's largest customer and only >=10% revenue customer in FY2026, accounting for 28% of CAH's $254.2B FY2026 revenue (down from 30% in FY2025) and 22% of gross trade receivables as of June 30, 2026. CAH signed a binding LOI on October 1, 2026 to extend its CVS Health pharmaceutical distribution agreement through June 30, 2032. CAH's five largest customers combined accounted for 43% of FY2026 revenue, and its two largest GPOs (Vizient and Premier) accounted for 29% of FY2026 revenue; OptumRx (previously 17% of FY2024 revenue) dropped below 10% after its contract expired in June 2024.",
+  "key_risks": [
+    "Customer concentration: CVS Health represents 28% of FY2026 revenue and 22% of gross trade receivables, creating structural sensitivity to CVS prescription volume trends and future renewal pricing despite the 2032 extension LOI.",
+    "Supplier concentration and disintermediation: Top five suppliers account for 37% of CAH revenue (largest single supplier ~9%); manufacturer direct-to-patient (DTP) channels (e.g., LillyDirect) and IRA Medicare drug price negotiation fee resets could pressure wholesale economics.",
+    "GLP-1 margin dilution: Surging distribution volumes of branded GLP-1 therapies (Eli Lilly, Novo Nordisk) inflate top-line revenue while carrying lower gross margins and higher cold-chain logistics costs.",
+    "Intense oligopolistic and medical-segment competition: Fierce contract and pricing competition against McKesson and Cencora in pharmaceutical/specialty distribution, alongside Owens & Minor and Henry Schein in medical-surgical supplies.",
+    "Enterprise IT modernization execution: Ongoing consolidation of legacy pharmaceutical ERP systems onto SAP S/4HANA and Google Cloud carries multi-year operational and cutover execution risk."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:49:08",
+    "seconds": 101
+  }
+}

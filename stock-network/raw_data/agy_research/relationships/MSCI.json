@@ -1,0 +1,161 @@
+{
+  "ticker": "MSCI",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "BlackRock licenses MSCI equity indexes for its iShares ETF suite under a Master Index License Agreement extended in January 2026 through March 31, 2035.",
+      "revenue_exposure": "10.8% of MSCI consolidated operating revenues and 18.7% of MSCI Index segment operating revenues (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If BlackRock iShares MSCI-linked ETF assets under management decline by 15% over a sustained market drawdown, then MSCI Index segment asset-based fee revenue will fall by at least 2.5% within two quarters.",
+      "source": "MSCI Inc. FY2025 Form 10-K (filed Feb 6, 2026, sec.gov); MSCI-BlackRock Master Index License Agreement Amendment (Jan 27, 2026, sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "S&P Global (via S&P Dow Jones Indices) is MSCI's primary global equity index rival while also jointly owning and maintaining the Global Industry Classification Standard (GICS) with MSCI.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If S&P Dow Jones Indices undercuts MSCI's institutional benchmark licensing fees by 10% on global equity mandates, then MSCI's Index segment net new recurring subscription sales growth will decelerate within four quarters.",
+      "source": "MSCI Inc. FY2025 Form 10-K (sec.gov); MSCI & S&P DJI GICS 2026 Consultation / 2028 Roadmap Announcement (late 2026, msci.com / spglobal.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud powers MSCI's Vertex AI, BigQuery, and Earth Engine climate/risk analytics and integrated MSCI data into Gemini Enterprise for Financial Services via an MCP Connector in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud's Gemini Enterprise for Financial Services achieves broad institutional adoption among asset managers, then MSCI's Analytics and Sustainability & Climate subscription retention rates will improve within four quarters.",
+      "source": "MSCI press release on Google Cloud Gemini Enterprise MCP Connector (Aug 2026, msci.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as the foundational cloud infrastructure for MSCI ONE, hosting MSCI's core index, analytics, ESG, and real estate risk solutions using Azure Cosmos DB and Azure Data Lake.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure raises enterprise cloud compute and data storage pricing by 10%, then MSCI's cost of revenues and technology operating expenses will increase measurably within two quarters.",
+      "source": "MSCI ONE on Microsoft Azure documentation & alliance disclosures (msci.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "MSCI distributes equity factor models, private capital indexes, and real estate intelligence on the Snowflake Marketplace and integrates with Snowflake Cortex AI and managed MCP servers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional data consumption via Snowflake Cortex AI and MCP servers accelerates, then MSCI's multi-asset and private capital data feed sales will grow faster than legacy terminal feeds within four quarters.",
+      "source": "Snowflake Marketplace & Cortex AI MCP integration disclosures (snowflake.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "UBS partnered with MSCI in July 2026 as an early adopter and Unified Global Alternatives collaborator to build and standardize MSCI's AI-powered private markets data and analytics platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS integrates MSCI's private markets platform across its global wealth and alternatives workflows, then MSCI's Private Assets segment net new sales will accelerate within four quarters.",
+      "source": "MSCI & UBS Strategic Partnership Announcement (Jul 2026, msci.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Goldman Sachs Asset Management licenses the MSCI World Private Equity Return Tracker Index to power its liquid private-equity tracker ETFs (GTPE in the US and GSPE UCITS).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs's GTPE and GSPE ETFs gather over $5 billion in combined AUM, then MSCI's private-asset-linked index licensing revenues will expand within four quarters.",
+      "source": "Goldman Sachs Asset Management ETF Launch Disclosures (late 2025–Jan 2026, gs.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Charles Schwab Investment Management utilizes MSCI benchmarks and the jointly owned MSCI/S&P GICS framework across its equity ETFs and capital market expectations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Charles Schwab shifts international equity ETFs away from MSCI-affiliated benchmarks toward proprietary or rival indexes, then MSCI's non-BlackRock asset-based fee growth will soften within four quarters.",
+      "source": "Charles Schwab Asset Management ETF & Capital Market Disclosures (2025–2026, schwabassetmanagement.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Moody's partnered with MSCI in April 2025 to integrate Moody's EDF-X credit risk models into MSCI's Private i ecosystem for independent private credit risk assessments (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If institutional demand for standardized private credit default modeling surges, then joint MSCI-Moody's private credit analytics subscriptions will boost MSCI Private Assets revenue growth within four quarters.",
+      "source": "MSCI & Moody's Strategic Partnership Announcement (Apr 2025, moodys.com / msci.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Intercontinental Exchange licenses MSCI equity indexes for global futures trading (dominant share of MSCI futures volume) and via NYSE as the U.S. listing venue for MSCI index options starting early 2026 (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If trading volume in ICE MSCI futures and NYSE MSCI index options rises 20% year-over-year, then MSCI's Index segment derivatives-linked licensing fees will increase within two quarters.",
+      "source": "ICE & NYSE-MSCI Index Options & Futures Licensing Announcements (2025–2026, ice.com / theice.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "State Street Global Advisors licenses MSCI global equity and thematic benchmarks for its SPDR ETF lineup, including the late-2025 launch of the SPDR MSCI Resilient Future UCITS ETF (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If State Street expands its SPDR UCITS and thematic ETF suite linked to MSCI indexes, then MSCI's European and thematic asset-based licensing fees will rise within four quarters.",
+      "source": "State Street Global Advisors SPDR ETF Disclosures (2025–2026, ssga.com / justetf.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LNSTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "London Stock Exchange Group (via FTSE Russell and LSEG Workspace) is a top global rival to MSCI in equity indexing, ESG data, and private market analytics (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LSEG's integration of Nasdaq eVestment private markets data into LSEG Workspace wins major institutional allocator mandates, then MSCI will face heightened pricing and win-rate pressure in Private Assets within four quarters.",
+      "source": "LSEG & Nasdaq Private Markets Partnership Disclosures (late 2025–2026, lseg.com / nasdaq.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FDS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "FactSet competes with MSCI in institutional portfolio analytics and multi-asset data workflows, expanding private markets coverage in 2026 via Nasdaq Private Market and Hamilton Lane (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FactSet's embedded Hamilton Lane and Nasdaq Private Market integrations capture institutional allocator desktop share, then MSCI Analytics and Private Assets seat expansion will slow within four quarters.",
+      "source": "FactSet & Hamilton Lane / Nasdaq Private Market Announcements (Oct–Nov 2026, factset.com)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "BlackRock is MSCI's single largest client organization, accounting for 10.8% of MSCI's consolidated operating revenues and 18.7% of Index segment operating revenues in FY2025 (up from 10.2% in FY2024 and 9.8% in FY2023). On January 27, 2026, MSCI and BlackRock Fund Advisors amended and extended their Master Index License Agreement for iShares ETFs through March 31, 2035, with updated AUM- and expense-ratio-aligned fee structures effective January 1, 2026 and January 1, 2027.",
+  "key_risks": [
+    "High revenue concentration with BlackRock (10.8% of consolidated FY2025 revenue), exposing MSCI to iShares ETF AUM outflows, fee compression, or potential shifts toward proprietary or rival benchmarks.",
+    "Intense competition across indexing, ESG/climate, and private markets data from S&P Global (SPGI), LSEG/FTSE Russell (LNSTY), Bloomberg, and FactSet (FDS), particularly as rivals bundle private-market datasets.",
+    "Heavy reliance on third-party data suppliers, financial exchanges (such as ICE/NYSE), and hyperscale cloud providers (Microsoft Azure and Google Cloud) where pricing increases, service disruptions, or cybersecurity incidents could impair product delivery.",
+    "Ongoing fee compression in passive asset management and ETFs, which can pressure asset-based index licensing rates."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:52:40",
+    "seconds": 76
+  }
+}

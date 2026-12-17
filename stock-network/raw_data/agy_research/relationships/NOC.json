@@ -1,0 +1,228 @@
+{
+  "ticker": "NOC",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Northrop Grumman supplies F-35 center fuselages, APG-81/APG-85 radar components, CNI avionics, PAC-3 MSE solid rocket motors, and THAAD structural/thermal components to Lockheed Martin.",
+      "revenue_exposure": "unknown (not broken out in NOC FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Lockheed Martin faces a 15%+ cut or production halt in F-35 or PAC-3 MSE deliveries, then Northrop Grumman Aeronautics Systems and Defense Systems revenue growth will decelerate measurably within 2-4 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K (Jan 27, 2026); DoD APG-85 Lot 7 award (Sep 2026); NOC PAC-3 MSE $3B framework announcement (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lockheed Martin is explicitly named in Northrop Grumman's FY2025 Form 10-K as a primary competitor across aeronautics, missile defense, and space systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lockheed Martin wins a major contested DoD prime contract in missile defense or space tracking over Northrop Grumman, then Northrop Grumman's funded backlog growth will lag peer defense primes within 2 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K, Competitive Conditions (filed Jan 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "RTX's Pratt & Whitney supplies propulsion engines and Collins Aerospace supplies avionics/subsystems for Northrop Grumman's flagship B-21 Raider stealth bomber.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Pratt & Whitney experiences engine delivery delays or cost overruns on B-21 Raider LRIP lots, then Northrop Grumman will face B-21 schedule slippage or additional LRIP loss provisions within 2 quarters.",
+      "source": "Air & Space Forces Magazine / Aerospace Global News B-21 supplier reporting (2025-2026); Northrop Grumman FY2025 Form 10-K (Jan 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RTX Corporation is explicitly named in Northrop Grumman's FY2025 Form 10-K as a primary competitor across defense electronics, sensors, and missile defense.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RTX captures greater DoD share in next-generation airborne radar or hypersonic interceptors, then Northrop Grumman Mission Systems operating margins or win rates will compress within 4 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K, Competitive Conditions (filed Jan 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Boeing is named a primary competitor in NOC's FY2025 Form 10-K and defeated Northrop Grumman in October 2026 to win the U.S. Navy's F/A-XX next-generation stealth fighter contract.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Boeing successfully executes F/A-XX development milestones on schedule, then Northrop Grumman's long-term tactical aircraft backlog share will remain constrained relative to Boeing over the next 4-8 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K (Jan 27, 2026); AviationPros F/A-XX award report (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "Northrop Grumman manufactured structural fuselage components for Boeing's F/A-18E/F Super Hornet (completing its final production lot in 2025), while Boeing-integrated Spirit AeroSystems supplies B-21 airframe structures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spirit AeroSystems faces composite airframe bottlenecks during Boeing's re-integration, then Northrop Grumman's B-21 LRIP ramp rate will slow within 2-3 quarters.",
+      "source": "Air Data News F/A-18 wind-down report (2025); Air & Space Forces B-21 supplier reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "L3Harris is named a primary competitor in NOC's FY2025 Form 10-K, competing directly on Space Development Agency Tracking Layer satellites, SiAW missiles, and electronic warfare systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If L3Harris secures a larger share of future SDA Tracking Layer or international F-16 EW upgrades, then Northrop Grumman Space Systems and Mission Systems bookings will face headwinds within 2-4 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K (Jan 27, 2026); SpaceNexus / AFCEA SDA reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Northrop Grumman issues subcontracts to L3Harris for wireless communications/broadcasting equipment and relies on L3Harris's Aerojet Rocketdyne unit within the missile propulsion supply chain.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If L3Harris encounters solid rocket motor or tactical radio delivery bottlenecks, then Northrop Grumman's munition and C4ISR integration schedules will slip within 2 quarters.",
+      "source": "HigherGov subcontract data (mid-2026); DoD industrial base reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "BAE Systems serves as a Tier 1 supplier on Northrop Grumman's B-21 Raider program, providing critical electronic systems and structural subassemblies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BAE Systems experiences supply disruptions in its B-21 electronic subassembly lines, then Northrop Grumman's B-21 Raider LRIP delivery cadence will be delayed within 2 quarters.",
+      "source": "Air & Space Forces Magazine / Aerospace Global News B-21 supplier reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Northrop Grumman became the first defense contractor to operationalize and deploy classified workloads on AWS Secret Cloud for Industry (ASCI) upon its June 2026 launch.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS ASCI experiences security accreditation delays or service outages, then Northrop Grumman's classified digital engineering and software deployment timelines will slip within 1-2 quarters.",
+      "source": "MeriTalk / ChannelDive AWS ASCI launch coverage (Jun 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Northrop Grumman serves as a key industrial partner and subcontractor to prime contractor Palantir on the U.S. Army's TITAN AI-defined tactical ground station program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the U.S. Army reduces or delays TITAN full-rate production orders, then Northrop Grumman's tactical intelligence ground-station subcontract revenue will decline within 2-4 quarters.",
+      "source": "Palantir / GovConWire / Tectonic Defense TITAN program reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Northrop Grumman deploys NVIDIA GPUs (including RTX PRO Blackwell Server Edition and H100/L40S accelerators) and NVIDIA AI Enterprise/NIM software to power its internal defense AI factory.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA faces export or supply allocation constraints on enterprise server GPUs, then Northrop Grumman's internal AI model training and automated software engineering cycles will slow within 2 quarters.",
+      "source": "Future Tech Enterprise / Red Hat / TechTarget AI factory deployment reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Northrop Grumman utilizes Dell PowerEdge servers as the compute hardware foundation for its on-premises enterprise AI factory deployed via Future Tech Enterprise.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell experiences server lead-time extensions for high-density GPU configurations, then Northrop Grumman's on-premises classified AI infrastructure expansion will be delayed within 1-2 quarters.",
+      "source": "Future Tech Enterprise / Dell AI Factory reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Northrop Grumman runs Red Hat OpenShift and OpenShift AI (IBM subsidiary) as the container orchestration and MLOps layer across its hybrid and disconnected AI environments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Red Hat OpenShift AI fails to maintain DoD disconnected-environment compliance certifications, then Northrop Grumman will face software re-platforming costs within 2-4 quarters.",
+      "source": "Red Hat / Future Tech Enterprise deployment reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSEM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Tower Semiconductor supplies specialized analog semiconductor technologies used in Northrop Grumman's weapons, aircraft, missile defense, and space systems, winning a 2025 Supplier Excellence Award.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tower Semiconductor suffers fab capacity constraints or yield drops on defense-grade analog processes, then Northrop Grumman Mission Systems RF/sensor production will face lead-time extensions within 2-3 quarters.",
+      "source": "Tower Semiconductor press release, NOC 2025 Supplier Excellence Award (Mar 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Siemens Digital Industries Software provides digital engineering and manufacturing transformation software to Northrop Grumman, earning a 2025 Supplier Excellence Award.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens Digital Industries Software experiences major licensing or integration disruptions across NOC's digital thread, then Northrop Grumman's engineering cycle times on next-gen programs will lengthen within 2-4 quarters.",
+      "source": "Siemens / NOC 2025 Supplier Excellence Award announcements (Mar 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RKLB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Rocket Lab and Northrop Grumman compete directly in proliferated defense space constellations, each winning 18-satellite awards ($805M for RKLB vs. $764M for NOC) in the Dec 2025 SDA Tranche 3 Tracking Layer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rocket Lab undercuts legacy prime pricing on future SDA Tranche 4 satellite bus awards, then Northrop Grumman Space Systems' share of proliferated LEO defense contracts will decline within 3-4 quarters.",
+      "source": "SatNews / LA Times SDA Tranche 3 Tracking Layer award coverage (Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "General Dynamics (expansion candidate, outside tracked universe) is named a primary competitor in Northrop Grumman's FY2025 Form 10-K across defense, C4ISR, and mission systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If General Dynamics captures incremental DoD C4ISR or tactical networking modernization funding at NOC's expense, then Northrop Grumman Defense Systems organic growth will lag expectations within 2-4 quarters.",
+      "source": "Northrop Grumman FY2025 Form 10-K, Competitive Conditions (filed Jan 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QRVO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qorvo (expansion candidate, outside tracked universe) supplies high-performance RF and defense semiconductor components to Northrop Grumman, earning a 2026 Strategic Excellence Supplier Award.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qorvo encounters GaN/GaAs wafer supply bottlenecks, then Northrop Grumman's AESA radar and electronic warfare module deliveries will experience delays within 2-3 quarters.",
+      "source": "EverythingRF / NOC 2026 Supplier Excellence Awards announcement (May 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (Form 10-K filed Jan 27, 2026), Northrop Grumman derived 84% ($35.183B of $41.954B total sales) of its revenue from the U.S. Government (including prime contracts, subcontracts where the U.S. Government is the ultimate customer, and Foreign Military Sales), 14% ($5.990B) from international customers, and 2% ($781M) from other customers. Individual program revenues (e.g., B-21, Sentinel, F-35) are not broken out in the 10-K.",
+  "key_risks": [
+    "Extreme customer concentration with 84% of FY2025 revenue tied to the U.S. Government, exposing NOC to federal budget shifts, continuing resolutions, and DoD procurement reprioritization.",
+    "B-21 Raider profitability and fixed-price LRIP loss exposure (following $1.56B pre-tax loss in Q4 2023 and $477M additional loss in Q1 2025), sensitive to supplier negotiations and macroeconomic inflation.",
+    "LGM-35A Sentinel ICBM program cost overruns and restructuring risk after baseline estimates rose 139% to ~$185B following a Nunn-McCurdy breach review.",
+    "Expanded supply chain and subcontractor risk disclosed in the FY2025 10-K, specifically flagging supplier financial viability, skilled-labor availability, and delivery delays for specialized components and chemicals.",
+    "Intensifying competition from both traditional defense primes (LMT, RTX, BA, GD, LHX—e.g., losing F/A-XX to Boeing in Oct 2026) and non-traditional/new-entrant contractors in space and autonomous systems."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:47:27",
+    "seconds": 95
+  }
+}

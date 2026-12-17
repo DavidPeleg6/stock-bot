@@ -1,0 +1,228 @@
+{
+  "ticker": "MCK",
+  "as_of": "2026-12-17",
+  "relationships": [
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson serves as the primary pharmaceutical distributor for CVS Health across retail, specialty, mail-order, and legacy Target in-store pharmacy channels under a contract extended through June 2032.",
+      "revenue_exposure": "~24% of MCK consolidated revenue and ~21% of trade accounts receivable (FY2026 10-K, ended March 31, 2026)",
+      "strength": "critical",
+      "hypothesis": "If CVS Health shifts a material portion of its specialty or retail pharmacy volume to self-warehousing or a rival distributor at contract renewal, then McKesson's North American Pharmaceutical segment revenue will decline by at least 5% within 4 quarters.",
+      "source": "McKesson Corporation FY2026 Form 10-K (filed May 8, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "McKesson supplies pharmaceuticals to Walmart under multi-decade distribution agreements and co-operates the ClarusONE Sourcing Services joint venture for global generic drug procurement and domestic supply resilience.",
+      "revenue_exposure": "unknown (potentially one of MCK's 10%-11% top-three customers in FY2026 10-K, though unnamed)",
+      "strength": "critical",
+      "hypothesis": "If Walmart expands its ClarusONE domestic generic sourcing initiatives (such as the USAntibiotics amoxicillin partnership), then McKesson's generic pharmaceutical gross margin in North American Pharmaceutical will expand by at least 10 bps within 4 quarters.",
+      "source": "McKesson FY2026 Form 10-K (May 8, 2026) & USAntibiotics/ClarusONE Press Release (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson distributes pharmaceuticals for UnitedHealth Group's OptumRx PBM under a major contract that transitioned from Cardinal Health effective July 1, 2024 (expansion candidate outside tracked universe).",
+      "revenue_exposure": "unknown (likely part of MCK's 10%-11% #2/#3 customer tier in FY2026 10-K, unnamed)",
+      "strength": "critical",
+      "hypothesis": "If OptumRx experiences a 5% or greater volume contraction in mail-order or specialty pharmacy scripts, then McKesson's North American Pharmaceutical revenue growth will decelerate by at least 150 bps within 2 quarters.",
+      "source": "Endpoints News / Analyst Reports on OptumRx Transition (April 2024 - 2026) & McKesson FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cardinal Health is one of McKesson's two primary national rivals in the U.S. Big Three pharmaceutical and medical-surgical distribution oligopoly.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cardinal Health undercuts wholesale distribution fee pricing to win a top-10 retail or PBM contract from McKesson, then McKesson's North American Pharmaceutical operating margin will compress by at least 5 bps within 4 quarters.",
+      "source": "McKesson FY2026 Form 10-K (May 8, 2026) & Cardinal Health Form 10-K (2025/2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cencora (formerly AmerisourceBergen) is McKesson's largest direct national rival in U.S. pharmaceutical wholesale, specialty distribution, and oncology/biopharma services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Cencora gains market share in community oncology GPO or biosimilar distribution, then McKesson's Oncology & Multispecialty segment revenue growth will trail Cencora's U.S. Healthcare Solutions growth by at least 200 bps over 4 quarters.",
+      "source": "McKesson FY2026 Form 10-K (May 8, 2026) & Drug Channels / Industry Filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon Pharmacy and PillPack compete in digital retail prescription fulfillment, pressuring McKesson's independent community pharmacy network (Health Mart) and retail chain customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Pharmacy captures more than 5% of U.S. retail prescription volume, then McKesson's sales to independent community pharmacies will decline year-over-year within 6 quarters.",
+      "source": "McKesson ideaShare & Industry Reports on Amazon Pharmacy (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "McKesson purchases and distributes Pfizer's biopharmaceutical portfolio across U.S. retail, hospital, and specialty channels (expansion candidate outside tracked universe).",
+      "revenue_exposure": "25% of PFE total consolidated revenue in FY2025 (up from 23% in FY2024 and 16% in FY2023; Pfizer FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Pfizer shifts a major oncology or primary care product line to direct-to-patient distribution via federal TrumpRx/MFN channels bypassing traditional wholesalers, then McKesson's purchase consideration fees from Pfizer will decline within 4 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "McKesson purchases and distributes Gilead Sciences' virology, HIV, and oncology therapies across U.S. institutional and retail channels.",
+      "revenue_exposure": "24% of GILD total revenue in FY2025 (23% in FY2024; Gilead FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Gilead's U.S. HIV or oncology product sales fall by 10% due to pricing or generic competition, then McKesson's specialty distribution revenue from Gilead products will decline proportionally within 2 quarters.",
+      "source": "Gilead Sciences FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "McKesson is one of three primary U.S. wholesalers distributing Eli Lilly's cardiometabolic GLP-1 therapies (Mounjaro, Zepbound) and oncology/immunology drugs, driving McKesson's ~$53B FY2026 GLP-1 distribution category.",
+      "revenue_exposure": "significant share of LLY consolidated revenue (grouped with COR and CAH in LLY FY2025 10-K; no other customer >10%)",
+      "strength": "strong",
+      "hypothesis": "If Eli Lilly expands direct-to-consumer cash-pay fulfillment (LillyDirect) above 20% of Zepbound volume bypassing wholesale channels, then McKesson's GLP-1 distribution revenue growth will slow by at least 300 bps within 4 quarters.",
+      "source": "Eli Lilly FY2025 Form 10-K & McKesson Q4 FY2026 Earnings Call (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "McKesson distributes Novo Nordisk's GLP-1 therapies (Ozempic, Wegovy) across North American pharmacies and health systems, contributing to McKesson's ~$53B FY2026 GLP-1 revenue.",
+      "revenue_exposure": "unknown (NVO FY2025 Form 20-F does not disclose individual wholesaler percentages)",
+      "strength": "strong",
+      "hypothesis": "If Novo Nordisk implements steep U.S. MFN or cash-pay price cuts on Wegovy and Ozempic without commensurate volume gains, then McKesson's distribution fee dollars per GLP-1 unit will compress within 3 quarters.",
+      "source": "Novo Nordisk FY2025 Form 20-F (filed February 4, 2026) & McKesson FY2026 Earnings Calls (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "McKesson, alongside Cardinal Health and Cencora, distributes substantially all of AbbVie's U.S. pharmaceutical products including Skyrizi and Rinvoq.",
+      "revenue_exposure": "unknown (MCK, CAH, and COR together account for substantially all ABBV U.S. product sales; no single wholesaler >43% of U.S. gross revenue per ABBV 10-K)",
+      "strength": "strong",
+      "hypothesis": "If AbbVie's immunology portfolio (Skyrizi/Rinvoq) beats consensus U.S. volume growth by 5%+, then McKesson's North American Pharmaceutical specialty revenue will outperform guidance within 2 quarters.",
+      "source": "AbbVie Inc. Form 10-K (2025/2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apollo Global Management affiliates invested $1.25B in convertible preferred equity (closed June 1, 2026) for an ~13% minority stake in McKesson's Medical-Surgical Solutions (MMS) unit at a ~$13B valuation ahead of a planned MMS IPO.",
+      "revenue_exposure": "unknown (equity investment in MCK's ~$11.51B revenue MMS segment)",
+      "strength": "strong",
+      "hypothesis": "If credit market or equity IPO conditions deteriorate materially in 2026-2027, then McKesson will delay the Medical-Surgical Solutions IPO and incur higher preferred dividend/restructuring drag within 4 quarters.",
+      "source": "McKesson Press Release (April 2026 & June 1, 2026) & McKesson FY2026 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure hosts a major portion of McKesson's core enterprise IT footprint, including its global SAP ecosystem encompassing over 150 applications and 1,000+ servers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If a prolonged Microsoft Azure regional outage disrupts McKesson's SAP order-management workloads, then McKesson's distribution order fill rates will drop below its 99% SLA target within 1 quarter.",
+      "source": "Microsoft / Lemongrass Cloud Case Study & McKesson Technology Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides McKesson's core global ERP software ecosystem (150+ applications) running financial, inventory, and pharmaceutical supply-chain operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP ERP upgrade or migration issues delay McKesson's Medical-Surgical Solutions separation IT carve-out, then McKesson's corporate separation costs will exceed initial FY2027 estimates within 4 quarters.",
+      "source": "Microsoft / Lemongrass Cloud Case Study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud (GCP) serves as a strategic cloud provider in McKesson's multi-cloud architecture for application modernization, analytics, and cross-cloud disaster recovery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If McKesson accelerates AI-driven supply chain analytics workloads on Google Cloud, then its corporate technology operating expenses will grow faster than revenue over the next 4 quarters.",
+      "source": "Snowflake Multi-Cloud Case Study & Google Cloud Healthcare Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Snowflake Data Cloud powers McKesson's cross-cloud data replication between Azure and Google Cloud for business continuity and external transportation/partner data interoperability.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If McKesson expands cross-cloud Snowflake data sharing across its Oncology & Multispecialty network, then Snowflake consumption from healthcare logistics workloads will rise sequentially over 2 quarters.",
+      "source": "Snowflake Customer Case Study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce provides enterprise CRM, Lightning Web Components, and event-driven commercial workflow tools across McKesson's healthcare sales and biopharma services teams.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce increases Life Sciences Cloud enterprise licensing fees upon renewal, then McKesson's RxTS and corporate SG&A software expenses will increase within 4 quarters.",
+      "source": "McKesson Technology Job & Architecture Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Oracle provides enterprise database and back-end infrastructure supporting McKesson's supply-chain and healthcare data pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If McKesson migrates legacy Oracle database workloads to cloud-native alternatives during its MMS separation, then Oracle support spend at McKesson will decline within 6 quarters.",
+      "source": "McKesson Technology Job & Architecture Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Workday provides McKesson's internal enterprise human capital management (HCM) and workforce integration platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If McKesson completes the spin-off of its Medical-Surgical Solutions workforce, then McKesson's Workday seat count will decrease proportionally within 4 quarters.",
+      "source": "McKesson Careers / Technology Disclosures (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "In FY2026 (ended March 31, 2026), McKesson's top 10 customers (including GPOs) accounted for ~73% of consolidated revenues (~$403.43B total) and ~43% of trade accounts receivable. CVS Health alone represented ~24% of consolidated revenues and ~21% of trade accounts receivable, while the next two largest unnamed customers accounted for 11% and 10% of consolidated revenues. On the supply side, the top 10 suppliers represented ~71% of total purchases, with the largest single supplier at 11%.",
+  "key_risks": [
+    "Extreme customer concentration with CVS Health at ~24% of revenue and top 10 customers at ~73%, exposing MCK to contract renewal, pricing compression, or customer self-warehousing risk.",
+    "Manufacturer direct-to-patient/cash-pay channels (e.g., GLP-1 direct channels, TrumpRx/MFN pricing policies) potentially bypassing traditional wholesale distribution or altering RxTS prior-authorization economics.",
+    "Execution, tax, regulatory, and capital-structure risks around the planned separation and IPO of the Medical-Surgical Solutions (MMS) unit following Apollo's $1.25B convertible preferred equity investment.",
+    "Margin pressure in North American Pharmaceutical distribution from generic price deflation, 340B program changes, and fierce oligopolistic competition with Cencora (COR) and Cardinal Health (CAH).",
+    "Newly flagged FY2026 10-K AI and cybersecurity risks regarding unreliable AI outputs, data privacy, IP exposure, and IT dependency across multi-cloud SAP/Azure/GCP environments."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-17T00:48:52",
+    "seconds": 112
+  }
+}
