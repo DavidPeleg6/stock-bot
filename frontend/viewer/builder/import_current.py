@@ -6521,6 +6521,303 @@ def create_step31_views(cur):
     """)
 
 
+# --- DB-DEPTH step 32: universe-grain decision page (§9 item 2 / §8) ---
+def create_step32_views(cur):
+    """DB-DEPTH step 32: DESCRIPTIVE per-ticker decision page at the FULL live
+    universe grain (§9 item 2 'Import live current.json fully; viewer must
+    answer from DB alone: why is MU in, why SNDK despite negative spillover,
+    why is NVDA out?' and §8 'Next: per-ticker decision pages ... decision chain
+    claim->feature->rank->weight'). Before step 32 the only dossier was step 12's
+    imp_position_decision_page (12 rows), so a live name with NO candidate row
+    and NO decision row (e.g. NVDA) had no single DB surface showing its
+    membership, ratings, coverage, freshness, graph and price facts next to the
+    verbatim reason why it was not selected.
+
+    Four query-time views over imp_* objects ONLY, pinned to the single
+    imp_plan_snapshot_current sha256/month/asof:
+
+    imp_universe_decision_page: 1 row per LIVE membership name, LEFT JOIN from
+      imp_membership_current (445 rows at build time). VERBATIM membership,
+      candidate, decision, selection, ratings, coverage, freshness and OOS
+      metadata; 0/1 presence flags from DISTINCT-ticker CTEs; pre-aggregated
+      descriptive counts for candidate-scope score-waterfall components, test
+      outcomes and incident graph edges (src+dst) in their OWN CTEs. An absent
+      leg stays NULL, never 0.0/''.
+    imp_universe_decision_page_census: bucket census over a FIXED ORDERED
+      11-dim vocabulary via UNION ALL of 1:1 per-row dimension tags; the
+      NULL-token bucket IS the missing-value census (never ''/'NONE'/0.0).
+    imp_universe_decision_page_conservation: 1 row per dim with signed
+      rows_delta / claims_delta vs the page (all 0 expected).
+    imp_universe_decision_page_summary: 1 structural row of counts/extremes
+      with signed conservation deltas (no AVG rollup, no verdict).
+
+    STATED SEMANTICS:
+      - Verbatim / descriptive only. NO stance, score, weight (new), verdict,
+        severity, IC/correlation computed, beta, Sharpe, drawdown, Brier/
+        grading, pinball, interval coverage, hit rate, churn/cost-drag/turnover,
+        revalidation policy, firewall/sizing pass or invented relationship.
+        §7's grading, §4's 'strongest opposing claim' and §5 sizing stay with
+        Claude / the engine / <month>.books.json. Presence flags are descriptive
+        membership in existing imp_* tables, NOT a selection or sizing decision;
+        a NULL decision/rank for a non-candidate is the honest 'why out' answer.
+      - Guardrails: imp_*-only FROM/JOIN (CTE-aware), pinned sha256/asof, NEVER
+        date('now')/CURRENT_DATE; every 1:N leg collapsed in its OWN GROUP BY
+        ticker CTE; DISTINCT-ticker CTEs for flags; COALESCE-to-0 on counts
+        only; no CAST of text to REAL; NULLIF(TRIM()) with NULL for census
+        tokens; UNION ALL not UNION; DROP VIEW before CREATE; brier/base_rate/
+        lane OUT (step-13..18/23 parity).
+      - Rejected premise: none. Probed the live DB first (445 live membership,
+        42 candidates, 42 decisions, 45 funnel rows, 405 ratings, 445 coverage
+        /freshness/ratings-coverage rows, 448 OOS windows, 168 candidate-scope
+        waterfall rows, 4,371 edges). Hy4 design 2nd opinion was requested
+        (stocky_agy.py --label step32-design) but returned exit 4 (research-lead
+        daily cap 400 reached, auto mode); the live schema and PORTFOLIO_PLAN.md
+        are the authority, files win.
+    """
+    DIMS = [
+        ("membership",     "NULLIF(TRIM(membership),'')"),
+        ("source_wave",    "NULLIF(TRIM(source_wave),'')"),
+        ("valid_from",     "NULLIF(TRIM(valid_from),'')"),
+        ("in_plan",        "printf('%d',in_plan)"),
+        ("is_candidate",   "printf('%d',is_candidate)"),
+        ("has_decision",   "printf('%d',has_decision)"),
+        ("has_ratings",    "printf('%d',has_ratings)"),
+        ("has_oos_window", "printf('%d',has_oos_window)"),
+        ("in_selection",   "printf('%d',in_selection)"),
+        ("dec_decision",   "NULLIF(TRIM(dec_decision),'')"),
+        ("analyst_key",    "NULLIF(TRIM(analyst_key),'')"),
+    ]
+
+    cur.execute("DROP VIEW IF EXISTS imp_universe_decision_page_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_universe_decision_page_conservation")
+    cur.execute("DROP VIEW IF EXISTS imp_universe_decision_page_census")
+    cur.execute("DROP VIEW IF EXISTS imp_universe_decision_page")
+
+    cur.execute("""CREATE VIEW imp_universe_decision_page AS
+        WITH
+        snap AS (SELECT sha256, month, asof FROM imp_plan_snapshot_current),
+        base AS (SELECT ticker, valid_from, membership, source_wave
+                 FROM imp_membership_current),
+        pp AS (SELECT DISTINCT ticker FROM imp_plan_positions),
+        pc AS (SELECT DISTINCT ticker FROM imp_plan_candidates),
+        dt AS (SELECT DISTINCT ticker FROM imp_decisions),
+        rt AS (SELECT DISTINCT ticker FROM imp_plan_ratings),
+        ow AS (SELECT DISTINCT ticker FROM imp_oos_window),
+        pv AS (SELECT DISTINCT ticker FROM imp_price_coverage),
+        st AS (SELECT DISTINCT ticker FROM imp_plan_selection),
+        tb AS (SELECT DISTINCT ticker FROM imp_plan_top_buys),
+        av AS (SELECT DISTINCT ticker FROM imp_plan_avoid),
+        ex AS (SELECT DISTINCT ticker FROM imp_plan_excluded),
+        cand AS (SELECT ticker, rank AS cand_rank, composite0 AS cand_composite0,
+                        composite AS cand_composite, conviction AS cand_conviction,
+                        cluster AS cand_cluster, in_llm_call AS cand_in_llm_call,
+                        excluded AS cand_excluded, selected AS cand_selected,
+                        scores_json AS cand_scores_json,
+                        candidate_json AS cand_json
+                 FROM imp_plan_candidates),
+        dec AS (SELECT ticker, decision AS dec_decision, reason AS dec_reason,
+                       thesis AS dec_thesis, catalyst AS dec_catalyst,
+                       risk AS dec_risk, weight AS dec_weight,
+                       return_since_entry AS dec_return_since_entry
+                FROM imp_decisions),
+        sel AS (SELECT ticker, composite AS sel_composite,
+                       mean_corr AS sel_mean_corr, adjusted AS sel_adjusted,
+                       hold_band AS sel_hold_band
+                FROM imp_plan_selection),
+        rat AS (SELECT ticker, analyst_key, rec_mean, target_mean,
+                       upside_pct, analyst_n
+                FROM imp_plan_ratings),
+        cov AS (SELECT ticker, n_claims, n_sections, last_section_date,
+                       n_claims_current, n_source_claims, n_ego_nodes,
+                       n_ego_hop1, n_ego_hop2, n_price_closes, last_close,
+                       n_position_claim_links, n_sizing_eligible, n_tests,
+                       n_tests_graded, has_zero_claims, decision AS cov_decision,
+                       decision_rank AS cov_decision_rank,
+                       is_position AS cov_is_position, in_plan AS cov_in_plan,
+                       plan_weight AS cov_plan_weight
+                FROM imp_coverage_reconciliation),
+        fresh AS (SELECT ticker, n_sections_21d_pre_asof,
+                         n_sections_post_asof, n_claims_21d_pre_asof,
+                         n_claims_21d_current, n_claims_post_asof,
+                         n_fresh21_confirmed, n_fresh21_reported,
+                         n_fresh21_unconfirmed, n_fresh21_unresolved,
+                         n_fresh21_rumor, n_fresh21_untagged,
+                         has_fresh21_claim, has_fresh21_section,
+                         has_post_asof_claim
+                  FROM imp_coverage_freshness),
+        oos AS (SELECT ticker, asof_price_date, asof_close, last_price_date,
+                       last_close AS oos_last_close, oos_return, n_oos_bars
+                FROM imp_oos_window),
+        ec AS (SELECT src AS ticker FROM imp_edges
+               UNION ALL SELECT dst AS ticker FROM imp_edges),
+        eg AS (SELECT ticker, COUNT(*) AS n_edges_incident
+               FROM ec GROUP BY ticker),
+        wf AS (SELECT ticker, COUNT(*) AS n_waterfall_components,
+                      SUM(CASE WHEN value_kind='num' THEN 1 ELSE 0 END)
+                          AS n_numeric_components,
+                      json_group_array(json_object(
+                          'component', component, 'value_kind', value_kind,
+                          'value_num', value_num, 'value_text', value_text))
+                          AS waterfall_components_json
+               FROM imp_score_waterfall WHERE scope='candidate'
+               GROUP BY ticker),
+        tst AS (SELECT ticker, COUNT(*) AS n_test_rows,
+                       SUM(CASE WHEN status IN ('pass','fail') THEN 1 ELSE 0 END)
+                           AS n_graded_tests
+                FROM imp_test_outcomes GROUP BY ticker)
+        SELECT s.sha256 AS plan_sha256, s.month, s.asof AS plan_asof,
+               m.ticker, m.valid_from, m.membership, m.source_wave,
+               CASE WHEN pp.ticker IS NULL THEN 0 ELSE 1 END AS in_plan,
+               CASE WHEN pc.ticker IS NULL THEN 0 ELSE 1 END AS is_candidate,
+               CASE WHEN dt.ticker IS NULL THEN 0 ELSE 1 END AS has_decision,
+               CASE WHEN rt.ticker IS NULL THEN 0 ELSE 1 END AS has_ratings,
+               CASE WHEN ow.ticker IS NULL THEN 0 ELSE 1 END AS has_oos_window,
+               CASE WHEN pv.ticker IS NULL THEN 0 ELSE 1 END AS has_price_coverage,
+               CASE WHEN st.ticker IS NULL THEN 0 ELSE 1 END AS in_selection,
+               CASE WHEN tb.ticker IS NULL THEN 0 ELSE 1 END AS in_top_buys,
+               CASE WHEN av.ticker IS NULL THEN 0 ELSE 1 END AS in_avoid,
+               CASE WHEN ex.ticker IS NULL THEN 0 ELSE 1 END AS in_excluded,
+               c.cand_rank, c.cand_composite0, c.cand_composite,
+               c.cand_conviction, c.cand_cluster, c.cand_in_llm_call,
+               c.cand_excluded, c.cand_selected, c.cand_scores_json, c.cand_json,
+               d.dec_decision, d.dec_reason, d.dec_thesis, d.dec_catalyst,
+               d.dec_risk, d.dec_weight, d.dec_return_since_entry,
+               sl.sel_composite, sl.sel_mean_corr, sl.sel_adjusted,
+               sl.sel_hold_band,
+               r.analyst_key, r.rec_mean, r.target_mean, r.upside_pct,
+               r.analyst_n,
+               v.n_claims, v.n_sections, v.last_section_date,
+               v.n_claims_current, v.n_source_claims, v.n_ego_nodes,
+               v.n_ego_hop1, v.n_ego_hop2, v.n_price_closes, v.last_close,
+               v.n_position_claim_links, v.n_sizing_eligible, v.n_tests,
+               v.n_tests_graded, v.has_zero_claims, v.cov_decision,
+               v.cov_decision_rank, v.cov_is_position, v.cov_in_plan,
+               v.cov_plan_weight,
+               f.n_sections_21d_pre_asof, f.n_sections_post_asof,
+               f.n_claims_21d_pre_asof, f.n_claims_21d_current,
+               f.n_claims_post_asof, f.n_fresh21_confirmed,
+               f.n_fresh21_reported, f.n_fresh21_unconfirmed,
+               f.n_fresh21_unresolved, f.n_fresh21_rumor,
+               f.n_fresh21_untagged, f.has_fresh21_claim,
+               f.has_fresh21_section, f.has_post_asof_claim,
+               o.asof_price_date, o.asof_close, o.last_price_date,
+               o.oos_last_close, o.oos_return, o.n_oos_bars,
+               w.n_waterfall_components, w.n_numeric_components,
+               w.waterfall_components_json,
+               t.n_test_rows, t.n_graded_tests,
+               e.n_edges_incident
+        FROM base m
+        LEFT JOIN snap s ON 1=1
+        LEFT JOIN pp ON pp.ticker = m.ticker
+        LEFT JOIN pc ON pc.ticker = m.ticker
+        LEFT JOIN dt ON dt.ticker = m.ticker
+        LEFT JOIN rt ON rt.ticker = m.ticker
+        LEFT JOIN ow ON ow.ticker = m.ticker
+        LEFT JOIN pv ON pv.ticker = m.ticker
+        LEFT JOIN st ON st.ticker = m.ticker
+        LEFT JOIN tb ON tb.ticker = m.ticker
+        LEFT JOIN av ON av.ticker = m.ticker
+        LEFT JOIN ex ON ex.ticker = m.ticker
+        LEFT JOIN cand c ON c.ticker = m.ticker
+        LEFT JOIN dec d ON d.ticker = m.ticker
+        LEFT JOIN sel sl ON sl.ticker = m.ticker
+        LEFT JOIN rat r ON r.ticker = m.ticker
+        LEFT JOIN cov v ON v.ticker = m.ticker
+        LEFT JOIN fresh f ON f.ticker = m.ticker
+        LEFT JOIN oos o ON o.ticker = m.ticker
+        LEFT JOIN wf w ON w.ticker = m.ticker
+        LEFT JOIN tst t ON t.ticker = m.ticker
+        LEFT JOIN eg e ON e.ticker = m.ticker
+    """)
+
+    tag_legs = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS dim, %s AS token, "
+        "n_claims, n_edges_incident, n_test_rows "
+        "FROM imp_universe_decision_page" % (d, expr) for d, expr in DIMS)
+    cur.execute(f"""CREATE VIEW imp_universe_decision_page_census AS
+        WITH tags AS (
+{tag_legs}
+        )
+        SELECT dim, token, COUNT(*) AS n_rows,
+               COALESCE(SUM(n_claims), 0) AS sum_n_claims,
+               COALESCE(SUM(n_edges_incident), 0) AS sum_n_edges_incident,
+               COALESCE(SUM(n_test_rows), 0) AS sum_n_test_rows
+        FROM tags GROUP BY dim, token
+    """)
+
+    cur.execute("""CREATE VIEW imp_universe_decision_page_conservation AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COALESCE(SUM(n_claims), 0) AS sum_n_claims,
+                          COALESCE(SUM(n_edges_incident), 0) AS sum_n_edges,
+                          COALESCE(SUM(n_test_rows), 0) AS sum_n_tests
+                   FROM imp_universe_decision_page),
+             b AS (SELECT dim, SUM(n_rows) AS bucket_rows,
+                          SUM(sum_n_claims) AS bucket_claims,
+                          SUM(sum_n_edges_incident) AS bucket_edges,
+                          SUM(sum_n_test_rows) AS bucket_tests
+                   FROM imp_universe_decision_page_census GROUP BY dim)
+        SELECT b.dim, b.bucket_rows, p.n_rows AS page_rows,
+               b.bucket_rows - p.n_rows AS rows_delta,
+               b.bucket_claims - p.sum_n_claims AS claims_delta,
+               b.bucket_edges - p.sum_n_edges AS edges_delta,
+               b.bucket_tests - p.sum_n_tests AS tests_delta
+        FROM b LEFT JOIN p ON 1=1
+    """)
+
+    cur.execute("""CREATE VIEW imp_universe_decision_page_summary AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COUNT(DISTINCT ticker) AS n_distinct_tickers,
+                          COALESCE(SUM(in_plan), 0) AS n_in_plan,
+                          COALESCE(SUM(is_candidate), 0) AS n_candidates,
+                          COALESCE(SUM(has_decision), 0) AS n_has_decision,
+                          COALESCE(SUM(has_ratings), 0) AS n_has_ratings,
+                          COALESCE(SUM(has_oos_window), 0) AS n_has_oos_window,
+                          COALESCE(SUM(in_selection), 0) AS n_in_selection,
+                          COALESCE(SUM(CASE WHEN n_edges_incident IS NOT NULL
+                                           THEN 1 ELSE 0 END), 0)
+                              AS n_with_edges,
+                          COALESCE(SUM(CASE WHEN n_claims IS NOT NULL
+                                           THEN 1 ELSE 0 END), 0)
+                              AS n_with_claims,
+                          COALESCE(SUM(CASE WHEN has_fresh21_claim=1
+                                           THEN 1 ELSE 0 END), 0)
+                              AS n_with_fresh21_claim,
+                          COALESCE(SUM(n_claims), 0) AS sum_n_claims,
+                          COALESCE(SUM(n_test_rows), 0) AS sum_n_test_rows,
+                          COALESCE(SUM(n_waterfall_components), 0)
+                              AS sum_n_waterfall_components,
+                          COUNT(plan_sha256) AS n_pinned_rows,
+                          COUNT(DISTINCT plan_sha256) AS n_plan_sha
+                   FROM imp_universe_decision_page),
+             cen AS (SELECT COUNT(*) AS n_buckets,
+                            COUNT(DISTINCT dim) AS n_dims
+                     FROM imp_universe_decision_page_census)
+        SELECT p.n_rows, p.n_distinct_tickers, p.n_in_plan, p.n_candidates,
+               p.n_has_decision, p.n_has_ratings, p.n_has_oos_window,
+               p.n_in_selection, p.n_with_edges, p.n_with_claims,
+               p.n_with_fresh21_claim, p.sum_n_claims, p.sum_n_test_rows,
+               p.sum_n_waterfall_components, p.n_pinned_rows, p.n_plan_sha,
+               cen.n_buckets, cen.n_dims,
+               p.n_rows - (SELECT COUNT(*) FROM imp_membership_current)
+                   AS rows_delta,
+               p.n_in_plan - (SELECT COUNT(*) FROM imp_plan_positions)
+                   AS plan_rows_delta,
+               p.n_candidates - (SELECT COUNT(*) FROM imp_plan_candidates)
+                   AS candidate_rows_delta,
+               p.n_has_decision - (SELECT COUNT(*) FROM imp_decisions)
+                   AS decision_rows_delta,
+               p.sum_n_claims -
+                   (SELECT COALESCE(SUM(n_claims), 0)
+                    FROM imp_coverage_reconciliation) AS claims_delta,
+               p.sum_n_test_rows - (SELECT COUNT(*) FROM imp_test_outcomes)
+                   AS test_rows_delta,
+               p.sum_n_waterfall_components -
+                   (SELECT COUNT(*) FROM imp_score_waterfall
+                    WHERE scope='candidate') AS waterfall_rows_delta
+        FROM p LEFT JOIN cen ON 1=1
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -6585,12 +6882,14 @@ def main():
     create_step29_views(cur)                       # step 29 (query-time only)
     create_step30_views(cur)                       # step 30 (query-time only)
     create_step31_views(cur)                       # step 31 (query-time only)
+    create_step32_views(cur)                       # step 32 (query-time only)
     v6_cfg = cur.execute("SELECT COUNT(*) FROM imp_plan_v6_config").fetchone()[0]
     v6_tw = cur.execute("SELECT COUNT(*) FROM imp_v6_tournament_weights").fetchone()[0]
     v6_rt = cur.execute("SELECT COUNT(*) FROM imp_v6_ripple_top").fetchone()[0]
     v6_hb = cur.execute("SELECT COUNT(*) FROM imp_v6_hold_band_kept").fetchone()[0]
     v6_ex = cur.execute("SELECT COUNT(*) FROM imp_plan_extras_inventory").fetchone()[0]
     pbo_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_books_oos").fetchone()[0]
+    udp_rows = cur.execute("SELECT COUNT(*) FROM imp_universe_decision_page").fetchone()[0]
     pbs_rows = cur.execute("SELECT COUNT(*) FROM imp_paper_book_sleeves").fetchone()[0]
     tp_struct = cur.execute("SELECT COUNT(*) FROM imp_test_structure").fetchone()[0]
     tp_buckets = cur.execute("SELECT COUNT(*) FROM imp_test_structure_census").fetchone()[0]
@@ -6645,7 +6944,8 @@ def main():
               f"paper_book_sleeves={pbs_rows} "
               f"plan_funnel={fn_rows} funnel_buckets={fn_buckets} "
               f"v6_config={v6_cfg} v6_tournament={v6_tw} v6_ripple={v6_rt} "
-              f"v6_hold_band={v6_hb} v6_extras={v6_ex}")
+              f"v6_hold_band={v6_hb} v6_extras={v6_ex} "
+              f"universe_decision_page={udp_rows}")
     print(f"ingestion: run_id={rid} notes_files={arow[3]} notes_bytes={arow[4]} "
           f"notes_sha={arow[5][:12]} current_sha={arow[6][:12]} runtime={arow[16]:.1f}s")
     con.commit()
