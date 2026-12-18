@@ -6818,6 +6818,394 @@ def create_step32_views(cur):
     """)
 
 
+# --- DB-DEPTH step 33: score-waterfall structural census (§8 / §9 item 2) -----
+def create_step33_views(cur):
+    """DB-DEPTH step 33: DESCRIPTIVE structural census of the frozen score
+    waterfall (§8 'Next': score waterfall / decision chain; §9 item 2 'viewer
+    must answer from DB alone'; §7 metric 3 'per-signal IC over ALL scored
+    candidates' INPUT surface). Step 11 flattened current.json scores_json
+    VERBATIM into imp_score_waterfall (300 rows at build time: 12 positions x
+    11 components + 42 candidates x 4 components), pinned to the single plan
+    snapshot sha256. Before step 33 NO view exposed the waterfall's OWN grain:
+    which (scope, component, value_kind) cells exist, which components carry a
+    numeric value, and whether every row is pinned to the frozen snapshot. The
+    existing 5 referencing views consume the waterfall at ticker grain, never
+    census its structure. This closes that structural/completeness gap so the
+    importer's fidelity to the frozen scores_json is queryable from the DB alone.
+
+    Four query-time views over imp_* objects ONLY, pinned to the single
+    imp_plan_snapshot_current sha256 / asof:
+
+    imp_score_waterfall_structure: 1:1 with imp_score_waterfall. VERBATIM
+      scope/ticker/component/value_kind/value_num/value_text/rank/composite/
+      conviction/weight/source_plan_sha256; a compound scope_component token
+      (NULLIF(TRIM()) on both sides, so a missing part yields NULL, never '');
+      descriptive 0/1 presence flags (has_value_num, has_value_text, has_rank,
+      has_composite, has_conviction, has_weight), value_kind_is_num /
+      value_kind_is_null (verbatim token tags, not computed scores) and
+      is_pinned_sha (0/1, source_plan_sha256 == snapshot sha256).
+    imp_score_waterfall_census: buckets over a FIXED ORDERED 11-dim vocabulary
+      via UNION ALL of 1:1 per-row dimension tags (no fanout). The NULL-token
+      bucket IS the missing-value census (never ''/'NONE'/0.0). Each bucket
+      carries structural counts: n_rows, n_numeric_kind, n_with_value_num,
+      n_pinned.
+    imp_score_waterfall_conservation: 1 row per dim with signed rows_delta /
+      numeric_kind_delta / value_num_delta / pinned_delta vs the structure
+      (all 0 expected).
+    imp_score_waterfall_summary: 1 structural row of counts/extremes with signed
+      conservation deltas (no AVG rollup, no verdict).
+
+    STATED SEMANTICS:
+      - Verbatim / descriptive counts only. NO stance, score (new), weight
+        (new), verdict, severity, IC/correlation computed, beta, Sharpe,
+        drawdown, Brier/grading, hit rate, churn/cost-drag/turnover,
+        revalidation policy or invented relationship. weight/conviction/
+        composite/rank/value_num are VERBATIM columns of the existing table;
+        only their PRESENCE is flagged, never re-derived or cast. §7's IC,
+        §4's 'strongest opposing claim' and §5 sizing stay with Claude / the
+        engine / <month>.books.json.
+      - Guardrails: imp_*-only FROM/JOIN (CTE-aware), pinned sha256/asof via a
+        1-row CTE LEFT JOIN ON 1=1, NEVER date('now')/CURRENT_DATE; no 1:N leg
+        (single-table 1:1 tags); COALESCE-to-0 on counts only (SUM(CASE...));
+        no CAST of text to REAL; NULLIF(TRIM()) with NULL for census tokens;
+        UNION ALL not UNION; DROP VIEW before CREATE; every 1:N leg in its OWN
+        CTE; brier/base_rate/lane OUT (step-13..18/23 parity).
+      - Rejected premise: none. Probed the live DB first (300 rows; scopes
+        position/candidate; 11 components; value_kind num/str/bool/null; 276
+        num rows; 1 plan_sha256 = snapshot sha256; 42 tickers). Hy4 design 2nd
+        opinion (stocky_agy.py --label step33-design, exit 0) ranked this
+        surface #1 of 5 candidates and flagged uncollapsed component legs /
+        ad hoc vocabulary as the main risk; the census uses a FIXED ORDERED
+        vocabulary with 1:1 per-row tags only. Files win over the model's
+        assumptions.
+    """
+    DIMS = [
+        ("scope",           "NULLIF(TRIM(scope),'')"),
+        ("component",       "NULLIF(TRIM(component),'')"),
+        ("value_kind",      "NULLIF(TRIM(value_kind),'')"),
+        ("scope_component", "NULLIF(TRIM(scope_component),'')"),
+        ("has_value_num",   "printf('%d',has_value_num)"),
+        ("has_value_text",  "printf('%d',has_value_text)"),
+        ("has_rank",        "printf('%d',has_rank)"),
+        ("has_composite",   "printf('%d',has_composite)"),
+        ("has_conviction",  "printf('%d',has_conviction)"),
+        ("has_weight",      "printf('%d',has_weight)"),
+        ("is_pinned_sha",   "printf('%d',is_pinned_sha)"),
+    ]
+
+    cur.execute("DROP VIEW IF EXISTS imp_score_waterfall_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_score_waterfall_conservation")
+    cur.execute("DROP VIEW IF EXISTS imp_score_waterfall_census")
+    cur.execute("DROP VIEW IF EXISTS imp_score_waterfall_structure")
+
+    cur.execute("""CREATE VIEW imp_score_waterfall_structure AS
+        WITH snap AS (SELECT sha256, asof FROM imp_plan_snapshot_current)
+        SELECT s.sha256 AS plan_sha256, s.asof AS plan_asof,
+               w.scope, w.ticker, w.component, w.value_kind,
+               w.value_num, w.value_text, w.rank, w.composite,
+               w.conviction, w.weight,
+               w.plan_sha256 AS source_plan_sha256,
+               NULLIF(TRIM(w.scope),'') || ':' ||
+                   NULLIF(TRIM(w.component),'') AS scope_component,
+               CASE WHEN w.value_num IS NOT NULL THEN 1 ELSE 0 END
+                   AS has_value_num,
+               CASE WHEN w.value_text IS NOT NULL AND TRIM(w.value_text)<>''
+                    THEN 1 ELSE 0 END AS has_value_text,
+               CASE WHEN w.rank IS NOT NULL THEN 1 ELSE 0 END AS has_rank,
+               CASE WHEN w.composite IS NOT NULL THEN 1 ELSE 0 END
+                   AS has_composite,
+               CASE WHEN w.conviction IS NOT NULL THEN 1 ELSE 0 END
+                   AS has_conviction,
+               CASE WHEN w.weight IS NOT NULL THEN 1 ELSE 0 END AS has_weight,
+               CASE WHEN w.value_kind='num' THEN 1 ELSE 0 END
+                   AS value_kind_is_num,
+               CASE WHEN w.value_kind='null' THEN 1 ELSE 0 END
+                   AS value_kind_is_null,
+               CASE WHEN w.plan_sha256 = s.sha256 THEN 1 ELSE 0 END
+                   AS is_pinned_sha
+        FROM imp_score_waterfall w
+        LEFT JOIN snap s ON 1=1
+    """)
+
+    tag_legs = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS dim, %s AS token, " % (d, expr) +
+        "value_kind_is_num, has_value_num, is_pinned_sha "
+        "FROM imp_score_waterfall_structure" for d, expr in DIMS)
+    cur.execute(f"""CREATE VIEW imp_score_waterfall_census AS
+        WITH tags AS (
+{tag_legs}
+        )
+        SELECT dim, token, COUNT(*) AS n_rows,
+               COALESCE(SUM(value_kind_is_num), 0) AS n_numeric_kind,
+               COALESCE(SUM(has_value_num), 0) AS n_with_value_num,
+               COALESCE(SUM(is_pinned_sha), 0) AS n_pinned
+        FROM tags GROUP BY dim, token
+    """)
+
+    cur.execute("""CREATE VIEW imp_score_waterfall_conservation AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COALESCE(SUM(value_kind_is_num), 0) AS n_numeric_kind,
+                          COALESCE(SUM(has_value_num), 0) AS n_with_value_num,
+                          COALESCE(SUM(is_pinned_sha), 0) AS n_pinned
+                   FROM imp_score_waterfall_structure),
+             b AS (SELECT dim, SUM(n_rows) AS bucket_rows,
+                          SUM(n_numeric_kind) AS bucket_numeric,
+                          SUM(n_with_value_num) AS bucket_value_num,
+                          SUM(n_pinned) AS bucket_pinned
+                   FROM imp_score_waterfall_census GROUP BY dim)
+        SELECT b.dim, b.bucket_rows, p.n_rows AS corpus_rows,
+               b.bucket_rows - p.n_rows AS rows_delta,
+               b.bucket_numeric - p.n_numeric_kind AS numeric_kind_delta,
+               b.bucket_value_num - p.n_with_value_num AS value_num_delta,
+               b.bucket_pinned - p.n_pinned AS pinned_delta
+        FROM b LEFT JOIN p ON 1=1
+    """)
+
+    cur.execute("""CREATE VIEW imp_score_waterfall_summary AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COUNT(DISTINCT ticker) AS n_tickers,
+                          COUNT(DISTINCT scope) AS n_scopes,
+                          COUNT(DISTINCT component) AS n_components,
+                          COUNT(DISTINCT value_kind) AS n_value_kinds,
+                          COUNT(DISTINCT scope_component)
+                              AS n_scope_component_cells,
+                          COALESCE(SUM(value_kind_is_num), 0)
+                              AS n_numeric_kind,
+                          COALESCE(SUM(value_kind_is_null), 0) AS n_null_kind,
+                          COALESCE(SUM(is_pinned_sha), 0) AS n_pinned,
+                          COUNT(DISTINCT source_plan_sha256) AS n_source_sha,
+                          COUNT(plan_sha256) AS n_pinned_rows
+                   FROM imp_score_waterfall_structure),
+             cen AS (SELECT COUNT(*) AS n_buckets,
+                            COUNT(DISTINCT dim) AS n_dims
+                     FROM imp_score_waterfall_census)
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current) AS plan_sha256,
+               (SELECT asof FROM imp_plan_snapshot_current) AS plan_asof,
+               p.n_rows, p.n_tickers, p.n_scopes, p.n_components,
+               p.n_value_kinds, p.n_scope_component_cells, p.n_numeric_kind,
+               p.n_null_kind, p.n_pinned, p.n_source_sha, p.n_pinned_rows,
+               cen.n_buckets, cen.n_dims,
+               p.n_rows - (SELECT COUNT(*) FROM imp_score_waterfall)
+                   AS rows_delta,
+               p.n_numeric_kind -
+                   (SELECT COUNT(*) FROM imp_score_waterfall
+                    WHERE value_kind='num') AS numeric_kind_delta,
+               p.n_null_kind -
+                   (SELECT COUNT(*) FROM imp_score_waterfall
+                    WHERE value_kind='null') AS null_kind_delta
+        FROM p LEFT JOIN cen ON 1=1
+    """)
+
+
+# --- DB-DEPTH step 34: decision-ledger structural census (§4 / §9 item 2) -----
+def create_step34_views(cur):
+    """DB-DEPTH step 34: DESCRIPTIVE structural census of the frozen decision
+    ledger (§4 'decisions + tests/outcomes - reason-coded changes'; §9 item 2
+    'viewer must answer from DB alone: why is MU in, why is NVDA out?'; §8
+    'Next': decision chain claim->feature->rank->weight). Step 7 imported
+    current.json's decision ledger VERBATIM into imp_decisions (42 rows at build
+    time: 12 IN with thesis/catalyst/risk/weight/return + 30 OUT_NOT_SELECTED
+    with reason). Seven imp_ views reference imp_decisions but all consume it at
+    TICKER grain (chain 12 rows, funnel 45, universe page 445, coverage,
+    cluster exposure, orphans, summary); NO view exposed imp_decisions' OWN
+    grain: which decisions carry a thesis/catalyst/risk/reason, which carry a
+    frozen scores_json/weight, and how the in/out set is composed. This closes
+    that structural/completeness gap so the importer's fidelity to the frozen
+    decision ledger is queryable from the DB alone.
+
+    Four query-time views over imp_* objects ONLY, with the single
+    imp_plan_snapshot_current sha256 / asof joined as descriptive context
+    (imp_decisions carries NO plan_sha256 column, so the snapshot is CONTEXT,
+    not a claim that its rows are hash-pinned):
+
+    imp_decisions_structure: 1:1 with imp_decisions. VERBATIM
+      ticker/rank/decision/composite0/composite/conviction/cluster/weight/
+      scores_json/thesis/catalyst/risk/reason/return_since_entry/latest_date/
+      is_position; descriptive 0/1 presence flags (has_thesis, has_catalyst,
+      has_risk, has_reason, has_scores_json, has_conviction, has_weight,
+      has_cluster, has_composite0, has_composite, has_rank,
+      has_return_since_entry), an is_iso_latest_date shape flag, a
+      cluster_token (CASE-guarded printf on the nullable INTEGER) and the
+      decision/is_position verbatim tags. Text presence uses TRIM(x)<>'' so
+      whitespace-only text is never a present fact.
+    imp_decisions_census: buckets over a FIXED ORDERED 14-dim vocabulary via
+      UNION ALL of 1:1 per-row dimension tags (no fanout). The NULL-token
+      bucket IS the missing-value census (never ''/'NONE'/0.0). Each bucket
+      carries structural counts: n_rows, n_positions, n_with_reason,
+      n_with_thesis, n_iso_latest_date.
+    imp_decisions_conservation: 1 row per dim with signed rows_delta /
+      positions_delta / reason_delta / thesis_delta / iso_delta vs the
+      structure (all 0 expected).
+    imp_decisions_summary: 1 structural row of counts/extremes with signed
+      conservation deltas (no AVG rollup, no verdict).
+
+    STATED SEMANTICS:
+      - Verbatim / descriptive counts only. NO stance, score (new), weight
+        (new), verdict, severity, reason-code judgement, IC/correlation,
+        beta, Sharpe, drawdown, Brier/grading, hit rate, churn/cost-drag/
+        turnover, revalidation policy or invented relationship.
+        weight/composite/rank/return_since_entry/conviction/cluster are
+        VERBATIM columns of the existing table; only their PRESENCE is
+        flagged, never re-derived, CAST or graded. §4's 'strongest opposing
+        claim', §5 sizing and §7's grading stay with Claude / the engine /
+        <month>.books.json.
+      - Guardrails: imp_*-only FROM/JOIN (CTE-aware), NEVER
+        date('now')/CURRENT_DATE; no 1:N leg (single-table 1:1 tags);
+        COALESCE-to-0 on counts only; no CAST of text to REAL;
+        NULLIF(TRIM()) with NULL for census tokens; printf('%d') used only
+        on INTEGER 0/1 flags (CASE-guarded on nullable cluster); UNION ALL
+        not UNION; DROP VIEW before CREATE; every leg in its OWN CTE;
+        brier/base_rate/lane OUT (step-13..18/23 parity).
+      - Rejected premise: none. Probed the live DB first (42 rows; 17
+        columns; decision 2 values; is_position 2; 23 clusters; 13 distinct
+        thesis/catalyst/risk texts; reason 2 values incl. blank; scores_json
+        42 distinct; conviction all NULL). Hy4 design 2nd opinion
+        (stocky_agy.py --label step34-design, exit 0) ranked this #1 of 5
+        candidate surfaces ('best fit and lowest fanout'); files win over the
+        model's assumptions.
+    """
+    DIMS = [
+        ("decision",              "NULLIF(TRIM(decision),'')"),
+        ("is_position",           "printf('%d',is_position)"),
+        ("has_thesis",            "printf('%d',has_thesis)"),
+        ("has_catalyst",          "printf('%d',has_catalyst)"),
+        ("has_risk",              "printf('%d',has_risk)"),
+        ("has_reason",            "printf('%d',has_reason)"),
+        ("has_scores_json",       "printf('%d',has_scores_json)"),
+        ("has_conviction",        "printf('%d',has_conviction)"),
+        ("has_weight",            "printf('%d',has_weight)"),
+        ("has_cluster",           "printf('%d',has_cluster)"),
+        ("has_return_since_entry","printf('%d',has_return_since_entry)"),
+        ("is_iso_latest_date",    "printf('%d',is_iso_latest_date)"),
+        ("cluster_token",         "cluster_token"),
+        ("latest_date",           "NULLIF(TRIM(latest_date),'')"),
+    ]
+
+    cur.execute("DROP VIEW IF EXISTS imp_decisions_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_decisions_conservation")
+    cur.execute("DROP VIEW IF EXISTS imp_decisions_census")
+    cur.execute("DROP VIEW IF EXISTS imp_decisions_structure")
+
+    cur.execute("""CREATE VIEW imp_decisions_structure AS
+        WITH snap AS (SELECT sha256, asof FROM imp_plan_snapshot_current)
+        SELECT s.sha256 AS plan_sha256, s.asof AS plan_asof,
+               d.ticker, d.rank, d.decision, d.composite0, d.composite,
+               d.conviction, d.cluster, d.weight, d.scores_json,
+               d.thesis, d.catalyst, d.risk, d.reason,
+               d.return_since_entry, d.latest_date, d.is_position,
+               CASE WHEN d.thesis IS NOT NULL AND TRIM(d.thesis)<>''
+                    THEN 1 ELSE 0 END AS has_thesis,
+               CASE WHEN d.catalyst IS NOT NULL AND TRIM(d.catalyst)<>''
+                    THEN 1 ELSE 0 END AS has_catalyst,
+               CASE WHEN d.risk IS NOT NULL AND TRIM(d.risk)<>''
+                    THEN 1 ELSE 0 END AS has_risk,
+               CASE WHEN d.reason IS NOT NULL AND TRIM(d.reason)<>''
+                    THEN 1 ELSE 0 END AS has_reason,
+               CASE WHEN d.scores_json IS NOT NULL AND TRIM(d.scores_json)<>''
+                    THEN 1 ELSE 0 END AS has_scores_json,
+               CASE WHEN d.conviction IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_conviction,
+               CASE WHEN d.weight IS NOT NULL THEN 1 ELSE 0 END AS has_weight,
+               CASE WHEN d.cluster IS NOT NULL THEN 1 ELSE 0 END AS has_cluster,
+               CASE WHEN d.composite0 IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_composite0,
+               CASE WHEN d.composite IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_composite,
+               CASE WHEN d.rank IS NOT NULL THEN 1 ELSE 0 END AS has_rank,
+               CASE WHEN d.return_since_entry IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_return_since_entry,
+               CASE WHEN d.latest_date
+                    GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'
+                    THEN 1 ELSE 0 END AS is_iso_latest_date,
+               CASE WHEN d.cluster IS NULL THEN NULL
+                    ELSE printf('%d', d.cluster) END AS cluster_token
+        FROM imp_decisions d
+        LEFT JOIN snap s ON 1=1
+    """)
+
+    tag_legs = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS dim, %s AS token, " % (d, expr) +
+        "is_position, has_reason, has_thesis, is_iso_latest_date "
+        "FROM imp_decisions_structure" for d, expr in DIMS)
+    cur.execute(f"""CREATE VIEW imp_decisions_census AS
+        WITH tags AS (
+{tag_legs}
+        )
+        SELECT dim, token, COUNT(*) AS n_rows,
+               COALESCE(SUM(is_position), 0) AS n_positions,
+               COALESCE(SUM(has_reason), 0) AS n_with_reason,
+               COALESCE(SUM(has_thesis), 0) AS n_with_thesis,
+               COALESCE(SUM(is_iso_latest_date), 0) AS n_iso_latest_date
+        FROM tags GROUP BY dim, token
+    """)
+
+    cur.execute("""CREATE VIEW imp_decisions_conservation AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COALESCE(SUM(is_position), 0) AS n_positions,
+                          COALESCE(SUM(has_reason), 0) AS n_with_reason,
+                          COALESCE(SUM(has_thesis), 0) AS n_with_thesis,
+                          COALESCE(SUM(is_iso_latest_date), 0)
+                              AS n_iso_latest_date
+                   FROM imp_decisions_structure),
+             b AS (SELECT dim, SUM(n_rows) AS bucket_rows,
+                          SUM(n_positions) AS bucket_positions,
+                          SUM(n_with_reason) AS bucket_reason,
+                          SUM(n_with_thesis) AS bucket_thesis,
+                          SUM(n_iso_latest_date) AS bucket_iso
+                   FROM imp_decisions_census GROUP BY dim)
+        SELECT b.dim, b.bucket_rows, p.n_rows AS corpus_rows,
+               b.bucket_rows - p.n_rows AS rows_delta,
+               b.bucket_positions - p.n_positions AS positions_delta,
+               b.bucket_reason - p.n_with_reason AS reason_delta,
+               b.bucket_thesis - p.n_with_thesis AS thesis_delta,
+               b.bucket_iso - p.n_iso_latest_date AS iso_delta
+        FROM b LEFT JOIN p ON 1=1
+    """)
+
+    cur.execute("""CREATE VIEW imp_decisions_summary AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COUNT(DISTINCT ticker) AS n_tickers,
+                          COUNT(DISTINCT decision) AS n_decisions,
+                          COUNT(DISTINCT cluster) AS n_clusters,
+                          COUNT(DISTINCT latest_date) AS n_latest_dates,
+                          COALESCE(SUM(is_position), 0) AS n_positions,
+                          COALESCE(SUM(has_thesis), 0) AS n_with_thesis,
+                          COALESCE(SUM(has_catalyst), 0) AS n_with_catalyst,
+                          COALESCE(SUM(has_risk), 0) AS n_with_risk,
+                          COALESCE(SUM(has_reason), 0) AS n_with_reason,
+                          COALESCE(SUM(has_scores_json), 0)
+                              AS n_with_scores_json,
+                          COALESCE(SUM(has_conviction), 0) AS n_with_conviction,
+                          COALESCE(SUM(has_weight), 0) AS n_with_weight,
+                          COALESCE(SUM(has_cluster), 0) AS n_with_cluster,
+                          COALESCE(SUM(has_return_since_entry), 0)
+                              AS n_with_return,
+                          COALESCE(SUM(is_iso_latest_date), 0)
+                              AS n_iso_latest_date
+                   FROM imp_decisions_structure),
+             cen AS (SELECT COUNT(*) AS n_buckets,
+                            COUNT(DISTINCT dim) AS n_dims
+                     FROM imp_decisions_census)
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current) AS plan_sha256,
+               (SELECT asof FROM imp_plan_snapshot_current) AS plan_asof,
+               p.n_rows, p.n_tickers, p.n_decisions, p.n_clusters,
+               p.n_latest_dates, p.n_positions, p.n_with_thesis,
+               p.n_with_catalyst, p.n_with_risk, p.n_with_reason,
+               p.n_with_scores_json, p.n_with_conviction, p.n_with_weight,
+               p.n_with_cluster, p.n_with_return, p.n_iso_latest_date,
+               cen.n_buckets, cen.n_dims,
+               p.n_rows - (SELECT COUNT(*) FROM imp_decisions)
+                   AS rows_delta,
+               p.n_positions - (SELECT COUNT(*) FROM imp_decisions
+                                WHERE is_position=1) AS positions_delta,
+               p.n_with_reason -
+                   (SELECT COUNT(*) FROM imp_decisions
+                    WHERE reason IS NOT NULL AND TRIM(reason)<>'')
+                   AS reason_delta
+        FROM p LEFT JOIN cen ON 1=1
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -6883,6 +7271,8 @@ def main():
     create_step30_views(cur)                       # step 30 (query-time only)
     create_step31_views(cur)                       # step 31 (query-time only)
     create_step32_views(cur)                       # step 32 (query-time only)
+    create_step33_views(cur)                       # step 33 (query-time only)
+    create_step34_views(cur)                       # step 34 (query-time only)
     v6_cfg = cur.execute("SELECT COUNT(*) FROM imp_plan_v6_config").fetchone()[0]
     v6_tw = cur.execute("SELECT COUNT(*) FROM imp_v6_tournament_weights").fetchone()[0]
     v6_rt = cur.execute("SELECT COUNT(*) FROM imp_v6_ripple_top").fetchone()[0]
