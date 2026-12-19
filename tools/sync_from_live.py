@@ -141,7 +141,8 @@ def sync():
     copy(HERMES / "SOUL.md", h / "default-profile" / "SOUL.md")
     for f in sorted((HERMES / "scripts").glob("stocky_cron_*.py")):   # default-profile cron wrappers (incl. the boost worker)
         copy(f, h / "default-profile" / "scripts" / f.name)
-    for name in ("stocky_governor.py", "stocky_watchdog.py", "stocky_cron_prescreen.py"):         # governor + watchdog (main-profile job, 2026-12-10)
+    for name in ("stocky_governor.py", "stocky_watchdog.py", "stocky_cron_prescreen.py",         # governor + watchdog (main-profile job, 2026-12-10)
+                 "hermes_pause.py", "stocky_gemma_keeper.py", "start_gemma_keeper.ps1"):         # pause switch (2026-12-19), Gemma keeper
         if (HERMES / "scripts" / name).exists():
             copy(HERMES / "scripts" / name, h / "default-profile" / "scripts" / name)
     copy(STOCKY / "mode.json", p / "mode.json")   # current compute mode (boost/normal)

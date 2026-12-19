@@ -207,7 +207,9 @@ def repin_nous_lanes(model):
             "for i in ids:\n"
             f"  r=subprocess.run([r'D:\\Hermes\\bin\\hermes.exe','cron','edit',i,'--model',{model!r},'--provider','nous'],capture_output=True,text=True,env=env)\n"
             f"  log.write(i+' -> '+{model!r}+' rc='+str(r.returncode)+'\\n'); log.flush()\n")
-    subprocess.Popen([sys.executable, "-c", code], creationflags=0x00000008 | 0x00000200,   # DETACHED, NEW_PROCESS_GROUP
+    # CREATE_NO_WINDOW (not DETACHED): a detached parent has no console, so each hermes.exe it ran popped a cmd window
+    # (DP 2026-12-19: flashing windows drop game frame rate). Children inherit the hidden console instead.
+    subprocess.Popen([sys.executable, "-c", code], creationflags=0x08000000 | 0x00000200,   # NO_WINDOW, NEW_PROCESS_GROUP
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, close_fds=True)
     return f"re-pinning {len(todo)} Nous lanes to {model}"
 
@@ -253,6 +255,13 @@ def main(argv):
         print(GOV.read_text(encoding="utf-8") if GOV.exists() else "no decision yet")
         return 0
     dry = "--dry" in argv
+    # DP 2026-12-19: Hermes can be paused until the app is opened again (hermes_pause.py). Clears the pause when the
+    # app is open; otherwise stops the gateway again and does nothing else.
+    if not dry and Path(r"D:\Hermes\PAUSED.json").exists():
+        pause = runpy.run_path(r"D:\Hermes\scripts\hermes_pause.py")
+        if pause["check"]():
+            print("Hermes paused; governor idle")
+            return 0
     try:
         d, changed = decide_and_apply(probe=True, dry=dry)
     except Exception as e:

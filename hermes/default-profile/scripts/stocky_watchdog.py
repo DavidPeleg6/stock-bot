@@ -220,7 +220,8 @@ def main():
                     # via WMI so the keeper is not inside this script job's process tree (Hermes kills that tree when the
                     # job ends) and runs console python hidden (pythonw makes Hermes's bootstrap relaunch and exit).
                     r2 = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
-                                         r"D:\Hermes\scripts\start_gemma_keeper.ps1"], capture_output=True, text=True, timeout=60)
+                                         r"D:\Hermes\scripts\start_gemma_keeper.ps1"], capture_output=True, text=True, timeout=60,
+                                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
                     info["gemma_keeper_start"] = (r2.stdout or r2.stderr).strip()[:120]
                     started = True
             except Exception as e2:

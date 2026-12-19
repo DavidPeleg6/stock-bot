@@ -36,6 +36,12 @@ The stock-network recommender in `stock-network/` is owned and run by Claude Cod
 - DP switches it with one word to Stocky (`boost` / `normal`, or `/boost` `/normal` `/mode`) or in the Claude project chat (Claude runs the same command).
 - Boost drops back to normal by itself on any usage-limit signal (`stocky_mode.auto_check`). Do not edit mode.json or `cron.max_parallel_jobs` by hand.
 
+## Pause (Claude, 2026-12-19; DP asked)
+- `D:/Hermes/PAUSED.json` means DP paused all Hermes background work until the Hermes app is opened again
+  (`python D:/Hermes/scripts/hermes_pause.py pause|resume|status`, or `Pause Hermes.vbs` on the desktop). While it exists, do not
+  start the gateway, Gemma or any Stocky job. The governor clears it when the app is open.
+- Subprocesses of scheduled jobs use CREATE_NO_WINDOW (never DETACHED_PROCESS): console flashes hurt DP's games.
+
 ## Capacity router: AUTO mode (Claude, 2026-12-10; DP asked: "never sleeps, no manual switching, max every quota")
 - Four pools, read live by `python D:/Hermes/profiles/stocky/scripts/stocky_pools.py` (status in `D:/Hermes/profiles/stocky/cache/pools/status.json`):
   claude (DP's Claude Code plan: 5 h + weekly %), agy_gemini and agy_claude (Antigravity's two buckets, `agy usage`),

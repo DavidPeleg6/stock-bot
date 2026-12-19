@@ -22,7 +22,8 @@ def log(msg):
 
 
 def sh(*cmd, timeout=1800):
-    p = subprocess.run(cmd, cwd=KIT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout, env=ENV)
+    p = subprocess.run(cmd, cwd=KIT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout, env=ENV,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))   # run from pythonw: no cmd flashes (DP 2026-12-19)
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 

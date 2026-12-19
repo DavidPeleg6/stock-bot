@@ -152,6 +152,23 @@ sections under `## Stocky notes`; numbers are quoted only from the data files wi
 data problems are reported, not patched by hand; a stop request from David or Claude applies to every
 session.
 
+## 9. Pausing Hermes (2026-12-19)
+
+Closing the Hermes app does not stop its background work: the gateway (started at login) keeps running every
+cron job, the local Gemma llama-server and a browser daemon. To pause all of it until the app is opened again:
+double-click `Pause Hermes.vbs` on the desktop, or run
+`python D:\Hermes\scripts\hermes_pause.py pause` (also `status`, `resume`; copy in
+`hermes/default-profile/scripts/hermes_pause.py`). It writes `D:\Hermes\PAUSED.json`, stops the gateway,
+Gemma keeper, llama-server and browser daemon, and parks the login launcher target in
+`D:\Hermes\gateway-service\paused_startup\` so a reboot does not restart it. Opening the Hermes app starts the
+gateway (`gateway ensure` spawns python directly); the governor's first run sees the app, clears the flag and
+restores the launcher. Missed jobs catch up once. Claude-side tasks (morning email, Windows "StockBot
+auto-push") are not affected. Log: `D:\Hermes\logs\pause.log`.
+
+Child processes of scheduled jobs must not open console windows (they flash and drop game frame rate):
+use `creationflags=CREATE_NO_WINDOW`, never `DETACHED_PROCESS`, for subprocesses started from pythonw or
+detached parents.
+
 ## Keeping the kit current
 
 On the live machine: `python tools\sync_from_live.py`, review `git diff`, commit. The sync ends with a
