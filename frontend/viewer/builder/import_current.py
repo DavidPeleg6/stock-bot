@@ -7206,6 +7206,237 @@ def create_step34_views(cur):
     """)
 
 
+# --- DB-DEPTH step 35: position-claim-link structural census (§5 / §9 item 2) --
+def create_step35_views(cur):
+    """DB-DEPTH step 35: DESCRIPTIVE OWN-grain structural census of the
+    step-9 deterministic position<->claim firewall link pool
+    (§5 'signal firewall' / §9 item 2 'viewer must answer from DB alone';
+    §4 'claims ... bitemporal lifecycle'). Eight imp_ views already reference
+    imp_position_claim_links but ALL consume it at POSITION/CLAIM/coverage
+    grain (step 29's tier mix = 12 rows, step 18's claim provenance,
+    step 19's test attribution, firewall audit 12, coverage views, funnel /
+    orphans, decision page counts); NO view exposed the LINK's OWN grain:
+    which of the 1,176 deterministic links carry a published_at / source
+    domain / falsifiable line, how the firewall classes, current/expired/
+    window/sizing flags and half-lives compose, and the source-domain mix of
+    the linked claims. This closes that structural/completeness gap so the
+    step-9 link pool's fidelity is queryable from the DB alone.
+
+    Four query-time views over imp_* objects ONLY, with the single
+    imp_plan_snapshot_current sha256 / asof joined as descriptive CONTEXT
+    (imp_position_claim_links carries NO plan_sha256 column, so the snapshot
+    is CONTEXT, not a claim that its rows are hash-pinned):
+
+    imp_position_claim_links_structure: 1:1 with imp_position_claim_links.
+      VERBATIM ticker/claim_id/dedupe_key/section_date/published_at/tier/
+      firewall_class/has_source/source_url/source_domain/claim_text/
+      is_current/expired/days_left/half_life_days/has_falsifiable/
+      within_window/sizing_eligible; descriptive 0/1 presence flags
+      (has_published_at, has_source_url, has_source_domain, has_claim_text,
+      has_days_left, has_half_life_days), is_iso_section_date /
+      is_iso_published_at GLOB shape flags, and NULLIF(TRIM()) tokens
+      (source_domain_token, half_life_token). Text presence uses
+      TRIM(x)<>'' so whitespace-only text is never a present fact.
+    imp_position_claim_links_census: buckets over a FIXED ORDERED 14-dim
+      vocabulary via UNION ALL of 1:1 per-row dimension tags (no fanout).
+      The NULL-token bucket IS the missing-value census (never ''/'NONE'/
+      0.0); an empty source_domain lands there. Each bucket carries
+      structural counts only: n_rows, n_sizing_eligible, n_expired,
+      n_within_window, n_with_falsifiable, n_with_published_at.
+    imp_position_claim_links_conservation: 1 row per dim with signed
+      rows/sizing/expired/window/falsifiable/published deltas vs the
+      structure (all 0 expected).
+    imp_position_claim_links_summary: 1 structural row of counts/extremes
+      with signed conservation deltas (no AVG rollup, no verdict).
+
+    STATED SEMANTICS:
+      - Verbatim / descriptive counts only. NO stance, score (new), weight
+        (new), verdict, severity, firewall_pass, sizing_allowed, tier
+        judgement, IC/correlation, beta, Sharpe, drawdown, Brier/grading,
+        hit rate, churn/cost-drag/turnover, revalidation / half-life policy
+        or invented relationship. firewall_class / sizing_eligible /
+        within_window / expired / is_current / days_left / half_life_days
+        are VERBATIM step-9 classifications and upstream metadata kept
+        VERBATIM, not recomputed or graded: only their PRESENCE / token is
+        used, never re-derived or CAST. §5's firewall PASS/FAIL and sizing,
+        §4's 'strongest opposing claim' and §7's grading stay with Claude /
+        the engine / <month>.books.json. The snapshot pin is CONTEXT only.
+      - Guardrails: imp_*-only FROM/JOIN (CTE-aware), NEVER
+        date('now')/CURRENT_DATE; no 1:N leg (single-table 1:1 tags);
+        COALESCE-to-0 on counts only (SUM of 0/1 flags is a count); no CAST
+        of text to REAL; NULLIF(TRIM()) with NULL for census tokens;
+        printf('%d') used only on INTEGER 0/1 flags (CASE-guarded on the
+        nullable half_life_days); UNION ALL not UNION; DROP VIEW before
+        CREATE; every leg in its OWN CTE; brier/base_rate/lane OUT
+        (step-13..18/23 parity).
+      - Rejected premise: none. Probed the live DB first (1,176 rows;
+        19 columns; claim_id/dedupe_key distinct 1,176; 12 tickers;
+        5 firewall classes; 246 source domains incl. 20 blank;
+        published_at NULL 81; has_source/is_current single-valued; every
+        flag column INTEGER, 0 NULLs). Hy4 design 2nd opinion
+        (stocky_agy.py --label step35-design, exit 0) ranked this surface
+        #1 of 6 ('best single fit: small non-degenerate §5 firewall/
+        link-grain descriptive flag census with minimal 1:N exposure and
+        the least-represented grain'); files win over the model's
+        assumptions.
+    """
+    DIMS = [
+        ("firewall_class",      "NULLIF(TRIM(firewall_class),'')"),
+        ("tier",                "NULLIF(TRIM(tier),'')"),
+        ("source_domain_token", "source_domain_token"),
+        ("has_published_at",    "printf('%d',has_published_at)"),
+        ("is_iso_section_date", "printf('%d',is_iso_section_date)"),
+        ("is_iso_published_at", "printf('%d',is_iso_published_at)"),
+        ("is_current",          "printf('%d',is_current)"),
+        ("expired",             "printf('%d',expired)"),
+        ("within_window",       "printf('%d',within_window)"),
+        ("sizing_eligible",     "printf('%d',sizing_eligible)"),
+        ("has_falsifiable",     "printf('%d',has_falsifiable)"),
+        ("has_source_url",      "printf('%d',has_source_url)"),
+        ("has_days_left",       "printf('%d',has_days_left)"),
+        ("half_life_token",     "half_life_token"),
+    ]
+
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_links_summary")
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_links_conservation")
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_links_census")
+    cur.execute("DROP VIEW IF EXISTS imp_position_claim_links_structure")
+
+    cur.execute("""CREATE VIEW imp_position_claim_links_structure AS
+        WITH snap AS (SELECT sha256, asof FROM imp_plan_snapshot_current)
+        SELECT s.sha256 AS plan_sha256, s.asof AS plan_asof,
+               l.ticker, l.claim_id, l.dedupe_key, l.section_date,
+               l.published_at, l.tier, l.firewall_class, l.has_source,
+               l.source_url, l.source_domain, l.claim_text, l.is_current,
+               l.expired, l.days_left, l.half_life_days,
+               l.has_falsifiable, l.within_window, l.sizing_eligible,
+               CASE WHEN l.published_at IS NOT NULL
+                         AND TRIM(l.published_at)<>'' THEN 1 ELSE 0 END
+                    AS has_published_at,
+               CASE WHEN l.source_url IS NOT NULL
+                         AND TRIM(l.source_url)<>'' THEN 1 ELSE 0 END
+                    AS has_source_url,
+               CASE WHEN l.source_domain IS NOT NULL
+                         AND TRIM(l.source_domain)<>'' THEN 1 ELSE 0 END
+                    AS has_source_domain,
+               CASE WHEN l.claim_text IS NOT NULL
+                         AND TRIM(l.claim_text)<>'' THEN 1 ELSE 0 END
+                    AS has_claim_text,
+               CASE WHEN l.days_left IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_days_left,
+               CASE WHEN l.half_life_days IS NOT NULL THEN 1 ELSE 0 END
+                    AS has_half_life_days,
+               CASE WHEN l.section_date
+                    GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'
+                    THEN 1 ELSE 0 END AS is_iso_section_date,
+               CASE WHEN l.published_at
+                    GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'
+                    THEN 1 ELSE 0 END AS is_iso_published_at,
+               NULLIF(TRIM(l.source_domain),'') AS source_domain_token,
+               CASE WHEN l.half_life_days IS NULL THEN NULL
+                    ELSE printf('%d', l.half_life_days) END
+                    AS half_life_token
+        FROM imp_position_claim_links l
+        LEFT JOIN snap s ON 1=1
+    """)
+
+    tag_legs = "\n            UNION ALL\n".join(
+        "            SELECT '%s' AS dim, %s AS token, " % (d, expr) +
+        "sizing_eligible, expired, within_window, has_falsifiable, "
+        "has_published_at FROM imp_position_claim_links_structure"
+        for d, expr in DIMS)
+    cur.execute(f"""CREATE VIEW imp_position_claim_links_census AS
+        WITH tags AS (
+{tag_legs}
+        )
+        SELECT dim, token, COUNT(*) AS n_rows,
+               COALESCE(SUM(sizing_eligible), 0) AS n_sizing_eligible,
+               COALESCE(SUM(expired), 0) AS n_expired,
+               COALESCE(SUM(within_window), 0) AS n_within_window,
+               COALESCE(SUM(has_falsifiable), 0) AS n_with_falsifiable,
+               COALESCE(SUM(has_published_at), 0) AS n_with_published_at
+        FROM tags GROUP BY dim, token
+    """)
+
+    cur.execute("""CREATE VIEW imp_position_claim_links_conservation AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COALESCE(SUM(sizing_eligible), 0)
+                              AS n_sizing_eligible,
+                          COALESCE(SUM(expired), 0) AS n_expired,
+                          COALESCE(SUM(within_window), 0)
+                              AS n_within_window,
+                          COALESCE(SUM(has_falsifiable), 0)
+                              AS n_with_falsifiable,
+                          COALESCE(SUM(has_published_at), 0)
+                              AS n_with_published_at
+                   FROM imp_position_claim_links_structure),
+             b AS (SELECT dim, SUM(n_rows) AS bucket_rows,
+                          SUM(n_sizing_eligible) AS bucket_sizing,
+                          SUM(n_expired) AS bucket_expired,
+                          SUM(n_within_window) AS bucket_window,
+                          SUM(n_with_falsifiable) AS bucket_falsifiable,
+                          SUM(n_with_published_at) AS bucket_published
+                   FROM imp_position_claim_links_census GROUP BY dim)
+        SELECT b.dim, b.bucket_rows, p.n_rows AS corpus_rows,
+               b.bucket_rows - p.n_rows AS rows_delta,
+               b.bucket_sizing - p.n_sizing_eligible AS sizing_delta,
+               b.bucket_expired - p.n_expired AS expired_delta,
+               b.bucket_window - p.n_within_window AS window_delta,
+               b.bucket_falsifiable - p.n_with_falsifiable
+                   AS falsifiable_delta,
+               b.bucket_published - p.n_with_published_at
+                   AS published_delta
+        FROM b LEFT JOIN p ON 1=1
+    """)
+
+    cur.execute("""CREATE VIEW imp_position_claim_links_summary AS
+        WITH p AS (SELECT COUNT(*) AS n_rows,
+                          COUNT(DISTINCT ticker) AS n_tickers,
+                          COUNT(DISTINCT claim_id) AS n_claim_ids,
+                          COUNT(DISTINCT firewall_class)
+                              AS n_firewall_classes,
+                          COUNT(DISTINCT tier) AS n_tiers,
+                          COUNT(DISTINCT source_domain_token) AS n_domains,
+                          COALESCE(SUM(sizing_eligible), 0)
+                              AS n_sizing_eligible,
+                          COALESCE(SUM(expired), 0) AS n_expired,
+                          COALESCE(SUM(within_window), 0)
+                              AS n_within_window,
+                          COALESCE(SUM(has_falsifiable), 0)
+                              AS n_with_falsifiable,
+                          COALESCE(SUM(has_published_at), 0)
+                              AS n_with_published_at,
+                          COALESCE(SUM(is_current), 0) AS n_current,
+                          MIN(days_left) AS min_days_left,
+                          MAX(days_left) AS max_days_left,
+                          MIN(half_life_days) AS min_half_life_days,
+                          MAX(half_life_days) AS max_half_life_days
+                   FROM imp_position_claim_links_structure),
+             cen AS (SELECT COUNT(*) AS n_buckets,
+                            COUNT(DISTINCT dim) AS n_dims
+                     FROM imp_position_claim_links_census)
+        SELECT (SELECT sha256 FROM imp_plan_snapshot_current)
+                   AS plan_sha256,
+               (SELECT asof FROM imp_plan_snapshot_current) AS plan_asof,
+               p.n_rows, p.n_tickers, p.n_claim_ids,
+               p.n_firewall_classes, p.n_tiers, p.n_domains,
+               p.n_sizing_eligible, p.n_expired, p.n_within_window,
+               p.n_with_falsifiable, p.n_with_published_at, p.n_current,
+               p.min_days_left, p.max_days_left,
+               p.min_half_life_days, p.max_half_life_days,
+               cen.n_buckets, cen.n_dims,
+               p.n_rows - (SELECT COUNT(*) FROM imp_position_claim_links)
+                   AS rows_delta,
+               p.n_sizing_eligible -
+                   (SELECT COUNT(*) FROM imp_position_claim_links
+                    WHERE sizing_eligible=1) AS sizing_delta,
+               p.n_expired -
+                   (SELECT COUNT(*) FROM imp_position_claim_links
+                    WHERE expired=1) AS expired_delta
+        FROM p LEFT JOIN cen ON 1=1
+    """)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Standalone importer: live plan + vault claims into imp_* tables.")
     ap.add_argument("--db", default=DEFAULT_DB)
@@ -7273,6 +7504,7 @@ def main():
     create_step32_views(cur)                       # step 32 (query-time only)
     create_step33_views(cur)                       # step 33 (query-time only)
     create_step34_views(cur)                       # step 34 (query-time only)
+    create_step35_views(cur)                       # step 35 (query-time only)
     v6_cfg = cur.execute("SELECT COUNT(*) FROM imp_plan_v6_config").fetchone()[0]
     v6_tw = cur.execute("SELECT COUNT(*) FROM imp_v6_tournament_weights").fetchone()[0]
     v6_rt = cur.execute("SELECT COUNT(*) FROM imp_v6_ripple_top").fetchone()[0]
@@ -7581,6 +7813,11 @@ def main():
           f"imp_paper_books_summary=1 (books={pbs[0]}, positions={pbs[1]}, "
           f"full_coverage={pbs[2]}, with_oos_return={pbs[3]}, "
           f"positions_delta={pbs[4]})")
+    n_ls = cur.execute("SELECT COUNT(*) FROM imp_position_claim_links_structure").fetchone()[0]
+    n_lc = cur.execute("SELECT COUNT(*) FROM imp_position_claim_links_census").fetchone()[0]
+    n_lco = cur.execute("SELECT COUNT(*) FROM imp_position_claim_links_conservation").fetchone()[0]
+    print(f"position_claim_links_census: structure={n_ls} rows, "
+          f"census={n_lc} buckets, conservation={n_lco} dims, summary=1")
     con.close()
 
 
