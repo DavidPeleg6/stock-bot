@@ -1,0 +1,305 @@
+{
+  "ticker": "HD",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "MAS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies Behr and Kilz architectural coatings (exclusive big-box retail distribution for Behr) and Delta/Hansgrohe plumbing fixtures.",
+      "revenue_exposure": "~38% of MAS revenue ($2.9B in FY2025, Masco FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Home Depot U.S. comparable paint and plumbing unit volumes decline by >5% YoY in a quarter, then Masco's Decorative Architectural Products revenue will fall by >4% YoY in the same period.",
+      "source": "Masco Corporation FY2025 Form 10-K (for year ended Dec 31, 2025); The Home Depot FY2025 Form 10-K (filed Mar 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTNDY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Ryobi, Milwaukee, and Ridgid power tools and battery-powered outdoor power equipment across Home Depot stores and Pro channels.",
+      "revenue_exposure": "~40%-50% of TTNDY revenue (industry/equity research estimates; TTI names HD as its largest customer)",
+      "strength": "critical",
+      "hypothesis": "If Home Depot reduces store-level promotional shelf space or slows inventory replenishment for cordless outdoor power equipment, then Techtronic Industries' half-year revenue growth will decelerate by >300 bps YoY within two quarters.",
+      "source": "Techtronic Industries 2025 Annual Report & 1H 2026 Interim Results; TTI corporate disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies Scotts and Miracle-Gro lawn fertilizers, soils, and garden care products for Home Depot's high-volume spring seasonal category.",
+      "revenue_exposure": ">10% of SMG revenue (Scotts Miracle-Gro FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If cold or wet spring weather delays Home Depot's Q1/Q2 garden foot traffic and Spring Black Friday sell-through, then Scotts Miracle-Gro's U.S. Consumer segment net sales will miss consensus by >5% within the spring selling season.",
+      "source": "The Scotts Miracle-Gro Company FY2025 Form 10-K and FY2026 earnings release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SWK",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies DeWalt, Stanley, Craftsman, and Home Depot's exclusive Husky hand and power tools.",
+      "revenue_exposure": "unknown (SWK FY2025 10-K notes no customer other than its top disclosed threshold exceeded 10% of consolidated net sales)",
+      "strength": "strong",
+      "hypothesis": "If Home Depot Pro contractor tool demand contracts due to slower residential remodeling starts, then Stanley Black & Decker's Tools & Outdoor organic revenue will decline by >2% YoY within two quarters.",
+      "source": "Stanley Black & Decker FY2025 Form 10-K (for year ended Jan 3, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WHR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Whirlpool, Maytag, Amana, and exclusive Admiral major kitchen and laundry appliances for Home Depot's appliance division.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If existing home sales fall >10% YoY and curb Home Depot big-ticket appliance replacement demand, then Whirlpool's North America MDA net sales will contract by >3% YoY within two quarters.",
+      "source": "Whirlpool Corporation FY2025 Form 10-K (for year ended Dec 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary direct national big-box home improvement competitor serving both DIY consumers and Pro contractors across the U.S.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Home Depot accelerates Pro wallet-share gains via SRS Distribution and GMS branch expansion, then Lowe's U.S. comparable sales growth will trail Home Depot's U.S. comp growth by >100 bps over the next four quarters.",
+      "source": "The Home Depot FY2025 Form 10-K (filed Mar 18, 2026); Lowe's FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FERG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in wholesale plumbing, HVAC, MRO, and specialty trade distribution to professional contractors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Home Depot's SRS Distribution subsidiary acquires additional regional HVAC and building-products wholesalers, then Ferguson's U.S. organic revenue growth in overlapping trade verticals will slow by >100 bps within four quarters.",
+      "source": "The Home Depot FY2025 Form 10-K (filed Mar 18, 2026); Home Depot press releases on GMS (Sep 2025) and Mingledorff's (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes as an online marketplace for consumer tools, smart-home devices, lighting, hardware, and long-tail home improvement supplies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands same-day fulfillment for heavy tools and building hardware in major U.S. metros, then Home Depot's online DIY hardware conversion rate will soften, compressing digital sales growth by >150 bps within two quarters.",
+      "source": "The Home Depot FY2025 Form 10-K (filed Mar 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes as a broadline mass-merchandise and omnichannel retailer across seasonal garden, paint sundries, storage, and basic hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If value-conscious consumers trade down during inflationary periods, then Walmart's general merchandise home and seasonal categories will gain unit share against Home Depot's opening-price-point DIY SKUs within two quarters.",
+      "source": "The Home Depot FY2025 Form 10-K (filed Mar 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes as a warehouse club across major appliances, outdoor seasonal structures, generators, and bulk home consumables.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Costco expands seasonal appliance and outdoor power equipment roadshows, then Home Depot's discretionary big-ticket DIY category comps will face >50 bps of headwind during peak spring/summer quarters.",
+      "source": "The Home Depot FY2025 Form 10-K (filed Mar 18, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Serves as Home Depot's primary cloud infrastructure provider and generative AI partner, powering Gemini Enterprise CX and the Magic Apron assistant.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Home Depot scales Google Cloud Gemini agentic AI tools across Pro order-building and Search/Gemini discovery, then Home Depot's digital conversion rate and online sales mix (>16.6% in FY2025) will rise by >100 bps within four quarters.",
+      "source": "The Home Depot & Google Cloud NRF 2026 Partnership Expansion Announcement (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citi Retail Services issues Home Depot's closed-loop consumer and commercial credit cards and supports enterprise trade credit for SRS Pro customers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. consumer credit delinquencies rise sharply and Citigroup tightens underwriting on Home Depot private-label cards, then Home Depot's big-ticket financed transactions will decline within two quarters.",
+      "source": "Citigroup / Home Depot Credit Program disclosures & SRS Distribution trade credit integration updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides nationwide on-demand same-day delivery of Home Depot tools, hardware, and job-site supplies to DIYers and Pro contractors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Home Depot expands SKU eligibility on DoorDash for urgent Pro job-site replenishment, then Home Depot's third-party marketplace delivery order volume will grow faster than overall digital sales over the next four quarters.",
+      "source": "The Home Depot & DoorDash Nationwide Partnership Launch (Jan 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides nationwide on-demand delivery from Home Depot stores via Uber Eats for home improvement and contractor essentials.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber Eats increases retail-category promotional subsidies for hardware and garden orders, then Home Depot's on-demand order frequency from urban DIY customers will increase within two quarters.",
+      "source": "The Home Depot & Uber Eats Nationwide Partnership Launch (Jan 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides same-day and 'Big & Bulky' delivery across Home Depot U.S. stores and expanded nationwide to 175+ Canadian stores in Dec 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Instacart's Canadian Home Depot rollout achieves U.S.-comparable repeat order rates, then Home Depot Canada's digital penetration will increase by >100 bps within four quarters.",
+      "source": "Instacart & The Home Depot Canada Nationwide Partnership Announcement (Dec 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies enterprise mobile computing devices (hdPhone / FIRST phones) used by store associates for inventory lookup and order fulfillment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Home Depot accelerates a store-wide hardware refresh of associate mobile devices, then Zebra Technologies' North America retail enterprise mobile computing revenue will experience a measurable quarterly uptick within three quarters.",
+      "source": "The Home Depot store technology & Zebra hdPhone deployment disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise cloud human capital management, payroll, and talent management software for Home Depot's retail and corporate workforce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Home Depot integrates newly acquired SRS Distribution and GMS workforces onto its core Workday HR platform, then Workday's retail/distribution seat and module expansion ARR will benefit within four quarters.",
+      "source": "The Home Depot Careers / Workday enterprise deployment disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Supplies residential and commercial circuit breakers, load centers, and electrical distribution equipment stocked in stores and Pro channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. residential electrical panel upgrades and storm-hardening demand accelerate, then Eaton's North America Electrical Products sell-through at Home Depot will grow faster than U.S. housing starts within two quarters.",
+      "source": "The Home Depot electrical department product & supplier disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Supplies Square D circuit breakers, load centers, wiring devices, and energy management products across Home Depot retail and Pro channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Pro electrical contractor backlogs expand alongside residential electrification trends, then Schneider Electric's North America residential electrical distribution volumes through Home Depot will rise within two quarters.",
+      "source": "The Home Depot electrical department & Schneider Electric retail channel disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Supplies electrical wiring devices, boxes, connectors, and commercial/residential lighting components sold through Home Depot.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If non-residential and Pro remodeling electrical demand softens, then Hubbell's Electrical Solutions retail and distribution sell-through at Home Depot will decelerate within two quarters.",
+      "source": "The Home Depot electrical supplier ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GNRC",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Supplies home standby generators, portable/inverter generators, and transfer switches heavily featured during storm and grid-outage seasons.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If major U.S. hurricane or winter-storm power outages spike, then Generac's residential portable and standby generator sell-through at Home Depot will drive >10% YoY quarterly residential segment growth within one quarter.",
+      "source": "The Home Depot outdoor power & emergency preparedness product disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "REZI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Honeywell Home thermostats, smart-home climate controls, and indoor air quality products distributed across Home Depot.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If smart-thermostat utility rebate programs expand in key U.S. states, then Resideo's Products & Solutions retail channel sales through Home Depot will increase within two quarters.",
+      "source": "Resideo Technologies & The Home Depot retail channel disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CARR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies residential HVAC furnaces, heat pumps, and climate systems integrated into Home Depot's Home Services installation network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If high interest rates suppress discretionary residential HVAC replacements, then Carrier's North America residential HVAC installation leads via Home Depot Home Services will decline within two quarters.",
+      "source": "The Home Depot Home Services HVAC installation program disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Trane residential HVAC equipment and smart climate systems sold with professional installation through Home Depot Home Services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Home Depot expands Pro HVAC contractor referral integration across its newly acquired wholesale footprint, then Trane's residential HVAC volume through Home Depot channels will increase within four quarters.",
+      "source": "The Home Depot Home Services HVAC installation program disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies John Deere riding lawn mowers and lawn tractors sold through Home Depot's outdoor power equipment department.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Home Depot shifts seasonal floor space further toward battery-powered riding mowers from TTI/Ryobi, then John Deere's gas-powered lawn tractor unit share at Home Depot will compress within two spring selling seasons.",
+      "source": "The Home Depot outdoor power equipment product & seasonal disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies household cleaning, laundry, and paper consumables (such as Tide, Bounty, and Charmin) that drive everyday DIY store traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Home Depot reduces promotional end-cap space for everyday household consumables in favor of higher-margin hardware, then Procter & Gamble's home-improvement retail channel volume will dip within two quarters.",
+      "source": "The Home Depot cleaning & consumables merchandising disclosures",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "As a diversified home improvement retailer with $164.7B in FY2025 net sales across millions of DIY consumers and Pro contractors, Home Depot has no single customer representing >=10% of its revenue. Conversely, several key publicly traded suppliers have substantial revenue concentration in Home Depot, notably Masco (MAS, ~38% / $2.9B in FY2025), The Scotts Miracle-Gro Company (SMG, >10% of net sales), and Techtronic Industries (TTNDY, its largest global customer, estimated at ~40%-50% of sales).",
+  "key_risks": [
+    "Global sourcing, tariff, and customs/regulatory detention risks, particularly exposure to overseas suppliers and Chinese components/rare-earth materials highlighted in the FY2025 Form 10-K.",
+    "Macroeconomic and housing-market sensitivity: elevated mortgage rates and sluggish existing home turnover can weigh on big-ticket DIY projects and appliance/HVAC demand.",
+    "M&A integration and execution risk from scaling the $18.25B SRS Distribution platform and integrating the $5.5B GMS Inc. acquisition (closed Sep 2025) and subsequent Pro wholesale bolt-ons.",
+    "Intense omnichannel and Pro competition from Lowe's (LOW), specialty trade distributors like Ferguson (FERG), and broadline digital/retail giants like Amazon (AMZN) and Walmart (WMT).",
+    "Annual vendor rebate renegotiations and supply concentration in key exclusive/anchor partners (e.g., MAS for Behr Paint, TTNDY for Ryobi/Milwaukee)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:44:27",
+    "seconds": 93
+  }
+}

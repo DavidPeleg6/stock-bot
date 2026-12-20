@@ -1,0 +1,283 @@
+{
+  "ticker": "M",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citibank owns Macy's proprietary and co-branded credit card receivables and shares net program profits with Macy's under a Credit Card Program Agreement extending through March 31, 2030.",
+      "revenue_exposure": "~3.1% of M net sales ($669M credit card revenues, net; FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Citibank tightens underwriting or credit losses rise across the Macy's card portfolio, then Macy's quarterly credit card revenues net will decline by >5% YoY within 1-2 quarters.",
+      "source": "Macy's, Inc. FY2025 Form 10-K (filed March 27, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud serves as Macy's primary strategic cloud and data infrastructure partner powering macys.com, BigQuery analytics, Cloud Spanner/Bigtable, supply chain systems, and Gemini AI retail assistants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Macy's expands its Gemini-powered digital personalization and cloud supply chain workloads on Google Cloud, then Macy's digital conversion and IT cloud opex with GOOGL will increase over the next 2-4 quarters.",
+      "source": "Google Cloud / Constellation Research / CIO Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Macy's operates as a major anchor tenant across Tier-1 enclosed malls owned by Simon Property Group, where anchor closures can trigger inline tenant co-tenancy clauses.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Macy's accelerates store closures beyond its planned ~150-door Bold New Chapter rationalization inside SPG malls, then SPG's inline co-tenancy rent adjustments and redevelopment capex will rise within 2-4 quarters.",
+      "source": "Simon Property Group Form 10-K Risk Factors & Property Tables (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "DoorDash powers white-label same-day and next-day local delivery for macys.com via DoorDash Drive and lists Macy's merchandise on the DoorDash marketplace app.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Macy's expands same-day omnichannel fulfillment across its go-forward 350-store fleet, then DoorDash retail marketplace and Drive order volumes from Macy's will grow over the next 2 quarters.",
+      "source": "Macy's / AP News / NetChoice (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MANH",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Manhattan Associates provides warehouse management and supply chain software anchoring Macy's automated direct-to-consumer fulfillment centers, including its China Grove, NC hub.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Macy's consolidates additional regional fulfillment volume into automated distribution centers, then Manhattan Associates' recurring cloud WMS subscription and services revenue from Macy's will remain sticky over the next 4 quarters.",
+      "source": "Chain Store Age / Global Cosmetics News (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Adobe supplies the Adobe Experience Platform and Adobe Journey Orchestration to power Macy's real-time AI-driven 1-to-1 omnichannel marketing personalization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Macy's shifts more marketing spend from mass promotional events to 1-to-1 digital orchestration under Bold New Chapter, then Macy's utilization of Adobe Experience Cloud will expand within 2-4 quarters.",
+      "source": "Adobe / Deloitte Digital case materials (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Oracle provides enterprise backend database and human capital management software supporting Macy's corporate and retail operations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Macy's continues migrating core analytics and transactional workloads to Google Cloud, then Oracle's legacy database footprint at Macy's will gradually shrink over the next 4-8 quarters.",
+      "source": "Constellation Research / Striim (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce provides customer relationship management software integrated within Macy's omnichannel retail technology stack.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Macy's consolidates customer data workflows into Adobe Experience Platform and Google Cloud BigQuery, then incremental seat expansion with Salesforce will slow over the next 4 quarters.",
+      "source": "Constellation Research (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NKE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Nike is a key third-party athletic apparel and footwear wholesale brand anchor featured in Macy's go-forward store fleet and online assortment.",
+      "revenue_exposure": "unknown (<5% of M total purchases per FY2025 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Nike expands direct-to-consumer allocation cuts or shifts wholesale assortment to specialty athletic chains, then Macy's men's and kids' activewear comparable sales will face headwinds within 1-2 quarters.",
+      "source": "Macy's FY2025 Form 10-K & Bold New Chapter investor updates (2025-2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MAT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Mattel supplies major toy brands including Barbie and Fisher-Price sold through Macy's nationwide in-store Toys 'R' Us shops and seasonal holiday catalogs.",
+      "revenue_exposure": "unknown (<5% of M total purchases per FY2025 Form 10-K)",
+      "strength": "weak",
+      "hypothesis": "If holiday toy demand softens or Macy's reduces seasonal floor space in closing stores, then Mattel's Q4 wholesale shipments to Macy's will decline YoY within 1-2 quarters.",
+      "source": "WHP Global / Macy's Toys 'R' Us partnership releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HAS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Hasbro supplies toys and games featured in Macy's in-store Toys 'R' Us departments and e-commerce toy assortment.",
+      "revenue_exposure": "unknown (<5% of M total purchases per FY2025 Form 10-K)",
+      "strength": "weak",
+      "hypothesis": "If Macy's trims underperforming mall locations under Bold New Chapter, then Hasbro's department-store wholesale volume through Macy's will contract slightly over the next 2-4 quarters.",
+      "source": "WHP Global / Macy's Toys 'R' Us partnership releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal is integrated as a digital wallet and online checkout payment method across macys.com and the Macy's mobile app.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Macy's digital sales penetration (~35% of net sales) rises further, then PayPal checkout volume processed for Macy's will grow proportionally over the next 2-4 quarters.",
+      "source": "Macy's online checkout disclosures (2025-2026), https://www.macys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa serves as a primary payment network for Macy's in-store and online debit/credit card checkout transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. discretionary apparel spending slows, then Visa payment volume at Macy's will track Macy's comparable store sales within 1 quarter.",
+      "source": "Macy's payment acceptance disclosures (2025-2026), https://www.macys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TJX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TJX Companies (TJ Maxx, Marshalls, HomeGoods) is a leading off-price competitor that captures value-seeking apparel and home shoppers from mid-tier department stores.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If consumer discretionary budgets remain pressured by inflation, then TJX will continue gaining apparel market share at Macy's expense over the next 2-4 quarters.",
+      "source": "Macy's Form 10-K peer benchmarking & Bain/Placer.ai retail analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ROST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ross Stores is a major off-price apparel and home retailer competing directly with Macy's on branded merchandise at lower price points.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ross Stores expands store openings in suburban markets where Macy's is closing doors, then ROST's comparable sales will benefit from displaced department store traffic within 2-4 quarters.",
+      "source": "Macy's Form 10-K peer benchmarking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BURL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Burlington Stores competes with Macy's in off-price branded apparel, coats, footwear, and home goods.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If lower- and middle-income shoppers trade down from full-line department stores, then Burlington's apparel comps will outperform Macy's core nameplate over the next 2 quarters.",
+      "source": "Macy's Form 10-K peer benchmarking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes heavily with Macy's ~35% digital business across apparel, beauty, home goods, and fast-shipping e-commerce convenience.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands luxury beauty and third-party branded apparel offerings, then Macy's digital sales growth will face margin and traffic pressure within 2-4 quarters.",
+      "source": "Macy's Form 10-K Risk Factors (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target competes with Macy's in everyday apparel, home decor, and beauty (including Ulta-at-Target shop-in-shops).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Target increases promotional discounting in apparel and home categories, then Macy's gross margin will face competitive markdown pressure within 1-2 quarters.",
+      "source": "Macy's Form 10-K Risk Factors & industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes with Macy's for value-conscious consumer wallet share across apparel, home essentials, and omnichannel e-commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If macroeconomic headwinds push middle-income households toward mass merchants, then Walmart's apparel and general merchandise share will gain against Macy's over the next 2-4 quarters.",
+      "source": "Macy's Form 10-K Risk Factors & Fibre2Fashion (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GIII",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "G-III Apparel Group is a major apparel supplier and licensee (including DKNY, Karl Lagerfeld, and Calvin Klein/Tommy Hilfiger licenses) with heavy wholesale exposure to Macy's and Bloomingdale's.",
+      "revenue_exposure": "~20.6% of GIII net sales (G-III Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Macy's reduces wholesale open-to-buy orders or closes additional doors, then G-III Apparel Group's net sales will experience a material headwind within 1-2 quarters.",
+      "source": "G-III Apparel Group Form 10-K customer concentration disclosure (2025-2026), https://www.giii.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KSS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kohl's is a direct mid-tier department store peer competing with Macy's for middle-income apparel, home, and beauty shoppers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Kohl's intensifies promotional discounting to defend store traffic, then Macy's will face heightened promotional intensity in overlapping suburban markets within 1-2 quarters.",
+      "source": "Macy's Form 10-K peer benchmarking & Placer.ai (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dillard's is a direct department store peer competing with Macy's across regional mall anchor locations in apparel, cosmetics, and home.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dillard's maintains tighter inventory discipline and lower markdowns than Macy's, then DDS gross margins will outperform M over the next 2 quarters.",
+      "source": "Macy's Form 10-K peer benchmarking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "The Estée Lauder Companies supplies prestige skincare, makeup, and fragrance lines anchoring Macy's, Bloomingdale's, and Bluemercury beauty counters.",
+      "revenue_exposure": "unknown (<5% of M total purchases per FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If prestige beauty demand slows or Estée Lauder shifts distribution toward specialty beauty retailers, then Macy's high-margin cosmetics and fragrance category sales will decelerate within 1-2 quarters.",
+      "source": "Macy's Bold New Chapter & NRF/TradingView reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Ralph Lauren is a flagship third-party apparel and lifestyle brand anchor featured across Macy's modernized go-forward store fleet and Bloomingdale's.",
+      "revenue_exposure": "unknown (<5% of M total purchases per FY2025 Form 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Ralph Lauren continues elevating wholesale distribution toward top-tier doors, then Macy's top 350 Reimagine locations will retain RL assortment while closing doors lose allocation over the next 2-4 quarters.",
+      "source": "Macy's Bold New Chapter & NRF reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "As a B2C omnichannel retailer (~$23.0B FY2025 net sales across ~665 stores and digital channels), Macy's has no single end-customer concentration. On the supplier side, Macy's FY2025 Form 10-K (filed March 27, 2026) explicitly discloses that no individual supplier accounted for more than 4% of total purchases and the company maintains no material long-term purchase commitments. However, certain wholesale vendors have high concentration in Macy's (e.g., G-III Apparel Group discloses Macy's Inc. accounts for ~20.6% of its net sales), and Citibank is a concentrated financial partner generating ~$669M (~3.1% of M net sales) in credit card revenues, net.",
+  "key_risks": [
+    "Execution risk around the 'Bold New Chapter' restructuring, including store closures (~665 stores as of Jan 31, 2026), asset impairments, and retaining omnichannel sales in closed-store markets.",
+    "Tariff and trade policy changes, as foreign-sourced apparel and home inventory exposes COGS and gross margins to import duty increases.",
+    "Macroeconomic pressure on discretionary consumer spending, inflation, and intense competition from off-price (TJX, ROST, BURL), mass merchants (WMT, TGT), and e-commerce (AMZN).",
+    "Potential declines in proprietary credit card revenues (~$669M / ~3.1% of net sales with Citibank) if consumer delinquencies or bad debt reserves rise.",
+    "Cybersecurity, data privacy, and IT infrastructure risks across macys.com (~35% digital penetration) and cloud/supply-chain systems."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:53:05",
+    "seconds": 83
+  }
+}

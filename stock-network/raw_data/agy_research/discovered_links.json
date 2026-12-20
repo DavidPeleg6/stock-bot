@@ -737,5 +737,1238 @@
       ],
       "score": 0.9278
     }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "DSGX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Descartes is a Salesforce AppExchange ISV partner offering native trade compliance integrations (Descartes Denied Party Screening and Visual Compliance) inside Salesforce CRM workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Salesforce changes AppExchange revenue-share or API access terms for compliance ISVs, then Descartes' trade-compliance booking growth will slow within two quarters.",
+    "source": "Descartes Systems Group product documentation (descartes.com) and Visual Compliance (visualcompliance.com), 2025-2026",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.649,
+      "excess_corr_3m": 0.582,
+      "lead_lag": {
+        "leader": "CRM",
+        "lag": 1,
+        "r": 0.1506
+      },
+      "shared_counterparties": [
+        "MANH",
+        "MSFT",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.9308
+    }
+  },
+  {
+    "ticker": "TENB",
+    "counterparty": "NTSK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Netskope integrates Tenable Vulnerability Management into Netskope Cloud Exchange (Risk Exchange) for joint asset/risk syncing and is also a documented Tenable enterprise customer.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Netskope deprecates its Cloud Exchange Tenable plugin in favor of an in-house vulnerability scanner, then joint enterprise attach rates will decline within four quarters.",
+    "source": "Netskope Cloud Exchange documentation (netskope.com) and Tenable Netskope Customer Case Study (tenable.com), 2025-2026",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.624,
+      "excess_corr_3m": 0.752,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "INGM",
+        "MSFT",
+        "PANW",
+        "SNOW"
+      ],
+      "score": 0.9281
+    }
+  },
+  {
+    "ticker": "S",
+    "counterparty": "TENB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "SentinelOne and Tenable maintain a technology partnership integrating Tenable vulnerability data with SentinelOne Singularity Data Lake and publishing joint threat research, while overlapping adjacently in exposure management.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If SentinelOne expands Singularity Vulnerability Management to displace third-party scanners among joint accounts, then Tenable's net dollar retention in SentinelOne-heavy enterprises will compress within four quarters.",
+    "source": "Tenable Technology Integrations (tenable.com) and SentinelOne joint threat research (sentinelone.com), 2025-2026",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.641,
+      "excess_corr_3m": 0.596,
+      "lead_lag": {
+        "leader": "S",
+        "lag": 3,
+        "r": 0.1366
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "MSFT",
+        "PANW",
+        "RPD"
+      ],
+      "score": 0.9267
+    }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "TENB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zscaler Unified Vulnerability Management (UVM) integrates natively with Tenable Vulnerability Management and Tenable Security Center to ingest and normalize exposure data.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Zscaler replaces third-party scanner ingestion in Zscaler UVM with native scanning capabilities, then Tenable-Zscaler joint enterprise deployments will decelerate within four quarters.",
+    "source": "Zscaler Unified Vulnerability Management deployment guides (zscaler.com), 2025-2026",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.639,
+      "excess_corr_3m": 0.729,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "MSFT",
+        "PANW",
+        "QLYS"
+      ],
+      "score": 0.9238
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "PEGA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Pegasystems is an official Silver Digital Experience Partner in the Adobe Exchange ecosystem, providing certified connectors between Adobe Experience Platform/AEM and Pega Customer Decision Hub.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Adobe builds native real-time next-best-action decisioning that overlaps Pega Customer Decision Hub inside Adobe Experience Platform, then joint enterprise co-selling with Pegasystems will decline within four quarters.",
+    "source": "Adobe Exchange Partner Directory (adobe.com) and Pega Marketplace documentation (pega.com), 2025-2026",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.59,
+      "excess_corr_3m": 0.606,
+      "lead_lag": {
+        "leader": "PEGA",
+        "lag": 4,
+        "r": -0.1639
+      },
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.9201
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "APPN",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "UiPath and Appian compete directly in enterprise business orchestration, intelligent document processing (IDP), and AI workflow automation as RPA and low-code/iBPMS platforms converge, while maintaining legacy connectors.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If UiPath wins or loses major enterprise Business Orchestration and Automation Technologies (BOAT) deals against Appian, then Appian's net new cloud subscription bookings will move inversely within 2 quarters.",
+    "source": "UiPath & Appian SEC Form 10-K filings (2025-2026) and Gartner BOAT/IDP coverage",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.645,
+      "excess_corr_3m": 0.544,
+      "lead_lag": {
+        "leader": "PATH",
+        "lag": 1,
+        "r": 0.1705
+      },
+      "shared_counterparties": [
+        "CRM",
+        "MSFT",
+        "SNOW"
+      ],
+      "score": 0.9198
+    }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "SAIL",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zscaler and SailPoint maintain a Zero Trust technology partnership integrating SailPoint Identity Governance and Administration (IGA) with Zscaler Internet Access (ZIA) and Private Access (ZPA) via SCIM and SAML.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise Zero Trust SASE deployments on Zscaler accelerate, then joint identity-governance attach rates for SailPoint's SCIM-integrated IGA platform will increase within 2 quarters.",
+    "source": "Zscaler & SailPoint Technology Partner documentation and press releases (2021-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.607,
+      "excess_corr_3m": 0.594,
+      "lead_lag": {
+        "leader": "ZS",
+        "lag": 3,
+        "r": 0.1277
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "MSFT",
+        "NTSK",
+        "OKTA",
+        "PANW",
+        "RBRK",
+        "VRNS"
+      ],
+      "score": 0.9047
+    }
+  },
+  {
+    "ticker": "CRWD",
+    "counterparty": "SAIL",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "CrowdStrike and SailPoint have an expanded strategic partnership integrating SailPoint Identity Security Cloud and SecOps Identity Intelligence natively into CrowdStrike Falcon Next-Gen SIEM, Falcon Identity Protection, and Falcon Fusion SOAR.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If CrowdStrike Falcon Next-Gen SIEM adoption accelerates among enterprise SOC teams, then co-sell attachment of SailPoint SecOps Identity Intelligence will increase within 2 quarters.",
+    "source": "SailPoint Press Releases (Dec 18, 2025 and Aug 31, 2026 at Fal.Con 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.683,
+      "excess_corr_3m": 0.645,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "MSFT",
+        "NOW",
+        "NTSK",
+        "OKTA",
+        "ORCL",
+        "PANW",
+        "RBRK",
+        "VRNS"
+      ],
+      "score": 0.9041
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "WK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Workiva offers native Salesforce Connectors (including for Salesforce Sales Cloud and Net Zero Cloud) that feed Salesforce operational and carbon-accounting data into Workiva's financial and ESG reporting platform for joint customers.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise adoption of Salesforce Net Zero Cloud for ESG and CSRD reporting slows, then Workiva's ESG reporting attach rate among joint Salesforce customers will soften within 2 quarters.",
+    "source": "Workiva Salesforce Connector & Net Zero Cloud integration documentation (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.658,
+      "excess_corr_3m": 0.534,
+      "lead_lag": {
+        "leader": "CRM",
+        "lag": 1,
+        "r": 0.1337
+      },
+      "shared_counterparties": [
+        "ORCL",
+        "SAP",
+        "WDAY"
+      ],
+      "score": 0.903
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "CNXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both are global BPO and digital operations providers competing for enterprise outsourcing, AI-enabled operations, and customer/back-office transformation budgets, with cross-listing in BPO/CX competitive landscapes.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Concentrix reports accelerating BPO/CX pricing pressure or AI-driven seat compression in an earnings release, then Genpact's next quarterly revenue growth or bookings guidance will reflect similar headwinds within 1 quarter.",
+    "source": "Concentrix & Genpact Form 10-K competitive landscape analysis (stratrix.com) and 2025-2026 BPO/CX industry reports",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.516,
+      "excess_corr_3m": 0.665,
+      "lead_lag": {
+        "leader": "CNXC",
+        "lag": 3,
+        "r": -0.1376
+      },
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "GLOB",
+        "GOOGL",
+        "INFY",
+        "WIT"
+      ],
+      "score": 0.8991
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "OTEX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "OpenText provides Content Cloud / Extended ECM integrations for Workday HCM to manage employee lifecycle documents, compliance, and HR self-service directly inside the Workday interface.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Workday announces native replacement of external HCM document management at Workday Rising, then OpenText's enterprise content management attach rate in HR deployments will decelerate within 2 quarters.",
+    "source": "OpenText Content Cloud Integrations for Workday (opentext.com, 2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.61,
+      "excess_corr_3m": 0.551,
+      "lead_lag": {
+        "leader": "WDAY",
+        "lag": 1,
+        "r": 0.1491
+      },
+      "shared_counterparties": [
+        "ACN",
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CTSH",
+        "GOOGL",
+        "IBM",
+        "MSFT",
+        "NOW",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.8953
+    }
+  },
+  {
+    "ticker": "NET",
+    "counterparty": "OKTA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cloudflare and Okta maintain an official Zero Trust / SASE technology partnership integrating Okta IAM (SSO/MFA/SCIM) with Cloudflare One (ZTNA), including bidirectional real-time user risk score sharing.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Cloudflare or Okta expands or deprecates their Zero Trust risk-score integration or joint SASE go-to-market, then joint enterprise SASE adoption momentum will shift within 1 to 2 quarters.",
+    "source": "Cloudflare blog: Protect against identity-based attacks by sharing Cloudflare user risk scores with Okta (Oct 2024) & Cloudflare/Okta Zero Trust integration docs",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.546,
+      "excess_corr_3m": 0.628,
+      "lead_lag": {
+        "leader": "OKTA",
+        "lag": 5,
+        "r": -0.1329
+      },
+      "shared_counterparties": [
+        "CRWD",
+        "NTSK",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.8934
+    }
+  },
+  {
+    "ticker": "QLYS",
+    "counterparty": "NTSK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Netskope integrates Qualys vulnerability, web application scan, and asset inventory telemetry into Netskope Cloud Exchange (Risk Exchange) and Device Intelligence via an official Qualys plugin.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Netskope deprecates its Qualys Risk Exchange and Device Intelligence integration in favor of an in-house module, then Qualys VMDR renewal and expansion velocity among joint Netskope SASE accounts will decelerate within 2 quarters.",
+    "source": "Netskope Cloud Exchange Documentation - Qualys Plugin for Risk Exchange and Device Intelligence (netskope.com, accessed 2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.582,
+      "excess_corr_3m": 0.723,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "GOOGL",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.8924
+    }
+  },
+  {
+    "ticker": "AVT",
+    "counterparty": "LFUS",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "Avnet is an authorized global distributor for Littelfuse circuit protection, power control, and sensor components across the Americas and APAC.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Littelfuse experiences a 10% or greater sequential decline in Electronics and Industrial distributor bookings, then Avnet's component distribution revenue growth will slow within 1 quarter.",
+    "source": "Avnet Authorized Supplier Line Card (avnet.com) and Littelfuse, Inc. Form 10-K (FY2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.605,
+      "excess_corr_3m": 0.695,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ARW",
+        "BRK-B",
+        "ETN",
+        "IFNNY",
+        "KN",
+        "ON",
+        "SMTC",
+        "STM",
+        "VSH",
+        "WCC"
+      ],
+      "score": 0.8902
+    }
+  },
+  {
+    "ticker": "GEV",
+    "counterparty": "WCC",
+    "direction": "supplies_to",
+    "type": "power",
+    "what": "WESCO Distribution is an authorized commercial distributor for GE Vernova Electrification and grid solutions products, including protection relays, automation/control systems, surge arresters, and asset monitoring tools.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If GE Vernova Electrification orders for grid protection relays and substation equipment accelerate by more than 15% YoY, then WESCO's Utility and Broadband Solutions electrical distribution revenue will accelerate within 1 to 2 quarters.",
+    "source": "GE Vernova Official Distributor Directory (gevernova.com, accessed 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.415,
+      "excess_corr_3m": 0.69,
+      "lead_lag": {
+        "leader": "WCC",
+        "lag": 5,
+        "r": -0.1931
+      },
+      "shared_counterparties": [
+        "ABBNY",
+        "ETN",
+        "NVDA",
+        "PWR",
+        "SBGSY",
+        "SIEGY",
+        "TEL"
+      ],
+      "score": 0.8892
+    }
+  },
+  {
+    "ticker": "AVT",
+    "counterparty": "DIOD",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "Avnet is a named global authorized distributor for Diodes Incorporated's discrete, logic, analog, and power semiconductor products.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Diodes Incorporated reports a greater than 10% sequential contraction in distributor sell-through or elevated channel inventory weeks, then Avnet's Electronic Components operating group revenue and margin will compress within 1 quarter.",
+    "source": "Diodes Incorporated Form 10-K (FY2025) and Avnet, Inc. Form 10-K (FY2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.448,
+      "excess_corr_3m": 0.682,
+      "lead_lag": {
+        "leader": "DIOD",
+        "lag": 2,
+        "r": -0.164
+      },
+      "shared_counterparties": [
+        "IFNNY",
+        "NXPI",
+        "ON",
+        "VSH"
+      ],
+      "score": 0.8874
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "UiPath is a named technology ecosystem partner of Workday, providing native Integration Service REST connectors and Workday Activity packages to automate HCM and financial workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Workday restricts third-party RPA API access or displaces UiPath connectors with native agentic automation, then UiPath's enterprise net expansion rate in HCM and finance automation accounts will decline within 2 quarters.",
+    "source": "UiPath, Inc. Form 10-K (FY2025) and UiPath Integration Service Documentation (uipath.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.662,
+      "excess_corr_3m": 0.49,
+      "lead_lag": {
+        "leader": "WDAY",
+        "lag": 1,
+        "r": 0.1386
+      },
+      "shared_counterparties": [
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NVDA"
+      ],
+      "score": 0.8852
+    }
+  },
+  {
+    "ticker": "ABBV",
+    "counterparty": "GILD",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both AbbVie and Gilead sell the vast majority of their U.S. pharmaceutical products through the same three wholesale distributors: McKesson (MCK), Cencora (COR), and Cardinal Health (CAH).",
+    "revenue_exposure": "substantially all U.S. sales for ABBV (each <=43% of U.S. gross revenue); ~90% of U.S. gross sales for GILD",
+    "strength": "strong",
+    "hypothesis": "If a major U.S. drug wholesaler (MCK, COR, or CAH) experiences a distribution disruption, credit event, or inventory destocking cycle, then both ABBV and GILD will report correlated U.S. quarterly revenue and working-capital volatility within 1-2 quarters.",
+    "source": "AbbVie FY2025 Form 10-K & Gilead Sciences Form 10-K (SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.448,
+      "excess_corr_3m": 0.629,
+      "lead_lag": {
+        "leader": "GILD",
+        "lag": 2,
+        "r": -0.2102
+      },
+      "shared_counterparties": [
+        "CAH",
+        "COR",
+        "MCK"
+      ],
+      "score": 0.8835
+    }
+  },
+  {
+    "ticker": "ETN",
+    "counterparty": "CMI",
+    "direction": "partners_with",
+    "type": "components",
+    "what": "Eaton and Cummins operate a 50/50 joint venture, Eaton Cummins Automated Transmission Technologies (ECJV), supplying heavy-duty automated transmissions (Endurant) for commercial vehicles in North America and China.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If North American Class 8 truck build rates or Endurant transmission adoption decline by >15% YoY, then both CMI Components segment sales and ETN Vehicle/JV equity income will co-decline within 1-2 quarters.",
+    "source": "Cummins Inc. FY2025 Form 10-K (ECJV disclosure) & Eaton Cummins 500,000th Endurant transmission release (Aug 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.585,
+      "excess_corr_3m": 0.537,
+      "lead_lag": {
+        "leader": "CMI",
+        "lag": 2,
+        "r": -0.1599
+      },
+      "shared_counterparties": [
+        "DE",
+        "EQIX",
+        "GEV",
+        "IRM",
+        "SBGSY",
+        "VRT"
+      ],
+      "score": 0.8811
+    }
+  },
+  {
+    "ticker": "ASAN",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "UiPath provides a native Asana connector in UiPath Integration Service and Asana lists UiPath in its app directory to automate task creation, updates, and event-triggered workflows across enterprise stacks.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If UiPath deprecates its native Asana Integration Service connector or shifts workflow orchestration away from third-party CWM tools, then joint enterprise automation seat expansion slows within 2 quarters.",
+    "source": "UiPath Integration Service Asana Connector documentation & Asana App Directory (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.699,
+      "excess_corr_3m": 0.577,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "GOOGL",
+        "MSFT"
+      ],
+      "score": 0.8782
+    }
+  },
+  {
+    "ticker": "OKTA",
+    "counterparty": "TENB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Tenable and Okta maintain a technology integration via the Okta Integration Network, Okta Workflows connectors, and Tenable One Cloud Exposure's native Okta Organization connector for identity-context vulnerability management and SAML SSO.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Okta restricts read-only API access or identity telemetry sharing for third-party exposure management platforms, then Tenable One's identity-to-vulnerability correlation adoption declines within 1-2 quarters.",
+    "source": "Okta Integration Network & Tenable One Cloud Exposure Okta integration documentation (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.678,
+      "excess_corr_3m": 0.756,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "PANW"
+      ],
+      "score": 0.8771
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "TEAM",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Atlassian provides native Workday HCM integrations for Jira Service Management (GA May 2025) and Teamwork Graph/Rovo (mid-2025) to automate HR/IT onboarding and org-hierarchy syncing.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Atlassian expands native Workday HCM integration adoption across Jira Service Management and Rovo enterprise seats, then JSM HR-service-management attach rates among joint Workday customers will rise over the next 2 to 4 quarters.",
+    "source": "Atlassian Documentation & Cloud Release Notes (May 2025, https://www.atlassian.com/)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.697,
+      "excess_corr_3m": 0.565,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "score": 0.8707
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Veeva is a Workday partner with a standard integration connecting Workday HCM to Veeva Vault CRM Align for automated life sciences field-roster management.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If life sciences enterprises migrate to Veeva Vault CRM with native Workday HCM integration, then joint deployment velocity in pharma commercial operations will increase within 2 to 4 quarters.",
+    "source": "Veeva Systems Partner & Vault CRM Align Documentation (https://www.veeva.com/)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.643,
+      "excess_corr_3m": 0.476,
+      "lead_lag": {
+        "leader": "WDAY",
+        "lag": 1,
+        "r": 0.1416
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "ORCL"
+      ],
+      "score": 0.8703
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "HUBS",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "HubSpot is a documented customer of Workday Adaptive Planning for global financial forecasting, budgeting, and headcount planning.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If HubSpot expands global headcount and multi-product operations, then its Workday Adaptive Planning module and seat consumption will grow over the next 4 quarters.",
+    "source": "Workday Customer Case Study - HubSpot (https://www.workday.com/)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.717,
+      "excess_corr_3m": 0.543,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT"
+      ],
+      "score": 0.87
+    }
+  },
+  {
+    "ticker": "OKTA",
+    "counterparty": "QLYS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Okta is a strategic technology alliance partner in Qualys's mROC program, feeding identity posture telemetry into Qualys Enterprise TruRisk Management via a native connector.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Qualys expands enterprise adoption of its mROC and Enterprise TruRisk Management platform, then joint Okta-Qualys identity-risk deployments will increase within 4 quarters.",
+    "source": "Qualys mROC Program Expansion Announcement (November 2026, qualys.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.605,
+      "excess_corr_3m": 0.648,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.8665
+    }
+  },
+  {
+    "ticker": "ACN",
+    "counterparty": "GIB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Accenture and CGI compete directly for global enterprise and public-sector IT consulting, systems integration, managed IT outsourcing, and AI transformation contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise and government IT transformation budgets tighten, then Accenture and CGI win-rates and bookings in overlapping North American and European RFPs will diverge within 2 quarters.",
+    "source": "CGI Inc. Form 40-F / Annual Information Form (December 2026) and Accenture plc Form 10-K (October 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.663,
+      "excess_corr_3m": 0.607,
+      "lead_lag": {
+        "leader": "GIB",
+        "lag": 3,
+        "r": -0.1411
+      },
+      "shared_counterparties": [
+        "CTSH",
+        "GOOGL"
+      ],
+      "score": 0.8655
+    }
+  },
+  {
+    "ticker": "DIOD",
+    "counterparty": "LFUS",
+    "direction": "competes_with",
+    "type": "components",
+    "what": "Both manufacture and sell discrete semiconductors, power MOSFETs/rectifiers, and TVS/ESD circuit protection diodes into overlapping automotive, industrial, and computing markets.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Diodes Incorporated or Littelfuse cuts prices or expands capacity in TVS diodes and power discretes, then the peer's electronics/discrete gross margin will compress within 2 quarters.",
+    "source": "Littelfuse, Inc. Form 10-K (SEC EDGAR, CIK 0000889331) and Diodes Incorporated Form 10-K (SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.479,
+      "excess_corr_3m": 0.63,
+      "lead_lag": {
+        "leader": "DIOD",
+        "lag": 2,
+        "r": -0.1291
+      },
+      "shared_counterparties": [
+        "IFNNY",
+        "ON",
+        "VSH"
+      ],
+      "score": 0.8589
+    }
+  },
+  {
+    "ticker": "CTSH",
+    "counterparty": "MANH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cognizant is a global system integrator and implementation partner deploying Manhattan Associates' supply chain execution and Manhattan Active Warehouse Management software.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Manhattan Associates accelerates enterprise cloud migrations to Manhattan Active WM, then Cognizant's supply chain implementation services demand will increase within 2 quarters.",
+    "source": "Cognizant Supply Chain Management & Manhattan Associates partner pages (cognizant.com; manh.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.64,
+      "excess_corr_3m": 0.457,
+      "lead_lag": {
+        "leader": "CTSH",
+        "lag": 2,
+        "r": 0.1402
+      },
+      "shared_counterparties": [
+        "ACN",
+        "CGEMY",
+        "CRM",
+        "GOOGL",
+        "IBM",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.8585
+    }
+  },
+  {
+    "ticker": "GLOB",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Globant is an official Appian implementation and consulting partner delivering low-code process orchestration, AI, IDP, and RPA solutions on the Appian platform.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Appian enterprise cloud subscription growth accelerates, then Globant's Appian-certified digital process automation practice bookings will rise within 2 quarters.",
+    "source": "Appian Partner Directory - Globant (appian.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.546,
+      "excess_corr_3m": 0.533,
+      "lead_lag": {
+        "leader": "APPN",
+        "lag": 4,
+        "r": -0.1569
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT"
+      ],
+      "score": 0.8575
+    }
+  },
+  {
+    "ticker": "DOCU",
+    "counterparty": "PEGA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Technology integration partnership embedding DocuSign eSignature and REST API workflows directly into Pegasystems' Pega Platform and CRM case management via an official Pega Marketplace connector.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Pegasystems deprecates or replaces its native DocuSign Marketplace connector with a competing e-signature provider, then DocuSign enterprise workflow attach rates in Pega-centric financial and insurance accounts will decline within 2 quarters.",
+    "source": "Pegasystems press release (Jan 2016) and Pega Marketplace documentation",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.645,
+      "excess_corr_3m": 0.437,
+      "lead_lag": {
+        "leader": "PEGA",
+        "lag": 4,
+        "r": -0.1491
+      },
+      "shared_counterparties": [
+        "CRM",
+        "MSFT",
+        "NOW",
+        "SAP"
+      ],
+      "score": 0.8557
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic technology partnership integrating Adobe Document Services and Acrobat Sign connectors into UiPath's automation platform, alongside UiPath's May 2026 deployment of Adobe Learning Manager for over 2 million learners.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Adobe discontinues native UiPath Integration Service connectors for PDF Services and Acrobat Sign, then UiPath document-automation deal win rates in Adobe-standardized enterprises will fall within 2 quarters.",
+    "source": "UiPath & Adobe partnership announcement (May 2022) and Adobe Learning Manager announcement (May 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.634,
+      "excess_corr_3m": 0.596,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "SNOW"
+      ],
+      "score": 0.8552
+    }
+  },
+  {
+    "ticker": "HUBS",
+    "counterparty": "TEAM",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Product ecosystem integration connecting HubSpot Service Hub and CRM data with Atlassian Jira Software Cloud and Atlassian Rovo Teamwork Graph.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Atlassian or HubSpot terminates native Jira-Service Hub synchronization and Rovo connector support, then joint mid-market SaaS customer retention and cross-sell velocity will soften within 2 quarters.",
+    "source": "HubSpot & Atlassian Jira integration announcement and Atlassian Rovo Teamwork Graph documentation",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.667,
+      "excess_corr_3m": 0.564,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "FRSH",
+        "GOOGL",
+        "MNDY",
+        "MSFT"
+      ],
+      "score": 0.8551
+    }
+  },
+  {
+    "ticker": "VEEV",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Appian is an official Veeva AI and technology partner offering a pre-built Veeva Connected System plug-in that orchestrates life sciences workflows with Veeva Vault RIM.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Veeva restricts third-party API orchestration access for Appian's Veeva Connected System in Vault RIM, then Appian's life sciences regulatory workflow bookings will decline within 2 quarters.",
+    "source": "Appian Veeva AI Partner & AppMarket Connected System documentation (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.638,
+      "excess_corr_3m": 0.428,
+      "lead_lag": {
+        "leader": "VEEV",
+        "lag": 1,
+        "r": 0.1532
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT"
+      ],
+      "score": 0.8496
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both compete in global enterprise IT services, digital transformation, analytics, and business process outsourcing (BPO) contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If DXC wins or loses major enterprise BPO and digital transformation renewals, then Genpact's win rates and bookings growth will shift inversely within 2 quarters.",
+    "source": "Genpact Limited & DXC Technology Form 10-K filings and IT services peer disclosures (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.631,
+      "excess_corr_3m": 0.584,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CTSH",
+        "NOW",
+        "WIT"
+      ],
+      "score": 0.8477
+    }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "RPD",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zscaler and Rapid7 maintain a technology partnership integrating Zscaler NSS, ZIA, and ZCC telemetry with Rapid7 InsightIDR, InsightVM, and Cyber GRC.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Rapid7 or Zscaler deprecates native InsightIDR/NSS or Cyber GRC connectors, then joint enterprise customer adoption and co-sell attach rates will decline within 2 quarters.",
+    "source": "Zscaler Technology Partner Ecosystem & Rapid7 Integration Documentation (zscaler.com, rapid7.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.547,
+      "excess_corr_3m": 0.534,
+      "lead_lag": {
+        "leader": "ZS",
+        "lag": 3,
+        "r": 0.1345
+      },
+      "shared_counterparties": [
+        "CRWD",
+        "FTNT",
+        "PANW",
+        "QLYS"
+      ],
+      "score": 0.8477
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "EPAM",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Genpact and EPAM Systems compete for Fortune 500 enterprise digital transformation, cloud, data analytics, and AI implementation budgets, and EPAM names Genpact in its SEC Form 10-K competition disclosures and DEF 14A peer group.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If EPAM reports accelerating digital-engineering and AI-services win rates or pricing pressure in its quarterly earnings, then Genpact's advanced-technology bookings and revenue growth will face corresponding competitive headwinds over the following 1-2 quarters.",
+    "source": "EPAM Systems Form 10-K (FY2025) & Form DEF 14A Proxy Statements (2025-2026), sec.gov",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.588,
+      "excess_corr_3m": 0.474,
+      "lead_lag": {
+        "leader": "EPAM",
+        "lag": 1,
+        "r": 0.1521
+      },
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "GLOB",
+        "GOOGL",
+        "INFY",
+        "WIT"
+      ],
+      "score": 0.847
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "MNDY",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Adobe (via Adobe Workfront in Digital Experience) and monday.com (monday WorkOS) compete directly in enterprise collaborative work management, marketing workflows, and project portfolio management.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Adobe discloses an acceleration in Workfront net-new enterprise seat additions or bundles Workfront aggressively with Creative/Experience Cloud, then monday.com's upmarket enterprise net dollar retention and $50k+ ARR customer adds will decelerate over the next 2 quarters.",
+    "source": "Adobe Inc. Form 10-K & monday.com Ltd. Form 20-F competitive landscape disclosures (2025-2026), sec.gov",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.643,
+      "excess_corr_3m": 0.57,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ASAN",
+        "CRM",
+        "GOOGL",
+        "HUBS",
+        "MSFT"
+      ],
+      "score": 0.8465
+    }
+  },
+  {
+    "ticker": "S",
+    "counterparty": "QLYS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Qualys maintains an official SentinelOne EDR Connector for Qualys Enterprise TruRisk Management (ETM) that ingests SentinelOne endpoint telemetry via REST API to enrich vulnerability and asset risk scoring.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If SentinelOne expands native vulnerability management (Singularity) at the expense of third-party integrations or deprecates ETM telemetry APIs, then Qualys ETM enterprise adoption and cross-sell velocity among joint endpoint customers will slow within 2 quarters.",
+    "source": "Qualys Enterprise TruRisk Management (ETM) SentinelOne EDR Connector documentation (qualys.com) & SentinelOne Form DEF 14A (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.557,
+      "excess_corr_3m": 0.482,
+      "lead_lag": {
+        "leader": "S",
+        "lag": 3,
+        "r": 0.1708
+      },
+      "shared_counterparties": [
+        "CRWD",
+        "GOOGL",
+        "PANW",
+        "RPD"
+      ],
+      "score": 0.8449
+    }
+  },
+  {
+    "ticker": "DXC",
+    "counterparty": "GLOB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "DXC Technology and Globant compete in global enterprise IT services, application modernization, and AI-enabled digital transformation engagements, with Globant listing DXC among global IT services competitors in its Form 20-F.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise IT services spending shifts further toward AI-native digital engineering studios (Globant) over legacy managed infrastructure and application outsourcing (DXC), then Globant's revenue growth spread over DXC will widen over the next 2-4 quarters.",
+    "source": "Globant S.A. Form 20-F (filed Feb 27, 2026, sec.gov / globant.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.622,
+      "excess_corr_3m": 0.595,
+      "lead_lag": {
+        "leader": "DXC",
+        "lag": 4,
+        "r": -0.1522
+      },
+      "shared_counterparties": [
+        "CTSH",
+        "WIT"
+      ],
+      "score": 0.8443
+    }
+  },
+  {
+    "ticker": "SANM",
+    "counterparty": "AEIS",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both supply precision power subsystems and contract manufacturing services to Applied Materials, Inc. for semiconductor fabrication equipment.",
+    "revenue_exposure": "AEIS: 26% (FY2024 10-K); SANM: major OEM customer (exact FY25 share unknown)",
+    "strength": "strong",
+    "hypothesis": "If Applied Materials reduces semiconductor wafer-fab equipment orders by >15% YoY, then both AEIS and SANM semiconductor-equipment revenues will decline within 1-2 quarters.",
+    "source": "Advanced Energy Industries FY2024 Form 10-K (2025) and Sanmina Corporation Form 10-K filings (2024-2025, sec.gov)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.477,
+      "excess_corr_3m": 0.707,
+      "lead_lag": {
+        "leader": "SANM",
+        "lag": 5,
+        "r": -0.181
+      },
+      "shared_counterparties": [
+        "BHE",
+        "FLEX"
+      ],
+      "score": 0.8427
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "PEGA",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Both compete directly in enterprise Robotic Process Automation (RPA), intelligent process automation, and agentic workflow orchestration.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Pegasystems captures greater enterprise share with Pega RPA and AI workflow suites, then UiPath will experience lower net-new ARR growth and win-rate pressure within 2-4 quarters.",
+    "source": "UiPath Form 10-K and FY2026 Proxy Statement (2025-2026); Gartner Magic Quadrant for Robotic Process Automation (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.608,
+      "excess_corr_3m": 0.624,
+      "lead_lag": {
+        "leader": "PEGA",
+        "lag": 3,
+        "r": -0.132
+      },
+      "shared_counterparties": [
+        "CRM",
+        "MSFT"
+      ],
+      "score": 0.8416
+    }
+  },
+  {
+    "ticker": "VRT",
+    "counterparty": "POWL",
+    "direction": "competes_with",
+    "type": "power",
+    "what": "Both compete to supply medium- and low-voltage electrical switchgear and power distribution equipment for hyperscale and colocation data centers.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscale data center operators shift custom switchgear awards toward Vertiv's expanded E&I Engineering capacity, then Powell Industries' data center backlog growth will slow within 2-3 quarters.",
+    "source": "Vertiv Holdings Form 10-K (2025-2026) and Powell Industries Form 10-K filings (2025-2026, sec.gov)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-20",
+    "evidence": {
+      "excess_corr_1y": 0.489,
+      "excess_corr_3m": 0.548,
+      "lead_lag": {
+        "leader": "VRT",
+        "lag": 2,
+        "r": -0.1628
+      },
+      "shared_counterparties": [
+        "ABBNY",
+        "ETN",
+        "SBGSY"
+      ],
+      "score": 0.8398
+    }
   }
 ]

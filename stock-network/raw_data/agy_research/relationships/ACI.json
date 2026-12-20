@@ -1,0 +1,328 @@
+{
+  "ticker": "ACI",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Primary pharmaceutical wholesaler supplying branded and generic prescription drugs to ACI's 1,700+ in-store pharmacies, currently embroiled in a Dec 2026 breach-of-contract lawsuit over generic fill rates dropping to ~70%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MCK fails to restore generic drug fill rates above 90% at ACI pharmacies, then ACI pharmacy gross margin and script retention will decline within 2 quarters.",
+      "source": "Albertsons v. McKesson Dallas County District Court filing (Dec 4, 2026); Mass Market Retailers / Chain Drug Review (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides BigQuery unified inventory data infrastructure, Gemini Enterprise and Vision AI for produce quality control, Conversational Commerce AI, and DV360 integration for Albertsons Media Collective.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ACI expands Gemini Vision AI quality control across all distribution centers, then fresh produce shrink will decline measurably within 4 quarters.",
+      "source": "Albertsons Companies press releases & Google Cloud blog (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud infrastructure and workforce AI tools including Microsoft 365 Copilot and GitHub Copilot under the Nov 2025 Microsoft Enterprise Skilling Initiative partnership.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ACI completes enterprise-wide Microsoft 365 Copilot and Azure AI deployment, then corporate and supply-chain SG&A as a percentage of sales will improve within 4 quarters.",
+      "source": "Progressive Grocer & Albertsons Companies press release (Nov 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYM",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies AI-powered warehouse automation and robotics systems deployed across select ACI distribution centers to improve fulfillment speed and supply-chain efficiency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SYM accelerates automation retrofits at ACI distribution centers, then ACI's supply-chain labor cost per case will decrease within 4 quarters.",
+      "source": "Symbotic Form 10-K (FY2025/FY2026); Grocery Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Retail Data Cloud and clean-room analytics infrastructure supporting ACI's merchandising, personalization, and retail media data sharing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ACI shifts a larger share of merchandising analytics to Databricks over SNOW, then SNOW's net revenue retention from ACI will decelerate within 3 quarters.",
+      "source": "Snowflake Retail Data Cloud & CIO Dive (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides nationwide e-commerce marketplace ordering, pickup infrastructure across 2,000+ stores, and 30-minute express delivery via Albertsons Rapid.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CART's pending acquisition by DASH faces prolonged regulatory disruption, then ACI's third-party e-commerce order growth will shift toward UBER and owned apps within 2 quarters.",
+      "source": "Instacart & Drug Store News (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Operates on-demand grocery delivery for ACI banners on Uber Eats and integrates Uber One membership perks with Albertsons for U loyalty.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UBER expands Uber One and Albertsons for U cross-promotions, then ACI's digital sales penetration will rise above 11% within 2 quarters.",
+      "source": "Digital Commerce 360 & Drug Store News (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides marketplace delivery, 30-minute express fulfillment, and DoorDash Drive white-label last-mile logistics across nearly 2,000 ACI banner stores.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DASH raises white-label delivery fees for grocers, then ACI's e-commerce gross margin rate will compress within 2 quarters unless offset by Albertsons Media Collective profit.",
+      "source": "PYMNTS & DoorDash announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Serves as foundational demand-side programmatic ad-tech partner for Albertsons Media Collective and its Collective TV connected-TV outcome measurement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CPG advertisers increase programmatic CTV budgets via Collective TV on TTD, then Albertsons Media Collective high-margin revenue will grow faster than core grocery sales within 3 quarters.",
+      "source": "Grocery Dive & Albertsons Media Collective (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Enables offsite social advertising and closed-loop in-store sales attribution for CPG brands through Albertsons Media Collective integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META restricts third-party clean-room attribution signals, then ACI's offsite retail media ROAS reporting on Facebook and Instagram will weaken within 2 quarters.",
+      "source": "Albertsons Media Collective (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Partners with Albertsons Media Collective via clean rooms to connect high-intent recipe and meal-planning ads on Pinterest to verified in-store grocery purchases.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PINS expands shoppable grocery ad formats with ACI, then CPG ad spend allocated to Albertsons Media Collective offsite campaigns will increase within 3 quarters.",
+      "source": "LiveRamp & Albertsons Media Collective case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Through CVS Caremark PBM, contracts with ACI's 1,700+ in-store pharmacies for third-party prescription claims reimbursement while competing in retail pharmacy.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark lowers generic prescription reimbursement rates for retail chains, then ACI's pharmacy gross margin will contract within 2 quarters.",
+      "source": "Albertsons Companies FY2025 Form 10-K (filed Apr 27, 2026); Drug Channels (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Through OptumRx PBM, processes commercial and Medicare Part D prescription claims for ACI's retail pharmacy network under reimbursement contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If OptumRx tightens Maximum Allowable Cost (MAC) reimbursement lists or excludes ACI from preferred Medicare networks, then ACI's pharmacy script growth will decelerate within 2 quarters.",
+      "source": "Albertsons Companies FY2025 Form 10-K (filed Apr 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Through Express Scripts PBM, processes third-party prescription drug claims for ACI's in-store pharmacies and negotiates dispensing reimbursement rates.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If federal or state PBM transparency legislation forces Express Scripts to shift from spread pricing to pass-through fees, then ACI's pharmacy reimbursement volatility will decline within 4 quarters.",
+      "source": "Albertsons Companies FY2025 Form 10-K (filed Apr 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major CPG anchor supplier of carbonated beverages, Gatorade, and Frito-Lay snacks across ACI banners, and a key Albertsons Media Collective advertiser.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PEP implements further wholesale price increases on salty snacks and beverages, then ACI unit volumes in center-store categories will decline within 2 quarters due to private-label trade-down.",
+      "source": "SevenDots & MarketsandMarkets CPG retail reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major CPG anchor supplier of soft drinks, juices, and hydration beverages distributed across ACI's supermarket banners.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KO shifts promotional trade spend toward digital retail media on Albertsons Media Collective, then ACI's gross margin mix will improve within 3 quarters.",
+      "source": "SevenDots CPG retail reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major CPG anchor supplier of household, personal care, and hygiene staples (e.g., Tide, Bounty, Pampers) sold across ACI stores.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If consumer trade-down accelerates into ACI's Own Brands household items, then PG's unit share at ACI will decline within 2 quarters.",
+      "source": "MarketsandMarkets & ACI FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Core payment card network processing debit and credit transactions across ACI's physical POS terminals, mobile app, and e-commerce checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If V increases U.S. credit card interchange fees or debit routing restrictions fail to lower swipe costs, then ACI's payment processing SG&A expense will rise within 2 quarters.",
+      "source": "ACI payment disclosures & interchange litigation reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Core payment card network processing credit and debit card transactions across ACI's retail stores and digital commerce channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If federal swipe-fee regulation mandates dual-network routing on credit cards, then ACI's payment processing costs as a percentage of sales will decline within 4 quarters.",
+      "source": "ACI payment disclosures & interchange litigation reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides digital wallet checkout and Venmo/PayPal payout rails for Albertsons for U digital rebates and manufacturer cashback promotions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ACI expands PayPal and Venmo instant rebate redemptions in its loyalty app, then digital coupon engagement among younger shoppers will increase within 3 quarters.",
+      "source": "Albertsons.com & PYMNTS (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest pure-play traditional U.S. supermarket competitor and active legal adversary in litigation over a $600M termination fee following the Dec 2024 blocked merger.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If KR wins summary judgment avoiding the $600M termination fee or steps up regional price investments in overlapping markets, then ACI's identical sales and gross margin will face pressure within 2 quarters.",
+      "source": "Albertsons Companies FY2025 Form 10-K (filed Apr 27, 2026); Fintel (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest U.S. grocery retailer competing aggressively against ACI on everyday low prices (EDLP), omnichannel pickup, and pharmacy services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If WMT expands grocery price rollbacks during periods of consumer inflation fatigue, then ACI's identical grocery sales growth will slow within 2 quarters.",
+      "source": "NRF Top Retailers & Capital One Shopping (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes across fresh and center-store grocery and fast delivery via Whole Foods Market, Amazon Fresh, and Prime Same-Day grocery delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN expands Prime same-day perishable grocery delivery into additional ACI metro areas, then ACI's digital order growth in those regions will decelerate within 3 quarters.",
+      "source": "FTC/Court merger filings & retail industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Membership warehouse club capturing high-volume bulk grocery, fresh food, and pharmacy share from conventional supermarkets like ACI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If COST maintains mid-single-digit U.S. traffic growth in fresh food and staples, then ACI's basket size in suburban markets will face downward pressure within 3 quarters.",
+      "source": "NRF & Chain Store Age (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mass merchandiser competing with ACI on fresh/packaged groceries, owned brands, and popular curbside Drive Up fulfillment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TGT expands fresh food assortments and Drive Up grocery promotions, then ACI will experience higher promotional intensity in overlapping urban/suburban corridors within 2 quarters.",
+      "source": "Wikipedia / NRF retail rankings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RAMP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate: provides clean-room (Safe Haven) and cross-media incrementality multi-touch attribution infrastructure powering Albertsons Media Collective.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CPG advertisers adopt RAMP's multi-touch attribution tool inside Albertsons Media Collective at scale, then ACI's retail media ad spend retention will increase within 3 quarters.",
+      "source": "LiveRamp press releases & Progressive Grocer (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MDLZ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate: major CPG supplier of biscuits, snacks, and confectionery (Oreo, Ritz, Triscuit) and active Albertsons Media Collective clean-room advertiser.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MDLZ shifts a larger share of shopper marketing into ACI's closed-loop clean-room campaigns, then MDLZ's snack category sales velocity at ACI will outperform category averages within 2 quarters.",
+      "source": "LiveRamp & Albertsons Media Collective case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: partners with ACI to accept Synchrony's CareCredit health and wellness credit card across ~2,200 stores for pharmacy, OTC, and wellness purchases.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If consumer out-of-pocket healthcare costs rise, then CareCredit transaction volume at ACI pharmacies will grow faster than cash/debit tenders within 3 quarters.",
+      "source": "Synchrony Financial press release (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (ended Feb 28, 2026, filed Apr 27, 2026; $83.17B total revenue), ACI reports no material retail customer concentration across its millions of grocery shoppers. However, its pharmacy segment (~11.9% of retail sales across 1,700+ pharmacies) relies heavily on third-party payor contracts with major PBMs (CVS Caremark, OptumRx, Express Scripts) and government programs (Medicare/Medicaid), though no single pharmacy payor exceeds 10% of consolidated revenue. On the supplier side, ACI states it is not dependent on any single general grocery supplier, though it relies critically on McKesson for pharmaceutical distribution.",
+  "key_risks": [
+    "McKesson pharmaceutical supply disruption and Dec 2026 breach-of-contract lawsuit over generic drug fill rates dropping to ~70%",
+    "Pharmacy gross margin compression from Inflation Reduction Act (IRA) Medicare drug price negotiations (-120 bps headwind in Q2 FY2026) and PBM reimbursement pressure",
+    "Intense grocery price competition from Walmart, Kroger, Costco, Amazon, and Target alongside ongoing $600M Kroger merger termination-fee litigation",
+    "Unionized store and distribution-center workforce collective bargaining, wage inflation, and multiemployer pension obligations",
+    "E-commerce last-mile fulfillment costs compressing gross margins as digital sales scale (~10.5% penetration), plus reductions in SNAP government assistance",
+    "Cybersecurity, data privacy, and execution risks around large-scale AI/cloud modernization and the ACI Edge operational realignment"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:46:10",
+    "seconds": 114
+  }
+}

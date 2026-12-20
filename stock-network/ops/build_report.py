@@ -756,7 +756,7 @@ def render_all(D):
     summary = summary_sentence(plan.get("rationale"))
     oy = D["one_year"]
     tech1, spy1 = oy.get("TECH100"), oy.get("SPY")
-    fig = [("Capital (simulated)", money(cap), f"{n_pos} positions"),
+    fig = [("Capital (simulated)", money(cap), f"{n_pos} positions" + (f"; carried in from the original {money(fnum(plan.get('start_capital')))} start" if plan.get("carried_in") else "")),
            ("Cash left", money(cash, 0), f"{cash / cap * 100:.1f}% of capital" if cap else ""),
            ("Mean pairwise correlation", f"{D['mean_corr']:.2f}" if D["mean_corr"] is not None else "n/a",
             "among the picks, lower is more diversified"),
@@ -1099,7 +1099,7 @@ details p{max-width:72ch;margin-top:8px}
 <div class="st"><b>Recommend</b>Score, pick the 12 strongest names agy backs, size, whole shares.</div>
 <div class="st"><b>Track</b>Mark the plan to market against SPY, QQQ, SOXX.</div>
 <div class="st"><b>Learn</b>Attribution and signal tests; bounded weight changes.</div>
-<div class="st"><b>Archive</b>Ledger and equity curve from $30,000.</div>
+<div class="st"><b>Archive</b>Ledger and equity curve from the original $30,000; each plan starts from the carried book value.</div>
 <div class="loop"></div><p class="looptxt">Learn feeds back into Recommend</p>
 </div>
 <p class="chk" style="margin-top:10px">%%LEARNER%%</p>

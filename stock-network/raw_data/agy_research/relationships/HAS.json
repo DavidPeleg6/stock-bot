@@ -1,0 +1,162 @@
+{
+  "ticker": "HAS",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hasbro sells consumer toys, board games, and Wizards of the Coast tabletop products to Amazon as its single largest retail customer.",
+      "revenue_exposure": "~11% of HAS consolidated net revenue (FY2025 10-K, filed Feb 25, 2026; 11% in FY2024 and FY2023)",
+      "strength": "critical",
+      "hypothesis": "If AMZN reduces toy and game inventory replenishment ahead of Q4 holiday peak, then HAS Consumer Products North America revenue will miss consensus by >3% within 1-2 quarters.",
+      "source": "Hasbro, Inc. Form 10-K for FY ended Dec 28, 2025 (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Hasbro distributes mass-market toys, action figures, and board games across Walmart's global retail stores and e-commerce platform.",
+      "revenue_exposure": "~9% of HAS consolidated net revenue (FY2025 10-K, filed Feb 25, 2026; down from 12% in FY2024 and 11% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If WMT cuts shelf space allocation or delays seasonal purchase orders for Consumer Products, then HAS gross margin and Consumer Products revenue will decline within 1-2 quarters.",
+      "source": "Hasbro, Inc. Form 10-K for FY ended Dec 28, 2025 (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target is a core U.S. mass-market retail distribution partner for Hasbro toys, games, and licensed merchandise.",
+      "revenue_exposure": "unknown (below individual 10-K threshold in FY2025; part of top 5 customers at ~35% of HAS revenue; historically ~8%)",
+      "strength": "strong",
+      "hypothesis": "If TGT experiences weaker discretionary traffic in kids and family categories, then HAS U.S. Consumer Products sell-through will decelerate within 1 quarter.",
+      "source": "Hasbro, Inc. Form 10-K for FY ended Dec 28, 2025 (filed Feb 25, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Hasbro licenses Disney's Marvel and Star Wars franchises for action figures, toys, games, and Magic: The Gathering Universes Beyond sets under multi-year agreements with minimum guaranteed royalties.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DIS delays major Marvel or Star Wars theatrical releases or streaming slate, then HAS licensed Consumer Products sales will fall short of minimum royalty guarantees, triggering royalty write-offs within 2-4 quarters.",
+      "source": "Hasbro, Inc. Form 10-K for FY ended Dec 28, 2025 (filed Feb 25, 2026) & Universes Beyond announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Mattel is Hasbro's primary global toy and family entertainment rival across action figures, dolls, games, and retail shelf space, while also collaborating selectively on co-branded lines like Netflix's KPop Demon Hunters.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MAT gains retail shelf space or wins major entertainment master toy licenses (such as Paramount's TMNT starting 2027), then HAS Consumer Products market share and operating leverage will compress within 2-4 quarters.",
+      "source": "Hasbro, Inc. & Mattel, Inc. Form 10-K filings (2026) and Brands Untapped (late 2025/Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTDOY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Hasbro signed a multi-year licensing partnership with Nintendo in July 2026 to produce The Legend of Zelda toys, action figures, and role-play products launching in 2027, following ex-Nintendo of America COO Doug Bowser joining Hasbro's board in Jan 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NTDOY launches major Legend of Zelda media or software titles in 2027 alongside Hasbro's product rollout, then HAS Consumer Products gaming-adjacent toy revenue will accelerate within 2-4 quarters of launch.",
+      "source": "Hasbro press releases (Jan 2026 & July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Hasbro partners with Netflix on IP adaptations (Monopoly reality series, D&D live-action, MTG animated series) and co-master toy/game licensing for Netflix's KPop Demon Hunters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NFLX's Magic: The Gathering or D&D series achieve top-10 global streaming viewership upon release, then HAS Wizards of the Coast new player acquisition and tabletop sales will increase within 1-2 quarters.",
+      "source": "Brands Untapped & Hasbro Monopoly GO! / Netflix development reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple distributes Hasbro's Magic: The Gathering Arena and licensed mobile games such as Monopoly GO! via the iOS App Store, taking platform distribution fees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AAPL lowers App Store commission rates or relaxes third-party payment rules, then HAS Digital and Licensed Gaming net margins will expand within 2-4 quarters.",
+      "source": "Apple App Store listings & Hasbro FY2025 10-K Digital and Licensed Gaming segment ($500.3M)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google distributes Magic: The Gathering Arena and licensed mobile titles such as Monopoly GO! on Android via the Google Play Store.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL revises Google Play Store billing fees or user-acquisition ad targeting policies, then HAS mobile gaming royalty and Arena monetization margins will shift within 2-4 quarters.",
+      "source": "Google Play Store listings & Hasbro FY2025 10-K Digital and Licensed Gaming segment ($500.3M)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Hasbro has featured Sony Pictures IP crossovers such as Ghostbusters in Monopoly GO! and distributes digital gaming titles within Sony's broader console/entertainment ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SONY expands PlayStation or Sony Pictures IP licensing into Magic: The Gathering Universes Beyond or Monopoly GO! events, then HAS digital licensing revenue will receive a single-quarter engagement lift within 1-2 quarters.",
+      "source": "Hasbro Monopoly GO! crossover announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RBLX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Roblox operates a self-serve IP License Manager launched in July 2025 enabling brand holders like Hasbro to license interactive brand experiences to Roblox creators.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If RBLX scales branded IP creator licensing adoption among Hasbro franchises, then HAS digital brand engagement and licensing royalties will grow modestly within 2-4 quarters.",
+      "source": "Roblox IP Licensing Platform announcement (July 2025)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SQNNY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Square Enix (expansion candidate, OTC ADR) licensed Final Fantasy to Hasbro for a Magic: The Gathering Universes Beyond set that generated a record $200M on its June 13, 2025 launch day and remained a major backlist driver in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SQNNY and HAS expand their collaboration to additional Square Enix RPG franchises beyond Final Fantasy, then HAS Wizards of the Coast tabletop revenue will see another >$100M+ launch spike within 1 quarter of release.",
+      "source": "Hasbro Q2 2025 Earnings Call / IGN / CardsRealm (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NCBDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bandai Namco (expansion candidate, OTC ADR) competes directly with Hasbro in global action figures, collector toys, and trading card games such as One Piece and Dragon Ball TCGs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NCBDY accelerates global print capacity and retail shelf expansion for One Piece and other anime TCGs, then HAS Magic: The Gathering specialty hobby channel share could face incremental competition within 2-4 quarters.",
+      "source": "Hasbro Form 10-K competitive landscape disclosures (2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (Form 10-K filed Feb 25, 2026), Hasbro's top five customers accounted for ~35% of consolidated global net revenues ($4,701.3M total). Amazon accounted for 11% (flat vs. 11% in FY2024 and FY2023) and Walmart accounted for 9% (down from 12% in FY2024 and 11% in FY2023), totaling 20% combined; Target fell below the individual 10-K footnote disclosure threshold.",
+  "key_risks": [
+    "High retail customer concentration with Amazon (11%), Walmart (9%), and top five customers (~35%) exposing Hasbro to retailer inventory destocking and margin pressure.",
+    "Dependence on third-party entertainment licensors (such as Disney for Marvel/Star Wars and Square Enix for Final Fantasy) involving substantial minimum guaranteed royalties that risk write-offs if licensed toy/game sales underperform.",
+    "Tariff and trade policy volatility impacting imported Consumer Products (physical toys), despite $54.5M in IEEPA tariff recoveries recognized in Q3 2026 and lower tariff exposure in Wizards of the Coast's U.S./Japan card printing supply chain.",
+    "Heavy profit concentration in Wizards of the Coast ($2,186.9M FY2025 revenue, +44.7% YoY; MTG >$600M in Q3 2026), creating vulnerability to Magic: The Gathering set-cadence fatigue or Universes Beyond licensing cost inflation.",
+    "Intense competition from global toy and TCG rivals including Mattel, LEGO, and Bandai Namco across shrinking traditional toy shelf space."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:49:25",
+    "seconds": 81
+  }
+}

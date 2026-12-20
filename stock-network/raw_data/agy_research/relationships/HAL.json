@@ -1,0 +1,173 @@
+{
+  "ticker": "HAL",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "SLB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes globally across oilfield services including drilling, completions, digital subsurface software, and integrated well construction.",
+      "revenue_exposure": "unknown (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If SLB wins additional multi-year integrated well construction contracts in the Middle East or offshore Guyana, then HAL's international market share and pricing power in those tenders will face compression within 2-4 quarters.",
+      "source": "Halliburton FY2025 Form 10-K (Feb 6, 2026); SLB press releases (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in oilfield equipment, completions, artificial lift, and industrial energy services globally.",
+      "revenue_exposure": "unknown (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If BKR expands integrated equipment and completions awards in international LNG and offshore markets, then HAL will face increased bid competition in Drilling and Evaluation within 2-4 quarters.",
+      "source": "Halliburton FY2025 Form 10-K (Feb 6, 2026); Baker Hughes announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides automated geological well placement, LOGIX orchestration, and EarthStar ultra-deep resistivity services for offshore Guyana drilling.",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If XOM accelerates offshore development drilling in Guyana's Stabroek Block, then HAL's Drilling and Evaluation segment revenue in Latin America will increase within 1-2 quarters.",
+      "source": "Halliburton press release on ExxonMobil Guyana closed-loop well placement (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies closed-loop intelligent hydraulic fracturing services combining ZEUS IQ, OCTIV auto frac, and Sensori monitoring in US shale.",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If CVX increases completion activity in Colorado and Permian basins, then HAL's Completion and Production utilization and electric frac margins will improve within 1-2 quarters.",
+      "source": "Halliburton press release on Chevron intelligent hydraulic fracturing collaboration (June 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides multi-year well stimulation and completion services for offshore operations in the North Sea.",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If COP reduces North Sea capital expenditure or delays well intervention schedules, then HAL's Europe/Africa/CIS stimulation revenue will decline within 2 quarters.",
+      "source": "Euro-Petrole / Halliburton North Sea contract report (August 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHEL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies multi-year integrated completions services for the Malikai Phase 3 deepwater development offshore Malaysia.",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If SHEL advances deepwater development milestones in Malaysia and Southeast Asia, then HAL's Middle East/Asia completion tool deliveries will rise within 2-3 quarters.",
+      "source": "Halliburton press release on Sabah Shell Petroleum Malikai Phase 3 contract (December 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides integrated deepwater appraisal drilling in Brazil (Bumerangue) and CCS well completions/monitoring in the UK (NEP).",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If BP sanctions full field development at Bumerangue offshore Brazil following appraisal, then HAL's Brazil Drilling and Evaluation backlog will expand within 2-4 quarters.",
+      "source": "Halliburton press releases on bp Bumerangue (August 2026) and Northern Endurance Partnership (August 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PBR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides multi-year offshore integrated drilling, SmartWell intelligent completions, and vessel stimulation across Buzios, Sepia, and Atapu fields.",
+      "revenue_exposure": "unknown (<10% of HAL revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If PBR increases deepwater pre-salt well count in Brazil, then HAL's Latin America completion and offshore drilling revenue will grow within 1-3 quarters.",
+      "source": "Halliburton press releases on Petrobras drilling (January 2025) and deepwater completions (October 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud infrastructure and collaborates on OSDU Data Mesh and DecisionSpace 365 subsurface digital workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT Azure experiences regional cloud outages or delays in AI infrastructure scaling, then HAL's Landmark and DecisionSpace 365 SaaS customer deployments will face service disruptions within 1 quarter.",
+      "source": "Halliburton & Aker BP OSDU Data Mesh / Azure announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Supplies AWS cloud services including Amazon Bedrock, Nova, and FSx to power HAL's Seismic Engine generative AI workflows and iEnergy SaaS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HAL expands iEnergy and Seismic Engine AI adoption among E&P clients, then HAL's AWS cloud consumption and software-as-a-service gross margins will increase within 2-3 quarters.",
+      "source": "AWS Generative AI Innovation Center / Halliburton Landmark case study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTAP",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides ONTAP enterprise storage architecture via Amazon FSx for NetApp ONTAP to run HAL's iEnergy high-throughput seismic datasets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HAL migrates additional Landmark subsurface workloads to iEnergy, then NTAP's cloud storage consumption through AWS FSx will rise within 2 quarters.",
+      "source": "Amazon Web Services / Halliburton Landmark iEnergy migration case study (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides SAP S/4HANA enterprise resource planning software and Business Network for HAL's global procurement, finance, and operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HAL completes post-go-live stabilization of SAP S/4HANA following its October 2026 launch, then HAL's working capital inventory buildup will normalize and back-office costs will decline within 2-4 quarters.",
+      "source": "Halliburton Q3 2026 Earnings Call Transcript (Oct 20, 2026); Halliburton SAP S4 supplier portal (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Provides enterprise IT and cloud transformation consulting (with Avanade) supporting HAL's Azure migration and digital platform scaling.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HAL curtails discretionary digital and back-office transformation spending during an oilfield downcycle, then ACN's energy-sector consulting billings with HAL will decline within 1-2 quarters.",
+      "source": "Halliburton / Accenture Azure cloud alliance disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Tier 4 Final Dynamic Gas Blending (DGB) dual-fuel engines used in HAL's high-horsepower pressure-pumping and fracturing fleets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If North America hydraulic fracturing demand recovers and HAL resumes fleet upgrades, then CAT's oilfield engine orders from HAL will increase within 2 quarters.",
+      "source": "Caterpillar oilfield DGB engine disclosures & industry reporting (2024-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per Halliburton's FY2025 Form 10-K (filed February 6, 2026), no single customer represented more than 10% of consolidated revenue ($22,184 million total revenue in FY2025; ~39% U.S. and ~61% international).",
+  "key_risks": [
+    "North America hydraulic fracturing softness and pricing pressure (North America revenue declined 9% YoY to $2.2B in Q3 2026)",
+    "Global oil and natural gas price volatility driving E&P customer capital spending cuts",
+    "Single-source supplier dependencies and logistics bottlenecks in sand (proppants), chemicals, electronic components, rail, and trucking",
+    "Geopolitical, sanctions, tariff, and national oil company (NOC) contract execution risks including slower Saudi contract startups",
+    "Cybersecurity vulnerabilities and working-capital/inventory impacts from the SAP S/4HANA ERP rollout"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:53:12",
+    "seconds": 88
+  }
+}

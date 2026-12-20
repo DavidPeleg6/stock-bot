@@ -1,0 +1,151 @@
+{
+  "ticker": "AGCO",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "TRMB",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AGCO holds an 85% controlling stake and Trimble holds a 15% stake in the PTx Trimble joint venture (closed April 1, 2024), delivering mixed-fleet precision agriculture guidance, autonomy, and software solutions.",
+      "revenue_exposure": "PTx precision ag segment (Precision Planting + PTx Trimble) generates ~$860M (~8.5% of AGCO FY2025 net sales of $10.08B); Trimble's 15% equity-method share is unknown",
+      "strength": "critical",
+      "hypothesis": "If farm machinery capital expenditure rebounds in North America and Europe, then AGCO's PTx Trimble precision ag revenue and Trimble's equity-method JV income will increase year-over-year within 2 quarters.",
+      "source": "AGCO FY2025 Form 10-K (filed Feb 2026) and Q3 2026 Form 10-Q; https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Deere & Company is AGCO's largest global competitor across full-line agricultural equipment, high-horsepower tractors, combines, and precision agriculture technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Deere aggressively discounts high-horsepower tractors or expands retrofit precision ag offerings during a farm downturn, then AGCO's North American and EME market share or operating margins will compress within 2-4 quarters.",
+      "source": "AGCO FY2025 Form 10-K (Item 1 & Item 1A) and Deere & Company Form 10-K; https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CNH Industrial N.V. (Case IH, New Holland) is explicitly cited in AGCO's 10-K alongside Deere as one of AGCO's two primary global agricultural machinery competitors.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CNH accelerates factory-fit precision ag adoption or promotional dealer financing in Europe and South America, then AGCO's regional net sales volume growth will trail industry retail demand within 2 quarters.",
+      "source": "AGCO FY2025 Form 10-K and CNH Industrial Form 10-K; https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KUBTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kubota Corporation competes with AGCO globally in agricultural tractors and farm machinery, particularly in low-to-mid horsepower and utility tractor segments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Kubota expands dealer penetration in European and North American mid-horsepower tractor segments, then AGCO's Massey Ferguson and Valtra unit volumes will face increased pricing pressure within 3-4 quarters.",
+      "source": "AGCO Form 10-K and Deere & Company Form 10-K competitor disclosures; https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TWI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Titan International supplies agricultural wheels, tires, assemblies, and undercarriage components to AGCO as an OEM customer for farm machinery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AGCO cuts North American and European tractor production schedules by more than 10% in response to dealer destocking, then Titan International's agricultural segment OEM sales will decline within 1-2 quarters.",
+      "source": "Titan International, Inc. Form 10-K (OEM customer disclosures); https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Infosys provides IT infrastructure modernization (Infosys Cobalt), HR BPM operations, and generative AI automation (Infosys Topaz) under an expanded July 2025 strategic partnership.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infosys successfully automates AGCO's core IT and HR workflows under the July 2025 agreement, then AGCO's SG&A as a percentage of net sales will decline by at least 20-30 bps within 4 quarters.",
+      "source": "Infosys / AGCO Expanded Partnership Announcement (July 2025); https://www.infosys.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Microsoft provides Microsoft 365 Copilot and Copilot Studio agentic AI platforms deployed across AGCO in 2025-2026 to accelerate manufacturing quality reviews and supply-chain workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AGCO scales Microsoft Copilot Studio quality-review agents across its global manufacturing plants in 2026, then AGCO's warranty and quality-validation cycle times will decrease measurably within 2-4 quarters.",
+      "source": "Microsoft Customer Story / AGCO AI Transformation Coverage (2025-2026); https://www.microsoft.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides enterprise process transformation and ERP software (including SAP Signavio) used by AGCO to optimize order-to-cash, vendor invoicing, and global supply-chain transparency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AGCO experiences delays in global SAP process standardization across its manufacturing and PTx divisions, then working capital efficiency and inventory turns will lag management targets within 2-4 quarters.",
+      "source": "SAP Customer Case Study / AGCO Process Transformation; https://www.sap.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Siemens Digital Industries Software provides Simcenter simulation and durability testing software used by AGCO to engineer and validate agricultural tractors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AGCO expands adoption of Siemens Simcenter virtual durability testing for new Fendt and Massey Ferguson platforms, then R&D physical prototyping costs will decline within 4 quarters.",
+      "source": "Siemens Digital Industries Software Customer Case Study; https://www.siemens.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ETN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Eaton Corporation supplies heavy-duty transmissions, drivetrain solutions, and hydraulic components integrated into AGCO agricultural tractors, particularly in South America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eaton experiences hydraulic or drivetrain component supply bottlenecks, then AGCO's South American tractor assembly output will face shipment delays within 1-2 quarters.",
+      "source": "Eaton OEM product documentation and aftermarket cross-references; https://www.eaton.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "TE Connectivity supplies ruggedized electrical connectors, sensors, and wiring systems designed for harsh off-highway agricultural environments on AGCO machinery.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AGCO increases production of electronically controlled precision ag tractors, then TE Connectivity's industrial and commercial transportation sensor content per AGCO vehicle will increase within 2-4 quarters.",
+      "source": "TE Connectivity Industrial & Commercial Transportation product documentation; https://www.te.com/",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Cummins has historically supplied diesel engines for select AGCO tractor lines, though AGCO primarily manufactures its core engines in-house via AGCO Power.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AGCO shifts additional mid-range or regional tractor platforms from third-party engines to in-house AGCO Power engines, then Cummins' off-highway agricultural OEM engine volume to AGCO will decline within 4 quarters.",
+      "source": "AGCO FY2025 Form 10-K (AGCO Power disclosure) and equipment engine specifications; https://www.sec.gov/",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per AGCO's FY2025 Form 10-K, AGCO sells its agricultural machinery, precision ag technology, and replacement parts primarily through ~2,800 independent dealers and distributors across ~140 countries rather than directly to end-users, so no single customer accounts for 10% or more of consolidated net sales. Following a July/September 2025 legal and commercial settlement, AGCO sold its minority stake in TAFE back to TAFE for $260M and terminated prior commercial and brand agreements.",
+  "key_risks": [
+    "Cyclical agricultural downturn and lower net farm income depressing global tractor and combine demand (FY2025 net sales fell 13.5% YoY to $10.08B; Q3 2026 net sales fell 8.6% YoY to $2.26B).",
+    "Reliance on external and sole-source component suppliers where insolvencies, logistics bottlenecks, or raw material shortages can halt assembly lines.",
+    "Elevated debt and interest expense resulting from financing the $1.954B cash contribution to the PTx Trimble joint venture.",
+    "Financial and operational health of ~2,800 independent dealers managing elevated inventory levels during weak retail demand.",
+    "Intense competition from larger, better-capitalized rivals Deere & Company and CNH Industrial, as well as Kubota and CLAAS, particularly in precision agriculture and autonomy."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:53:20",
+    "seconds": 94
+  }
+}

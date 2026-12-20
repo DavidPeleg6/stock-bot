@@ -127,6 +127,57 @@ def ctx_from(args):
     return Ctx(getattr(args, "out_dir", None), getattr(args, "config", None))
 
 
+START_CAPITAL = 30000   # the original paper-book start; plans after the first carry the real book value instead
+
+
+def carry_path(rec_dir):
+    return Path(rec_dir) / "book_carry.json"
+
+
+def carry_segments(rec_dir):
+    """Superseded (replaced mid-month) plans: [{month, plan, entry_date, end_date, start_value, end_value, return_pct, spy_return_pct, tech100_return_pct}]."""
+    return (load_json(carry_path(rec_dir), {}) or {}).get("segments", [])
+
+
+def record_superseded(rec_dir, month, note=None):
+    """Call BEFORE a month's plan/tracking are overwritten by a re-plan: books the old plan's result so far
+    (its tracking value at the last mark) as a carry segment, so the new plan starts from that real value."""
+    rec_dir = Path(rec_dir)
+    plan, tr = load_json(rec_dir / f"{month}.json", {}) or {}, load_json(rec_dir / f"{month}.tracking.json", {}) or {}
+    if not plan or not tr or tr.get("finalized") or tr.get("pnl_pct") is None:
+        return None
+    key = plan.get("created_at")
+    doc = load_json(carry_path(rec_dir), {}) or {"segments": []}
+    if any(s.get("plan_created_at") == key for s in doc["segments"]):
+        return None
+    bm = tr.get("benchmarks_pct") or {}
+    seg = {"month": month, "plan": f"{month} (created {key})", "plan_created_at": key, "entry_date": tr.get("entry_date"),
+           "end_date": tr.get("as_of"), "start_value": tr.get("capital"), "end_value": tr.get("value"),
+           "return_pct": tr.get("pnl_pct"), "spy_return_pct": bm.get("SPY"), "tech100_return_pct": bm.get("TECH100"),
+           "note": note or "plan replaced by a re-plan; its result so far is carried into the next plan's starting capital"}
+    doc["segments"].append(seg)
+    doc["updated"] = datetime.now().isoformat(timespec="seconds")
+    save_json(carry_path(rec_dir), doc)
+    return seg
+
+
+def book_value_before(rec_dir, month, start_capital=START_CAPITAL):
+    """Real book value a plan for `month` starts from: start capital compounded through every superseded segment
+    (recorded in month <= `month`) and every finalized monthly plan before `month`. Falls back to start capital."""
+    rec_dir = Path(rec_dir)
+    eq = float(start_capital)
+    steps = [(s["month"], s.get("end_date") or "", float(s["return_pct"]), s.get("start_value"), s.get("end_value"))
+             for s in carry_segments(rec_dir) if s["month"] <= month]
+    for p in rec_dir.glob("????-??.tracking.json"):
+        t = load_json(p, {}) or {}
+        if t.get("finalized") and t.get("month") and t["month"] < month and t.get("return_pct") is not None:
+            steps.append((t["month"], "9999", float(t["return_pct"]), t.get("capital"), t.get("value")))   # a finished month sorts after replans inside it
+    for _, _, r, sv, ev in sorted(steps, key=lambda s: s[:3]):
+        # use the exact dollar end value when the plan really started from the current book (avoids 3-decimal % rounding drift)
+        eq = float(ev) if (sv is not None and ev is not None and abs(eq - float(sv)) < 0.5) else eq * (1 + r / 100)
+    return round(eq, 2)
+
+
 def load_config(path=DEFAULT_CONFIG_PATH):
     path = Path(path)
     cfg = load_json(path)

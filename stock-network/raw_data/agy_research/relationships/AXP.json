@@ -1,0 +1,250 @@
+{
+  "ticker": "AXP",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "DAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: AXP's largest co-brand card partner, issuing Delta SkyMiles consumer and business credit cards.",
+      "revenue_exposure": "~13% of AXP worldwide billed business and ~21% of Card Member loans (FY2025 10-K); $8.2B paid to DAL in 2025",
+      "strength": "critical",
+      "hypothesis": "If Delta Air Lines experiences a >10% decline in passenger capacity or fails to renew its co-brand agreement beyond 2029, then AXP's worldwide billed business growth will decelerate by at least 200 bps within 2 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026); Delta Air Lines 2025 disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HLT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: Key hospitality co-brand partner offering Hilton Honors American Express cards and Resy dining perks.",
+      "revenue_exposure": "Part of ~26% total AXP worldwide billed business across all co-brand portfolios (FY2025 10-K); individual share unknown",
+      "strength": "strong",
+      "hypothesis": "If Hilton Worldwide Holdings shifts its primary U.S. co-brand card exclusivity to a competing bank issuer upon contract renewal, then AXP's travel and entertainment billed business will decline by 1-3% within 4 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MAR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: Key hospitality co-brand partner offering Marriott Bonvoy American Express cards (split alongside Chase).",
+      "revenue_exposure": "Part of ~26% total AXP worldwide billed business across all co-brand portfolios (FY2025 10-K); individual share unknown",
+      "strength": "strong",
+      "hypothesis": "If Marriott International consolidates its U.S. co-brand portfolio exclusively with JPMorgan Chase, then AXP's hospitality-linked card acquisition and billed volume will drop noticeably within 3 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest global general-purpose payment card network, competing directly with AXP's closed-loop network for merchant acceptance and purchase volume.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa lowers its premium credit interchange or expands merchant routing incentives in the U.S., then AXP's average merchant discount rate will compress by 3-5 bps within 4 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global payment card network competing with AXP in purchase volume, co-brand RFPs, and emerging agentic commerce rails.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard wins a major U.S. airline or hotel co-brand portfolio away from AXP, then AXP's billed business growth will lag consensus by >150 bps within 2 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. card issuer and owner of the Discover/Diners Club network, competing with AXP in premium consumer, commercial, and network segments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One accelerates premium travel card marketing and leverages Discover's proprietary network for closed-loop merchant deals, then AXP's U.S. consumer card acquisition costs will rise by >5% within 4 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Leading U.S. card issuer competing fiercely with AXP for affluent consumers (Chase Sapphire), SMEs, and co-brand partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase refreshes its Sapphire Reserve rewards structure with higher travel and dining multipliers, then AXP's U.S. Platinum net card retention or acquisition growth will slow within 2 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. and international credit card issuer competing with AXP in consumer lending and co-brand partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup expands premium travel rewards and airline co-brand offerings, then AXP's U.S. consumer card loan growth will moderate by 50-100 bps within 4 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. bank card issuer competing with AXP for consumer and small business credit card spend.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America increases Preferred Rewards credit card cash-back tiers, then AXP's non-travel domestic retail billed business growth will soften within 3 quarters.",
+      "source": "American Express FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Google Cloud and BigQuery infrastructure; AXP migrated a core on-premises data warehouse and hundreds of apps to BigQuery for agentic commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud experiences a prolonged BigQuery outage or pricing increase, then AXP's real-time fraud analytics and agentic commerce rollout will face operational delays or higher tech operating expenses within 2 quarters.",
+      "source": "Google Cloud / RFP.wiki enterprise architecture reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides AWS hybrid-cloud infrastructure for AXP's tech stack and partners on Amazon Shop with Points rewards redemption.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon discontinues or degrades Membership Rewards Shop with Points integration, then AXP's points redemption engagement and e-commerce billed business will decline within 2 quarters.",
+      "source": "Enterprise cloud disclosures & Amazon Shop with Points program (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure multi-cloud infrastructure and collaborates on AI/ML corporate travel and expense automation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure raises enterprise cloud compute rates for financial workloads, then AXP's technology and data operating expenses will increase measurably within 2 quarters.",
+      "source": "Microsoft / American Express multi-cloud & T&E disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise CRM and customer platform software to AXP and participates alongside AXP in Adyen's agentic commerce ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce increases enterprise CRM licensing fees or AI add-on pricing, then AXP's general and administrative software costs will rise within 3 quarters.",
+      "source": "Adyen Agentic launch & enterprise software disclosures (June 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides IT Service Management (ITSM), workflow tracking, and operations data management across AXP's technology infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow experiences a major ITSM platform disruption, then AXP's internal IT incident resolution times will degrade within 1 quarter.",
+      "source": "American Express technology disclosures & FinOps Foundation (May 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise cloud software including Oracle Recruiting Cloud for AXP's global hiring infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Oracle discontinues support or migrates pricing tiers for Oracle Recruiting Cloud, then AXP will incur elevated HR software switching costs within 4 quarters.",
+      "source": "Enterprise HR/cloud usage disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Global payment processor partnering with AXP as an early strategic participant in the Adyen Agentic conversational commerce suite (June 2026).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen Agentic achieves >10% adoption among enterprise merchants for AI-driven checkout, then AXP's card-present and card-not-present digital volume through Adyen will grow faster than overall billed business within 4 quarters.",
+      "source": "Adyen press release on Adyen Agentic (June 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Strategic partner enabling AXP Membership Rewards checkout and PayPal/Venmo split-purchase features, while also competing as a digital wallet.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal steers checkout defaults away from credit cards toward bank/ACH funding, then AXP's digital wallet billed volume via PayPal will decline within 2 quarters.",
+      "source": "American Express FY2025 Form 10-K & PayPal-Amex partnership docs (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides monthly Uber Cash and rideshare/Eats benefits embedded in premium AXP cards such as the Platinum Card.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Uber terminates its co-funded Platinum Uber Cash benefit upon renewal, then AXP's Platinum Card member engagement and fee-paying retention will face pressure within 2 quarters.",
+      "source": "Uber & American Express Card Member benefit disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides complimentary Walmart+ membership benefits to AXP Platinum Card Members alongside standard merchant card acceptance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart ends the Platinum Walmart+ statement credit partnership, then AXP will need to replace the perk or see slower Platinum Card acquisition among mass-affluent U.S. households within 3 quarters.",
+      "source": "Walmart & American Express Platinum benefit disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates AXP business accounts with QuickBooks Online for automated bank feeds, expense reconciliation, and joint SME promotions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intuit restricts direct bank-feed API access or promotes competing SMB cards inside QuickBooks Online, then AXP's U.S. SME card acquisition velocity will slow within 3 quarters.",
+      "source": "Intuit QuickBooks & American Express SME integration docs (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides Apple Pay digital wallet tokenization for AXP cards while also competing indirectly in consumer payments via Apple Card.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple increases issuer tokenization fees for Apple Pay transactions, then AXP's net card-present/mobile wallet economics will compress slightly within 2 quarters.",
+      "source": "American Express digital wallet & Apple Pay integration disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "American Express has a highly diversified merchant and cardholder base, but exhibits meaningful co-brand partner concentration: all co-brand portfolios combined represented ~26% of worldwide billed business in FY2025, led by Delta Air Lines (DAL) at ~13% of worldwide billed business and ~21% of worldwide Card Member loans (with $8.2B in remuneration paid to Delta in 2025 under an agreement running through 2029).",
+  "key_risks": [
+    "Macroeconomic downturns or shifts in consumer and SME confidence reducing travel, entertainment, and discretionary billed business.",
+    "Credit deterioration and rising write-offs in Card Member loans and receivables if unemployment or interest rates pressure borrowers.",
+    "Loss, non-renewal, or unfavorable renegotiation of major co-brand agreements, particularly Delta Air Lines (through 2029), Hilton, and Marriott.",
+    "Global regulatory caps on interchange/merchant fees, co-brand remuneration rules (e.g., EU rulings), and expanding merchant surcharging or steering.",
+    "Competitive pressure from Visa, Mastercard, Capital One/Discover, JPMorgan Chase, digital wallets, BNPL, and AI-driven agentic commerce disintermediation."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:48:00",
+    "seconds": 65
+  }
+}

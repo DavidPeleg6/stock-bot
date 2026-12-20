@@ -1,0 +1,182 @@
+{
+  "ticker": "CI",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "COR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora serves as Evernorth Health Services' primary pharmaceutical wholesaler under a supply agreement extended through September 2029, supplying brand and generic drugs to Express Scripts and Accredo.",
+      "revenue_exposure": "~11%-13% of COR revenue (Cencora Form 10-K disclosures identifying Evernorth Health Services as a top customer)",
+      "strength": "critical",
+      "hypothesis": "If CI transitions a majority of Express Scripts and Accredo wholesale volume away from COR at contract renewal, then COR's annual revenue growth will decelerate by more than 10 percentage points within 4 quarters.",
+      "source": "Cencora Form 10-K and supply agreement extension disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CI's Evernorth (Express Scripts) manages pharmacy benefit services and retail pharmacy network access for roughly 20 million Centene members under a multi-year contract effective January 1, 2024.",
+      "revenue_exposure": "unknown (CI Form 10-K designates Centene as a significant Evernorth client; external estimates place single-client PBM concentration at ~16%-19% of CI revenue)",
+      "strength": "critical",
+      "hypothesis": "If CNC does not renew or insources its pharmacy benefit management contract away from Express Scripts, then CI's Evernorth pharmacy claim volumes and consolidated revenue will decline by over 10% within 4 quarters of contract expiration.",
+      "source": "The Cigna Group Form 10-K (FY2025, filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "UnitedHealth Group (UnitedHealthcare and OptumRx) competes directly against Cigna Healthcare in commercial medical benefits and Evernorth/Express Scripts in PBM and specialty pharmacy services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If UNH's OptumRx adopts net-cost-linked PBM pricing ahead of peers and wins major national employer RFPs, then CI's Evernorth commercial client retention rate will fall below 95% within 4 quarters.",
+      "source": "The Cigna Group Form 10-K (FY2025); FTC PBM litigation & settlement filings (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CVS Health (Caremark, Aetna, and CVS specialty/retail pharmacies) is a primary vertical competitor to Evernorth and Cigna Healthcare, though both also participate as distribution partners in the 2026 TrumpRx.gov prescription program.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CVS Caremark's transparent cost-plus PBM model captures greater share of large self-insured employer accounts, then CI's Evernorth operating margins will compress by at least 30 bps within 4 quarters.",
+      "source": "The Cigna Group Form 10-K (FY2025); Becker's Hospital Review & Legal 500 on TrumpRx.gov (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Evernorth negotiates formulary rebates, dispenses GLP-1 therapies via EnGuide/Accredo, and partnered with Eli Lilly on a $200/month out-of-pocket copay cap for Zepbound for participating commercial plans.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LLY expands direct-to-consumer Zepbound distribution outside PBM formularies and reduces PBM rebate concessions, then CI's Evernorth specialty rebate margin per GLP-1 prescription will decline within 2 quarters.",
+      "source": "Healthcare Dive & Fierce Healthcare on Evernorth-Eli Lilly Zepbound copay-cap agreement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Evernorth negotiates formulary access and rebates with Novo Nordisk and established a $200/month copay-cap program for Wegovy alongside its Patient Assurance Program expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVO lowers Wegovy wholesale acquisition cost in response to federal pricing pressure, then CI's gross-to-net PBM rebate revenue on GLP-1 volume will decline within 3 quarters.",
+      "source": "AJMC & Evernorth press releases on Wegovy copay-cap and Patient Assurance Program (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Evernorth/Express Scripts negotiates rebates and formulary placement for AbbVie's immunology blockbusters (Skyrizi, Rinvoq, Humira) while steering National Preferred Formulary volume toward lower-net-cost Humira biosimilars.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Express Scripts removes ABBV's Skyrizi or Rinvoq from preferred formulary tiers in favor of competing biologics, then ABBV's U.S. immunology prescription growth will decelerate within 2 quarters.",
+      "source": "Express Scripts National Preferred Formulary updates & AFSPA plan disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Express Scripts signed a new network agreement with Kroger Health in February 2025, restoring Kroger pharmacies to its Medicare Part D, TRICARE, and optional commercial/Medicaid retail networks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KR and Express Scripts fail to maintain commercial network participation terms at subsequent renewals, then KR's retail pharmacy prescription script growth will decelerate within 2 quarters.",
+      "source": "Healthcare Dive & Evernorth announcement on Kroger Health network agreement (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Walmart retail pharmacies participate in Express Scripts' broad national retail pharmacy network, providing prescription fulfillment access for Evernorth and Cigna Healthcare members.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WMT exits Express Scripts' broad national retail network over reimbursement rate disputes, then Evernorth's out-of-network retail member disruption complaints and mail-order conversion will rise within 2 quarters.",
+      "source": "Express Scripts retail pharmacy network provider directories (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Evernorth/Express Scripts purchases and manages formulary access for Amgen specialty biologics and biosimilars (including Amjevita) across its specialty and preferred formulary channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Evernorth shifts preferred biosimilar tiering away from AMGN's Amjevita to competing Humira biosimilars, then AMGN's U.S. biosimilar revenue will decline sequentially within 2 quarters.",
+      "source": "Express Scripts National Preferred Formulary disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CI utilizes Microsoft Azure as part of its multi-cloud infrastructure supporting healthcare data analytics, API gateways, and enterprise workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CI consolidates its multi-cloud Evernorth analytics workloads primarily onto MSFT Azure, then CI's cloud infrastructure spending with MSFT will increase within 4 quarters.",
+      "source": "Kong enterprise architecture case study on The Cigna Group multi-cloud deployment (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CI runs distributed healthcare applications and data services on Amazon Web Services (AWS) alongside Azure and on-premises data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CI migrates core Express Scripts claims-processing microservices off AWS to Azure or private cloud, then CI's AWS consumption spend will decline within 4 quarters.",
+      "source": "Kong enterprise architecture case study on The Cigna Group multi-cloud deployment (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "CI migrated legacy finance and enterprise resource planning systems to Oracle Cloud ERP and EPM to standardize operations and support AI-driven workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CI expands ORCL Cloud ERP/EPM modules across newly acquired or restructured Evernorth care units, then ORCL's healthcare enterprise SaaS ARR from CI will rise within 3 quarters.",
+      "source": "Oracle Cloud customer migration presentation featuring The Cigna Group (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ELV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Elevance Health competes directly against Cigna Healthcare and Evernorth in U.S. commercial employer health insurance and integrated PBM/specialty pharmacy services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ELV's CarelonRx undercuts Express Scripts on specialty drug trend guarantees in national employer RFPs, then Cigna Healthcare and Evernorth commercial membership growth will slow within 4 quarters.",
+      "source": "The Cigna Group Form 10-K (FY2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Humana competes with CI in U.S. health benefits and pharmacy services, though CI reduced direct overlap in Medicare Advantage via its March 2025 divestiture of Medicare businesses to HCSC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HUM expands commercial and specialty pharmacy offerings into mid-market employer segments after Medicare margin pressures, then CI's Cigna Healthcare commercial medical loss ratio or pricing power will face pressure within 4 quarters.",
+      "source": "The Cigna Group Form 10-K & HCSC Medicare acquisition disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Evernorth Health Services generates roughly 80%-85% of CI's $274.95B FY2025 consolidated revenue and relies heavily on a small number of large institutional clients—most notably Centene Corporation (~20M lives under a multi-year PBM contract effective Jan 1, 2024), the U.S. Department of Defense (TRICARE), and Prime Therapeutics—where non-renewal or repricing of a single major contract could materially impact segment volume and revenue.",
+  "key_risks": [
+    "Regulatory and FTC enforcement risk: On February 4, 2026, Express Scripts settled FTC insulin pricing litigation by agreeing to stop favoring high-WAC drugs, offer net-cost-linked benefit designs, and reshore its Ascent GPO from Switzerland, alongside new 2026 federal PBM transparency mandates (CAA 2026) and proposed DOL ERISA rules that could compress PBM rebate-spread margins.",
+    "Customer concentration risk: Heavy dependence on major Evernorth PBM contracts (such as Centene and DoD TRICARE) creates material top-line and earnings sensitivity to contract renewals, fee-only/transparent pricing transitions, and competitive RFP losses to OptumRx (UNH) and CVS Caremark (CVS).",
+    "Pharmaceutical supply chain concentration: Evernorth relies on Cencora (COR) as its primary pharmaceutical wholesaler (contract through September 2029) and faces ongoing net-cost and formulary margin pressure from high-utilization GLP-1 therapies (Eli Lilly, Novo Nordisk) and biosimilar transitions."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:47:28",
+    "seconds": 78
+  }
+}

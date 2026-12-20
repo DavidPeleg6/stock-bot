@@ -1,0 +1,238 @@
+{
+  "ticker": "BYDDY",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Subsidiary BYD Electronic assembles over 30% of Apple iPads (including in Vietnam), supplies titanium frames for Pro iPhones, and assembles Apple smart home devices.",
+      "revenue_exposure": "~12.53% of BYDDY total revenue (FY2025 Annual Report, single largest customer; widely identified as Apple)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts iPad or Pro iPhone structural frame orders away from Vietnam/China assembly lines due to US tariff escalation, then BYD Electronic's smart terminal revenue will decline by >10% within 2 quarters.",
+      "source": "BYD Company Limited FY2025 Annual Report; TrendForce / SCMP / Counterpoint Research (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "BYD purchases NVIDIA DRIVE Orin-X/Orin-N and next-gen DRIVE Thor SoCs to power its 'God's Eye' (DiPilot) ADAS and autonomous driving systems across millions of vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US export controls further restrict automotive AI SoC shipments to Chinese OEMs, then BYD will accelerate migration of high-tier God's Eye trims toward its in-house Xuanji A3 and Horizon Robotics chips within 2 quarters.",
+      "source": "NVIDIA Automotive / BYD 'God's Eye' announcements & Counterpoint Research (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "supplies_to",
+      "type": "components",
+      "what": "BYD Electronic supplies NVIDIA-certified liquid cooling components (cold plates, quick connectors, manifolds) for GB200/GB300 NVL72 AI servers and power components for 800V DC server architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA delays rack-scale GB300 NVL72 or 800V DC server shipments, then BYD Electronic's AI server thermal and power component revenue growth will decelerate within 1-2 quarters.",
+      "source": "BYD Electronic (0285.HK) FY2025 disclosures & Longbridge / iTiger supply chain reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct global rival in BEVs and utility-scale energy storage (BYD HaoHan vs. Tesla Megapack), with BYD surpassing Tesla in annual vehicle revenue and global BESS market share (~13% vs. ~10%).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Tesla cuts Model 3/Y or Megapack pricing by >5% in China and Europe, then BYD's automotive and energy storage gross margins will compress by >100 bps within 2 quarters.",
+      "source": "BYD FY2025 Annual Report; Electrek / AP News / BigGo market share reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "BYD's FinDreams Battery supplies LFP battery cells for Tesla's Shanghai Megafactory utility-scale Megapack production.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tesla shifts Shanghai Megafactory cell sourcing entirely to CATL or in-house 4680/LFP lines, then FinDreams' external energy storage cell shipments will decline within 2 quarters.",
+      "source": "Yicai Global / Electrek Megafactory supply reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Multi-year strategic partnership to deploy 100,000 BYD EVs onto the Uber rideshare platform across Europe, Latin America, Middle East, Canada, Australia, and New Zealand (excluding the US), plus future autonomous vehicle integration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EU or Latin American import tariffs raise landed BYD EV prices by >15%, then Uber fleet onboarding pace under the 100,000-unit agreement will slow within 2 quarters.",
+      "source": "BYD & Uber joint press release (July 2024); Business Times / GlobalChinaEV rollout updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "BYD's FinDreams Battery supplies LFP Blade Battery cells for Xiaomi Auto EVs (entry/standard trims), making Xiaomi one of FinDreams' largest external buyers alongside BYD Electronic smartphone assembly.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Xiaomi Auto scales EV deliveries above 400,000 units annually while retaining LFP Blade cells on standard trims, then FinDreams' external battery installation share will rise within 2 quarters.",
+      "source": "News18a / Yicai Global / Investing.com FinDreams external battery data (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in China's mainstream and performance EV market (Xiaomi SU7/YU7 against BYD Han, Seal, and Tang series).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Xiaomi launches additional mass-market EV SUVs priced under RMB 220,000, then BYD's Dynasty and Ocean mid-size EV order intake in China will soften within 1-2 quarters.",
+      "source": "CNEVPost / Yicai Global China EV market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Joint EV development partnership (BTET) and FinDreams Blade Battery / e-powertrain supply for Toyota's China-market electric vehicles such as the bZ3.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota expands localized BEV production in China using BYD e-powertrains, then FinDreams' external battery and powertrain component revenue will increase within 2-3 quarters.",
+      "source": "BYD / Toyota BTET disclosures & industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XPEV",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "FinDreams Battery supplies LFP Blade battery cells for select mass-market XPeng vehicle configurations as part of XPeng's multi-supplier battery strategy.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If XPeng shifts its mass-market Mona/mainstream models toward higher CALB or EVE Energy cell allocations, then FinDreams' external shipment growth from XPeng will slow within 2 quarters.",
+      "source": "CNEVPost XPeng battery supply reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NIO",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "FinDreams Battery supplies LFP battery packs for NIO's mass-market vehicle segments alongside NIO's primary CATL supply.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NIO accelerates volume growth in its mass-market LFP-equipped sub-brands, then FinDreams' external cell deliveries to NIO will increase within 2 quarters.",
+      "source": "Yicai Global / Gizmochina NIO-FinDreams supply agreements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC fabricates BYD's advanced 4nm automotive chips (such as the MediaTek-co-developed BYD 9000 smart cockpit SoC) because domestic Chinese foundries lack EUV capability for sub-5nm nodes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US export restrictions bar TSMC from fabricating sub-7nm automotive SoCs for Chinese OEMs, then BYD will face production delays on its 4nm BYD 9000 and Xuanji A3 platforms within 2-3 quarters.",
+      "source": "EE News Europe / Automotive World / 36Kr semiconductor reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IFNNY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Infineon supplies automotive microcontrollers (MCUs), PMICs, MOSFETs, and sensors for BYD zone control and steering systems, while competing with BYD Semiconductor in IGBT/SiC power modules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BYD accelerates domestic MCU and power-chip substitution across its 2026 vehicle platforms, then Infineon's revenue share per BYD vehicle will decline within 2-3 quarters.",
+      "source": "Infineon press disclosures & S&P Global / NomadSemi automotive semiconductor analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RNECY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Renesas supplies automotive MCUs and system solutions to BYD, though facing structural pressure from BYD's vertical integration and domestic Chinese chip substitution.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If BYD standardizes on domestic MCUs for body and chassis domain controllers, then Renesas's automotive MCU shipments to BYD will contract within 2-4 quarters.",
+      "source": "Renesas partner disclosures & AlixPartners / S&P Global localization reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Legacy supplier of Snapdragon automotive cockpit chips for BYD infotainment, though BYD is actively migrating newer models to its proprietary 4nm BYD 9000 cockpit SoC.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If BYD rolls out its in-house BYD 9000 chip across mass-market Dynasty and Ocean models, then Qualcomm's per-vehicle silicon content at BYD will decline within 2 quarters.",
+      "source": "AutoTech.News / EEWorld China automotive chip reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary European and Chinese EV/PHEV rival; BYD captured >2.5-3% EU/EFTA/UK share in 2026 while VW defends #1 European EV volume.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Volkswagen scales sub-EUR 25,000 EVs across Europe while EU tariffs remain on Chinese-built BEVs, then BYD's European BEV market share growth will decelerate prior to Hungary plant ramp within 2-3 quarters.",
+      "source": "IEA / Eletric-Vehicles / J.D. Power European EV registration reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in affordable European city and compact EVs (Stellantis Citroen e-C3 and Leapmotor T03 against BYD Dolphin/Seagull/Atto 2).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Stellantis ramps European-assembled Leapmotor and e-C3 volumes below EUR 22,000, then BYD will face steeper pricing pressure on entry-level European EV exports within 2 quarters.",
+      "source": "Eleport / Automotive Manufacturing Solutions Europe EV reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in China's PHEV/EREV and family SUV NEV segment (BYD DM-i / Denza / Fang Cheng Bao vs. Li Auto L-series).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Li Auto cuts pricing on its L6/L7 EREV SUVs by >5%, then BYD's mid-to-high-end Denza and Tang DM-i SUV deliveries will experience margin or volume pressure within 1-2 quarters.",
+      "source": "CNEVPost / BYD monthly sales disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HSAI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Expansion candidate (outside tracked list): Hesai Group supplies automotive-grade LiDAR sensors (ATX series) across 10+ mass-production BYD models for 'God's Eye B' intelligent driving systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BYD expands LiDAR penetration into sub-RMB 150,000 models under its 'Intelligent Driving for All' strategy, then Hesai's automotive LiDAR shipment volumes will beat consensus within 2 quarters.",
+      "source": "Hesai Technology press release & Pandaily / EEWorld China ADAS reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GELYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Geely Automobile is BYD's fiercest domestic Chinese mass-market NEV and PHEV rival (Geely Galaxy/Zeekr vs. BYD Dynasty/Ocean).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Geely Galaxy PHEV and BEV models sustain >50% YoY volume growth in China's sub-RMB 150,000 segment, then BYD's domestic NEV market share and gross margin will face downward pressure within 2 quarters.",
+      "source": "CNEVPost / China passenger car registration data (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per BYD Company Limited's FY2025 Annual Report, its single largest customer accounted for 12.53% of total group revenue (RMB 804B total), and its top five customers combined accounted for 18.12% of total revenue. The largest customer concentration is primarily driven by subsidiary BYD Electronic's iPad assembly and iPhone structural component business with Apple, while BYD's core automotive business is broadly diversified across retail consumers and fleet/OEM buyers.",
+  "key_risks": [
+    "Intense domestic China NEV price wars compressing automotive net margins (FY2025 net profit fell ~19% YoY to RMB 32.6B despite record RMB 804B revenue).",
+    "EU anti-subsidy BEV tariffs and potential 2027 hybrid import quotas, alongside US market exclusion, increasing execution risk on overseas factory localizations (e.g., Hungary).",
+    "Geopolitical and US export-control risks affecting advanced sub-5nm foundry access (TSMC) and high-compute ADAS SoCs (NVIDIA DRIVE Orin/Thor).",
+    "Working-capital and supply-chain financing scrutiny from stretching supplier payment terms to defend cash flow during aggressive R&D (>RMB 63B) and capex cycles."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:44:38",
+    "seconds": 103
+  }
+}

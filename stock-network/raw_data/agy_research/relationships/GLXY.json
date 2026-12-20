@@ -1,0 +1,162 @@
+{
+  "ticker": "GLXY",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "CRWV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GLXY leases powered AI/HPC data center capacity at its Helios campus in West Texas to CoreWeave under 15-year agreements covering 800 MW gross power (526 MW critical IT load).",
+      "revenue_exposure": "~$79.1M Data Centers leasing revenue in Q3 2026 (first full quarter of Phase I); expected >$1B average annual revenue at full Helios capacity; GLXY 10-K/10-Q discloses AI/HPC Data Centers segment is highly dependent on CoreWeave",
+      "strength": "critical",
+      "hypothesis": "If CoreWeave delays GPU cluster deployment or experiences a credit downgrade that impairs its lease payments, then GLXY's Data Centers segment EBITDA and Helios Phase II/III refinancing terms will deteriorate within 1-2 quarters.",
+      "source": "GLXY Form 10-K (FY2025) & Q3 2026 Earnings Release (Oct 27, 2026) / Galaxy Digital Helios Phase I Delivery Press Release (Jul 6, 2026), https://www.galaxy.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BlackRock selected GLXY as an approved institutional validator providing Ethereum staking infrastructure for the iShares Staked Ethereum Trust ETF (ETHB).",
+      "revenue_exposure": "unknown (staking fee share of ETHB assets; not separately broken out in GLXY filings)",
+      "strength": "strong",
+      "hypothesis": "If BlackRock's ETHB ETF experiences net inflows or outflows exceeding $1B in a quarter, then GLXY's Assets Under Stake and staking fee revenue will move directionally in the same quarter.",
+      "source": "Galaxy Digital Press Release / Institutional Staking Disclosures (2025-2026), https://www.galaxy.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Morgan Stanley Investment Management selected GLXY as an approved institutional validator for its Ethereum (MSSE) and Solana (MSOL) Trusts, alongside wealth management in-kind ETP creation workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley expands client allocations into MSSE and MSOL or adds new staked ETPs, then GLXY's institutional staking and ETP execution volumes will increase within 1-2 quarters.",
+      "source": "Morgan Stanley & Galaxy Digital Announcements (2025-2026), https://www.morganstanley.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "GLXY integrates with UBS wealth management channels to enable eligible clients to transition direct cryptocurrency holdings into spot crypto exchange-traded products (ETPs).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS restricts or pauses crypto ETP onboarding for wealth clients, then GLXY's institutional ETP creation and execution flow will decline within 1 quarter.",
+      "source": "CoinCodex / Institutional Wealth Management Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CORZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Core Scientific competes directly with GLXY in converting legacy Bitcoin mining power portfolios into hyperscale AI/HPC data center leases, including competing for CoreWeave capacity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Core Scientific secures additional multi-hundred-MW AI colocation leases at higher $/kW-month rates in Texas/US, then GLXY's pricing leverage on its 5.7 GW ERCOT pipeline will strengthen within 2 quarters.",
+      "source": "Investing.com / Market Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APLD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Applied Digital competes with GLXY to develop and lease high-density AI/HPC data center capacity to neocloud and hyperscale tenants.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Applied Digital faces construction or power-interconnection delays on its AI campuses, then hyperscale/neocloud tenants will shift incremental capacity inquiries toward GLXY's Helios II/III pipeline within 2 quarters.",
+      "source": "Investing.com / AI Data Center Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IREN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IREN Limited competes with GLXY in Texas (ERCOT) power acquisition and transitioning large-scale energy sites from Bitcoin mining to AI/HPC infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IREN accelerates ERCOT Batch Zero interconnection approvals in West Texas ahead of GLXY's Helios III/Caspian/Selene sites, then competition for regional substation equipment and AI tenants will tighten within 2-4 quarters.",
+      "source": "ERCOT / Data Center & Crypto Mining Peer Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty competes with GLXY in wholesale hyperscale and AI data center colocation leasing across major US power markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty's wholesale colocation vacancy in primary US hubs remains below 3%, then overflow AI training demand will continue migrating to GLXY's West Texas Helios campuses within 2 quarters.",
+      "source": "Industry Data Center Colocation Benchmarks (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Equinix competes with GLXY for enterprise and AI infrastructure colocation workloads, though EQIX focuses more on interconnection hubs while GLXY targets GW-scale training campuses.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Equinix increases capital allocation toward large-footprint xScale AI training facilities in the US, then GLXY will face greater competition for investment-grade AI tenants within 4 quarters.",
+      "source": "Industry Data Center Peer Context (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coinbase (Coinbase Prime) both integrates as an institutional custody partner for GLXY clients and competes directly with GLXY in institutional prime brokerage, OTC trading, custody, and staking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Coinbase lowers institutional prime brokerage and staking take-rates, then GLXY's Global Markets trading spreads and staking fee margins will compress within 1-2 quarters.",
+      "source": "Galaxy Digital 10-K (FY2025) & Institutional Custody Disclosures (2025-2026), https://www.galaxy.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BK",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BNY (Bank of New York Mellon) partnered with GLXY in August 2026 as an infrastructure design partner and early user to integrate institutional staking into BNY's Digital Asset Custody platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BNY launches commercial institutional staking to its custody clients using GLXY's validator design, then GLXY's Assets Under Stake will grow meaningfully within 2-4 quarters.",
+      "source": "BNY & Galaxy Digital Strategic Collaboration Announcement (Aug 2026), https://www.bny.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IVZ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Invesco and GLXY co-sponsor and manage a suite of spot crypto ETPs including Bitcoin (BTCO), Ethereum (QETH), and the Invesco Galaxy Solana ETP (QSOL, launched Dec 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Invesco Galaxy ETPs (BTCO, QETH, QSOL) experience sustained net inflows, then GLXY's Asset Management fee revenue will increase proportionally in the same quarter.",
+      "source": "Invesco Press Release - Invesco Galaxy Solana ETP Launch (Dec 15, 2025), https://www.invesco.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Deutsche Bank arranged GLXY's $1.4 billion project financing debt facility in August 2025 to fund the Helios Phase I AI/HPC data center retrofit.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If project finance spreads widen materially across Deutsche Bank and syndicated infrastructure lenders, then GLXY's cost of debt for Helios III and subsequent Texas campuses will rise within 2 quarters.",
+      "source": "Galaxy Digital $1.4B Helios Project Financing Announcement (Aug 2025), https://www.galaxy.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "GLXY's FY2025 Form 10-K and 2026 Form 10-Q filings explicitly warn that its AI/HPC Data Centers segment is highly dependent on a single customer, CoreWeave (CRWV), which has contracted the entire 800 MW gross / 526 MW critical IT load of Helios I under 15-year leases. In its lending and trading business, GLXY also discloses credit concentration where three counterparties account for a notable share of loans and digital asset loans receivable (mitigated by over-collateralization).",
+  "key_risks": [
+    "Single-tenant concentration in CoreWeave (CRWV) across Helios I Phases I-III, where non-renewal, termination, or counterparty credit stress would impair debt service on the $1.4B facility and $3.507B senior secured notes.",
+    "Multi-year lead times (120-140+ weeks) for large power transformers, switchgear, and substation hardware potentially delaying Helios Phase II (2027) and Helios II (2028) energization schedules.",
+    "ERCOT Batch Zero interconnection audits and Texas grid regulatory changes affecting the monetization timeline of GLXY's >5.7 GW development pipeline.",
+    "Cryptocurrency price volatility and trading volume cyclicality impacting Global Markets and Asset Management earnings (as seen in Q2 2026 net loss vs. Q3 2026 rebound).",
+    "Third-party custody, clearing, and regulatory compliance (FINRA/SIPC/AML/KYC) dependencies across introducing broker-dealers and staking validator operations."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:48:45",
+    "seconds": 74
+  }
+}

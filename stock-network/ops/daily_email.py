@@ -179,7 +179,9 @@ h.append(f'<div style="background:linear-gradient(120deg,#0e7490,#6d28d9,#be185d
          f'<div style="font-size:13px;opacity:.9;">Plan {esc(month)} &middot; entered {esc(trk.get("entry_date") or "")} &middot; marks as of {esc(asof)} close &middot; paper simulation</div></div>')
 h.append('<table role="presentation" cellspacing="8" style="width:100%;margin:10px 0;"><tr>')
 h.append(kpi("Main book", num(pnl_pct, 2, True, "%"), col(pnl_pct)))
-h.append(kpi("Value of $" + num(trk.get("capital") or plan.get("capital"), 0), ("$" + num(trk.get("value"), 0)) if trk.get("value") is not None else "&mdash;"))
+h.append(kpi("Book value (plan started $" + num(trk.get("capital") or plan.get("capital"), 0) + ")", ("$" + num(trk.get("value"), 0)) if trk.get("value") is not None else "&mdash;"))
+_sc = trk.get("start_capital") or plan.get("start_capital") or 30000
+h.append(kpi("Since start ($" + num(_sc, 0) + ")", num(trk.get("total_return_pct"), 2, True, "%"), col(trk.get("total_return_pct"))))
 h.append(kpi("SPY", num(bm.get("SPY"), 2, True, "%"), col(bm.get("SPY"))))
 h.append(kpi("vs SPY", num(alpha, 2, True, " pp"), col(alpha)))
 h.append(kpi("1-month forecast", num(fc, 2, True, "%"), col(fc)))
@@ -230,7 +232,8 @@ h.append("</table>")
 om = ledger.get("open_month") or {}
 if ledger:
     h.append(f'<p style="margin:14px 8px;font-size:13px;color:#475569;">Ledger since start: {num(ledger.get("cumulative_return_pct"), 2, True, "%")} closed months, '
-             f'open month {num(om.get("return_pct"), 2, True, "%")} vs TECH100 {num(om.get("tech100_return_pct"), 2, True, "%")}.</p>')
+             f'book value ${num(ledger.get("book_value"), 0)} = {num(ledger.get("total_return_pct"), 2, True, "%")} since the ${num(ledger.get("start_capital"), 0)} start; '
+             f'open plan {num(om.get("return_pct"), 2, True, "%")} vs TECH100 {num(om.get("tech100_return_pct"), 2, True, "%")}.</p>')
 
 h.append(f'<p style="margin:18px 8px 4px;font-size:12px;color:#94a3b8;">Full interactive viewer on DavidPC: Documents\\Obsidian Vault\\stock-network\\viewer\\index.html. '
          f'Generated {dt.datetime.now().strftime("%Y-%m-%d %H:%M")} Jerusalem from Stocky\'s live files. Paper simulation only; no trades are placed and nothing here is investment advice.</p></div>')

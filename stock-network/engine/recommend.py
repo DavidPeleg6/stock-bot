@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from util import (RAW, STATUS, BENCHMARKS, SIGNALS, load_json, save_json, load_prices, load_config, active_cautions,
+from util import (book_value_before, record_superseded, RAW, STATUS, BENCHMARKS, SIGNALS, load_json, save_json, load_prices, load_config, active_cautions,
                   log, add_ctx_args, ctx_from, month_str, prev_month)
 import features as F
 import report
@@ -288,6 +288,10 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
     month = month or asof_date[:7]
     if ctx.plan_path(month).exists() and not force:
         raise SystemExit(f"plan {ctx.plan_path(month)} exists (use --force to overwrite)")
+    if ctx.plan_path(month).exists():   # re-plan: bank the old plan's result so the new plan starts from the real book value
+        seg = record_superseded(ctx.rec_dir, month)
+        if seg:
+            log(f"[recommend] old {month} plan banked: {seg['return_pct']:+.3f}% -> ${seg['end_value']:,.2f} as of {seg['end_date']}")
     log(f"[recommend] month={month} asof={asof_date} llm={'off' if no_llm else 'on'} config={ctx.config_path}")
 
     # ---- v6 (2026-12-09): forecasts replace the separate LLM review; no LLM call at rebalance beyond the forecasts
@@ -512,7 +516,10 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
 
     # ---- whole shares
     from pypfopt import DiscreteAllocation
-    capital = cfg["capital"]
+    # 2026-12-20 (DP): each plan starts from the real book value carried over from the previous plan(s), not from $30k again
+    start_capital = cfg["capital"]
+    capital = book_value_before(ctx.rec_dir, month, start_capital)
+    log(f"[recommend] capital: book value carried in ${capital:,.2f} (original start ${start_capital:,.0f})")
     lp_sel = latest[sel]
     da = DiscreteAllocation(w[w > 0].to_dict(), lp_sel, total_portfolio_value=capital)
     alloc, leftover = da.greedy_portfolio()
@@ -564,6 +571,7 @@ def run(month=None, asof=None, no_llm=False, force=False, ctx=None, reuse_llm=Fa
 
     plan = {
         "month": month, "created_at": datetime.now().isoformat(timespec="seconds"), "asof": asof_date, "capital": capital,
+        "start_capital": start_capital, "carried_in": bool(abs(capital - start_capital) > 0.005),
         "simulated": True,
         "model_config_snapshot": {k2: cfg[k2] for k2 in ("signal_weights", "max_weight", "min_weight", "n_positions", "capital",
                                                           "corr_penalty", "cautions", "bl", "cluster_cut", "max_per_cluster", "max_cluster_weight",

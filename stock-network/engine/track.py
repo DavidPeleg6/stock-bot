@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from util import RAW, BENCHMARKS, load_json, save_json, load_prices, log, add_ctx_args, ctx_from, month_end
+from util import START_CAPITAL, RAW, BENCHMARKS, load_json, save_json, load_prices, log, add_ctx_args, ctx_from, month_end
 
 
 def _max_dd(vals):
@@ -117,7 +117,9 @@ def run(month=None, close=False, ctx=None):
                         "max_drawdown_pct": _max_dd(pxs)})
     hyps = tr.get("hypotheses") or [{"ticker": p["ticker"], "text": h["text"], "check": h.get("check"), "test": h.get("test"),
                                      "status": "pending"} for p in plan["positions"] for h in p.get("hypotheses", [])]
-    out = {"month": month, "capital": capital, "entry_date": str(entry.date()), "as_of": last["date"],
+    start_capital = float(plan.get("start_capital") or START_CAPITAL)
+    out = {"month": month, "capital": capital, "start_capital": start_capital,
+           "total_return_pct": round((last["value"] / start_capital - 1) * 100, 3), "entry_date": str(entry.date()), "as_of": last["date"],
            "intraday": bool(last.get("intraday")), "value": last["value"], "pnl": last["pnl"], "pnl_pct": last["pnl_pct"],
            "benchmarks_pct": {b: last.get(f"{b.lower()}_pct") for b in bm} | ({"TECH100": last.get("tech100_pct")} if "tech100_pct" in last else {}),
            "alpha_spy_pp": last.get("alpha_spy_pp"), "alpha_tech100_pp": last.get("alpha_tech100_pp"),

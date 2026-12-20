@@ -1,0 +1,250 @@
+{
+  "ticker": "RYCEY",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Exclusive supplier of Trent XWB engines for the Airbus A350 and Trent 7000 engines for the A330neo, anchoring Rolls-Royce's Civil Aerospace division.",
+      "revenue_exposure": "~25-35% of RYCEY revenue (implied by Civil Aerospace at 52% of FY2025 revenue of £20,059m and 55% of H1 2026 revenue of £11,279m, dominated by Airbus widebody OE and LTSA aftermarket; exact split not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If Airbus cuts A350 or A330neo production rates by >15%, then Rolls-Royce Civil Aerospace OE deliveries and long-term service agreement backlog growth will decelerate within 2 quarters.",
+      "source": "Rolls-Royce Holdings plc FY2025 Full Year Results & H1 2026 Results (2026), https://www.rolls-royce.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Trent 1000 engines for the Boeing 787 Dreamliner (~21% share of remaining 787 backlog) and F130 engines for the B-52 Stratofortress re-engining program.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Boeing delays 787 Dreamliner or B-52 re-engining modification milestones by >6 months, then Rolls-Royce Civil OE and Defence revenue recognition on those platforms will shift right within 2-4 quarters.",
+      "source": "S&P Global / Aviation Week B-52 F130 & 787 Backlog Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Exclusive supplier of Pearl 700 and BR725 engines for General Dynamics' Gulfstream G700, G800, and G650/G650ER ultra-long-range business jets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Gulfstream G700 and G800 delivery volumes miss annual guidance by >15%, then Rolls-Royce business aviation OE engine deliveries and aftermarket ramp will underperform expectations within 2 quarters.",
+      "source": "Rolls-Royce Pearl 700 & Gulfstream G800 SAF Campaign Releases (2026), https://www.rolls-royce.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies the Rolls-Royce LiftSystem for Lockheed Martin's F-35B STOVL fighter and AE 2100D3 turboprop engines for the C-130J Super Hercules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lockheed Martin accelerates F-35B lot deliveries under the 10-year DoD framework agreement, then Rolls-Royce Defence OE and sustainment revenue will grow faster than baseline defence guidance within 2-4 quarters.",
+      "source": "Lockheed Martin F-35 Program Updates & Rolls-Royce Defence Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HWM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Tier-1 supplier of high-temperature investment cast airfoils, structural castings, and aerospace fasteners under multi-year LTAs for Trent and defense engines.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Howmet Aerospace experiences airfoil casting capacity bottlenecks or delivery delays >4 weeks, then Rolls-Royce Civil Aerospace Trent engine assembly and MRO shop-visit turnaround times will slip within 1-2 quarters.",
+      "source": "Howmet Aerospace Supply Chain & Capacity Expansion Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-develops and sustains Eurofighter Typhoon (EJ200 propulsion) and the tri-national GCAP/Tempest sixth-generation fighter program, alongside UK naval nuclear submarine propulsion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GCAP International Government Organisation expands detailed design funding to the Edgewing JV, then Rolls-Royce Defence R&D and long-term combat air propulsion backlog will increase within 2-4 quarters.",
+      "source": "BAE Systems & Rolls-Royce GCAP / Eurofighter Updates (2025-2026), https://www.baesystems.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FINMY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Industrial partner alongside BAE Systems in the Eurofighter Typhoon / EJ200 ecosystem and the tri-national GCAP sixth-generation combat aircraft program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Leonardo or Italian defense budget allocations reduce GCAP development milestones, then Rolls-Royce's sixth-generation propulsion development timeline will face schedule pressure within 4 quarters.",
+      "source": "Aerospace Testing International GCAP Edgewing Report (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary global rival in widebody commercial turbofans (GEnx/GE9X vs. Trent family) and military propulsion, competing on fuel burn, durability, and MRO margins.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace wins >75% of new widebody engine selections on Boeing 787 or next-gen twin-aisle orders, then Rolls-Royce's long-term Civil Aerospace installed base share will erode over 4-8 quarters.",
+      "source": "Aviation Industry & FY2025-2026 Engine Market Share Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes via Pratt & Whitney in commercial/military aero propulsion (GTF, F135 vs. LiftSystem/F130) and aftermarket MRO services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Pratt & Whitney resolves GTF durability issues and expands MRO capacity faster than expected, then Rolls-Royce will face heightened competition for narrowbody demonstrator partnerships and military propulsion bids within 4 quarters.",
+      "source": "Aerospace Propulsion Market Analysis & USAF APAC IDIQ Award (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in commercial aero propulsion through its 50/50 CFM International JV with GE Aerospace and in military/helicopter propulsion across European defense.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CFM International accelerates RISE open-rotor demonstrator milestones for next-gen narrowbodies, then Rolls-Royce will face increased R&D pressure on its UltraFan/narrowbody demonstrator program within 4 quarters.",
+      "source": "Cirium / Mordor Intelligence Aerospace Propulsion Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HEI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Largest independent producer of FAA-approved non-OEM (PMA) replacement parts, competing directly against Rolls-Royce's high-margin Civil Aerospace aftermarket.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HEICO gains PMA approvals for additional high-value Trent engine wear parts, then Rolls-Royce Civil Aerospace aftermarket spare-parts pricing power and margin expansion will moderate within 4 quarters.",
+      "source": "HEICO Corporation Annual Filings & Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Market leader (~40-42% share) competing directly with Rolls-Royce Power Systems (mtu Series 4000, ~21% share) in high-horsepower data center backup and prime power generators.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Caterpillar expands large-engine data center generator lead-time capacity faster than Rolls-Royce's Mankato/Aiken expansion, then Rolls-Royce Power Systems' >50% H1 2026 data center order growth rate will decelerate within 2-4 quarters.",
+      "source": "Data Center Power Generation Market Share & Capacity Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor (~20-24% share) to Rolls-Royce Power Systems (~21% share) in heavy-duty diesel and gas generators for hyperscale data centers and marine applications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cummins captures a larger share of North American hyperscaler multi-gigawatt backup power reservations, then Rolls-Royce Power Systems' US market share gains will stall within 2-4 quarters.",
+      "source": "Cummins Power Systems & Data Center Generator Competition Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Rolls-Royce Submarines signed an Oct 2025 MoU with Siemens to use the Siemens Xcelerator digital engineering platform for Royal Navy nuclear reactor manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens Xcelerator deployment reduces Rolls-Royce Submarines reactor manufacturing cycle times, then Defence division margins will improve on fixed-price UK naval contracts within 4-8 quarters.",
+      "source": "Rolls-Royce Submarines & Siemens DSEI MoU Announcement (Oct 2025), https://www.rolls-royce.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure, Cloud for Manufacturing, and Power Platform to power Rolls-Royce's AI-driven turbine production optimization and engine health monitoring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Azure AI manufacturing tools continue reducing engine fault-resolution latency and scrap rates, then Rolls-Royce Civil Aerospace operating margins will sustain >20% levels over the next 4 quarters.",
+      "source": "Microsoft Customer Story & Rolls-Royce Digital Transformation Releases (2025-2026), https://www.microsoft.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Core enterprise ERP vendor; Rolls-Royce SMR and group operations utilize SAP S/4HANA Cloud for supply chain, finance, and manufacturing modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP S/4HANA Cloud rollouts across Rolls-Royce divisions encounter integration delays, then working capital efficiency and inventory turnover improvements will lag targets within 2-4 quarters.",
+      "source": "Computer Weekly Rolls-Royce SMR SAP S/4HANA Cloud Report (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies 3DEXPERIENCE CAD/PLM and physics-based digital twin simulation software used for aero-engine airframe integration and SMR digital engineering.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rolls-Royce expands 3DEXPERIENCE digital twin adoption across UltraFan and SMR programs, then engineering certification timelines will compress over 4-8 quarters.",
+      "source": "Dassault Systèmes Aerospace & Nuclear Digital Twin Disclosures (2025-2026), https://www.3ds.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in military/aerospace propulsion and auxiliary power units; both were named co-awardees on the late-2026 $16.1B U.S. Air Force Advanced Propulsion Enterprise IDIQ.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Honeywell wins disproportionate task orders under the USAF $16.1B Advanced Propulsion IDIQ, then Rolls-Royce North American Technologies' share of USAF propulsion R&D funding will shrink within 4-8 quarters.",
+      "source": "U.S. Air Force Advanced Propulsion Enterprise IDIQ Award Notice (Dec 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SMNEY",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Expansion candidate (Siemens Energy AG, outside tracked list): selected in Feb 2025 as sole global turbine systems partner to supply steam turbines and generators for Rolls-Royce SMRs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens Energy finalizes binding power-island supply contracts for UK Wylfa and Czech ČEZ SMR deployments, then Rolls-Royce SMR project delivery risk will decline significantly within 2-4 quarters.",
+      "source": "World Nuclear News Siemens Energy / Rolls-Royce SMR Partnership (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MTUAY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Expansion candidate (MTU Aero Engines AG, outside tracked list): risk-and-revenue-sharing partner and MRO collaborator across Rolls-Royce commercial and military engine programs (including EJ200).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MTU Aero Engines experiences forging or turbine disk supply constraints, then joint engine OE assembly and MRO throughput for shared programs will face bottlenecks within 2 quarters.",
+      "source": "Rolls-Royce & European Aero Engine Partner Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Expansion candidate (Curtiss-Wright Corp, outside tracked list): contracted supplier of non-programmable diverse reactor protection systems for Rolls-Royce SMR.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Curtiss-Wright's UK nuclear safety instrumentation fails UK Generic Design Assessment milestones, then Rolls-Royce SMR commercial deployment at Wylfa will be delayed within 2-4 quarters.",
+      "source": "PBC Today Rolls-Royce SMR Curtiss-Wright Agreement (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Rolls-Royce's Annual Report states it has no significant concentration of credit risk to any single individual customer or counterparty. However, revenue is heavily concentrated in the Civil Aerospace sector (52% of FY2025 underlying revenue at £10,382m and 55% of H1 2026 revenue at £6,186m), where aftermarket Long-Term Service Agreements (~69% of Civil Aerospace revenue) depend on global widebody flight hours and Airbus A350/A330neo platform utilization.",
+  "key_risks": [
+    "Heavy dependence on widebody civil aerospace flying hours and Airbus A350/A330neo build rates, exposing cash flow to any global aviation downturn or airframer production delays.",
+    "Tier-1 aerospace supply chain bottlenecks—particularly single-crystal airfoil castings, forgings, and raw materials from suppliers like Howmet Aerospace—constraining OE ramp and MRO turnaround.",
+    "Intense competition and capacity race in data center backup/prime power against Caterpillar and Cummins as hyperscaler lead-time queues extend to 2028-2030.",
+    "Execution, regulatory licensing, and supply-chain localization risks in scaling Rolls-Royce SMR commercial deployments in the UK (Wylfa) and Czech Republic (ČEZ).",
+    "Aftermarket margin pressure from independent FAA-PMA parts manufacturers (such as HEICO) and rising R&D capital requirements for next-generation narrowbody/sustainable propulsion."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:44:26",
+    "seconds": 91
+  }
+}

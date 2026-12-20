@@ -1,0 +1,239 @@
+{
+  "ticker": "MCO",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "SPGI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in global credit ratings (S&P Global Ratings vs. Moody's Ratings) and institutional financial data, risk, and analytics (S&P Market Intelligence vs. Moody's Analytics).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If S&P Global Ratings captures >200 bps of global corporate and structured debt issuance rating share over four consecutive quarters, then Moody's Investors Service revenue growth will underperform global rated issuance volume growth over the same 12-month period.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Hudson Labs & Fintols peer analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Strategic ESG and private-company data partnership where MSCI supplies ESG Ratings and Controversies into Moody's platforms (e.g., ESGView) while Moody's provides Orbis firmographic data to expand MSCI's private company ESG coverage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If institutional demand for private credit ESG scoring accelerates in 2027, then Moody's Analytics Data & Information ARR will grow faster than its legacy Research & Insights ARR within 4 quarters of expanded joint Orbis-MSCI product rollouts.",
+      "source": "Moody's & MSCI ESG Partnership Press Releases and platform transition notices (July 2024 - Jan 2025), https://www.moodys.com / https://www.msci.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Multi-year strategic AI and cloud partnership integrating Moody's credit and risk intelligence into Microsoft 365 Copilot and Microsoft Foundry via Model Context Protocol (MCP) connectors and Azure OpenAI Services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of Microsoft 365 Copilot financial skills increases Moody's API/connector query volume, then Moody's Analytics organic constant-currency revenue growth will accelerate by >=150 bps within 2-4 quarters.",
+      "source": "Microsoft & Moody's Partnership Announcements (2025-2026), https://www.microsoft.com / https://www.moodys.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Moody's uses AWS as a primary cloud infrastructure sub-processor for Moody's Analytics platforms (e.g., ABS Suite, Lender, Recon) and builds multi-agent AI workflows on Amazon Bedrock and Aurora PostgreSQL while distributing solutions on AWS Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major multi-region cloud service disruption or raises enterprise Bedrock/compute pricing above contracted caps, then Moody's Analytics cloud hosting COGS will rise and gross margin will compress by >=50 bps within 2 quarters.",
+      "source": "Moody's Trust Center & Approved Sub-Processors Disclosures (2025-2026); Moody's AWS Agentic Solutions Announcements, https://www.moodys.com/web/en/us/legal/descriptions-of-processing-data.html",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Zero-copy data sharing partnership on Snowflake Marketplace and MCP integration giving joint enterprise customers direct query access to Moody's company financials, ownership structures, and default-probability data.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake Marketplace zero-copy financial data consumption expands among asset managers, then Moody's Analytics net retention rate in Data & Information will increase within 3-4 quarters.",
+      "source": "Moody's Snowflake Marketplace & MCP Integration Press Release (2025-2026), https://www.moodys.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "2026 integration embedding Moody's credit, compliance, and continuous supplier risk monitoring into SAP Business Data Cloud (via BDC Connect) and SAP Ariba Supplier Lifecycle and Performance for SAP Joule Agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP Ariba enterprise procurement customers adopt Moody's embedded supplier risk monitoring at scale, then Moody's Analytics Decision Solutions KYC/supplier-risk ARR will accelerate over the 4 quarters following the October 2026 launch.",
+      "source": "SAP Connect & Moody's Partnership Announcement (Oct 2026), https://www.sap.com / https://www.moodys.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloud and AI workflow distribution collaboration supporting Moody's data delivery and AI-powered research capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moody's expands native Google Cloud data marketplace and AI workflow integrations, then enterprise cross-cloud customer onboarding cycle times for Moody's Analytics will shorten over the subsequent 4 quarters.",
+      "source": "Moody's Corporation SEC Filings & Cloud Ecosystem Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Moody's deploys Salesforce (including Salesforce Agentforce) internally for go-to-market sales and customer service operations while integrating data connectors into broader enterprise workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moody's Agentforce-enabled sales automation improves cross-sell conversion of Moody's Analytics modules, then Moody's Analytics sales cycle length and SG&A-to-revenue ratio will decline over 4 quarters.",
+      "source": "Salesforce Customer Success & Ecosystem Disclosures (2025-2026), https://www.salesforce.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Collaborates with IBM Plant Location International on Foreign Direct Investment (FDI) intelligence capabilities, while Moody's Ratings also rates IBM's corporate debt.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If corporate cross-border FDI project activity slows sharply due to tariffs or geopolitical friction, then joint Moody's-IBM FDI intelligence subscription renewals will soften within 2-3 quarters.",
+      "source": "Moody's FDI Collaboration & Credit Rating Disclosures (2025-2026), https://www.moodys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major dual-capacity client: JPMorgan Chase pays Moody's Ratings for debt/deposit/structured finance ratings (and acts as a leading bond underwriter) and subscribes to Moody's Analytics risk, compliance, and credit software.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan Chase reduces wholesale debt issuance or cuts third-party risk data vendor spend during a capital markets slowdown, then Moody's Ratings financial-institution issuance fees will decline within 1-2 quarters.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Moody's Ratings & Analytics Banking Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major dual-capacity banking client purchasing Moody's credit ratings on issued debt/deposits and licensing Moody's Analytics credit underwriting, regulatory reporting, and risk software.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "strong",
+      "hypothesis": "If Bank of America's investment-grade bond issuance and securitization underwriting volumes drop >15% YoY, then Moody's Investors Service transactional revenue will contract within 1-2 quarters.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Moody's Banking Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Global banking client using Moody's Ratings for senior/structured debt obligations and Moody's Analytics for enterprise risk, KYC, and portfolio management.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "strong",
+      "hypothesis": "If Citigroup curtails global debt capital markets underwriting or restructures vendor risk software contracts, then Moody's transactional rating and banking analytics renewals will face headwinds within 2 quarters.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Moody's Banking Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Investment banking client that issues rated debt/structured notes via Moody's Ratings, arranges rated corporate/structured deals, and licenses Moody's Analytics data and risk tools.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs' leveraged finance and M&A debt underwriting activity surges >20% YoY, then Moody's Investors Service corporate finance transaction revenue will outperform consensus within 1-2 quarters.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Moody's Banking Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Global investment bank relying on Moody's Ratings for debt issuance and counterparty assessments and Moody's Analytics for risk and economic research platforms.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley's fixed income underwriting and structured note issuance volumes contract sharply, then Moody's Investors Service transaction-based revenue will decline within 1-2 quarters.",
+      "source": "Moody's Corporation FY2025 Form 10-K (filed Feb 2026); Moody's Banking Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Alternative asset manager whose managed funds, BDCs (e.g., FS KKR Capital Corp), infrastructure deals, and Global Atlantic insurance platform are rated by Moody's Ratings and utilize Moody's private credit analytics.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If private credit non-accrual rates rise and force KKR-managed vehicles to slow new asset-backed finance origination, then Moody's private-credit rating fee growth will decelerate within 2-3 quarters.",
+      "source": "Moody's Private Credit Reports & Rating Actions (2025-2026), https://www.moodys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Alternative asset manager and Athene insurance parent utilizing Moody's Ratings for structured/asset-backed finance and infrastructure deals alongside Moody's Analytics risk tools.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Apollo increases rated asset-backed finance and AI data-center infrastructure debt issuance, then Moody's structured finance and project finance rating revenues will grow within 2 quarters.",
+      "source": "Moody's Private Credit & Insurance Convergence Analyses (2025-2026), https://www.moodys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Alternative asset manager whose private credit vehicles (e.g., BXSL, BCRED) and real estate/structured credit products are rated by Moody's Ratings.",
+      "revenue_exposure": "<10% of MCO revenue (FY2025 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Blackstone expands rated private credit and real estate debt issuance as interest rates stabilize, then Moody's structured and fund ratings revenue will expand within 2-3 quarters.",
+      "source": "Moody's Rating Actions on BXSL & Private Credit Outlooks (2025-2026), https://www.moodys.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VRSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Verisk Analytics (Extreme Event Solutions / AIR Worldwide) competes directly with Moody's RMS in property & casualty insurance catastrophe modeling and climate risk analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verisk's Touchstone catastrophe modeling platform wins >10% net market share among Tier-1 global reinsurers over 4 quarters, then Moody's Analytics Decision Solutions insurance ARR growth will decelerate within 2-4 quarters.",
+      "source": "Moody's RMS & Catastrophe Modeling Industry Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): FactSet Research Systems competes with Moody's Analytics in supplying financial data, entity analytics, and AI-enabled research workflows to institutional asset managers and investment banks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FactSet's AI-integrated workstation and data feeds capture buy-side research budgets at a faster pace than Moody's Analytics, then Moody's Research & Insights ARR growth will lag FactSet's institutional ASV growth over 4 quarters.",
+      "source": "Financial Information Sector Peer Benchmarks (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MORN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Morningstar (including Morningstar DBRS) competes with Moody's Ratings in structured/corporate credit ratings and with Moody's Analytics in institutional investment research.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Morningstar DBRS gains share in middle-market private credit and European structured finance ratings, then Moody's Ratings pricing power in structured credit will compress over 4 quarters.",
+      "source": "Credit Rating Agency Peer Comparisons (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Moody's Corporation's FY2025 Form 10-K (total revenue $7,718 million: ~$4.1B Moody's Investors Service, ~$3.6B Moody's Analytics), Moody's serves a highly diversified global base of debt issuers, banks, insurers, asset managers, and corporations, with no single customer accounting for 10% or more of consolidated revenue.",
+  "key_risks": [
+    "Cyclicality of global debt issuance volumes (interest rate volatility, credit spreads, and M&A/refinancing walls directly impact Moody's Investors Service transaction revenue).",
+    "Regulatory and legal scrutiny over credit rating methodologies, private credit opacity, and potential conflicts of interest in issuer-pays models.",
+    "AI and data-platform disintermediation risk from hyperscalers, terminal rivals (Bloomberg, S&P Capital IQ, FactSet, LSEG), or open-source catastrophe/risk modeling frameworks (Oasis LMF).",
+    "Cloud concentration and third-party vendor/sub-processor dependency on AWS and Microsoft Azure for Moody's Analytics hosting and AI agent infrastructure.",
+    "Geopolitical and macroeconomic shocks affecting cross-border capital markets, sovereign ratings, and enterprise IT/analytics budget renewals."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:51:46",
+    "seconds": 84
+  }
+}

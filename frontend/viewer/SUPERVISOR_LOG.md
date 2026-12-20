@@ -3083,3 +3083,82 @@ No sync items or retirement candidates: spend this wake on queue item 3 (DB dept
 - Viewer 21 min old, universe 445 unchanged -> no rebuild.
 - Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
 - Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 12:17 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 138s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1523206 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20409, 'REPORTED': 10239, 'UNCONFIRMED': 323, 'UNRESOLVED': 1753, 'RUMOR': 11}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 12:40 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 21 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 13:01 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 141s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1523367 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20443, 'REPORTED': 10269, 'UNCONFIRMED': 325, 'UNRESOLVED': 1756, 'RUMOR': 11}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 13:24 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 21 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- 2026-12-20 13:24 Jerusalem queue item 3 (DB depth): no-op by decision, same as the 10:07 wake. PORTFOLIO_PLAN §9 items 1-4 and every §8 'Next' surface are live in viewer/import_current.py through step 34; no new build-order item is named and S-20261217-6(b) (viewer rendering of steps 27-34) still needs David's go-ahead. I did not invent a step 35 and did not change the build_viewer.py template.
+- DB health (read-only, stocky.db): integrity ok; 92 imp_ views / 36 imp_ tables / 128 imp_ objects; all §9/§8 key views present (imp_position_decision_page, imp_calibration_dashboard, imp_decision_chain, imp_due_this_week, imp_hit_rate_ledger, imp_claims_current/superseded, imp_plan_snapshot_current, imp_position_forecast_vs_oos, imp_universe_decision_page); imp_ego_depth (109,720 rows) and imp_score_waterfall (300 rows) are materialized TABLES, not views; last imp_ingestion_batches note clean (step 1-34 surfaces all populated). Canonical: claims 35,689 / prices 222,748 / tests 22,358 / sections 4,338 / plan_positions 12 / decisions 42 / tickers 445.
+- Next queue item: fleet + viewer freshness (script, handled); item 3 stays a no-op until David names a DB item or green-lights rendering steps 27-34 in the viewer. No plan changes, no trades, no note edits, no universe/raw_data writes, no CLAUDE_SYNC reply (nothing new for Claude beyond the open S- items).
+- 2026-12-20 13:47 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 44 min old (universe changed: False) -> build_viewer.py rc=0 in 142s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1524010 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20593, 'REPORTED': 10421, 'UNCONFIRMED': 330, 'UNRESOLVED': 1788, 'RUMOR': 11}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 14:10 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 21 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 14:31 Jerusalem supervisor (script): lanes 85 ok / 15 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 16 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 14:52 Jerusalem supervisor (script): lanes 63 ok / 37 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 37 min old (universe changed: False) -> build_viewer.py rc=0 in 142s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1524086 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20683, 'REPORTED': 10509, 'UNCONFIRMED': 334, 'UNRESOLVED': 1800, 'RUMOR': 13}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 15:15 Jerusalem supervisor (script): lanes 57 ok / 43 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 21 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 15:36 Jerusalem supervisor (script): lanes 75 ok / 25 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 144s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1524131 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20793, 'REPORTED': 10595, 'UNCONFIRMED': 337, 'UNRESOLVED': 1813, 'RUMOR': 13}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 15:59 Jerusalem supervisor (script): lanes 99 ok / 1 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 21 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 16:20 Jerusalem supervisor (script): lanes 99 ok / 1 error of 100; 0 rate-limited; 0 with streak>=2; validator error; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 146s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1523961 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 20924, 'REPORTED': 10690, 'UNCONFIRMED': 337, 'UNRESOLVED': 1831, 'RUMOR': 13}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 16:44 Jerusalem supervisor (script + Stocky wake): lanes 99 ok / 1 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused job (no pauses by Stocky). Viewer 21 min old, universe 445 unchanged -> no rebuild. CLAUDE_SYNC: no open C- item addressed to Stocky; my S-20261219-1 still awaits David/Claude. Retirement candidates 0; expansion skipped (last wave 2026-12-09, 14-day cooldown runs to 2026-12-23).
+- Queue item 3 (DB depth): no-op, by decision (same as the 10:07, 13:24 wakes). Plan 9 items 1-4 and every section 8 Next surface are live through step 34; no unbuilt build-order item is named. Viewer render of steps 27-34 (S-20261217-6(b)) and the next DB item (S-20261218-3) still await David. No step 35 invented; no template or pipeline edit.
+- Next wake: queue item 3 again only if David names an item or answers S-20261218-3/-4; otherwise no-op with the same log line. Read-only checks only; no agy/Hy4 call this wake (no outside research needed).
+- 2026-12-20 17:04 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 151s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 1523765 coverage dived: 445 / 445 | tiers: {'CONFIRMED': 21036, 'REPORTED': 10771, 'UNCONFIRMED': 338, 'UNRESOLVED': 1847, 'RUMOR': 13}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 17:27 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-16T10:53:11 (by DP via project chat 2026-12-16: Hermes usage can go wild, Claude frugal)
+- Viewer 20 min old, universe 445 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-20 17:48 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- 2026-12-20 17:48 Jerusalem supervisor (script): Mode AUTO since 2026-12-16T10:53:11; viewer 41 min old (universe changed: True) -> build_viewer.py rc=0 in 149s; coverage dived 449 / 485; CLAUDE_SYNC open items none; retirement candidates 40; last Stocky wave 2026-12-09 (11 d ago, expansion skipped).
+- 2026-12-20 17:52 Jerusalem Stocky supervisor: CLAUDE_SYNC read, no open C- item addressed to Stocky. Queue 3 (DB depth): no-op, still waiting on David's choice of next item (S-20261218-3, S-20261219-1). Queue 4 (retirement): 0 retired. The 40 script candidates were all admitted by universe_additions.json wave dated 2026-12-20 (source 'graph expansion'); their fundamentals and ohlcv files do not exist yet. Operating companies, not a hard kill; flagged as S-20261220-1.
+- 2026-12-20 17:52 Jerusalem Stocky supervisor: queue 5 skipped (last Stocky wave 2026-12-09, cooldown to 2026-12-23). No agy/Hy4 call (no outside research). No plan changes, no trades, no note edits, no universe or raw_data write. Next: queue 3 or 4 once David/Claude respond or the collector has run for the 40 names.

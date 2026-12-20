@@ -1,0 +1,283 @@
+{
+  "ticker": "PFE",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Largest U.S. pharmaceutical wholesaler distributing Pfizer's Biopharma products nationwide.",
+      "revenue_exposure": "~25% of PFE revenue (FY2025 10-K; up from 23% in FY2024 and 16% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If MCK experiences a major U.S. distribution disruption or inventory destocking, then PFE quarterly U.S. Biopharma net sales will decline by >5% within 1 quarter.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Second-largest U.S. pharmaceutical wholesaler handling specialty and retail distribution for Pfizer.",
+      "revenue_exposure": "~16% of PFE revenue (FY2025 10-K; 17% in FY2024 and 12% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If COR loses a major U.S. pharmacy or oncology clinic contract, then PFE specialty and oncology shipment volumes will shift or dip within 1-2 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Third-largest U.S. pharmaceutical wholesaler distributing Pfizer medicines to hospitals and retail pharmacies.",
+      "revenue_exposure": "~13% of PFE revenue (FY2025 10-K; 14% in FY2024 and 10% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If CAH reduces generic or branded inventory days on hand, then PFE trade accounts receivable days and quarterly U.S. revenue will fluctuate within 1 quarter.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. retail pharmacy chain and Caremark PBM controlling formulary access and dispensing for Pfizer drugs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark removes a key PFE branded drug from its preferred national formulary, then PFE U.S. prescription volume for that product will drop >10% within 2 quarters.",
+      "source": "Drug Channels / Becker's Hospital Review & CVS Health structural updates (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Operates Optum Rx PBM and specialty pharmacy channels that manage reimbursement and mail-order dispensing for Pfizer therapies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UNH Optum Rx tightens prior authorization or rebate terms on PFE oncology or migraine drugs, then PFE net price realization in U.S. commercial channels will compress within 2 quarters.",
+      "source": "Drug Channels / Healthcare PBM industry reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Operates Express Scripts PBM, influencing formulary placement and specialty pharmacy volume for Pfizer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CI Express Scripts shifts formulary preference toward competing biosimilars or rival brands, then PFE U.S. market share in affected categories will fall within 2 quarters.",
+      "source": "Drug Channels / Healthcare PBM industry reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. mass-market retail pharmacy dispensing Pfizer vaccines and primary-care prescriptions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WMT expands seasonal vaccination clinic capacity across U.S. stores, then PFE retail vaccine volume for Comirnaty and Prevnar will rise within 1-2 quarters.",
+      "source": "Becker's Hospital Review U.S. Pharmacy Revenue ranking (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Primary cloud and generative AI infrastructure partner via the Pfizer-Amazon Collaboration Team (PACT) using AWS Bedrock and SageMaker.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN AWS experiences prolonged regional outages or pricing changes in AI compute, then PFE clinical manufacturing analytics and R&D model training timelines will be delayed within 1 quarter.",
+      "source": "Pfizer & AWS PACT collaboration disclosures (2025-2026), https://www.pfizer.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Selected enterprise platform (Salesforce Life Sciences Cloud / Agentforce) replacing legacy Veeva CRM for Pfizer's global commercial field force.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CRM experiences implementation delays in Life Sciences Cloud modules, then PFE global commercial CRM migration costs will rise and field-force rollout will slip within 2-4 quarters.",
+      "source": "Life sciences CRM migration analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides legacy Veeva CRM (supported through Dec 2029) and non-CRM analytics such as Veeva Crossix for media and patient data.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PFE accelerates its CRM cutover to Salesforce ahead of the 2029 end-of-support deadline, then VEEV recurring seat revenue from PFE will decline within 4 quarters.",
+      "source": "Veeva Systems / industry CRM split reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Supplies Google Cloud high-performance compute and AI drug-discovery tools including Target and Lead Identification Suite and AlphaFold2 workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GOOGL expands biotech AI accelerator capacity or pricing tiers, then PFE structure-based drug discovery throughput will change within 2-4 quarters.",
+      "source": "Pfizer cloud & AI partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud infrastructure and enterprise workplace AI tooling across Pfizer's global operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT increases enterprise Azure and Copilot licensing prices at renewal, then PFE IT operating expenses will rise measurably within 4 quarters.",
+      "source": "Pfizer cloud infrastructure reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies digital content supply chain and creative AI workflow software for Pfizer's commercial marketing.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ADBE enterprise creative AI workflows reduce agency production cycles, then PFE SG&A marketing production spend per campaign will decline within 2-4 quarters.",
+      "source": "Pfizer enterprise software disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Supplies Corning Valor Glass aluminosilicate vials under a multi-year agreement for Pfizer's sterile injectables manufacturing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GLW faces Valor Glass furnace or coating supply constraints, then PFE sterile injectable fill-finish line throughput could face bottlenecks within 1-2 quarters.",
+      "source": "Pfizer & Corning Valor Glass supply agreement announcements (2025-2026), https://www.corning.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in obesity/GLP-1 (Zepbound/Mounjaro vs. PFE's acquired Metsera pipeline) as well as oncology and immunology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LLY launches a next-generation oral GLP-1 with superior weight-loss efficacy before PFE's Metsera assets reach Phase 3 readout, then PFE's projected peak obesity market share will compress within 4-8 quarters.",
+      "source": "BioXconomy / Nasdaq / Pfizer obesity pipeline updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant GLP-1/obesity rival (Wegovy/Ozempic) competing against Pfizer's post-danuglipron obesity pipeline acquired via Metsera.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVO cuts net pricing or expands oral semaglutide supply in the U.S., then PFE's commercial hurdle rate and expected pricing for berobenatide (PF-3944) will fall within 4 quarters.",
+      "source": "Nasdaq / Pfizer Metsera acquisition & GLP-1 market reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct commercial rival in CGRP migraine therapies (Ubrelvy/Qulipta vs. PFE's Nurtec ODT/Zavzpret), oncology ADCs, and immunology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABBV wins expanded label indications or preferred PBM formulary status for Qulipta/Ubrelvy, then PFE migraine franchise revenue growth will decelerate within 2 quarters.",
+      "source": "AbbVie & Pfizer earnings/pipeline disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes across oncology biologics, biosimilars, and next-generation obesity/metabolic drug development.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMGN reports positive Phase 3 obesity data for MariTide ahead of PFE's monthly injectable PF-3944, then PFE's expected long-acting incretin market share will decline within 4 quarters.",
+      "source": "DealForma / Pharma competitive landscape reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in oncology/ADCs and antiviral therapeutics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GILD secures new solid-tumor ADC approvals competing with Seagen-derived assets, then PFE oncology segment growth will face pricing or share pressure within 4 quarters.",
+      "source": "Pharma oncology & ADC competitive reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BNTX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-developer and 50/50 gross-profit-sharing partner for the Comirnaty COVID-19 mRNA vaccine globally (excluding Greater China).",
+      "revenue_exposure": "~7% of PFE revenue (FY2025 10-K, Comirnaty $4.37B of $62.58B total revenue)",
+      "strength": "critical",
+      "hypothesis": "If seasonal COVID-19 vaccination uptake drops >20% year-over-year in the U.S. and EU, then both PFE Comirnaty sales and BNTX profit-share revenue will fall proportionally within 1-2 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BMY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-promotion and profit-sharing alliance partner for Eliquis (apixaban), Pfizer's largest single product by revenue.",
+      "revenue_exposure": "~13% of PFE revenue (FY2025 10-K, Eliquis $7.96B of $62.58B total revenue)",
+      "strength": "critical",
+      "hypothesis": "If IRA Maximum Fair Price enforcement (effective Jan 1, 2026) and 2027-2028 generic entry erode Eliquis net sales as modeled, then PFE and BMY alliance gross profits will contract sharply within 4-8 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALPMY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-development and commercialization partner on oncology blockbusters Xtandi (50% U.S. profit share + ex-U.S. royalties) and Padcev.",
+      "revenue_exposure": "~7% of PFE revenue combined (FY2025 10-K, Xtandi $2.19B and Padcev $1.94B of $62.58B)",
+      "strength": "strong",
+      "hypothesis": "If Xtandi faces IRA Maximum Fair Price implementation and U.S. patent expiration in 2027, then PFE alliance revenues from ALPMY will drop >25% within 4-6 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary rival in pneumococcal vaccines (Prevnar 20 vs. Vaxneuvance/Capvaxive), COVID-19 oral antivirals (Paxlovid vs. Lagevrio), and oncology.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MRK's adult-specific Capvaxive captures >30% of U.S. adult pneumococcal vaccine recommendations, then PFE Prevnar family U.S. revenue will decline within 2-4 quarters.",
+      "source": "Pfizer Inc. FY2025 Form 10-K & vaccine market reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major CDMO and laboratory/bioprocessing supplier providing sterile fill-finish capacity and biopharma manufacturing equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TMO sterile fill-finish capacity tightens due to surging GLP-1 and biologic demand, then external contract manufacturing lead times and unit costs for PFE will increase within 2-4 quarters.",
+      "source": "Pharma Manufacturing / DCAT CDMO expansion reporting (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Pfizer's FY2025 Form 10-K (filed Feb 26, 2026), three U.S. pharmaceutical wholesalers accounted for 54% of Pfizer's total revenues (McKesson 25%, Cencora 16%, Cardinal Health 13%) and 40% of total trade accounts receivable as of December 31, 2025.",
+  "key_risks": [
+    "2026-2028 patent cliff and loss of exclusivity (LOE) totaling ~$12.5B in projected headwinds, led by Eliquis (2027 ex-U.S., 2028 U.S.), Ibrance (2027), and Xtandi (2027).",
+    "U.S. Inflation Reduction Act (IRA) Medicare Maximum Fair Price mandates taking effect Jan 1, 2026 for Eliquis and Jan 1, 2027 for Ibrance and Xtandi.",
+    "High U.S. wholesaler concentration (MCK, COR, CAH represent 54% of FY2025 revenue and 40% of trade receivables) alongside PBM formulary consolidation (CVS Caremark, UNH Optum Rx, CI Express Scripts).",
+    "Reliance on single-source or limited-source third-party suppliers for certain active pharmaceutical ingredients (APIs) and specialized manufacturing components.",
+    "Post-pandemic demand volatility in Comirnaty and Paxlovid and execution risk in replacing LOE revenue via Seagen oncology assets and the Metsera obesity pipeline following danuglipron's 2025 discontinuation."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:44:16",
+    "seconds": 81
+  }
+}

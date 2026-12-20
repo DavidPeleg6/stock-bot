@@ -1,0 +1,217 @@
+{
+  "ticker": "MBGYY",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "NVIDIA supplies the Hyperion compute/sensor architecture, Alpamayo AI driving stack, Halos safety stack, and Omniverse simulation tools for MB.OS and MO360 digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA delays Hyperion or Alpamayo software stack validation for MB.OS, then Mercedes-Benz will experience delays in its SAE Level 3/4 automated driving and robolimousine rollouts within 2-4 quarters.",
+      "source": "Mercedes-Benz & NVIDIA Expanded Partnership Announcement (October 16, 2026), https://www.mercedes-benz.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Qualcomm supplies Snapdragon Digital Chassis and Cockpit Platforms to power Mercedes-Benz's next-generation MBUX infotainment and AI-driven cockpit systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm experiences Snapdragon Automotive SoC supply constraints or pricing increases, then Mercedes-Benz will face higher cockpit BOM costs or trim-level feature delays within 1-2 quarters.",
+      "source": "Qualcomm & Mercedes-Benz Digital Chassis Collaboration (2025-2026), https://www.qualcomm.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure cloud infrastructure for the MO360 manufacturing data platform, in-car Microsoft Teams/Intune integration in MB.OS, and enterprise Microsoft 365 Copilot.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mercedes-Benz slows global plant digitization or cuts IT opex amid margin compression, then Microsoft Azure and Copilot seat expansion growth at European industrial accounts will moderate within 2 quarters.",
+      "source": "Mercedes-Benz & Microsoft Copilot/MO360 Announcements (2025-2026), https://www.mercedes-benz.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google Cloud integrates Gemini AI models and Google Maps real-time routing into Mercedes-Benz's MBUX virtual assistant for conversational navigation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud's automotive Gemini AI integration improves MBUX user engagement and subscription take rates, then Mercedes-Benz's software-driven digital services revenue per vehicle will increase within 4 quarters.",
+      "source": "Mercedes-Benz & Google Cloud Gemini Integration Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) provides cloud infrastructure and generative AI code-transformation tools used to migrate legacy mainframes and modernize global vehicle ordering systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mercedes-Benz accelerates its legacy mainframe migration onto AWS, then Mercedes-Benz's IT infrastructure agility and global order-to-delivery lead times will improve within 2-3 quarters.",
+      "source": "AWS & Mercedes-Benz Cloud Modernization Case Studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides RISE with SAP cloud ERP transformation and SAP Joule business AI to streamline Mercedes-Benz's global enterprise IT and quality control.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mercedes-Benz achieves targeted efficiencies from its RISE with SAP cloud migration, then corporate administrative and IT overhead as a percentage of revenue will decline within 4 quarters.",
+      "source": "SAP & Mercedes-Benz Enterprise Cloud Transformation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Siemens partners with Mercedes-Benz on PLM.AI, a multi-hundred-million-dollar AI-enabled product lifecycle management initiative to shorten vehicle design and validation cycles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens PLM.AI tools reduce virtual validation bottlenecks across Mercedes-Benz's 40+ model rollout, then Mercedes-Benz will shorten new vehicle time-to-market and R&D intensity within 4-6 quarters.",
+      "source": "Siemens & Mercedes-Benz PLM.AI Partnership Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WOLF",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Wolfspeed supplies Silicon Carbide (SiC) power devices from its Durham and Mohawk Valley fabs for Mercedes-Benz's 800-volt EV powertrain architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wolfspeed faces 200mm Mohawk Valley Fab yield or ramp bottlenecks, then Mercedes-Benz will shift a greater share of 800V SiC inverter volume to competing European or Asian suppliers within 2-3 quarters.",
+      "source": "Wolfspeed & Mercedes-Benz SiC Supply Agreement (2023-2026), https://www.wolfspeed.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MGA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Magna provides contract manufacturing and eDS Duo electric drive systems from its Austrian facilities for electric variants of Mercedes-Benz's off-road vehicle lines.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mercedes-Benz reduces production volumes for its electric off-road models due to soft luxury EV demand, then Magna's Steyr/Austrian assembly and eDS Duo revenue will decline within 1-2 quarters.",
+      "source": "Magna Steyr & Mercedes-Benz eDS Duo Collaboration (2025-2026), https://www.magna.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber collaborates with Mercedes-Benz and NVIDIA to deploy future SAE Level 4 autonomous S-Class robotaxi/robolimousine services on Uber's mobility network.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Mercedes-Benz and NVIDIA delay commercial Level 4 S-Class certification, then Uber's premium autonomous fleet deployment timeline with Mercedes-Benz will slip beyond target launch windows within 4 quarters.",
+      "source": "Mercedes-Benz Robotaxi & Uber Ecosystem Announcement (2026), https://www.mercedes-benz.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple provides CarPlay and Apple Wallet Digital Vehicle Key (BLE/UWB/NFC) integration across MBUX-equipped 2025-2026 Mercedes-Benz vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mercedes-Benz restricts third-party infotainment projection in favor of native MB.OS apps, then Apple CarPlay adoption among luxury European buyers will face friction within 4 quarters.",
+      "source": "Mercedes-Benz Digital Vehicle Key & MBUX Documentation (2025-2026), https://www.mercedes-benz.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HSAI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Hesai Group supplies LiDAR sensors from its Thailand facility as a confirmed strategic partner for Mercedes-Benz's Level 3 autonomous driving models in Europe and China.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EU or US trade restrictions target Chinese-headquartered LiDAR suppliers despite Thailand manufacturing, then Mercedes-Benz will incur re-qualification costs to pivot L3 sensor sourcing within 2-4 quarters.",
+      "source": "Hesai Group Strategic LiDAR Partner Announcement (May 2026), https://www.hesaitech.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BYDDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BYD competes fiercely against Mercedes-Benz in China and global EV markets, driving aggressive price wars with ~30% lower manufacturing costs and vertical battery integration.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BYD intensifies price cuts in China's upper-mid and premium NEV segments, then Mercedes-Benz Cars' China volumes and adjusted Return on Sales will compress further within 1-2 quarters.",
+      "source": "Mercedes-Benz Q3 2026 Results & Industry Competitive Reports (October 2026), https://www.mercedes-benz.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tesla competes with Mercedes-Benz in global premium electric vehicles and software-defined vehicle architectures, setting aggressive EV pricing benchmarks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tesla lowers prices on Model S/X/Y or expands Full Self-Driving availability in Europe and China, then Mercedes-Benz's EQ electric vehicle pricing power and BEV mix will face downward pressure within 1-2 quarters.",
+      "source": "Global EV Competitive Analysis & Mercedes-Benz 2025 Annual Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Volkswagen Group competes directly with Mercedes-Benz across European and Chinese luxury segments through its Audi and Porsche brands amid shared tariff and EV transition headwinds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Volkswagen's Audi and Porsche brands accelerate discounting in Europe or China to defend volume, then Mercedes-Benz will face higher dealer incentives and lower adjusted EBIT margins within 1-2 quarters.",
+      "source": "European Automotive Sector Reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BMWYY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BMW is Mercedes-Benz's closest German luxury rival across ICE, PHEV, and BEV segments globally, with Mercedes formally denying 2025 rumors of sourcing BMW B48 engines.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BMW's Neue Klasse EV platform gains faster European and Chinese luxury share than Mercedes-Benz's MMA/MB.OS lineup, then Mercedes-Benz will lose luxury segment market share within 2-4 quarters.",
+      "source": "BMW vs. Mercedes-Benz Competitive & Engine Rumor Rebuttal Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NIO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NIO competes directly with Mercedes-Benz in China's premium smart-EV segment, capturing domestic luxury buyers shifting away from foreign OEMs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NIO's premium EV deliveries in China grow faster than overall NEV market growth, then Mercedes-Benz's high-end China sedan and SUV share will erode further within 2 quarters.",
+      "source": "China Luxury EV Market & Mercedes-Benz Q3 2026 Commentary (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XPEV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "XPeng competes with Mercedes-Benz in China's tech-forward smart-EV market, pressuring foreign luxury automakers on ADAS features and pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If XPeng's urban ADAS adoption accelerates consumer preference for domestic Chinese smart EVs, then Mercedes-Benz will be forced to increase China incentives or accelerate local MB.OS updates within 2-3 quarters.",
+      "source": "China Automotive Market & Mercedes-Benz 2025-2026 Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per the Mercedes-Benz Group 2025 Annual Report, the group sells to a highly diversified global customer base across retail consumers, corporate fleets, and dealer/agency networks, with no single customer accounting for 10% or more of consolidated revenue (FY2025 group revenue: EUR 132.2 billion; Q3 2026 revenue: EUR 30.70 billion).",
+  "key_risks": [
+    "Severe China market headwinds and local EV price wars led by BYD, NIO, and XPeng, which drove a 51% YoY drop in Mercedes-Benz Cars adjusted EBIT in Q3 2026 (2.5% RoS) and a downward revision of FY2026 Cars RoS guidance to 2%-3%.",
+    "Margin compression during the ICE-to-EV transition as slower-than-expected luxury BEV adoption forces continued dual-platform R&D and lower EV unit margins relative to legacy ICE models.",
+    "Geopolitical and trade tariff escalations across the US, EU, and China, adding structural import/export costs and supply chain friction.",
+    "Automotive semiconductor and battery supply competition (including AI data center silicon crowding out MCU/power chip capacity and raw material cost inflation heading into Q4 2026).",
+    "Software and autonomous driving execution risk around the MB.OS rollout and transition away from distressed suppliers like Luminar (Chapter 11 in Dec 2025) toward Hesai and NVIDIA Hyperion."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:47:35",
+    "seconds": 87
+  }
+}

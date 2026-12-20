@@ -1,0 +1,239 @@
+{
+  "ticker": "AMGN",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty_ticker": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Distributes Amgen's biologics and specialty pharmaceuticals to U.S. hospitals, pharmacies, and clinics as one of its three dominant wholesale customers.",
+      "revenue_exposure": ">10% of AMGN revenue (part of 77% combined gross revenue across MCK, COR, and CAH, FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If McKesson experiences a major distribution network disruption or alters specialty biologics inventory stocking levels, then Amgen's reported U.S. quarterly product sales will fluctuate materially within 1-2 quarters.",
+      "source": "Amgen Inc. FY2025 Form 10-K (filed February 13, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Acts as a primary U.S. pharmaceutical wholesaler distributing Amgen's core oncology, cardiovascular, and bone health products across healthcare providers.",
+      "revenue_exposure": ">10% of AMGN revenue (part of 77% combined gross revenue across MCK, COR, and CAH, FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Cencora reduces wholesale inventory days-on-hand for Amgen's high-volume brands like Repatha or Evenity, then Amgen's U.S. net sales recognition will face a temporary sequential headwind within 1 quarter.",
+      "source": "Amgen Inc. FY2025 Form 10-K (filed February 13, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serves as one of Amgen's three largest U.S. wholesale distributors, handling logistics and fulfillment for Amgen's commercial drug portfolio.",
+      "revenue_exposure": ">10% of AMGN revenue (part of 77% combined gross revenue across MCK, COR, and CAH, FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Cardinal Health loses a major hospital or retail pharmacy distribution contract, then Amgen's wholesale channel order timing and working capital receivables will shift within 1-2 quarters.",
+      "source": "Amgen Inc. FY2025 Form 10-K (filed February 13, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CVS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Negotiates formulary placement, rebates, and biosimilar private-label access (via CVS Caremark and Cordavis) that govern patient coverage for Amgen drugs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark excludes an Amgen immunology or biosimilar product from its Standard Control formulary in favor of a competing or Cordavis-branded product, then Amgen's U.S. prescription volume for that product will decline within 2 quarters.",
+      "source": "Drug Channels / Becker's Hospital Review PBM formulary analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "UNH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Manages commercial and Medicare Part D formulary access and rebate contracting for Amgen therapies through OptumRx.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If OptumRx tightens prior-authorization criteria or shifts preferred tier placement away from Enbrel or Repatha, then Amgen's net-to-gross price realization and U.S. volume growth will compress within 2 quarters.",
+      "source": "FTC PBM settlements & Drug Channels industry reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Controls formulary access and biosimilar adoption (via Express Scripts and Quallent) for Amgen's branded biologics and biosimilars.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Express Scripts removes an Amgen biologic or biosimilar from its National Preferred Formulary during annual formulary pruning, then Amgen's covered-lives access in commercial plans will drop measurably within 1-2 quarters.",
+      "source": "Becker's Hospital Review / Drug Channels PBM formulary reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in the high-growth obesity and cardiometabolic market with Zepbound, Mounjaro, and pipeline assets like retatrutide against Amgen's Phase 3 MariTide.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eli Lilly reports superior Phase 3 weight-loss or oral GLP-1 (orforglipron) tolerability and efficacy data relative to MariTide's monthly dosing profile, then Amgen's long-term obesity market share expectations and valuation multiple will decline within 1-2 quarters.",
+      "source": "FiercePharma / BioPharma Dive obesity market coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Amgen's Phase 3 MariTide in obesity and type 2 diabetes through established GLP-1 leaders Wegovy and Ozempic as well as CagriSema.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Novo Nordisk expands Wegovy supply capacity and secures broader Medicare/commercial obesity coverage ahead of MariTide's launch, then Amgen will face steeper payer rebate demands to gain formulary parity within 4 quarters of launch.",
+      "source": "BioPharma Dive / PharmaVoice cardiometabolic competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Amgen in immunology and inflammation via Skyrizi, Rinvoq, and Humira against Amgen's Enbrel, Otezla, and Humira biosimilar Amjevita.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AbbVie captures additional rheumatology and dermatology market share with Skyrizi and Rinvoq, then Amgen's Enbrel and Otezla U.S. prescription volumes will erode faster than consensus expectations within 2-4 quarters.",
+      "source": "Amgen FY2025 Form 10-K & Hudson Labs competitive intelligence (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PFE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly across global biosimilars (via Pfizer's Global Hospital and Biosimilars unit), immunology (Xeljanz vs. Enbrel), and oncology.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pfizer aggressively discounts its competing biosimilar portfolio in hospital and GPO channels, then Amgen's ~$3 billion biosimilars revenue stream will experience accelerated net-price erosion within 2-3 quarters.",
+      "source": "Alira Health / BioPharma Dive biosimilars & Pfizer restructuring reports (January 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GILD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Amgen in solid-tumor and hematologic oncology as both expand targeted therapeutics, ADCs, and bispecific pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Gilead secures expanded first-line oncology approvals for Trodelvy combinations, then competing Amgen solid-tumor oncology assets could face slower clinical trial enrollment and share gains within 2-4 quarters.",
+      "source": "Gilead Sciences press releases & PatSnap oncology pipeline analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides cloud computing, generative AI (Amazon Bedrock, SageMaker), and genomics (AWS HealthOmics) infrastructure powering Amgen R&D, regulatory filings, and smart manufacturing in Ohio.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional cloud outage or raises enterprise AI compute pricing, then Amgen's computational drug-discovery pipelines and Ohio smart-manufacturing analytics will face operational delays or higher IT opex within 1-2 quarters.",
+      "source": "Drug Discovery Trends / BusinessWire AWS-Amgen alliance coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Supplies NVIDIA DGX Cloud, BioNeMo generative AI software, and the H100-powered Freyja DGX SuperPOD at deCODE genetics for protein design and 200-petabyte human genomics modeling.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA's BioNeMo and DGX SuperPOD platforms materially shorten Amgen's preclinical protein-engineering cycle times, then Amgen's IND-stage biologics candidate output will increase measurably within 4-8 quarters.",
+      "source": "NVIDIA developer blog & Amgen AI/deCODE genetics disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise productivity and generative AI software (including Microsoft Copilot) deployed across Amgen's global workforce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft increases enterprise Copilot per-seat licensing fees at renewal, then Amgen's SG&A software operating expenses will rise modestly within 1-2 quarters.",
+      "source": "Amgen enterprise AI rollout reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies cloud-based life sciences CRM software, expanded in September 2026 with Amgen's global deployment of Veeva Vault CRM and agentic AI commercial tools.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amgen's global rollout of Veeva Vault CRM encounters migration or data-integration delays, then Amgen's commercial field force effectiveness and HCP engagement metrics will lag within 2-3 quarters.",
+      "source": "Veeva Systems press release & The Medicine Maker (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AZN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-develops and co-commercializes Tezspire (tezepelumab) globally on a 50/50 cost and profit share, with Amgen manufacturing worldwide and recognizing U.S. sales (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AstraZeneca and Amgen secure FDA approval for Tezspire in eosinophilic esophagitis following positive Phase 3 CROSSING data in October 2026, then Amgen's U.S. Tezspire revenue and collaboration profit share will accelerate within 2-4 quarters.",
+      "source": "Amgen Form 10-K & Amgen/AstraZeneca Phase 3 CROSSING announcement (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "UCBJY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Partners 50/50 on global development and commercialization of osteoporosis blockbuster Evenity (romosozumab), with Amgen manufacturing globally and leading U.S./ex-Europe sales (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UCB expands Evenity adoption across European markets while Amgen maintains U.S. volume growth, then Evenity's 50/50 profit contribution will further offset Amgen's Prolia biosimilar erosion within 2-4 quarters.",
+      "source": "Amgen SEC Form 10-K filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ONC",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Collaborates on oncology development and commercialization in China; in August 2025 BeOne Medicines (formerly BeiGene) monetized its ex-China IMDELLTRA royalties to Royalty Pharma while retaining China rights and xaluritamig co-development (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BeOne Medicines achieves faster-than-expected commercial uptake for Amgen-partnered oncology assets in China, then Amgen's ex-U.S. oncology collaboration revenues will outperform baseline estimates within 2-4 quarters.",
+      "source": "BusinessWire / BeOne Medicines IMDELLTRA royalty monetization release (August 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "KYKOY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-developed Phase 3 anti-OX40 antibody rocatinlimab for atopic dermatitis until Amgen terminated the collaboration in January 2026, returning full worldwide rights to Kyowa Kirin (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Kyowa Kirin independently advances rocatinlimab to regulatory approval after taking back full rights in early 2026, then Amgen's foregone inflammation pipeline optionality will have no offsetting milestone revenue within 4-8 quarters.",
+      "source": "Endpoints News & SEC filings on rocatinlimab termination (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "REGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Amgen's Repatha in PCSK9 cardiovascular therapy (via Praluent) and with Tezspire in severe asthma and CRSwNP (via Dupixent) (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Regeneron's Dupixent loses or cedes market share in nasal polyps or eosinophilic esophagitis to Tezspire following Tezspire's October 2025 CRSwNP approval and 2026 EoE data, then Amgen's immunology volume growth will accelerate within 2-4 quarters.",
+      "source": "Hudson Labs & AstraZeneca/Amgen Tezspire regulatory updates (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed February 13, 2026), Amgen discloses extreme wholesale customer concentration: McKesson (MCK), Cencora (COR), and Cardinal Health (CAH) each individually accounted for more than 10% of total revenues in 2025, 2024, and 2023, and combined represented 77% of Amgen's worldwide gross revenues in 2025 (77% in 2024, 79% in 2023).",
+  "key_risks": [
+    "Biosimilar erosion on legacy blockbusters, particularly sharp volume and net-price declines on Prolia and XGEVA as multi-source biosimilars scale globally.",
+    "Inflation Reduction Act (IRA) Medicare Drug Price Negotiation Program Maximum Fair Prices and Part D redesign compressing net selling prices on mature brands like Enbrel.",
+    "Extreme wholesale distributor concentration, with McKesson, Cencora, and Cardinal Health accounting for 77% of worldwide gross revenues in FY2025.",
+    "Payer and PBM formulary exclusion pressure from CVS Caremark, OptumRx, and Express Scripts driving higher gross-to-net rebates and private-label biosimilar competition.",
+    "Phase 3 clinical, regulatory, and commercial execution risk for MariTide (AMG 133) against entrenched obesity leaders Eli Lilly and Novo Nordisk."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:51:42",
+    "seconds": 76
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "ticker": "COF",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Capital One runs substantially all core IT systems, risk-decisioning, and customer-facing applications on Amazon Web Services (AWS) and integrates its Capital One Software Databolt product natively with AWS services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region service outage or material price increase, then Capital One will incur unplanned operational disruptions or higher technology operating expenses within 1-2 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026) and Capital One Software Databolt AWS integration announcement (Dec 2025), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Capital One issues credit cards on the Mastercard payment network while having migrated roughly 25 million consumer debit cards off Mastercard onto its proprietary Discover/PULSE network in 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One accelerates migration of legacy Mastercard credit card portfolios (such as Quicksilver or Savor) onto the Discover network, then Mastercard's U.S. gross dollar volume growth and network assessment fees from COF will decelerate within 2-4 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026) and Payments Dive / industry reporting (2025-2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Capital One issues flagship credit cards including Venture X and co-branded portfolios on the Visa network while competing with Visa's network rails through its newly acquired Discover Global Network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa alters contractual incentives or Capital One shifts non-premium Visa credit card tranches to Discover upon contract renewal, then Capital One's network fee structure and Visa's U.S. credit volume from COF will shift measurably within 2-4 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Capital One is a major enterprise consumer of the Snowflake Data Cloud and partners commercially with Snowflake through Capital One Software's Slingshot and Databolt tools for cost observability and data tokenization.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake enterprise consumption slows or Capital One Software expands Slingshot/Databolt adoption across Snowflake customers, then Capital One's B2B software attach rate and Snowflake optimization spend will move in tandem within 2-3 quarters.",
+      "source": "Capital One Software product documentation and press releases (2025-2026), https://www.capitalonesoftware.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Capital One Auto Navigator integrates its digital retail Badging & Sorting and Featured Dealer tools into General Motors' In-Market Retail (iMR) program for Chevrolet, Cadillac, Buick, and GMC dealerships.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM dealers increase adoption of Capital One Auto Navigator tools via GM co-op marketing funds, then Capital One's prime indirect auto loan originations through franchised GM dealers will increase within 2-3 quarters.",
+      "source": "Capital One Auto Navigator and General Motors collaboration announcement (Oct 2025), https://www.capitalone.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Capital One utilizes Microsoft enterprise productivity and Azure infrastructure within its multi-cloud vendor matrix and supports Microsoft Azure regions in its Capital One Software Slingshot FinOps platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Capital One expands multi-cloud enterprise workloads or Slingshot Azure support, then Capital One's software and cloud infrastructure licensing expenses with Microsoft will rise within 2-4 quarters.",
+      "source": "Capital One Software Slingshot multi-cloud announcements (2025-2026), https://www.capitalone.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "American Express competes directly with Capital One in prime/rewards credit cards and, following Capital One's May 2025 acquisition of Discover, in closed-loop payment network economics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One successfully scales Discover-network premium rewards cards and Brex corporate spend offerings, then American Express's U.S. consumer and SMB billed business growth will face heightened competitive pressure within 4-6 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026) and Brex acquisition announcement (Jan 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase competes directly with Capital One across U.S. consumer credit cards (Sapphire/Freedom), retail deposits, and indirect auto lending.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan Chase increases promotional card acquisition spend or deposit rates, then Capital One's domestic card marketing expense and deposit funding costs will increase within 1-2 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026) and JPMorgan Chase Form 10-K for FY2025, https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of America competes directly with Capital One for U.S. retail deposits, consumer credit card balances, and auto financing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America aggressively reprices retail deposit yields or expands unsecured card underwriting, then Capital One's net interest margin and deposit growth will experience compression within 1-3 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes directly with Capital One in U.S. personal banking, branded credit cards, and retail co-brand card partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup wins major retail co-brand card renewals against Capital One, then Capital One's co-brand loan growth and partnership fee economics will decelerate within 2-4 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026) and Citigroup Form 10-K for FY2025, https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GPN",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate (Global Payments Inc., parent of TSYS): Capital One relies on TSYS as a core third-party service provider for consumer and commercial credit card processing across North America and the U.K.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Capital One consolidates legacy Discover and Capital One card processing platforms or experiences a TSYS processing outage, then Global Payments' issuer processing revenue or Capital One's card servicing operations will be materially affected within 2-4 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate (Fidelity National Information Services, Inc.): Capital One relies on FIS as a critical third-party provider for core banking systems and data processing infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FIS experiences core banking system disruptions or Capital One migrates acquired Discover Bank deposit accounts onto consolidated FIS/internal rails, then Capital One's technology integration costs and operational risk profile will shift within 2-4 quarters.",
+      "source": "Capital One Form 10-K for FY2025 (filed Feb 19, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KSS",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Expansion candidate (Kohl's Corporation): Capital One is the exclusive multi-year issuing partner for the Kohl's Credit Card and co-branded Kohl's Rewards Visa program.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Kohl's same-store sales or private-label credit penetration declines materially, then Capital One's retail co-brand card purchase volume and net revenue sharing from the Kohl's portfolio will decline within 1-2 quarters.",
+      "source": "Capital One and Kohl's co-brand credit card disclosures (2025-2026), https://www.capitalone.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WSM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Expansion candidate (Williams-Sonoma, Inc.): Capital One is the exclusive long-term issuing partner for the Key Rewards co-brand and private-label credit cards across Williams Sonoma, Pottery Barn, and West Elm.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Williams-Sonoma home furnishings demand weakens or credit card adoption slows, then Capital One's Key Rewards portfolio receivables and interchange revenue will soften within 1-2 quarters.",
+      "source": "Capital One and Williams-Sonoma Key Rewards program disclosures (2025-2026), https://www.capitalone.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BJ",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Expansion candidate (BJ's Wholesale Club Holdings, Inc.): Capital One is the exclusive issuing partner for the BJ's One Mastercard and BJ's One+ co-branded credit card program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BJ's Wholesale Club expands warehouse membership and co-brand card penetration, then Capital One's BJ's One Mastercard loan balances and purchase volume will grow within 2-3 quarters.",
+      "source": "Capital One and BJ's Wholesale Club co-brand disclosures (2025-2026), https://www.capitalone.com/",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a diversified U.S. financial holding company generating $53.4 billion in FY2025 net revenue across tens of millions of consumer, small business, and commercial accounts, Capital One does not disclose any single end-customer accounting for a material share of consolidated revenue. Instead, operational concentration is heavily weighted toward core technology and processing suppliers (AWS, TSYS/GPN, FIS) and payment network partners (Visa, Mastercard), while its Walmart co-brand partnership was terminated prior to 2025.",
+  "key_risks": [
+    "Heavy operational dependency on AWS for substantially all core IT systems, TSYS (GPN) for North American/U.K. card processing, and FIS for core banking systems, where outages or SLA failures could disrupt customer operations.",
+    "Execution and integration risk from the May 2025 Discover Financial Services acquisition ($35.3B) and the April 2026 Brex acquisition ($5.15B), including migrating credit card portfolios from Visa/Mastercard onto the Discover network without hurting merchant acceptance or customer retention.",
+    "Potential adverse actions or fee/incentive changes by Visa and Mastercard while Capital One transitions card volume to its proprietary Discover network.",
+    "Consumer credit quality normalization, rising net charge-offs, and macroeconomic sensitivity across Capital One's large unsecured credit card and indirect auto loan portfolios.",
+    "Regulatory capital requirements (Basel III / Stress Capital Buffer), interchange regulation, and heightened scrutiny on Durbin-exempt Discover debit network routing."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:45:46",
+    "seconds": 78
+  }
+}

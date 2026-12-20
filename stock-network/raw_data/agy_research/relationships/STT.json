@@ -1,0 +1,194 @@
+{
+  "ticker": "STT",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "State Street serves as custodian, fund administrator, and transfer agent for a substantial portion of BlackRock's US and European iShares ETFs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BlackRock shifts additional iShares ETF custody mandates from State Street to competing custodians, then State Street's Investment Servicing fee growth will decelerate within two quarters.",
+      "source": "BlackRock / iShares Fund Disclosures & Global Custodian Reporting (2025-2026), https://www.blackrock.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock competes directly against State Street in global ETFs (iShares vs. SPDR) and in front-to-back institutional software (Aladdin vs. State Street Alpha / Charles River IMS).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BlackRock Aladdin wins front-to-back enterprise mandates from legacy asset managers at a faster pace, then State Street Alpha net new servicing ARR additions will slow within four quarters.",
+      "source": "State Street FY2025 Form 10-K & Institutional Investor Coverage (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APO",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "State Street Investment Management partners with Apollo Global Management to launch public/private credit and ABS ETFs where Apollo sources private assets and provides daily firm bids and liquidity support.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If investor demand for Apollo-sourced private credit ETFs scales meaningfully, then State Street Investment Management net inflows and average management fee rates will expand within four quarters.",
+      "source": "State Street & Apollo Global Management Press Releases (2025-2026), https://www.statestreet.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLXY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "State Street Global Advisors partners with Galaxy Digital to offer active digital asset ecosystem ETFs alongside State Street's expanding institutional crypto custody capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If institutional adoption of State Street Galaxy digital asset ETFs accelerates, then State Street's digital asset servicing and management fee contribution will increase within four quarters.",
+      "source": "State Street Global Advisors Product Disclosures (2025-2026), https://www.ssga.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "State Street licenses S&P Dow Jones Indices (majority-owned by S&P Global) benchmarks and trademarks such as the S&P 500 for flagship SPDR ETFs including SPY and SPLG.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If S&P Dow Jones Indices raises index licensing fees upon renewal for flagship SPDR ETFs, then State Street Investment Management operating margins will face compression within two quarters unless offset by AUM growth.",
+      "source": "SSGA SPDR SPY & Portfolio S&P 500 ETF Prospectuses (2025-2026), https://www.ssga.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "State Street licenses MSCI equity benchmarks for international and factor SPDR ETFs and natively integrates MSCI Portfolio and Risk Analytics into Charles River IMS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSCI expands its factor and ESG analytics integration within Charles River IMS, then State Street Alpha client adoption among global multi-asset managers will increase within four quarters.",
+      "source": "MSCI & Charles River Development Partnership Materials (2025-2026), https://www.statestreet.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) is a primary public cloud infrastructure provider for State Street's North American data center migration and core investment servicing workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional outage in North America, then State Street's cloud-hosted middle- and back-office servicing SLAs will experience operational disruption within 24 hours.",
+      "source": "State Street Cloud Transformation Disclosures (2025-2026), https://www.statestreet.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as a foundational cloud platform for State Street's business applications and wealth data platforms alongside enterprise deployment of Microsoft Copilot.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If State Street accelerates deployment of Microsoft Azure AI and Copilot workflows across servicing operations, then State Street's compensation-to-revenue expense ratio will decline within four quarters.",
+      "source": "State Street Technology & AI Disclosures (2025-2026), https://www.bankingnewsai.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Snowflake powers the State Street Alpha Data Platform, providing cloud data warehousing, multi-vendor data sharing, and AI/ML workloads via Cortex AI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If State Street Alpha onboards additional multi-trillion-dollar asset managers onto the Alpha Data Platform, then State Street's Snowflake consumption spend and Alpha data-services revenue will both rise within two quarters.",
+      "source": "State Street & Snowflake Alpha Data Platform Disclosures (2025-2026), https://www.statestreet.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Oracle provides enterprise database infrastructure and Oracle E-Business Suite modules supporting State Street's internal finance and operational back-office workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle increases enterprise database licensing and support fees upon contract renewal, then State Street's information systems and communications expense will rise within two quarters.",
+      "source": "State Street Enterprise Technology & Procurement Disclosures (2025-2026), https://www.rfp.wiki",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase competes directly with State Street in global institutional custody, fund administration, and securities servicing mandates.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If JPMorgan Chase captures higher-than-peer AUC/A net new business inflows from global asset managers, then State Street's Investment Servicing fee growth will lag peer benchmarks within two quarters.",
+      "source": "State Street FY2025 Form 10-K & Global Custodian Industry Reports (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes with State Street in global custody and cross-border institutional asset servicing, posting strong percentage AUC/A gains in 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citigroup continues gaining share in international custody mandates at the expense of legacy US trust banks, then State Street's EMEA and APAC AUC/A growth rate will moderate within four quarters.",
+      "source": "State Street FY2025 Form 10-K & Global Custodian Industry Reports (2025-2026), https://www.globalcustodian.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes with State Street in low-cost index/ETF asset management and in wealth custody as State Street expands into RIA and tax-alpha retail servicing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If State Street's wealth custody and tax-alpha platform partnership with Apex Fintech gains traction among RIAs, then State Street will capture incremental wealth servicing flows competing with Charles Schwab within four quarters.",
+      "source": "State Street 2026 Earnings & Wealth Strategy Updates (2026), https://www.statestreet.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BNY (Bank of New York Mellon) is State Street's primary pure-play global custody and asset servicing rival (#1 global custodian ahead of #2 State Street).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BNY wins a disproportionate share of new digital asset and tokenized fund custody mandates, then State Street's AUC/A market share in institutional servicing will face pressure within four quarters.",
+      "source": "State Street FY2025 Form 10-K & Industry Coverage (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTRS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Northern Trust is a direct peer competing with State Street for institutional asset servicing, pension custody, and middle-office outsourcing mandates.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Northern Trust accelerates institutional servicing mandate wins in North America and Europe, then State Street's servicing fee pricing power on renewals will weaken within four quarters.",
+      "source": "State Street FY2025 Form 10-K & Industry Coverage (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FactSet integrates its portfolio analytics, risk, and reporting capabilities into State Street Alpha and Charles River IMS via the Alpha Data Platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If mutual clients expand adoption of the integrated FactSet-Charles River IMS front-to-back workflow, then State Street Alpha client retention and software ARR will improve within four quarters.",
+      "source": "FactSet & State Street Alpha Partnership Announcements (2025-2026), https://www.factset.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "State Street's FY2025 Form 10-K does not report any single client accounting for 10% or more of consolidated revenue; Investment Servicing fees ($5.32B in FY2025) and Investment Management fees ($2.40B in FY2025) are diversified across thousands of institutional asset managers, pension funds, insurers, and official institutions ($53.80T AUC/A at YE 2025; $59.17T at Q3 2026). However, the loss of large institutional ETF or asset-manager mandates (such as BlackRock iShares) can create fee variability, and counterparty credit exposure is concentrated among major global financial institutions, clearinghouses, and central banks.",
+  "key_risks": [
+    "Intense fee compression and mandate competition in core custody and passive ETFs from BNY, JPMorgan, Citigroup, and BlackRock (iShares and Aladdin).",
+    "Third-party technology and cloud vendor concentration risk as State Street migrates North American data centers and State Street Alpha data infrastructure to AWS, Microsoft Azure, and Snowflake.",
+    "Counterparty credit, liquidity, and regulatory compliance risks in securities lending, FX trading, and newer private-credit and digital-asset ETF partnerships (Apollo, Galaxy Digital).",
+    "Interest rate cycle sensitivity affecting Net Interest Income ($864M in Q3 2026) and institutional client deposit levels."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:45:52",
+    "seconds": 86
+  }
+}

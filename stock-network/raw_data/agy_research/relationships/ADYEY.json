@@ -1,0 +1,338 @@
+{
+  "ticker": "ADYEY",
+  "as_of": "2026-12-20",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen integrates directly with Visa's global card rails, Network Token Optimization, and ML-driven 3DS Authenticate suite to process and optimize card acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa raises cross-border scheme fees or modifies 3DS authentication mandates, then Adyen's merchant pass-through costs or authorization rates will shift measurably within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Authenticate product updates (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen maintains direct acquiring and tokenization integration with Mastercard, including joint 3DS authentication optimization to lift merchant conversion rates.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard alters interchange or network tokenization fee structures, then Adyen's blended gross margin or enterprise routing mix will adjust within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Authenticate product updates (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen supports American Express card acquiring and tokenization across online and unified commerce checkouts globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Express expands merchant acceptance or co-branded enterprise incentives in Europe and APAC, then Adyen's non-Visa/Mastercard card volume share will rise within 2-4 quarters.",
+      "source": "Adyen payment methods documentation & 2025 Annual Report (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes directly against Adyen for enterprise digital checkout processing through Braintree while also serving as an integrated digital wallet option on Adyen's platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PayPal cuts Braintree enterprise unbranded processing pricing in North America, then Adyen's North American Digital segment net revenue growth will decelerate within 2-3 quarters.",
+      "source": "Adyen H1 2026 & FY 2025 competitive commentary (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen partners with Apple to power Apple Pay globally and rolled out Apple's Tap to Pay on iPhone across new European markets in 2025 and Singapore and Hong Kong in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple expands Tap to Pay on iPhone to additional major APAC and LATAM retail markets, then Adyen's Unified Commerce active terminal/mobile POS adoption will increase within 2-4 quarters.",
+      "source": "Adyen Tap to Pay on iPhone expansion announcements (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Adyen integrates Google Pay, collaborates on Google's Agent Payments Protocol for AI-driven commerce, and lists Google Cloud Platform (GCP) as an authorized sub-processor for supporting data and compute.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google accelerates adoption of its Agent Payments Protocol across retail merchants, then Adyen's agentic commerce transaction volume will increase within 2-4 quarters.",
+      "source": "Adyen Google Agent Payments Protocol & Sub-processors disclosure (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Adyen utilizes Amazon Web Services (AWS) as an authorized cloud sub-processor to support scalable data storage, compute, and networking alongside its core infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen shifts additional regional data processing or AI workloads onto AWS, then Adyen's cloud infrastructure operating expenses will increase relative to on-premise CapEx within 2-4 quarters.",
+      "source": "Adyen Sub-processors disclosure (2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen provides global payment processing and Network Token Optimization to Microsoft while also listing Microsoft Azure as an authorized cloud sub-processor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases global Xbox, Azure, and Microsoft 365 subscription volume routed through Adyen's Network Token Optimization, then Adyen's Digital segment net revenue will benefit within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Microsoft case study (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adyen powers Oracle Payments across Oracle Simphony, OPERA Cloud, and Xstore POS for over 2,550 enterprise hospitality and retail organizations, while also listing Oracle Cloud Infrastructure (OCI) as a sub-processor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle Hospitality accelerates OPERA Cloud and Simphony migrations across global hotel and entertainment chains, then Adyen's Unified Commerce processed volume will expand within 2-4 quarters.",
+      "source": "Oracle & Adyen partnership announcement (October 2025), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Adyen uses Workday Accounting Center and Workday Data Cloud as the core financial and HR backbone to automate global accounting workflows and agentic AI finance processes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen expands its global headcount and multi-entity licensing footprint, then its enterprise software spend with Workday will grow proportionally within 2-4 quarters.",
+      "source": "Workday & Adyen finance transformation case study (2026), https://www.workday.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Datadog provides a dedicated Adyen webhook integration enabling joint enterprise merchants to monitor payment transactions, disputes, and payouts alongside cloud observability.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If enterprise merchants experience elevated payment latency or dispute spikes monitored via Datadog, then joint adoption of Adyen's observability webhooks will rise within 2-4 quarters.",
+      "source": "Datadog Adyen Integration documentation (2025-2026), https://www.datadoghq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen serves as a long-standing global payment processor for Uber across more than 70 countries, supporting core ride/delivery payments and newer airport Uber kiosks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Uber expands ride-hailing and airport kiosk deployments across its 40+ key international markets, then Adyen's processed volume from mobility platforms will rise within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Shareholder Letter (March 2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen processes global payments, ad billing, Shops transactions, and creator/developer payouts across Meta's family of apps.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta's international ad spend and WhatsApp/Shops commerce volumes accelerate, then Adyen's Digital segment processed volume will increase within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Shareholder Letter (March 2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EBAY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen acts as a primary global managed payments processing engine for eBay's marketplace transactions and seller payouts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If eBay's gross merchandise volume (GMV) contracts in core European or North American markets, then Adyen's marketplace processing volume will soften within 1-2 quarters.",
+      "source": "Adyen 2025 Annual Report & Shareholder Letter (March 2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen processes recurring subscription payments for Spotify globally, utilizing account updaters and local acquiring to reduce involuntary churn.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify raises subscription prices or expands paid subscriber tiers in emerging markets, then Adyen's recurring digital volume and take-rate revenue will increase within 1-2 quarters.",
+      "source": "Adyen enterprise client disclosures (2025-2026), https://www.adyen.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen provides global recurring payment processing and authorization optimization for Netflix's subscription billing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix shifts a higher share of international ad-tier and standard subscription billing to local payment methods via Adyen, then Adyen's international net revenue will rise within 2-3 quarters.",
+      "source": "Adyen enterprise client disclosures (2025-2026), https://www.adyen.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SBUX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adyen powers omnichannel in-store and digital payments for Starbucks, deploying across 943 stores in seven weeks as highlighted in Adyen's 2025 reporting.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Starbucks expands Adyen POS deployments across additional international company-operated stores, then Adyen's Unified Commerce segment volume will increase within 2-3 quarters.",
+      "source": "Adyen 2025 Annual Report & Shareholder Letter (March 2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Xiaomi is a newer enterprise client highlighted by Adyen in 2025-2026 earnings commentary as a contributor to international merchant wallet-share expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Xiaomi accelerates direct-to-consumer e-commerce and retail store expansion outside China, then Adyen's APAC and European processed volume will grow within 2-4 quarters.",
+      "source": "Adyen 2025-2026 earnings call commentary & Seeking Alpha transcript (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adyen serves as a preferred enterprise payments partner on Shopify's Payment Partner Platform, enabling customizable international checkouts for Shopify Plus merchants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shopify Plus wins larger enterprise omnichannel brands that elect to use Adyen via Shopify's Payment Partner Platform, then Adyen's enterprise Digital and Unified Commerce volume will grow within 2-4 quarters.",
+      "source": "Adyen Shopify Plus Partner documentation (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adyen and SAP co-deliver SAP Unified Payment for SAP Commerce Cloud, natively connecting enterprise ERP, e-commerce, and POS to Adyen's single stack.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAP Commerce Cloud enterprise customers adopt SAP Unified Payment at higher attach rates, then Adyen's B2B and omnichannel enterprise pipeline will expand within 2-4 quarters.",
+      "source": "Adyen SAP Unified Payment partnership announcement (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adyen is a verified integration partner for Salesforce Commerce Cloud and Salesforce B2B via native Bring Your Own Adyen (BYOA) capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Commerce Cloud merchants migrate from legacy payment plugins to native BYOA integrations, then Adyen's implementation cycle times and win rates will improve within 2-4 quarters.",
+      "source": "Adyen Salesforce Commerce Cloud BYOA documentation (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adyen is an approved and verified payment integration partner for Adobe Commerce, bringing unified online/offline payments and fraud tools to Adobe merchants.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adobe Commerce enterprise deployments decline relative to competing SaaS commerce platforms, then Adyen's Adobe-sourced merchant referrals will slow within 2-4 quarters.",
+      "source": "Adyen Adobe Commerce Partner documentation (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WIX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Wix utilizes Adyen's global payment processing infrastructure to support flexible local payment options across its digital platform merchant network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wix expands international SMB e-commerce GMV in Europe and LATAM, then Adyen's Platforms segment volume will increase within 1-2 quarters.",
+      "source": "Adyen Platforms client documentation (2025-2026), https://www.adyen.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GRAB",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Grab partners with Adyen to power regional payment processing, GrabPay expansions, and PayLater alternative payment integrations across Southeast Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Grab's Southeast Asian super-app GMV and cross-border travel payments accelerate, then Adyen's APAC processed volume will increase within 2-3 quarters.",
+      "source": "Grab & Adyen partnership disclosures (2025-2026), https://www.grab.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Block, Inc. (Cash App / Square) is widely identified by analysts as Adyen's unnamed 'single large-volume customer' on low-take-rate processing, while also competing with Adyen via Square in SMB/embedded POS.",
+      "revenue_exposure": "unknown (large share of headline processed volume; minimal share of net revenue per FY2025/H1 2025 disclosures)",
+      "strength": "moderate",
+      "hypothesis": "If Block further shifts Cash App processing volume away from Adyen to in-house or alternative rails, then Adyen's headline processed volume growth will appear depressed while its blended take rate rises within 1-2 quarters.",
+      "source": "Adyen FY2025 & H1 2025 Shareholder Letters (2025-2026), https://www.adyen.com; analyst commentary",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv competes with Adyen in enterprise omnichannel merchant acquiring and digital commerce through its Carat platform (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv wins major North American retail or hospitality renewals with Carat bundled pricing, then Adyen's North American Unified Commerce net revenue growth will face headwinds within 2-4 quarters.",
+      "source": "Payment industry competitive analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GPN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global Payments competes with Adyen in global merchant acquiring and POS processing, reinforced by its Worldpay acquisition (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Global Payments successfully integrates Worldpay's enterprise acquiring stack to reduce merchant churn, then Adyen's enterprise displacement win rate in North America and Europe will moderate within 2-4 quarters.",
+      "source": "Payment industry competitive analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Booking Holdings (Booking.com) relies on Adyen's single platform to process complex cross-border travel payments, multi-currency settlements, and local payment methods (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If global cross-border travel bookings on Booking.com slow due to macroeconomic or tariff headwinds, then Adyen's travel vertical processed volume will decelerate within 1-2 quarters.",
+      "source": "Adyen & Payments Dive travel vertical coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McDonald's uses Adyen for digital mobile app payment processing, saved payment methods, and omnichannel kiosk/drive-thru checkouts across the UK, US, and global markets (outside tracked universe).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If McDonald's increases mobile app order-ahead penetration across its global restaurant base, then Adyen's QSR Unified Commerce volume will grow within 1-2 quarters.",
+      "source": "Adyen McDonald's partnership disclosures (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Adyen's customer concentration has structurally declined over time: in its H1 2026 shareholder letter (August 13, 2026), Adyen disclosed that its top 300 merchants account for roughly 60% of total growth, down from over 70% three years prior. In FY2025, an unnamed 'single large-volume customer' (widely speculated by analysts to be Block/Cash App) skewed headline processed volume growth (8% YoY including vs. 21% YoY excluding) with minimal net revenue impact due to its low take rate. Roughly two-thirds of net revenue growth continues to come from expanding wallet share with existing enterprise cohorts.",
+  "key_risks": [
+    "Take-rate compression from tiered enterprise volume discounts and mix shifts toward massive digital platforms.",
+    "Macroeconomic volatility, U.S. tariff shifts, and FX fluctuations (USD/EUR) impacting enterprise merchant volumes and reported net revenue.",
+    "Intense competition in enterprise acquiring from Stripe, PayPal (Braintree), Checkout.com, Fiserv (Carat), and Global Payments/Worldpay.",
+    "Heavy regulatory and compliance scrutiny as a licensed credit institution under De Nederlandsche Bank (DNB), CSRD/ESRS reporting, and the EU AI Act.",
+    "Execution and margin risks from elevated CapEx in global data centers, AI infrastructure (Dynamic Identification, Adyen Agentic), and integrating M&A (Talon.One, Orb)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-20T17:49:02",
+    "seconds": 87
+  }
+}
