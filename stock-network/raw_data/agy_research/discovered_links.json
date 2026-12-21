@@ -1970,5 +1970,594 @@
       ],
       "score": 0.8398
     }
+  },
+  {
+    "ticker": "SPG",
+    "counterparty": "BRX",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Simon Property Group and Brixmor Property Group lease retail real estate to The TJX Companies, Inc. and Burlington Stores, Inc., with TJX ranking as Brixmor's #1 tenant and Burlington as #3 by annualized base rent.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If The TJX Companies or Burlington Stores announces store closures or reduced store openings in a quarterly earnings release, then both SPG and BRX leasing spreads and occupancy expectations will face downward revision within 1 quarter.",
+    "source": "Brixmor Property Group Form 10-K (FY2025) and Simon Property Group Form 10-K (FY2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.61,
+      "excess_corr_3m": 0.686,
+      "lead_lag": {
+        "leader": "BRX",
+        "lag": 2,
+        "r": 0.1617
+      },
+      "shared_counterparties": [
+        "BURL",
+        "KIM",
+        "TJX"
+      ],
+      "score": 0.9688
+    }
+  },
+  {
+    "ticker": "BBY",
+    "counterparty": "HD",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Best Buy and The Home Depot compete directly in U.S. major home appliances retail and explicitly list each other as qualified competitors under their price match guarantees.",
+    "revenue_exposure": "11% of Best Buy Domestic revenue (FY2026); ~8.5% of Home Depot net sales (FY2025)",
+    "strength": "moderate",
+    "hypothesis": "If The Home Depot launches aggressive promotional discounting on major appliances during a quarterly sales event, then Best Buy's domestic appliances comparable sales and gross margin will face downward pressure within 1 quarter.",
+    "source": "Best Buy Co., Inc. Form 10-K (FY2026) and Price Match Guarantee; The Home Depot, Inc. Form 10-K (FY2025, filed March 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.372,
+      "excess_corr_3m": 0.712,
+      "lead_lag": {
+        "leader": "HD",
+        "lag": 5,
+        "r": 0.2412
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "C",
+        "CART",
+        "COST",
+        "REZI",
+        "WMT"
+      ],
+      "score": 0.9028
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "GIB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Genpact and CGI compete in global IT consulting, systems integration, digital transformation, and managed enterprise services for large enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise IT transformation and managed services budgets tighten in a macro slowdown, then both Genpact and CGI will report slower bookings growth and constant-currency revenue deceleration within 2 quarters.",
+    "source": "Genpact Limited Form 10-K (FY2025) and CGI Inc. Form 40-F (FY2025)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.627,
+      "excess_corr_3m": 0.669,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "GOOGL"
+      ],
+      "score": 0.8878
+    }
+  },
+  {
+    "ticker": "ABBV",
+    "counterparty": "AMGN",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct biopharmaceutical competitors in immunology and biosimilars; Amgen markets Amjevita (adalimumab) as a biosimilar to AbbVie's Humira alongside overlapping immunology and oncology portfolios.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Amgen gains additional U.S. payer formulary share or interchangeable uptake for Amjevita, then AbbVie's Humira net sales erosion accelerates within 1-2 quarters.",
+    "source": "AbbVie Form 10-K (FY2025, filed Feb 2026) and Amgen Form 10-K (SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.492,
+      "excess_corr_3m": 0.578,
+      "lead_lag": {
+        "leader": "AMGN",
+        "lag": 2,
+        "r": -0.1624
+      },
+      "shared_counterparties": [
+        "CAH",
+        "CI",
+        "PFE"
+      ],
+      "score": 0.8563
+    }
+  },
+  {
+    "ticker": "MKSI",
+    "counterparty": "BHE",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both sell materially to Applied Materials, Inc. (AMAT), which is Benchmark Electronics' largest customer at 14% of consolidated sales and one of MKS Inc.'s top two customers (with Lam Research).",
+    "revenue_exposure": "14% of BHE revenue (Applied Materials); top-2 customers AMAT and LRCX ~24-27% combined of MKSI revenue",
+    "strength": "strong",
+    "hypothesis": "If Applied Materials reduces semiconductor capital equipment build orders by more than 10%, then both MKSI and BHE semiconductor-related revenues decline within 1-2 quarters.",
+    "source": "Benchmark Electronics Form 10-K (FY2024/FY2025) and MKS Inc. Form 10-K (SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.569,
+      "excess_corr_3m": 0.524,
+      "lead_lag": {
+        "leader": "MKSI",
+        "lag": 5,
+        "r": -0.1378
+      },
+      "shared_counterparties": [
+        "AEIS",
+        "AMAT",
+        "UCTT"
+      ],
+      "score": 0.8553
+    }
+  },
+  {
+    "ticker": "EPAM",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct competitors in global IT services, digital transformation, and bespoke software engineering (notably via DXC's Luxoft division), with EPAM explicitly naming DXC Technology as a competitor in its Form 10-K.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise digital engineering RFPs shift toward DXC/Luxoft on bundled infrastructure pricing, then EPAM's constant-currency revenue growth decelerates within 1-2 quarters.",
+    "source": "EPAM Systems Form 10-K (Item 1: Competition, FY2024/FY2025, SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.524,
+      "excess_corr_3m": 0.553,
+      "lead_lag": {
+        "leader": "EPAM",
+        "lag": 2,
+        "r": 0.131
+      },
+      "shared_counterparties": [
+        "CTSH",
+        "G",
+        "GLOB",
+        "WIT"
+      ],
+      "score": 0.844
+    }
+  },
+  {
+    "ticker": "OTEX",
+    "counterparty": "APPN",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Direct competitors in enterprise Business Process Management (BPM), case management, and process automation software (OpenText AppWorks/MBPM vs. Appian's low-code platform), with Appian naming OpenText as a competitor in its Form 10-K.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If regulated enterprises accelerate migrations from legacy OpenText workflow suites to Appian's low-code automation platform, then Appian cloud subscription growth outperforms OpenText's process segment within 2-4 quarters.",
+    "source": "Appian Corporation Form 10-K (Item 1: Competition, FY2024/FY2025, SEC EDGAR)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.556,
+      "excess_corr_3m": 0.516,
+      "lead_lag": {
+        "leader": "OTEX",
+        "lag": 3,
+        "r": -0.1346
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "NOW",
+        "VEEV"
+      ],
+      "score": 0.8434
+    }
+  },
+  {
+    "ticker": "CNXC",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Concentrix and DXC Technology compete in enterprise IT service desk, technical helpdesk, and managed digital operations outsourcing for large enterprises.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If DXC Technology wins or loses major enterprise service desk and workplace outsourcing contracts, then Concentrix's technical support BPO win rates will shift inversely over the next 2 quarters.",
+    "source": "Concentrix SEC proxy peer benchmarking & PeerSpot IT Support Services comparisons (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.548,
+      "excess_corr_3m": 0.658,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CTSH",
+        "G",
+        "GLOB",
+        "WIT"
+      ],
+      "score": 0.8428
+    }
+  },
+  {
+    "ticker": "DOCU",
+    "counterparty": "HUBS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "DocuSign is an official HubSpot Technology Partner with a native integration in the HubSpot App Marketplace and DocuSign App Center for automated eSignature workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If HubSpot experiences a slowdown in Sales Hub seat additions or mid-market CRM deal volume, then DocuSign's SMB and commercial envelope volume will decelerate within 1-2 quarters.",
+    "source": "HubSpot App Marketplace & DocuSign App Center official integration listings (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.69,
+      "excess_corr_3m": 0.511,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "WDAY"
+      ],
+      "score": 0.8404
+    }
+  },
+  {
+    "ticker": "SNOW",
+    "counterparty": "MDB",
+    "direction": "shared_input",
+    "type": "cloud",
+    "what": "Both Snowflake and MongoDB (Atlas) depend critically on Amazon Web Services (AWS) as their primary third-party cloud hosting and compute infrastructure provider.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If AWS experiences a major regional outage or raises underlying compute/storage infrastructure pricing, then both Snowflake and MongoDB Atlas gross margins and consumption revenue will be impacted within the same quarter.",
+    "source": "Snowflake Form 10-K & MongoDB Form 10-K SEC filings (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.582,
+      "excess_corr_3m": 0.483,
+      "lead_lag": {
+        "leader": "MDB",
+        "lag": 2,
+        "r": -0.1356
+      },
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "GOOGL",
+        "IBM",
+        "MSFT",
+        "ORCL"
+      ],
+      "score": 0.8402
+    }
+  },
+  {
+    "ticker": "ASAN",
+    "counterparty": "WK",
+    "direction": "buys_from",
+    "type": "software",
+    "what": "Asana uses Workiva's cloud compliance and SEC reporting platform internally for its financial reporting and regulatory filings.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Asana expands its public-company financial or ESG compliance reporting scope, then its subscription spend with Workiva will increase modestly over the next 1-2 quarters.",
+    "source": "Asana corporate SEC Reporting finance job postings on asana.com (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.695,
+      "excess_corr_3m": 0.642,
+      "lead_lag": {
+        "leader": "ASAN",
+        "lag": 1,
+        "r": 0.1831
+      },
+      "shared_counterparties": [
+        "CRM"
+      ],
+      "score": 0.8399
+    }
+  },
+  {
+    "ticker": "ETN",
+    "counterparty": "CAT",
+    "direction": "supplies_to",
+    "type": "components",
+    "what": "Eaton supplies electrical components used in Caterpillar-branded switchgear and power distribution systems following Caterpillar's buyout of their Intelligent Switchgear Organization joint venture.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Caterpillar's Energy & Transportation power generation and switchgear orders accelerate or decelerate by >10% YoY in a quarter, then Eaton's Electrical Americas component order growth will move in the same direction within 1-2 quarters.",
+    "source": "EE Power (Intelligent Switchgear Organization history and supplier transition, eepower.com); Eaton and Caterpillar Form 10-K filings",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.603,
+      "excess_corr_3m": 0.453,
+      "lead_lag": {
+        "leader": "CAT",
+        "lag": 2,
+        "r": -0.1414
+      },
+      "shared_counterparties": [
+        "CMI",
+        "DE",
+        "GEV",
+        "IRM",
+        "VRT"
+      ],
+      "score": 0.8391
+    }
+  },
+  {
+    "ticker": "OKTA",
+    "counterparty": "CHKP",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Okta and Check Point maintain a technology partnership integrating Okta's SSO, MFA, and identity workflows with Check Point Harmony SASE, Harmony SaaS, Infinity Portal, and Security Gateways.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Check Point Harmony SASE and Infinity Portal enterprise adoption accelerates, then joint Zero Trust deployments requiring Okta identity integrations will support Okta's enterprise ARR retention within 1-2 quarters.",
+    "source": "Okta Integration Network and Check Point Technology Partners documentation (okta.com, checkpoint.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.545,
+      "excess_corr_3m": 0.653,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "NTSK",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.8388
+    }
+  },
+  {
+    "ticker": "INFY",
+    "counterparty": "GIB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both are global IT consulting, systems integration, and managed services providers competing for enterprise and public-sector digital transformation contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If CGI wins or loses major North American or European enterprise IT outsourcing renewals against tier-1 global peers, then Infosys will see corresponding shifts in deal-pipeline win rates or pricing commentary within 1-2 quarters.",
+    "source": "Infosys Form 20-F (2025/2026) and SEC peer-group benchmarking disclosures (https://www.sec.gov)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.546,
+      "excess_corr_3m": 0.651,
+      "lead_lag": {
+        "leader": "INFY",
+        "lag": 2,
+        "r": 0.1275
+      },
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G"
+      ],
+      "score": 0.9022
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact is a global professional services and solutions partner on the Appian platform, delivering process orchestration, AI, and intelligent document processing implementations for enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Appian accelerates enterprise process-automation license bookings in financial services and supply chain, then Genpact's Appian-related digital transformation consulting practice will report higher deal activity within 1-2 quarters.",
+    "source": "Appian Partner Directory - Genpact (https://www.appian.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.522,
+      "excess_corr_3m": 0.539,
+      "lead_lag": {
+        "leader": "G",
+        "lag": 1,
+        "r": 0.128
+      },
+      "shared_counterparties": [
+        "GLOB",
+        "NOW",
+        "SNOW"
+      ],
+      "score": 0.8341
+    }
+  },
+  {
+    "ticker": "AVT",
+    "counterparty": "ADI",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "Avnet, through its wholly owned subsidiaries Farnell, Newark, and element14, is an officially authorized eCommerce/catalog distributor of Analog Devices semiconductors.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Analog Devices tightens catalog distribution inventory or extends component lead times, then Avnet's Farnell/Newark/element14 eCommerce segment will experience shifts in ADI product availability and order backlog within 1 quarter.",
+    "source": "Analog Devices Authorized Distributors portal and Avnet Form 10-K (2025/2026) (https://www.analog.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.508,
+      "excess_corr_3m": 0.543,
+      "lead_lag": {
+        "leader": "ADI",
+        "lag": 2,
+        "r": -0.137
+      },
+      "shared_counterparties": [
+        "ARW",
+        "AVGO",
+        "IFNNY",
+        "MCHP",
+        "MPWR",
+        "NXPI",
+        "ON",
+        "STM",
+        "SWKS"
+      ],
+      "score": 0.8339
+    }
+  },
+  {
+    "ticker": "CTSH",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cognizant is an official global strategic partner in the Appian Partner Program, building enterprise low-code and process-automation solutions on Appian and publishing apps on the Appian AppMarket.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Appian wins large enterprise modernization deals in life sciences, financial services, or public sector, then Cognizant's Appian-certified implementation practice will see higher services bookings within 1-2 quarters.",
+    "source": "Appian Partner Ecosystem and Appian Partner Awards (https://www.appian.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.536,
+      "excess_corr_3m": 0.519,
+      "lead_lag": {
+        "leader": "APPN",
+        "lag": 1,
+        "r": 0.1296
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GLOB",
+        "MSFT",
+        "NOW",
+        "OTEX",
+        "PEGA"
+      ],
+      "score": 0.832
+    }
+  },
+  {
+    "ticker": "CF",
+    "counterparty": "DOW",
+    "direction": "shared_input",
+    "type": "other",
+    "what": "Both depend heavily on North American natural gas (and NGLs/ethane for Dow) as a critical feedstock and energy input for ammonia (CF) and olefins/chemicals (DOW).",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If US Henry Hub natural gas prices spike >25% over a quarter, then both CF and DOW gross margins compress within 1-2 quarters.",
+    "source": "CF Industries Form 10-K (2025/2026) and Dow Inc. Form 10-K (2025/2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.609,
+      "excess_corr_3m": 0.563,
+      "lead_lag": {
+        "leader": "CF",
+        "lag": 4,
+        "r": 0.1691
+      },
+      "shared_counterparties": [
+        "LIN",
+        "XOM"
+      ],
+      "score": 0.8306
+    }
+  },
+  {
+    "ticker": "DELL",
+    "counterparty": "PENG",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "Penguin Solutions partners with Dell Technologies to deliver Full-Stack AI Factory Platforms (OriginAI) integrating Dell PowerEdge GPU servers, PowerScale storage, and PowerSwitch networking with Penguin's cluster software and services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Dell Technologies experiences PowerEdge AI server supply constraints or shifts AI factory integration strictly in-house, then Penguin Solutions' Advanced Computing AI deployment revenue growth will decelerate within 1-2 quarters.",
+    "source": "Penguin Solutions press release, '2026 Dell Technologies Global Alliances Americas AI Partner of the Year' (June 3, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.319,
+      "excess_corr_3m": 0.679,
+      "lead_lag": {
+        "leader": "PENG",
+        "lag": 5,
+        "r": -0.1799
+      },
+      "shared_counterparties": [
+        "AMD",
+        "INTC",
+        "MU",
+        "NVDA",
+        "SMCI",
+        "SNX"
+      ],
+      "score": 0.8292
+    }
+  },
+  {
+    "ticker": "ACN",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Accenture and DXC Technology compete directly in global IT outsourcing, systems integration, cloud migration, and enterprise modernization services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Accenture accelerates large-scale enterprise IT outsourcing and cloud modernization bookings, then DXC's managed infrastructure and application services revenue growth will face incremental headwinds within 1-2 quarters.",
+    "source": "Accenture FY2025 Form 10-K (Competition) and DXC Technology FY2025/FY2026 Form 10-K filings (https://www.sec.gov/edgar/searchedgar/companysearch.html)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-21",
+    "evidence": {
+      "excess_corr_1y": 0.577,
+      "excess_corr_3m": 0.597,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CNXC",
+        "CTSH",
+        "EPAM",
+        "G",
+        "GLOB",
+        "NOW",
+        "WIT"
+      ],
+      "score": 0.8267
+    }
   }
 ]
