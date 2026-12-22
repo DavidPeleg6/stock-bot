@@ -2559,5 +2559,1361 @@
       ],
       "score": 0.8267
     }
+  },
+  {
+    "ticker": "DXC",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "DXC Technology serves as an enterprise consulting and implementation partner delivering low-code and AI process orchestration solutions on the Appian platform.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Appian's enterprise AI process orchestration adoption accelerates among financial services and public-sector clients, then DXC's Appian-related implementation bookings will grow within 2 quarters.",
+    "source": "Appian Partner Ecosystem & DXC Low-Code Services (appian.com, dxc.com, 2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.536,
+      "excess_corr_3m": 0.61,
+      "lead_lag": {
+        "leader": "APPN",
+        "lag": 5,
+        "r": -0.1322
+      },
+      "shared_counterparties": [
+        "CTSH",
+        "G",
+        "GLOB",
+        "NOW"
+      ],
+      "score": 0.8794
+    }
+  },
+  {
+    "ticker": "CORZ",
+    "counterparty": "IREN",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both converted large-scale Bitcoin mining power infrastructure to compete for hyperscaler and AI/HPC data center workloads and compute capacity.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Core Scientific wins a major new hyperscaler AI colocation lease over IREN, then IREN's contracted AI data center pipeline growth will trail expectations within 1-2 quarters.",
+    "source": "Core Scientific Form 10-K & AI Data Center Coverage (sec.gov, nasdaq.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.646,
+      "excess_corr_3m": 0.533,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "APLD",
+        "CRWV",
+        "GLXY",
+        "NVDA"
+      ],
+      "score": 0.8297
+    }
+  },
+  {
+    "ticker": "BOX",
+    "counterparty": "FRSH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box integrates natively with Freshworks' Freshservice and Freshdesk via the Freshworks Marketplace for ticket file attachments, document routing, and SaaS license management.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Freshworks expands enterprise Freshservice ITSM adoption, then Box integration and joint workflow usage among mid-market customers will increase within 2 quarters.",
+    "source": "Freshworks Marketplace & Box Integrations Documentation (freshworks.com, box.com, 2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.679,
+      "excess_corr_3m": 0.494,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "score": 0.8265
+    }
+  },
+  {
+    "ticker": "APH",
+    "counterparty": "LFUS",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both electronic component manufacturers sell materially through the same broad-line global distributors, Arrow Electronics (9.5% of Littelfuse 2025 net sales) and Avnet.",
+    "revenue_exposure": "9.5% of Littelfuse 2025 net sales to Arrow Electronics; Amphenol under 10% per customer",
+    "strength": "strong",
+    "hypothesis": "If Arrow Electronics or Avnet initiates broad electronic component destocking, then both Amphenol and Littelfuse distribution channel orders will decelerate within 1 quarter.",
+    "source": "Littelfuse FY2025 Form 10-K & Amphenol FY2025 Form 10-K (sec.gov, Feb 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.319,
+      "excess_corr_3m": 0.703,
+      "lead_lag": {
+        "leader": "APH",
+        "lag": 5,
+        "r": -0.1493
+      },
+      "shared_counterparties": [
+        "ARW",
+        "AVT",
+        "BRK-B",
+        "ETN",
+        "SMTC",
+        "WCC"
+      ],
+      "score": 0.8259
+    }
+  },
+  {
+    "ticker": "FLEX",
+    "counterparty": "NVT",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "Both compete in data center liquid cooling infrastructure, specifically modular rack-level and row-based Coolant Distribution Units (CDUs) and manifolds for high-density AI racks (Flex via JetCool/SmartSense vs. nVent via RackChiller/CX).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscaler AI rack deployments shift toward integrated Flex/JetCool rack-level CDUs, then nVent's data center liquid cooling order growth will decelerate within two quarters.",
+    "source": "Flex SmartSense CDU / JetCool and nVent RackChiller product disclosures and data center liquid cooling market coverage (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.389,
+      "excess_corr_3m": 0.631,
+      "lead_lag": {
+        "leader": "NVT",
+        "lag": 3,
+        "r": 0.1489
+      },
+      "shared_counterparties": [
+        "ETN",
+        "NVDA",
+        "VRT"
+      ],
+      "score": 0.8246
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "OTEX",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Both compete directly in enterprise Intelligent Document Processing (IDP) and business process automation/orchestration software (UiPath IXP and Automation Cloud vs. OpenText Intelligent Capture and Digital Process Automation).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If OpenText gains enterprise share in Gartner-ranked Intelligent Document Processing deployments, then UiPath's net new ARR from Document Understanding and IXP will slow within two quarters.",
+    "source": "Gartner Magic Quadrant for Intelligent Document Processing and PeerSpot/G2 competitive comparisons (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.575,
+      "excess_corr_3m": 0.436,
+      "lead_lag": {
+        "leader": "PATH",
+        "lag": 1,
+        "r": 0.156
+      },
+      "shared_counterparties": [
+        "ADBE",
+        "APPN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "WDAY"
+      ],
+      "score": 0.8232
+    }
+  },
+  {
+    "ticker": "APH",
+    "counterparty": "NVT",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both are key infrastructure suppliers to NVIDIA's GB200 NVL72 AI rack ecosystem, with Amphenol supplying high-speed copper interconnects/cables and nVent supplying liquid cooling CDUs and manifolds.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA delays or reduces shipments of GB200 NVL72 rack-scale systems, then both Amphenol's IT/Datacomm interconnect revenue and nVent's data center liquid cooling orders will decelerate within one to two quarters.",
+    "source": "Amphenol NVIDIA MGX / GB200 NVL72 analyst estimates and nVent Q2 2026 earnings / NVIDIA GB200 liquid cooling reference architecture disclosures (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.308,
+      "excess_corr_3m": 0.668,
+      "lead_lag": {
+        "leader": "NVT",
+        "lag": 2,
+        "r": -0.1873
+      },
+      "shared_counterparties": [
+        "AMD",
+        "ETN",
+        "NVDA",
+        "VRT",
+        "WCC"
+      ],
+      "score": 0.8218
+    }
+  },
+  {
+    "ticker": "CHKP",
+    "counterparty": "RPD",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Check Point and Rapid7 compete in Managed Detection and Response (MDR) and Continuous Threat Exposure Management (CTEM), while also maintaining standard SIEM and vulnerability product integrations.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Rapid7 gains market share in Exposure Command and MDR, then Check Point's emerging exposure management and MDR growth will face incremental win-rate or pricing pressure within 2 quarters.",
+    "source": "Check Point Exposure Management & MDR comparisons; Rapid7 Exposure Command / MDR documentation (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.467,
+      "excess_corr_3m": 0.568,
+      "lead_lag": {
+        "leader": "RPD",
+        "lag": 1,
+        "r": 0.1287
+      },
+      "shared_counterparties": [
+        "CRWD",
+        "FTNT",
+        "PANW",
+        "S",
+        "ZS"
+      ],
+      "score": 0.8216
+    }
+  },
+  {
+    "ticker": "DT",
+    "counterparty": "GTLB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Dynatrace and GitLab are alliance partners under the Dynatrace DevSecOps Automation Partner Program, integrating GitLab CI/CD pipelines and security findings with Dynatrace runtime observability and workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If GitLab expands enterprise DevSecOps adoption, then joint enterprise attach rates for Dynatrace SDLC and pipeline observability integrations will increase within 2 quarters.",
+    "source": "Dynatrace DevSecOps Automation Partner Program press release (2022-02-10) and Dynatrace Hub GitLab integration documentation",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.564,
+      "excess_corr_3m": 0.448,
+      "lead_lag": {
+        "leader": "GTLB",
+        "lag": 1,
+        "r": 0.1486
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "DDOG",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "score": 0.8201
+    }
+  },
+  {
+    "ticker": "OTEX",
+    "counterparty": "DSGX",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "OpenText (via Business Network / Trading Grid) and Descartes (via Global Logistics Network) compete in cloud-based B2B integration and Electronic Data Interchange (EDI) messaging networks for supply chain trading partners.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If OpenText Business Network gains enterprise supply-chain EDI market share, then Descartes' Global Logistics Network transaction-volume growth will decelerate within 2 quarters.",
+    "source": "OpenText Form 10-K & Descartes Form 40-F / B2B EDI network comparisons (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.598,
+      "excess_corr_3m": 0.397,
+      "lead_lag": {
+        "leader": "OTEX",
+        "lag": 1,
+        "r": 0.165
+      },
+      "shared_counterparties": [
+        "CRM",
+        "MSFT",
+        "ORCL",
+        "SAP"
+      ],
+      "score": 0.8199
+    }
+  },
+  {
+    "ticker": "FTNT",
+    "counterparty": "RBRK",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Fortinet and Rubrik sell materially through the same major IT distributors—Ingram Micro, Exclusive Networks, and Arrow Electronics—in addition to maintaining a FortiSIEM-Rubrik CDM integration.",
+    "revenue_exposure": "73% of Rubrik FY2025 revenue across Arrow, Exclusive Networks, and Ingram Micro; >10% historical threshold for Exclusive Networks and Ingram Micro at Fortinet",
+    "strength": "strong",
+    "hypothesis": "If Ingram Micro or Exclusive Networks experiences channel inventory destocking or working-capital tightening, then both Fortinet and Rubrik billings will decelerate within 1-2 quarters.",
+    "source": "Rubrik Form 10-K (FY2025 distributor concentration) and Fortinet Form 10-K (two-tier distribution disclosures)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.591,
+      "excess_corr_3m": 0.568,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ARW",
+        "CRWD",
+        "DELL",
+        "GOOGL",
+        "INGM",
+        "MSFT",
+        "NTSK",
+        "ORCL",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.8196
+    }
+  },
+  {
+    "ticker": "GIB",
+    "counterparty": "GLOB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "CGI and Globant compete in enterprise IT consulting, cloud modernization, and AI-driven digital engineering services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Globant wins or loses major enterprise digital engineering and AI transformation RFPs against traditional IT consultancies, then CGI's organic bookings growth in overlapping North American and European verticals will shift inversely within 2 quarters.",
+    "source": "SEC Form 20-F peer disclosures (Endava 20-F) & industry competitive analyses (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.582,
+      "excess_corr_3m": 0.577,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G",
+        "GOOGL",
+        "INFY"
+      ],
+      "score": 0.8195
+    }
+  },
+  {
+    "ticker": "NBIS",
+    "counterparty": "APLD",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Nebius and Applied Digital sell multi-billion-dollar AI data center and infrastructure capacity to Meta Platforms (Nebius via a ~$3B AI infrastructure deal and Applied Digital via its Delta Forge 1 Louisiana campus anchored by a Meta Platforms affiliate).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Meta Platforms cuts or delays its external AI data center and neocloud capex commitments, then both Nebius and Applied Digital will report slower backlog conversion or utilization ramp within 1-2 quarters.",
+    "source": "Nebius Meta AI infrastructure announcement & Applied Digital Delta Forge 1 financing / SEC filings (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.535,
+      "excess_corr_3m": 0.624,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWV",
+        "IREN",
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "score": 0.8193
+    }
+  },
+  {
+    "ticker": "CHKP",
+    "counterparty": "TENB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Check Point is a Silver Technology Partner in Tenable's ecosystem, integrating Check Point Threat Exposure Management and CloudGuard with Tenable Vulnerability Management (Tenable.io, Tenable.sc, Nessus) for correlated risk prioritization and automated virtual patching.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Check Point expands native Threat Exposure Management and CloudGuard adoption among enterprise customers using Tenable, then joint attach rates and customer retention will rise over 2-4 quarters.",
+    "source": "Check Point Threat Exposure Management Tenable integration docs & Tenable Partner Ecosystem page (https://www.checkpoint.com, https://www.tenable.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.53,
+      "excess_corr_3m": 0.628,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "INGM",
+        "MSFT",
+        "NTSK",
+        "OKTA",
+        "PANW",
+        "S",
+        "ZS"
+      ],
+      "score": 0.8192
+    }
+  },
+  {
+    "ticker": "ZS",
+    "counterparty": "S",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zscaler and SentinelOne maintain a strategic technology partnership integrating Zscaler Zero Trust Exchange with SentinelOne Singularity XDR and Purple AI for unified telemetry, automated endpoint-to-network quarantine, and sandboxing.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If a major disruption or deprecation occurs in the Zscaler-SentinelOne Singularity XDR / Purple AI integration, then joint enterprise SASE-plus-endpoint win rates will decline within 1-2 quarters.",
+    "source": "Zscaler & SentinelOne strategic partnership announcements and joint solution docs (Feb 2022, expanded through 2025-2026; https://www.zscaler.com, https://www.sentinelone.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.598,
+      "excess_corr_3m": 0.428,
+      "lead_lag": {
+        "leader": "S",
+        "lag": 3,
+        "r": 0.1306
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CHKP",
+        "CRWD",
+        "CSCO",
+        "GOOGL",
+        "MSFT",
+        "NTSK",
+        "PANW",
+        "QLYS",
+        "RPD",
+        "TENB",
+        "VRNS"
+      ],
+      "score": 0.8184
+    }
+  },
+  {
+    "ticker": "FRSH",
+    "counterparty": "KVYO",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Klaviyo expanded into customer service with Klaviyo Helpdesk and Customer Hub, overlapping with Freshworks' Freshdesk/Freshchat support suite, while Freshworks' Freshmarketer overlaps with Klaviyo's marketing automation.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Klaviyo accelerates enterprise adoption of Klaviyo Helpdesk and Customer Hub among e-commerce SMBs, then Freshworks' SMB customer-experience net new ARR growth will face incremental churn pressure within 2-4 quarters.",
+    "source": "Klaviyo Customer Hub & Helpdesk product documentation and Freshworks marketplace/product listings (2025-2026), https://www.klaviyo.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.648,
+      "excess_corr_3m": 0.506,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "HUBS"
+      ],
+      "score": 0.8169
+    }
+  },
+  {
+    "ticker": "GEV",
+    "counterparty": "POWL",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "GE Vernova (inherited from General Electric) and Powell Industries both manufacture and compete in custom-engineered medium-voltage switchgear, substations, and electrical power distribution systems for utility, industrial, and data center markets.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If GE Vernova expands domestic medium-voltage switchgear and grid electrification capacity faster than expected, then Powell Industries' utility and data center backlog growth and gross margins will moderate within 2-4 quarters.",
+    "source": "Powell Industries Form 10-K (2025/2026) and GE Vernova Form 10-K (2025/2026), https://www.sec.gov",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.447,
+      "excess_corr_3m": 0.563,
+      "lead_lag": {
+        "leader": "POWL",
+        "lag": 5,
+        "r": -0.1429
+      },
+      "shared_counterparties": [
+        "ABBNY",
+        "ETN",
+        "PWR",
+        "SBGSY",
+        "SIEGY"
+      ],
+      "score": 0.8162
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "ZM",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Salesforce's Slack subsidiary (integrated with Agentforce) competes directly with Zoom Workplace and Zoom Team Chat in enterprise collaboration, messaging, and AI workplace workflows, alongside ecosystem integration dependencies.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Salesforce bundles Slack and Agentforce more aggressively into Enterprise License Agreements, then Zoom's enterprise seat expansion and Zoom Workplace attach rates will decelerate within 2-3 quarters.",
+    "source": "Zoom Communications Form 10-K for FY ended Jan 31, 2026, https://www.zoom.us",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.532,
+      "excess_corr_3m": 0.619,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ASAN",
+        "BAND",
+        "CSCO",
+        "DBX",
+        "FIVN",
+        "GOOGL",
+        "MSFT",
+        "NICE",
+        "NVDA",
+        "ORCL",
+        "TEAM"
+      ],
+      "score": 0.8153
+    }
+  },
+  {
+    "ticker": "SIEGY",
+    "counterparty": "LGRDY",
+    "direction": "partners_with",
+    "type": "power",
+    "what": "Siemens Smart Infrastructure and Legrand Data Center Solutions partnered with Cadolto Datacenter in June 2025 to jointly deliver turnkey modular edge data centers, combining Siemens power distribution and automation with Legrand racks, PDUs, and UPS systems.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If European enterprise and AI edge modular data center orders accelerate, then both Siemens Smart Infrastructure and Legrand Data Center Solutions will report higher joint modular infrastructure backlog within 2 quarters.",
+    "source": "Siemens press release at Data Center World Frankfurt (June 2025); Data Centre Magazine (June 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.442,
+      "excess_corr_3m": 0.537,
+      "lead_lag": {
+        "leader": "SIEGY",
+        "lag": 1,
+        "r": -0.1679
+      },
+      "shared_counterparties": [
+        "ABBNY",
+        "NVDA",
+        "SBGSY"
+      ],
+      "score": 0.8138
+    }
+  },
+  {
+    "ticker": "BESIY",
+    "counterparty": "ASMIY",
+    "direction": "shared_customer",
+    "type": "equipment",
+    "what": "Both BE Semiconductor Industries (back-end hybrid bonding and die-attach tools) and ASM International (front-end ALD and epitaxy deposition tools) sell materially to leading-edge foundries TSMC and Intel for 2nm GAA and advanced packaging ramps.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If TSMC cuts or delays its leading-edge foundry and SoIC/CoWoS advanced packaging capex guidance, then both ASMI and Besi will experience order pushouts or downward revenue revisions within 1 to 2 quarters.",
+    "source": "BE Semiconductor Industries 2025 Annual Report; ASM International 2025 Annual Report",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.485,
+      "excess_corr_3m": 0.66,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMAT",
+        "INTC",
+        "MU"
+      ],
+      "score": 0.8126
+    }
+  },
+  {
+    "ticker": "NET",
+    "counterparty": "S",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cloudflare and SentinelOne expanded their strategic partnership in March 2026 to ingest Cloudflare Logpush edge and Zero Trust telemetry into SentinelOne Singularity AI SIEM and enforce endpoint posture checks in Cloudflare One.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of integrated SASE-plus-EDR deployments slows or native Logpush/Cloudflare One integration is deprecated, then joint enterprise attach rates will decline within 2 quarters.",
+    "source": "SentinelOne and Cloudflare joint press release via Business Wire (March 9, 2026); SentinelOne Partner announcement (November 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.5,
+      "excess_corr_3m": 0.499,
+      "lead_lag": {
+        "leader": "S",
+        "lag": 4,
+        "r": -0.1445
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "GOOGL",
+        "MSFT",
+        "NTSK",
+        "PANW"
+      ],
+      "score": 0.812
+    }
+  },
+  {
+    "ticker": "FINMY",
+    "counterparty": "GD",
+    "direction": "supplies_to",
+    "type": "equipment",
+    "what": "Leonardo S.p.A., through majority-owned U.S. subsidiary Leonardo DRS, supplies electric drive propulsion systems to General Dynamics Electric Boat for Columbia-class submarines and mission equipment packages to General Dynamics Land Systems for Stryker combat vehicles.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If U.S. Navy Columbia-class submarine construction at General Dynamics Electric Boat experiences schedule delays or funding cuts, then Leonardo DRS naval propulsion revenues and backlog will decelerate within 2 to 4 quarters.",
+    "source": "Leonardo DRS 2025 Form 10-K; Leonardo DRS Q3 2026 earnings and U.S. Navy Submarine Industrial Base announcements (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.405,
+      "excess_corr_3m": 0.59,
+      "lead_lag": {
+        "leader": "GD",
+        "lag": 1,
+        "r": 0.1486
+      },
+      "shared_counterparties": [
+        "BA",
+        "BAESY",
+        "EADSY",
+        "HON",
+        "HWM",
+        "LMT",
+        "MSFT",
+        "RTX",
+        "RYCEY",
+        "SAFRY"
+      ],
+      "score": 0.812
+    }
+  },
+  {
+    "ticker": "BBY",
+    "counterparty": "LOW",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Best Buy and Lowe's compete directly in U.S. major home appliances (refrigerators, washers, dryers, ranges) and smart-home devices.",
+    "revenue_exposure": "~10-12% of Best Buy product revenue (~$4.47B in FY2026 Appliances); Lowe's appliance share undisclosed",
+    "strength": "strong",
+    "hypothesis": "If Lowe's increases promotional discounting on major appliances in a quarter, then Best Buy's domestic Appliances comparable sales growth will decelerate within 1-2 quarters.",
+    "source": "Best Buy FY2026 Form 10-K (SEC, 2026), Lowe's Form 10-K, and OpenBrand appliance share analysis (https://www.sec.gov, https://openbrand.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.344,
+      "excess_corr_3m": 0.632,
+      "lead_lag": {
+        "leader": "LOW",
+        "lag": 5,
+        "r": 0.1677
+      },
+      "shared_counterparties": [
+        "AAPL",
+        "AMZN",
+        "COST",
+        "HD",
+        "MANH",
+        "REZI",
+        "TGT",
+        "WMT"
+      ],
+      "score": 0.812
+    }
+  },
+  {
+    "ticker": "BOX",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box and Appian maintain an official technology partnership integrating Box cloud content management and Box Sign e-signatures into Appian low-code workflows via Appian Connected Systems.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Box deprecates or raises API pricing for its Box Sign and content APIs used by Appian Connected Systems, then Appian enterprise customers running document-centric workflows will face integration friction within 1-2 quarters.",
+    "source": "Appian Documentation & AppMarket / Box Integrations (https://www.appian.com, https://www.box.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.632,
+      "excess_corr_3m": 0.511,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "NOW",
+        "OTEX",
+        "SNOW",
+        "VEEV"
+      ],
+      "score": 0.8117
+    }
+  },
+  {
+    "ticker": "CHKP",
+    "counterparty": "QLYS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Check Point and Qualys are Technology Alliance partners integrating Qualys VMDR vulnerability telemetry with Check Point Threat Exposure Management for virtual patching and automated remediation.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Check Point replaces third-party vulnerability feeds in Threat Exposure Management with native scanning, then Qualys attach rates among joint enterprise firewall customers will decline within 2-4 quarters.",
+    "source": "Check Point Threat Exposure Management & Qualys Technology Alliance Partner pages (https://www.checkpoint.com, https://www.qualys.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.488,
+      "excess_corr_3m": 0.655,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWD",
+        "GOOGL",
+        "NTSK",
+        "OKTA",
+        "PANW",
+        "S",
+        "ZS"
+      ],
+      "score": 0.8116
+    }
+  },
+  {
+    "ticker": "DOW",
+    "counterparty": "HAL",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Sadara Chemical Company (Dow's JV with Saudi Aramco) holds a 20-year pipeline agreement to supply ethylene oxide and propylene oxide feedstocks to Energy Chemical Sources Company (Halliburton's JV with TAQA) in Saudi Arabia's PlasChem Park.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Sadara Chemical experiences an extended ethylene oxide or propylene oxide outage at Jubail, then Halliburton's ECSC oilfield chemical plant in PlasChem Park will face feedstock constraints within 1-4 weeks.",
+    "source": "Argaam / Business Standard / Halliburton PlasChem Park disclosures (2015 20-year supply agreement, active 2024-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.524,
+      "excess_corr_3m": 0.619,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "MSFT",
+        "XOM"
+      ],
+      "score": 0.8114
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "G",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact is a strategic technology and implementation partner of UiPath, integrating UiPath RPA and Test Suite into Genpact Cora to deliver enterprise automation transformations.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Genpact expands UiPath-based intelligent automation bookings for enterprise clients, then UiPath's partner-sourced enterprise ARR growth will accelerate within 2 quarters.",
+    "source": "Genpact Alliance and Genpact Cora Partner Ecosystem documentation (genpact.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.485,
+      "excess_corr_3m": 0.509,
+      "lead_lag": {
+        "leader": "PATH",
+        "lag": 4,
+        "r": -0.1467
+      },
+      "shared_counterparties": [
+        "APPN",
+        "GOOGL",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.8103
+    }
+  },
+  {
+    "ticker": "SMTC",
+    "counterparty": "KEYS",
+    "direction": "partners_with",
+    "type": "networking",
+    "what": "Semtech and Keysight are founding members of the Active Copper Cable Multi-Source Agreement (ACC-MSA) and collaborate on 200G/lane (1.6T) ACC and LPO interconnect validation.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscalers delay 1.6T Active Copper Cable or LPO qualification, then Semtech's CopperEdge ramp and Keysight's 1.6T interconnect test demand will both slow within 1-2 quarters.",
+    "source": "ACC-MSA Founding Press Release (2026-02-23) and Keysight OFC 2026 1.6T Validation Press Release (2026-03-19)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.452,
+      "excess_corr_3m": 0.547,
+      "lead_lag": {
+        "leader": "KEYS",
+        "lag": 5,
+        "r": -0.1419
+      },
+      "shared_counterparties": [
+        "ANET",
+        "AVGO",
+        "COHR",
+        "CSCO",
+        "LITE",
+        "MRVL",
+        "NVDA",
+        "QCOM",
+        "TSEM",
+        "TSM"
+      ],
+      "score": 0.8102
+    }
+  },
+  {
+    "ticker": "KEYS",
+    "counterparty": "AME",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "Keysight's Form 10-K lists AMETEK as a direct competitor in electronic test and measurement equipment, overlapping in programmable power supplies, electronic loads, and modular DAQ/PXI/VXI instrumentation (AMETEK Programmable Power and VTI Instruments).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If AMETEK Programmable Power or VTI Instruments gains share in aerospace, defense, or EV power-electronics test systems, then Keysight's Electronic Industrial Solutions Group order growth will decelerate relative to consensus within 2 quarters.",
+    "source": "Keysight Technologies Form 10-K (Item 1, Competition), https://www.sec.gov/edgar/browse/?CIK=0001601046",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.543,
+      "excess_corr_3m": 0.596,
+      "lead_lag": {
+        "leader": "AME",
+        "lag": 2,
+        "r": -0.159
+      },
+      "shared_counterparties": [
+        "EMR",
+        "RAL"
+      ],
+      "score": 0.8091
+    }
+  },
+  {
+    "ticker": "OKTA",
+    "counterparty": "S",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Okta and SentinelOne maintain a technology partnership and native integration connecting SentinelOne Singularity XDR/Identity with Okta Identity Threat Protection via the Shared Signals Framework (SSF) and Okta Workflows for automated session revocation and threat remediation.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Microsoft Entra ID and Defender bundling accelerates enterprise displacement of standalone security vendors, then joint Okta-SentinelOne SSF/ITP adoption will be highlighted as an open-ecosystem defense or both will report elevated churn within 2 quarters.",
+    "source": "Okta Identity Threat Protection & SentinelOne Singularity XDR Integration Documentation (2024-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.567,
+      "excess_corr_3m": 0.569,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CHKP",
+        "CRWD",
+        "NTSK",
+        "PANW",
+        "QLYS",
+        "TENB",
+        "VRNS"
+      ],
+      "score": 0.8078
+    }
+  },
+  {
+    "ticker": "MKSI",
+    "counterparty": "Q",
+    "direction": "competes_with",
+    "type": "packaging",
+    "what": "Qnity Electronics (spun off from DuPont in late 2025) explicitly lists MKS Instruments (including Atotech) as a primary competitor in semiconductor advanced packaging, PCB metallization, and specialty electronic chemicals and materials.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Qnity wins new advanced packaging fine-line metallization or Cu-Cu hybrid bonding qualifications at leading-edge foundries and OSATs, then MKS Materials Solutions Division revenue growth will lag Qnity's interconnect segment within 2 quarters.",
+    "source": "Qnity Electronics Form 10-K (Competition) & MKS/Atotech Advanced Packaging Disclosures (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.483,
+      "excess_corr_3m": 0.665,
+      "lead_lag": {
+        "leader": "Q",
+        "lag": 2,
+        "r": -0.1465
+      },
+      "shared_counterparties": [
+        "ENTG",
+        "TSM"
+      ],
+      "score": 0.8076
+    }
+  },
+  {
+    "ticker": "ADI",
+    "counterparty": "LFUS",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Analog Devices and Littelfuse sell materially through global electronics distributor Arrow Electronics, which accounted for 9.5% of Littelfuse's FY2025 consolidated net sales and serves as Analog Devices' primary global distribution channel partner.",
+    "revenue_exposure": "9.5% of LFUS FY2025 net sales; unknown for ADI in recent 10-K",
+    "strength": "strong",
+    "hypothesis": "If Arrow Electronics initiates a broad industrial and automotive inventory destocking cycle, then both Analog Devices and Littelfuse will report sequential distribution-channel revenue contraction within 1 to 2 quarters.",
+    "source": "Littelfuse FY2025 Form 10-K (Customer Concentration) & Analog Devices FY2026 Form 10-K (Channel Disclosures)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.517,
+      "excess_corr_3m": 0.618,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ARW",
+        "AVT",
+        "IFNNY",
+        "ON",
+        "STM"
+      ],
+      "score": 0.8074
+    }
+  },
+  {
+    "ticker": "ARW",
+    "counterparty": "DIOD",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "Arrow Electronics serves as an authorized global distributor purchasing and reselling Diodes Incorporated's discrete, logic, analog, and mixed-signal semiconductors.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Arrow Electronics reports semiconductor inventory destocking or slower book-to-bill in its global components segment, then Diodes Incorporated's distribution channel revenue will decelerate within 1-2 quarters.",
+    "source": "Diodes Incorporated Form 10-K (Business/Distribution section, 2025/2026), https://www.sec.gov",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.382,
+      "excess_corr_3m": 0.617,
+      "lead_lag": {
+        "leader": "DIOD",
+        "lag": 2,
+        "r": -0.135
+      },
+      "shared_counterparties": [
+        "AVT",
+        "IFNNY",
+        "LFUS",
+        "NXPI",
+        "ON",
+        "VSH"
+      ],
+      "score": 0.8067
+    }
+  },
+  {
+    "ticker": "NOW",
+    "counterparty": "MNDY",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "monday.com's monday service ESM platform competes at the margin with ServiceNow's ITSM and enterprise workflow suite for mid-market and departmental service management.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If monday.com reports accelerated enterprise adoption of monday service displacing legacy helpdesks, then ServiceNow's mid-market net-new ACV growth will face pricing or seat-expansion headwinds within 2-4 quarters.",
+    "source": "monday.com monday service GA announcement & competitive positioning (2025-2026), https://monday.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.627,
+      "excess_corr_3m": 0.506,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ASAN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "TEAM"
+      ],
+      "score": 0.8065
+    }
+  },
+  {
+    "ticker": "FN",
+    "counterparty": "GLW",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both Fabrinet and Corning supply critical optical connectivity hardware to shared customer Nvidia for AI data center GPU clusters.",
+    "revenue_exposure": "16% of Fabrinet FY2026 total revenue from Nvidia (Corning undisclosed)",
+    "strength": "strong",
+    "hypothesis": "If Nvidia cuts or delays next-generation AI cluster optical transceiver and fiber orders, then both Fabrinet's datacom revenue and Corning's Optical Communications growth will miss consensus within 1-2 quarters.",
+    "source": "Fabrinet FY2026 Form 10-K & Corning-Nvidia May 6, 2026 press release, https://www.corning.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.498,
+      "excess_corr_3m": 0.503,
+      "lead_lag": {
+        "leader": "FN",
+        "lag": 2,
+        "r": -0.1314
+      },
+      "shared_counterparties": [
+        "AAPL",
+        "AMZN",
+        "APH",
+        "AVGO",
+        "CIEN",
+        "COHR",
+        "LITE",
+        "META",
+        "NVDA"
+      ],
+      "score": 0.8063
+    }
+  },
+  {
+    "ticker": "PEGA",
+    "counterparty": "G",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact is an automation and digital transformation implementation partner for Pegasystems (including OpenSpan RPA and Pega workflows) and previously integrated its kyc.com utility with Pega CLM/KYC.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Pegasystems accelerates enterprise AI decisioning and workflow deployments in financial services, then Genpact's Pega-related digital transformation and BPO implementation bookings will increase within 1 to 2 quarters.",
+    "source": "Genpact Automation Alliance & Pegasystems KYC/CLM documentation (genpact.com, pega.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.521,
+      "excess_corr_3m": 0.461,
+      "lead_lag": {
+        "leader": "G",
+        "lag": 4,
+        "r": -0.1408
+      },
+      "shared_counterparties": [
+        "ACN",
+        "APPN",
+        "CTSH",
+        "IBM",
+        "INFY",
+        "NOW"
+      ],
+      "score": 0.8017
+    }
+  },
+  {
+    "ticker": "FTNT",
+    "counterparty": "OKTA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Fortinet and Okta maintain an Open Ecosystem technology alliance integrating Okta IAM/SSO/MFA (via SAML and RADIUS) with Fortinet FortiGate, FortiClient ZTNA, and FortiSASE.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Fortinet or Okta deprecates native SAML/RADIUS ZTNA integration or launches an exclusive competing bundle, then joint enterprise SASE and ZTNA deployment win rates will decline within 2 quarters.",
+    "source": "Fortinet Open Ecosystem & Okta Integration Network documentation (https://www.fortinet.com, https://www.okta.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.582,
+      "excess_corr_3m": 0.535,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CHKP",
+        "CRWD",
+        "NET",
+        "NTSK",
+        "PANW",
+        "ZS"
+      ],
+      "score": 0.7985
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "BOX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box and Workday launched the native Box Sign for Workday integration on the Workday Marketplace, embedding Box e-signatures and content governance directly into Workday HCM workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Workday or Box terminates the Box Sign for Workday native integration or Workday bundles a competing zero-cost e-signature tool, then Box Enterprise Plus/Advanced attach rates among Workday HCM customers will decelerate within 2 quarters.",
+    "source": "Box announcement 'Box Sign for Workday' (February 19, 2026, https://www.box.com, https://www.workday.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.678,
+      "excess_corr_3m": 0.438,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "DOCU",
+        "GOOGL",
+        "IBM",
+        "MSFT",
+        "NOW",
+        "NVDA",
+        "OTEX",
+        "VEEV"
+      ],
+      "score": 0.7978
+    }
+  },
+  {
+    "ticker": "GNRC",
+    "counterparty": "WCC",
+    "direction": "supplies_to",
+    "type": "power",
+    "what": "Generac supplies backup power hardware including automatic transfer switches, PWRcell energy storage systems, and smart management modules for distribution through WESCO's electrical catalog.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If WESCO drops or materially expands Generac ATS, PWRcell storage, and load-management SKUs in its distribution catalog, then Generac's North American channel sell-through will shift accordingly within 1-2 quarters.",
+    "source": "WESCO International product catalog listings for Generac Power Systems (https://buy.wesco.com, https://www.wesco.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.423,
+      "excess_corr_3m": 0.556,
+      "lead_lag": {
+        "leader": "WCC",
+        "lag": 5,
+        "r": -0.1359
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "EQIX",
+        "SBGSY",
+        "VRT"
+      ],
+      "score": 0.7973
+    }
+  },
+  {
+    "ticker": "FIVN",
+    "counterparty": "PEGA",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Five9 and Pegasystems partner via the Pega Call CTI connector and Five9 VoiceStream integration, linking Five9's CCaaS telephony and real-time audio with Pega Customer Service and Voice AI workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Five9 or Pegasystems drops support for the Pega Call or Five9 VoiceStream connector in Pega Infinity, then joint enterprise CCaaS-CRM deployments will experience higher migration friction or churn within 2 quarters.",
+    "source": "Pegasystems and Five9 Pega Call / VoiceStream integration documentation (https://www.pega.com, https://www.five9.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.502,
+      "excess_corr_3m": 0.475,
+      "lead_lag": {
+        "leader": "FIVN",
+        "lag": 3,
+        "r": -0.1355
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "NOW",
+        "ORCL"
+      ],
+      "score": 0.7962
+    }
+  },
+  {
+    "ticker": "DXC",
+    "counterparty": "GIB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct competitors in global IT services, consulting, systems integration, and application modernization, with DXC naming CGI Inc. as a key peer in its Consulting & Engineering Services segment.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If CGI wins or loses major enterprise/public-sector IT consulting and modernization RFPs, then DXC's Consulting & Engineering Services bookings and revenue growth will move inversely over the next 2 quarters.",
+    "source": "DXC Technology Form 10-K (SEC.gov, May 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.534,
+      "excess_corr_3m": 0.577,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G"
+      ],
+      "score": 0.7955
+    }
+  },
+  {
+    "ticker": "SAP",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Appian is a formal SAP technology partner providing pre-built connectors and an enterprise low-code orchestration layer on top of SAP S/4HANA and ECC (also competing at the margin with SAP Build).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise SAP S/4HANA Cloud migration and clean-core adoption accelerates, then Appian's SAP-attached workflow and orchestration license bookings will increase over the next 2-4 quarters.",
+    "source": "SAP & Appian Partner Ecosystem documentation (sap.com, appian.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.614,
+      "excess_corr_3m": 0.496,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "CTSH",
+        "MSFT",
+        "NOW",
+        "OTEX",
+        "PEGA",
+        "SNOW"
+      ],
+      "score": 0.7951
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "UiPath joined the Veeva AI Partner Program to integrate UiPath Test Manager and agentic testing with Veeva Validation Management via pre-built Veeva API connectors for life sciences compliance.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If life sciences enterprises adopt Veeva Validation Management with UiPath agentic testing for Computer Software Assurance workflows, then UiPath's life sciences ARR and Veeva-attached partner deals will grow over the next 4 quarters.",
+    "source": "UiPath Press Release: UiPath Joins Veeva AI Partner Program (uipath.com, December 4, 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.622,
+      "excess_corr_3m": 0.362,
+      "lead_lag": {
+        "leader": "VEEV",
+        "lag": 1,
+        "r": 0.1263
+      },
+      "shared_counterparties": [
+        "APPN",
+        "CRM",
+        "MSFT",
+        "WDAY"
+      ],
+      "score": 0.7949
+    }
+  },
+  {
+    "ticker": "COHR",
+    "counterparty": "MTSI",
+    "direction": "competes_with",
+    "type": "components",
+    "what": "Both companies manufacture and sell optical and photonic components—including continuous-wave (CW) lasers, photodetectors, and high-speed optical interconnect subsystems—for 800G and 1.6T data center and telecom networks.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Coherent significantly expands in-house 6-inch InP CW laser capacity and captures 800G/1.6T hyperscaler design wins, then MACOM's data center optical laser and component revenue growth will decelerate within 2 quarters.",
+    "source": "MACOM Technology Solutions Form 10-K (Item 1 Competition) & Coherent Corp. Form 10-K, sec.gov (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.513,
+      "excess_corr_3m": 0.466,
+      "lead_lag": {
+        "leader": "MTSI",
+        "lag": 2,
+        "r": -0.1299
+      },
+      "shared_counterparties": [
+        "AVGO",
+        "CRDO",
+        "MRVL",
+        "SMTC",
+        "WOLF"
+      ],
+      "score": 0.7944
+    }
+  },
+  {
+    "ticker": "PANW",
+    "counterparty": "NTCT",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "NETSCOUT integrates its Omnis Cyber Intelligence (OCI) NDR platform with Palo Alto Networks Panorama, its Arbor Sightline/Edge Defense DDoS suite with Cortex XSOAR, and participates in Palo Alto Networks' Preferred Private 5G Ecosystem.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Palo Alto Networks launches native deep-packet-inspection NDR or DDoS mitigation capabilities inside Strata/Cortex that displace third-party integrations, then NETSCOUT's enterprise cybersecurity/OCI billings growth will slow within 2 quarters.",
+    "source": "NETSCOUT Technology Partner Integrations (Panorama, Cortex XSOAR, Preferred Private 5G) & NETSCOUT FY2026 Form 10-K (May 2026), netscout.com / sec.gov",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.432,
+      "excess_corr_3m": 0.676,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CSCO",
+        "IBM",
+        "NOW"
+      ],
+      "score": 0.7941
+    }
   }
 ]
