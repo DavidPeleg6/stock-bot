@@ -1,0 +1,206 @@
+{
+  "ticker": "RHHBY",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Largest US national pharmaceutical wholesale distributor for Roche Pharmaceuticals products, handling high-volume US specialty and hospital drug distribution.",
+      "revenue_exposure": "~13-15% of RHHBY revenue (~CHF 8-9B of CHF 61.5B FY2025 Group sales, part of ~31-33% combined top-3 US distributor share; Roche Finance Report 2025)",
+      "strength": "critical",
+      "hypothesis": "If McKesson loses a major US specialty oncology or neurology distribution contract or experiences a prolonged logistics disruption, then Roche Pharmaceuticals US quarterly net sales and working capital collection cycles will experience measurable timing volatility within 1-2 quarters.",
+      "source": "Roche Finance Report 2025 (FY2025, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Second-largest US national wholesale distributor for Roche Pharmaceuticals, distributing oncology, neurology, and ophthalmology biologics across US clinics and hospitals.",
+      "revenue_exposure": "~11% of RHHBY revenue (~CHF 7B of CHF 61.5B FY2025 Group sales; Roche Finance Report 2025)",
+      "strength": "critical",
+      "hypothesis": "If Cencora reduces inventory days on hand for high-cost US biologics such as Ocrevus or Vabysmo, then Roche Pharmaceuticals will report temporary US revenue destocking headwinds within 1 quarter.",
+      "source": "Roche Finance Report 2025 (FY2025, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Third-largest US national wholesale distributor for Roche, providing pharmaceutical logistics and channel fulfillment across US healthcare providers.",
+      "revenue_exposure": "~6-7% of RHHBY revenue (~CHF 4B of CHF 61.5B FY2025 Group sales; Roche Finance Report 2025)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health faces credit or reimbursement-driven margin pressure in US specialty distribution, then Roche's US trade receivables exposure and channel rebate negotiations will tighten within 2-4 quarters.",
+      "source": "Roche Finance Report 2025 & Cardinal Health FY2025 10-K (2025, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies over 3,500 Blackwell GPUs (including 2,176 added on-premises in March 2026) and BioNeMo AI software for Genentech's Lab-in-the-Loop AI factory and manufacturing digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays Blackwell-class GPU deliveries or BioNeMo enterprise updates, then Roche's Genentech AI drug discovery model training and digital twin deployment timelines will slip by 1-2 quarters.",
+      "source": "Roche & NVIDIA AI Factory Expansion Press Release (March 2026, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Core enterprise resource planning (SAP S/4HANA) and BTP/HANA Cloud backbone under Roche's ASPIRE transformation, which went live in Basel and Kaiseraugst in August 2026 to unify supply chain, cold-chain compliance, and finance.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Roche encounters post-go-live integration defects in its SAP S/4HANA ASPIRE rollout, then Roche's global supply chain fulfillment or financial close efficiency could experience operational friction within 1-2 quarters.",
+      "source": "Roche ASPIRE SAP S/4HANA Go-Live & SAP Innovation Awards (August 2026, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Veeva Vault CRM globally across Roche Pharmaceuticals field teams, integrating data and agentic AI for healthcare professional engagement following a November 2025 partnership expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Veeva Vault CRM experiences migration delays or adoption friction across Roche's global commercial affiliates, then Roche's commercial launch execution for key therapies will face productivity headwinds within 2-4 quarters.",
+      "source": "Veeva Systems & Roche Commercial Partnership Announcement (November 2025, https://www.veeva.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides AWS cloud infrastructure and Amazon Bedrock generative AI services used by Roche and Genentech for internal research agents and literature-synthesis R&D workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS increases enterprise AI inference pricing or experiences extended regional outages, then Genentech's early-stage computational R&D operating expenses will rise or workflows will slow within 1-2 quarters.",
+      "source": "Roche/Genentech AWS & Bedrock AI Architecture Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMO",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies bioprocessing equipment, analytical instruments, and laboratory reagents to Roche Pharma and Diagnostics while also overlapping in precision oncology diagnostics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Thermo Fisher experiences supply chain bottlenecks in single-use bioprocessing consumables or analytical reagents, then Roche's biologics manufacturing and lab R&D lead times will lengthen within 1-2 quarters.",
+      "source": "Biopharma Supply Chain & Thermo Fisher Industry Filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in obesity/metabolic therapies (Zepbound/Mounjaro/orforglipron vs. Roche's CT-388 and petrelintide) and early Alzheimer's disease (Kisunla vs. Roche's Phase III trontinemab).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Eli Lilly's oral GLP-1 orforglipron or next-generation retatrutide achieves superior tolerability or earlier commercial scale in 2026-2027, then Roche's addressable obesity market share and peak sales forecasts for CT-388 will compress within 2-4 quarters.",
+      "source": "Roche Pipeline Updates & Biopharma Obesity/Alzheimer's Competitive Reports (2025-2026, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major competitor in obesity and metabolic diseases (Wegovy, oral Wegovy, and CagriSema vs. Roche's CT-388 and Zealand-partnered petrelintide).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Novo Nordisk's CagriSema or oral semaglutide captures dominant payer formulary coverage in obesity, then Roche will face higher clinical differentiation hurdles and commercial discounting pressure for CT-388/petrelintide within 4 quarters.",
+      "source": "Roche Obesity Strategy & FiercePharma Market Coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary immuno-oncology rival where Merck's Keytruda dominates checkpoint inhibitor market share against Roche's Tecentriq across lung and breast cancers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Merck expands Keytruda subcutaneous or perioperative indications further, then Roche's Tecentriq oncology revenue will face accelerated market-share erosion within 2-4 quarters.",
+      "source": "FiercePharma & Merck/Roche Oncology Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes across immunology, hematology, and emerging obesity pipelines (including AbbVie's licensed amylin analog ABBV-295 competing against Roche's petrelintide).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AbbVie advances ABBV-295 rapidly into late-stage obesity trials with competitive tolerability, then Roche's non-incretin amylin differentiation window will narrow within 4 quarters.",
+      "source": "Endpoints News & Obesity Licensing Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ALNY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Expansion candidate (outside tracked list): Co-developing and co-commercializing RNAi hypertension drug zilebesiran in Phase III ZENITH trials, triggering a $300M milestone to Alnylam in late 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alnylam and Roche's Phase III ZENITH cardiovascular outcomes trial for zilebesiran misses primary endpoints, then Roche's late-stage cardiovascular pipeline valuation and expected future royalty/milestone outflows will drop sharply within 1-2 quarters.",
+      "source": "Alnylam & Roche Zilebesiran Phase III Milestone Releases (Late 2025-2026, https://www.alnylam.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZLDPF",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Expansion candidate (outside tracked list): March 2025 exclusive global collaboration and licensing deal (up to >$5B total value) to co-develop and co-commercialize amylin analog petrelintide for obesity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Phase III trials of petrelintide or its fixed-dose combination with CT-388 show gastrointestinal tolerability superior to incretin incumbents, then Roche's long-term metabolic franchise consensus estimates will be revised upward within 2 quarters.",
+      "source": "Roche & Zealand Pharma Collaboration Announcement & ZUPREME Data (2025-2026, https://www.roche.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LZAGY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Biologics CDMO supplying Roche with legacy commercial biologics under a medium-term manufacturing services agreement following Lonza's $1.2B acquisition of Roche's Vacaville, CA plant.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lonza experiences regulatory inspection findings or capacity bottlenecks at the Vacaville biologics facility, then Roche's commercial supply of legacy monoclonal antibodies could face batch delays within 1-2 quarters.",
+      "source": "Lonza Vacaville Acquisition & Manufacturing Reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Core global rival to Roche Diagnostics in hospital core-lab In Vitro Diagnostics (IVD), immunoassays, and oncology testing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Abbott gains share in high-throughput core-lab analyzer placements or oncology diagnostics, then Roche Diagnostics' instrument and consumable reagent growth will decelerate within 2-4 quarters.",
+      "source": "Global IVD Market & Roche Diagnostics Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Major competitor to Roche Diagnostics in core-lab IVD (via Beckman Coulter) and rapid molecular PCR diagnostics (via Cepheid).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Danaher's Cepheid expands decentralized multiplex PCR menu adoption faster than Roche's cobas platforms, then Roche Diagnostics' molecular testing market share will come under pressure within 2-4 quarters.",
+      "source": "Global IVD Market & Diagnostics Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Roche's financial disclosures (FY2025 Group sales of CHF 61.5 billion, with Pharmaceuticals at CHF 47.7 billion and Diagnostics at CHF 13.8 billion), three US national wholesale distributors—McKesson (MCK), Cencora (COR), and Cardinal Health (CAH)—collectively account for approximately 31-33% of Roche Group's consolidated sales and ~31% of trade receivables, with ~97-99% of that distributor volume tied to Roche Pharmaceuticals.",
+  "key_risks": [
+    "High US channel concentration (~31-33% of Group revenue) across three wholesale distributors (MCK, COR, CAH), creating exposure to US specialty destocking, rebate reform, and working capital swings.",
+    "Late-decade loss of exclusivity (LOE) and biosimilar erosion on core legacy oncology/immunology/neurology blockbusters (such as Ocrevus), requiring successful subcutaneous conversions and pipeline execution (giredestrant, fenebrutinib, trontinemab, CT-388/petrelintide).",
+    "China Diagnostics pricing and volume-based procurement (VBP) reforms pressuring Roche Diagnostics revenue growth and margins in Asia-Pacific.",
+    "Intense R&D and commercial competition in obesity (vs. LLY and NVO) and immuno-oncology (vs. MRK Keytruda), where clinical differentiation and payer access dictate peak sales.",
+    "Execution and transition risks from major technology and manufacturing shifts, including the August 2026 SAP S/4HANA ASPIRE ERP rollout and third-party CDMO reliance (e.g., Lonza Vacaville supply transition)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:24:40",
+    "seconds": 56
+  }
+}

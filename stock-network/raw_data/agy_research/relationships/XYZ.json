@@ -1,0 +1,249 @@
+{
+  "ticker": "XYZ",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) provides core cloud compute, storage, and data transfer infrastructure hosting Block's Square and Cash App platforms under long-term volume commitments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage or raises enterprise compute pricing at renewal, then Block's transaction processing uptime or gross margins will compress within 1-2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (filed Feb 26, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Amazon partnered with Afterpay in September 2025 to offer BNPL installment checkout to Amazon shoppers (initially in Australia and via the Afterpay app).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon expands native Afterpay checkout into North America, then Block's Cash App and Afterpay consumer lending origination volume will accelerate within 2 quarters.",
+      "source": "Afterpay / Amazon partnership announcement (Sep 2025), https://www.afterpay.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MQ",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Marqeta (expansion candidate outside tracked list) provides the core card-issuing and transaction-processing platform powering the Cash App Card.",
+      "revenue_exposure": "~45%-47% of MQ net revenue (Marqeta Form 10-K / Payments Dive, 2025)",
+      "strength": "critical",
+      "hypothesis": "If Block diversifies Cash App Card issuance volume away from Marqeta or renegotiates lower per-transaction fees, then Marqeta's net revenue growth will decelerate materially within 1-2 quarters.",
+      "source": "Marqeta, Inc. Form 10-K & Payments Dive (2025), https://www.marqeta.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Block relies on the Apple App Store for Cash App and Square app distribution, integrates Apple Pay and Tap to Pay on iPhone, and launched Afterpay Pay Monthly at Apple Stores in June 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Apple restricts Tap to Pay API access or raises App Store/Apple Pay fees on financial apps, then Block's merchant onboarding velocity and Cash App acquisition costs will worsen within 2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (Feb 26, 2026) & Afterpay announcement (Jun 2026), https://www.afterpay.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Block relies on Google Play for Android app distribution and integrates Google Pay across Cash App funding and Afterpay Plus Card workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google alters Google Play distribution policies or Google Pay wallet fees, then Block's Android user acquisition and mobile wallet funding volumes will face headwinds within 2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (filed Feb 26, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Visa serves as a primary payment card network enabling authorization, clearing, and settlement for Square merchants and Cash App Card debit transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa increases network interchange or assessment fees on debit/commercial card volume, then Block's transaction-based costs will rise and gross profit margins will compress within 1-2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (filed Feb 26, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Mastercard serves as a core payment card network for Square merchant acquiring and Cash App / Afterpay card processing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard modifies cross-border or BNPL card-funding network rules, then Block's Afterpay and Square international processing margins will shift within 1-2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (filed Feb 26, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "American Express provides card network acceptance rails for Square sellers processing card-present and online transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If American Express lowers merchant discount rates to gain SMB share, then Square's GPV mix and processing net take rate will shift within 2-4 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K (filed Feb 26, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CORZ",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Block's Proto division contracted to supply Core Scientific with ~15 EH/s of custom 3nm Bitcoin mining ASICs and tested its modular Proto Rig at Core Scientific's Dalton, Georgia facility.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Core Scientific reallocates power capacity from Bitcoin mining to AI/HPC colocation and delays Proto ASIC deployments, then Block's Proto hardware revenue ramp will slip within 2 quarters.",
+      "source": "Block, Inc. / Proto & Business Wire (2025), https://www.businesswire.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "Block's Proto unit disclosed sourcing 3nm Bitcoin mining ASICs from a leading global foundry, which industry analyses attribute to TSMC N3 capacity though Block has not publicly named the vendor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSMC constrains 3nm wafer allocations for crypto ASICs in favor of AI accelerators, then Block's Proto Rig delivery lead times will lengthen within 2 quarters.",
+      "source": "Digital Mining Solutions / Proto disclosures (2025), https://digitalminingsolutions.tech",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "In April 2026, Block and Uber launched a global partnership integrating Cash App Pay natively across Uber and Uber Eats in the U.S.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cash App Pay captures higher checkout share on Uber and Uber Eats rides/orders, then Cash App monthly transacting actives and Commerce GMV will rise within 2 quarters.",
+      "source": "Uber & Cash App partnership announcement (Apr 2026), https://www.uber.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LYFT",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Lyft integrates Cash App Pay as an alternative mobile checkout option for rideshare consumers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lyft expands promotional incentives for Cash App Pay riders, then Cash App Pay off-Square transaction volume will increase within 1-2 quarters.",
+      "source": "Block, Inc. / Cash App press release (2024-2025), https://block.xyz",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "DoorDash integrates Cash App Pay at checkout to capture mobile-first Gen Z and Millennial food-delivery consumers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash increases checkout prominence for Cash App Pay, then Cash App's commerce payment volume will grow within 1-2 quarters.",
+      "source": "Cash App Pay merchant partner disclosures (2025), https://cash.app",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Instacart integrates Cash App Pay and Afterpay to provide flexible payment and BNPL options for online grocery orders.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Instacart expands BNPL basket eligibility for Afterpay, then Block's consumer lending origination volume will increase within 2 quarters.",
+      "source": "PYMNTS / Instacart payment integration coverage (2025), https://www.pymnts.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Adyen integrates Cash App Pay for enterprise merchants outside the Square ecosystem while also competing with Square in omnichannel merchant acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen onboards major enterprise retail merchants onto Cash App Pay, then Block's off-Square Cash App Pay GPV will accelerate within 2 quarters.",
+      "source": "Adyen Cash App Pay integration documentation (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes directly across all three of Block's core verticals via Venmo (vs. Cash App), Braintree/Zettle (vs. Square), and PayPal Pay Later (vs. Afterpay).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PayPal cuts Braintree/Zettle merchant take rates or subsidizes Venmo debit rewards, then Block's Square GPV growth or Cash App engagement will decelerate within 2 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K & industry analysis (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv's Clover POS platform is a primary direct competitor to Square in SMB point-of-sale hardware, software, and merchant acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv accelerates bank-channel distribution of Clover POS terminals, then Square's U.S. SMB seller acquisition and GPV growth will face share pressure within 2-3 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K & fintech competitive analysis (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TOST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Toast competes aggressively against Square in the restaurant vertical with specialized POS hardware, kitchen software, and integrated payment processing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast wins mid-market restaurant chains at a faster pace, then Square's food-and-beverage GPV growth rate will compress within 2 quarters.",
+      "source": "Fintech competitive filings & market analysis (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shopify competes directly with Square in omnichannel commerce software, online storefronts, and physical retail POS hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shopify expands physical retail POS adoption among multi-location merchants, then Square's mid-market retail GPV growth will slow within 2-3 quarters.",
+      "source": "Fintech competitive analysis (2025-2026), https://www.shopify.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AFRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Affirm (expansion candidate outside tracked list) competes directly against Block's Afterpay in North American BNPL retail checkouts and merchant partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Affirm secures exclusive BNPL integrations at major enterprise retailers, then Afterpay's GMV growth and Cash App lending originations will decelerate within 2 quarters.",
+      "source": "BNPL market competitive analysis (2025-2026), https://www.tradingview.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase competes with Cash App in consumer P2P transfers via Zelle and with Square in merchant acquiring via Chase Payment Solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JPMorgan bundles discounted Chase Payment Solutions processing with commercial banking for SMBs, then Square's upmarket seller retention will face headwinds within 2-4 quarters.",
+      "source": "Block, Inc. FY2025 Form 10-K & bank filings (2026), https://www.sec.gov",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Block, Inc.'s FY2025 Form 10-K (filed Feb 26, 2026), no single customer accounted for greater than 10% of total net revenues. However, Block disclosed material concentration in settlements receivable from four third-party payment processors representing approximately 36%, 25%, 11%, and 10% of settlements receivable as of December 31, 2025 (vs. three processors at 42%, 17%, and 13% as of December 31, 2024). Conversely, Block itself represents ~45%-47% of card-issuing supplier Marqeta's (MQ) net revenue.",
+  "key_risks": [
+    "Cloud and platform gatekeeper dependency: Heavy operational reliance on AWS for core hosting and on Apple App Store / Google Play for Cash App and Square app distribution.",
+    "Partner bank and processor concentration: Reliance on third-party sponsor banks (e.g., Sutton Bank, Lincoln Savings Bank), card networks (Visa, Mastercard), and Marqeta for Cash App Card issuance and FDIC pass-through accounts.",
+    "Intense multi-front competition: Simultaneous share battles against Toast and Fiserv (Clover) in Square POS, Shopify in omnichannel retail, PayPal/Venmo and Zelle in consumer fintech, and Affirm/Klarna in BNPL.",
+    "Bitcoin and Proto hardware execution risk: Earnings volatility from bitcoin holdings/trading volumes and supply-chain/foundry execution risk for 3nm Proto mining ASICs amid shifting miner capex toward AI data centers."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:23:08",
+    "seconds": 57
+  }
+}

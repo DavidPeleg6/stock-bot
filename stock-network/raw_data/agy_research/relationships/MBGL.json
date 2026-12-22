@@ -1,0 +1,194 @@
+{
+  "ticker": "MBGL",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "S&P Global provides transitional IT, finance, HR, and shared infrastructure services to Mobility Global under an 18-month Transition Services Agreement following the July 1, 2026 spin-off.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mobility Global experiences delays migrating off S&P Global's shared IT infrastructure before the 18-month TSA expires, then MBGL standalone operating expenses will exceed guidance within 2 quarters.",
+      "source": "Mobility Global Form 10 / Separation and Distribution Agreement & TSA (June 30, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Experian's AutoCheck is CARFAX's primary direct competitor in U.S. vehicle history reports, competing on price and marketplace/auction integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Experian AutoCheck wins exclusive vehicle history report placement at a major national used-car marketplace or dealer group, then MBGL's CARFAX segment revenue growth will decelerate within 2 quarters.",
+      "source": "Vehicle History Reporting Competitive Analysis & Mobility Global Spin-off Coverage (2026), https://www.edmunds.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Mobility Global distributes Polk Automotive Solutions datasets (Polk Audiences, Signals, and Data Services) natively on the Snowflake Marketplace for enterprise auto clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake expands adoption of its native data marketplace among automotive OEMs and dealers, then MBGL B2B subscription revenue growth will accelerate within 2 quarters.",
+      "source": "Snowflake Marketplace / S&P Global Mobility Polk Automotive Solutions Listing (2025-2026), https://www.snowflake.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Mobility Global relies on third-party cloud infrastructure (including AWS) to host its Data Studio platform and run AI models that process service and repair records.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional cloud outage or raises enterprise compute pricing, then MBGL will face service disruptions or gross margin compression within 1 quarter.",
+      "source": "Mobility Global Form 10 Risk Factors (2026) & Q3 2026 Earnings Release (Nov 12, 2026), https://www.mobilityglobal.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Polk Automotive Solutions integrates audience segments and closed-loop vehicle registration attribution into The Trade Desk's programmatic DSP and UID2 ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If automotive OEMs shift programmatic Connected TV ad spend away from open-internet DSPs like The Trade Desk, then MBGL's Polk marketing audience revenue will slow within 2 quarters.",
+      "source": "The Trade Desk & OpenX / Polk Automotive Solutions Programmatic Integration Reports (2025-2026), https://www.thetradedesk.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "General Motors and its franchise dealer network use Polk forecasting, automotiveMastermind predictive analytics, and CARFAX tools for production planning and retail sales.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If General Motors cuts North American dealer marketing budgets or shifts to in-house customer analytics, then MBGL B2B transactional and subscription bookings will soften within 2 quarters.",
+      "source": "Mobility Global / automotiveMastermind & Polk OEM Coverage (2025-2026), https://www.automotivemastermind.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ford Motor Company and its dealerships use Polk registration/electrification forecasts, automotiveMastermind, and CARFAX to manage EV/hybrid transitions and dealer sales.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ford reduces U.S. dealer incentives and production volumes due to tariff or demand pressures, then MBGL B2B dealer software churn will increase within 2 quarters.",
+      "source": "WardsAuto & Mobility Global OEM Market Commentary (2025-2026), https://www.mobilityglobal.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Toyota Motor and its U.S. franchise dealerships utilize Polk vehicle registration intelligence, automotiveMastermind, and CARFAX services for market planning and pre-owned retail.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota increases U.S. hybrid vehicle allocation and dealer throughput, then MBGL's CARFAX and automotiveMastermind dealer upsell revenue will expand within 2 quarters.",
+      "source": "WardsAuto & Mobility Global / automotiveMastermind Coverage (2025-2026), https://www.automotivemastermind.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Stellantis and its dealer network use Mobility Global's Polk market intelligence and dealer retention/history software to support inventory and retail conversion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Stellantis franchise dealer profitability deteriorates further in North America, then MBGL's dealer subscription retention in its B2B and CARFAX segments will decline within 2 quarters.",
+      "source": "Mobility Global / Polk & automotiveMastermind Industry Reports (2025-2026), https://www.mobilityglobal.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MBGYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mercedes-Benz dealerships and OEM operations use automotiveMastermind's behavioral prediction platform and Polk data for luxury customer retention and conquest campaigns.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mercedes-Benz dealers consolidate third-party CRM and predictive marketing vendors, then MBGL's automotiveMastermind revenue per dealership will decline within 2 quarters.",
+      "source": "automotiveMastermind OEM Brand Network & Mobility Global Reports (2025-2026), https://www.automotivemastermind.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Automotive marketers and agencies onboard Polk Automotive Solutions' vehicle registration and lease-end audiences onto Meta platforms for targeted auto-shopper advertising.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Meta further restricts third-party audience onboarding for automotive advertisers, then demand for Polk's digital audience targeting segments will decline within 2 quarters.",
+      "source": "Automotive Digital Marketing & Polk Audience Onboarding Reports (2025-2026), https://www.cbcads.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Polk Automotive Solutions supports cross-cloud data sharing on Google Cloud Storage and provides offline registration overlays for Google Ads and DV360 auto campaigns.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google tightens privacy restrictions on third-party offline conversion matching in DV360, then Polk's closed-loop attribution value proposition will weaken within 2 quarters.",
+      "source": "A-Team Insight & Polk Cross-Cloud Sharing Reports (2025-2026), https://www.a-teaminsight.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "AutoNation, the largest U.S. automotive dealership chain, integrates CARFAX vehicle history reports directly into its used and certified pre-owned vehicle listings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AutoNation switches its chain-wide vehicle history report provider from CARFAX to Experian AutoCheck, then MBGL's CARFAX segment revenue will face a measurable headwind within 2 quarters.",
+      "source": "CARFAX Dealer & AutoNation Listing Integration (2025-2026), https://www.carfax.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVNA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Online used-car retailer Carvana displays CARFAX vehicle history reports on its digital vehicle listings to build consumer trust and support online conversion.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Carvana significantly scales used-vehicle retail unit volume, then MBGL's CARFAX transactional and dealer subscription revenue will benefit within 1 quarter.",
+      "source": "CARFAX & Used-Car Retailer Marketplace Coverage (2025-2026), https://www.carfax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KMX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CarMax utilizes third-party vehicle history and valuation intelligence (including CARFAX) across its used-car acquisition and retail inspection ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CarMax shifts toward proprietary internal vehicle history sourcing or alternative low-cost NMVTIS providers, then MBGL's wholesale/enterprise CARFAX volume will decline within 2 quarters.",
+      "source": "CARFAX & U.S. Used-Car Retail Ecosystem Reports (2025-2026), https://www.carfax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CARS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cars.com integrates dealer-supplied CARFAX vehicle history reports across its online automotive marketplace listings to aid consumer transparency.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cars.com reduces CARFAX badge prominence in favor of competing history providers on dealer listings, then CARFAX dealer lead-generation value and retention will weaken within 2 quarters.",
+      "source": "Automotive Marketplace & CARFAX Integration Coverage (2025-2026), https://www.carfax.com",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Mobility Global Inc. (NYSE: MBGL) has very low single-customer concentration risk. Revenue ($1.87B-$1.885B FY2026 guidance; $478M in Q3 2026) is diversified across ~40,000 CARFAX dealer relationships, global OEMs, tier-one suppliers, lenders, insurers, and individual consumers, though roughly 83% of revenue is concentrated geographically in the United States.",
+  "key_risks": [
+    "Execution risk and standalone public-company cost inflation while migrating off S&P Global's IT, finance, and HR systems under the 18-month Transition Services Agreement.",
+    "Intense price and marketplace-bundling competition from Experian AutoCheck (EXPGY) and lower-cost NMVTIS-based vehicle history alternatives.",
+    "Dependence on third-party cloud infrastructure and external data suppliers (state DMVs, repair shops, and dealers) whose outages or access restrictions could disrupt CARFAX and Data Studio.",
+    "Macroeconomic sensitivity to U.S. auto sales volumes, high vehicle prices, tariffs, and dealer marketing budget cuts affecting B2B and transactional revenue."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:28:01",
+    "seconds": 60
+  }
+}

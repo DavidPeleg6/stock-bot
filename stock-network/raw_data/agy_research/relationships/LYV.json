@@ -1,0 +1,216 @@
+{
+  "ticker": "LYV",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services serves as Live Nation and Ticketmaster's primary public cloud provider, powering high-concurrency ticket on-sales via AWS Lambda, Aurora, RDS, and S3.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a major regional outage during a marquee stadium tour on-sale, then Ticketmaster gross transaction volume and fan conversion will drop measurably within that quarter.",
+      "source": "AWS Case Study / Live Nation Entertainment Cloud Architecture (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal and its Braintree subsidiary act as Ticketmaster's primary global payment processor and preferred digital wallet partner, handling checkout, Venmo, and Pay Later installments.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Ticketmaster shifts primary payment processing away from Braintree to a competing gateway, then PayPal's total payment volume growth in live events will decelerate within 2 quarters.",
+      "source": "PayPal / Ticketmaster Strategic Partnership Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Citibank is Live Nation's long-standing exclusive U.S. credit card sponsorship partner, purchasing presale access and brand activations for the Citi Entertainment program.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citibank ends or does not renew its exclusive Citi Entertainment presale partnership with Live Nation, then LYV Sponsorship & Advertising North America revenue growth will slow within 2 quarters.",
+      "source": "Live Nation Entertainment Form 10-K (FY2025, filed Feb 2026) & Citi Entertainment",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Verizon partners with Live Nation on a multi-year sponsorship and technology deal deploying 5G Ultra Wideband in venues and offering Verizon First Access ticket presales.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Verizon cuts experiential marketing spend and exits its First Access presale deal, then Live Nation's U.S. Sponsorship & Advertising AOI will face headwinds within 2 quarters.",
+      "source": "Live Nation / Verizon Partnership Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "T-Mobile is a major national Live Nation sponsor providing Magenta Status and T-Mobile Tuesdays concert perks, reserved ticket blocks, and amphitheater discounts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Live Nation's U.S. amphitheater attendance declines significantly due to macro weakness, then T-Mobile's concert-perk engagement and sponsorship renewal appetite will weaken within 2 quarters.",
+      "source": "Live Nation for Brands / T-Mobile Tickets (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Live Nation uses Salesforce Service Cloud, Data Cloud, and Agentforce to power automated 24/7 fan support ('Venue Agent') across major U.S. concert venues.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Live Nation's Salesforce Agentforce deployment reduces live-event customer service inquiries by over 30%, then LYV's venue operating margin will expand within 2 quarters.",
+      "source": "Salesforce / Live Nation Agentforce Deployment Case Study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TKO",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Ticketmaster serves as the primary ticketing and presale platform for TKO Group Holdings' flagship UFC and WWE live events globally.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TKO shifts UFC and WWE primary ticketing contracts away from Ticketmaster to a rival platform, then Ticketmaster's sports fee-bearing ticket volume will decline within 2 quarters.",
+      "source": "Ticketmaster / TKO Group Holdings Event Listings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Spotify partners with Live Nation on a multi-year 'Reserved by Spotify' initiative integrated with Ticketmaster to allocate presale tickets to top streaming fans.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Spotify expands 'Reserved by Spotify' internationally across major Live Nation tours, then Ticketmaster's direct-to-fan primary conversion rate will improve within 2 quarters.",
+      "source": "Music Business Worldwide / Spotify & Live Nation Partnership (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Ticketmaster integrates with Apple Wallet for interactive event passes and with Apple Music and Shazam to surface local concert dates and direct ticket purchase links.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple restricts third-party ticketing deep links inside Apple Music and Shazam, then Ticketmaster's organic mobile referral traffic will decline within 1 quarter.",
+      "source": "Ticketmaster / Apple Ecosystem Integration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard holds a multi-year Live Nation partnership spanning 19 markets across Europe and Asia, offering Priceless presale tickets and VIP concert experiences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If international concert attendance growth at Live Nation slows sharply in Europe and Asia, then Mastercard's Priceless Music sponsorship ROI and renewal value will decline within 2 quarters.",
+      "source": "Mastercard / Live Nation International Partnership (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Cisco is an official Live Nation partner providing Connected Stadium Wi-Fi and high-capacity venue networking infrastructure for mobile ticketing and onsite commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Live Nation accelerates new owned-and-operated venue construction, then Cisco's enterprise stadium networking hardware orders from LYV will increase within 2 quarters.",
+      "source": "Live Nation for Brands / Cisco Connected Stadium Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Ticketmaster relies on Akamai edge security and Bot Manager alongside virtual waiting rooms to defend high-demand concert on-sales against automated scalper bots.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If a major bot-mitigation failure occurs during a tier-one Ticketmaster on-sale, then LYV will face heightened regulatory scrutiny and increased cybersecurity spending within 1 quarter.",
+      "source": "Akamai / Queue-it Hype Event Protection & Ticketing Security Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Ticketmaster utilized a third-party cloud database environment hosted on Snowflake that was compromised in a 2024 data breach, driving ongoing MDL litigation through 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If MDL No. 3126 rulings impose substantial monetary damages or strict vendor-security mandates on LYV, then LYV's legal reserves and IT compliance expenses will rise within 2 quarters.",
+      "source": "MDL No. 3126 Litigation Updates & CFO Dive / The Record (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEP",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "PepsiCo holds major beverage sponsorship and pouring-rights agreements across over 110 Live Nation amphitheaters and venues.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Live Nation's North American amphitheater attendance falls 10% year-over-year, then PepsiCo's onsite beverage volume and sponsorship activation value at LYV venues will decline within 1 quarter.",
+      "source": "Live Nation for Brands / PepsiCo Venue Partnership Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "The Coca-Cola Company participates as a brand sponsor and beverage partner across select Live Nation music festivals and live events.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Coca-Cola reallocates experiential festival marketing budgets away from live music toward broadcast sports, then LYV's festival sponsorship revenue growth will slow within 2 quarters.",
+      "source": "Live Nation for Brands Partner Portfolio",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber collaborates with Live Nation on venue mobility integrations including Uber Shuttle bus service and Uber Eats pickup at select concert amphitheaters.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Uber Shuttle expands to more than half of Live Nation's major U.S. amphitheaters, then LYV's per-fan onsite arrival and concession dwell time will increase within 2 quarters.",
+      "source": "TechCrunch / Uber Shuttle Concert Venue Rollout (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STUB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "StubHub (NYSE: STUB, IPO Sept 2025) competes directly with Ticketmaster in the secondary ticket resale market and increasingly for primary distribution partnerships.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If antitrust remedies restrict Ticketmaster's exclusive venue contracts and force open distribution, then StubHub's U.S. gross merchandise sales share will rise within 4 quarters.",
+      "source": "Live Nation Form 10-K & StubHub IPO Prospectus (Sept 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SEAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vivid Seats (NASDAQ: SEAT) operates a major secondary ticket marketplace competing directly against Ticketmaster's resale exchange for live event listings and buyer traffic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ticketmaster caps resale fees or expands exclusive fan-to-fan face-value exchanges, then Vivid Seats' marketplace take rate and order volume will compress within 2 quarters.",
+      "source": "Live Nation Form 10-K (FY2025, filed Feb 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Live Nation's FY2025 Form 10-K (filed Feb 2026, $25.2B total revenue) discloses no single customer or venue landlord accounting for >=10% of consolidated revenue. Concerts (~83% of revenue, 159M fans in 2025) and Ticketing (~11,500 B2B clients, $26B concert fee-bearing GTV) are highly fragmented across global artists, sports teams, and venues, while Sponsorship & Advertising spans over 1,500 brand partners.",
+  "key_risks": [
+    "Antitrust remedies risk: Following the March 2026 DOJ settlement (pending Tunney Act review) and the April 15, 2026 federal jury verdict finding LYV liable on all antitrust counts pursued by 34 state AGs, structural remedies or forced divestiture of Ticketmaster could sever LYV's promotion-ticketing flywheel.",
+    "Contractual exclusivity limits: Proposed 4-year caps on exclusive venue ticketing contracts and 15% primary service fee caps at LYV-owned amphitheaters threaten Ticketing margins and enable rivals like STUB, SEAT, SeatGeek, and AXS to gain share.",
+    "Cybersecurity and litigation overhang: Ongoing multidistrict litigation (MDL No. 3126) stemming from the 2024 Snowflake-hosted Ticketmaster data breach creates potential settlement liabilities and higher compliance costs.",
+    "Artist and consumer concentration sensitivity: Heavy reliance on top-tier stadium tours and discretionary consumer spending, with Q2-Q3 outdoor amphitheater and festival seasonality driving outsized earnings exposure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:26:00",
+    "seconds": 56
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "ticker": "FIS",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GPN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "FIS closed a $13.5B acquisition of Global Payments' Issuer Solutions (TSYS) business and sold its remaining 45% Worldpay stake to GPN in January 2026, supported by Transition Services Agreements.",
+      "revenue_exposure": "unknown (asset swap and TSA; Issuer Solutions adds recurring issuing revenue to FIS)",
+      "strength": "critical",
+      "hypothesis": "If FIS experiences integration delays or client attrition in Total Issuing Solutions (ex-TSYS) or disputes under its Worldpay/GPN TSAs, then FIS's projected 2026-2027 Banking and Issuing recurring revenue growth and margin expansion will miss consensus within 2-4 quarters.",
+      "source": "FIS & Global Payments Form 8-K / Press Releases (Apr 17, 2025 and Jan 9-12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GPN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global Payments competes with FIS across payment processing, card issuing ecosystems, and software-driven financial services following their 2026 portfolio realignment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Global Payments bundles Worldpay merchant acquiring with bank partnerships to win integrated payment mandates, then FIS's non-issuing payment growth will face pricing pressure within 4 quarters.",
+      "source": "FIS Form 10-K FY2025 (filed Feb 24, 2026); Global Payments 2026 disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv is FIS's primary direct rival in North American core banking software, digital banking, and issuer/payment processing (including Fiserv's Finxact cloud core and Clover ecosystem).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fiserv accelerates bank migrations onto its cloud-native Finxact core at higher win rates, then FIS's Banking Solutions recurring ACV growth will decelerate within 3-4 quarters.",
+      "source": "FIS Form 10-K FY2025 (filed Feb 24, 2026); industry competitive benchmarks 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FIS partners with Visa to deliver turnkey digital payment, fraud-reduction, and AI-driven agentic commerce (KYA) capabilities to regional banks and card issuers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa expands its Agentic Ready and value-added issuing services through FIS Total Issuing Solutions, then FIS's transaction and fraud-management attachment rates will increase within 2-4 quarters.",
+      "source": "FIS Press Release (June 2025); Visa & FIS Agentic Commerce announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FIS collaborates with Mastercard on global card-issuing rails, fraud security standards, and AI-driven agentic commerce infrastructure for bank issuers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard's multi-token and agentic commerce standards gain broad issuer adoption via FIS Total Issuing Solutions, then FIS's international issuing transaction volumes will grow faster than legacy debit processing within 3-4 quarters.",
+      "source": "FIS & Mastercard Agentic Commerce / Issuing ecosystem disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "FIS runs major SaaS platforms—including Enterprise Risk Suite and FIS Total Issuing PRIME Cloud—and Managed Cloud Services on Amazon Web Services (AWS).",
+      "revenue_exposure": "<1% of AMZN AWS revenue (estimated)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional outage or raises enterprise cloud compute pricing, then FIS's cloud-hosted Capital Markets and Total Issuing gross margins or SLA compliance will be negatively impacted within 1-2 quarters.",
+      "source": "FIS Managed Cloud Services & Enterprise Risk Suite on AWS disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "FIS integrates Microsoft Azure as a core hyperscaler pillar within its Managed Cloud Services to migrate and host bank workloads.",
+      "revenue_exposure": "<1% of MSFT Intelligent Cloud revenue (estimated)",
+      "strength": "strong",
+      "hypothesis": "If tier-1 and regional banks accelerate core workload migrations to Microsoft Azure via FIS Managed Cloud Services, then FIS's cloud subscription revenue mix will rise while on-premise license revenue declines within 2-4 quarters.",
+      "source": "FIS Managed Cloud Services documentation (2025-2026); Q3 2026 Earnings Call (Nov 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "FIS supports Google Cloud Platform (GCP) within its multi-cloud Managed Cloud Services framework for regulated financial institutions.",
+      "revenue_exposure": "<1% of GOOGL Google Cloud revenue (estimated)",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud wins major tier-1 bank core modernization mandates in partnership with FIS, then FIS's cloud-based Banking Solutions implementation backlog will expand within 3-4 quarters.",
+      "source": "FIS Managed Cloud Services documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "FIS uses Snowflake as a foundational cloud data platform for its Investment Data Platform and Compliance Suite to power regulatory reporting and near-real-time data sharing.",
+      "revenue_exposure": "<1% of SNOW product revenue (estimated)",
+      "strength": "moderate",
+      "hypothesis": "If FIS expands Snowflake-backed compliance and investment data workloads across its newly acquired Total Issuing client base, then FIS's third-party cloud data costs and Capital Markets SaaS adoption will rise together within 2-4 quarters.",
+      "source": "Snowflake & FIS customer case disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Accenture serves as a key systems-integration and modernization partner for FIS platforms, including the June 2026 Mutual of America Retirement Platform collaboration and ISO 20022/OPF deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Accenture's financial services consulting bookings slow due to bank IT budget freezes, then FIS's non-recurring professional services and new-logo core conversion timelines will lengthen within 2-3 quarters.",
+      "source": "Mutual of America / Accenture / FIS Press Release (June 2026); FIS OPF disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Barclays US Consumer Bank signed a multi-year extension in April 2026 to run its $25B+ U.S. retail deposit platform on the cloud-ready FIS Profile core banking system.",
+      "revenue_exposure": "<2% of FIS revenue (no single customer exceeds ~1-2% per 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Barclays US Consumer Bank grows its digital retail deposit accounts and co-branded cardmember balances on FIS Profile, then FIS's Banking Solutions recurring account-based fees will rise within 2-4 quarters.",
+      "source": "FIS & Barclays Press Release (April 2026); FIS Form 10-K FY2025",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Capital One relies on FIS third-party processing infrastructure and legacy TSYS/Total Issuing credit processing architectures.",
+      "revenue_exposure": "<2% of FIS revenue (no single customer exceeds ~1-2% per 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Capital One migrates legacy third-party card or banking processing volumes in-house following its Discover integration, then FIS's Total Issuing Solutions recurring revenue growth will face a headwind within 4-6 quarters.",
+      "source": "Fortune / FDIC / industry reporting on Capital One FIS outage (Jan 2025) & TSYS heritage",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "J.P. Morgan Payments maintains direct API integrations with FIS Treasury and Risk Manager to streamline corporate liquidity and cash visibility for mutual enterprise clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If J.P. Morgan Payments expands real-time treasury API connectivity with FIS Treasury and Risk Manager, then FIS's Capital Market Solutions corporate treasury win rates will improve within 2-4 quarters.",
+      "source": "J.P. Morgan Payments & FIS Treasury integration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Bank of America interfaces with FIS for specialized card-issuer processing, risk/fraud management, and legacy lending/title workflows.",
+      "revenue_exposure": "<2% of FIS revenue (no single customer exceeds ~1-2% per 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America consolidates additional commercial or consumer card portfolios onto FIS Total Issuing Solutions, then FIS's transaction-based issuing revenue will increase within 3-4 quarters.",
+      "source": "Fitch Ratings / Payments Dive / FIS large-bank strategy reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WFC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Wells Fargo utilizes FIS technology for specialized card-issuer processing, risk/fraud management, and backend banking/lending integrations.",
+      "revenue_exposure": "<2% of FIS revenue (no single customer exceeds ~1-2% per 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Wells Fargo accelerates technology modernization and card portfolio expansion post-asset-cap removal using third-party issuer rails, then FIS's large-bank issuer and risk software bookings will benefit within 3-4 quarters.",
+      "source": "Fitch Ratings / Payments Dive / FIS large-bank strategy reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FIS partnered with Ericsson in September 2026 to combine FIS payments and issuing technology with the Ericsson Fintech Platform for wallet-led financial services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If telecom-led mobile wallet launches using the Ericsson-FIS stack gain traction in emerging markets, then FIS's international issuing and payment processing volumes will accelerate within 4-6 quarters.",
+      "source": "FIS Press Release (September 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle Financial Services (FLEXCUBE / Oracle Banking) competes directly with FIS in core banking and capital markets software, while mutual bank clients also run Oracle databases under FIS apps.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle wins tier-1 global core banking replacement deals with its cloud-native Oracle Banking suite, then FIS's international Banking Solutions pipeline conversion will slow within 3-4 quarters.",
+      "source": "Gartner / Everest Group Core Banking benchmarks & Oracle disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock's Aladdin platform competes with FIS Capital Market Solutions' investment management and risk software among institutional asset managers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional asset managers consolidate onto BlackRock Aladdin for end-to-end portfolio and risk management, then FIS Capital Market Solutions' recurring software growth will remain capped in the low-single-digit range within 4 quarters.",
+      "source": "FIS Q3 2026 Earnings Call (Nov 4, 2026); Capital Markets competitive landscape",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "State Street (via Charles River Development) competes with FIS Capital Market Solutions in front-to-back investment, wealth, and asset-servicing software.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If State Street's Charles River platform captures incremental institutional buy-side front-office mandates, then FIS's Capital Market Solutions SaaS seat expansion will face competitive headwinds within 3-4 quarters.",
+      "source": "Capital Markets & Wealth Management competitive landscape reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes indirectly in digital wallet, checkout, and next-gen stablecoin/P2P money movement rails where FIS supplies bank-grade Money Movement Hub infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PayPal's PYUSD and branded checkout wallets capture higher shares of consumer bank-funded transactions, then traditional debit/card issuing volumes processed by FIS could face modest disintermediation within 4-6 quarters.",
+      "source": "Payment ecosystem & Visa/Mastercard/PayPal disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JKHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Jack Henry & Associates (outside tracked list) is FIS's primary U.S. competitor in community bank and credit union core processing (SilverLake, Symitar).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Jack Henry continues winning U.S. community and regional bank core takeaways on cloud-modernized platforms, then FIS's Banking Solutions client retention in sub-$10B institutions will face margin/pricing pressure within 3-4 quarters.",
+      "source": "Kansas City Fed / FIS Form 10-K FY2025 / industry competitive reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Circle Internet Group (NYSE: CRCL, outside tracked list) partnered with FIS in July 2025 to enable financial institutions to transact in regulated USDC stablecoins via FIS's Money Movement Hub.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. banks adopt regulated USDC settlement through FIS Money Movement Hub following 2025-2026 regulatory clarity, then FIS's non-card payment movement transaction fees will increase within 3-4 quarters.",
+      "source": "FIS Press Release (July 2025); Circle IPO/NYSE: CRCL filings (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SS&C Technologies (outside tracked list) competes directly with FIS Capital Market Solutions in fund administration, wealth, and institutional asset-management software.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SS&C wins major private-market and asset-servicing software mandates over FIS's cloud-transitioning Capital Markets suite, then FIS Capital Markets recurring ACV growth will underperform peers within 2-4 quarters.",
+      "source": "Gartner / GlobalData Capital Markets software benchmarks (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Broadridge Financial Solutions (outside tracked list) competes with FIS Capital Market Solutions in wealth management, post-trade securities processing, and capital markets technology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadridge expands its wealth and post-trade SaaS footprint among tier-1 broker-dealers, then FIS's Capital Markets renewal and cross-sell rates will face heightened competition within 3-4 quarters.",
+      "source": "Capital Markets & Wealth Tech competitive reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NCNO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "nCino (outside tracked list) competes with FIS in cloud-based commercial banking and digital lending workflows while also integrating atop legacy bank cores.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If regional banks prioritize standalone cloud-native commercial lending deployments like nCino over bundled FIS core/lending modules, then FIS's Banking Solutions module attach rates will soften within 3-4 quarters.",
+      "source": "Future Market Insights / Core Banking & Lending competitive reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per FIS's Form 10-K for FY2025 (filed Feb 24, 2026), FIS serves over 14,000 financial institutions and corporate clients globally and discloses that no single customer accounts for a material concentration of consolidated revenue (historically ~1-2% or less per customer, well below the 10% SEC reporting threshold).",
+  "key_risks": [
+    "Integration and synergy execution risk from the $13.5B ($12B net) acquisition of Global Payments' Issuer Solutions (TSYS / FIS Total Issuing Solutions) closed in January 2026, alongside Transition Services Agreement (TSA) execution with Global Payments/Worldpay.",
+    "Client-directed implementation and core conversion delays as major financial institutions reprioritize budgets toward cyber-resiliency (highlighted in Q3 2026 earnings) and shift from upfront on-premise licenses to ratable cloud SaaS subscriptions.",
+    "Cybersecurity, data breach, and third-party supply-chain/cloud outage risks across hyperscaler (AWS, Azure, GCP) and data-center dependencies, underscored by high-profile processing outages affecting major bank clients.",
+    "Intense competition from legacy core rivals (Fiserv, Jack Henry), cloud-native fintech cores (Finxact, Temenos, Thought Machine), and Capital Markets software peers (SS&C, Broadridge, BlackRock Aladdin).",
+    "Bank M&A and consolidation among large and regional financial institutions, which can trigger contract renegotiations or platform migrations if acquiring banks standardize on a competing core or in-house issuing stack."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:26:17",
+    "seconds": 65
+  }
+}

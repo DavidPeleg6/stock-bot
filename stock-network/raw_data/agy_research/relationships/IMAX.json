@@ -1,0 +1,194 @@
+{
+  "ticker": "IMAX",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "AMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "IMAX leases and sells proprietary IMAX with Laser projection systems and shares box-office revenue across more than 180 AMC locations in the U.S. and Europe, making AMC its largest North American exhibitor partner.",
+      "revenue_exposure": "unknown (below 10% standalone disclosure threshold in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If AMC accelerates theater closures or experiences renewed liquidity distress, then IMAX's North American box-office revenue and system installation backlog will decline within 2 quarters.",
+      "source": "IMAX Corporation FY2025 Form 10-K (filed Feb 25, 2026) and AMC/IMAX CinemaCon Press Release (Apr 1, 2025, https://www.imax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "IMAX supplies IMAX with Laser and 70mm film projection systems to Cinemark across the U.S. and South America under a multi-location expansion and upgrade agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cinemark delays capital expenditures on its South American and U.S. auditorium upgrades, then IMAX's system sales and installation revenue will slow within 2 quarters.",
+      "source": "IMAX and Cinemark 17-Location Expansion Press Release (Oct 2025, https://www.imax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cinemark operates its proprietary in-house Cinemark XD premium large-format screens, competing directly with IMAX for exhibitor floor space, blockbuster screen allocation, and consumer ticket upgrades.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cinemark expands Cinemark XD screen share on non-IMAX-exclusive tentpoles, then IMAX's per-screen box-office indexing at Cinemark circuits will compress within 1 quarter.",
+      "source": "IMAX Corporation FY2025 Form 10-K (filed Feb 25, 2026) and Cinemark PLF disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Disney partners with IMAX to remaster and release marquee tentpoles (Marvel, Avatar, Star Wars) in IMAX formats, license IMAX Enhanced titles on Disney+, and distribute select live ESPN sports broadcasts to IMAX theaters.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Disney shifts or delays a major tentpole release (such as an Avatar or Marvel film) out of a fiscal year, then IMAX's Content Solutions and global box-office revenue will miss consensus estimates within 1 quarter.",
+      "source": "IMAX Corporation FY2025 Form 10-K (filed Feb 25, 2026) and IMAX Investor/Press Disclosures (2025-2026, https://www.imax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Comcast's Universal Pictures partners with IMAX for DMR remastering and Filmed for IMAX theatrical releases, including major eventized blockbusters such as Christopher Nolan's The Odyssey.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Universal reduces its annual Filmed for IMAX tentpole slate, then IMAX's summer and holiday domestic box-office share will decline within 2 quarters.",
+      "source": "IMAX Corporation FY2025 Form 10-K (filed Feb 25, 2026) and IMAX Press Releases (2025-2026, https://www.imax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Sony Pictures Entertainment partners with IMAX on Filmed for IMAX theatrical releases and IMAX Enhanced home streaming, while Sony's VENICE 2 is an IMAX-certified digital cinema camera used across major productions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony Pictures curtails its theatrical slate or shifts major titles direct-to-streaming without an IMAX window, then IMAX's Content Solutions revenue will decrease within 2 quarters.",
+      "source": "Xperi/Sony Pictures IMAX Enhanced Press Release (2025, Business Wire) and Sony Cinematography Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Netflix partners with IMAX for limited exclusive theatrical windows (typically two weeks) on select prestige tentpoles such as Frankenstein to build award eligibility and event awareness.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix reverses its selective theatrical strategy and reverts to zero theatrical windows, then IMAX will lose incremental off-peak box-office fill within 2 quarters.",
+      "source": "IMAX FY2025 Form 10-K (filed Feb 25, 2026) and TradingView/Industry Reporting (May 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Amazon MGM Studios partners with IMAX to release major theatrical tentpoles such as Project Hail Mary across the global IMAX network prior to streaming windows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon MGM Studios scales back its theatrical distribution commitments in favor of Prime Video exclusives, then IMAX's non-legacy-studio content pipeline will shrink within 2 quarters.",
+      "source": "IMAX Press Releases (2025-2026, https://www.imax.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Apple partners with IMAX on theatrical releases for select Apple TV+ prestige films and has explored deeper format alignment with Apple hardware such as Apple Vision Pro.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple reduces Apple TV+ theatrical budgets or exits wide theatrical releases, then IMAX's incremental streaming-studio box-office revenue will decline within 2 quarters.",
+      "source": "Investing.com / Media Reports on IMAX-Apple Partnerships & Strategic Interest (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Texas Instruments is the sole-source manufacturer of Digital Micromirror Device (DMD) DLP cinema chips that serve as the core optical semiconductor component inside digital cinema projection systems.",
+      "revenue_exposure": "unknown (negligible share of TXN revenue)",
+      "strength": "strong",
+      "hypothesis": "If Texas Instruments experiences a fabrication disruption or discontinues cinema-grade DLP DMD chips, then IMAX's projector manufacturing and system rollout schedule will face delays within 2 quarters.",
+      "source": "IMAX Corporation SEC Filings and Digital Cinema DLP Industry Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dolby Laboratories' Dolby Cinema competes directly with IMAX as a branded third-party premium large-format (PLF) technology licensor across major exhibitors like AMC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dolby Cinema accelerates new auditorium signings at AMC or international circuits faster than IMAX with Laser, then IMAX's share of North American PLF box office will erode within 4 quarters.",
+      "source": "IMAX Corporation FY2025 Form 10-K (filed Feb 25, 2026) and PLF Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCNAY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Barco N.V. (expansion candidate, OTC ADR) co-developed and supplies key custom optical and laser projection subsystems for IMAX's proprietary IMAX with Laser systems.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Barco encounters supply-chain bottlenecks or terminates its co-development/manufacturing agreement with IMAX, then IMAX's laser system installation pace will stall within 2 quarters.",
+      "source": "IMAX Corporation SEC Filings and Barco/IMAX Laser Co-Development Disclosures (https://www.imax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WBD",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Warner Bros. Discovery (expansion candidate) is a core studio partner releasing major Filmed for IMAX tentpoles including Dune: Part Three, Superman, and The Bride!.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Warner Bros. Discovery experiences production delays or reduces tentpole output due to debt or restructuring constraints, then IMAX's global box-office revenue will fall within 2 quarters.",
+      "source": "IMAX Slate Disclosures & Industry Reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PSKY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Paramount Skydance (expansion candidate) partners with IMAX on Filmed for IMAX action franchises such as Mission: Impossible – The Final Reckoning and an expanded 15-film annual theatrical slate.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Paramount Skydance fails to reach its 15-film annual theatrical output target, then IMAX will see fewer mid-year tentpole releases within 3 quarters.",
+      "source": "TheWrap & Industry Slate Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XPER",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Xperi Inc. (expansion candidate) co-manages the IMAX Enhanced home entertainment certification and licensing program via its DTS subsidiary across smart TVs, PCs, and streaming platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Xperi loses TV OEM licensees for DTS:X and IMAX Enhanced certification, then IMAX's consumer licensing and brand-extension revenue growth will slow within 3 quarters.",
+      "source": "Xperi/Business Wire IMAX Enhanced Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KODK",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Eastman Kodak (expansion candidate) supplies 65mm motion picture film stock required for IMAX's 15/65mm film cameras and 70mm film prints used on flagship releases like The Odyssey.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Kodak faces 65mm film stock manufacturing shortages, then IMAX 70mm film camera productions and specialty 70mm theatrical engagements will be constrained within 2 quarters.",
+      "source": "Kodak Motion Picture & IMAX 70mm Production Disclosures (2025-2026, https://www.kodak.com)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In IMAX Corporation's FY2025 Form 10-K (filed February 25, 2026), Greater China exhibitor Wanda Film remained IMAX's single largest customer, accounting for approximately 8% of total revenues (down from ~9% in FY2024). Major Western circuits such as AMC Entertainment and Cineworld (Regal) remain critical network and box-office partners, though individual concentrations fluctuate near or below the 10% threshold following Wanda's 2021 divestiture of AMC.",
+  "key_risks": [
+    "Exhibitor concentration and credit risk: High dependence on Wanda Film (~8% of FY2025 revenue), AMC, and restructured Cineworld exposes IMAX to regional box-office downturns, theater closures, and receivable collection risk.",
+    "Single/sole-source hardware and component reliance: Proprietary IMAX with Laser projection systems depend on co-developer Barco (BCNAY) and sole-source Texas Instruments (TXN) DLP/DMD cinema chips.",
+    "Studio slate and theatrical window vulnerability: Record 2025-2026 box-office performance relies heavily on a concentrated slate of Hollywood tentpoles from Disney, Warner Bros. Discovery, Universal, and Sony; strikes, delays, or shortened streaming windows directly impact Content Solutions revenue.",
+    "Intensifying PLF competition: Dolby Cinema (DLB) and exhibitor-owned private-label PLFs (such as Cinemark XD and Regal RPX) compete aggressively for prime auditorium conversions and consumer ticket-price premiums."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:20:39",
+    "seconds": 54
+  }
+}

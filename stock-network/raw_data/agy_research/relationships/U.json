@@ -1,0 +1,206 @@
+{
+  "ticker": "U",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Unity relies on Google Cloud as a core third-party cloud infrastructure provider to run its Create Solutions and Grow Solutions platforms and meet customer uptime SLAs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud experiences a prolonged multi-region outage or raises enterprise compute/egress pricing, then Unity's hosting costs will rise and Grow/Create gross margins will compress within 1-2 quarters.",
+      "source": "Unity Software FY2025 Form 10-K (filed Feb 11, 2026) and prior 10-K GCP commitment disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Unity partnered with Google in October 2026 to integrate its AI-native browser game creation tool Unity Spark into Google Playground, alongside reliance on Google Play for Android app distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google expands Google Playground distribution and promotes Unity Spark to non-coding creators, then Unity Create's top-of-funnel active creator count and web-published project volume will increase within 2-4 quarters.",
+      "source": "Unity Spark & Google Playground Partnership Announcement (Oct 7, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Unity uses Amazon Web Services (AWS) as a primary third-party cloud hosting provider to deliver uninterrupted processing and ad-serving infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS raises cloud compute/storage rates or suffers service disruptions, then Unity's cost of revenue will increase or SLA credits will weigh on quarterly operating margins within 1-2 quarters.",
+      "source": "Unity Software FY2025 Form 10-K (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft Azure serves as a core cloud partner for Unity (including Unity Asset Manager on Azure), paired with native Xbox PC Remote Tools integration in Unity 6.5.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft deepens Azure AI and Xbox/Windows developer incentives for Unity 6.5+, then Unity's enterprise Create adoption and cross-platform console/PC build share will expand within 2-4 quarters.",
+      "source": "Unity Software FY2025 Form 10-K (filed Feb 11, 2026); Microsoft Xbox PC Remote Tools / Unity 6.5 announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Unity depends on Apple's App Store, iOS, and visionOS as primary deployment channels, while Apple's App Tracking Transparency (ATT) privacy controls directly constrain Grow's mobile ad targeting.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Apple tightens iOS cross-app tracking restrictions or alters App Store fee/SDK policies, then Unity Grow's ad-network ROAS and Vector monetization growth will decelerate within 1-2 quarters.",
+      "source": "Unity Software FY2025 Form 10-K Risk Factors (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "APP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Unity's Vector AI-driven ad engine and Grow Solutions compete directly with AppLovin's AXON engine and MAX mediation platform for mobile user-acquisition and in-app monetization spend.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AppLovin's AXON maintains superior ROAS in hybrid-monetization mobile games or expands share via MAX mediation lock-in, then Unity Vector's sequential revenue growth will decelerate within 1-2 quarters.",
+      "source": "Unity Q3 2026 Earnings Release & Call (Nov 2026); industry ad-tech analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "In April 2026, Unity and Meta signed an extended multi-year platform support agreement cementing Unity as the primary engine for Meta Quest VR/MR games with integrated Meta SDKs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta accelerates standalone Quest hardware shipments and developer funding under the 2026 multi-year pact, then Unity's XR/spatial Create seat licenses and ecosystem stickiness will increase within 2-4 quarters.",
+      "source": "Unity & Meta Extended Multi-Year VR Partnership Announcement (Apr 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "In July 2026, Unity and Netflix launched a deepened partnership providing a dedicated Unity engine build optimized for Netflix Games across mobile and TV cloud streaming.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Netflix scales its TV cloud-gaming catalog using the dedicated Unity build, then Unity's Create licensing and enterprise platform revenue from streaming-game studios will rise within 2-4 quarters.",
+      "source": "Unity & Netflix Games Partnership Announcement (Jul 2026); Unity Q2/Q3 2026 Earnings Calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Unity collaborates with NVIDIA on OpenUSD standards (AOUSD) and the Unity USD Toolkit, enabling live scene synchronization between Unity Runtime and NVIDIA Isaac Sim for robotics and industrial digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of NVIDIA Isaac Sim for physical AI and factory simulation accelerates, then Unity Industry's non-gaming digital-twin seat deployments will grow within 2-4 quarters.",
+      "source": "Unity USD Toolkit / NVIDIA Isaac Sim documentation & AOUSD announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Tencent is a major gaming customer, cloud infrastructure provider, and strategic investor in the Unity China joint venture, though Unity reportedly explored strategic options including a sale of Unity China in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Unity divests or restructures its Unity China joint venture with Tencent and local investors, then Unity's consolidated Greater China revenue will decline while potential 2027 JV redemption liabilities are removed within 2-4 quarters.",
+      "source": "Unity Software FY2025 Form 10-K (filed Feb 11, 2026); Unity China strategic review reports (early 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NTDOY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Unity provides official engine support and rendering/multiplayer optimizations in Unity 6 for developers targeting the Nintendo Switch 2 console.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nintendo Switch 2 unit sales and third-party software attach rates outperform expectations, then Unity Create Pro/Enterprise seat renewals among console studios will increase within 2-4 quarters.",
+      "source": "Unity Switch 2 Support Announcement (Apr 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Unity maintains official PlayStation (PS5) engine deployment support and cross-industry gaming initiatives with Sony Interactive Entertainment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sony increases third-party indie and mid-market game publishing on PS5, then Unity's multi-platform console Create licensing demand will remain supported within 2-4 quarters.",
+      "source": "Unity cross-platform PS5/Switch 2 ecosystem disclosures & Safer Gaming Initiative (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Selected in February 2025, Toyota's Digital Software Development Center uses Unity's real-time 3D software to develop next-generation in-car Human-Machine Interface (HMI) cockpits and infotainment GUIs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota expands Unity-based HMI deployment across additional global vehicle platforms, then Unity Industry's automotive recurring subscription revenue will grow within 3-6 quarters.",
+      "source": "Unity & Toyota Motor Corporation HMI Partnership Announcement (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MBGYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Mercedes-Benz uses Unity's real-time 3D engine to power infotainment displays, MBUX Surround Navigation, and digital cockpit interfaces in its MB.OS vehicle architecture.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mercedes-Benz ramps production volume of MB.OS-equipped vehicles (such as CLA and GLC models), then Unity Industry's automotive runtime and seat licensing revenue will expand within 2-4 quarters.",
+      "source": "Unity Industry Summit showcases & MB.OS disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RBLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roblox increasingly competes with Unity for game creators as Roblox introduces generative AI workflows and higher-fidelity engine tools that overlap with Unity's indie and mobile developer base.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Roblox's studio creator payouts and AI-assisted engine adoption draw professional mobile developers away from standalone app stores, then Unity Create's indie seat growth will face headwinds within 3-6 quarters.",
+      "source": "Industry competitive analyses of Unity vs. Roblox (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTWO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Take-Two Interactive's mobile division Zynga has utilized Unity's game development tools and rewarded-video ad monetization solutions across its mobile title portfolio.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Take-Two increases mobile user-acquisition and ad-monetization spend across Zynga's live-service titles, then Unity Vector's Grow Solutions revenue will benefit within 1-2 quarters.",
+      "source": "Unity & Zynga monetization case studies / Take-Two mobile disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BABA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Alibaba Group holds a minority strategic investment stake in the Unity China joint venture alongside Tencent and ByteDance.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Unity executes a divestment or restructuring of Unity China, then Alibaba's minority equity stake in the regional JV will be repriced or bought out within 2-4 quarters.",
+      "source": "Unity China JV investment & 2026 strategic review reports",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Feb 11, 2026), Unity Software reported $1,849.6M in total revenue ($621.4M Create Solutions; $1,228.2M Grow Solutions) with no single customer accounting for 10% or more of consolidated revenue, supported by a diversified base of over 1,300 customers generating >$100K in annual revenue.",
+  "key_risks": [
+    "Heavy operational reliance on third-party cloud infrastructure providers (Google Cloud, AWS, Microsoft Azure, Tencent) to maintain Grow and Create uptime SLAs.",
+    "Sensitivity to mobile OS platform policy, fee, and privacy changes (notably Apple App Store / ATT and Google Play rules) affecting Vector ad targeting and developer monetization.",
+    "Intense ad-tech competition from AppLovin (AXON / MAX), Google, and Meta for mobile user-acquisition and mediation budgets.",
+    "Strategic and financial uncertainty around the Unity China joint venture, including potential divestment execution and 2027 investor share-redemption obligations.",
+    "Competitive pressure in real-time 3D creation from Unreal Engine, Godot, and UGC ecosystems like Roblox moving upstream into professional developer tools."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:27:08",
+    "seconds": 67
+  }
+}

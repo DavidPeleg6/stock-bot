@@ -3915,5 +3915,883 @@
       ],
       "score": 0.7941
     }
+  },
+  {
+    "ticker": "LITE",
+    "counterparty": "TSEM",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both supply critical optical and silicon photonics technologies to NVIDIA for its 1.6T AI data center networking infrastructure (Lumentum via a $2B NVIDIA strategic investment and multiyear laser purchase commitments; Tower Semiconductor via its 1.6T SiPho foundry partnership with NVIDIA).",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA delays or cuts orders for 1.6T Spectrum-X silicon photonics optical interconnects, then both Lumentum and Tower Semiconductor will report lower optical/SiPho revenue growth within 1-2 quarters.",
+    "source": "NVIDIA press release on Lumentum investment (March 2026, https://www.nvidia.com) and Tower Semiconductor press release on NVIDIA 1.6T SiPho partnership (February 2026, https://www.towersemi.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.515,
+      "excess_corr_3m": 0.46,
+      "lead_lag": {
+        "leader": "TSEM",
+        "lag": 5,
+        "r": -0.1746
+      },
+      "shared_counterparties": [
+        "AVGO",
+        "COHR",
+        "KEYS",
+        "MRVL",
+        "NVDA",
+        "SMTC"
+      ],
+      "score": 0.8147
+    }
+  },
+  {
+    "ticker": "EADSY",
+    "counterparty": "BCS",
+    "direction": "buys_from",
+    "type": "other",
+    "what": "Barclays Bank Ireland PLC serves as Arranger and Permanent Dealer for Airbus SE's €12 billion Euro Medium Term Note (EMTN) debt issuance programme, alongside co-investments in clean-aviation supplier ZeroAvia.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Airbus substantially increases debt issuance or restructures its €12B EMTN programme, then Barclays' European debt capital markets fee share from aerospace clients will rise within 1-2 quarters.",
+    "source": "Airbus SE €12B EMTN Debt Issuance Programme Base Prospectus (July 31, 2025, updated 2026), airbus.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.445,
+      "excess_corr_3m": 0.527,
+      "lead_lag": {
+        "leader": "EADSY",
+        "lag": 1,
+        "r": -0.1522
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "GTLB",
+        "MSFT"
+      ],
+      "score": 0.8024
+    }
+  },
+  {
+    "ticker": "BOX",
+    "counterparty": "WK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Workiva offers a native pre-built Box connector in Workiva Chains/Wdata enabling bi-directional file and metadata workflows between Box cloud storage and Workiva reporting, and Box also uses Workiva internally for SEC reporting.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise adoption of Workiva's connected reporting and ESG workflows accelerates, then joint Box-Workiva connector deployments will increase within 2-4 quarters.",
+    "source": "Workiva Support & Marketplace Box Connector documentation (2025-2026), workiva.com; Box Careers SEC reporting disclosures, box.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.658,
+      "excess_corr_3m": 0.47,
+      "lead_lag": {
+        "leader": "BOX",
+        "lag": 1,
+        "r": 0.1516
+      },
+      "shared_counterparties": [
+        "CRM",
+        "WDAY"
+      ],
+      "score": 0.8002
+    }
+  },
+  {
+    "ticker": "CTSH",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cognizant is a premier global systems integrator partner for UiPath with 4,200+ certified resources and 175+ joint enterprise customers, earning the UiPath Agentic Automation Fast Track badge and 2026 BFSI Partner of the Year award.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Cognizant expands enterprise agentic automation and UiPath Maestro deployments in BFSI and SAP S/4HANA migrations, then UiPath's partner-sourced enterprise ARR will grow within 2-4 quarters.",
+    "source": "UiPath FUSION 2026 Partner Awards & Cognizant Alliance Page (2025-2026), uipath.com and cognizant.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.523,
+      "excess_corr_3m": 0.449,
+      "lead_lag": {
+        "leader": "PATH",
+        "lag": 1,
+        "r": 0.1484
+      },
+      "shared_counterparties": [
+        "APPN",
+        "CRM",
+        "G",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "OTEX",
+        "PEGA",
+        "WDAY"
+      ],
+      "score": 0.7999
+    }
+  },
+  {
+    "ticker": "FN",
+    "counterparty": "VIAV",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both Fabrinet (optical manufacturing) and Viavi Solutions (optical test and measurement) sell to major networking OEMs Cisco Systems, Nokia, and Ciena.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Cisco Systems or Nokia reduces optical networking and data-center interconnect orders by >10%, then both Fabrinet optical communications revenue and Viavi NSE test equipment demand will decelerate within 1-2 quarters.",
+    "source": "Fabrinet FY2026 Form 10-K (Aug 18, 2026) and Viavi Solutions FY2025/FY2026 Form 10-K, https://www.sec.gov",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.576,
+      "excess_corr_3m": 0.534,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CIEN",
+        "COHR",
+        "CSCO",
+        "NOK"
+      ],
+      "score": 0.7949
+    }
+  },
+  {
+    "ticker": "EPAM",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "EPAM Systems is an official Appian consulting and implementation partner, deploying Appian's low-code and AI process automation platform for enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Appian's enterprise cloud subscription bookings accelerate by >15% YoY in a quarter, then EPAM's Intelligent Automation / Appian practice hiring and implementation billings will expand within 2 quarters.",
+    "source": "EPAM Systems and Appian Partner Ecosystem Pages (epam.com, appian.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.5,
+      "excess_corr_3m": 0.603,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CTSH",
+        "DXC",
+        "G",
+        "GLOB",
+        "MSFT",
+        "SAP"
+      ],
+      "score": 0.7915
+    }
+  },
+  {
+    "ticker": "LHX",
+    "counterparty": "FINMY",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both L3Harris and Leonardo are major Tier-1 suppliers to Lockheed Martin on the F-35 Lightning II program (L3Harris supplies avionics, EW, communications, and bomb racks; Leonardo manufactures aerostructures, operates the Cameri FACO facility, and supplies BriteCloud decoys).",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Lockheed Martin cuts F-35 annual delivery guidance by >10% due to Pentagon procurement or TR-3/Block 4 delays, then both L3Harris's Space & Airborne Systems and Leonardo's Aerostructures/Electronics backlog growth will decelerate within 2 quarters.",
+    "source": "L3Harris F-35 Systems (l3harris.com), Leonardo F-35 FACO & BriteCloud (leonardo.com / leonardo.us), Lockheed Martin 10-Year F-35 Framework (lockheedmartin.com, Oct 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.411,
+      "excess_corr_3m": 0.552,
+      "lead_lag": {
+        "leader": "LHX",
+        "lag": 1,
+        "r": 0.1375
+      },
+      "shared_counterparties": [
+        "BA",
+        "BAESY",
+        "GD",
+        "LMT",
+        "RTX",
+        "THLLY"
+      ],
+      "score": 0.7907
+    }
+  },
+  {
+    "ticker": "NOW",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "ServiceNow and UiPath maintain a certified technology partnership with bi-directional integrations (ServiceNow IntegrationHub UiPath Spoke and UiPath Activity for ServiceNow), while also overlapping in enterprise AI agent and RPA orchestration.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If ServiceNow bundles native RPA Hub and AI Agent Studio at zero incremental cost in enterprise renewals, then UiPath net new ARR growth decelerates within 2-4 quarters.",
+    "source": "UiPath & ServiceNow Partner Documentation (2025-2026), https://www.uipath.com / https://www.servicenow.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.627,
+      "excess_corr_3m": 0.47,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "APPN",
+        "ASAN",
+        "CRM",
+        "G",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "OTEX",
+        "PEGA",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.7886
+    }
+  },
+  {
+    "ticker": "LLY",
+    "counterparty": "AMGN",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Eli Lilly (Zepbound/Mounjaro, retatrutide, orforglipron) and Amgen (Phase 3 monthly/infrequent candidate MariTide) compete directly in the global obesity and cardiometabolic therapeutics market.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Amgen's Phase 3 MARITIME trials for MariTide demonstrate non-inferior weight loss with monthly dosing and acceptable GI tolerability, then Eli Lilly's long-term obesity market share estimates compress within 1-2 quarters of readout.",
+    "source": "Amgen MariTide Phase 2 NEJM/ADA Release (2025), https://www.amgen.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.522,
+      "excess_corr_3m": 0.572,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CAH",
+        "CI",
+        "NVO",
+        "PFE"
+      ],
+      "score": 0.787
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "G",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact is an Adobe Platinum Solution Partner implementing Adobe Experience Cloud, Adobe Workfront, and Adobe Firefly/GenStudio content supply chain solutions for enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of Adobe GenStudio and Firefly Services accelerates, then Genpact digital experience and content-supply-chain bookings expand within 2-3 quarters.",
+    "source": "Adobe Partner Directory & Genpact Experience Practice (2025-2026), https://www.adobe.com / https://www.genpact.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.54,
+      "excess_corr_3m": 0.55,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "GLOB",
+        "GOOGL",
+        "PATH",
+        "PEGA",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.7851
+    }
+  },
+  {
+    "ticker": "CGEMY",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Capgemini and DXC Technology compete directly in global IT services, managed infrastructure, cloud migration, application modernization, and business process outsourcing.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If enterprise IT outsourcing budgets tighten in Europe and North America, then Capgemini and DXC experience correlated booking delays and pricing pressure within 1-2 quarters.",
+    "source": "DXC Technology Form 10-K & Capgemini FY2025 Results (2025-2026), https://www.sec.gov / https://www.capgemini.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.495,
+      "excess_corr_3m": 0.593,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G",
+        "NOW",
+        "WIT"
+      ],
+      "score": 0.784
+    }
+  },
+  {
+    "ticker": "FRSH",
+    "counterparty": "MNDY",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Freshworks (Freshservice, Freshsales) and monday.com (monday service, monday CRM) compete directly in mid-market ITSM/ticketing and CRM SaaS.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If monday.com accelerates enterprise adoption of monday service and monday CRM, then Freshworks' net new ARR growth in mid-market ITSM and CRM will face pricing or win-rate headwinds within 2-4 quarters.",
+    "source": "Freshworks FY2025 Form 10-K (SEC, 2026) and monday.com FY2025 Form 20-F (SEC, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.634,
+      "excess_corr_3m": 0.454,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "HUBS",
+        "MSFT",
+        "NOW",
+        "TEAM"
+      ],
+      "score": 0.784
+    }
+  },
+  {
+    "ticker": "FIVN",
+    "counterparty": "FRSH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Five9 is an official telephony technology partner of Freshworks, embedding Five9 CCaaS CTI widgets into Freshdesk, Freshservice, and Freshchat.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Freshworks shifts enterprise Freshdesk deployments toward its native Freshdesk Contact Center rather than third-party telephony extensions, then Five9's co-sell pipeline from Freshworks accounts will soften within 2-4 quarters.",
+    "source": "Five9 Freshdesk Integration documentation and Freshworks Marketplace (five9.com, freshworks.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.61,
+      "excess_corr_3m": 0.472,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "ORCL"
+      ],
+      "score": 0.7809
+    }
+  },
+  {
+    "ticker": "CGEMY",
+    "counterparty": "GIB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Capgemini SE and CGI Inc. are direct global competitors in IT consulting, systems integration, and managed IT services across Europe and North America.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Capgemini wins a higher share of European public-sector and enterprise cloud-transformation renewals, then CGI's European bookings and book-to-bill ratio will face pressure within 2-4 quarters.",
+    "source": "CGI Inc. FY2026 Annual Information Form / Form 40-F (Dec 2026) and Capgemini SE 2025 Universal Registration Document (2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.534,
+      "excess_corr_3m": 0.547,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G",
+        "GOOGL",
+        "INFY"
+      ],
+      "score": 0.7803
+    }
+  },
+  {
+    "ticker": "HUBS",
+    "counterparty": "NICE",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "NICE CXone natively integrates with HubSpot CRM via its CRM Hub and Agent Workspace to synchronize customer records and contact-center interactions.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If NICE deprecates native CXone CRM Hub support for HubSpot, then joint mid-market customer churn or integration switching costs will rise within 2 quarters.",
+    "source": "NICE CXone CRM Hub & HubSpot Integration Documentation (nice.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.512,
+      "excess_corr_3m": 0.563,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT"
+      ],
+      "score": 0.7772
+    }
+  },
+  {
+    "ticker": "SAP",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Veeva CRM and Vault CRM maintain an out-of-the-box integration and data connector with SAP Concur for life sciences field expense and compliance reporting.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Veeva's migration to Vault CRM disrupts native SAP Concur connector compatibility, then joint life sciences customers will delay rollouts or incur remediation costs within 2 quarters.",
+    "source": "Veeva Systems & SAP Concur Integration Documentation (veeva.com, concur.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.594,
+      "excess_corr_3m": 0.479,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "APPN",
+        "CRM",
+        "DASTY",
+        "MSFT",
+        "NVO",
+        "ORCL",
+        "OTEX",
+        "WDAY"
+      ],
+      "score": 0.7767
+    }
+  },
+  {
+    "ticker": "FRSH",
+    "counterparty": "VEEV",
+    "direction": "shared_input",
+    "type": "cloud",
+    "what": "Both Freshworks and Veeva Systems depend on Amazon Web Services (AWS) as a critical third-party cloud infrastructure provider for hosting their SaaS platforms.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If AWS enacts material cloud compute price increases or suffers a prolonged regional outage, then both Freshworks and Veeva will experience gross-margin pressure or SLA credit exposure within 1-2 quarters.",
+    "source": "Freshworks Form 10-K & Veeva Systems Form 10-K (sec.gov); Veeva-AWS Partnership Expansion (veeva.com, 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.673,
+      "excess_corr_3m": 0.393,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "BOX",
+        "CRM",
+        "MSFT",
+        "ORCL"
+      ],
+      "score": 0.7731
+    }
+  },
+  {
+    "ticker": "DOCU",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "DocuSign partners with Veeva Systems to embed 21 CFR Part 11-compliant DocuSign eSignature (Life Sciences Module) into Veeva Vault (QualityDocs, RIM, and Vault CRM) for regulated life sciences workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Veeva Systems replaces third-party eSignature integrations with a native in-house eSignature module across Veeva Vault, then DocuSign's life sciences vertical expansion and regulated-workflow renewal rates will decelerate within 2-4 quarters.",
+    "source": "DocuSign & Veeva official integration documentation (docusign.com / veeva.com, accessed 2026-12-22)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.657,
+      "excess_corr_3m": 0.408,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BOX",
+        "CRM",
+        "MSFT",
+        "WDAY"
+      ],
+      "score": 0.7726
+    }
+  },
+  {
+    "ticker": "FTNT",
+    "counterparty": "S",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "SentinelOne is a validated partner in the Fortinet Fabric-Ready Technology Alliance Program, integrating SentinelOne Singularity endpoint telemetry with FortiGate, FortiSandbox, FortiSOAR, and FortiSIEM for automated threat containment.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Fortinet aggressively bundles FortiEDR at steep discounts to displace best-of-breed endpoint vendors on FortiGate deployments, then SentinelOne's enterprise win rates in Fortinet-anchored accounts will decline within 2-3 quarters.",
+    "source": "Fortinet Fabric-Ready Partner Program & SentinelOne integration documentation (fortinet.com / sentinelone.com, accessed 2026-12-22)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.574,
+      "excess_corr_3m": 0.486,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "AVGO",
+        "CHKP",
+        "CRWD",
+        "CSCO",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NTSK",
+        "OKTA",
+        "PANW",
+        "RPD",
+        "ZS"
+      ],
+      "score": 0.7698
+    }
+  },
+  {
+    "ticker": "SAP",
+    "counterparty": "PATH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "SAP resells UiPath's automation platform globally as an SAP Solution Extension (SAP Build Process Automation, foundation add-on by UiPath) to support S/4HANA Cloud migrations and cross-system orchestration.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If SAP accelerates RISE with SAP S/4HANA Cloud migrations and Solution Extension attach rates, then UiPath's SAP-sourced ARR and net new ACV will increase within 2-4 quarters.",
+    "source": "UiPath / SAP Solution Extension announcement (2024-10-15) and 2025-2026 SAP/UiPath ecosystem disclosures, uipath.com / sap.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.554,
+      "excess_corr_3m": 0.499,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "APPN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "OTEX",
+        "PEGA",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.7665
+    }
+  },
+  {
+    "ticker": "FIVN",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Veeva natively embeds Five9's cloud contact center (CCaaS) softphone interface within Veeva Vault CRM Service Center and Patient CRM for life sciences customer and patient support.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If life sciences enterprises accelerate adoption of Veeva Vault CRM Service Center, then Five9's healthcare and life sciences seat deployments will expand within 2-4 quarters.",
+    "source": "Veeva Vault CRM Service Center documentation, veeva.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.602,
+      "excess_corr_3m": 0.45,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "MSFT",
+        "ORCL"
+      ],
+      "score": 0.766
+    }
+  },
+  {
+    "ticker": "CRWD",
+    "counterparty": "NTCT",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "NetScout's Omnis Cyber Intelligence (NDR) integrates with CrowdStrike Falcon (EDR) to share network threat indicators and automate endpoint quarantine and SOC remediation.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise SOCs expand joint NDR-EDR deployments around CrowdStrike Falcon Next-Gen SIEM, then NetScout's Omnis Cyber Intelligence enterprise attach rate will improve within 2-4 quarters.",
+    "source": "NetScout Omnis Cyber Intelligence and CrowdStrike integration documentation, netscout.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.422,
+      "excess_corr_3m": 0.627,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CSCO",
+        "NOW",
+        "PANW"
+      ],
+      "score": 0.7646
+    }
+  },
+  {
+    "ticker": "DOCU",
+    "counterparty": "APPN",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic technology partnership integrating DocuSign eSignature and Intelligent Agreement Management into Appian's low-code process automation platform via the native DocuSign Connected System.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Appian accelerates enterprise adoption of Appian CLM and process automation workflows, then DocuSign eSignature and IAM attach rates among joint enterprise customers will increase within 2-4 quarters.",
+    "source": "Appian Strategic Technology Partnership Announcement & Connected System Documentation (May 13, 2020), https://www.appian.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.634,
+      "excess_corr_3m": 0.407,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BOX",
+        "CRM",
+        "MSFT",
+        "NOW",
+        "PEGA",
+        "SAP"
+      ],
+      "score": 0.7605
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "PCTY",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both provide cloud Human Capital Management (HCM) and payroll software, competing directly in the upper mid-market and lower enterprise segments as Paylocity pushes upmarket and Workday targets mid-market accounts.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Workday increases mid-market pricing discounts or accelerates downmarket deployment packages, then Paylocity's upmarket win rates and net new ARR growth will decelerate within 2-4 quarters.",
+    "source": "Paylocity Holding Corp. and Workday, Inc. SEC Form 10-K filings & HCM market analyses (2025-2026), https://www.sec.gov/edgar/searchedgar/companysearch",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.681,
+      "excess_corr_3m": 0.357,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADP",
+        "PAYC",
+        "PAYX"
+      ],
+      "score": 0.7587
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "RNG",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "RingCentral is an official Salesforce AppExchange and Service Cloud Voice ISV partner providing native cloud telephony and RingCX contact center integrations embedded inside Salesforce CRM.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Salesforce restricts Service Cloud Voice partner economics or prioritizes competing native/partner telephony integrations over RingCX, then RingCentral's enterprise CRM-attached seat growth will slow within 2-4 quarters.",
+    "source": "RingCentral SEC Form 10-K & RingCX for Salesforce Service Cloud Voice product documentation (2025-2026), https://www.sec.gov/edgar/browse/?CIK=0001384905",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.508,
+      "excess_corr_3m": 0.527,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BAND",
+        "CSCO",
+        "FIVN",
+        "MSFT",
+        "NICE",
+        "ZM"
+      ],
+      "score": 0.7572
+    }
+  },
+  {
+    "ticker": "NOW",
+    "counterparty": "ADBE",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic technology partnership and native product integrations connecting Adobe Experience Platform, Adobe Sign, and Adobe Workfront/Brand Intelligence with ServiceNow Customer Service Management and workflow automation, alongside mutual internal enterprise software adoption.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If ServiceNow expands joint go-to-market or native AI workflow integrations with Adobe Experience Cloud, then joint enterprise CSM/CX deal attach rates and partner-influenced ACV will increase within 2-4 quarters.",
+    "source": "Adobe and ServiceNow partnership announcements (May 2020, April 2021) and Adobe/ServiceNow integration documentation (adobe.com, servicenow.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.68,
+      "excess_corr_3m": 0.354,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AAPL",
+        "ACN",
+        "AMZN",
+        "ASAN",
+        "BOX",
+        "CRM",
+        "DOCU",
+        "GOOGL",
+        "META",
+        "MNDY",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "OTEX",
+        "PEGA",
+        "SAP",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.7568
+    }
+  },
+  {
+    "ticker": "CGEMY",
+    "counterparty": "GLOB",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Direct competitors in global IT consulting, digital transformation, cloud architecture, and AI-enabled software engineering services.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If enterprise discretionary IT consulting and digital transformation spending slows in North America or Europe, then both Capgemini and Globant will report correlated constant-currency revenue growth deceleration within 1-2 quarters.",
+    "source": "Globant S.A. Form 20-F (Item 4.B Business Overview - Competition, sec.gov, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.593,
+      "excess_corr_3m": 0.441,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CTSH",
+        "G",
+        "GOOGL",
+        "INFY",
+        "MSFT",
+        "WIT"
+      ],
+      "score": 0.7568
+    }
+  },
+  {
+    "ticker": "ACN",
+    "counterparty": "ADP",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Strategic alliance and joint solution (Accenture and ADP Global Payroll Managed Services, plus Accenture Edge for HCM) pairing ADP's global payroll and HCM platform with Accenture's implementation, governance, and business process services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If multinational enterprises accelerate global HR and payroll transformation programs, then joint Accenture-ADP managed payroll deployments and ADP enterprise client bookings will increase within 2-3 quarters.",
+    "source": "ADP and Accenture Global Payroll Managed Services and Accenture Edge for HCM documentation (adp.com, accenture.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.559,
+      "excess_corr_3m": 0.474,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CTSH",
+        "ORCL",
+        "SAP",
+        "WDAY"
+      ],
+      "score": 0.7567
+    }
+  },
+  {
+    "ticker": "TDY",
+    "counterparty": "BAESY",
+    "direction": "supplies_to",
+    "type": "components",
+    "what": "Teledyne (via Teledyne Defense Electronics and Teledyne e2v) supplies specialized defense electronics components, electromagnetic relays, RF subassemblies, and high-reliability processing platforms to BAE Systems.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If BAE Systems receives major electronic warfare or combat platform production expansions, then Teledyne Defense Electronics subcontract delivery orders from BAE Systems will increase within 2-4 quarters.",
+    "source": "HigherGov federal procurement subcontract records (Teledyne Defense Electronics / BAE Systems Information and Electronic Systems Integration, Sep 2026); AINonline (Teledyne e2v Qormino integration with BAE Systems)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.405,
+      "excess_corr_3m": 0.628,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BA",
+        "EADSY",
+        "GD"
+      ],
+      "score": 0.7565
+    }
+  },
+  {
+    "ticker": "TXN",
+    "counterparty": "ARW",
+    "direction": "supplies_to",
+    "type": "components",
+    "what": "Arrow Electronics is an authorized global distributor for Texas Instruments semiconductors across all major regions except Japan, while TI's direct sales exceed 80% of revenue.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Texas Instruments shifts additional industrial and automotive customers from broadline distribution to TI.com direct fulfillment, then Arrow Electronics' distribution revenue from TI components will decline within 2-4 quarters.",
+    "source": "Texas Instruments FY2025 Form 10-K (filed Feb 2026) and TI.com Authorized Distributors directory",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-22",
+    "evidence": {
+      "excess_corr_1y": 0.414,
+      "excess_corr_3m": 0.619,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADI",
+        "CSCO",
+        "DELL",
+        "DIOD",
+        "IFNNY",
+        "MCHP",
+        "MPWR",
+        "NVDA",
+        "NXPI",
+        "ON",
+        "SLAB",
+        "SMCI",
+        "SMTC",
+        "STM",
+        "SWKS",
+        "VRT"
+      ],
+      "score": 0.7565
+    }
   }
 ]

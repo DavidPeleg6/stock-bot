@@ -126,6 +126,8 @@ def generate(months, n_names, slot_ids, samples, max_parallel, max_calls=None):
         qf = PIT_DIR / f"questions_{m}.json"
         doc = load_json(qf) or {"month": m, "window": PC.window(m), "created_at": datetime.now().isoformat(timespec="seconds"),
                                 "names": sample_names(m, n_names, px), "questions": []}
+        if len(doc["names"]) < n_names:   # widen an existing month (same seeded order, so earlier names stay)
+            doc["names"] = sorted(set(doc["names"]) | set(sample_names(m, n_names, px)))
         have = {q["ticker"] for q in doc["questions"]}
         for t in doc["names"]:
             if t not in have:

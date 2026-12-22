@@ -1,0 +1,161 @@
+{
+  "ticker": "BWA",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BorgWarner supplies turbochargers, drivetrain, and e-mobility powertrain components to Volkswagen Group globally.",
+      "revenue_exposure": "~13% of BWA consolidated net sales (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Volkswagen Group cuts European or global light-vehicle production or delays PHEV/BEV launches by 10%+, then BWA's quarterly revenue will face a ~1-1.5% headwind within 1-2 quarters.",
+      "source": "BorgWarner FY2025 Form 10-K (filed February 2026, sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BorgWarner supplies turbochargers, variable cam timing, drivetrain, and electrified propulsion components to Ford Motor Company.",
+      "revenue_exposure": "~12% of BWA consolidated net sales (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Ford reduces North American truck/SUV or hybrid vehicle production volumes due to strikes or demand softening, then BWA's North American segment sales will decline measurably within 1 quarter.",
+      "source": "BorgWarner FY2025 Form 10-K (filed February 2026, sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BorgWarner supplies 50mm variable turbine geometry (VTG) turbochargers for Stellantis's Hurricane 4 Turbo engine (2026 Jeep Grand Cherokee) and electric variable cam timing (eVCT) systems for Jeep Cherokee and EP6 platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Stellantis scales back 2026-2027 Jeep Grand Cherokee or Hurricane 4 Turbo vehicle builds, then BWA's turbocharger revenue growth will decelerate within 1-2 quarters.",
+      "source": "BorgWarner Press Release / S&P Global (October 2025, borgwarner.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WOLF",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Wolfspeed supplies Gen 5 1200V silicon carbide (SiC) power devices from its 200mm US wafer capacity for BorgWarner's next-generation 800V SiC traction inverter platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wolfspeed experiences 200mm SiC fab yield bottlenecks or delivery delays, then BWA's 800V SiC inverter ramp will face component constraints or higher sourcing costs within 1-2 quarters.",
+      "source": "Wolfspeed & BorgWarner Multiyear Supply Agreement Announcement (October 2026, wolfspeed.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ON",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "onsemi supplies EliteSiC 1200V and 750V silicon carbide power devices under a long-term strategic collaboration for BorgWarner's VIPER power modules and EV traction inverters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EV traction inverter demand at BWA's OEM customers drops by 15%+, then BWA's pull-through of onsemi EliteSiC power devices will slow within 1-2 quarters.",
+      "source": "onsemi / Power Electronics News Strategic Collaboration Disclosure (onsemi.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "STMicroelectronics supplies 3rd-generation 750V SiC power MOSFET dice integrated into BorgWarner's VIPER power modules for BEV traction inverters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STMicroelectronics faces 750V SiC die allocation shortages, then BWA's European BEV inverter deliveries will experience lead-time extensions within 1-2 quarters.",
+      "source": "BorgWarner Corporate Press Release (borgwarner.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BYDDY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "BorgWarner has a multi-year strategic agreement with BYD's FinDreams Battery subsidiary to manufacture LFP battery packs for commercial vehicles using FinDreams blade battery cells across Europe, the Americas, and select Asia-Pacific regions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If commercial vehicle LFP adoption slows or BWA further winds down underperforming battery system programs, then BWA's Battery Energy Systems revenue from FinDreams-cell packs will remain muted over the next 2-4 quarters.",
+      "source": "Sustainable Bus / WardsAuto (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Garrett Motion is BorgWarner's primary pure-play competitor in light- and commercial-vehicle turbochargers, electric boosting, and high-speed centrifugal compressors (including expansion into data center cooling).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Garrett Motion wins major European or North American hybrid VTG turbocharger or e-compressor awards at shared OEMs, then BWA's Air Management market share and pricing power will face pressure within 2-4 quarters.",
+      "source": "Garrett Motion & BorgWarner Industry Reports (2025-2026, garrettmotion.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DNZOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Denso competes with BorgWarner in automotive thermal management, electrification components, inverters, and hybrid powertrain systems globally, particularly with Japanese OEMs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Denso accelerates inverter and thermal system cost reductions for Japanese hybrid platforms, then BWA's conquest win rate in Asian eProducts and VCT systems will moderate over 2-4 quarters.",
+      "source": "S&P Global / Tier-1 Automotive Supplier Market Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MGA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Magna International competes with BorgWarner in powertrain, all-wheel-drive (AWD) driveline systems, and e-drive modules across global OEMs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Magna wins incremental AWD or e-drive platform awards in North America or Europe, then BWA's Drivetrain & Battery Systems segment growth will face heightened bidding competition over 2-4 quarters.",
+      "source": "S&P Global / Magna 2026 Investor Day (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APTV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Aptiv competes with BorgWarner in high-voltage vehicle electrification architectures and power distribution components for electric and software-defined vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OEMs consolidate high-voltage electrical architecture and power electronics sourcing toward Aptiv, then BWA's eProducts content per vehicle could face margin pressure within 2-4 quarters.",
+      "source": "S&P Global / Aptiv 2025-2026 Corporate Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cummins (via its Holset turbocharger business) competes with BorgWarner in commercial-vehicle air management and turbocharging, while BWA also sells aftermarket replacement turbochargers for Cummins diesel platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cummins expands internal Holset turbocharger penetration on next-generation commercial diesel and hybrid engines, then BWA's commercial-vehicle turbocharger addressable share will tighten within 2-4 quarters.",
+      "source": "Commercial Vehicle Aftermarket & Industry Filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PHIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Spun off from BorgWarner, PHINIA competes in overlapping commercial-vehicle and automotive aftermarket propulsion, fuel systems, and electrical components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PHINIA aggressively discounts aftermarket propulsion and electrical replacement parts in North America and Europe, then BWA's aftermarket margins could face incremental pricing pressure over 2-4 quarters.",
+      "source": "Garrett Motion / Tier-1 Peer Group Disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per BorgWarner's FY2025 Form 10-K ($14,316 million consolidated net sales), its top two customers are Volkswagen (~13%) and Ford (~12%), and its top ten customers collectively accounted for 71% of total net sales. Most OEM contracts are program-based rather than long-term minimum purchase commitments.",
+  "key_risks": [
+    "High customer concentration with top 10 OEMs representing 71% of FY2025 net sales (Volkswagen 13%, Ford 12%) under program-based contracts without minimum volume guarantees.",
+    "Trade policy and tariff volatility across the US, EU, China, Canada, and Mexico increasing raw material and component costs when customer pass-throughs lag.",
+    "EV adoption volatility and Battery Energy Systems softness impacting returns on eProducts investments and requiring selective segment wind-downs.",
+    "Semiconductor and electronic component supply chain disruptions (including SiC device availability and Nexperia-related supply constraints) alongside OEM plant downtime such as cyber-related shutdowns."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:25:09",
+    "seconds": 64
+  }
+}

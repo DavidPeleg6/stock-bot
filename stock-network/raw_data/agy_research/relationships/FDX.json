@@ -1,0 +1,294 @@
+{
+  "ticker": "FDX",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "UPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes head-to-head in U.S. domestic and international small-package delivery, where UPS holds ~37% U.S. courier revenue share versus FedEx's ~33%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If UPS continues shedding lower-margin Amazon B2C volume by >50% through 2026 without replacing it with B2B/healthcare yield, then FedEx Ground domestic parcel volume will grow at least 3-5% YoY over the next 4 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026); ShipMatrix / Supply Chain Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in U.S. e-commerce parcel delivery as Amazon Logistics (~6.7-6.9B annual parcels) expands third-party merchant shipping.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon Shipping expands third-party merchant pickup volume by >20% YoY in 2027, then FedEx U.S. residential Ground yield growth will decelerate by >=100 bps within 2-4 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026); GetTransport / Supply Chain Dive (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides residential Ground delivery for select large and bulky Amazon packages under a multi-year contract signed in May 2025 following UPS's pullback.",
+      "revenue_exposure": "unknown (<10% of FDX revenue per 10-K no single-customer concentration)",
+      "strength": "moderate",
+      "hypothesis": "If Amazon shifts additional outsize/heavy-item volume away from UPS into FedEx Ground, then FedEx Ground average weight per package and residential revenue will increase sequentially over the next 2-3 quarters.",
+      "source": "Supply Chain Dive / The Loadstar (May 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DHLGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes globally in international time-definite express, air freight forwarding, and cross-border e-commerce across 220+ countries and territories.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If global cross-border trade volumes contract or shift from air express to ocean/consolidation, then FedEx International Priority and DHL Express yields will both compress within 2 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026); NaviLink Global (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDXF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Former LTL freight subsidiary spun off on June 1, 2026 (FDX retained a 19.9% stake), transitioning from bundled parcel-LTL pricing to an unbundled commercial relationship.",
+      "revenue_exposure": "unknown (FDXF reported $3.3B revenue for transition period ended Sept 30, 2026)",
+      "strength": "strong",
+      "hypothesis": "If unbundled parcel-and-LTL pricing causes enterprise shippers to split contracts after the June 2026 spin-off, then FedEx's consolidated parcel customer churn or discount pressure will be observable within 2-4 quarters.",
+      "source": "FedEx Corp. Spin-Off Filings / FedEx Freight (FDXF) Reports (June-Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Primary widebody freighter supplier with 59 B777F and 153 B767F in the FedEx fleet plus 10 firm B777F purchase commitments for 2027-2028.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Boeing delays scheduled B777F deliveries in 2027 (5 aircraft slated), then FedEx will defer MD-11 retirements or incur higher maintenance CapEx within 2 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TXT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies regional feeder turboprop aircraft, with 41 Cessna 408 SkyCouriers in the fleet, 11 firm commitments (2027-2028), and options for 50 more.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Textron Aviation experiences Cessna 408 production bottlenecks, then FedEx's feeder fleet modernization and unit operating cost reductions will slip by 1-2 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FINMY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Co-owns ATR (50% with Airbus), supplying regional ATR 72-600F freighters with 29 in FedEx's fleet, 15 firm commitments (2027-2029), and 10 options.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ATR 72-600F deliveries slip from the 2027-2029 schedule, then FedEx will retain older regional turboprops longer, increasing regional feeder maintenance expense within 2-3 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Legacy widebody supplier (A300-600F fleet) and 50% joint-venture owner of ATR supplying ATR 72-600F regional feeder freighters.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Airbus accelerates A300-600F parts obsolescence or ATR airframe lead times lengthen, then FedEx airframe maintenance and impairment charges will rise within 2-4 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies and services commercial jet engines (CF6 and GE90) powering FedEx's B767F, A300-600F, and B777F freighter fleets, alongside FedEx's dedicated engine logistics service.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Aerospace MRO shop turnaround times lengthen due to parts/labor constraints, then FedEx's aircraft maintenance expense and spare-engine lease costs will rise within 2 quarters.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026); FedEx Aerospace Logistics Release (late 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Chevrolet BrightDrop Zevo 600 and Zevo 400 all-electric delivery vans supporting FedEx's 8,000+ EV pickup-and-delivery fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GM scales back BrightDrop commercial EV production or Ultium battery allocation, then FedEx's pace of pickup-and-delivery fleet electrification will slow within 2-4 quarters.",
+      "source": "GM / FedEx Fleet Electrification Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PCAR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies heavy-duty linehaul trucks and partners with FedEx and Aurora on commercial autonomous freight pilots along the Texas I-45 corridor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PACCAR's autonomous vehicle platform achieves commercial scale with Aurora on Texas corridors, then FedEx linehaul purchased-transportation cost per mile will decline over 4-8 quarters.",
+      "source": "PACCAR / Aurora / FedEx Pilot Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MBGYY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Mercedes-Benz eVito electric panel vans for FedEx's zero-tailpipe-emission urban delivery operations in Europe and Singapore.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Mercedes-Benz Vans faces European EV supply constraints, then FedEx's international PUD electrification targets in Europe/APAC will shift toward alternative OEMs within 2-4 quarters.",
+      "source": "FedEx Sustainability & Regional Fleet Releases (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies aviation fuel and Sustainable Aviation Fuel (SAF) through Air bp at select hubs, part of FedEx's $4.05B FY2026 consolidated fuel spend.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If jet fuel and SAF crack spreads spike by >20% without full index pass-through, then FedEx operating margins will compress in the quarter prior to fuel surcharge lag recovery.",
+      "source": "FedEx FY2026 Form 10-K (filed July 20, 2026); FedEx SAF Announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic alliance announced late 2025 and expanded at Knowledge 2026 embedding FedEx Dataworks logistics intelligence into ServiceNow Source-to-Pay workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of ServiceNow S2P with embedded FedEx Dataworks accelerates in 2026-2027, then FedEx Dataworks digital-platform attach rates among Fortune 500 shippers will rise within 3-4 quarters.",
+      "source": "FedEx & ServiceNow Press Releases / Knowledge 2026 (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure cloud infrastructure and Dynamics 365 integration powering FedEx Surround predictive shipment monitoring and analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure experiences prolonged regional cloud outages or AI compute price increases, then FedEx Surround telemetry latency or IT operating expenses will increase within 1-2 quarters.",
+      "source": "Microsoft / FedEx Multiyear Cloud Partnership Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Salesforce Commerce Cloud and Order Management with FedEx fulfillment and ShopRunner to enable multi-channel 2-day merchant shipping.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Commerce Cloud merchants shift default carrier integrations toward regional consolidators, then FedEx SMB e-commerce volume growth will decelerate within 2-3 quarters.",
+      "source": "TechPlusMedia / FedEx E-Commerce Integration Docs (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Oracle Cloud Infrastructure (OCI) and Oracle ERP/Analytics SaaS supporting FedEx's core financial, accounting, and supply chain systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle increases OCI or ERP SaaS enterprise renewal pricing, then FedEx's SG&A IT infrastructure costs will rise upon contract renewal within 4 quarters.",
+      "source": "TechTarget / Enterprise IT Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Provides native Shopify Shipping integration and master carrier rate agreements connecting Shopify merchants to FedEx parcel services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify adjusts merchant shipping label discounts in favor of competing carriers in Shopify Shipping, then FedEx SMB parcel volume on the platform will shift within 1-2 quarters.",
+      "source": "Shopify Shipping Carrier Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serves as a preferred parcel carrier in Walmart's Preferred Carrier Program and Marketplace fast-shipping fulfillment network.",
+      "revenue_exposure": "unknown (<10% of FDX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Walmart shifts a larger share of Marketplace 1-to-2-day parcel volume to UPS or its internal delivery network, then FedEx retail e-commerce volume growth will soften within 2 quarters.",
+      "source": "Walmart Seller Center / Carrier Program Docs (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CHWY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serves as a primary nationwide residential parcel carrier (Home Delivery/Ground) for Chewy's heavy pet food and supply shipments.",
+      "revenue_exposure": "unknown (<10% of FDX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Chewy accelerates diversification toward UPS or regional last-mile carriers to lower heavy-box shipping costs, then FedEx Home Delivery heavy-parcel volume will decline within 2-3 quarters.",
+      "source": "Chewy Shipping Disclosures / Supply Chain Dive (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Maintains a long-standing strategic healthcare logistics alliance providing cold-chain, 3PL, and direct-to-hospital/patient pharmaceutical distribution.",
+      "revenue_exposure": "unknown (<10% of FDX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health expands specialty pharma distribution contracts (e.g., CVS Health), then FedEx high-margin healthcare cold-chain revenue will grow over the next 2-4 quarters.",
+      "source": "Pharmaceutical Commerce / Healthcare Digital (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides specialized temperature-controlled biopharma and oncology logistics via FedEx Temp-Assure and FedEx Surround.",
+      "revenue_exposure": "unknown (<10% of FDX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If severe weather or hub bottlenecks disrupt FedEx priority air/cold-chain reliability, then McKesson will shift a higher share of critical drug volume to backup carriers within 1-2 quarters.",
+      "source": "McKesson Supply Chain Continuity Updates (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies mobile computing, barcode scanning, and RFID tracking hardware commonly deployed across parcel sortation hubs and courier delivery routes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FedEx accelerates Network 2.0 hub automation CapEx, then Zebra Technologies enterprise logistics hardware orders will see a measurable uptick within 2-3 quarters.",
+      "source": "Zebra Technologies Logistics Solutions Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PLD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Leases industrial logistics real estate and distribution/sortation facilities in key metropolitan freight corridors.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FedEx consolidates overlapping Express and Ground stations under Network 2.0, then FedEx industrial facility lease renewals with Prologis will moderate over 4-6 quarters.",
+      "source": "Industry Real Estate Disclosures (2025-2026)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Per FedEx Corporation's FY2026 Form 10-K (filed July 20, 2026), FedEx serves a highly diversified global customer base across e-commerce, healthcare, retail, and industrial sectors; no single customer or small group of customers accounts for 10% or more of consolidated revenue ($94.72 billion in FY2026). Notably, FedEx's major air-network contract with the U.S. Postal Service (USPS) expired, altering mail/package volume flows entering FY2025-FY2026, while FedEx signed a new multi-year residential bulky-package agreement with Amazon in May 2025.",
+  "key_risks": [
+    "Intense parcel competition from Amazon Logistics (top U.S. volume carrier), UPS, DHL Group, and regional carriers pressuring B2C yields and market share.",
+    "Execution and dis-synergy risks following the June 1, 2026 spin-off of FedEx Freight (NYSE: FDXF) and ongoing Network 2.0 Express/Ground integration.",
+    "Fuel price volatility ($4.05B FY2026 fuel expense, unhedged with derivatives) and surcharge recovery lags during rapid jet/diesel price spikes.",
+    "Aircraft fleet modernization and retirement costs (FY2026 10-K non-cash impairment charges, MD-11 phase-out, and dependence on Boeing, Textron, and ATR delivery schedules).",
+    "Macroeconomic slowdowns, global trade/tariff shifts, and geopolitical disruptions impacting high-margin international air express volumes."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:26:42",
+    "seconds": 67
+  }
+}

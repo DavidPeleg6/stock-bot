@@ -1,0 +1,206 @@
+{
+  "ticker": "FOXA",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "CMCSA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fox licenses its broadcast stations, Fox News, FS1, and Big Ten Network to Comcast's Xfinity MVPD for per-subscriber affiliate and retransmission fees while competing with NBCUniversal in news and sports.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Comcast Xfinity experiences an accelerated >7% YoY pay-TV subscriber decline in FY2027, then Fox's linear MVPD distribution volume will contract and require steeper contractual rate escalators within 2 quarters.",
+      "source": "Fox Corporation Form 10-K for FY ended June 30, 2026 (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CHTR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Charter's Spectrum cable footprint is a core MVPD distributor carrying Fox's cable and broadcast networks under multi-year per-subscriber carriage agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Charter loses >5% of its Spectrum video subscribers over the next 12 months, then Fox's Cable Network Programming distribution revenue growth will decelerate by at least 100 bps within 2 quarters.",
+      "source": "Fox Corporation Form 10-K for FY ended June 30, 2026 (filed August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Google's YouTube TV (~9.3M+ subscribers) is Fox's largest virtual MVPD distributor under a multi-year carriage renewal reached August 28, 2025, while YouTube also competes with Tubi for CTV ad spend.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If YouTube TV subscriber growth slows below 5% YoY in 2027, then Fox's vMVPD affiliate fee offset to traditional MVPD cord-cutting will weaken within 2 quarters.",
+      "source": "TheWrap / Light Reading, Fox-YouTube TV multi-year carriage renewal (August 28, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXST",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Nexstar Media Group is Fox's largest independent local broadcast affiliate station partner, carrying Fox Network programming in exchange for reverse retransmission compensation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nexstar faces retransmission fee pushback from MVPDs during its next renewal cycle, then Fox's broadcast affiliate reverse-compensation growth will moderate within 2 to 4 quarters.",
+      "source": "Fox Corporation / Nexstar Media Group multi-year affiliation renewal disclosures & FY2026 Form 10-K (August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "In April 2026 Fox named AWS its preferred AI Cloud provider (AWS Elemental MediaLive, MediaPackage, MediaTailor, and Elemental Inference) to power FOX One streaming and live sports workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fox scales FOX One and post-acquisition Roku platform workloads on AWS Elemental and AI services in FY2027, then Fox's cloud infrastructure spend with Amazon will rise alongside digital streaming margins within 4 quarters.",
+      "source": "Fox Corporation Press Release, AWS named preferred AI Cloud provider (April 2026), https://www.foxcorporation.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Fox and Tubi integrate with The Trade Desk's OpenPath and Unified ID 2.0 (UID2) to provide programmatic buyers direct, addressable access to Fox's CTV inventory.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If programmatic CTV buyers shift more than 10% of upfront budgets into OpenPath and UID2-enabled biddable pools in 2027, then Tubi and OneFOX effective CPMs will expand within 2 quarters.",
+      "source": "Fox Corporation Press Release on expanded The Trade Desk / AdRise & UID2 partnership, https://www.foxcorporation.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGNI",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Fox selected Magnite as a primary sell-side platform (SSP) partner to power programmatic guaranteed and private marketplace monetization across OneFOX and Tubi.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Tubi maintains >25% YoY revenue growth in FY2027 via programmatic CTV deals, then Magnite's CTV take-rate volume tied to OneFOX will grow sequentially within 2 quarters.",
+      "source": "Magnite / StreamTV Insider, OneFOX programmatic monetization partnership",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Omnicom Group is a major advertising agency holding company buying Fox linear and digital inventory, and joined Fox AdStudio's agentic advertising platform in Fall 2026 for live automated linear transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Omnicom shifts >15% of its Fox linear and sports scatter buys onto Fox AdStudio's agentic platform in 2027, then Fox's ad-sales fulfillment cycle times and operating costs will decline within 3 quarters.",
+      "source": "Fox Corporation / Adweek, Omnicom live agentic linear ad transactions on Fox AdStudio (Fall 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Disney (ABC and ESPN) competes directly with Fox for marquee U.S. live sports rights, broadcast audiences, and national TV advertising dollars, following the January 2025 demise of their Venu Sports JV.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Disney's ESPN direct-to-consumer service and 70%-owned Hulu + Live TV/Fubo bundle aggressively bid up upcoming NFL or college sports renewals, then Fox's sports rights amortization costs will rise >5% annually within 4 to 8 quarters.",
+      "source": "SEC / Public Knowledge, Fubo-Hulu+Live TV deal and Venu Sports termination (January 2025); Fox FY2026 Form 10-K (August 6, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TKO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "TKO Group Holdings' WWE partnered with Fox's Tubi in February 2025 to launch WWE EVOLVE, extending Fox's live/sports-entertainment content licensing relationship with TKO.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WWE EVOLVE fails to rank among Tubi's top-tier sports/entertainment viewing drivers in 2027, then Fox will not expand its non-broadcast content licensing spend with TKO upon renewal within 4 quarters.",
+      "source": "WWE / TKO Press Release, WWE EVOLVE on Tubi (February 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Verizon Fios is a major telco MVPD distributing Fox's broadcast stations, Fox News, FS1, and Big Ten Network in exchange for recurring affiliate and retransmission fees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon Fios video subscriber attrition exceeds 8% YoY in 2027, then Fox's telco MVPD distribution revenue contribution will decline unless offset by contractual rate escalators within 2 quarters.",
+      "source": "Fox Corporation Form 10-K for FY ended June 30, 2026 (filed August 6, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple distributes Fox's streaming apps (Tubi, FOX One, FOX Nation, FOX Sports) across iOS, tvOS, and the App Store while competing for live sports rights via Apple TV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple modifies App Store subscription revenue-share terms or promotes competing live sports packages on Apple TV in 2027, then Fox's direct-to-consumer net subscriber acquisition economics will shift within 2 quarters.",
+      "source": "Fox Corporation Form 10-K (August 6, 2026) & public app distribution disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Netflix competes with Fox's Tubi and FOX One for connected-TV viewer engagement, ad-supported streaming budgets, and select live sports/entertainment rights such as WWE Raw and NFL holiday games.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Netflix expands its ad-supported tier inventory and bids on additional live NFL packages in 2027, then Tubi's CTV CPM growth will face pricing pressure of 200+ bps within 3 quarters.",
+      "source": "Fox Corporation FY2026 earnings calls & industry ad-tier disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Meta Platforms competes with Fox's Tubi, digital properties, and linear networks for national brand and performance video advertising budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta increases automated Reels video ad load and captures incremental TV scatter budgets in 2027, then Fox's non-political advertising revenue growth will slow within 2 quarters.",
+      "source": "Fox Corporation Form 10-K for FY ended June 30, 2026 (filed August 6, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FUBO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "FuboTV (70% owned by Disney following its 2025 Hulu + Live TV combination) is a key vMVPD distributor of Fox's broadcast and sports networks after settling its Venu Sports antitrust suit against Fox in January 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the combined Fubo and Hulu + Live TV subscriber base loses share to YouTube TV in 2027, then Fox's vMVPD distribution growth will decelerate within 2 quarters.",
+      "source": "SEC / Fox43 / CTV News, Fubo-Disney merger and Venu Sports settlement (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGI",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Sinclair, Inc. operates Fox-affiliated television stations across 41 markets (~19M TV households) under a comprehensive multi-year network affiliation renewal.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sinclair experiences weaker local political or core spot advertising in 2027, then its willingness to absorb higher reverse-retransmission fees from Fox at the next renewal will tighten within 4 quarters.",
+      "source": "Sinclair, Inc. Press Release, Fox affiliation renewal across 41 markets",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NWSA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "News Corp is Fox Corporation's sister public company sharing controlling Murdoch family trust voting ownership, Executive Chair Lachlan Murdoch, and ongoing historical separation indemnities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fox Corporation and News Corp formally revisit a corporate recombination in 2027, then governance and minority-shareholder litigation risks disclosed in Fox's 10-K will re-emerge as a stock overhang within 1 quarter.",
+      "source": "Fox Corporation Form 10-K (August 6, 2026) & Euronext/Murdoch trust court disclosures (mid-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2026 Form 10-K (for the fiscal year ended June 30, 2026, filed August 6, 2026), Fox Corporation reported $17.13 billion in total revenue, heavily weighted toward Distribution (affiliate and retransmission consent fees) and Advertising. Fox does not break out exact revenue percentages for individual MVPDs or vMVPDs, but notes material reliance on a concentrated group of large distributors—led by Comcast (CMCSA), Charter (CHTR), YouTube TV (GOOGL), Hulu + Live TV/Fubo (DIS/FUBO), and Verizon (VZ)—as well as major affiliate station groups such as Nexstar (NXST) and Sinclair (SBGI).",
+  "key_risks": [
+    "Ongoing traditional pay-TV cord-cutting outpacing contractual MVPD affiliate fee escalators or causing contentious carriage renewals/blackout threats (such as the August 2025 YouTube TV dispute).",
+    "Escalating live sports rights inflation across NFL (contracted through 2029), MLB, college football, and FIFA events, amplified by deep-pocketed tech and consolidated media competitors (DIS, AMZN, NFLX, GOOGL, AAPL).",
+    "Integration and execution risk following Fox's ~$22 billion acquisition of Roku (closed November 6, 2026), including realizing targeted $400M+ cost synergies while preserving content-agnostic CTV platform relationships.",
+    "Cyclicality of political and marquee event advertising (e.g., 2026 midterm elections and FIFA World Cup) creating tough YoY revenue comparisons in off-cycle years.",
+    "Governance and dual-class voting concentration under the Murdoch family trust (LGC Holdco) and potential conflicts of interest with sister company News Corp (NWSA)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:28:30",
+    "seconds": 82
+  }
+}

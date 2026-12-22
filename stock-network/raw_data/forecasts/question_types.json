@@ -11,20 +11,20 @@
       "why": "Isolates company-specific share shifts, pricing power and bottleneck position from the chain-wide move (est. base rate ~50%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 384,
-        "months_tested": 5,
-        "coverage": 0.96,
-        "base_rate": 0.453,
-        "brier_model": 0.2782,
-        "brier_base": 0.2502,
+        "n": 591,
+        "months_tested": 4,
+        "coverage": 0.984,
+        "base_rate": 0.463,
+        "brier_model": 0.274,
+        "brier_base": 0.2507,
         "gain_ci90": [
-          -0.03958,
-          -0.01645
+          -0.03129,
+          -0.01557
         ],
-        "skill": -0.1119,
+        "skill": -0.0929,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:51"
+      "tested_at": "2026-12-22T20:12:01"
     },
     "sharp_lag_vs_links": {
       "name": "sharp_lag_vs_links",
@@ -36,20 +36,20 @@
       "why": "Customer loss, design-outs, inventory gluts or supply disruption often hit one node while its neighbors hold up (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 384,
-        "months_tested": 5,
-        "coverage": 0.96,
-        "base_rate": 0.192,
-        "brier_model": 0.1301,
-        "brier_base": 0.1215,
+        "n": 591,
+        "months_tested": 4,
+        "coverage": 0.984,
+        "base_rate": 0.19,
+        "brier_model": 0.1343,
+        "brier_base": 0.1301,
         "gain_ci90": [
-          -0.01588,
-          -0.00177
+          -0.0102,
+          0.00165
         ],
-        "skill": -0.0708,
+        "skill": -0.0323,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:52"
+      "tested_at": "2026-12-22T20:12:02"
     },
     "deep_intramonth_drawdown": {
       "name": "deep_intramonth_drawdown",
@@ -61,20 +61,20 @@
       "why": "News on tariffs, export controls, disruptions or customer warnings can flag path risk even when the month-end return recovers (est. ~25%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 400,
-        "months_tested": 5,
+        "n": 600,
+        "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.143,
-        "brier_model": 0.1263,
-        "brier_base": 0.1077,
+        "base_rate": 0.157,
+        "brier_model": 0.1373,
+        "brier_base": 0.126,
         "gain_ci90": [
-          -0.02669,
-          -0.01065
+          -0.0164,
+          -0.00608
         ],
-        "skill": -0.1727,
+        "skill": -0.0897,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:52"
+      "tested_at": "2026-12-22T20:12:02"
     },
     "orderly_month": {
       "name": "orderly_month",
@@ -86,20 +86,20 @@
       "why": "Backlog visibility, recently reaffirmed guidance and a light catalyst calendar should favor a smooth path (est. ~30%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 400,
-        "months_tested": 5,
+        "n": 600,
+        "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.466,
-        "brier_model": 0.3112,
-        "brier_base": 0.2546,
+        "base_rate": 0.473,
+        "brier_model": 0.278,
+        "brier_base": 0.2538,
         "gain_ci90": [
-          -0.07252,
-          -0.04336
+          -0.03456,
+          -0.01398
         ],
-        "skill": -0.2223,
+        "skill": -0.0954,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:52"
+      "tested_at": "2026-12-22T20:12:02"
     },
     "volatility_flare": {
       "name": "volatility_flare",
@@ -111,20 +111,20 @@
       "why": "Scheduled earnings, policy deadlines and developing supply shocks are partly foreseeable (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 400,
-        "months_tested": 5,
+        "n": 600,
+        "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.239,
-        "brier_model": 0.171,
-        "brier_base": 0.1611,
+        "base_rate": 0.219,
+        "brier_model": 0.1626,
+        "brier_base": 0.1597,
         "gain_ci90": [
-          -0.01814,
-          -0.00138
+          -0.00766,
+          0.00212
         ],
-        "skill": -0.0615,
+        "skill": -0.0182,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:53"
+      "tested_at": "2026-12-22T20:12:02"
     },
     "volatility_calms": {
       "name": "volatility_calms",
@@ -136,20 +136,20 @@
       "why": "Resolved uncertainty after guidance or a disruption, with no near-term catalyst, points to compression (est. ~35%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 400,
-        "months_tested": 5,
+        "n": 600,
+        "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.277,
-        "brier_model": 0.2648,
-        "brier_base": 0.2656,
+        "base_rate": 0.261,
+        "brier_model": 0.2463,
+        "brier_base": 0.2454,
         "gain_ci90": [
-          -0.01346,
-          0.01479
+          -0.00936,
+          0.00957
         ],
-        "skill": 0.003,
+        "skill": -0.0037,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:53"
+      "tested_at": "2026-12-22T20:12:03"
     },
     "consensus_target_cut": {
       "name": "consensus_target_cut",
@@ -161,20 +161,20 @@
       "why": "Weak signals from customers and suppliers often precede analyst cuts; assumes pt_change is fractional (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 289,
-        "months_tested": 5,
-        "coverage": 0.724,
-        "base_rate": 0.25,
-        "brier_model": 0.1638,
-        "brier_base": 0.2006,
+        "n": 426,
+        "months_tested": 4,
+        "coverage": 0.712,
+        "base_rate": 0.234,
+        "brier_model": 0.1594,
+        "brier_base": 0.1781,
         "gain_ci90": [
-          0.02001,
-          0.05372
+          0.0063,
+          0.03094
         ],
-        "skill": 0.1834,
+        "skill": 0.105,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:53"
+      "tested_at": "2026-12-22T20:12:03"
     },
     "consensus_target_jump": {
       "name": "consensus_target_jump",
@@ -186,21 +186,221 @@
       "why": "Capex announcements and strong guidance from linked customers can foreshadow large upgrades, a stricter event than any upward revision (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 289,
-        "months_tested": 5,
-        "coverage": 0.724,
-        "base_rate": 0.203,
-        "brier_model": 0.1374,
-        "brier_base": 0.1329,
+        "n": 426,
+        "months_tested": 4,
+        "coverage": 0.712,
+        "base_rate": 0.199,
+        "brier_model": 0.133,
+        "brier_base": 0.1353,
         "gain_ci90": [
-          -0.01753,
-          0.00737
+          -0.00597,
+          0.01103
         ],
-        "skill": -0.0339,
+        "skill": 0.017,
         "status": "weak"
       },
-      "tested_at": "2026-12-10T02:18:54"
+      "tested_at": "2026-12-22T20:12:03"
+    },
+    "top_quartile_month": {
+      "name": "top_quartile_month",
+      "text": "Will {T} rank in the top quartile of the sampled universe by return this month?",
+      "metric": "pct_rank",
+      "op": ">",
+      "threshold": 0.75,
+      "units": "abs",
+      "why": "Cross-sectional rank captures supply-chain momentum and news edge without depending on market direction; base rate near 25%.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.253,
+        "brier_model": 0.2092,
+        "brier_base": 0.1892,
+        "gain_ci90": [
+          -0.02715,
+          -0.01268
+        ],
+        "skill": -0.1057,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:04"
+    },
+    "bottom_quartile_month": {
+      "name": "bottom_quartile_month",
+      "text": "Will {T} rank in the bottom quartile of the sampled universe by return this month?",
+      "metric": "pct_rank",
+      "op": "<",
+      "threshold": 0.25,
+      "units": "abs",
+      "why": "Identifies relative losers from supplier or customer disruptions; base rate near 25%.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.247,
+        "brier_model": 0.1939,
+        "brier_base": 0.1858,
+        "gain_ci90": [
+          -0.01592,
+          -0.00059
+        ],
+        "skill": -0.0436,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:04"
+    },
+    "above_median_rank": {
+      "name": "above_median_rank",
+      "text": "Will {T} finish the month above the median return of the sampled universe?",
+      "metric": "pct_rank",
+      "op": ">",
+      "threshold": 0.5,
+      "units": "abs",
+      "why": "Market-neutral ranking question with a roughly 50% base rate, so forecaster skill shows up clearly.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.5,
+        "brier_model": 0.2821,
+        "brier_base": 0.25,
+        "gain_ci90": [
+          -0.04183,
+          -0.02285
+        ],
+        "skill": -0.1284,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:04"
+    },
+    "outperform_spy_by_margin": {
+      "name": "outperform_spy_by_margin",
+      "text": "Will {T} beat SPY by more than 0.5 sigma this month?",
+      "metric": "rel_spy",
+      "op": ">",
+      "threshold": 0.5,
+      "units": "sigma",
+      "why": "Needs a meaningful margin over SPY, so it rewards real catalysts such as guidance or upstream demand over noise.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.301,
+        "brier_model": 0.2221,
+        "brier_base": 0.2033,
+        "gain_ci90": [
+          -0.02528,
+          -0.01194
+        ],
+        "skill": -0.0925,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:04"
+    },
+    "underperform_spy_by_margin": {
+      "name": "underperform_spy_by_margin",
+      "text": "Will {T} trail SPY by more than 0.5 sigma this month?",
+      "metric": "rel_spy",
+      "op": "<",
+      "threshold": -0.5,
+      "units": "sigma",
+      "why": "Mirror of the outperformance question; picks up negative supply-chain signals such as customer weakness or supplier constraints.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.323,
+        "brier_model": 0.2463,
+        "brier_base": 0.2184,
+        "gain_ci90": [
+          -0.03627,
+          -0.0192
+        ],
+        "skill": -0.1277,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:05"
+    },
+    "big_move_up_sigma": {
+      "name": "big_move_up_sigma",
+      "text": "Will {T} return more than 1 sigma this month?",
+      "metric": "ret",
+      "op": ">",
+      "threshold": 1.0,
+      "units": "sigma",
+      "why": "A large upward move needs a catalyst, so news and guidance should help; base rate roughly 15-25%.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.204,
+        "brier_model": 0.1418,
+        "brier_base": 0.1351,
+        "gain_ci90": [
+          -0.01153,
+          -0.00134
+        ],
+        "skill": -0.0496,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:05"
+    },
+    "significant_loss_sigma": {
+      "name": "significant_loss_sigma",
+      "text": "Will {T} lose more than 1 sigma this month?",
+      "metric": "ret",
+      "op": "<",
+      "threshold": -1.0,
+      "units": "sigma",
+      "why": "Large declines are often driven by negative upstream or downstream news, which gives a forecaster an edge over the base rate.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.161,
+        "brier_model": 0.1439,
+        "brier_base": 0.1319,
+        "gain_ci90": [
+          -0.01663,
+          -0.00674
+        ],
+        "skill": -0.091,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:05"
+    },
+    "lead_linked_peers_by_margin": {
+      "name": "lead_linked_peers_by_margin",
+      "text": "Will {T} beat the mean return of its graph-linked companies by more than 0.4 sigma this month?",
+      "metric": "rel_links",
+      "op": ">",
+      "threshold": 0.4,
+      "units": "sigma",
+      "why": "A stricter version of the tested beat_linked_peers question; the margin filters out noise and favors company-specific catalysts.",
+      "proposed_at": "2026-12-22T20:11:20",
+      "test": {
+        "n": 591,
+        "months_tested": 4,
+        "coverage": 0.984,
+        "base_rate": 0.285,
+        "brier_model": 0.217,
+        "brier_base": 0.206,
+        "gain_ci90": [
+          -0.01743,
+          -0.00517
+        ],
+        "skill": -0.0534,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-22T20:12:06"
     }
   },
-  "updated_at": "2026-12-10T02:18:54"
+  "updated_at": "2026-12-22T20:12:06"
 }

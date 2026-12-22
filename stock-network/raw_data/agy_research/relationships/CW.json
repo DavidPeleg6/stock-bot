@@ -1,0 +1,304 @@
+{
+  "ticker": "CW",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies nuclear propulsion valves, pumps, and related equipment to General Dynamics Electric Boat for Virginia-class and Columbia-class submarines.",
+      "revenue_exposure": "unknown (<10% of CW revenue per FY2025 10-K; >$140M contracts awarded Nov 2026 through 2030)",
+      "strength": "critical",
+      "hypothesis": "If General Dynamics Electric Boat accelerates or delays Virginia-class or Columbia-class submarine deliveries, then CW's Naval & Power segment revenue will move proportionally within 2-4 quarters.",
+      "source": "Curtiss-Wright Press Release, Nov 2026 (curtisswright.com); FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies commercial aircraft sensors/actuation and MOSA-aligned mission computers for the USAF C-17 Globemaster III flight deck refresh.",
+      "revenue_exposure": "unknown (<10% of CW revenue per FY2025 10-K; >$400M lifetime C-17 award in Feb 2026)",
+      "strength": "strong",
+      "hypothesis": "If Boeing increases commercial narrowbody/widebody build rates or C-17 avionics retrofit cadence, then CW's Aerospace & Industrial and Defense Electronics backlogs will expand within 2 quarters.",
+      "source": "Curtiss-Wright FY2025 Form 10-K (filed Feb 12, 2026); Curtiss-Wright Press Release, Feb 2026 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies commercial aerospace sensors, actuation hardware, and jointly developed HCR-25 cockpit voice/flight data recorders certified for Airbus A320-series aircraft.",
+      "revenue_exposure": "unknown (<10% of CW revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Airbus increases A320-family production rates or fleet retrofits for 25-hour cockpit voice recorder mandates, then CW's commercial aerospace OEM revenue will rise within 2 quarters.",
+      "source": "Curtiss-Wright FY2025 Form 10-K (filed Feb 12, 2026); Curtiss-Wright HCR-25 Certification Release, early 2025 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies ruggedized MOSA/SOSA sensor processing hardware for Northrop Grumman's ATHENA sensor on the U.S. Army Improved Threat Detection System.",
+      "revenue_exposure": "unknown (<10% of CW revenue; ~$14M Phase II contract awarded Sep 2026)",
+      "strength": "moderate",
+      "hypothesis": "If Northrop Grumman's ITDS/ATHENA program advances from Phase II development to full-rate production for AH-64 Apache fleets, then CW's Defense Electronics orders will increase within 4 quarters.",
+      "source": "Curtiss-Wright Press Release, Sep 2026 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNMBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies Turret Drive Stabilization Systems (TDSS), gyroscopes, and ruggedized power management for Rheinmetall's XM30, Boxer, Lynx, and Skyranger platforms.",
+      "revenue_exposure": "unknown (<10% of CW revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Rheinmetall wins additional European ground vehicle and air-defense production orders or advances the U.S. Army XM30 to EMD/production, then CW's Defense Electronics international ground defense revenue will grow within 2-4 quarters.",
+      "source": "Curtiss-Wright Press Releases, Mar/Sep/Oct 2025 (curtisswright.com / BusinessWire)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Strategic partnership to design, qualify, test, and supply non-programmable diverse Reactor Protection Systems for Rolls-Royce's global SMR fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rolls-Royce SMR achieves final investment decisions and regulatory milestones in the UK and Czech Republic, then CW's Naval & Power commercial nuclear backlog will step up materially within 4-8 quarters.",
+      "source": "Curtiss-Wright Press Release, Aug 2025 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Jointly developed and commercialized the Honeywell Connected Recorder-25 (HCR-25) next-generation 25-hour cockpit voice and flight data recorder.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FAA and EASA 25-hour CVR mandates drive airline retrofit demand for the HCR-25 on Boeing and Airbus fleets, then CW's Aerospace & Industrial avionics sales will grow within 2-4 quarters.",
+      "source": "Curtiss-Wright Press Releases, early 2025 (curtisswright.com / AviTrader)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CEG",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Supplies safety-related electrical, control, sensor, and radiation-monitoring equipment to Constellation Energy's operating nuclear fleet for uprates and life extensions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Constellation Energy accelerates nuclear plant power uprates and 80-year license extensions to serve hyperscaler PPAs, then CW's commercial nuclear aftermarket orders will rise within 2-4 quarters.",
+      "source": "NRC filings & Nuclear Fleet Reports, 2025-2026; Curtiss-Wright Round Rock Expansion Release, late 2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "OEM partnership integrating NVIDIA IGX Thor (Blackwell GPU + Arm Neoverse CPU) and AI software into CW's ruggedized PacStar 431 tactical edge AI module.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. defense agencies accelerate procurement of ruggedized edge-AI C5ISR systems, then CW's Defense Electronics embedded computing revenue will outperform segment growth within 2-4 quarters.",
+      "source": "Curtiss-Wright OEM Partnership & PacStar 431 Releases, Mar & late 2025 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources AMD/Xilinx Versal Adaptive SoCs and FPGAs as an AMD Adaptive Computing Elite Partner for ruggedized 3U/6U OpenVPX and SOSA defense boards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMD experiences lead-time constraints or architectural transitions on Versal Adaptive SoCs, then CW's Defense Electronics delivery schedules could face delays within 2 quarters.",
+      "source": "Curtiss-Wright AMD Adaptive Computing Partner Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources Intel Core and Atom processors for integration into ruggedized COTS mission computers such as the DuraCOR series.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel discontinues or delays embedded-lifecycle processor SKUs used in MOSA mission computers, then CW will incur qualification and redesign costs within 2-4 quarters.",
+      "source": "Curtiss-Wright DuraCOR Product Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NXPI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources NXP Layerscape Arm-based processors with 15+ year extended lifecycle availability for SWaP-constrained military embedded computing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NXP extends or shortens its long-lifecycle Layerscape supply commitments, then CW's Defense Electronics obsolescence-management margins will shift within 4 quarters.",
+      "source": "Curtiss-Wright Embedded Computing Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Sources Texas Instruments low-power processing and analog/power management semiconductors for ruggedized aerospace and defense electronics.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Texas Instruments tightens allocation on military-grade analog components, then CW's Defense Electronics manufacturing lead times will lengthen within 2 quarters.",
+      "source": "Curtiss-Wright Embedded Computing Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ARM",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Utilizes Arm processor architectures (via NXP Layerscape and NVIDIA IGX Thor Neoverse V3AE) to meet strict military SWaP constraints.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Arm-based defense software ecosystems gain broader DoD MOSA adoption over x86, then CW's Arm-based tactical computing mix will increase within 4 quarters.",
+      "source": "Curtiss-Wright PacStar 431 & Embedded Computing Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PCAR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies heavy-duty commercial vehicle components including electronic throttle controls, transmission shifters, and power electronics to PACCAR.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If North American Class 8 truck production at PACCAR declines by >10% YoY, then CW's Aerospace & Industrial vehicle sales will contract within 1-2 quarters.",
+      "source": "Curtiss-Wright Industrial Vehicle Disclosures, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides OEM-approved specialized surface treatments (shot peening and engineered coatings) for Cummins powertrain and industrial components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Cummins industrial engine production volumes fall sharply, then CW's Surface Technologies utilization will decline within 1-2 quarters.",
+      "source": "Curtiss-Wright Surface Technologies Approvals, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides OEM-approved shot peening and engineered surface coatings for Caterpillar heavy equipment components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Caterpillar construction and mining equipment builds slow, then CW's industrial surface treatment revenue will soften within 2 quarters.",
+      "source": "Curtiss-Wright Surface Technologies Approvals, 2025-2026 (curtisswright.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Holds OEM supplier approvals to provide surface enhancement and dry-film lubricant coatings for Ford automotive components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Ford reduces North American vehicle assembly volumes, then CW's automotive surface-treatment revenue will dip within 1-2 quarters.",
+      "source": "Curtiss-Wright Surface Technologies Approvals, 2025-2026 (curtisswright.com)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Holds OEM supplier approvals to provide surface enhancement and dry-film lubricant coatings for General Motors automotive components.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If General Motors cuts powertrain component output, then CW's automotive surface-treatment revenue will soften within 1-2 quarters.",
+      "source": "Curtiss-Wright Surface Technologies Approvals, 2025-2026 (curtisswright.com)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in C5ISR systems, tactical communications, and ruggedized defense electronics for U.S. and allied military modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If L3Harris captures a larger share of DoD tactical communications budgets, then CW's Defense Electronics tactical comms growth will moderate within 2-4 quarters.",
+      "source": "Curtiss-Wright FY2025 Form 10-K & Peer Disclosures, 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in defense electronics, specialized aerospace/industrial sensors, and rugged embedded computing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Teledyne accelerates acquisitions or pricing competition in defense sensors, then CW's Defense Electronics operating margins could face pressure within 4 quarters.",
+      "source": "Curtiss-Wright FY2025 Form 10-K & Peer Disclosures, 2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HUBB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in industrial electrical components and harsh-environment power/control hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Hubbell expands share in utility and industrial electrical instrumentation, then CW's industrial component pricing power could soften within 4 quarters.",
+      "source": "Seeking Alpha / Peer Benchmarking Disclosures, 2025-2026",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "BWXT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: primary direct competitor in U.S. naval nuclear propulsion components and commercial nuclear/SMR equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BWX Technologies wins incremental scope on U.S. Navy submarine or SMR reactor components, then CW's Naval & Power market share expansion could slow within 4 quarters.",
+      "source": "MarketBeat / Defense Peer Disclosures, 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRCY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: primary direct competitor in OpenVPX/SOSA ruggedized defense electronics, edge AI, and EW processing modules.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mercury Systems resolves its execution bottlenecks and wins key MOSA avionics/EW awards, then CW's Defense Electronics win rate will face headwinds within 2-4 quarters.",
+      "source": "Mercury Systems & Curtiss-Wright Product Disclosures, 2025-2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WWD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: direct competitor in aerospace and industrial electromechanical actuation and motion-control systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Woodward gains share on next-generation commercial or defense actuation programs, then CW's Aerospace & Industrial actuation growth will moderate within 4 quarters.",
+      "source": "GNG Research / Aerospace Peer Disclosures, 2025-2026",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TDG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: direct competitor in proprietary flight-critical aerospace components and aftermarket subsystems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TransDigm acquires overlapping aerospace component suppliers, then CW's M&A pipeline and aftermarket pricing leverage could face competition within 4 quarters.",
+      "source": "GlobalData / Aerospace Peer Disclosures, 2025-2026",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Curtiss-Wright's FY2025 Form 10-K (total net sales $3,498.4M), no single commercial customer accounts for more than 10% of consolidated revenue. However, the U.S. Government is CW's largest overarching end customer: U.S. defense-related sales represent ~47% of consolidated revenue, and combined U.S. and foreign government end-use sales represent ~57% of total net sales, largely routed through prime contractors (e.g., General Dynamics Electric Boat, Boeing, Northrop Grumman) and Bechtel Plant Machinery, Inc. (>$225M naval nuclear award in Nov 2026) supporting Virginia-class, Columbia-class, and Ford-class programs.",
+  "key_risks": [
+    "High government/defense budget dependence (~47% U.S. defense; ~57% total government end-use) exposes CW to DoD continuing resolutions, program delays, and shipbuilding cadence shifts.",
+    "Single-source supplier dependencies and specialized semiconductor/raw-material lead times in defense electronics and nuclear safety-qualified components.",
+    "Execution and qualification risks on long-cycle nuclear/SMR programs (Westinghouse AP1000, Rolls-Royce SMR, X-energy) and multi-year naval contracts running through 2030.",
+    "Cyclical exposure in commercial aerospace OEM build rates (Boeing, Airbus) and North American heavy-duty truck/industrial markets (PACCAR, Cummins, Caterpillar)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:20:29",
+    "seconds": 51
+  }
+}

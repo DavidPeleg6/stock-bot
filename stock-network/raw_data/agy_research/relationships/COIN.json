@@ -1,0 +1,227 @@
+{
+  "ticker": "COIN",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "CRCL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Circle issues USDC and shares reserve interest income with Coinbase (100% on-platform, 50% off-platform residual), making stablecoins Coinbase's second-largest revenue pillar.",
+      "revenue_exposure": "~18.8% of COIN total revenue ($1.35B of $7.18B in FY2025) and ~$1.4B in Circle distribution costs paid to COIN in FY2025",
+      "strength": "critical",
+      "hypothesis": "If average short-term US Treasury yields fall by 150 bps across a fiscal year, then Coinbase's annual stablecoin revenue from the Circle arrangement will decline by ~$540M within 4 quarters.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026) and Circle Internet Group SEC filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides Coinbase's primary cloud compute, EKS, Graviton, and database infrastructure required to keep the exchange and wallets online during crypto volatility.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage in US-East, then Coinbase's retail and institutional trading volumes will drop measurably during the outage window within 24 hours.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026) and AWS Coinbase engineering case studies",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Coinbase Custody Trust serves as primary bitcoin custodian and Coinbase Inc. as prime execution agent for BlackRock's iShares Bitcoin Trust (IBIT), while BlackRock manages the Circle Reserve Fund and co-founded the Open USD consortium with Coinbase.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BlackRock shifts a majority of IBIT bitcoin custody to secondary custodian Anchorage Digital Bank, then Coinbase's institutional custody revenue and AUC growth will decelerate within 2 quarters.",
+      "source": "iShares Bitcoin Trust (IBIT) Form 10-K / Form 10-Q SEC filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Apple's App Store serves as a primary mobile distribution channel for the Coinbase and Base/Coinbase Wallet iOS apps, exposing Coinbase to Apple's crypto policy restrictions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple tightens App Store rules restricting on-chain dApp or NFT features on iOS, then Coinbase's retail mobile onboarding and wallet engagement will decline within 1 quarter.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud provides cloud/BigQuery blockchain data infrastructure and Google Play mobile distribution, and partnered with Coinbase on the Agent Payments Protocol (AP2) integrating x402 stablecoin rails.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud's AP2 agentic commerce adoption accelerates among enterprise merchants, then Base and USDC settlement volume via x402 will increase within 4 quarters.",
+      "source": "Google Cloud Agent Payments Protocol (AP2) announcement (Sep 2025) and Coinbase FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase partnered with Coinbase to enable direct Chase bank-to-wallet API linking, Chase credit card funding, and 1:1 Chase Ultimate Rewards point conversion into crypto.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan Chase expands Ultimate Rewards crypto conversion to all Sapphire and Freedom cardholders, then Coinbase's US retail funded accounts and net inflows will rise within 2 quarters.",
+      "source": "JPMorgan Chase & Coinbase partnership announcement (Jul 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa powers the Coinbase Card prepaid debit program and Visa Direct real-time debit funding, and collaborates with Coinbase on Base stablecoin settlement pilots and the Open USD consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa expands Base USDC settlement to additional European and US merchant acquirers, then on-chain USDC transaction velocity on Coinbase's Base L2 will rise within 3 quarters.",
+      "source": "Visa & Coinbase Visa Direct / Open USD announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard included Coinbase in its March 2026 global Crypto Partner Program and co-founded the Open USD stablecoin consortium with Coinbase to connect on-chain payments to merchant networks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mastercard's Crypto Partner Program integrates Base USDC settlement into mainstream merchant checkout, then Coinbase's merchant payment volume will increase within 4 quarters.",
+      "source": "Mastercard Crypto Partner Program (Mar 2026) and Open USD consortium disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "American Express partnered with Coinbase in June 2025 to launch the Coinbase One Card, a credit card on the AmEx network that earns Bitcoin rewards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase One Card adoption drives higher Coinbase One subscription retention, then Coinbase's subscription and services revenue per retail MTUs will increase within 3 quarters.",
+      "source": "American Express & Coinbase One Card launch announcement (Jun 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citigroup integrated its Virtual Account Wallet BaaS with Coinbase Virtual Accounts for automated fiat-to-stablecoin conversion and enabled Spring by Citi clients to accept Coinbase Payments, while also competing via Citi Custody+.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup's institutional clients adopt Spring by Citi stablecoin checkouts at scale, then Coinbase Payments institutional settlement volume will grow within 4 quarters.",
+      "source": "Citigroup & Coinbase digital asset payments collaboration announcement (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify partnered with Coinbase in June 2025 to launch native USDC payments on Base via Shopify Payments and the Commerce Payments Protocol, settling over $42M across 448,000+ transactions by late 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify defaults USDC on Base to enabled across all Shop Pay merchants globally, then Coinbase Developer Platform and Base commerce volume will increase materially within 2 quarters.",
+      "source": "Coinbase & Shopify Commerce Payments Protocol announcement (Jun 2025) and 2026 protocol volume reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Cloudflare and Coinbase co-launched the x402 Foundation (transitioned to the Linux Foundation in 2026) to standardize HTTP 402 stablecoin micro-payments for AI agents and APIs via Cloudflare Wallets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cloudflare's Monetization Gateway exits beta and drives widespread pay-per-crawl AI agent traffic, then x402 USDC micro-payment transactions on Base will surge within 4 quarters.",
+      "source": "Cloudflare & Coinbase x402 Foundation announcement (Sep 23, 2025) and 2026 Linux Foundation updates",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Coinbase uses Snowflake's Feature Store and Model Registry to run real-time and batch machine learning workflows for automated fraud, bot detection, and account unbanning.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase expands Snowflake online inference across additional compliance and fraud models, then Coinbase's customer support and manual review operating expenses per user will decline within 3 quarters.",
+      "source": "Snowflake & Coinbase engineering case study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal partnered with Coinbase to offer zero-fee 1:1 USD-to-PYUSD conversions across retail and institutional custody, while also competing with Coinbase for retail crypto trading via PayPal and Venmo.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal scales PYUSD merchant and cross-border volume via Coinbase's zero-fee institutional rails, then Coinbase's non-USDC stablecoin custody balances will increase within 3 quarters.",
+      "source": "Coinbase & PayPal PYUSD partnership announcement and Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Robinhood Markets competes directly with Coinbase for US and international retail crypto trading volume, active traders, and fee capture across spot and derivatives.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Robinhood expands zero-commission or lower-spread crypto offerings and captures retail altcoin share, then Coinbase's retail consumer transaction take rate or market share will compress within 2 quarters.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block's Cash App competes with Coinbase for retail Bitcoin buying, peer-to-peer crypto transfers, and consumer wallet engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Block integrates broader multi-asset or stablecoin yield features into Cash App, then Coinbase's entry-level US retail transacting user growth will slow within 3 quarters.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes for retail and high-net-worth investment wallet share and poses a competitive threat as traditional brokerages expand into spot digital assets and crypto derivatives.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Charles Schwab launches direct spot crypto trading for its retail brokerage client base, then Coinbase's US retail net inflows and AUC share will face headwinds within 2 quarters.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GLXY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Galaxy Digital competes with Coinbase Prime across institutional OTC trading, digital asset custody, staking, and institutional prime brokerage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Galaxy Digital wins major institutional ETF or corporate treasury mandates away from Coinbase Prime, then Coinbase's institutional transaction and custody market share will decline within 3 quarters.",
+      "source": "Coinbase FY2025 Form 10-K (Feb 12, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSTR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Strategy (formerly MicroStrategy) uses Coinbase Prime as a primary institutional custodian for a substantial portion of its corporate Bitcoin treasury alongside multi-custody providers like Fidelity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Strategy shifts a majority of its corporate Bitcoin treasury out of Coinbase Prime to competing custodians, then Coinbase's institutional Assets Under Custody (AUC) will drop measurably within 1 quarter.",
+      "source": "Market and on-chain custody reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K (filed Feb 12, 2026), Coinbase reports a broadly distributed retail and institutional user base with no single end-customer accounting for 10% or more of total revenue. However, Coinbase exhibits heavy structural partner and product concentration: its revenue-sharing arrangement with Circle (CRCL) generated $1.35B in stablecoin revenue (~18.8% of $7.18B total FY2025 revenue), transaction revenue remains concentrated in Bitcoin and Ethereum trading volumes, and institutional custody AUC relies heavily on BlackRock's spot crypto ETFs (IBIT/ETHA).",
+  "key_risks": [
+    "Interest rate sensitivity on USDC reserve income: a 150 bps rate decline would cut annual stablecoin revenue by ~$540.3M (FY2025 10-K).",
+    "Cloud and mobile platform concentration: operational dependence on AWS for core exchange infrastructure and on Apple App Store / Google Play for mobile app distribution and crypto policy compliance.",
+    "ETF custody concentration and bank competition: secondary custodians like Anchorage Digital (IBIT) and Wall Street custody launches (e.g., Citigroup Custody+) threaten Coinbase Prime's institutional custody share.",
+    "Retail fee compression from fintech and brokerage competitors such as Robinhood (HOOD), Block (XYZ), PayPal (PYPL), and Charles Schwab (SCHW)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:23:53",
+    "seconds": 59
+  }
+}

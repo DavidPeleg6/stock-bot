@@ -1,0 +1,228 @@
+{
+  "ticker": "OCTV",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "HXGBY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Former parent company Hexagon AB spun off Octave Intelligence plc in May 2026 and provides transitional IT, administrative, and operational support under a Master Transition Services Agreement (TSA).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Octave experiences delays in exiting the Hexagon TSA and standing up independent IT systems, then Octave will incur higher-than-guided standalone corporate operating expenses within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Registration Statement (May 12, 2026) / Hexagon AB AGM Spin-Off Disclosures (April 24, 2026), https://www.sec.gov/edgar/browse/?CIK=0002083632",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides the primary cloud-native infrastructure and AWS Marketplace distribution channel for Octave Attune EAM and Octave Reliance Go.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS raises cloud compute/egress pricing or suffers a prolonged multi-region outage, then Octave's SaaS gross margins and SLA compliance will deteriorate within 1-2 quarters.",
+      "source": "Octave Intelligence Q2/Q3 2026 Form 10-Q & Veolia AWS Marketplace Partnership Announcement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure multi-cloud tooling and the Microsoft Azure Marketplace, where Octave launched its Sequence and OnSite products in Q3 2026 to accelerate enterprise SaaS distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise procurement shifts further toward Azure Marketplace committed-spend drawdowns, then Octave's SaaS ARR growth from Sequence and OnSite will accelerate within 2-3 quarters.",
+      "source": "Octave Intelligence Q3 2026 Earnings Call & Form 10-Q (November 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBGSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider Electric's AVEVA unit competes head-to-head with Octave in process, power, and marine engineering design, plant operations, and asset performance management (APM) software.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AVEVA bundles aggressive AI-enabled APM pricing with Schneider Electric's industrial automation hardware, then Octave's win rates and net dollar retention in process industries will compress within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & Industry Competitive Analysis (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BSY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bentley Systems competes directly with Octave across infrastructure engineering, public works, utilities, and large-scale capital project lifecycle software.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bentley Systems accelerates cloud digital-twin adoption among civil and utility owner-operators, then Octave's net new ARR in infrastructure and geospatial segments will slow within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Competitive Landscape Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Autodesk competes with Octave's design and Bricsys CAD/BIM offerings across architecture, engineering, construction, and asset build-to-operate workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Autodesk increases discounting on AEC Collection and Construction Cloud renewals, then Octave's Bricsys and design-phase license conversions will face pricing pressure within 2-3 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Industry Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dassault Systèmes competes with Octave in industrial plant modeling, product lifecycle management (PLM), simulation, and enterprise digital twins.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dassault Systèmes expands 3DEXPERIENCE adoption from discrete manufacturing into process and capital-intensive plants, then Octave will face stiffer competition in large multi-site digital twin RFPs within 3-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Industry Reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Siemens Digital Industries Software competes with Octave in industrial PLM, plant engineering simulation, and operational digital twin platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Siemens integrates its Xcelerator industrial AI tools more tightly with shop-floor automation, then Octave's standalone cross-sell into hybrid manufacturing accounts will face longer sales cycles within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Industry Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PTC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PTC competes with Octave in industrial IoT, digital thread, and asset lifecycle management software for complex industrial environments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PTC expands its Windchill and ThingWorx deployments across heavy industrial operators, then Octave's Attune APM and ETQ quality management upsell velocity will moderate within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Industry Reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM competes directly with Octave Attune EAM via IBM Maximo Application Suite in enterprise asset management and AI-driven maintenance optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If IBM accelerates Maximo SaaS migrations among large utilities and energy operators, then Octave Attune EAM's replacement win rate will decline within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 EAM Market Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRMB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trimble competes with Octave across geospatial tracking, construction management, and infrastructure asset lifecycle workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Trimble deepens integration between its field hardware and civil construction cloud software, then Octave's geospatial and construction software attach rates will face headwinds within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 Information Statement (May 12, 2026) & 2026 Industry Reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ExxonMobil deploys Octave's capital-project and engineering software (including Loop Material Readiness via EPC contractors) to manage refinery expansions and industrial asset data.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If ExxonMobil cuts downstream and chemical capital expenditure budgets, then Octave's project-linked engineering software bookings will soften within 2-4 quarters.",
+      "source": "Octave Intelligence Customer Case Studies & 2026 SEC Filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Chevron uses Octave's Loop Material Readiness and asset lifecycle software to track materials and components across major refinery modernizations and upstream capital projects.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If Chevron defers major facility modernization or upstream joint-venture turnarounds, then Octave's material-readiness and engineering SaaS expansion in energy will slow within 2-4 quarters.",
+      "source": "Octave Intelligence Customer Case Studies & 2026 SEC Filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LIN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Linde Engineering uses Octave's engineering design and interoperability interfaces to integrate plant data across industrial gas and chemical facility projects.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If Linde slows new industrial gas plant EPC awards, then Octave's engineering design seat renewals at Linde will decelerate within 2-4 quarters.",
+      "source": "Octave Intelligence Engineering Design Case Studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VEOEY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Veolia Environnement renewed and expanded a 5-year agreement in July 2026 for Octave Attune EAM via AWS Marketplace to support over 10,000 users across global water, waste, and energy networks.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "strong",
+      "hypothesis": "If Veolia accelerates global site rollouts of Octave Attune EAM beyond its initial 10,000-user scope, then Octave's SaaS ARR growth will see measurable upside within 2-3 quarters.",
+      "source": "Octave Intelligence Press Release (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fluor Corporation joined Octave CoLabs as a launch participant in July 2026 to co-develop and deploy agentic AI workflows across complex EPC project delivery.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "strong",
+      "hypothesis": "If Fluor converts its Octave CoLabs agentic AI pilots into enterprise-wide commercial subscriptions, then Octave's AI product attach rate across EPC peers will increase within 2-4 quarters.",
+      "source": "Octave Intelligence Q2 2026 Earnings Call (August 12, 2026) & Octave CoLabs Launch Release (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BASFY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BASF uses Octave's digital twin platform (Octave Alto/Luciad) to power smart-site situational awareness and facility operations at major chemical sites such as Antwerp.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If European chemical production utilization at BASF remains depressed, then Octave's discretionary digital-twin expansion seats at BASF will be delayed within 2-4 quarters.",
+      "source": "Octave Intelligence Digital Twin Case Studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BMWYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BMW Group is a marquee enterprise customer utilizing Octave's industrial and operational intelligence software across manufacturing operations.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If BMW Group slows capital spending on smart-factory digitization, then Octave's discrete manufacturing expansion revenue will moderate within 2-4 quarters.",
+      "source": "Octave Intelligence Form 10 / 2026 SEC Filings & Customer Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "United Airlines is a named enterprise customer using Octave's mission-critical asset and operational intelligence software.",
+      "revenue_exposure": "<1-2% of OCTV revenue (2026 SEC filings)",
+      "strength": "weak",
+      "hypothesis": "If United Airlines increases MRO and fleet-asset digitization budgets, then Octave's transportation vertical ARR will expand within 2-4 quarters.",
+      "source": "Octave Intelligence 2026 SEC Filings",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Octave Intelligence plc has a highly diversified global customer base across chemicals, energy, EPC, infrastructure, and discrete manufacturing; per its 2026 Form 10 and Form 10-Q filings, no single customer accounts for a material share of revenue (individual customers are below 1-2% of total revenue).",
+  "key_risks": [
+    "Execution risk in transitioning legacy perpetual-license customers to SaaS recurring subscriptions (SaaS was ~1/3 of $1.171B ARR in Q3 2026)",
+    "Standalone separation and operational transition risk under the Master Transition Services Agreement (TSA) with former parent Hexagon AB following the May 2026 spin-off",
+    "Dependence on third-party hyperscalers (AWS and Microsoft Azure) for cloud hosting and marketplace distribution, alongside potential competition from hyperscaler-native AI/IoT tools",
+    "Intense competition from larger industrial software and EAM incumbents including AVEVA (Schneider Electric), Bentley Systems, Autodesk, Siemens, Dassault Systèmes, and IBM Maximo",
+    "Macroeconomic and capex cyclicality across heavy industrial, energy, chemicals, and EPC end-markets affecting large enterprise deal timing and deployment cycles"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:26:10",
+    "seconds": 53
+  }
+}

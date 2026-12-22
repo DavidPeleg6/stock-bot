@@ -1,0 +1,140 @@
+{
+  "ticker": "GSAT",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GSAT allocates 85% of its satellite network capacity to power Apple's iPhone Emergency SOS and satellite messaging services, while Apple also holds a 20% equity stake in Globalstar SPE and provides infrastructure prepayments.",
+      "revenue_exposure": "63% of GSAT revenue (FY2025 Form 10-K, up from 58% in FY2024 and 49% in FY2023)",
+      "strength": "critical",
+      "hypothesis": "If Apple shifts iPhone satellite messaging traffic to an alternative D2D provider or terminates its services agreement, then GSAT's annual service revenue will decline by more than 50% within 12 months.",
+      "source": "Globalstar FY2025 Form 10-K (filed Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Amazon entered a definitive merger agreement on April 14, 2026 to acquire Globalstar for ~$11.6B ($90.00 per share) to integrate GSAT's MSS spectrum, ground infrastructure, and constellation into Amazon Leo.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If remaining closing conditions for the Amazon-Globalstar merger fail to clear by year-end 2027, then GSAT's share price will re-rate downward toward its pre-announcement standalone valuation within 30 days of deal termination.",
+      "source": "Globalstar / Amazon Definitive Merger Agreement Press Release (Apr 14, 2026); FCC Space Bureau License Transfer Approval (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MDA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "MDA Space serves as prime contractor manufacturing GSAT's 17 replacement LEO satellites (~$329.3M contract) and over 50 third-generation C-3 satellites, with the first 8 replacement satellites launched in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MDA Space delays final assembly and delivery of GSAT's remaining replacement and C-3 satellites by more than 6 months, then GSAT will face up to $110M in milestone-based downward consideration adjustments under the Amazon merger agreement within 12 months.",
+      "source": "Globalstar FY2025 Form 10-K (filed Feb 27, 2026); MDA Space Launch Announcement (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RKLB",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Rocket Lab is the primary subcontractor to MDA Space under a $143M award to design and manufacture 17 Lightning-class spacecraft buses and Satellite Operations Control Center software for GSAT's replenishment constellation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rocket Lab experiences production or quality defects in its remaining Lightning spacecraft buses, then GSAT's full replenishment constellation deployment will slip by at least one quarter within 6 months.",
+      "source": "Rocket Lab / MDA Space Subcontract Disclosures & Globalstar Launch Coverage (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "GSAT supplies its XCOM RAN private 5G wireless system operating on Band n53 spectrum for high-density automated warehouse and distribution center operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart expands XCOM RAN deployments across additional regional distribution centers, then GSAT's non-wholesale enterprise and equipment revenue will grow by at least 15% year-over-year within 4 quarters.",
+      "source": "FCC XCOM Labs Experimental/Commercial Filings & Light Reading Reporting (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Zebra Technologies integrated support for GSAT's licensed Band n53 spectrum into its enterprise hardware (such as ET401 tablets) to enable private 5G connectivity over XCOM RAN.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Zebra's Band n53-enabled ET401 tablets accelerates in logistics and manufacturing, then GSAT's XCOM RAN commercial pipeline and licensing inquiries will increase measurably within 2 quarters.",
+      "source": "Globalstar & GSMA Intelligence Ecosystem Collaboration Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "QCOM",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Qualcomm integrates GSAT's Band 53/n53 spectrum support into Snapdragon 5G modems (X65 and newer), enabling compatible smartphones, routers, and IoT modules to operate on GSAT's terrestrial spectrum.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Qualcomm removes or deprioritizes Band n53 RF front-end support in next-generation Snapdragon modem reference designs, then GSAT's addressable device ecosystem for XCOM RAN private 5G will contract within 12 months.",
+      "source": "Globalstar Band n53 / XCOM RAN Technical & Ecosystem Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASTS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AST SpaceMobile competes directly in Direct-to-Device (D2D) satellite-to-smartphone connectivity and was selected in December 2026 by the AT&T, T-Mobile, and Verizon joint venture to deliver space-based cellular broadband.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AST SpaceMobile achieves commercial D2D broadband service with U.S. Tier-1 carriers ahead of GSAT's C-3 constellation rollout, then GSAT's standalone wholesale D2D pricing power with non-Apple carriers will decline within 12 months.",
+      "source": "AT&T / T-Mobile / Verizon JV & AST SpaceMobile Announcement (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IRDM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Iridium operates a cross-linked LEO Mobile Satellite Services constellation that competes directly with GSAT in commercial IoT, asset tracking, maritime/enterprise safety, and 5G NTN connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Iridium captures accelerating 5G NTN IoT roaming share via standard chipset integration, then GSAT's Commercial IoT subscriber ARPU growth will slow below 5% year-over-year within 4 quarters.",
+      "source": "Globalstar FY2025 Form 10-K & Industry MSS Competitive Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Viasat (including Inmarsat) competes with GSAT in L-band/S-band Mobile Satellite Services, industrial IoT, and enterprise/mobility satellite communications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Viasat bundles low-cost L-band IoT services aggressively with its maritime and aviation broadband contracts, then GSAT's enterprise IoT net additions will decelerate within 3 quarters.",
+      "source": "Industry MSS Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SATS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "EchoStar competes in Mobile Satellite Services and enterprise satellite networking through EchoStar Mobile and Hughes, while also divesting spectrum assets to SpaceX and AT&T in 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EchoStar's spectrum sales to SpaceX accelerate Starlink's Direct-to-Cell MSS capabilities, then competitive pressure on GSAT's spectrum valuation and D2D wholesale rates will increase within 12 months.",
+      "source": "EchoStar Spectrum Sale Disclosures & Industry Reporting (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Extreme single-customer concentration: Apple (AAPL) accounted for 63% of Globalstar's total revenue in FY2025 (up from 58% in FY2024 and 49% in FY2023), with 85% of network capacity allocated to Apple and no other single customer exceeding 10% of revenue (FY2025 Form 10-K).",
+  "key_risks": [
+    "Extreme customer concentration in Apple (63% of FY2025 revenue), creating severe revenue and cash-flow vulnerability if Apple alters its satellite services architecture or transitions traffic to another provider.",
+    "M&A execution and closing risk on the ~$11.6B Amazon acquisition (expected 2027 close), including up to $110M in downward consideration adjustments if GSAT misses satellite or operational milestones.",
+    "Supply-chain and launch schedule dependency on MDA Space (prime contractor), Rocket Lab (satellite buses), and private launch provider SpaceX (Falcon 9) for timely replenishment and C-3 constellation deployment.",
+    "Intensifying Direct-to-Device (D2D) competition from AST SpaceMobile (backed by the AT&T/T-Mobile/Verizon JV announced Dec 2026) and SpaceX's Starlink Direct-to-Cell.",
+    "FCC and international regulatory spectrum-sharing disputes over 2 GHz / L-band / S-band MSS rights that could constrain capacity or delay C-3 global commercialization."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:28:12",
+    "seconds": 49
+  }
+}

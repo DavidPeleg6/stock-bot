@@ -1,0 +1,217 @@
+{
+  "ticker": "SHEL",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "SLB",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "SLB supplies deepwater drilling, well intervention, completions, and AI-enabled subsurface software (Petrel and Lumi) across Shell's global upstream assets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shell cuts upstream deepwater drilling capex by 15% or more, then SLB's offshore well-construction and intervention order intake will decline within two quarters.",
+      "source": "SLB press releases (Jan 2025 deepwater drilling; Dec 2025 Lumi AI collaboration; Aug 2026 Brunei; Dec 2026 Venezuela)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HAL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Halliburton provides integrated deepwater completions, sand control equipment, and ROCS tubing-hanger installation technology for Shell offshore developments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell accelerates or delays sanctioning of deepwater phases like Malikai Phase 3, then Halliburton's Asia-Pacific completion equipment revenue will shift correspondingly within 2-4 quarters.",
+      "source": "Halliburton press release (Dec 2026 Malikai Phase 3 contract) and Ghana Upstream / industry reports (Oct 2025 ROCS framework)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BKR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Baker Hughes supplies turbomachinery, liquefaction equipment, and low-carbon technology for Shell-led LNG developments including LNG Canada.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell takes FID on additional LNG liquefaction trains such as LNG Canada Phase 2, then Baker Hughes' Industrial & Energy Technology orders will increase within two quarters.",
+      "source": "Ocean News / LNG Prime & industry reporting on LNG Canada Phase 2 FID (Oct 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AI",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "C3.ai provides the C3 AI Reliability and C3 Agentic AI Platform to monitor and diagnose over 13,000 pieces of Shell's global industrial equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell expands C3 AI Agentic AI deployment to additional downstream and upstream facilities, then C3.ai's subscription revenue and remaining performance obligations will rise within two quarters.",
+      "source": "C3.ai press release (June 4, 2026), https://c3.ai",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure hosts Shell's enterprise AI reliability workloads, C3 Agentic AI Platform, and Azure OpenAI subsurface/contract workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shell migrates additional legacy subsurface and industrial AI workloads onto Azure, then Microsoft's Intelligent Cloud energy-vertical consumption will grow within two quarters.",
+      "source": "C3.ai & Microsoft joint release (June 4, 2026); PDP Spectra (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Shell Energy Europe acts as Google's 24/7 carbon-free energy manager in the UK, using battery storage and renewable trading to power Google data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google expands UK AI data center capacity at Waltham Cross and nearby hubs, then Shell Energy Europe's contracted BESS and clean-power management volumes will increase within 2-4 quarters.",
+      "source": "Shell plc press release (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Shell Business Recharge Solutions (SBRS) supplies up to 400 kW heavy-duty EV truck-charging hubs in Germany for Amazon's eHGV logistics fleet (while Shell also uses AWS for OSDU workflows).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon accelerates heavy-duty electric truck deployment across Germany and Europe, then Shell's commercial fleet charging utilization and power sales will increase within 2-4 quarters.",
+      "source": "Energy Digital / Truck & Bus Builder (Sept-Oct 2026); Oilfield Technology",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BYDDY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Shell and BYD co-develop ultra-fast EV charging hubs (including a 258-stall Shenzhen hub) and integrate European Shell Recharge roaming for BYD drivers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BYD's EV deliveries in Europe and China grow faster than consensus, then charging throughput across Shell Recharge's co-branded hubs will rise within two quarters.",
+      "source": "Utilities Middle East (March 2026) and Shell / BYD Europe partnership disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Accenture serves as the strategic technology and hosting partner for Avelia, Shell's blockchain-powered Sustainable Aviation Fuel (SAF) book-and-claim platform.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If corporate and airline SAF adoption accelerates under EU/UK mandates, then transaction volumes on the Shell-Accenture Avelia platform will expand within 2-4 quarters.",
+      "source": "Amex GBT / ESG Today / GreenAir News (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Infosys integrates its Topaz AI suite with Shell Immersion Cooling Fluid to commercialize energy-efficient liquid cooling for AI data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If hyperscalers adopt single-phase immersion cooling at scale for high-density AI racks, then Shell's specialty lubricants and cooling fluid volumes will grow within 4 quarters.",
+      "source": "Infosys / Energy Digital press coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Venture Global is a contracted U.S. LNG supplier to Shell from Calcasieu Pass, though the relationship is strained by ICC arbitration (won by VG in Aug 2025) and Shell's NY court appeal.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If New York courts vacate or uphold the August 2025 ICC arbitration award in Shell's dispute with Venture Global, then Venture Global's contingent legal liability and Shell's LNG trading margin recovery will adjust within one quarter of the ruling.",
+      "source": "Venture Global filings / Offshore Energy / Bracewell / IENE (Aug-Nov 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PBR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Petrobras is Shell's primary Brazilian pre-salt joint-venture partner across producing and shared reservoirs including Mero (20% Shell stake), Atapu, Berbigao, and Sururu.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Petrobras delays FPSO tie-ins or pre-salt development capex in the Santos Basin, then Shell's Brazilian liquids production growth will slow within 2-4 quarters.",
+      "source": "SPE / Euro-Petrole / Democrata (late 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "ExxonMobil is a primary integrated supermajor competitor across global upstream oil and gas, LNG, refining/chemicals, and energy-sector investor capital.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ExxonMobil outpaces Shell on upstream unit-cost reductions or LNG project returns, then Shell will face valuation multiple compression relative to XOM within 2-4 quarters.",
+      "source": "Shell plc Form 20-F for FY2025 (filed March 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BP is a direct European integrated energy peer competing in global LNG trading, upstream deepwater, European retail fuels, and capital allocation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BP shifts capital back toward hydrocarbons and narrows its trading/cash-return gap versus Shell, then Shell's relative European supermajor valuation premium will compress within 2-4 quarters.",
+      "source": "Shell plc Form 20-F for FY2025 (filed March 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Chevron competes directly with Shell in global upstream and LNG markets while also co-venturing on Australian LNG assets such as Gorgon Stage 3 (FID Dec 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Chevron experiences cost overruns or delays on shared LNG assets like Gorgon Stage 3, then Shell's Integrated Gas capital efficiency and Australian LNG volumes will be impacted within 2-4 quarters.",
+      "source": "Shell plc Form 20-F for FY2025 (filed March 12, 2026); Future Market Insights",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQNR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Equinor and Shell formed the Adura UK North Sea joint venture in late 2025, creating the largest independent producer on the UK Continental Shelf.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UK North Sea windfall tax regimes tighten further, then the Shell-Equinor Adura JV will cut UK Continental Shelf capex within two quarters.",
+      "source": "Equinor / Euro-Petrole (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): TotalEnergies is a top European LNG and integrated energy competitor, while also partnering on Brazil pre-salt blocks and buying Shell's European onshore renewables.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TotalEnergies expands U.S. and African LNG export market share faster than Shell, then Shell's global LNG trading arbitrage margins will face tighter spreads within 2-4 quarters.",
+      "source": "Rigzone / TotalEnergies / Democrata (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTI",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Expansion candidate (outside tracked list): TechnipFMC supplies subsea production systems and engineering to Shell, including subsea contracts for Shell's Gato do Mato offshore Brazil project.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell sanctions additional deepwater subsea tie-backs in Brazil and the Gulf of Mexico, then TechnipFMC's subsea inbound orders will increase within two quarters.",
+      "source": "TechnipFMC press release / Riviera Maritime Media (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Shell plc's FY2025 Form 20-F (filed March 12, 2026), Shell has no material concentrations of credit risk with any single customer or geographic region, as revenues across Integrated Gas, Upstream, Marketing, and Chemicals & Products are diversified globally across millions of retail, industrial, utility, and trading counterparties.",
+  "key_risks": [
+    "Commodity price and margin volatility across crude oil, natural gas, LNG, and refined products",
+    "Climate change, energy transition policy shifts, and net carbon intensity execution risks",
+    "Geopolitical, sanctions, regulatory, and fiscal regime changes (e.g., PSC/concession renegotiations and litigation such as NAM/Venture Global arbitration)",
+    "Operational, process safety, and asset integrity hazards across complex deepwater, LNG, and chemical facilities",
+    "Cybersecurity, data privacy, and supply-chain disruption risks across global joint ventures and third-party contractors"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:22:16",
+    "seconds": 57
+  }
+}

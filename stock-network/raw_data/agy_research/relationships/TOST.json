@@ -1,0 +1,250 @@
+{
+  "ticker": "TOST",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GPN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Global Payments (via Worldpay, acquired January 12, 2026) serves as a critical backend payment processor clearing and settling card transactions for Toast's restaurant network.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Worldpay experiences a multi-hour processing outage or terminates its processing agreement with Toast, then Toast's gross payment volume settlement and fintech solutions revenue will drop measurably within 1 quarter.",
+      "source": "Toast, Inc. Form 10-K & Global Payments Worldpay acquisition close press release (2026-01-12, https://www.globalpayments.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen provides backend payment processing for Toast across international markets (UK, Canada, Ireland, Australia) and expanded U.S. domestic volume exceeding $215B in GPV.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast shifts a larger share of U.S. domestic GPV routing from Worldpay to Adyen, then Adyen's North America processed volume growth will accelerate within 2 quarters.",
+      "source": "Adyen & Toast partnership expansion announcement (2026, https://www.adyen.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) provides the primary cloud hosting infrastructure and data center operations for Toast's restaurant-management platform.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged regional outage in U.S. East regions, then Toast's cloud POS, online ordering, and kitchen display services will suffer service degradation within 1 day.",
+      "source": "Toast, Inc. Form 10-K Risk Factors (2025/2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Toast builds its proprietary POS hardware on Android, integrates Order with Google, and expanded in August 2026 to enable agentic food ordering via Gemini-powered Ask Maps and UCP for Food.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google scales Ask Maps agentic ordering across U.S. metro markets, then Toast's first-party digital ordering volume and merchant retention will increase within 2 quarters.",
+      "source": "Toast & Google Ask Maps / UCP for Food announcement (2026-08, https://www.businesswire.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Under a multi-year strategic global partnership announced in November 2025, Uber is Toast's preferred delivery marketplace with integrated Uber Eats local ads and promotions inside Toast starting in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast merchants adopt native Uber Eats advertising tools inside Toast Web in 2026, then Uber Eats restaurant order volume from Toast's 189,000+ locations will rise within 2 quarters.",
+      "source": "Uber & Toast strategic partnership press release (2025-11, https://www.uber.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Announced in February 2026, Instacart integrates Instacart Business into Toast for just-in-time restaurant supply ordering and syncs Toast Retail inventory to the Instacart Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toast Retail and restaurant locations adopt Instacart Business supply ordering at scale, then Instacart's B2B restaurant and local retail GTV will expand within 2 quarters.",
+      "source": "Toast & Instacart strategic partnership announcement (2026-02, https://www.toasttab.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "DoorDash designates Toast as a Preferred Integrations Program partner, syncing DoorDash and Caviar marketplace orders directly into Toast kitchen display systems and reporting.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast prioritizes Uber Eats promotions under its preferred Uber partnership, then DoorDash's share of third-party delivery order volume across Toast restaurants will decline within 3 quarters.",
+      "source": "DoorDash Preferred Integrations Program & Toast integration docs (2025-2026, https://www.doordash.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa operates as a core payment card network on which Toast relies via acquiring banks and processors to authorize and settle guest credit and debit transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa increases U.S. restaurant card-present interchange or network assessment fees, then Toast's fintech gross margin or merchant pricing pass-through will face pressure within 1 quarter.",
+      "source": "Toast, Inc. Form 10-K Risk Factors (2025/2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard serves as a core card network for Toast payment processing and licenses the co-branded Toast Pay Card issued through partner banks.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Toast expands adoption of its Mastercard-licensed Toast Pay Card alongside Toast Payroll, then Toast's non-POS fintech monetization per location will rise within 2 quarters.",
+      "source": "Toast, Inc. Form 10-K & Toast Pay Card disclosures (2025/2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Toast's NFC-enabled Toast Tap, Toast Flex, and Toast Go hardware natively support Apple Pay mobile wallet transactions at restaurant checkouts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple Pay tap-to-pay adoption continues to grow among U.S. diners, then Toast's contactless transaction share and hardware upgrade demand will increase within 4 quarters.",
+      "source": "Toast hardware & payment acceptance documentation (2025/2026, https://www.toasttab.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "JPMorgan Chase Bank, N.A. serves as administrative agent, swingline lender, and lead arranger for Toast's multi-hundred-million-dollar revolving credit facility.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toast draws down its JPMorgan-led revolving credit facility for working capital or M&A, then Toast's net interest expense will increase within 1 quarter.",
+      "source": "Toast, Inc. Form 10-K Credit Facility disclosures (2025/2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Intuit QuickBooks Online integrates natively with Toast Web and xtraCHEF to automatically sync daily restaurant sales, journal entries, and payroll accounting data.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intuit raises API integration fees or promotes competing QuickBooks POS/payments tools, then Toast xtraCHEF accounting sync churn will increase within 2 quarters.",
+      "source": "Toast QuickBooks Online integration documentation (2025/2026, https://www.toasttab.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Zebra Technologies supplies certified barcode scanners (such as DS2208 and DS9308) used as third-party peripherals for Toast Retail inventory and checkout workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Toast accelerates expansion into grocery, bottle shops, and convenience retail, then certified Zebra scanner deployments across Toast Retail locations will grow within 3 quarters.",
+      "source": "Toast certified hardware peripherals documentation (2025/2026, https://www.toasttab.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block (Square for Restaurants) competes directly with Toast in small and mid-sized U.S. restaurants, holding roughly 13% SMB restaurant market share with flexible month-to-month contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Block aggressively discounts Square for Restaurants software and hardware bundles, then Toast's net location additions in single-unit SMB cafes and quick-service venues will slow within 2 quarters.",
+      "source": "Payments Dive / Baird restaurant POS market share report (2025/2026, https://www.paymentsdive.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv (Clover) is a primary competitor in SMB restaurant card processing (~20% market share) leveraging bank and ISO distribution channels against Toast's direct sales model.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv expands Clover's native full-service restaurant software features through partner banks, then Toast's win rate among independent U.S. restaurants will face headwinds within 2 quarters.",
+      "source": "Payments Dive / Baird & Fiserv 10-K disclosures (2025/2026, https://www.paymentsdive.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shopify (Shopify POS) competes with Toast at the margin in hybrid food-and-retail concepts such as bakeries, cafes, and packaged-goods merchants.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Toast Retail captures more omnichannel food-and-beverage merchants, then Shopify POS's share of hybrid cafe-retail openings will decline within 3 quarters.",
+      "source": "Toast Retail & POS competitive landscape analysis (2025/2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "FOUR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shift4 Payments (expansion candidate) operates the second-largest U.S. restaurant POS platform (SkyTab / Shift4 Dine), competing aggressively with Toast via zero-upfront-hardware bundles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shift4 maintains aggressive zero-upfront-hardware SkyTab subsidies tied to 36-month processing contracts, then Toast's hardware monetization and SMB net adds will face pricing pressure within 2 quarters.",
+      "source": "Seeking Alpha & Payments Dive competitive analysis (2025/2026, https://seekingalpha.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PAR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PAR Technology (expansion candidate) competes with Toast in enterprise and large QSR chains via its Brink POS and Punchh loyalty platform as Toast pushes up-market.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toast wins additional multi-thousand-unit QSR chains using Toast Enterprise Solutions, then PAR Technology's Brink POS net new store pipeline will slow within 3 quarters.",
+      "source": "PAR Technology & Toast enterprise competitive disclosures (2025/2026, https://www.partech.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LSPD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lightspeed Commerce (expansion candidate) competes with Toast in upscale fine dining, multi-outlet hospitality groups, and international markets such as the UK and Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toast accelerates international location rollouts in the UK, Ireland, Canada, and Australia, then Lightspeed's hospitality GPV growth will decelerate within 2 quarters.",
+      "source": "Toast international expansion & POS competitor comparisons (2025/2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DIN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Dine Brands Global (expansion candidate) signed a 2025 enterprise agreement to deploy Toast POS, handhelds, and KDS across approximately 1,500 domestic Applebee's restaurants.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toast completes the Applebee's 1,500-location rollout on schedule, then Toast's enterprise GPV and multi-unit chain referenceability will increase within 2 quarters.",
+      "source": "Toast & Dine Brands / Applebee's enterprise agreement press release (2025, https://www.toasttab.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MAR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Marriott International (expansion candidate) approves Toast for Hotel Restaurants across its select-service properties in the U.S. and Canada, integrating F&B POS directly with hotel PMS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marriott franchisees adopt Toast for Hotel Restaurants across additional Courtyard and Fairfield properties, then Toast's hospitality vertical ARR will grow within 3 quarters.",
+      "source": "Toast for Hotel Restaurants & Hotel Dive coverage (2025/2026, https://www.hoteldive.com)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Toast serves a highly fragmented base of approximately 189,000 restaurant and hospitality locations as of Q3 2026 (up from 164,000 at year-end 2025), generating $6.15B in FY2025 revenue and $1.98B in Q3 2026 revenue. Per Toast's Form 10-K, no single customer accounts for more than 10% of total revenue or accounts receivable.",
+  "key_risks": [
+    "Heavy dependence on third-party payment processors (Worldpay/GPN and Adyen) and card networks (Visa, Mastercard), where outages, fee hikes, or contract termination would disrupt fintech revenue.",
+    "Single-cloud infrastructure reliance on Amazon Web Services (AWS) for hosting its POS, online ordering, and kitchen management platform.",
+    "Lack of long-term supply agreements with all third-party contract hardware manufacturers and component suppliers for proprietary Android-based POS terminals and handhelds.",
+    "Macroeconomic sensitivity in the restaurant and hospitality sector, as Financial Technology Solutions revenue scales directly with Gross Payment Volume (GPV).",
+    "Intense competition across SMB and enterprise tiers from Fiserv (Clover), Block (Square), Shift4 (SkyTab), and PAR Technology (Brink POS)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:27:46",
+    "seconds": 64
+  }
+}

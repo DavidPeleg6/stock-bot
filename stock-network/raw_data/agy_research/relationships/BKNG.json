@@ -1,0 +1,217 @@
+{
+  "ticker": "BKNG",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "BKNG purchases massive performance search advertising and participates in Google AI Mode/Gemini booking integrations to acquire global travel traffic.",
+      "revenue_exposure": "~1.5%-2% of GOOGL revenue (estimated $5B-$6B+ annual ad spend within BKNG's $8.186B FY2025 marketing expense, FY2025 10-K & analyst estimates)",
+      "strength": "critical",
+      "hypothesis": "If Google increases paid travel search ad auctions or shifts organic hotel results toward Gemini AI Mode, then BKNG's performance marketing expense as a percentage of gross bookings will rise by >30 bps within two quarters.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/; RBC Capital Markets / Everything-PR 2026 analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google Travel, Google Hotels metasearch, and Gemini generative AI travel planning compete directly with Booking.com and KAYAK for consumer trip discovery.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google's Gemini AI travel planning captures >5% of direct lodging search queries in Europe or North America, then BKNG's direct-channel room night mix will decelerate within 12 months.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "BKNG scales performance marketing and brand advertising across Meta's social media platforms to diversify traffic acquisition beyond search engines.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta's ad pricing (CPM) for travel verticals rises >15% YoY, then BKNG will shift marginal social ad spend back toward search or loyalty incentives within one quarter.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026) & PhocusWire (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "BKNG uses Amazon Web Services (AWS S3 and scalable compute) as a primary public cloud backbone for its global platform and data lake.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage in Europe or North America, then Booking.com's reservation conversion rates and uptime will degrade within hours.",
+      "source": "AWS / HashiCorp / Immuta architecture case studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Booking.com runs its 80-90+ petabyte Booking Data Exchange and Cortex AI agentic analytics on Snowflake atop AWS S3.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BKNG expands its Connected Trip AI personalization workloads, then BKNG's Snowflake compute and Cortex AI consumption will increase within two quarters.",
+      "source": "Snowflake & Economic Times / Indiatimes case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ADYEY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Adyen serves as a core global payments processor for Booking.com, handling local payment methods, acquiring, and fraud/risk management.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BKNG grows its merchant-model gross bookings share (supporting 100+ payment methods), then Adyen's travel-vertical processed volume will expand commensurately within two quarters.",
+      "source": "Payments Dive & Adyen / Booking.com partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BKNG partners with Mastercard to deploy Mastercard Virtual Cards for B2B settlements between Booking.com and global property partners.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If global cross-border merchant-model hotel bookings grow >10% YoY, then Mastercard's B2B virtual card volume via BKNG will increase within two quarters.",
+      "source": "Mastercard travel B2B payments disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BKNG accepts Visa payment rails globally and aligns with Visa's Agentic Ready commerce infrastructure for AI-initiated travel transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa's Agentic Ready checkout adoption accelerates across AI assistants, then BKNG's AI-referred booking conversion rates will improve within 12 months.",
+      "source": "Visa / PYMNTS Agentic Ready disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "BKNG integrates Apple Pay for mobile/web checkout and partners with Apple Card to offer 3% Daily Cash and fast-track Genius Level 2 loyalty status.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands Apple Card international availability or travel rewards, then BKNG's iOS direct app bookings and Genius Level 2 enrollments will rise within two quarters.",
+      "source": "MacRumors / Apple Card & Booking.com partner disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Booking.com supports PayPal digital wallet checkout for prepaid accommodations and multi-currency consumer transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal introduces lower-cost cross-border travel wallet incentives, then PayPal's share of BKNG's alternative payment checkout volume will increase within two quarters.",
+      "source": "Booking.com / JoinKudos payment method disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "BKNG collaborates within Microsoft and OpenAI's agentic AI ecosystem to embed Booking.com inventory into conversational travel workflows and uses foundational LLMs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OpenAI/Microsoft conversational travel agents scale beyond 5% of online travel discovery, then BKNG's referral traffic from LLM integrations (currently <1% of room nights) will accelerate within 12 months.",
+      "source": "Seeking Alpha / Travel Weekly / LeadWithAI (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "GRAB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Backed by BKNG's $200M strategic equity stake, Grab integrates Booking.com/Agoda lodging while BKNG embeds Grab ride-hailing in Southeast Asia.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Southeast Asian outbound and regional travel demand slows >10%, then BKNG's Agoda and Grab cross-platform booking volumes will decline within one quarter.",
+      "source": "Grab Holdings & PhocusWire partnership disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BABA",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "BKNG utilizes Alibaba Cloud alongside AWS and Google Cloud as part of its global multi-cloud infrastructure footprint.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If BKNG shifts Asia-Pacific workloads further onto Alibaba Cloud for latency or regulatory reasons, then Alibaba Cloud's regional enterprise travel usage will rise within 12 months.",
+      "source": "HashiCorp multi-cloud architecture case study for Booking.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "ABNB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Airbnb competes directly with Booking.com in alternative accommodations and increasingly overlaps in traditional hotels and travel experiences.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Airbnb aggressively expands boutique hotel inventory in Europe and North America, then BKNG's alternative and urban lodging take rates or marketing ROI will compress within 12 months.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EXPE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expedia Group (Expedia, Hotels.com, Vrbo) competes head-to-head with BKNG across global lodging, flights, car rentals, and alternative accommodations.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Expedia increases performance marketing spend or loyalty rebates in the U.S. and Europe, then BKNG's North American room night growth or ad ROI will soften within two quarters.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trip.com Group is both a long-standing inventory-sharing/equity partner and a major global OTA competitor across Asia-Pacific and international travel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Trip.com accelerates international OTA expansion outside China via Trip.com and Skyscanner, then BKNG's Agoda and Booking.com Asia-Pacific market share growth will moderate within 12 months.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026) & Motley Fool disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MAR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Marriott International supplies global hotel room inventory to Booking.com and Priceline on an agency/merchant commission basis.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Marriott shifts more corporate and loyalty members to direct booking channels via Marriott Bonvoy, then BKNG's branded chain hotel commission share will decline within 12 months.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026) & hospitality tech reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "HLT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Hilton Worldwide distributes global hotel inventory through Booking Holdings' OTA platforms while competing for direct consumer bookings via Hilton Honors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Hilton tightens wholesale/OTA rate parity or distribution terms, then BKNG's take rate on major chain hotel bookings will compress within two quarters.",
+      "source": "Booking Holdings FY2025 Form 10-K (filed Feb 2026) & hospitality tech reports",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Booking Holdings operates a highly fragmented two-sided travel marketplace serving tens of millions of individual travelers and millions of independent and chain property partners globally; no single end-customer or property supplier accounts for 10% or more of BKNG's consolidated revenue. Conversely, BKNG exhibits high upstream customer-acquisition concentration in performance marketing, spending $8.186B on marketing in FY2025 (30.4% of $26.917B revenue), with the substantial majority directed to Google Search.",
+  "key_risks": [
+    "Dependence on Google Search and rising traffic acquisition costs ($8.186B FY2025 marketing expense; Q2 2026 marketing reached 32.2% of revenue) alongside disintermediation risk from Google Gemini AI Mode and LLM travel agents.",
+    "U.S. regulatory and legal exposure, highlighted by the FTC investigation into Priceline disclosures, fees, and billing practices that resulted in a $900M revenue reduction and $100M accrued loss ($1B total impact) in Q3 2026.",
+    "European Union regulatory compliance burden under the Digital Markets Act (DMA) gatekeeper designation and Digital Services Act (DSA), imposing data-portability and operational constraints not uniformly applied to all rivals.",
+    "Intensifying competition in alternative accommodations and overlapping hotel/experience verticals from Airbnb (ABNB), Expedia/Vrbo (EXPE), and Trip.com (TCOM).",
+    "Cybersecurity, bot-scraping, and AI-driven fraud risks across its multi-cloud (AWS, GCP, Snowflake) and 100+ payment-method fintech infrastructure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:24:05",
+    "seconds": 54
+  }
+}

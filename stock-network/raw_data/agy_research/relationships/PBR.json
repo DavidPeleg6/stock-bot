@@ -1,0 +1,228 @@
+{
+  "ticker": "PBR",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty_ticker": "SLB",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "SLB supplies integrated deepwater drilling, cementing, fluid services across up to nine rigs and electric subsea intelligent completions (Electris valves) for up to 35 pre-salt wells in Atapu, Sépia, and Búzios.",
+      "revenue_exposure": "<3% of SLB revenue (~$267M/yr from $800M 3-yr integrated wells contract plus 35-well Atapu/Sépia completions award, vs SLB FY2025 LatAm Q4 run-rate of $1.68B)",
+      "strength": "critical",
+      "hypothesis": "If Petrobras defers mid-2026 Atapu and Sépia phase-2 well completions or cuts offshore rig count by >=20%, then SLB's Latin America completions and subsea revenue growth will decelerate within two quarters.",
+      "source": "SLB press release (Sept 2025) & Offshore Magazine (2025), https://www.slb.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BKR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Baker Hughes provides a 60-month maintenance and engineering advisory contract for up to 64 aeroderivative gas turbines across ~19 FPSOs and refineries, plus well-stimulation vessels (Blue Marlin and Blue Orca).",
+      "revenue_exposure": "unknown (multi-year 60-month turbine service and stimulation vessel contracts contribute to BKR's $27.73B FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If Petrobras accelerates FPSO maintenance turnarounds or adds pre-salt gas compression capacity, then Baker Hughes' Latin America Industrial & Energy Technology aftermarket orders will rise within two quarters.",
+      "source": "Baker Hughes press releases (Sept 2025 & March 2026), https://www.bakerhughes.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HAL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Halliburton supplies SmartWell intelligent completions in Búzios, EcoStar electric tubing retrievable safety valves (eTRSV) in Sépia and Atapu, and offshore stimulation via Stim Star Brasil.",
+      "revenue_exposure": "unknown (key driver of HAL's $1.1B Q4 2025 Latin America revenue out of $22.2B FY2025 total revenue)",
+      "strength": "strong",
+      "hypothesis": "If Petrobras increases completion intensity in Búzios, Sépia, and Atapu pre-salt fields, then Halliburton's Latin America Completion and Production segment revenue will expand sequentially within 1-2 quarters.",
+      "source": "Halliburton press release (Oct 2025) & Q4 2025 earnings release (2026), https://www.halliburton.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ABBNY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "ABB supplies integrated electrical and automation packages (ABB Ability System 800xA, eHouses, and Is-limiter protection) via Seatrium for Petrobras' all-electric P-84 and P-85 FPSOs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Seatrium or Petrobras delays hull integration or commissioning on the P-84 and P-85 FPSOs, then ABB's Process Automation marine/offshore backlog conversion will slip by 1-2 quarters.",
+      "source": "ABB press release (June 2025), https://www.abb.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LNVGY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Lenovo supplies high-performance supercomputers (including the 73-75 petaflop Harpia system at CENPES) and data center hardware for Petrobras' seismic processing and reservoir simulation.",
+      "revenue_exposure": "<1% of LNVGY revenue (~$89-94M five-supercomputer contract plus BRL 150M IT/data center follow-up)",
+      "strength": "moderate",
+      "hypothesis": "If Petrobras expands its 2026-2030 digital transformation capex for subsurface AI modeling, then Lenovo's Infrastructure Solutions Group in Latin America will secure follow-on HPC cluster orders within 12 months.",
+      "source": "Petrobras & SDxCentral / TelecomPaper reports (2025), https://www.petrobras.com.br",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Nvidia provides H100 SXM5 GPUs, Quantum InfiniBand NDR networking, and GPU virtualization licenses powering Petrobras' Harpia supercomputer and geoscience AI workloads.",
+      "revenue_exposure": "<1% of NVDA revenue (embedded in Petrobras' ~$89-94M supercomputer fleet and follow-on data center tenders)",
+      "strength": "moderate",
+      "hypothesis": "If Petrobras transitions CENPES subsurface workflows from Hopper H100 to Blackwell B100/B200 clusters in 2026-2027 tenders, then Nvidia data center GPU shipments into Brazilian energy HPC will increase within 2-3 quarters.",
+      "source": "BNamericas & Top500 / SDxCentral reports (2025-2026), https://www.bnamericas.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure cloud infrastructure, Azure OpenAI Service (powering the internal Chat Petrobras assistant), and Microsoft Intune for enterprise device management.",
+      "revenue_exposure": "<1% of MSFT revenue",
+      "strength": "moderate",
+      "hypothesis": "If Petrobras scales generative AI adoption across its workforce under its 2026-2030 strategic plan, then Microsoft Azure OpenAI consumption in Brazil will grow steadily over the next 4 quarters.",
+      "source": "Microsoft customer story & BNamericas (2025-2026), https://www.microsoft.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS supplies hybrid high-performance cloud computing (EC2 Spot Instances and AWS ParallelCluster via Sim@Cloud) for seismic data processing and reservoir simulation.",
+      "revenue_exposure": "<1% of AMZN revenue",
+      "strength": "moderate",
+      "hypothesis": "If Petrobras shifts burst seismic workloads from on-premise clusters to Sim@Cloud during Equatorial Margin exploration, then AWS compute utilization in Brazil will increase within 2 quarters.",
+      "source": "AWS case study & El Fondo reports (2025-2026), https://aws.amazon.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SAP provides S/4HANA cloud ERP solutions managing Petrobras' international payments, supplier contracting proposals, and invoicing workflows.",
+      "revenue_exposure": "<1% of SAP revenue",
+      "strength": "moderate",
+      "hypothesis": "If Petrobras deepens supplier integration through its Mais Valor reverse-factoring and contracting portals, then SAP cloud ERP seat and transaction volumes at Petrobras will expand over the next 12 months.",
+      "source": "BNamericas report (2025-2026), https://www.bnamericas.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Oracle supplies enterprise database management and Primavera P6 project portfolio software used by Petrobras and subsidiary Transpetro for mega-project scheduling.",
+      "revenue_exposure": "<1% of ORCL revenue",
+      "strength": "weak",
+      "hypothesis": "If Petrobras increases capex execution complexity across simultaneous FPSO and refining projects, then Oracle Primavera and database support renewals at Petrobras/Transpetro will remain sticky over the next 4 quarters.",
+      "source": "BNamericas report (2025-2026), https://www.bnamericas.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "SHEL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Shell Brasil is a core pre-salt consortium partner with Petrobras in the Mero, Atapu, Sépia, and Berbigão/Sururu shared reservoirs and co-bidders in ANP concession rounds.",
+      "revenue_exposure": "unknown (jointly operated and unitized pre-salt production sharing and concession assets)",
+      "strength": "critical",
+      "hypothesis": "If ANP approves additional Production Individualization Agreements or unitization redeterminations in Santos Basin shared reservoirs, then Petrobras and Shell will execute multi-million-dollar cost/volume balancing settlements within 6-12 months.",
+      "source": "Petrobras 2025 Form 20-F (filed April 8, 2026) & OE Digital (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BP",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Petrobras agreed in December 2025 to acquire a 49.99% stake in Lightsource bp's Brazilian subsidiaries, forming a 50/50-style solar and energy storage JV with 212 MWp operational and 1-1.5 GW in pipeline.",
+      "revenue_exposure": "<1% of BP revenue",
+      "strength": "moderate",
+      "hypothesis": "If the Lightsource bp Brazil JV reaches final investment decisions on its 1-1.5 GW solar pipeline in 2026-2027, then Petrobras' low-carbon capex deployment will accelerate toward its 2026-2030 targets within 4 quarters.",
+      "source": "Petrobras & Renewables Now / Brazil Energy Insight (Dec 2025 - 2026), https://renewablesnow.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "XOM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "ExxonMobil and Petrobras hold joint offshore exploration blocks in Brazil's Foz do Amazonas basin (Equatorial Margin) acquired in ANP licensing rounds.",
+      "revenue_exposure": "unknown (early-stage frontier exploration acreage)",
+      "strength": "moderate",
+      "hypothesis": "If IBAMA grants environmental drilling licenses for Foz do Amazonas blocks, then Petrobras and ExxonMobil will initiate joint exploratory drilling campaigns within 12 months.",
+      "source": "OilPrice & EnergyNow (2025-2026), https://oilprice.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CVX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Chevron competes against Petrobras for deepwater exploration acreage in Brazil's Santos, Pelotas, and Equatorial Margin basins during ANP Permanent Concession Offer cycles.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Chevron expands its Brazilian offshore acreage alongside partners like CNPC, then signature bonuses and farm-in competition in Brazil's frontier basins will intensify in the next ANP bid round.",
+      "source": "Offshore Energy & OilPrice (2025), https://www.offshore-energy.biz",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BAK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Petrobras (which owns 36.1% voting / 47.0% total shares of Braskem) signed 5-year agreements in Dec 2025 to supply Braskem with $11.3B of naphtha, $5.6B of gas/ethane, and $940M of propylene starting Jan 2026.",
+      "revenue_exposure": "~4.0% of PBR revenue (~$3.57B annualized contract value vs PBR FY2025 revenue of $89.2B)",
+      "strength": "critical",
+      "hypothesis": "If Braskem's Brazilian petrochemical crackers experience utilization cuts or if Novonor's stake transfer alters commercial terms, then Petrobras' downstream naphtha and ethane off-take volumes above minimum withdrawal thresholds will fluctuate within 1-2 quarters.",
+      "source": "Petrobras 2025 Form 20-F (filed April 8, 2026) & SEC Form 6-K (Dec 2025), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SUBCY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Subsea 7 was awarded a >$1.25B supermajor EPFIP contract in April 2026 for subsea umbilicals, risers, and flowlines (SURF) across 17 wells and a gas export line at Petrobras' Sépia 2 field.",
+      "revenue_exposure": "unknown (>$1.25B multi-year contract award in April 2026)",
+      "strength": "strong",
+      "hypothesis": "If Petrobras maintains its Sépia 2 offshore installation schedule in 2026-2027, then Subsea 7's Brazil backlog execution will drive higher vessel utilization and segment margins over the next 4-6 quarters.",
+      "source": "Subsea 7 press release (April 2026), https://www.subsea7.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FTI",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "TechnipFMC supplies subsea production systems (Sept 2025, $75M-$250M) and flexible pipe flowline systems (Oct 2026, $75M-$250M) for Petrobras' offshore pre-salt greenfield and brownfield developments.",
+      "revenue_exposure": "unknown ($150M-$500M combined contract awards across Sept 2025 and Oct 2026)",
+      "strength": "strong",
+      "hypothesis": "If Petrobras increases brownfield revitalization and flexible riser replacements in the Santos Basin, then TechnipFMC's Subsea inbound orders from Brazil will remain elevated over the next 4 quarters.",
+      "source": "TechnipFMC press releases (Sept 2025 & Oct 2026), https://www.technipfmc.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TTE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TotalEnergies is a major pre-salt consortium partner with Petrobras in the Mero, Atapu, Sépia, and Berbigão/Sururu offshore oil fields.",
+      "revenue_exposure": "unknown (jointly operated pre-salt production sharing and concession assets)",
+      "strength": "critical",
+      "hypothesis": "If Mero or Sépia FPSO ramp-ups beat production guidance, then both Petrobras and TotalEnergies will record higher upstream pre-salt lifting volumes within 1-2 quarters.",
+      "source": "Petrobras 2025 Form 20-F (filed April 8, 2026) & TotalEnergies disclosures, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EQNR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Equinor partners with Petrobras across Campos Basin assets, signing a 2026 deal for Petrobras to acquire 50% of the Itaimbezinho block alongside existing Raia, Jaspe, and Roncador JVs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinor and Petrobras advance development milestones on the Raia gas project and Itaimbezinho exploration, then joint Campos Basin capex commitments will rise over the next 4 quarters.",
+      "source": "BNamericas report (2026), https://www.bnamericas.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Petrobras' FY2025 Form 20-F (filed April 8, 2026), Petrobras reports $89.2B in total revenue distributed across domestic fuel distributors, international crude exports, and industrial buyers, with no single external customer accounting for a material concentration risk; however, associate Braskem S.A. (BAK, 47.0% total equity owned by PBR) represents a major related-party industrial buyer via ~$17.8B in 5-year naphtha, gas/ethane, and propylene contracts signed Dec 2025 (~4.0% annualized of PBR revenue).",
+  "key_risks": [
+    "Commodity price volatility in Brent crude and natural gas with limited hedging (FY2025 Form 20-F)",
+    "Foreign exchange (BRL/USD) volatility affecting USD-denominated debt and lease obligations",
+    "Political and Brazilian federal government intervention risks affecting fuel pricing, dividends, and strategic board decisions",
+    "Climate change, decarbonization, and energy transition pressures impacting long-term asset valuations",
+    "Ultra-deepwater pre-salt execution, massive 2026-2030 CAPEX delivery, and asset decommissioning/retirement obligations"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:20:31",
+    "seconds": 52
+  }
+}

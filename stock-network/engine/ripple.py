@@ -293,7 +293,10 @@ if __name__ == "__main__":
     ap.add_argument("--residual", action="store_true")
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--asof", default=None)
-    ap.add_argument("--slot", default="hy4")
+    # DP 2026-12-22: Hermes (Nous) is out of tokens, Claude takes over its load while the Claude override is on
+    # (D:/Hermes/profiles/stocky/cache/pools/claude_override.json, removed by `stocky_pools.py --claude-override off`).
+    _ov = Path(r"D:\Hermes\profiles\stocky\cache\pools\claude_override.json")
+    ap.add_argument("--slot", default="claude-sonnet" if _ov.exists() else "hy4")
     ap.add_argument("--max-events", type=int, default=8)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()

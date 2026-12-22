@@ -1,0 +1,239 @@
+{
+  "ticker": "TMO",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic collaboration integrating NVIDIA DGX Spark and BioNeMo AI infrastructure into Thermo Fisher scientific instruments and laboratory workflows to enable autonomous lab-in-the-loop discovery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA delays BioNeMo or DGX Spark enterprise software updates, then Thermo Fisher's autonomous lab-in-the-loop instrument adoption will slow within 2-4 quarters.",
+      "source": "Thermo Fisher Scientific & NVIDIA Press Release, J.P. Morgan Healthcare Conference (Jan 2026), https://www.thermofisher.com / https://www.nvidia.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Thermo Fisher runs its Platform for Science, SampleManager LIMS cloud deployments, and AI-powered clinical trial patient matching workflows on AWS cloud infrastructure.",
+      "revenue_exposure": "unknown (immaterial to AMZN AWS total revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences prolonged regional cloud outages or raises enterprise compute pricing, then Thermo Fisher's cloud LIMS and PPD clinical trial software operating margins will compress within 1-2 quarters.",
+      "source": "Amazon Web Services / Thermo Fisher Technical Architecture & Cloud Documentation (2025-2026), https://aws.amazon.com / https://www.thermofisher.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Thermo Fisher uses Oracle Cloud Product Lifecycle Management (PLM) and Enterprise Performance Management (EPM) to manage tens of thousands of SKUs and unify global business unit data.",
+      "revenue_exposure": "unknown (immaterial to ORCL total revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Oracle Cloud PLM/EPM licensing fees increase upon renewal, then Thermo Fisher's SG&A software overhead will rise modestly within 2 quarters.",
+      "source": "Oracle Customer Case Study (2025-2026), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Corning Life Sciences manufactures laboratory consumables (Falcon, Pyrex, Axygen plates, flasks, and pipettes) distributed globally through Thermo Fisher's Fisher Scientific channel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Corning experiences glass or resin manufacturing disruptions in its Life Sciences division, then Thermo Fisher's Laboratory Products segment fill rates and consumables revenue will decline within 1-2 quarters.",
+      "source": "Fisher Scientific / Corning Life Sciences Supplier & Sustainability Documentation (2025-2026), https://www.fishersci.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Honeywell supplies specialty chemical reagents (Fluka/Research Chemicals) and process control instrumentation distributed via Thermo Fisher's Fisher Scientific and industrial channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell restricts specialty chemical reagent supply or raises prices, then Thermo Fisher's laboratory chemicals distribution gross margin will face pressure within 1-2 quarters.",
+      "source": "Fisher Scientific / Honeywell Research Chemicals Product & Channel Disclosures (2025-2026), https://www.fishersci.com / https://www.thermofisher.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "DuPont supplies cleanroom barrier products and protective apparel (such as Tyvek) distributed through Thermo Fisher's Fisher Scientific channel to biopharma and lab customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DuPont faces supply constraints or tariff cost increases on Tyvek protective apparel, then Thermo Fisher's cleanroom consumables catalog pricing and delivery lead times will worsen within 1-2 quarters.",
+      "source": "Fisher Scientific / DuPont Cleanroom & Safety Product Listings (2025-2026), https://www.fishersci.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LIN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Linde supplies specialty and industrial gases (including low-carbon/renewable nitrogen and argon) used across Thermo Fisher's manufacturing and laboratory footprint.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Linde experiences regional industrial gas shortages or energy-linked price surcharges, then Thermo Fisher's manufacturing and CDMO facility operating costs will increase within 1-2 quarters.",
+      "source": "Thermo Fisher Scientific Corporate Sustainability & Supply Chain Disclosures (2025-2026), https://www.thermofisher.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Thermo Fisher's Analytical Instruments segment supplies automated (S)TEM and FIB-SEM electron microscopy tools (Metrios 6, Helos MX1, Optis) for sub-3nm/GAA metrology and failure analysis.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "strong",
+      "hypothesis": "If TSMC cuts or defers leading-edge fab capex in Taiwan or Arizona, then Thermo Fisher's Analytical Instruments semiconductor electron microscopy orders will decline within 2-3 quarters.",
+      "source": "Thermo Fisher Product Releases & Q3 2026 Earnings Commentary (2025-2026), https://www.thermofisher.com / https://www.businesswire.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Thermo Fisher supplies electron microscopy and automated failure-analysis systems (Metrios 6, Helos MX1 PFIB-SEM, Scios 3) supporting Intel's advanced logic fab yield and R&D.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "moderate",
+      "hypothesis": "If Intel reduces foundry and R&D capital expenditures, then Thermo Fisher's Analytical Instruments semiconductor tool bookings will soften within 2-3 quarters.",
+      "source": "Thermo Fisher Scientific Electron Microscopy Product Disclosures & Industry Reports (2025-2026), https://www.thermofisher.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MU",
+      "direction": "supplies_to",
+      "type": "equipment",
+      "what": "Thermo Fisher supplies PFIB-SEM and (S)TEM metrology equipment used by Micron for 3D memory defect root-cause analysis and yield acceleration.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "moderate",
+      "hypothesis": "If Micron expands HBM and DRAM fab capacity, then Thermo Fisher's Analytical Instruments memory-fab metrology shipments will increase within 2-3 quarters.",
+      "source": "Thermo Fisher Scientific Helos MX1 PFIB-SEM Launch & Semiconductor Metrology Reports (2025-2026), https://www.businesswire.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Eli Lilly purchases bioproduction single-use systems, bioreactors, analytical instruments, and CDMO/clinical services to support biologics and GLP-1 manufacturing scale-up.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "strong",
+      "hypothesis": "If Eli Lilly shifts additional GLP-1 and biologics production entirely in-house rather than using external CDMOs, then Thermo Fisher's Pharma Services incremental fill-finish demand from Lilly will moderate within 3-4 quarters.",
+      "source": "Thermo Fisher FY2025 10-K & Biopharma Manufacturing Coverage (2025-2026), https://www.contractpharma.com / https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Novo Nordisk utilizes life-science tools, single-use bioproduction consumables, and CDMO ecosystem capacity to support surging peptide and biologics production.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "moderate",
+      "hypothesis": "If Novo Nordisk accelerates internal U.S. and European plant buildouts while curbing third-party CDMO reliance, then Thermo Fisher's biopharma services growth from GLP-1 peers will decelerate within 3-4 quarters.",
+      "source": "Biopharma CDMO & Supply Chain Coverage (2025-2026), https://www.contractpharma.com / https://www.pharmasalmanac.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Pfizer is a major biopharma customer utilizing Thermo Fisher's laboratory consumables, analytical instruments, PPD clinical research, and Pharma Services CDMO network.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "strong",
+      "hypothesis": "If Pfizer further restructures R&D and reduces external clinical trial or CDMO spend, then Thermo Fisher's Laboratory Products and Biopharma Services organic growth will face a headwind within 2-3 quarters.",
+      "source": "Thermo Fisher FY2025 10-K & Biopharma Market Reports (2025-2026), https://www.sec.gov / https://www.pharmamanufacturing.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Merck & Co. procures bioproduction consumables, analytical instruments, and clinical/manufacturing services from Thermo Fisher for its biologics and oncology pipelines.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "moderate",
+      "hypothesis": "If Merck expands U.S. biologics R&D and manufacturing output, then Thermo Fisher's Life Sciences Solutions bioproduction orders will grow within 2-3 quarters.",
+      "source": "Thermo Fisher Earnings Transcripts & Biopharma Capex Reports (2025-2026), https://www.contractpharma.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roche Diagnostics competes directly with Thermo Fisher in clinical molecular diagnostics, PCR testing, tissue diagnostics, and biochemical research reagents.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Roche Diagnostics launches lower-cost automated clinical PCR workflows, then Thermo Fisher's Specialty Diagnostics segment organic growth will face pricing and share pressure within 2-4 quarters.",
+      "source": "Thermo Fisher FY2025 10-K & Clinical Diagnostics Market Analysis (2025-2026), https://www.sec.gov / https://www.futuremarketinsights.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DHR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Danaher (~16% life science tools market share vs TMO's ~21%) is Thermo Fisher's primary direct competitor across bioproduction (Cytiva), diagnostics (Beckman Coulter, Cepheid), and mass spectrometry (SCIEX).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Danaher's Cytiva bioproduction orders accelerate faster than industry averages due to aggressive pricing, then Thermo Fisher's Life Sciences Solutions bioproduction market share will compress within 2-3 quarters.",
+      "source": "Thermo Fisher FY2025 10-K & Life Science Tools Market Share Reports (2025-2026), https://www.sec.gov / https://www.fortunebusinessinsights.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "A",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Agilent Technologies competes directly with Thermo Fisher in mass spectrometry, liquid chromatography, genomics, and analytical laboratory reagents.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Agilent gains share with new mass spectrometry or chromatography launches in pharma QC labs, then Thermo Fisher's Analytical Instruments organic growth rate will lag peers within 2-4 quarters.",
+      "source": "Thermo Fisher FY2025 10-K & Analytical Instruments Competitive Analysis (2025-2026), https://www.sec.gov / https://www.intuitionlabs.ai",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ILMN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Illumina dominates high-throughput next-generation sequencing (NGS), competing directly against Thermo Fisher's Ion Torrent and Applied Biosystems genomic platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Illumina lowers per-sample sequencing costs on high-throughput NGS systems, then Thermo Fisher's clinical and research sequencing instrument placements will face headwinds within 2-4 quarters.",
+      "source": "Life Sciences Genomics Competitive Landscape Reports (2025-2026), https://www.globenewswire.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Waters Corporation competes directly with Thermo Fisher in liquid chromatography (HPLC/UPLC) and specialty mass spectrometry for pharma and industrial QA/QC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Waters captures incremental biopharma QC replacement cycles, then Thermo Fisher's chromatography and mass spectrometry revenue growth will moderate within 2-4 quarters.",
+      "source": "Analytical Instrumentation Market Reports (2025-2026), https://www.marketresearchfuture.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AZN",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Thermo Fisher's PPD clinical research business established a co-located R&D partnership at AstraZeneca's BioVentureHub in Sweden (Oct 2025) focusing on chromatography, genomics, and proteomics.",
+      "revenue_exposure": "<5% of TMO revenue (FY2025 10-K: no single customer >5%)",
+      "strength": "moderate",
+      "hypothesis": "If the AstraZeneca BioVentureHub collaboration yields validated proteomics and genomics workflows, then Thermo Fisher's PPD clinical trial and analytical instrument adoption among European biotechs will increase within 3-4 quarters.",
+      "source": "Thermo Fisher / PPD Press Release (Oct 2025), https://www.ppd.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Thermo Fisher Scientific's FY2025 Form 10-K (filed Feb 2026), the company serves over 400,000 customers globally across biopharma, healthcare/diagnostics, academic/government, and industrial/semiconductor end markets, and no single customer accounts for more than 5% of total consolidated revenues ($44.56B in FY2025).",
+  "key_risks": [
+    "Reliance on sole or limited-source suppliers for specialized raw materials, electronic components, and consumables, creating vulnerability to shortages or manufacturing delays.",
+    "Trade policy shifts and tariff volatility, which pressured adjusted operating margins in early 2026 despite partial tariff refunds later in the year.",
+    "Biopharma customers (e.g., LLY, NVO, PFE, MRK) investing heavily in internal manufacturing capacity, potentially moderating long-term external CDMO fill-finish demand.",
+    "Intense competition in life science tools, bioproduction, and diagnostics from Danaher (DHR), Roche (RHHBY), Agilent (A), Illumina (ILMN), and Waters (WAT).",
+    "Cyclicality in semiconductor capital expenditures affecting Analytical Instruments demand for high-end electron microscopy systems."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:21:15",
+    "seconds": 55
+  }
+}

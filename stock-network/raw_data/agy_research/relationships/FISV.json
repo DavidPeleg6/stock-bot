@@ -1,0 +1,283 @@
+{
+  "ticker": "FISV",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa partners with Fiserv on core card network rails, embedded Visa Acceptance Platform in Europe (March 2026), and Trusted Agent Protocol for AI commerce (December 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa changes cross-border or network routing fee structures for acquirers, then Fiserv's Merchant Solutions net take-rate and European processing margins will shift within 2 quarters.",
+      "source": "Visa & Fiserv European Acceptance Platform Expansion (March 2026) and Fiserv Trusted Agent Protocol Announcement (December 2025), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard integrates Mastercard Merchant Cloud into Fiserv Commerce Hub (August 2026) and collaborates on Agent Pay Acceptance Framework and core card-network processing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If enterprise adoption of Mastercard Merchant Cloud via Fiserv Commerce Hub accelerates, then Fiserv's Enterprise Merchant Solutions value-added services revenue will increase within 3 quarters.",
+      "source": "Fiserv & Mastercard Global Strategic Partnership Announcement (August 2026) and Agent Pay Collaboration (December 2025), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "American Express expanded its global strategic partnership with Fiserv in December 2026 to launch a Clover-branded U.S. small business credit card in 2027, serve as Fiserv's North America corporate card provider, and collaborate on STAR/Accel debit.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the Clover-branded American Express small business credit card achieves strong merchant uptake after its 2027 launch, then Fiserv's Small Business Clover value-added services revenue will expand within 4 quarters.",
+      "source": "American Express & Fiserv Expanded Strategic Partnership Announcement (December 16, 2026), Payments Dive",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fiserv provides payment processing and launched real-time Pay by Bank via the Fiserv NOW Network for Walmart in December 2026, extending a 30-year commercial relationship.",
+      "revenue_exposure": "unknown (below 10% consolidated FISV revenue threshold per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Walmart shifts a meaningful share of e-commerce and checkout volume onto Fiserv's real-time Pay by Bank rail, then Fiserv's Digital Payments transaction revenue will rise within 2 quarters.",
+      "source": "Fiserv & Walmart Pay by Bank Launch Announcement (December 2026), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fiserv entered a multi-year managed services agreement in July 2025 to power TD Merchant Solutions in Canada with Clover and acquired ~3,400 TD merchant group contracts (~30,000 locations) migrating mid-2026.",
+      "revenue_exposure": "unknown (below 10% consolidated FISV revenue threshold per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If TD Bank's ~30,000 Canadian merchant locations migrate smoothly onto Clover in H2 2026, then Fiserv's international Clover SaaS and Merchant Solutions revenue will accelerate within 2 quarters.",
+      "source": "Fiserv & TD Bank Group Strategic Agreement Release (July 2025) and TD Merchant Solutions Transition Notice (2026), https://www.td.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Fiserv partnered with PayPal in June 2025 to build interoperability between Fiserv's FIUSD stablecoin and PayPal USD (PYUSD) for cross-border payouts and programmable merchant settlement, while also competing in online checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise merchants adopt FIUSD-PYUSD interoperable settlement rails for cross-border disbursements, then Fiserv's Digital Payments programmable settlement volume will grow within 4 quarters.",
+      "source": "Fiserv & PayPal Strategic Stablecoin Interoperability Announcement (June 2025), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fiserv powers the DoorDash Crimson embedded banking and instant driver payout program using its Finxact cloud-native core and Payfare gig-economy payments stack.",
+      "revenue_exposure": "unknown (below 10% consolidated FISV revenue threshold per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash expands active Dasher adoption of DoorDash Crimson accounts and debit cards, then Fiserv's Issuing and Finxact embedded-finance revenue will increase within 2 quarters.",
+      "source": "Fiserv & DoorDash Crimson / Payfare Acquisition Coverage (2025), Business Wire & Open Banking Expo",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Via its 2025 acquisition of Payfare, Fiserv supports gig-worker instant payout and card-issuing infrastructure used by rideshare and delivery platforms such as Uber.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If gig-economy platforms renew or expand Payfare-powered instant payout programs under Fiserv ownership, then Fiserv's Issuing segment transaction growth will remain resilient over the next 4 quarters.",
+      "source": "Payments Dive & Open Banking Expo Coverage of Fiserv Payfare Acquisition (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Fiserv runs major multi-account payment and financial workloads on Amazon Web Services (AWS) and collaborated with AWS on its mid-2026 agentOS enterprise rollout.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional cloud outage or raises enterprise compute/egress pricing, then Fiserv's cloud-hosted service availability or Financial/Merchant Solutions operating margins will face pressure within 1 quarter.",
+      "source": "AWS re:Invent Fiserv Case Study & Fiserv agentOS Announcement (2026), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Fiserv has a strategic collaboration with Microsoft to expand Azure AI (Microsoft Foundry) for building financial AI applications and deployed Microsoft 365 Copilot across its global workforce.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv scales Azure-hosted generative AI workflows across client onboarding and developer operations, then Fiserv's SG&A and technology delivery efficiency will improve within 3 quarters.",
+      "source": "Fiserv & Microsoft Strategic AI Collaboration Release (2025-2026), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Fiserv expanded its strategic commitment with ServiceNow in January 2026 to deploy the ServiceNow AI Platform, Now Assist for Financial Services Operations (FSO), and ITSM.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv's deployment of ServiceNow Now Assist for FSO reduces incident resolution times, then Fiserv's operational resilience and client retention metrics will improve within 3 quarters.",
+      "source": "ServiceNow & Fiserv Strategic AI Partnership Announcement (January 2026), https://www.servicenow.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Fiserv teamed up with IBM in late 2025-2026 under Project Elevate to embed enterprise AI across Clover sales, client onboarding, HR, and customer service operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBM's Project Elevate AI implementation hits targeted productivity milestones, then Fiserv's operating expense ratio will decline within 4 quarters.",
+      "source": "Payments Dive Coverage of Fiserv Project Elevate & IBM Collaboration (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Fiserv integrates Apple Pay tokenization and Tap to Pay on iPhone across Clover, Commerce Hub, and Fiserv North/EPX so merchants can accept contactless payments without dedicated hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SMB adoption of Tap to Pay on iPhone accelerates faster than dedicated Clover hardware sales, then Fiserv's hardware revenue mix will shift toward higher-margin software and processing fees within 3 quarters.",
+      "source": "Fiserv Developer & Product Documentation for Tap to Pay on iPhone / Apple Pay (2025-2026), https://www.fiserv.dev",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Fiserv supports Google Pay digital wallet tokenization and Android-based SoftPOS acceptance across Clover, Commerce Hub, and Carat.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Pay increases share in online and mobile checkout, then Fiserv's Commerce Hub tokenized e-commerce volume will grow within 2 quarters.",
+      "source": "Fiserv Digital Wallet & SoftPOS Integration Documentation (2025-2026), https://www.fiserv.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TOST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Toast competes directly with Fiserv's Clover platform in SMB restaurant and hospitality POS, holding ~17% share in small-format U.S. restaurants versus Clover's ~20%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Toast accelerates net new restaurant location adds or cuts software/payments pricing, then Clover's U.S. hospitality gross payment volume growth will decelerate within 2 quarters.",
+      "source": "Payments Dive / Baird & UBS Small-Restaurant POS Market Share Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block (Square) competes directly with Fiserv's Clover in SMB retail and restaurant POS (~13% share in small-format restaurants) as well as merchant lending and embedded finance.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Block's Square expands up-market into mid-sized multi-location merchants with aggressive hardware subsidies, then Fiserv's Small Business Merchant Solutions net merchant adds will slow within 2 quarters.",
+      "source": "Payments Dive & Fiserv FY2025 Form 10-K Competitive Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GPN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global Payments (including Genius POS and Worldpay assets) competes directly with Fiserv across global merchant acquiring, enterprise gateways, and SMB restaurant/retail POS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Global Payments' rollout of Genius POS gains traction in North American and European SMB verticals, then Fiserv's Merchant Solutions pricing and market share will face headwinds within 3 quarters.",
+      "source": "Payments Dive & Substack Merchant Acquiring Competitive Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adyen competes with Fiserv's Enterprise Merchant Solutions and Commerce Hub in global omnichannel acquiring, unified commerce, and platform payments.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Adyen wins additional large enterprise omnichannel mandates in North America, then Fiserv's Enterprise Merchant Solutions volume growth will lag industry e-commerce growth within 3 quarters.",
+      "source": "Digital Transactions & Fiserv FY2025 Form 10-K Competitive Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fidelity National Information Services (FIS) is Fiserv's primary large-scale competitor in core banking, card issuing, and enterprise financial institution software.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If FIS increases win rates on regional bank core modernization RFPs, then Fiserv's Banking business line revenue growth within Financial Solutions will compress within 4 quarters.",
+      "source": "Fiserv Form 10-K & Open Banking Tracker Competitive Landscape (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JKHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Jack Henry & Associates competes directly with Fiserv in U.S. core banking, digital banking, and faster-payments software for community banks and credit unions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If community banks and credit unions shift core modernization budgets toward Jack Henry's cloud-native offerings, then Fiserv's Financial Solutions bank client retention will decline within 4 quarters.",
+      "source": "Fiserv Form 10-K & Jack Henry Industry Benchmark Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TFC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked list): Truist Financial Corporation renewed and expanded its partnership with Fiserv to embed Clover as a core part of Truist's digital merchant platform (and hired former Fiserv CEO Mike Lyons as CEO in June 2026).",
+      "revenue_exposure": "unknown (below 10% consolidated FISV revenue threshold per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Truist deepens Clover penetration across its commercial banking base under CEO Mike Lyons, then Fiserv's bank-channel Clover merchant acquisitions will increase within 3 quarters.",
+      "source": "Fiserv Earnings Call Transcript & Executive Transition Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked list): Flagstar Bank selected Fiserv's cloud-native Finxact core banking platform in August 2026 to consolidate legacy core systems across $88B+ in assets.",
+      "revenue_exposure": "unknown (below 10% consolidated FISV revenue threshold per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Flagstar's phased Finxact migration stays on schedule for 2027-2028, then Fiserv's Financial Solutions Banking backlog conversion and recurring SaaS revenue will rise within 4 quarters.",
+      "source": "Banking Dive & Fiserv Earnings Call Transcript (August 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase (alongside BAC, WFC, and PNC) held preliminary mid-2026 talks to potentially acquire one of Fiserv's debit networks (STAR or Accel) as Fiserv consolidates onto a single debit network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv sells its redundant Accel or STAR debit network to a consortium of large U.S. banks, then Fiserv will realize divestiture proceeds while potentially facing a new bank-owned debit competitor within 4 quarters.",
+      "source": "Wall Street Journal / Reuters / Payments Dive Reporting on Fiserv Debit Network Talks (Mid-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Bank of America participated in preliminary mid-2026 discussions with Fiserv regarding a potential acquisition of one of Fiserv's STAR or Accel debit-card networks.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Bank of America and peer banks acquire a Fiserv debit network to bypass interchange caps, then Fiserv's remaining consolidated debit network volume could face routing share pressure within 4 quarters.",
+      "source": "Payments Dive & TheStreet Reporting on Fiserv Debit Network Talks (Mid-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Fiserv's FY2025 Form 10-K ($21,193M consolidated revenue: $10,140M Merchant Solutions, $9,664M Financial Solutions, $1,389M Corporate and Other), no single customer accounts for 10% or more of consolidated revenue; however, Fiserv discloses exposure to bank and merchant consolidation.",
+  "key_risks": [
+    "Intense competition in SMB POS (Clover vs. Toast, Block/Square, Global Payments) and enterprise acquiring (Adyen) as well as core banking (FIS, Jack Henry).",
+    "Execution and client-retention risks during CEO Takis Georgakopoulos's 2026 restructuring, gateway consolidation, and migration of clients onto a single debit network (STAR/Accel review).",
+    "Bank and financial institution consolidation or insolvency reducing core banking and issuing client counts.",
+    "Cybersecurity breaches, data center or cloud (AWS/Azure) disruptions, and regulatory scrutiny (CFPB, SEC, and international payments/privacy rules).",
+    "Hardware supply chain and macroeconomic sensitivity, including discretionary consumer spending shifts and foreign currency/inflation volatility in international markets such as Argentina."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:23:44",
+    "seconds": 58
+  }
+}

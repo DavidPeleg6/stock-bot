@@ -634,7 +634,26 @@ def score(month):
     return out
 
 
+def pooled_distilled(month):
+    """'<M>-distilled': the cheap distilled forecaster (engine/boost/distill.py) standing in for the LLM ledger in a month
+    that has no LLM forecasts. p from raw_data/forecasts/distilled_<M>.json, q from questions_<M>.json, agreement 1."""
+    base = month[: -len("-distilled")]
+    dd = (load_json(FC / f"distilled_{base}.json", {}) or {}).get("p") or {}
+    qinfo = {q["qid"]: q for q in (load_json(qpath(base), {}) or {}).get("questions", [])}
+    out = {}
+    for qid, p in dd.items():
+        q = qinfo.get(qid)
+        if not q or q["class"] == "event_llm":
+            continue
+        out[qid] = {"ticker": q["ticker"], "class": q["class"], "p_pool": float(p), "q": q["market_q"], "q_src": q["market_q_src"],
+                    "dispersion": 0.0, "agreement": 1.0, "n_rows": 1, "by_version": {"distilled": float(p)},
+                    "sigma_h": q.get("sigma_h"), "sigma_rel": q.get("sigma_rel"), "earn_move": q.get("earn_move")}
+    return out
+
+
 def pooled(month, write=True, include_reask=False):
+    if str(month).endswith("-distilled"):
+        return pooled_distilled(month)
     import tournament as T
     w = T.current_weights()
     calib = load_json(T.CALIB, {}) or {}

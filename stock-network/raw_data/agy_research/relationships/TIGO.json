@@ -1,0 +1,173 @@
+{
+  "ticker": "TIGO",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "SBAC",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TIGO leases space on ~7,000–7,110 Central American telecom towers under 15-year master lease agreements and relies on SBAC under a 7-year build-to-suit exclusivity deal for up to 2,500 new sites following its $975M tower sale-leaseback.",
+      "revenue_exposure": "~19.6% of SBAC international site leasing revenue (~$129M initial annualized revenue; mid-2026 BNamericas / SBAC disclosures)",
+      "strength": "critical",
+      "hypothesis": "If TIGO accelerates 5G site densification in Guatemala, Honduras, and Panama, then SBAC international organic site leasing growth will exceed consensus by >100 bps within 4 quarters.",
+      "source": "Millicom & SBA Communications tower sale-leaseback announcements and Q4 2025 / H1 2026 filings (Oct 2025 – mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERIC",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "TIGO procures mobile radio access network (RAN), core network hardware, and software from Ericsson to operate and upgrade its 4G/5G networks across Latin America.",
+      "revenue_exposure": "unknown (<10% of ERIC revenue)",
+      "strength": "critical",
+      "hypothesis": "If Ericsson faces component shortages or raises RAN software licensing fees, then TIGO's network capex ($720M in FY2025) will rise or 5G rollout timelines in newly acquired markets will slip within 2–4 quarters.",
+      "source": "Millicom International Cellular S.A. Form 20-F for FY2025 (filed March 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOK",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "TIGO sources mobile network equipment, IP/optical routing, and network software from Nokia for its mobile and fixed broadband infrastructure.",
+      "revenue_exposure": "unknown (<10% of NOK revenue)",
+      "strength": "critical",
+      "hypothesis": "If TIGO consolidates and modernizes legacy Telefónica networks in Colombia, Ecuador, and Uruguay, then Nokia's Latin America Network Infrastructure and Mobile Networks bookings will see a measurable uplift within 3 quarters.",
+      "source": "Millicom International Cellular S.A. Form 20-F for FY2025 (filed March 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "TIGO relies on Juniper Networks (acquired by HPE in July 2025) as a key supplier of IP routing and core network equipment and software.",
+      "revenue_exposure": "unknown (<1% of HPE revenue)",
+      "strength": "strong",
+      "hypothesis": "If post-merger integration at HPE disrupts Juniper router product roadmaps or support SLAs, then TIGO will experience higher core network maintenance costs or switch incremental IP routing spend to Nokia/Cisco within 4 quarters.",
+      "source": "Millicom International Cellular S.A. Form 20-F for FY2025 (filed March 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "TIGO uses VMware (owned by Broadcom) virtualization and cloud software across its network and IT infrastructure.",
+      "revenue_exposure": "unknown (<1% of AVGO revenue)",
+      "strength": "strong",
+      "hypothesis": "If Broadcom enforces steep VMware subscription price increases upon contract renewal, then TIGO's IT operating expenses will increase or it will accelerate migration to open-source OpenStack/Kubernetes alternatives within 4 quarters.",
+      "source": "Millicom International Cellular S.A. Form 20-F for FY2025 (filed March 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DOX",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Millicom Chile entered a multi-year managed services agreement with Amdocs in 2026 to run BSS/OSS operations and modernize customer and billing platforms.",
+      "revenue_exposure": "unknown (<5% of DOX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Amdocs successfully delivers BSS/OSS consolidation in Chile on schedule, then TIGO will expand Amdocs managed services contracts to newly acquired Ecuador or Peru operations within 4–6 quarters.",
+      "source": "Amdocs FY2026 managed services announcement (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "América Móvil (Claro) is TIGO's primary pan-regional competitor in mobile, fixed broadband, and pay-TV across Guatemala, Colombia, Honduras, El Salvador, Nicaragua, Ecuador, and Uruguay.",
+      "revenue_exposure": "unknown (competes directly across TIGO's $5.82B FY2025 revenue base)",
+      "strength": "critical",
+      "hypothesis": "If América Móvil launches aggressive convergent fiber-mobile price discounting in Colombia or Guatemala, then TIGO's organic service revenue growth and mobile ARPU will compress by >100 bps within 2 quarters.",
+      "source": "Millicom Form 20-F (FY2025) & BNamericas Latin America telecom competition coverage (2025–2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "TIGO bundles Amazon Prime Video and Amazon Music with postpaid/residential plans in Colombia, Guatemala, and Honduras, while Tigo Business leverages AWS cloud services for enterprise clients.",
+      "revenue_exposure": "unknown (<1% of AMZN revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TIGO expands Amazon Prime Video bundling to its newly acquired Ecuador, Uruguay, and Peru subscriber bases, then TIGO's postpaid mobile churn will decline by >15 bps within 3 quarters.",
+      "source": "Millicom commercial announcements & BNamericas cloud partnership reporting (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Tigo Business integrates Microsoft Azure, Microsoft 365, and Teams solutions into its B2B enterprise cloud and managed security offerings across Latin America.",
+      "revenue_exposure": "unknown (<1% of MSFT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise cloud adoption accelerates among Colombian and Central American SMBs, then Tigo Business B2B revenue will outpace TIGO's consumer mobile growth by >300 bps within 4 quarters.",
+      "source": "Millicom / Tigo Business B2B cloud announcements (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TIGO procures and distributes Apple iPhones in carrier postpaid plans and promotional bundles to drive high-ARPU subscriber migration.",
+      "revenue_exposure": "unknown (<1% of AAPL revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Apple experiences iPhone supply constraints in Latin America during Q4 launch windows, then TIGO's equipment revenue and high-tier postpaid net additions will miss consensus within 1–2 quarters.",
+      "source": "Tigo regional carrier launch campaigns (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XIACY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TIGO sources Xiaomi smartphones for mass-market prepaid-to-postpaid handset upgrades across its Latin American retail footprint.",
+      "revenue_exposure": "unknown (<1% of XIACY revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Xiaomi raises mid-range handset ASPs due to memory/component inflation, then TIGO's handset subsidy costs will rise or prepaid-to-postpaid migration velocity will slow within 2–3 quarters.",
+      "source": "TelecomLead & Tigo Colombia/Central America retail device disclosures (2025–2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TEF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Telefónica (Movistar) is a regional competitor and major M&A counterparty from which TIGO acquired operations in Uruguay ($440M), Ecuador ($380M), and Coltel Colombia during 2025–2026.",
+      "revenue_exposure": "unknown (M&A divestitures totaled >$820M+ across Uruguay, Ecuador, and Colombia)",
+      "strength": "strong",
+      "hypothesis": "If TIGO encounters higher-than-expected network integration or rebranding costs across the acquired Telefónica Uruguay and Ecuador units, then TIGO's consolidated Adjusted EBITDA margin will dip >100 bps within 2–3 quarters.",
+      "source": "Millicom & Telefónica M&A announcements and 2025–2026 financial reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LILAK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Liberty Latin America competes with TIGO in Central America; their proposed Costa Rica JV was blocked by regulator SUTEL in Nov 2025, leading TIGO to sell its Costa Rica unit to Metrocom in Dec 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TIGO redeploys proceeds from its Costa Rica exit into Guatemala and Honduras fiber assets, then TIGO will gain fixed broadband market share against LILAK and Claro in northern Central America within 4 quarters.",
+      "source": "Liberty Latin America & Millicom Costa Rica regulatory/divestiture announcements (Nov 2025 – Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SSNLF",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TIGO procures and co-markets Samsung smartphones (including Galaxy S series) with financing and data bundles across Latin America.",
+      "revenue_exposure": "unknown (<1% of SSNLF revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Samsung shifts flagship Galaxy promotional allocations toward direct retail over carrier channels in Latin America, then TIGO's equipment sales volume will decline within 2 quarters.",
+      "source": "Tigo Latin America Galaxy launch campaigns (2025–2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Millicom International Cellular S.A.'s FY2025 Form 20-F (filed March 24, 2026), revenue ($5,819M in FY2025) is broadly distributed across millions of consumer and B2B subscribers across Latin America, with no single customer accounting for 10% or more of consolidated revenue.",
+  "key_risks": [
+    "Heavy concentration in a small group of network equipment and software vendors (Huawei, Ericsson, Nokia, Juniper/HPE, VMware/Broadcom), exposing TIGO to supply chain delays, licensing price hikes, and geopolitical/sanctions restrictions on Chinese telecom gear.",
+    "Long-term leaseback obligations and build-to-suit exclusivity with SBA Communications (~7,000+ Central American towers, 15-year MLAs), increasing fixed lease expense and reducing passive infrastructure flexibility.",
+    "Execution, integration, and leverage risks from TIGO's $3.5B–$3.8B+ 2025–2026 M&A expansion across Colombia (Tigo-UNE/Coltel), Uruguay ($440M), Ecuador ($380M), and Entel Peru ($1.714B, closed Dec 2026).",
+    "Intense competitive pressure from América Móvil (Claro) across nearly all operating markets and regulatory intervention risk as seen in SUTEL's Nov 2025 block of the Costa Rica JV with Liberty Latin America.",
+    "Foreign exchange, sovereign, and macroeconomic volatility across Latin American markets (mitigated partially by dollarized economies like El Salvador, Panama, and Ecuador)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:26:02",
+    "seconds": 52
+  }
+}

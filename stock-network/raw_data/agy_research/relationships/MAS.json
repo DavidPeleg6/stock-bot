@@ -1,0 +1,150 @@
+{
+  "ticker": "MAS",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "HD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Masco supplies Behr paints, KILZ primers (exclusively in North American big-box retail), Delta faucets, and Liberty hardware to The Home Depot, its largest customer.",
+      "revenue_exposure": "~38% of MAS revenue ($2.9B of $7,562M consolidated net sales in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If The Home Depot's comparable U.S. paint and plumbing sell-through declines by more than 5% YoY, then Masco's Decorative Architectural and Plumbing segment revenue will contract by at least 3% within two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K (for year ended Dec 31, 2025), SEC.gov; Q1-Q3 2026 earnings calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Masco supplies Delta Faucet, Kraus, and related plumbing and hardware products to Lowe's for North American DIY and Pro retail distribution.",
+      "revenue_exposure": "<10% of MAS revenue (FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Lowe's expands Pro plumbing shelf space or promotional activity for competing brands like Moen, then Masco's North American Plumbing retail growth will decelerate by 100-200 bps within two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K, SEC.gov; Delta Faucet authorized retailer listings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FERG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Masco supplies professional-grade Delta, Brizo, and Hansgrohe plumbing fixtures through Ferguson Enterprises' North American wholesale and showroom network.",
+      "revenue_exposure": "<10% of MAS revenue (FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ferguson reports a >5% YoY rebound in U.S. residential trade plumbing demand, then Masco's North American Plumbing wholesale revenue will grow mid-single digits within two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K, SEC.gov; Ferguson / Ferguson Home authorized dealer disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Masco distributes Delta Faucet, Kraus, Hansgrohe, and Liberty Hardware products via Amazon's e-commerce marketplace to reach direct-to-consumer and small-trade buyers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon tightens unauthorized third-party seller enforcement on plumbing fixtures, then Masco's direct e-commerce channel margins and authorized sell-through will improve within two quarters.",
+      "source": "Delta Faucet authorized retailer disclosures; Masco Corporation 10-K e-commerce channel discussion",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Masco sells select Delta Faucet, Liberty Hardware, and non-exclusive sundry products through Walmart's retail stores and online marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Walmart expands its private-label home improvement hardware assortment, then Masco's mass-market non-Home Depot hardware volume will face low-single-digit share pressure within four quarters.",
+      "source": "Delta Faucet authorized retailer disclosures; Walmart marketplace listings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DOW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Masco's Behr Paint unit sources acrylic emulsions, binders, and pigment-efficiency polymers (such as Evoque and bio-based resins) from Dow to manufacture architectural coatings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Dow's North American acrylic monomer and resin feedstock costs spike by >15% YoY, then Masco's Decorative Architectural gross margin will compress by 50-100 bps within two quarters unless offset by price increases.",
+      "source": "Masco Corporation FY2025 Form 10-K (acrylic resin raw material risk); Dow Coating Materials & Behr product disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BRK-B",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Masco's Behr Paint competes in North American architectural coatings against Berkshire Hathaway's subsidiary Benjamin Moore & Co., particularly in Pro-grade and premium paint tiers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Benjamin Moore accelerates independent dealer discounting in premium interior paints, then Behr's Pro paint volume growth at The Home Depot will slow within two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K competitive landscape; Coatings World industry reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FBIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Masco's Delta and Hansgrohe plumbing brands compete head-to-head with Fortune Brands Innovations' Moen, Rohl, and Riobel brands across retail and wholesale plumbing channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fortune Brands Innovations gains incremental faucet bay space at Lowe's or Ferguson, then Masco's Plumbing Products North American market share will face measurable headwinds within two to four quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K (explicitly names Moen/Fortune Brands Innovations as Plumbing competitor)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Masco's Behr and KILZ brands compete directly against The Sherwin-Williams Company across North American DIY and Pro architectural paint markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Sherwin-Williams opens >80 net new Paint Stores Group locations annually and targets small residential repaint contractors, then Behr's Pro paint market share gains will moderate within four quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K; architectural coatings industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PPG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Masco's Behr Paint competes with PPG Industries' architectural coatings lines (including Glidden and PPG Paints) inside home center and Pro channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PPG introduces aggressive promotional pricing on Glidden interior paints at big-box retailers, then Behr's entry-level DIY paint unit volumes will face low-single-digit pressure within two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K; Coatings World / Craft.co architectural coatings competitive disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CC",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "The Chemours Company supplies chloride-process titanium dioxide (TiO2) pigment, a critical raw material for opacity and hiding power in Behr architectural paints.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Chemours experiences an unplanned TiO2 plant outage or implements a >10% TiO2 price surcharge, then Masco's Decorative Architectural raw material costs will rise within one to two quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K (TiO2 supply/pricing risk); Chemours Form 10-K (<10% single-customer concentration)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZWS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Masco's Plumbing Products segment competes with Zurn Elkay Water Solutions in commercial and residential water-delivery and plumbing fixture applications.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Zurn Elkay expands its commercial touchless faucet specifications in institutional buildings, then Delta's commercial plumbing growth will lag residential plumbing growth within four quarters.",
+      "source": "Masco Corporation FY2025 Form 10-K (explicitly names Zurn Elkay Water Solutions as a Plumbing competitor)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Extreme single-customer concentration: The Home Depot (HD) accounted for $2.9B or ~38% of Masco's $7,562M consolidated net sales in FY2025, reinforced by brand exclusivity for Behr paints and KILZ primers in North American big-box retail. No other customer (including Lowe's or Ferguson) reached 10% of consolidated net sales.",
+  "key_risks": [
+    "High customer concentration with The Home Depot (~38% of FY2025 net sales) and exclusivity agreements for Behr/KILZ that tie Decorative Architectural performance to HD foot traffic and DIY/Pro demand.",
+    "Raw material cost and supply volatility in copper, brass, and zinc (Plumbing Products) as well as acrylic resins and titanium dioxide (Decorative Architectural Products).",
+    "Tariff and trade policy uncertainty affecting imported plumbing components and finished goods, alongside fluctuating IEEPA tariff refund timing (e.g., ~$95M net refund benefit in Q2 2026 and ~$85M full-year 2026 net benefit).",
+    "Macroeconomic sensitivity to U.S. existing home turnover, mortgage rates, and discretionary repair-and-remodel spending, which weighed on DIY paint volumes across 2025-2026."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:20:20",
+    "seconds": 52
+  }
+}

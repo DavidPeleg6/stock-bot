@@ -595,7 +595,7 @@ def mode_html():
     cls = "".join(f"<li><b>{E(c)}</b>{' &gt; '.join(E(b) for b, _ in v)}</li>" for c, v in R["CLASSES"].items())
     caps = gov.get("lane_caps", {})
     queue = [("PIT replay", "Opus re-forecasts past months with no tools and a point-in-time dossier. Only months after the model's training cutoff. Runs when Claude has room."),
-             ("Distillation", "A gradient-boosted model learns to reproduce Opus's forecasts from cheap features; shadow until it beats the market q out of sample."),
+             ("Distillation", "A gradient-boosted model learns to reproduce Opus's forecasts from cheap features. It passed on 2026-12-22 (998 replayed questions: Brier 0.195 vs the market q 0.200) and now stands in for any month with no AI forecasts, which used to fall back to plain quant. Off switch: \"distilled_fallback\": false in engine/model_config.json."),
              ("Red team", "Opus with web search argues each pick lags SPY this month; scored at month end, never changes the plan."),
              ("Filings, deep", "10-K sentence diffs and earnings-call transcripts summarised by Sonnet."),
              ("New question types", "Sonnet proposes new forecast question types; code tests them on past months."),

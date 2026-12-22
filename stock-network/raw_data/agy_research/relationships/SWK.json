@@ -1,0 +1,271 @@
+{
+  "ticker": "SWK",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "HD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK supplies DEWALT, CRAFTSMAN, STANLEY, and BLACK+DECKER power tools, hand tools, and outdoor equipment to The Home Depot, its single largest retail channel.",
+      "revenue_exposure": "~15% of SWK revenue (FY2025 Form 10-K, ended Jan 3, 2026)",
+      "strength": "critical",
+      "hypothesis": "If HD reduces home-improvement inventory weeks-of-supply or comps decelerate by >300 bps, then SWK Tools & Outdoor organic revenue will decline by 2-4% within 1-2 quarters.",
+      "source": "Stanley Black & Decker FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK supplies CRAFTSMAN, DEWALT, and outdoor power equipment to Lowe's, anchoring its second-largest retail distribution partnership.",
+      "revenue_exposure": "~12% of SWK revenue (FY2025 Form 10-K, ended Jan 3, 2026)",
+      "strength": "critical",
+      "hypothesis": "If LOW shifts pro-tool shelf space toward competing brands or experiences >3% DIY demand contraction, then SWK Tools & Outdoor segment sales will underperform consensus by >200 bps within 2 quarters.",
+      "source": "Stanley Black & Decker FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK sells consumer-oriented BLACK+DECKER, STANLEY, and CRAFTSMAN tools and outdoor products through Walmart's mass-market retail and e-commerce channels.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If WMT increases promotional price pressure on entry-level DIY hardware or cuts discretionary hardlines shelf space, then SWK Tools & Outdoor consumer-tier gross margins will compress by 30-50 bps within 2 quarters.",
+      "source": "Independent / ProPublica tariff refund reporting (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK distributes DEWALT, BLACK+DECKER, CRAFTSMAN, and STANLEY tools and accessories across Amazon's North American and European e-commerce marketplaces.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AMZN tightens third-party/vendor chargebacks or increases marketplace fulfillment fees on heavy hardware, then SWK e-commerce channel operating margins will decline within 1-2 quarters.",
+      "source": "Independent / ProPublica tariff refund reporting (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FERG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK supplies trade-grade DEWALT and LENOX plumbing, HVAC, and construction tools through Ferguson's North American wholesale distribution network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FERG reports a >5% deceleration in commercial mechanical and plumbing contractor demand, then SWK North American pro-trade tool sell-through will soften within 1-2 quarters.",
+      "source": "Ferguson proxy / industrial distribution channel disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WCC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SWK supplies professional electrical, utility, and industrial tools (DEWALT, STANLEY, Proto) through WESCO's B2B distribution channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WCC experiences >4% growth in utility and data-center electrical contractor backlog, then SWK industrial-channel pro-tool orders will rise within 1-2 quarters.",
+      "source": "WESCO peer benchmarking & industrial distribution channel reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening supplies precision fasteners, Tucker stud welding, and automated assembly systems directly to General Motors vehicle plants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GM cuts North American light-truck production schedules by >5%, then SWK Engineered Fastening automotive revenue will decline by 2-3% within 1 quarter.",
+      "source": "STANLEY Engineered Fastening GM Quality Award & automotive OEM disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening supplies structural blind rivets, stud-welding equipment, and torque controllers to Ford assembly operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If F delays EV or light-truck platform launches, then SWK Engineered Fastening content-per-vehicle growth will slow within 2 quarters.",
+      "source": "STANLEY Engineered Fastening automotive solutions overview (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening provides multi-material joining systems, POP/Avdel fasteners, and EV battery assembly solutions to Stellantis plants.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If STLA reduces European and North American assembly plant utilization by >5%, then SWK Engineered Fastening segment organic revenue will contract within 1-2 quarters.",
+      "source": "STANLEY Engineered Fastening automotive solutions overview (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening supplies automated fastening, self-piercing riveting, and EV thermal/joining components to Volkswagen Group.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VWAGY lowers European EV production volumes by >5%, then SWK Engineered Fastening European automotive sales will decline within 1-2 quarters.",
+      "source": "STANLEY Engineered Fastening automotive solutions overview (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TSLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening provides automated fastening cells and line-side assembly tooling used in EV manufacturing lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSLA accelerates next-generation EV assembly line tooling capex, then SWK Engineered Fastening automated systems bookings will increase within 2 quarters.",
+      "source": "Dataintelo industrial fastening market report (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "STANLEY Engineered Fastening supplies qualified aerospace blind rivets, lockbolts, and threaded inserts for Airbus commercial aircraft programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EADSY increases narrowbody aircraft monthly build rates by >10%, then SWK residual aerospace fastener orders will rise within 2 quarters.",
+      "source": "Airbus approved supplier listings & STANLEY Engineered Fastening disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HWM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SWK divested its Consolidated Aerospace Manufacturing (CAM) business to Howmet Aerospace for ~$1.8B in cash (closed April 2026) to deleverage and refocus on core tools and fastening.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HWM integrates CAM smoothly without transition-service disputes, then SWK will realize full net debt reduction and lower interest expense within 2 quarters post-close.",
+      "source": "Stanley Black & Decker CAM divestiture closing press release (April 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRAAY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "SWK sources high-drain cylindrical lithium-ion battery cells from Murata Manufacturing for DEWALT 20V MAX and XR cordless power tool packs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRAAY faces cylindrical cell supply bottlenecks or price hikes >5%, then SWK cordless battery pack unit costs will rise within 1-2 quarters.",
+      "source": "Cordless power tool battery teardown & cell sourcing analyses (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SWK runs core global ERP, order management, and supply chain planning workflows on SAP enterprise software.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SWK expands SAP supply-chain automation modules across its Mexico-shifted manufacturing network, then SWK working-capital inventory turns will improve within 2-4 quarters.",
+      "source": "enosix / GyanSys SAP integration case disclosures for SWK (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SWK uses Salesforce Sales Cloud, Service Cloud, and Customer Platform to manage B2B/B2C customer workflows and connected-tool service operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SWK consolidates additional regional tool brands onto CRM Service Cloud, then SWK SG&A service-desk costs as a % of sales will decline within 2-3 quarters.",
+      "source": "Salesforce customer success disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "SWK utilizes IBM Apptio Technology Business Management software to track IT spending, cloud consumption, and project ROI.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SWK expands IBM Apptio cost-governance across its post-divestiture IT footprint, then SWK corporate IT overhead will decrease within 2-3 quarters.",
+      "source": "IBM Apptio customer case study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EMR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerson Electric owns RIDGID professional plumbing/diagnostic tools and Greenlee/Klauke electrical tools, competing directly with SWK's DEWALT, STANLEY, and LENOX trade lines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If EMR launches new cordless press or diagnostic tools at major plumbing wholesalers, then SWK LENOX and DEWALT trade-tool market share will face pressure within 2-3 quarters.",
+      "source": "RIDGID / Emerson Electric & SWK trade tool market reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTNDY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Techtronic Industries (Milwaukee, Ryobi) is SWK's primary global competitor in professional and consumer cordless power tools and outdoor equipment, competing heavily at HD.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TTNDY's Milwaukee division gains >150 bps of pro cordless market share at HD, then SWK Tools & Outdoor organic growth will trail peers by 200+ bps within 2 quarters.",
+      "source": "Stanley Black & Decker industry peer & competitive landscape reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MKTAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Makita competes directly with SWK's DEWALT brand globally in professional cordless power tools (18V LXT / 40V XGT) and outdoor power equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MKTAY cuts wholesale pricing on 40V XGT pro tool kits in North America or Europe, then SWK DEWALT pro-tool promotional rebates will increase within 1-2 quarters.",
+      "source": "Global power tool competitive landscape analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Snap-on competes directly with SWK's Mac Tools and Proto brands in high-margin professional automotive repair tools, diagnostics, and tool storage.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SNA expands mobile franchisee tool-truck routes in North America, then SWK Mac Tools revenue growth will decelerate within 2 quarters.",
+      "source": "Industry peer benchmarking & tool market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ITW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Illinois Tool Works competes directly with STANLEY Engineered Fastening in automotive OEM fasteners, welding/joining systems, and industrial fastening.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ITW wins next-generation EV structural fastener platforms at major North American OEMs, then SWK Engineered Fastening organic growth will lag ITW Automotive OEM by >150 bps within 2-3 quarters.",
+      "source": "Industrial & automotive fastening peer benchmarking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GWW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "W.W. Grainger distributes SWK's DEWALT, STANLEY, and Proto industrial tools and safety/MRO products to commercial and manufacturing end-users.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If GWW reports >5% organic volume growth in North American manufacturing MRO accounts, then SWK industrial hand-tool and accessory shipments will rise within 1-2 quarters.",
+      "source": "Distribution Strategy Group / industrial distributor channel reporting (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per SWK's FY2025 Form 10-K (fiscal year ended January 3, 2026), The Home Depot accounted for ~15% of consolidated net sales (up from 14% in FY2024) and Lowe's accounted for ~12% (down from 14% in FY2024). Together, HD and LOW represent ~27% of SWK's total revenue; no other single customer exceeded 10% of consolidated net sales.",
+  "key_risks": [
+    "High retail customer concentration (~27% combined revenue from HD and LOW) exposes SWK to big-box inventory destocking and promotional pricing pressure.",
+    "Tariff and trade-policy volatility: despite reducing US-bound China sourcing toward <5% by end-2026 via Mexico migration, USMCA/tariff policy shifts and raw material inflation remain key margin risks.",
+    "Fierce cordless power tool competition from Techtronic Industries (TTNDY / Milwaukee & Ryobi) and Makita (MKTAY) in core pro and DIY channels.",
+    "Cyclical sensitivity in automotive OEM production (GM, F, STLA, VWAGY) impacting the Engineered Fastening segment (~13% of FY2025 revenue) following the April 2026 CAM divestiture to HWM."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:20:31",
+    "seconds": 55
+  }
+}

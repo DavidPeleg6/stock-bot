@@ -81,6 +81,13 @@ def decide(st, mode):
         nous_lane_model = free
         caps["nous"] = NOUS_CAP[m]["plenty"]
     reasons = [f"{k}: {v}" for k, v in s.items()]
+    ov = POOLS["claude_override"]() if "claude_override" in POOLS else None
+    if ov and mode != "normal" and s.get("claude") not in ("out", "down"):
+        # DP 2026-12-22: Claude caps lifted and Claude takes over Hermes' (Nous) load: Claude lanes get the width.
+        caps["claude"] = int(ov.get("claude_lanes", MAX_TOTAL))
+        if ov.get("take_over_nous"):
+            caps["nous"] = int(ov.get("nous_lanes", 0))
+        reasons.append(f"claude override: {ov.get('reason', '')}"[:160])
     if mode == "normal":
         total = 1
         best = "claude" if caps["claude"] else "nous"
@@ -131,6 +138,9 @@ def decide(st, mode):
     }
     router_slots = {p: ROUTER_SLOTS.get(v, 0) if v not in ("out", "down") else 0 for p, v in s.items()}
     router_slots["gemma"] = 1 if s.get("gemma") not in ("down",) else 0
+    if ov and ov.get("take_over_nous") and mode != "normal":   # Hermes (Nous) out of tokens: single-shot calls go elsewhere
+        router_slots["nous"] = 0
+        router_slots["claude"] = max(router_slots.get("claude", 0), 4) if s.get("claude") not in ("out", "down") else 0
     # cron model for unpinned agent jobs (supervisor, validator, the consolidated lane)
     if s.get("claude") in ("plenty", "ok"):
         cron_model = HAIKU

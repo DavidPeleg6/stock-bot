@@ -174,7 +174,7 @@ def main():
     save_json(RAW / "expansion_plan.json", plan)
     log(f"expand_universe: {len(cands)} candidates, {len(rows)} eligible, {len(rejected)} rejected, selected {len(selected)} (size {len(current)} -> {len(current) + len(selected)}/{a.cap})")
     for r in selected:
-        log(f"  {r['ticker']:6} {r['score']:6.2f} {r['sector']:24} links={','.join(r['linked_universe_tickers'])}")
+        log(f"  {r['ticker']:6} {r['score']:6.2f} {(r['sector'] or '?'):24} links={','.join(r['linked_universe_tickers'])}")
 
     if a.apply and selected:
         tk = [r["ticker"] for r in selected]

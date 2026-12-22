@@ -273,6 +273,18 @@ def forecast_month_for(month, min_names=10):
         names = {r["ticker"] for r in FL.load_ledger(m) if r["class"] != "event_llm" and not r["class"].endswith("_reask")}
         if len(names) >= min_names:
             return m
+    # No LLM forecasts at all: the distilled cheap forecaster stands in, if it beat the market q out of sample
+    # (engine/output/distill/meta.json use_in_normal) and model_config "distilled_fallback" is not false (Claude, 2026-12-22).
+    try:
+        from util import ROOT as _ROOT
+        meta = load_json(_ROOT / "engine" / "output" / "distill" / "meta.json", {}) or {}
+        cfg = load_json(_ROOT / "engine" / "model_config.json", {}) or {}
+        dd = (load_json(FL.FC / f"distilled_{month}.json", {}) or {}).get("p") or {}
+        names = {q.split("|")[1] for q in dd if "|" in q}
+        if meta.get("use_in_normal") and cfg.get("distilled_fallback", True) and len(names) >= min_names:
+            return f"{month}-distilled"
+    except Exception:
+        pass
     return None
 
 

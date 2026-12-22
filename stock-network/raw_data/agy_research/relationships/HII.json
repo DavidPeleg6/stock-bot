@@ -1,0 +1,228 @@
+{
+  "ticker": "HII",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "HII Newport News Shipbuilding teams with General Dynamics Electric Boat to co-produce Virginia-class attack submarines and build major modules for Columbia-class ballistic missile submarines.",
+      "revenue_exposure": "unknown (joint U.S. Navy $76.6B Block VI Virginia and Build II Columbia contract awards, July 2026)",
+      "strength": "critical",
+      "hypothesis": "If General Dynamics Electric Boat experiences a 6-month delay in Columbia-class or Virginia-class final assembly, then HII Newport News Shipbuilding module delivery schedules and revenue recognition will slip within 2 quarters.",
+      "source": "Breaking Defense / Janes / HII press release (July 29, 2026), https://www.hii.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "HII Ingalls Shipbuilding competes directly against General Dynamics Bath Iron Works for U.S. Navy DDG-51 Arleigh Burke-class destroyer and DDG(X) next-generation destroyer allocations.",
+      "revenue_exposure": "unknown (shared U.S. Navy DDG-51 multi-year procurement)",
+      "strength": "strong",
+      "hypothesis": "If General Dynamics Bath Iron Works expands capacity to build a second destroyer annually following its October 2026 Pentagon certification, then HII Ingalls Shipbuilding's share of future DDG-51 option awards will face downward pressure within 4 quarters.",
+      "source": "U.S. Department of Defense / Mainebiz / Senate Armed Services (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BWXT",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "BWX Technologies is the sole-source supplier of naval nuclear reactors, fuel, and propulsion components for HII-built Ford-class aircraft carriers and Virginia/Columbia-class submarines.",
+      "revenue_exposure": "~60%+ of BWXT Government Operations revenue (~$2.35B+ segment, FY2025/2026)",
+      "strength": "critical",
+      "hypothesis": "If BWX Technologies suffers a manufacturing bottleneck in nuclear reactor component deliveries, then HII Newport News Shipbuilding carrier and submarine construction milestones will be delayed within 2 to 4 quarters.",
+      "source": "BWX Technologies May 2026 $1.4B Naval Nuclear Propulsion awards, https://www.bwxt.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CW",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Curtiss-Wright supplies critical naval nuclear propulsion valves, pumps, and instrumentation/control systems for HII's Ford-class carriers and Virginia/Columbia-class submarines.",
+      "revenue_exposure": "unknown (>$225M BPMI and >$140M Electric Boat naval awards announced late 2026)",
+      "strength": "strong",
+      "hypothesis": "If Curtiss-Wright experiences a quality or supply delay on naval propulsion valves and pumps, then HII submarine module integration schedules will slip within 2 quarters.",
+      "source": "Curtiss-Wright / Nasdaq late 2026 naval propulsion contract announcements, https://www.curtisswright.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DRS",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "Leonardo DRS supplies electric-drive propulsion motors, power conversion, and distribution systems for Columbia-class and Virginia-class submarines built by HII and Electric Boat.",
+      "revenue_exposure": "unknown (U.S. government represents ~79%-84% of DRS ~$3.6B-$3.9B annual revenue)",
+      "strength": "strong",
+      "hypothesis": "If Leonardo DRS delays delivery of Columbia-class permanent magnet motor or power conversion hardware, then HII's Newport News submarine module schedules will be pushed back within 2 quarters.",
+      "source": "Leonardo DRS Integrated Mission Systems disclosures (2025-2026), https://www.leonardodrs.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "GE Aerospace provides LM2500 marine gas turbines for HII-built DDG-51 destroyers and turbine generator/propulsion architecture for Ford-class nuclear aircraft carriers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Aerospace encounters marine gas turbine supply chain constraints, then HII Ingalls Shipbuilding DDG-51 sea trial timelines will extend within 3 quarters.",
+      "source": "IndustryWeek / GE Aerospace defense marine propulsion disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "RTX (Raytheon) supplies the AN/SPY-6 Air and Missile Defense Radar and missile systems integrated by HII onto DDG-51 Flight III destroyers and Ford-class aircraft carriers.",
+      "revenue_exposure": "unknown (RTX awarded $1.8B SPY-6 contract extension in mid-2026)",
+      "strength": "strong",
+      "hypothesis": "If RTX misses AN/SPY-6 radar delivery milestones for DDG-51 Flight III hulls, then HII Ingalls Shipbuilding destroyer outfitting and delivery schedules will slip within 2 quarters.",
+      "source": "RTX / Naval Technology / Janes SPY-6 contract announcements (June-July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LMT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Lockheed Martin serves as the Aegis Combat System prime contractor integrated onto HII-built DDG-51 destroyers and collaborates on carrier aviation and C5ISR integration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Lockheed Martin delays Aegis Baseline 10 software or combat system certification, then HII DDG-51 Flight III acceptance trials will be delayed within 2 quarters.",
+      "source": "Defense & naval modernization reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Palantir deploys its Foundry/ShipOS platform across HII Newport News Shipbuilding and over 100 maritime suppliers under a $448M U.S. Navy contract to alleviate submarine and carrier production bottlenecks.",
+      "revenue_exposure": "unknown (part of $448M U.S. Navy ShipOS award, December 2025)",
+      "strength": "moderate",
+      "hypothesis": "If Palantir's ShipOS deployment fails to improve supplier material visibility at Newport News, then HII submarine throughput and margin recovery targets will miss expectations within 4 quarters.",
+      "source": "Breaking Defense / Maritime Executive, U.S. Navy $448M ShipOS award (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AI",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "C3 AI entered a strategic partnership with HII in June 2025 to deploy the C3 Agentic AI Platform across Ingalls and Newport News Shipbuilding for schedule, labor, and supply-chain optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HII expands C3 AI's agentic scheduling tools across all Newport News and Ingalls shops, then HII shipbuilding schedule adherence will measurably improve within 4 quarters.",
+      "source": "C3 AI / Defense One / Naval Technology press release (June 30, 2025), https://c3.ai",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIEGY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Siemens provides NX and PLM software platforms underpinning HII Newport News Shipbuilding's Integrated Digital Shipbuilding 3D digital twin environment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HII accelerates Siemens-based digital shipbuilding adoption across Block VI Virginia-class designs, then engineering rework hours per hull will decline within 4 to 6 quarters.",
+      "source": "NSRP / Siemens digital shipbuilding documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "L3Harris Technologies provides maritime communications, electronic warfare, and ISR systems integrated across U.S. Navy surface and subsurface platforms and joint Mission Technologies programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If L3Harris experiences delays in maritime electronic warfare hardware deliveries, then HII surface combatant and Mission Technologies integration schedules will slip within 2 to 3 quarters.",
+      "source": "U.S. DoD / L3Harris defense contract disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Rolls-Royce supplies nuclear submarine propulsion in the UK AUKUS ecosystem, intersecting with HII's U.S. Navy contract for SSN-AUKUS engineering, design, and supply-chain integration.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If trilateral AUKUS submarine industrial base funding accelerates in 2027, then both HII and Rolls-Royce will see incremental engineering and supply-chain integration revenue within 4 quarters.",
+      "source": "Naval Technology / HII AUKUS contract announcements (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAESY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BAE Systems competes with HII in U.S. Navy surface ship repair/modernization and electronic warfare/unmanned maritime IDIQ contracts while also supplying naval gun systems.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BAE Systems wins a larger share of U.S. Navy surface ship sustainment and electronic warfare task orders, then HII Mission Technologies and fleet support growth will decelerate within 4 quarters.",
+      "source": "U.S. Department of Defense / Fed-Spend procurement data (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Northrop Grumman (which spun off HII in 2011) competes with HII Mission Technologies in C5ISR, electronic warfare, and unmanned systems while supplying naval sensors and aviation integration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Northrop Grumman captures greater share in multi-domain Navy electronic warfare and unmanned programs, then HII Mission Technologies operating margins and win rates will face pressure within 4 quarters.",
+      "source": "U.S. Department of Defense IDIQ awards / Defense News (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LDOS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Leidos competes directly with HII's Mission Technologies segment for U.S. Navy and DoD C5ISR, cybersecurity, unmanned maritime systems, and defense IT modernization IDIQ contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Leidos outbids HII Mission Technologies on major DoD C5ISR and unmanned maritime task orders, then HII Mission Technologies' ~4% revenue growth rate will slow within 3 quarters.",
+      "source": "Fed-Spend / HII FY2025 Form 10-K / DoD IDIQ disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CACI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CACI International competes with HII Mission Technologies in naval electronic warfare, spectrum dominance, C5ISR, and cleared defense engineering.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CACI wins follow-on Navy spectrum dominance and electronic warfare awards, then HII Mission Technologies will face heightened pricing competition within 3 quarters.",
+      "source": "CACI / DoD Navy electronic warfare IDIQ awards (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SAIC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAIC competes against HII Mission Technologies on U.S. Navy engineering, fleet sustainment, and multi-award DoD IT and C5ISR IDIQ vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SAIC increases market share in Navy fleet sustainment and engineering IDIQs, then HII Mission Technologies' backlog conversion will slow within 4 quarters.",
+      "source": "U.S. DoD procurement disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Booz Allen Hamilton competes with HII Mission Technologies for cleared DoD cyber, AI, intelligence, and C5ISR enterprise modernization contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Booz Allen Hamilton captures greater share of DoD AI and cyber modernization task orders, then HII Mission Technologies' services growth will moderate within 4 quarters.",
+      "source": "U.S. DoD IDIQ award disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per HII's FY2025 Form 10-K, approximately 81% of HII's $12,484 million total revenue was generated from a single customer, the U.S. Navy (compared to 80% in FY2024 and 81% in FY2023), with substantially all remaining revenue derived from other U.S. Government agencies (U.S. Coast Guard, Department of Energy, and DoD). Total backlog stood at ~$53.1 billion as of December 31, 2025, prior to the July 2026 $76.6 billion joint submarine awards.",
+  "key_risks": [
+    "Extreme customer concentration with ~81% of FY2025 revenue from the U.S. Navy and nearly 100% from the U.S. Government, exposing HII to defense budget shifts, continuing resolutions, and program cancellations.",
+    "Dependence on sole-source and single-source suppliers (such as naval nuclear propulsion and specialized electronics vendors) where quality failures or capacity bottlenecks can stall multi-billion-dollar ship deliveries.",
+    "Persistent skilled labor shortages (welders, pipefitters, marine electricians, cleared engineers) around Virginia and Mississippi shipyards, driving wage inflation and lower productivity from newer hires.",
+    "Cost overrun and inflation exposure on firm fixed-price (FFP) and fixed-price incentive contracts, which can compress shipbuilding margins when material or labor costs exceed estimates.",
+    "Schedule delays on flagship nuclear programs, including GAO-highlighted slips of ~18+ months on lead Columbia-class and ongoing delays on Virginia-class submarines."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:22:54",
+    "seconds": 68
+  }
+}

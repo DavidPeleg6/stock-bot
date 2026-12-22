@@ -1,0 +1,228 @@
+{
+  "ticker": "MRK",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Primary U.S. pharmaceutical wholesaler distributing Merck's oncology, vaccine, and hospital products to clinics and pharmacies.",
+      "revenue_exposure": "~22% of MRK total accounts receivable (FY2025 10-K); exact % of MRK revenue not disclosed",
+      "strength": "critical",
+      "hypothesis": "If MCK experiences a U.S. cold-chain distribution disruption or working-capital squeeze, then MRK's quarterly U.S. net sales timing and days sales outstanding will worsen within 1-2 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026), Concentrations of Credit Risk"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. pharmaceutical and specialty distributor handling Keytruda and other Merck biologics for oncology practices and health systems.",
+      "revenue_exposure": "~21% of MRK total accounts receivable (FY2025 10-K); exact % of MRK revenue not disclosed",
+      "strength": "critical",
+      "hypothesis": "If COR loses a major oncology clinic network contract or alters specialty purchasing patterns, then MRK's U.S. oncology volume growth will decelerate within 1-2 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026), Concentrations of Credit Risk"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Core U.S. pharmaceutical wholesaler distributing Merck's branded drugs and vaccines across retail and institutional channels.",
+      "revenue_exposure": "~13% of MRK total accounts receivable (FY2025 10-K); exact % of MRK revenue not disclosed",
+      "strength": "strong",
+      "hypothesis": "If CAH reduces generic/branded inventory days on hand, then MRK will report temporary U.S. wholesaler destocking headwinds within 1 quarter.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026), Concentrations of Credit Risk"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-development and co-commercialization partner for the investigational once-weekly oral HIV single-tablet regimen of islatravir plus lenacapavir.",
+      "revenue_exposure": "unknown (pre-commercial; FDA NDA accepted Dec 2026 with PDUFA July 25, 2027)",
+      "strength": "strong",
+      "hypothesis": "If the FDA approves the islatravir/lenacapavir NDA by July 25, 2027, then MRK's HIV franchise will begin capturing long-acting oral switch share from daily regimens within 2-4 quarters post-launch.",
+      "source": "Gilead/Merck NDA Acceptance & AIDS 2026 ISLEND-1/2 Readouts (Dec 14, 2026), https://www.gilead.com"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Clinical collaboration pairing MRK's Keytruda with PFE/Astellas's ADC Padcev in bladder cancer, driving perioperative and first-line standard-of-care adoption.",
+      "revenue_exposure": "unknown (drives incremental Keytruda bladder cancer volume; separate commercial bookings)",
+      "strength": "strong",
+      "hypothesis": "If Keytruda plus Padcev gains broader global reimbursement following 2026 MIBC approvals, then MRK's Keytruda bladder cancer revenue contribution will expand within 2-4 quarters.",
+      "source": "Merck/Pfizer/Astellas KEYNOTE-905 (EV-303) & 2026 Regulatory Approvals (Aug 2025 - mid-2026), https://www.merck.com"
+    },
+    {
+      "counterparty": "BMY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct immuno-oncology rival whose PD-1 inhibitor Opdivo (including subcutaneous formulations) competes head-to-head with Keytruda across lung, renal, and melanoma indications.",
+      "revenue_exposure": "unknown (Keytruda generated $31.68B or ~49% of MRK FY2025 sales)",
+      "strength": "critical",
+      "hypothesis": "If BMY's subcutaneous Opdivo achieves faster-than-expected outpatient infusion center conversion, then MRK's Keytruda Qlex uptake and U.S. IO market share will face pricing or volume pressure within 2-4 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026) & Industry IO Competitive Reports (2025-2026)"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major oncology and immunology rival competing via Tecentriq/Tecentriq SC against Keytruda and via Phase 3 anti-TL1A afimkibart against MRK's tulisokibart in IBD.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RHHBY's subcutaneous afimkibart demonstrates superior 52-week clinical remission or dosing convenience in Phase 3 UC trials, then MRK's peak sales expectations for tulisokibart will be revised downward within 2 quarters of readout.",
+      "source": "Merck ATLAS-UC Phase 3 Release (Dec 2026) & BioPharma Dive TL1A Competitive Analysis (2026), https://www.merck.com"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Advancing Keytruda biosimilar candidate ABP 234 in global Phase 3 NSCLC trials to target Merck's $31.7B flagship franchise upon U.S. patent expiry.",
+      "revenue_exposure": "unknown (~49% of MRK FY2025 sales exposed to Keytruda LOE starting Dec 2028)",
+      "strength": "strong",
+      "hypothesis": "If AMGN submits and receives FDA acceptance for its ABP 234 BLA ahead of Keytruda's December 2028 U.S. compound patent expiry, then MRK's post-2028 oncology consensus estimates will compress within 1-2 quarters.",
+      "source": "ClinicalTrials.gov NCT06311721 / Merck FY2025 Form 10-K Patent Expiry Disclosures (Feb 2026)"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant immunology competitor whose Skyrizi, Rinvoq, and Humira set efficacy benchmarks against MRK's Phase 3 anti-TL1A candidate tulisokibart in IBD and HS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ABBV defends first-line IBD formulary access with Skyrizi and Rinvoq rebating, then MRK's tulisokibart launch uptake will be restricted to later-line refractory patients within 4 quarters of approval.",
+      "source": "Merck ATLAS-UC Phase 3 Announcement & BioPharma Dive (Dec 2026), https://www.biopharmadive.com"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with MRK in ulcerative colitis via Omvoh (mirikizumab) as well as broader oncology and cardiometabolic/GLP-1 pipeline positioning.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If LLY expands Omvoh's IBD market share with oral/maintenance convenience ahead of tulisokibart's launch, then MRK's immunology commercial ramp will face steeper payer step-therapy hurdles within 2-4 quarters post-launch.",
+      "source": "BioPharma Dive & AllSci Immunology Competitive Coverage (2026)"
+    },
+    {
+      "counterparty": "AZN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Global oncology alliance partner for PARP inhibitor Lynparza (profit-share) and Koselugo (amended Aug 2025), while competing directly via PD-L1 inhibitor Imfinzi.",
+      "revenue_exposure": "unknown (MRK received $150M in 2025 and $150M in Feb 2026 for Koselugo amendment plus Lynparza alliance revenue)",
+      "strength": "strong",
+      "hypothesis": "If AZN's Lynparza faces intensified PARP class competition or label contractions, then MRK's oncology alliance revenue will decline within 1-2 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026)"
+    },
+    {
+      "counterparty": "MRNA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "50/50 cost- and profit-sharing partner developing individualized mRNA cancer vaccine intismeran autogene (mRNA-4157/V940) in combination with Keytruda across Phase 2/3 trials.",
+      "revenue_exposure": "unknown (pre-commercial; 50/50 R&D cost and future profit share)",
+      "strength": "strong",
+      "hypothesis": "If the Phase 3 INTerpath melanoma trial for intismeran autogene plus Keytruda meets its primary recurrence-free survival endpoint, then MRK's Keytruda lifecycle extension outlook beyond 2028 will strengthen within 1 quarter.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026) & BioSpace INTerpath Updates (2026)"
+    },
+    {
+      "counterparty": "DSNKY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Global (ex-Japan) co-development and co-commercialization partner for three DXd ADCs (patritumab, ifinatamab, raludotatug deruxtecan), with Daiichi Sankyo as sole manufacturer.",
+      "revenue_exposure": "unknown (multi-billion-dollar milestone and commercial profit-share structure)",
+      "strength": "strong",
+      "hypothesis": "If DSNKY encounters manufacturing supply constraints or regulatory delays on its DXd ADC candidates, then MRK's post-2028 oncology pipeline revenue bridge will be delayed by 2-4 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026) & Daiichi Sankyo Collaboration Releases (2025-2026)"
+    },
+    {
+      "counterparty": "ESAIY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "50/50 global profit-sharing oncology partner for tyrosine kinase inhibitor Lenvima, which is co-commercialized and studied in combination with Keytruda and Welireg.",
+      "revenue_exposure": "unknown (recorded by MRK as alliance revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Eisai's global Lenvima net sales decline due to competing first-line renal or endometrial regimens, then MRK's oncology alliance revenue will fall within 1-2 quarters.",
+      "source": "Merck & Co., Inc. FY2025 Form 10-K (filed Feb 24, 2026)"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Primary AI and cloud anchor partner under a multi-year strategic agreement valued at up to $1B deploying Gemini Enterprise agentic AI across R&D, manufacturing, and corporate functions.",
+      "revenue_exposure": "unknown (<1% of GOOGL cloud revenue; up to $1B multi-year contract)",
+      "strength": "strong",
+      "hypothesis": "If MRK's Gemini Enterprise deployment accelerates clinical trial design and manufacturing yield optimization, then MRK's R&D cycle times or SG&A/COGS efficiency will show measurable improvement within 4-8 quarters.",
+      "source": "Merck Press Release (Apr 2026), https://www.merck.com"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Longstanding cloud infrastructure and high-performance computing provider (AWS) supporting Merck's application migrations and automated manufacturing inspection (HawkAVI).",
+      "revenue_exposure": "unknown (<1% of AWS revenue)",
+      "strength": "moderate",
+      "hypothesis": "If MRK shifts incremental AI and enterprise workloads from AWS to Google Cloud under its 2026 $1B agreement, then AWS's growth contribution from MRK will decelerate within 2-4 quarters.",
+      "source": "R&D World Online & Accenture/AWS Case Studies (2025-2026)"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "AI drug discovery collaborator that co-developed the open-source KERMT foundation model on BioNeMo for small-molecule ADMET property prediction.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MRK expands GPU-accelerated foundation model screening via BioNeMo across its discovery pipeline, then preclinical candidate nomination throughput will increase within 4 quarters.",
+      "source": "Merck & NVIDIA KERMT Release (2025-2026), https://www.merck.com"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise commercial cloud software provider selected by Merck (Vault CRM commitment in July 2025) to power global therapeutic launches and field execution.",
+      "revenue_exposure": "unknown (material enterprise pharma seat license for VEEV)",
+      "strength": "moderate",
+      "hypothesis": "If MRK completes its global migration to Veeva Vault CRM on schedule, then VEEV's Vault CRM enterprise adoption metrics and recurring subscription revenue will expand within 2-4 quarters.",
+      "source": "Veeva Systems Press Release (Jul 2025), https://www.veeva.com"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Strategic IT and manufacturing modernization partner supporting Merck's multi-year cloud migration and AI-enabled quality inspection systems.",
+      "revenue_exposure": "unknown (<1% of ACN revenue)",
+      "strength": "moderate",
+      "hypothesis": "If MRK increases capital allocation to digital manufacturing modernization, then ACN's life sciences consulting bookings with MRK will grow within 2-4 quarters.",
+      "source": "Accenture Merck Case Study (2025-2026), https://www.accenture.com"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. health insurer and PBM/specialty pharmacy (Optum Rx/Optum Specialty) governing Keytruda and specialty oncology access under medical benefit policies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UNH tightens prior authorization or site-of-care restrictions for PD-1 infusions or mandates biosimilar preference post-2028, then MRK's net U.S. Keytruda realization will compress within 1-2 quarters.",
+      "source": "UnitedHealthcare Medical Benefit Oncology Policies (2025-2026), https://www.uhcprovider.com"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. pharmacy chain, PBM (Caremark), and insurer (Aetna) managing specialty pharmacy distribution and medical/pharmacy benefit formulary access for Merck products.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark/Aetna shifts preferred formulary status toward competing oral/subcutaneous therapies in oncology or immunology, then MRK's U.S. volume growth in affected franchises will slow within 1-2 quarters.",
+      "source": "CVS Health / Counterforce Health Payer Coverage Disclosures (2025-2026)"
+    }
+  ],
+  "customer_concentration_note": "Per Merck & Co., Inc.'s FY2025 Form 10-K (filed Feb 24, 2026), Merck does not disclose exact net sales percentages by individual wholesaler, but discloses Concentrations of Credit Risk based on total accounts receivable: McKesson (MCK) ~22%, Cencora (COR) ~21%, and Cardinal Health (CAH) ~13%—together representing ~56% of MRK's total receivables.",
+  "key_risks": [
+    "Extreme product concentration in Keytruda/Keytruda Qlex ($31,680M or ~49% of $65,011M FY2025 sales) ahead of its December 2028 U.S. compound patent expiration and biosimilar entry (e.g., AMGN's ABP 234).",
+    "U.S. Inflation Reduction Act (IRA) Medicare price-setting exposure threatening margin compression on mature blockbusters and late-decade Keytruda pricing.",
+    "Sharp Gardasil/Gardasil 9 demand deterioration in China (FY2025 sales fell 39% to $5,233M) with elevated channel inventory and halted China shipments creating ongoing international revenue volatility.",
+    "Execution and clinical/commercial risk across post-2028 pipeline replacements (tulisokibart vs RHHBY/ABBV/LLY, Daiichi Sankyo ADCs, Moderna cancer vaccine, Gilead HIV combo, and Winrevair scaling)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:22:38",
+    "seconds": 71
+  }
+}

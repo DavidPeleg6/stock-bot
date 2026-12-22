@@ -139,6 +139,14 @@ def evaluate(df):
 def predict_month(m, month):
     f = FC / f"questions_{month}.json"
     doc = load_json(f)
+    if not doc and not month.endswith("-pilot"):
+        # a month with no LLM forecasts yet: declare its questions (same rules as the ledger) so the distilled model can answer
+        try:
+            import forecast_ledger as FL
+            doc = FL.build_questions(month, MI.last_price_date(), FL.forecast_set(month))
+        except Exception as e:
+            print(f"[distill] could not declare questions for {month}: {e!r}")
+            doc = None
     if not doc:
         return None
     nb, _ = PC.graph_neighbours()
@@ -179,7 +187,7 @@ def main():
              f"Shadow only (promotion needs >= {MIN_PROMOTE_N} resolved questions and a 90% interval of the Brier gain over q above zero)."]
     (OUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     month = a.predict_month or (load_json(RAW.parent / "monthly_recommendations" / "current.json", {}) or {}).get("month")
-    pm = predict_month(m, month) if month else None
+    pm = (predict_month(m, month) or predict_month(m, f"{month}-pilot")) if month else None   # December runs on the pilot ledger
     print(json.dumps({"rows": len(df), "eval": ev, "predicted": len((pm or {}).get("p", {}))}, indent=1, default=str))
 
 

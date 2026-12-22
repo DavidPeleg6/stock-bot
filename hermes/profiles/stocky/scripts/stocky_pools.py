@@ -70,6 +70,30 @@ CAPS = {
     # governor moves the Nous lanes to the free model, which Nous never counts.
     "nous": {"day": 1.00, "week": 1.00, "month": 1.00},
 }
+
+# Temporary override (DP 2026-12-22: "boost now and disregard the limitations on claude usage for now"; "hermes is out of
+# tokens, so temporarily take over its load"). While cache/pools/claude_override.json exists (and is not past its
+# optional "until"), the Claude caps come from it, and the governor gives Claude the lanes Nous cannot run.
+# Hand back:  python D:/Hermes/profiles/stocky/scripts/stocky_pools.py --claude-override off
+OVERRIDE = Path(r"D:\Hermes\profiles\stocky\cache\pools\claude_override.json")
+
+
+def claude_override():
+    try:
+        o = json.loads(OVERRIDE.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    try:
+        if o.get("until") and dt.datetime.now() >= dt.datetime.fromisoformat(o["until"]):
+            return None
+    except ValueError:
+        pass
+    return o
+
+
+_o = claude_override()
+if _o:
+    CAPS["claude"] = {"five_hour": float(_o.get("five_hour", 1.0)), "week": float(_o.get("week", 1.0))}
 LENGTH_S = {"five_hour": 5 * 3600, "day": 86400, "week": 7 * 86400, "month": 30 * 86400}
 SHORT = {"five_hour", "day"}
 
@@ -450,6 +474,21 @@ def main(argv):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
+    if "--claude-override" in argv:   # on [until ISO] | off
+        v = argv[argv.index("--claude-override") + 1] if len(argv) > argv.index("--claude-override") + 1 else "on"
+        if v == "off":
+            OVERRIDE.unlink(missing_ok=True)
+            print("Claude override off: caps back to 20% of each 5-hour window and half the week; Nous lanes back.")
+            return 0
+        OVERRIDE.parent.mkdir(parents=True, exist_ok=True)
+        rest = argv[argv.index("--claude-override") + 2:]
+        OVERRIDE.write_text(json.dumps({"five_hour": 1.0, "week": 1.0, "claude_lanes": 12, "take_over_nous": True,
+                                        "nous_lanes": 0, "until": rest[0] if rest and not rest[0].startswith("-") else None,
+                                        "set_at": dt.datetime.now().isoformat(timespec="seconds"),
+                                        "reason": "DP 2026-12-22: boost, ignore Claude limits for now; Hermes (Nous) out of tokens"},
+                                       indent=1), encoding="utf-8")
+        print(f"Claude override on: {OVERRIDE}")
+        return 0
     st = load() if "--cached" in argv else probe_all()
     if not st:
         print("no probe yet")

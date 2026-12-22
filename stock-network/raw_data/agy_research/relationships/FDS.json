@@ -1,0 +1,238 @@
+{
+  "ticker": "FDS",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Multi-faceted strategic partnership integrating Google Cloud infrastructure, Gemini models, Enterprise Search, and Gemini Enterprise Agent Platform into FactSet Workstation and embedding FactSet MCP servers into Gemini Enterprise for Financial Services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GOOGL experiences a major Gemini Enterprise or Google Cloud outage or delays agentic AI API releases, then FDS's AI workstation rollout and new-logo ASV conversion will slow within 1-2 quarters.",
+      "source": "FactSet Press Release (June 30, 2026 & August 2026); FactSet FY2026 Q4 Earnings Call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "FactSet relies on AWS cloud infrastructure for workload hosting and distributes market intelligence natively via AWS Data Exchange and Amazon Quick Research.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AMZN increases AWS compute/egress pricing or suffers an extended US-East region outage, then FDS's cloud hosting costs will rise and client data delivery SLAs will degrade within 1 quarter.",
+      "source": "FactSet Press Release - Amazon Quick Research (December 2025); FactSet FY2026 Form 10-K Risk Factors (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Deep product and cloud integration spanning Microsoft Azure hosting, FactSet financial data connectors for Microsoft 365 Copilot and Excel, and StreetAccount alerts inside Microsoft Teams.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSFT restricts third-party financial data plugins or bundles competing native data inside Microsoft 365 Copilot for Finance, then FDS's Excel-centric workstation retention could face seat compression within 2-4 quarters.",
+      "source": "Microsoft & FactSet Copilot/Excel Integration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "FactSet distributes structured and unstructured institutional datasets natively through Snowflake's cloud data platform so mutual clients can query data without ETL friction.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SNOW's financial services data-cloud consumption slows sharply, then FDS's Content and Technology Solutions (CTS) cloud feed expansion will decelerate within 2 quarters.",
+      "source": "FactSet Cloud Data Delivery Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FactSet for CRM managed application on Salesforce AppExchange embeds company financials, estimates, StreetAccount news, and Vermilion client reporting directly into Salesforce workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CRM raises Financial Services Cloud seat prices or restricts AppExchange API access, then FDS's wealth and banking CRM-linked workflow adoption will slow within 2-3 quarters.",
+      "source": "FactSet & Salesforce AppExchange Product Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary tier-one direct competitor via S&P Global Market Intelligence and Capital IQ across fundamental data, screening, enterprise feeds, and AI-enabled financial research.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If SPGI bundles Capital IQ Pro with aggressive AI workflow pricing for investment banks, then FDS's Dealmakers ASV growth (9% in FY2026) will decelerate within 2-4 quarters.",
+      "source": "FactSet FY2025 & FY2026 Form 10-K, Item 1 Competition (October 2025 / October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Explicitly named 10-K competitor overlapping with FactSet in institutional portfolio analytics, risk modeling, performance attribution, and index/ESG decision-support tools.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSCI expands its multi-asset portfolio analytics suite and private-asset risk tools at bundled index pricing, then FDS's Institutional Buy-Side ASV growth (5% in FY2026) will face margin and seat pressure within 2-4 quarters.",
+      "source": "FactSet FY2025 & FY2026 Form 10-K, Item 1 Competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes via Moody's Analytics in credit, economic, and financial intelligence software and enterprise risk/portfolio assessment tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MCO accelerates AI-driven credit and entity-data integration across buy-side risk workflows, then FDS will experience longer sales cycles in fixed-income and credit analytics within 2-4 quarters.",
+      "source": "FactSet Form 10-K Competition & Industry Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Explicitly named in FactSet's 10-K as a competitor via the Aladdin platform (and Preqin/eFront private markets integration), while also acting as a Portware EMS integration partner and institutional client.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BLK bundles Preqin private-market data and eFront analytics exclusively within Aladdin, then FDS's multi-asset buy-side analytics displacement rate will increase within 2-4 quarters.",
+      "source": "FactSet FY2026 Form 10-K Competition; BlackRock Aladdin/Preqin Disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic partnership integrating State Street's Charles River IMS and Alpha Data Platform with FactSet's portfolio analytics, risk forecasting, and performance attribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If STT loses major institutional asset-manager mandates on Charles River IMS, then FDS's co-sold middle-office analytics ASV additions will decline within 2-3 quarters.",
+      "source": "FactSet & State Street Alpha Partnership Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FactSet Wealth Management Workstation integrates with Schwab Advisor Services via Schwab OpenView Gateway for single sign-on, automated holdings imports, and RIA portfolio analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SCHW expands RIA custody asset flows and advisor tech adoption, then FDS's Wealth segment ASV growth (9% in FY2026) will remain resilient or accelerate over the next 2-4 quarters.",
+      "source": "Charles Schwab Advisor Services & FactSet Wealth Integration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "FactSet content and analytics are integrated into ICE Connect desktops, APIs, and bulk file delivery services for trading and fixed-income risk workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ICE prioritizes proprietary fixed-income and index data over third-party feeds on ICE Connect, then FDS's Market Infrastructure/CTS redistribution revenue will slow within 2-4 quarters.",
+      "source": "ICE Connect & FactSet Integration Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major institutional workstation and enterprise data client across investment banking and asset management, as well as a sell-side Aftermarket Research contributor on FactSet.",
+      "revenue_exposure": "<10% of FDS revenue (no single client >=10% per FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If JPM reduces investment banking and research headcount or shifts to internal AI research tools, then FDS's Dealmakers seat expansion will moderate within 1-2 quarters.",
+      "source": "FactSet Aftermarket Research Disclosures & FY2026 10-K (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Institutional client deploying FactSet workstations and market data feeds across investment banking, institutional equities, and wealth management divisions.",
+      "revenue_exposure": "<10% of FDS revenue (no single client >=10% per FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If MS consolidates wealth advisor desktop tools onto an internal or competing single-vendor platform, then FDS's Wealth and Dealmakers user growth will slow within 2-3 quarters.",
+      "source": "FactSet Institutional Client Footprint & FY2026 10-K (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major institutional client utilizing FactSet workstations, dealmaking data, and financial analytics across banking and investment management.",
+      "revenue_exposure": "<10% of FDS revenue (no single client >=10% per FY2026 10-K)",
+      "strength": "strong",
+      "hypothesis": "If GS expands global M&A advisory hiring and deal activity, then FDS's Dealmakers ASV and user count will see incremental seat expansion within 1-2 quarters.",
+      "source": "FactSet M&A League Tables & Institutional Client Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major banking client leveraging FactSet workstations and data feeds across BofA Securities banking, advisory, and trading divisions.",
+      "revenue_exposure": "<10% of FDS revenue (no single client >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If BAC cuts junior banker and research analyst headcount during a capital markets slowdown, then FDS's seat renewal volumes at tier-1 banks will soften within 2 quarters.",
+      "source": "FactSet M&A League Tables & Enterprise Client Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Global wealth management and investment banking client using FactSet workstations and contributing sell-side research coverage to FactSet's network.",
+      "revenue_exposure": "<10% of FDS revenue (no single client >=10% per FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If UBS completes post-merger platform rationalization in EMEA wealth management in favor of a single workstation vendor, then FDS's EMEA ASV growth (5% in FY2026) will face a step-change within 2-4 quarters.",
+      "source": "FactSet Aftermarket Research & EMEA Client Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MORN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Explicitly named in FactSet's 10-K as a competitor in online financial databases, asset management, and wealth advisory tools via Morningstar Direct and fund/ETF analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MORN gains share among RIAs and wealth platforms with lower-priced AI portfolio tools, then FDS's Wealth ASV growth will decelerate within 2-4 quarters.",
+      "source": "FactSet FY2025 & FY2026 Form 10-K, Item 1 Competition",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNSTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "London Stock Exchange Group (LSEG/Refinitiv) is named in FactSet's 10-K as a primary tier-one competitor in financial terminals, enterprise data feeds, and MCP AI connectors.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If LNSTY accelerates Workspace adoption via its Microsoft partnership and LSEG MCP connectors, then FDS's EMEA and enterprise data-feed win rates will decline within 2-4 quarters.",
+      "source": "FactSet FY2025 & FY2026 Form 10-K, Item 1 Competition; LSEG 2025-2026 Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Strategic partnership with Nasdaq Private Market (announced October 2026) integrating auditable private company capitalization table data directly into the FactSet Workstation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NDAQ expands private-market secondary trading and issuer adoption on Nasdaq Private Market, then FDS's Dealmakers and private-capital workstation differentiation will strengthen over 2-4 quarters.",
+      "source": "FactSet Press Release - Nasdaq Private Market Partnership (October 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "FactSet (FDS) reported FY2026 revenues of $2,476.3 million (+6.7% YoY) and Organic ASV of $2,568.2 million (+7.0% YoY) across 9,258 clients and 260,671 users as of August 31, 2026, with annual ASV retention above 95%. Revenue is broadly diversified across Institutional Buy-Side ($1,235M ASV), Dealmakers ($493M ASV), Market Infrastructure ($433M ASV), and Wealth ($407M ASV); no single customer accounts for 10% or more of consolidated revenue in SEC Form 10-K filings.",
+  "key_risks": [
+    "Cloud and third-party infrastructure dependency: Heavy reliance on external hyperscalers (AWS, Google Cloud, Azure) for hosting, AI compute/GPUs, and remote operations exposes FDS to outages, capacity bottlenecks, and vendor pricing power (FY2026 10-K Item 1A).",
+    "AI disruption and in-house client buildouts: Rapidly evolving generative and agentic AI could enable institutional clients to build proprietary in-house research tools or allow competitors (Bloomberg, SPGI, LSEG, BLK) to compress workstation seat pricing.",
+    "Third-party data supplier overlap: FactSet licenses essential market data from over 50 third-party content providers—many of whom are also direct competitors—under annually renewable contracts with fixed or per-client royalty fees.",
+    "AI governance, cybersecurity, and data privacy: Operating AI workflows across sensitive financial intelligence for 260,671+ professionals heightens regulatory, legal, and cyber breach risks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:22:12",
+    "seconds": 51
+  }
+}

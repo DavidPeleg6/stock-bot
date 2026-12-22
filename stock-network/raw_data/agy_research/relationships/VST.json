@@ -1,0 +1,173 @@
+{
+  "ticker": "VST",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Vistra supplies carbon-free nuclear baseload power to AWS data centers under two 20-year PPAs totaling 3,072 MW across Comanche Peak (1,200 MW, TX) and Beaver Valley (1,872 MW, PA), securing long-term contracted cash flows.",
+      "revenue_exposure": "unknown (deliveries begin Jan 2027 and ramp through 2029; ~3,072 MW contracted vs. VST FY2025 revenue of $17,738M)",
+      "strength": "critical",
+      "hypothesis": "If FERC or ERCOT imposes restrictive co-location tariffs or interconnection delays on Comanche Peak or Beaver Valley, then Vistra's contracted nuclear revenue ramp from Amazon will be delayed by at least 2 quarters within 12 months.",
+      "source": "Vistra Corp. & Amazon Beaver Valley Press Release (Dec 2026), https://www.prnewswire.com; Vistra FY2025 Form 10-K (filed Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Vistra supplies over 2,600 MW of zero-carbon nuclear power (2,176 MW existing capacity plus 433 MW of plant uprates) to Meta across Perry, Davis-Besse, and Beaver Valley in PJM under 20-year PPAs supporting 20-year license extensions.",
+      "revenue_exposure": "unknown (20-year PJM nuclear PPAs announced Jan 2026; uprates phased over multi-year timeline)",
+      "strength": "critical",
+      "hypothesis": "If Meta delays or cancels its PJM AI data center buildout or nuclear uprate milestones, then Vistra's incremental uprate capex returns and PJM forward hedged margins will compress within 4 quarters.",
+      "source": "Vistra Corp. Press Release (Jan 2026), https://www.vistracorp.com; PR Newswire (Jan 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "power",
+      "what": "Vistra supplies renewable electricity to Microsoft under a power purchase agreement for the 405-MW Pulaski Solar Facility in Illinois.",
+      "revenue_exposure": "unknown (estimated <2% of VST FY2025 revenue of $17,738M based on 405 MW solar asset scale)",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft expands Illinois cloud region load and exercises additional clean-energy procurement in MISO/PJM, then Vistra's contracted solar and storage development pipeline in the Midwest will expand within 18 months.",
+      "source": "Nasdaq / Data Center News USA (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CEG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Constellation Energy is Vistra's primary peer in U.S. competitive nuclear generation, competing directly in PJM capacity/energy auctions and for multi-decade hyperscaler 24/7 carbon-free PPAs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Constellation Energy wins additional PJM hyperscaler nuclear PPAs at premium pricing, then Vistra's uncontracted PJM nuclear capacity will re-rate higher in subsequent forward contracting rounds within 2 quarters.",
+      "source": "Nasdaq / Motley Fool / BusinessQuant IPP Peer Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NRG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NRG Energy competes directly with Vistra's integrated generation-and-retail model in ERCOT (Texas) and Eastern wholesale/retail electricity markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NRG Energy aggressively discounts Texas retail electricity plans to gain market share, then Vistra's Retail segment customer count (~5M) or unit margins will contract within 2 quarters.",
+      "source": "Vistra FY2025 Form 10-K (filed Feb 27, 2026); Koalagains IPP Comparison (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NEE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NextEra Energy (via NextEra Energy Resources) competes with Vistra for corporate renewable, battery storage, and data center power purchase agreements across U.S. competitive grids.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NextEra Energy Resources accelerates utility-scale solar-plus-storage deployments in ERCOT at lower LCOE, then Vistra's renewable PPA win rate and ERCOT peak power margins will soften within 4 quarters.",
+      "source": "Nasdaq / EPSA Competitive Power Market Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GEV",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "GE Vernova is a primary OEM in the global heavy-duty gas turbine and high-voltage grid equipment oligopoly supplying combined-cycle/peaking turbines and transformers needed for Vistra's ~27-32+ GW gas fleet and 860-MW Permian Basin expansion.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Vernova's gas turbine manufacturing backlog (extending to 2029-2030) further lengthens due to hot-section casting bottlenecks, then Vistra's Q3 2028 commercial operation target for its 860-MW Permian Basin expansion will slip by at least 1 quarter within 12 months.",
+      "source": "Vistra Permian Basin FID Release (Sep 2025); Utility Dive / Forbes Gas Turbine Supply Chain Reports (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SIEGY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Siemens Energy is a key global OEM supplying heavy-duty gas turbines, steam turbines, and grid stabilization equipment used across Vistra's thermal generation fleet and maintenance cycles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Siemens Energy raises turbine service and long-term maintenance agreement pricing amid record global backlog, then Vistra's gas fleet O&M and growth capex per kW will increase within 4 quarters.",
+      "source": "ExecGraph Energy / Midgard Finance Gas Turbine OEM Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "KMI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Kinder Morgan operates interstate and intrastate natural gas pipelines and storage networks that transport fuel to gas-fired power plants across Texas and the Eastern U.S., including Vistra's thermal fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Kinder Morgan experiences pipeline capacity constraints or raises firm transport tariffs in Texas during winter/summer peak demand, then Vistra's ERCOT gas generation fuel costs and spark spreads will compress within 1 quarter.",
+      "source": "TIKR / Midstream & AI Power Supply Chain Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "FANG",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Diamondback Energy partnered with Vistra and Helix Digital Infrastructure in Dec 2026 to build a 486-MW bridge-to-grid power facility at Bryant Ranch (Midland, TX) under a 15-year PPA, with Diamondback providing ~2,000 acres and local natural gas supply.",
+      "revenue_exposure": "unknown (486 MW JV announced Dec 2026; potential 800 MW grid connection ~2029)",
+      "strength": "strong",
+      "hypothesis": "If Diamondback Energy curtails associated natural gas production in the Midland Basin, then Vistra's fuel cost or generation availability at the Bryant Ranch 486-MW AI data center power facility will degrade within 2 quarters.",
+      "source": "Diamondback Energy Press Release (Dec 2026), https://www.diamondbackenergy.com; EnergyTech (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "XE",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "X-energy entered a Dec 2026 joint development agreement with Vistra and Amazon to evaluate deploying a 960-MW (12-unit Xe-100) small modular reactor facility at Vistra's Beaver Valley nuclear site in Pennsylvania.",
+      "revenue_exposure": "unknown (early-stage feasibility and development; no commercial power revenue prior to FID)",
+      "strength": "moderate",
+      "hypothesis": "If X-energy fails to secure NRC licensing milestones or TRISO-X fuel supply readiness on schedule, then Vistra and Amazon will defer or cancel the 960-MW Beaver Valley SMR final investment decision within 24 months.",
+      "source": "PR Newswire / Vistra Corp. & X-energy Release (Dec 2026); Barchart (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TLN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Talen Energy is a pure-play PJM independent power producer competing directly with Vistra for wholesale capacity revenues and hyperscaler nuclear co-location PPAs (e.g., Talen's 1.9-GW Susquehanna AWS deal).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Talen Energy secures regulatory approval for expanded behind-the-meter nuclear co-location in PJM, then Vistra will face heightened competition for PJM data center load deals within 2 quarters.",
+      "source": "Talen Energy / EnkiAI / TradingView IPP Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FLNC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Fluence Energy served as the energy storage technology and EPC provider for Vistra's Moss Landing Energy Storage Facility in California.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If remediation findings from the Jan 2025 Moss Landing 300-MW battery fire implicate system integration or thermal runaway controls, then Vistra will shift future BESS procurement away from Fluence toward alternative integrators within 12 months.",
+      "source": "Energy-Storage.news; Vistra FY2025 Form 10-K (filed Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CCJ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cameco is a leading global uranium producer and 49% owner of Westinghouse Electric Company, anchoring the nuclear fuel mining, conversion, and reactor fuel assembly supply chain for Vistra's ~6.5-GW nuclear fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cameco experiences production shortfalls at McArthur River or Cigar Lake that tighten uranium supply, then Vistra's forward nuclear fuel reload contracting costs will rise within 4 quarters.",
+      "source": "TradingView / Swissquote Nuclear Fuel Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Vistra Corp.'s FY2025 Form 10-K (filed Feb 27, 2026), consolidated operating revenues were $17,738 million across ~5 million residential, commercial, and industrial retail customers, with no single retail customer accounting for 10% or more of consolidated revenue. However, Vistra disclosed significant credit concentration with one wholesale/derivative counterparty representing $331 million (46%) of total net credit exposure as of Dec 31, 2025. Additionally, multi-gigawatt 20-year nuclear PPAs signed in 2025-2026 with Amazon (3,072 MW combined) and Meta (>2,600 MW) will create meaningful long-term wholesale customer concentration as deliveries ramp from 2027 through 2029.",
+  "key_risks": [
+    "Wholesale power and natural gas price volatility across ERCOT, PJM, CAISO, and NYISO, alongside weather-driven demand swings and hedging/collateral exposure.",
+    "Execution, permitting, and regulatory risks on large-load data center PPAs, including Texas Senate Bill 6 load-curtailment mandates in ERCOT and FERC PJM co-location rules.",
+    "Operational, remediation, and asset-retirement risks in battery storage following the Jan 2025 Moss Landing 300-MW fire (~$400M write-off and ~$110M EPA remediation estimate).",
+    "Gas turbine OEM supply-chain bottlenecks and extended delivery lead times (to 2029-2030) threatening timely execution of the 860-MW Permian Basin expansion (targeted Q3 2028) and new builds.",
+    "M&A integration, regulatory approval, and balance-sheet leverage risks from absorbing ~2,600 MW of Lotus Infrastructure Partners gas assets and ~5,500 MW of Cogentrix Energy gas generation."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:22:46",
+    "seconds": 65
+  }
+}

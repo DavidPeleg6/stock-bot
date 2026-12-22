@@ -1,0 +1,206 @@
+{
+  "ticker": "GPN",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "GPN relies on Visa's card network rails, clearing infrastructure, and registered-processor sponsorship to authorize and settle global merchant transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa raises its U.S. or cross-border network assessment fees by more than 5 bps and GPN cannot pass them through to enterprise merchants, then GPN's adjusted operating margin will compress by 30-50 bps within two quarters.",
+      "source": "Global Payments FY2025 Form 10-K (filed Feb 20, 2026), Item 1A Risk Factors, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "GPN pays network and assessment fees to Mastercard and depends on compliance with Mastercard bylaws and PCI DSS standards to process global card volumes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard modifies interchange or cross-border routing rules in Europe or North America, then GPN's Worldpay enterprise net revenue yield will shift within 1-2 quarters.",
+      "source": "Global Payments FY2025 Form 10-K (filed Feb 20, 2026), Item 1A Risk Factors, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "On Jan 12, 2026, GPN closed the $24.25B acquisition of Worldpay from FIS and GTCR while divesting Issuer Solutions to FIS for $13.5B, establishing reciprocal Transition Services Agreements (TSAs) and long-term commercial agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GPN experiences TSA separation delays with FIS beyond its planned integration milestones, then GPN's $650M annual run-rate Worldpay synergy target will slip by 1-2 quarters.",
+      "source": "FIS & Global Payments Transaction Closing Releases (Jan 12, 2026) and GPN Q3 2026 Earnings Release (Nov 5, 2026), https://www.globalpayments.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud is GPN's preferred cloud provider for Merchant Solutions, supplying GCP compute, BigQuery, and multi-region Cloud SQL Enterprise Plus infrastructure under multi-year commitment agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GPN accelerates migration of acquired Worldpay acquiring workloads onto Google Cloud, then GPN's infrastructure capex-to-cloud opex transition will lift GCP consumption while targeting $650M in Worldpay synergies over 2026-2027.",
+      "source": "Global Payments Form 10-K (filed Feb 20, 2026) and Google Cloud SQL case disclosures (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "GPN utilizes AWS cloud infrastructure (historically for card-issuing modernization prior to the Jan 2026 Issuer Solutions divestiture) and integrates Amazon Pay into Worldpay's enterprise merchant gateway.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Pay checkout adoption accelerates among Worldpay enterprise merchants, then GPN's digital wallet processing volume will grow without eroding gateway take-rates over the next 4 quarters.",
+      "source": "Global Payments / AWS re:Invent disclosures and Worldpay Enterprise Ecosystem reports (2025-2026), https://www.worldpay.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv's merchant acquiring business and Clover POS ecosystem compete directly with GPN's Merchant Solutions and Genius POS platform across SMBs, restaurants, and bank-referred portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fiserv's Clover POS net merchant additions outpace GPN's Genius POS rollout in North America and Europe, then GPN's normalized SMB organic net revenue growth will trail its 4%-5% target within 2-4 quarters.",
+      "source": "Payments Dive & Q3 2026 GPN Earnings Release (Nov 5, 2026), https://www.paymentsdive.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adyen's single-stack unified commerce platform competes head-to-head with GPN's Worldpay enterprise segment for multinational e-commerce, cross-border routing, and omnichannel retail clients.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Adyen wins enterprise unified-commerce RFPs from legacy Worldpay merchants during GPN's post-merger integration, then GPN's enterprise segment volume growth will decelerate within 2-3 quarters.",
+      "source": "Digital Transactions & Electronic Payments International (2025-2026), https://www.digitaltransactions.net",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal and its Braintree processing arm compete with GPN/Worldpay for enterprise online checkout volume, while PayPal's digital wallet is a mandatory acceptance method across GPN gateways.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Braintree aggressively discounts unbranded enterprise card processing to regain share, then GPN's Worldpay e-commerce take-rates will face 2-5 bps of pricing compression over the next 3 quarters.",
+      "source": "Worldpay Global Payments Report (2025-2026) and PayPal disclosures, https://www.worldpay.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block's Square ecosystem competes directly with GPN's Genius POS for micro-merchants, retail SMBs, and software-embedded point-of-sale acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Square expands upmarket into mid-size retail and hospitality faster than GPN's Genius POS international rollout, then GPN's SMB front-book net new ARR will slow within 3-4 quarters.",
+      "source": "Payments Dive SMB POS Market Analysis (2025-2026), https://www.paymentsdive.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TOST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Toast's vertical restaurant SaaS and POS platform competes directly with GPN's Genius POS for U.S. and international restaurant payment volume and recurring software revenue.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast sustains >20% GPV growth via its U.S. and international expansion (including its Adyen partnership), then GPN's hospitality and restaurant vertical share in Genius POS will face margin and churn pressure within 4 quarters.",
+      "source": "Payments Dive & Adyen/Toast Partnership Announcements (2025-2026), https://www.adyen.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Following Capital One's May 2025 $35B acquisition of Discover Financial Services, GPN must support Discover/PULSE network rails and Capital One's migrating debit and credit portfolios across its acquiring platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Capital One shifts significant debit and credit card volume onto Discover rails and adjusts network routing fees, then GPN's merchant acquiring routing costs and dual-network compliance expenses will rise within 2-4 quarters.",
+      "source": "Juniper Research & Industry Coverage of Capital One-Discover Merger (May 2025-2026), https://www.juniperresearch.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "GPN supports American Express card acceptance and OptBlue SMB acquiring across its merchant solutions and Worldpay enterprise gateways.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If American Express raises OptBlue wholesale discount rates or alters merchant acceptance terms, then GPN's SMB merchant spread on Amex volume will compress within 1-2 quarters unless repriced.",
+      "source": "Global Payments Form 10-K (filed Feb 20, 2026) and Worldpay Global Payments Report (2025-2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "GPN integrates Apple Pay and Tap to Pay on iPhone across its Genius POS and Worldpay gateways to capture mobile wallet and SoftPOS contactless checkout volume.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple Pay's share of in-store POS and e-commerce checkout continues rising above 33% POS / 56% e-commerce wallet levels, then GPN's tokenized wallet routing volume will grow while increasing reliance on Apple's NFC/SoftPOS ecosystem over 4 quarters.",
+      "source": "Worldpay Global Payments Report (2025-2026), https://www.worldpay.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Through Worldpay (acquired Jan 2026), GPN provides cross-border acquiring, multi-currency routing, and online checkout processing for Booking.com's global travel platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If global travel and cross-border booking volumes at Booking Holdings slow by >5% YoY, then GPN's Worldpay enterprise travel vertical net revenue will decelerate within 1-2 quarters.",
+      "source": "Worldpay Enterprise Client Showcase & Travel Payments Disclosures (2025-2026), https://www.worldpay.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Through Worldpay (acquired Jan 2026), GPN powers high-volume global recurring subscription and digital commerce payment processing for Netflix.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Netflix shifts a greater share of regional subscription acquiring to competing PSPs like Adyen under non-exclusive enterprise contracts, then GPN's digital media processing volume growth will moderate within 2-3 quarters.",
+      "source": "Worldpay Digital Commerce Collateral & GPN 10-K Enterprise Non-Exclusivity Risk (2025-2026), https://www.worldpay.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FOUR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Shift4 Payments (expansion candidate outside tracked list) competes directly with GPN and Worldpay in hospitality, restaurants, stadiums, and enterprise unified commerce acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shift4 maintains >20% organic revenue growth by winning large hospitality and venue portfolios, then GPN's enterprise hospitality market share will face heightened pricing and attrition pressure over the next 4 quarters.",
+      "source": "Electronic Payments International (2025-2026), https://www.electronicpaymentsinternational.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAIXY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CaixaBank (expansion candidate outside tracked list) is GPN's long-standing European merchant acquiring joint venture partner across Spain and Central/Eastern Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CaixaBank alters referral terms or expands direct acquiring outside its joint ventures with GPN, then GPN's European merchant acquiring volume growth will slow within 2-4 quarters.",
+      "source": "CaixaBank Corporate Disclosures (2025-2026), https://www.caixabank.com",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Global Payments' FY2025 Form 10-K (filed Feb 20, 2026), its merchant and customer base is highly diversified globally with no single customer accounting for 10% or more of consolidated revenue; following the Jan 12, 2026 divestiture of Issuer Solutions to FIS, large legacy financial institution issuing contracts moved out of continuing operations, though non-exclusive enterprise merchants acquired via Worldpay can shift transaction volumes to competing processors.",
+  "key_risks": [
+    "Worldpay integration execution and realization of the $650M annual run-rate expense synergy target while managing reciprocal TSAs with FIS following the Jan 12, 2026 close.",
+    "Fee increases, rule changes, or PCI DSS compliance penalties from critical card network suppliers Visa and Mastercard that cannot be fully passed through to merchants.",
+    "Intense competitive pressure and take-rate compression from digitally native processors (Adyen, Stripe) in enterprise e-commerce and vertical SaaS/POS platforms (Toast, Square, Clover, Shift4) in SMBs.",
+    "Non-exclusive enterprise merchant contracts allowing large customers to dynamically route volume away from GPN/Worldpay during integration or service disruptions.",
+    "Elevated leverage and private-equity takeover overhang following late-2026 CD&R and GTCR (~16% shareholder) buyout discussions and financing-market volatility."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:21:40",
+    "seconds": 61
+  }
+}

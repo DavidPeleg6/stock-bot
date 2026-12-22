@@ -1,0 +1,239 @@
+{
+  "ticker": "KSS",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "LVMUY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "LVMH's Sephora operates over 1,100 shop-in-shop prestige beauty locations inside Kohl's 1,153-store fleet, serving as Kohl's primary traffic and higher-income customer acquisition driver.",
+      "revenue_exposure": "unknown (LVMH Selective Retailing generated EUR 18.3B in FY2025; KSS does not break out exact Sephora revenue share)",
+      "strength": "critical",
+      "hypothesis": "If Sephora at Kohl's comparable beauty sales decline by more than 5% year-over-year for two consecutive quarters, then Kohl's consolidated comparable store sales will fall by at least 100 bps within two quarters.",
+      "source": "Kohl's Form 10-K (FY2025 ended Jan 31, 2026) and LVMH FY2025/9M2026 Selective Retailing disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Capital One is the exclusive issuer and owner of Kohl's private-label and co-branded Visa credit card accounts under an agreement running through March 31, 2030, generating Kohl's net risk-adjusted credit revenue share.",
+      "revenue_exposure": "unknown (~4.6% of KSS total revenue via $752M FY2025 Other revenue, primarily credit card operations; smaller share of COF total revenue)",
+      "strength": "critical",
+      "hypothesis": "If credit card delinquency and write-off rates at Capital One rise by 100 bps year-over-year, then Kohl's Other revenue will decline by at least 5% within two quarters.",
+      "source": "Kohl's Form 10-K (FY2025 ended Jan 31, 2026, Exhibit 10.13 Amended and Restated Credit Card Program Agreement)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Kohl's accepts free Amazon returns across its U.S. stores to drive foot traffic and issued Amazon warrants for up to 1,747,441 shares at $69.68, while also competing with Amazon in e-commerce.",
+      "revenue_exposure": "unknown (de minimis share of AMZN revenue; traffic-conversion driver for KSS)",
+      "strength": "strong",
+      "hypothesis": "If Kohl's discontinues in-store Amazon return drop-offs across more than 25% of its store base, then Kohl's store foot traffic and impulse accessory sales will decline within two quarters.",
+      "source": "Kohl's Form 10-K (FY2025 ended Jan 31, 2026) and Q3 2026 earnings commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Visa licenses its payment network for the co-branded Kohl's Rewards Visa card issued by Capital One, enabling open-loop rewards earning outside Kohl's stores.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Kohl's Rewards Visa cardholder acquisition slows by 15% year-over-year, then Kohl's loyalty-driven repeat purchase frequency will decline within two quarters.",
+      "source": "Kohl's and Capital One credit card program disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Kohl's uses Google Cloud's Gemini Enterprise, BigQuery, and Looker semantic layer to power its AI shopping/gifting assistant on Kohls.com and internal conversational analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud Gemini Enterprise or Looker experiences major retail deployment outages or cost increases, then Kohl's digital conversion rates and merchandising analytics speed will degrade within one quarter.",
+      "source": "Google Cloud & Retail Dive disclosures on Kohl's AI shopping assistant (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NKE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Nike supplies athletic footwear and activewear to Kohl's, anchoring Kohl's back-to-school and teen/activewear merchandising strategy.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nike reduces wholesale allocation to mid-tier department stores by 15% or more, then Kohl's activewear and footwear comparable sales will decline within two quarters.",
+      "source": "Kohl's merchandising announcements and Modern Retail / SGB Online coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LEVI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Levi Strauss supplies core national denim and casual apparel lines that anchor Kohl's high-performing denim category.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Levi Strauss shifts wholesale volume away from department stores toward direct-to-consumer channels by 10%, then Kohl's apparel comparable sales growth will decelerate within two quarters.",
+      "source": "Kohl's 2025-2026 earnings commentary and NRF / SGB Online retail coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Under Armour supplies men's, women's, and kids' performance activewear and footwear across Kohl's stores and e-commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Under Armour cuts promotional wholesale support at Kohl's, then Kohl's activewear gross margin or unit velocity will decline within two quarters.",
+      "source": "Kohl's brand partnership pages and 2025-2026 retail trade reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MAT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Mattel supplies toys and collector lines including Hot Wheels and seasonal holiday assortments for Kohl's toy department and Kohl's Cares initiatives.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mattel experiences holiday supply chain delays in Q3/Q4, then Kohl's seasonal toy and gifting sales will miss Q4 expectations within one quarter.",
+      "source": "Kohl's 2025-2026 holiday toy press releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HAS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Hasbro supplies games and branded toys featured in Kohl's seasonal and holiday toy assortments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hasbro raises wholesale toy prices by more than 10% due to tariffs, then Kohl's Q4 toy unit volumes will decline within one quarter.",
+      "source": "Kohl's 2025-2026 holiday toy press releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Kohl's utilizes Salesforce enterprise software for customer/sales operations and media sales workflows within the Kohl's Retail Media Network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Kohl's expands its Retail Media Network using Salesforce ad-sales tooling, then Kohl's high-margin Other revenue will stabilize or grow within four quarters.",
+      "source": "Kohl's corporate job/technology disclosures for Kohl's Retail Media Network (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Akamai provides content delivery network (CDN) and Bot Manager web security infrastructure for Kohls.com.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Akamai suffers a major CDN or security service disruption during peak holiday shopping, then Kohls.com digital sales conversion will drop immediately within one quarter.",
+      "source": "Public DNS and infrastructure security disclosures for kohls.com (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal provides digital wallet and checkout payment processing for online shoppers on Kohls.com and the Kohl's mobile app.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal checkout adoption on Kohls.com increases by 500 bps, then Kohl's mobile cart abandonment rates will decrease within two quarters.",
+      "source": "Kohls.com and PayPal merchant checkout disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BRX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Brixmor Property Group is an open-air shopping center REIT landlord that has leased anchor boxes to Kohl's and actively re-merchandised vacated Kohl's spaces.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Kohl's closes additional underperforming stores in open-air centers, then Brixmor will backfill vacated boxes at higher re-leasing spreads within four quarters.",
+      "source": "Brixmor Property Group 2025-2026 supplemental operational disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TJX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TJX Companies (TJ Maxx, Marshalls) competes directly with Kohl's for value-oriented, middle-income apparel and home shoppers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TJX accelerates off-price apparel inventory availability and comparable sales growth above 5%, then Kohl's proprietary and national apparel comps will face downward pressure within two quarters.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026) and 2026 earnings calls",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "M",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Macy's competes with Kohl's as a traditional national department store across apparel, beauty, footwear, and home goods.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Macy's closes additional overlapping mall stores, then nearby Kohl's locations will capture incremental apparel and beauty market share within two quarters.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026) and 2026 retail earnings commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ROST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ross Stores competes with Kohl's in off-price apparel, footwear, and home categories targeting budget-conscious households.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ross Stores expands store openings in Kohl's core suburban markets by 5%, then Kohl's value-tier apparel traffic will soften within two quarters.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BURL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Burlington Stores competes with Kohl's in off-price apparel, outerwear, and home merchandise.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Burlington aggressively discounts branded apparel during Q3/Q4, then Kohl's gross margins will compress due to promotional matching within one quarter.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target competes with Kohl's as a national mass merchandiser across private-label apparel, home goods, beauty, and omnichannel pickup.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Target expands its Ulta shop-in-shop and private-label apparel promotions, then Kohl's suburban family traffic will face heightened competition within two quarters.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes with Kohl's for inflation-pressured middle- and lower-income consumers across everyday apparel and home essentials.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If inflation in groceries and essentials persists and Walmart gains general merchandise wallet share, then Kohl's discretionary apparel and home sales will underperform within two quarters.",
+      "source": "Kohl's Form 10-K (Item 1/1A, FY2025 ended Jan 31, 2026) and 2026 earnings calls",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a B2C omnichannel retailer operating 1,153 stores and Kohls.com with $14.8B in FY2025 net sales, Kohl's has no single-customer concentration risk; however, it exhibits significant partner concentration on the traffic and credit sides through its Sephora shop-in-shop partnership (>1,100 locations) and its exclusive Capital One credit card program ($752M in FY2025 Other revenue).",
+  "key_risks": [
+    "Sensitivity of core low-to-middle-income shoppers to inflation in food, housing, and energy, reducing discretionary apparel and home spending.",
+    "Dependence on the Sephora shop-in-shop partnership to drive foot traffic and beauty comps amid category volatility in skincare and makeup.",
+    "Exposure to Capital One credit card portfolio economics (revolving balances, late fees, and write-offs) impacting Other revenue.",
+    "Global supply chain, vendor sourcing, and U.S. tariff policy uncertainty (including IEEPA tariff costs and refund timing).",
+    "Intense competition from off-price retailers (TJX, ROST, BURL), mass merchandisers (WMT, TGT), and e-commerce (AMZN)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:24:05",
+    "seconds": 57
+  }
+}

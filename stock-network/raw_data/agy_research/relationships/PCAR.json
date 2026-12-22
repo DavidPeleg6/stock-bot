@@ -1,0 +1,194 @@
+{
+  "ticker": "PCAR",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty_ticker": "CMI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies heavy-duty and medium-duty diesel engines and emissions aftertreatment systems for Kenworth and Peterbilt trucks, and co-owns 30% of the Amplify Cell Technologies LFP battery JV with PCAR.",
+      "revenue_exposure": "13% of CMI consolidated net sales (FY2025 Form 10-K, down from 16% in FY2024 and FY2023)",
+      "strength": "critical",
+      "hypothesis": "If North American Class 8 truck build rates at PCAR fall by 15% year-over-year, then CMI's Engine and Components segment revenues will decline by at least 2% within two quarters.",
+      "source": "Cummins Inc. FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/; Cummins / Amplify Cell Technologies press releases (2025-2026), https://www.cummins.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ETN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Endurant HD and XD automated manual transmissions through the Eaton Cummins Automated Transmission Technologies JV for Kenworth and Peterbilt trucks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PCAR shifts 10 percentage points of North American Class 8 orders toward its proprietary TX-12 transmission over Cummins/Endurant pairings, then ETN's Mobility segment aftermarket and OEM unit volumes will decelerate within 2-3 quarters.",
+      "source": "Eaton Mobility Group Endurant aftermarket expansion release (Jan 2025), https://www.eaton.com/; TruckingInfo Endurant updates (2025-2026), https://www.truckinginfo.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "DAN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies commercial vehicle axles and drivelines and formed a 51%/49% joint venture with PCAR in Dec 2026 to build North American Class 5-8 axles and drivelines in Escobedo, Mexico.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the Dana-PCAR Escobedo axle joint venture commences production on schedule in mid-2027, then DAN's Commercial Vehicle Driveline Technologies revenue share with PCAR will increase measurably within two quarters of ramp.",
+      "source": "PACCAR and Dana Incorporated joint venture announcement (Dec 15, 2026), https://www.paccar.com/ and https://www.dana.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ALSN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies 3000, 4000, and 4700 Rugged Duty Series fully automatic transmissions for Kenworth and Peterbilt vocational and CARB-compliant MX-13 trucks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If municipal and vocational Class 8 truck demand softens in North America, then ALSN's North America On-Highway revenue tied to Kenworth and Peterbilt vocational builds will decline within two quarters.",
+      "source": "Allison Transmission CARB MX-13 integration release (mid-2025), https://www.allisontransmission.com/; Allison Neutral at Stop standardization release (late 2025), https://www.prnewswire.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MOD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies thermal management systems, radiators, and heat exchangers for PCAR commercial trucks and is a recurring PACCAR 10 PPM quality award recipient.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PCAR increases North American and European heavy-duty truck build rates by 10% sequentially, then MOD's Performance Technologies heavy-duty thermal orders will rise within one to two quarters.",
+      "source": "PACCAR 10 PPM Quality Award Supplier Lists (2025), https://www.paccar.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TEL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies electrical connectors, sensors, and high-voltage interconnect components for PCAR trucks and is recognized on PACCAR's 10 PPM quality supplier lists.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PCAR accelerates battery-electric commercial truck deliveries under Kenworth, Peterbilt, and DAF, then TEL's commercial transportation high-voltage connector content per vehicle with PCAR will increase within four quarters.",
+      "source": "PACCAR 10 PPM Quality Award Supplier Lists (2025), https://www.paccar.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "FDX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Operates Kenworth and Peterbilt heavy-duty trucks in its linehaul fleet and partnered with PCAR and Aurora on autonomous freight pilots along the Texas I-45 corridor.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FDX expands its autonomous linehaul network or accelerates Class 8 tractor replacement capex, then PCAR's independent dealer fleet orders in North America will see incremental pull-through within two quarters.",
+      "source": "Aurora and PACCAR Texas I-45 autonomous pilot disclosures (2025-2026), https://aurora.tech/ and https://www.truckinginfo.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AUR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Co-develops factory-integrated autonomous Kenworth and Peterbilt trucks via the PACCAR Autonomous Vehicle Platform (AVP), though PCAR maintained a cautious stance on uncrewed commercial rollouts in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PCAR removes safety drivers from co-developed AVP trucks for commercial linehaul, then AUR will shift from retrofitted International trucks to line-side Kenworth and Peterbilt builds within four quarters.",
+      "source": "Transport Topics / Aurora and PACCAR autonomous deployment reporting (2026), https://www.ttnews.com/ and https://aurora.tech/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Supplies the NVIDIA DRIVE Thor SoC and DriveOS powering the Aurora Driver compute stack integrated into PACCAR's Autonomous Vehicle Platform ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Aurora scales commercial driverless deployments on next-generation PCAR AVP trucks, then NVDA's automotive DRIVE Thor shipments tied to commercial trucking will grow within four quarters.",
+      "source": "NVIDIA CES 2025 Aurora partnership announcement (Jan 2025), https://www.nvidia.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides core SAP S/4HANA and Fiori enterprise resource planning software supporting PCAR's global financial, procure-to-pay, and supply-chain operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PCAR expands global manufacturing plants or parts distribution centers, then PCAR's enterprise SAP licensing and cloud support spend will increase within four quarters.",
+      "source": "PACCAR corporate IT capability center disclosures and technical filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Salesforce Lightning and customer experience (CX) cloud software used by PACCAR Parts for dealer and fleet support workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PACCAR Parts continues growing aftermarket revenue and digital dealer workflows, then PCAR's CRM seat and cloud service consumption will expand within four quarters.",
+      "source": "PACCAR Parts CX recruitment and enterprise stack disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure, Power BI, and Copilot enterprise cloud and analytics tools supporting PCAR's corporate and operational data workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PCAR expands connected-truck analytics via PACCAR Connect and internal AI workflows, then PCAR's Azure cloud consumption with MSFT will grow within four quarters.",
+      "source": "PACCAR enterprise IT and travel/analytics integration disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DTRUY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes globally as the #1 commercial truck OEM (Freightliner, Western Star, Mercedes-Benz) against Kenworth, Peterbilt, and DAF, while co-owning 30% of the Amplify Cell Technologies JV alongside PCAR and CMI.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DTRUY aggressively discounts Freightliner Class 8 trucks in North America during a freight downturn, then PCAR's U.S. and Canadian Class 8 retail market share (29.9% in FY2025) or truck gross margins will compress within two quarters.",
+      "source": "PACCAR FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/; Daimler Truck Amplify Cell Technologies release (2025-2026), https://www.daimlertruck.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VLVLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with PCAR in North American Class 8 (Volvo Trucks, Mack Trucks) and European heavy-duty (Volvo, Renault Trucks) commercial vehicle markets.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If VLVLY gains North American Class 8 market share with refreshed Volvo VNL and Mack models, then PCAR's Kenworth and Peterbilt order intake and pricing power will face headwinds within two quarters.",
+      "source": "PACCAR FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VWAGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Owns Traton Group (International/Navistar, Scania, MAN), competing directly with Kenworth and Peterbilt in North America and DAF in Europe.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VWAGY's Traton Group ramps International S13 integrated powertrain adoption in North America, then PCAR's North American Class 8 share and proprietary MX engine attach rates will face increased competition within three quarters.",
+      "source": "PACCAR FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in the emerging Class 8 battery-electric long-haul segment with the Tesla Semi against PCAR's Kenworth, Peterbilt, and DAF electric truck offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSLA achieves high-volume commercial production and fleet deliveries of the Tesla Semi in 2026-2027, then PCAR's battery-electric Class 8 order share with major U.S. logistics fleets will face competitive pressure within four quarters.",
+      "source": "Commercial EV fleet deployment reporting (2025-2026), https://www.fleetowner.com/",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per PACCAR's FY2025 Form 10-K, PCAR is not dependent on any single customer for its sales; substantially all commercial trucks are sold to a broad, diversified network of independent Kenworth, Peterbilt, and DAF dealers, and no single dealer or customer accounts for more than 5% of PACCAR Financial Services portfolio assets.",
+  "key_risks": [
+    "Commercial truck market cyclicality: FY2025 total revenues fell to $28.44B from $33.66B in FY2024 due to lower global truck deliveries.",
+    "Supplier component constraints: Q3 2026 truck deliveries (40,100 units) were constrained by supplier component availability, highlighting Tier-1 bottleneck sensitivity.",
+    "Regulatory and emissions transitions: Uncertainty around U.S. EPA NOx rules, zero-emission mandates, and deferred EV battery demand (which pushed Amplify Cell Technologies production targets out toward 2028).",
+    "Trade and tariff exposure: Section 232 investigations and shifting North American trade/tariff policies create input cost uncertainty despite PCAR's local-for-local manufacturing footprint."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:19:45",
+    "seconds": 63
+  }
+}

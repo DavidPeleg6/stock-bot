@@ -1,0 +1,151 @@
+{
+  "ticker": "GDS",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "BABA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides wholesale hyperscale data center colocation and high-density power/cooling capacity in China for Alibaba Cloud's cloud and AI workloads.",
+      "revenue_exposure": "~29% of GDS revenue (FY2025 Form 20-F unnamed Customer 1; industry disclosures identify Alibaba Cloud as GDS's largest customer)",
+      "strength": "critical",
+      "hypothesis": "If Alibaba Cloud cuts domestic AI infrastructure capex by more than 15% year-over-year, then GDS's quarterly net area utilized growth and China bookings will decelerate within two quarters.",
+      "source": "GDS Holdings FY2025 Form 20-F (filed April 29, 2026) and Q3 2026 earnings call (November 25, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCEHY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides hyperscale colocation and carrier-neutral data center capacity in China supporting Tencent Cloud and AI compute deployments.",
+      "revenue_exposure": "~12% of GDS revenue (FY2025 Form 20-F unnamed Customer 2; industry disclosures identify Tencent Cloud as GDS's second-largest customer)",
+      "strength": "strong",
+      "hypothesis": "If Tencent accelerates domestic GPU cluster deployments under take-or-pay leases, then GDS's China utilization rate will rise from 81.2% toward the mid-80% range within four quarters.",
+      "source": "GDS Holdings FY2025 Form 20-F (filed April 29, 2026) and Q3 2026 earnings call (November 25, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BIDU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies high-performance colocation capacity in China for Baidu's cloud, search, and AI inference/training workloads.",
+      "revenue_exposure": "<10% of GDS revenue (below the 10% 20-F threshold; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Baidu expands Ernie AI inference capacity in Tier-1 Chinese hubs, then GDS's committed power backlog in Beijing and surrounding hubs will increase within two quarters.",
+      "source": "Data Center Knowledge and GDS Holdings FY2025 Form 20-F (April 29, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides colocation data center space and power infrastructure supporting JD.com's e-commerce and cloud operations.",
+      "revenue_exposure": "<10% of GDS revenue (below the 10% 20-F threshold; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If JD.com shifts additional core e-commerce workloads to third-party colocation ahead of peak shopping events, then GDS's utilization in Tier-1 hubs will tick up within two quarters.",
+      "source": "Data Center Knowledge and GDS Holdings FY2025 Form 20-F (April 29, 2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "NTES",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Supplies carrier-neutral data center colocation capacity for NetEase's online gaming and internet services.",
+      "revenue_exposure": "<10% of GDS revenue (below the 10% 20-F threshold; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If NetEase increases domestic cloud-gaming server deployments, then GDS's enterprise/internet move-in rate in East China will increase within two quarters.",
+      "source": "Data Center Knowledge",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VNET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with GDS as a US-listed, carrier-neutral hyperscale and retail data center operator in China's Tier-1 economic hubs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If VNET wins a higher share of Chinese hyperscale AI take-or-pay RFPs at lower monthly recurring revenue per kW, then GDS's newly signed contract pricing will face downward pressure within two quarters.",
+      "source": "GDS Holdings FY2025 Form 20-F (April 29, 2026) and VNET 2025-2026 earnings disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with GDS in Hong Kong and with GDS's ~19.4%-owned affiliate DayOne across Asia-Pacific hyperscale (xScale) and interconnection markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equinix expands xScale hyperscale capacity in Singapore, Malaysia, and Hong Kong faster than projected, then DayOne's non-ByteDance enterprise leasing pipeline will slow within four quarters.",
+      "source": "GDS Holdings Q3 2026 earnings release (November 25, 2026) and APAC data center market reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with GDS and DayOne for wholesale hyperscale data center deployments in Singapore, Hong Kong, and Japan.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Digital Realty secures additional utility power allocations in Singapore and Johor, then DayOne's regional pricing power for new hyperscale leases will moderate within four quarters.",
+      "source": "APAC data center market reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KKR (75% owner with Singtel 25%) acquired STT GDC in September 2026, making KKR the controlling owner of a direct APAC data center rival and triggering STT-affiliated director resignations from GDS's board.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KKR injects growth capex into STT GDC to accelerate Southeast Asian hyperscale builds post-September 2026 close, then GDS's ~19.4%-owned DayOne will face intensified competition for land and power in Malaysia and Indonesia within four quarters.",
+      "source": "STT GDC / KKR acquisition close announcement (September 2026) and GDS board change disclosure (November 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SGAPY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Singtel holds a 25% stake alongside KKR in STT GDC (closed September 2026), competing against GDS's ~19.4%-owned affiliate DayOne in Southeast Asian hyperscale data centers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Singtel bundles regional subsea connectivity with STT GDC colocation for global cloud tenants, then DayOne's win rate among Western hyperscalers in ASEAN will decline within four quarters.",
+      "source": "STT GDC / KKR / Singtel acquisition announcement (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SoftBank Vision Fund is a major institutional equity backer of DayOne Data Centers (formerly GDS International), in which GDS retains an ~19.4% equity stake.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SoftBank and DayOne's Series C investors delay DayOne's US IPO (DODC) beyond 2027 due to market conditions, then GDS's ability to further monetize its ~$2.2B+ DayOne stake will be pushed out within four quarters.",
+      "source": "GDS Holdings January 2026 share repurchase release and Mingtiandi (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PNGAY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Ping An is both a major financial services colocation customer of GDS and a principal strategic shareholder holding board observer and registration rights.",
+      "revenue_exposure": "<10% of GDS revenue (below the 10% 20-F threshold; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Ping An Overseas Holdings exercises its registration rights to sell down its GDS stake below contractual thresholds, then GDS's share price will face overhang and Ping An's board observer rights will terminate within two quarters.",
+      "source": "GDS Holdings FY2025 Form 20-F (filed April 29, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per GDS Holdings' FY2025 Form 20-F (filed April 29, 2026), its two largest unnamed customers accounted for 29.0% and 12.0% of total net revenue (41.0% combined, vs. 29.0% and 14.4% in FY2024; 28.3% and 17.1% in FY2023), with no other customer >=10%. On the Q3 2026 earnings call (November 25, 2026), management disclosed that over 80% of 2026 new bookings (686 MW in 9M26 toward a ~1 GW FY26 target) came from its top three internet and cloud customers under take-or-pay contracts. Industry disclosures identify Alibaba Cloud and Tencent Cloud as the primary top-tier domestic customers, while ByteDance (~70% of DayOne's revenue) is concentrated in deconsolidated affiliate DayOne Data Centers (~19.4% GDS equity stake).",
+  "key_risks": [
+    "Extreme customer concentration: top two customers represent 41.0% of FY2025 net revenue and top three internet/cloud customers drive >80% of 2026 new bookings.",
+    "Dependence on Chinese state-owned monopoly power grids (State Grid, Southern Grid, Mengxi Grid) and state-owned telecom carriers (China Telecom, China Unicom, China Mobile) for power allocation, off-site infrastructure, and network connectivity.",
+    "US export controls on advanced AI chips (e.g., Nvidia) creating periodic hesitation or hardware-transition bottlenecks for Chinese hyperscalers' AI data center deployments.",
+    "High leverage and capital intensity requiring ongoing C-REIT asset monetization on the Shanghai Stock Exchange and domestic debt financing to fund the ~RMB 8.5B FY2026 capex plan.",
+    "Valuation and liquidity overhang from the delayed/shelved US IPO of deconsolidated affiliate DayOne Data Centers (ticker DODC), in which GDS holds an ~19.4% equity stake."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:28:54",
+    "seconds": 53
+  }
+}

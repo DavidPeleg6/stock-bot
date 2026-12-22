@@ -1,0 +1,239 @@
+{
+  "ticker": "ICE",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty": "WFC",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Wells Fargo uses ICE Mortgage Technology's MSP loan servicing platform, default management BI, and MERS eRegistry across its entire home loan and home equity portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wells Fargo expands its residential mortgage origination and servicing volumes by 15% year-over-year, then ICE Mortgage Technology's recurring servicing software revenue will increase by at least 2% within 2 quarters.",
+      "source": "ICE / Wells Fargo MSP Contract Renewal Press Release (September 2026), https://www.businesswire.com / HousingWire",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "JPMorgan Chase is a major institutional clearing member and trading participant across ICE exchanges and clearinghouses, as well as an adopter of ICE Mortgage Technology platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan's fixed income and derivatives trading volumes rise by 20% in a high-volatility quarter, then ICE's Exchanges and Fixed Income clearing fee revenues will grow by at least 5% in the same quarter.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026) & J.P. Morgan Treasury Clearing Readiness Report (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "BlackRock lists numerous iShares ETFs on NYSE Arca and licenses ICE Data Indices benchmarks for fixed income and equity funds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BlackRock's iShares fixed-income ETF assets benchmarked to ICE indices grow by 15% over 12 months, then ICE Fixed Income and Data Services index licensing revenue will increase by at least 3% over the same period.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026) & iShares Primary Listing Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "NYSE (ICE subsidiary) serves as the primary U.S. options listing venue for benchmark MSCI index options on NYSE Arca and NYSE American, complementing MSCI index futures on ICE.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MSCI index options open interest on NYSE Arca doubles within 12 months of the 2026 rollout, then ICE's equity options transaction revenue and MSCI's index-linked derivatives licensing fees will both increase measurably within 4 quarters.",
+      "source": "ICE / NYSE & MSCI Expanded Strategic Agreement Press Release (January 2026), https://www.theice.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDS",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "ICE Data Indices and FactSet co-develop and maintain the NYSE FactSet Indices using FactSet's RBICS industry classification system.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional ETF AUM tracking NYSE FactSet thematic indices grows by 25% in a year, then ICE's index licensing revenue and FactSet's index data royalties will both rise within 2 quarters.",
+      "source": "ICE Data Indices / NYSE FactSet Indices Documentation (2025-2026), https://www.ice.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "S&P Global competes directly with ICE Fixed Income and Data Services in financial data, benchmark indices, and energy/commodity pricing (Platts vs. ICE), while S&P Ratings rates ICE's corporate debt.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If S&P Global bundles Platts energy benchmarks with multi-asset data feeds at a 10% discount, then ICE's Fixed Income and Data Services annual subscription retention will face pricing pressure within 4 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026) & S&P Global Ratings ICE Credit Note (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Moody's competes with ICE Data Services in fixed income analytics, credit risk modeling, and reference data, while also rating ICE's debt.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moody's Analytics wins major bank enterprise deals for fixed-income risk data, then ICE Fixed Income and Data Services' net new ASV growth will decelerate by at least 100 bps over 4 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "APO",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Apollo Global Management serves as the anchor partner for ICE Private Credit Intelligence, collaborating on standardized master data IDs and analytics for private credit markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apollo and peer alternative asset managers onboard $500B+ of private credit assets onto ICE Private Credit Intelligence within 18 months, then ICE Fixed Income and Data Services recurring revenue growth will accelerate by at least 1% within 6 quarters.",
+      "source": "ICE Private Credit Intelligence Launch Press Release (March 2026), https://www.theice.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RDDT",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "ICE licenses the Reddit Data API and applies machine learning to produce the institutional Reddit Signals and Sentiment market data feed launched in January 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If retail equity trading volatility surges and institutional demand for alternative sentiment feeds rises by 20%, then Reddit's data licensing revenue and ICE's alternative data feed subscriptions will both increase within 2 quarters.",
+      "source": "ICE Reddit Signals and Sentiment Launch Press Release (January 2026), https://www.theice.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "ICE selectively utilizes AWS for public-cloud workloads in ICE Mortgage Technology and integrates AWS as a primary cloud destination on ICE Global Network Cloud Connect.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ICE Mortgage Technology migrates additional Encompass and AI servicing workloads to AWS, then ICE's cloud hosting opex with AWS will scale proportionally within 2 quarters.",
+      "source": "ICE Mortgage Technology Infrastructure Notices & ICE Global Network Cloud Connect Docs (2025-2026), https://www.ice.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ICE Global Network Cloud Connect delivers low-latency ICE trading connectivity and market data feeds directly into Microsoft Azure for institutional clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional buy-side firms shift 20% more quantitative research pipelines to Azure, then ICE Cloud Connect recurring network subscriptions will grow within 3 quarters.",
+      "source": "ICE Global Network Cloud Connect Documentation (2025-2026), https://www.ice.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ICE Global Network Cloud Connect extends ICE's real-time financial market data and execution feeds natively into Google Cloud environments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud expands its capital markets customer base by 15%, then ICE Cloud Connect data delivery connections on GCP will increase within 3 quarters.",
+      "source": "ICE Global Network Cloud Connect Documentation (2025-2026), https://www.ice.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "ICE Mortgage Technology distributes property assessments, deed histories, and public records datasets directly through the Snowflake Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If mortgage lenders and hedge funds increase automated housing-data queries on Snowflake Marketplace by 25%, then ICE Mortgage Technology's data and analytics revenue will rise within 2 quarters.",
+      "source": "Snowflake Marketplace ICE Mortgage Technology Listing (2025-2026), https://www.snowflake.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "STT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "State Street lists flagship SPDR ETFs on NYSE Arca and utilizes ICE's ETF Hub and market data services for primary market creation and redemption workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If U.S. equity ETF trading volumes on NYSE Arca drop by 15% over two quarters, then ICE's cash equities and ETF transaction revenues tied to State Street funds will decline within 2 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026) & NYSE Arca ETF Listings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Bank of America (BofA Securities) is a major clearing member and institutional trading participant across ICE futures, equities, and U.S. Treasury/CDS clearinghouses.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SEC mandatory U.S. Treasury clearing rules drive a 25% increase in BofA Securities' cleared repo volume through ICE, then ICE's Fixed Income clearing revenues will rise within 3 quarters.",
+      "source": "BofA Securities U.S. Treasury Clearing Framework & ICE SEC Clearing Registration (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CME",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): CME Group is ICE's primary global competitor in interest rate, energy, and commodity derivatives, as well as U.S. Treasury central clearing.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CME Group captures more than 60% of newly mandated U.S. Treasury cleared repo volume in 2026-2027, then ICE's Treasury clearing market share and incremental clearing revenue growth will underperform expectations within 4 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): Nasdaq is ICE/NYSE's primary head-to-head competitor for U.S. corporate equity listings, equity options trading, and market data/index technology.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq wins a majority share of major U.S. tech and AI IPOs in 2026-2027, then ICE's NYSE listing fee growth will trail Nasdaq's corporate solutions growth over the next 4 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CBOE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): Cboe Global Markets competes directly with ICE's NYSE Arca and NYSE American in U.S. equity and index options trading as well as European equities.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cboe's proprietary index options volume grows 15% faster than NYSE Arca/American options volume, then ICE's U.S. options market share will decline within 2 quarters.",
+      "source": "ICE FY2025 Form 10-K (filed February 5, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RKT",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Expansion candidate (outside tracked universe): Rocket Companies (which acquired Mr. Cooper in late 2025) is the largest U.S. mortgage originator/servicer and a major participant in the ICE Mortgage Technology Encompass and MSP ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rocket Companies consolidates Mr. Cooper's servicing onto proprietary software and reduces reliance on ICE's MSP platform, then ICE Mortgage Technology's servicing revenue growth will slow by at least 2% within 4 quarters.",
+      "source": "Rocket Companies / Mr. Cooper Acquisition Disclosures & HousingWire (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UWMC",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Expansion candidate (outside tracked universe): UWM Holdings signed a long-term agreement in 2025 to adopt ICE Mortgage Technology's MSP loan servicing system to bring its ~$242B servicing portfolio in-house.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UWM Holdings' wholesale mortgage origination volume rises by 20% following Fed rate cuts, then loan boarding and servicing fees paid to ICE Mortgage Technology under its MSP contract will increase within 2 quarters.",
+      "source": "ICE / UWM Holdings MSP Agreement Press Release (April/May 2025), https://www.theice.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per ICE's FY2025 Form 10-K (filed February 5, 2026), no single customer accounts for 10% or more of ICE's consolidated revenues or consolidated revenues less transaction-based expenses ($9.9B net revenues in FY2025).",
+  "key_risks": [
+    "Prolonged elevated U.S. mortgage rates depressing origination and refinancing volumes, which directly weighs on ICE Mortgage Technology transaction-based revenues ($2.1B segment revenue in FY2025).",
+    "Intense competition from CME Group, Nasdaq, and Cboe across derivatives, U.S. equity listings, options, and newly mandated U.S. Treasury clearing.",
+    "Integration and execution risk from large M&A transactions, including the late-2026 acquisition of MarketAxess and ongoing Black Knight/ICE Mortgage Technology platform consolidation.",
+    "Regulatory and antitrust scrutiny over exchange market data fees, clearinghouse capital/margin rules, and mortgage software market share.",
+    "Cybersecurity, low-latency network outages, or data center disruptions at core matching engine facilities such as Mahwah, New Jersey."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:25:04",
+    "seconds": 71
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "ticker": "WFC",
+  "as_of": "2026-12-22",
+  "relationships": [
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Wells Fargo uses Google Cloud for AI/ML workloads, its Fargo virtual assistant (>1B interactions), and expanded in August 2025 to deploy Google Agentspace and Gemini Enterprise across banking teams.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Cloud experiences a major service outage or pricing increase, then Wells Fargo's AI assistant uptime and cloud operating expenses will be adversely impacted within 1 quarter.",
+      "source": "Google Cloud / FinTech Futures / CIO Dive reporting (August 2025), https://www.google.com/cloud",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Wells Fargo uses Microsoft Azure for core enterprise cloud workloads and deployed Microsoft 365 Copilot to roughly 190,000 employees, boosting engineering code output by ~35%.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wells Fargo expands Azure core banking migrations following the June 2025 asset cap removal, then Microsoft Azure enterprise financial-services consumption from WFC will grow faster than WFC headcount over the next 4 quarters.",
+      "source": "Wells Fargo technology & executive commentary (2025-2026), https://www.wellsfargo.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FISV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Following the April 1, 2025 dissolution of the Wells Fargo Merchant Services joint venture, Fiserv provides core payment processing services to Wells Fargo's merchant clients under a multi-year processing agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wells Fargo grows commercial merchant acquiring volumes post-asset cap removal, then Fiserv's merchant processing transaction volume under the WFC agreement will increase within 2 quarters.",
+      "source": "Payments Dive / Payments Industry Intelligence (April 2025), https://www.paymentsdive.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "V",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Visa serves as a primary payment network for Wells Fargo's flagship consumer and business credit and debit cards (including Active Cash, Autograph, and Reflect), governing interchange and network rules.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa implements court-mandated interchange caps or Honor All Cards rule changes from the U.S. merchant antitrust settlement, then Wells Fargo's card fee and net interchange revenue growth will decelerate within 2-4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026) & Payments Dive (2025-2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MA",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Mastercard serves as the payment network for Wells Fargo's major co-branded travel and hospitality credit card programs and merchant acquiring pass-through rails.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. merchant surcharging and card-tier opt-out rules take effect under the Mastercard antitrust settlement, then Wells Fargo's co-brand Mastercard reward-card spend yield will face compression within 4 quarters.",
+      "source": "Mastercard / Wells Fargo card agreements & Payments Dive (2025-2026), https://www.mastercard.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Wells Fargo utilizes ServiceNow as an enterprise workflow and IT service management (ITSM) platform for internal operations and technology governance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wells Fargo accelerates internal IT modernization and AI workflow automation, then its annual seat and module spend with ServiceNow will expand over the next 4 quarters.",
+      "source": "Corporate tech stack and hiring disclosures (2025-2026), https://www.wellsfargo.com",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "BN",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Wells Fargo sold its Wells Fargo Rail portfolio (~105,000 railcars, ~$4.4B book value) to a joint venture between GATX Corporation and Brookfield Infrastructure (part of Brookfield Corp) in a deal announced May 2025 and closed in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the railcar leasing divestiture to the Brookfield Infrastructure/GATX JV is fully reflected in FY2026 results, then Wells Fargo's operating lease income will decline year-over-year while capital is redeployed into core banking within 2 quarters.",
+      "source": "Wells Fargo Press Release (May 2025) & 2026 earnings disclosures, https://www.wellsfargo.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "JPMorgan Chase is Wells Fargo's largest U.S. money-center banking rival across consumer banking, credit cards, commercial banking, wealth management, and investment banking, while also co-owning Early Warning Services (Zelle/Paze).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Wells Fargo aggressively deploys balance-sheet capacity into corporate lending and trading after its June 2025 Fed asset cap removal, then Wells Fargo will gain U.S. commercial/CIB market share against JPMorgan within 4-8 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BAC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bank of America competes directly with Wells Fargo across U.S. retail branch banking, consumer deposits, commercial lending, wealth management (Merrill), and investment banking, while co-owning Early Warning Services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Bank of America raises consumer deposit rates or promotional card offers to defend retail share, then Wells Fargo's net interest income margin will face compression within 2 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Citigroup competes with Wells Fargo in U.S. credit cards, corporate and investment banking, treasury services, and wealth management, and is a co-owner of Early Warning Services (Zelle/Paze).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wells Fargo expands its investment banking and treasury management fee share post-asset cap, then Citigroup's North America corporate banking fee growth will face stiffer pricing competition within 4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Goldman Sachs competes with Wells Fargo's Corporate & Investment Banking division in M&A advisory, equity/debt underwriting, and institutional markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Wells Fargo increases balance-sheet commitments to sponsor and corporate clients following the asset cap removal, then WFC's investment banking fee growth will outpace Goldman Sachs in U.S. middle-market/large-cap debt origination over 4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes directly with Wells Fargo Advisors in U.S. wealth and investment management as well as in institutional investment banking.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley accelerates net new asset gathering in its advisor channel, then Wells Fargo's Wealth and Investment Management net asset inflows will face heightened advisor recruiting and retention pressure within 4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Capital One competes directly with Wells Fargo in U.S. consumer credit cards, auto lending, and national digital deposit gathering.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One leverages its vertically integrated card network to offer richer cash-back/travel rewards, then Wells Fargo's consumer card loan growth and acquisition cost per account will deteriorate within 2-4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes with Wells Fargo for affluent retail brokerage assets, advisory relationships, and cash sweep deposits.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If short-term interest rates stay elevated and Charles Schwab attracts higher-yielding cash sorting, then Wells Fargo's wealth management deposit balances will experience slower growth within 2 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes in online checkout and peer-to-peer payments against the bank-owned Paze digital wallet and Zelle network operated by Early Warning Services (co-owned by Wells Fargo).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wells Fargo and EWS partner banks achieve broad merchant adoption of Paze checkout, then PayPal's branded U.S. online checkout share will experience measurable headwinds within 4 quarters.",
+      "source": "Early Warning Services / PaymentsJournal / Wells Fargo Online Access Agreement (2025-2026), https://www.paymentsjournal.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "EXPE",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Expansion candidate: Wells Fargo has a multi-year co-branded travel credit card partnership with Expedia Group and Mastercard issuing the One Key and One Key+ cards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Expedia Group's One Key loyalty program gross bookings accelerate, then Wells Fargo's co-branded travel card spend volume and fee income from the One Key portfolio will increase within 2 quarters.",
+      "source": "Expedia Group / Wells Fargo / Mastercard card program disclosures (2025-2026), https://www.expedia.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CHH",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Expansion candidate: Wells Fargo is the exclusive issuer of Choice Hotels International's Choice Privileges Mastercard and Choice Privileges Select Mastercard co-branded credit cards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Choice Hotels expands its domestic hotel footprint and loyalty membership, then Wells Fargo's Choice Privileges card receivables and interchange revenue will grow within 2-4 quarters.",
+      "source": "Choice Hotels / Wells Fargo card program disclosures (2025-2026), https://www.choicehotels.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "USB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: U.S. Bancorp is a direct U.S. super-regional banking competitor across consumer/business banking, commercial lending, merchant acquiring, and wealth management, and co-owns Early Warning Services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. Bancorp expands commercial and corporate loan originations in overlapping U.S. footprints, then Wells Fargo's middle-market loan yields will face spread compression within 2-4 quarters.",
+      "source": "Wells Fargo FY2025 Form 10-K (filed Feb 13, 2026), https://www.sec.gov/edgar/browse/?CIK=72971",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Wells Fargo's FY2025 Form 10-K (filed Feb 13, 2026; total revenue $83.7B), the bank serves millions of retail, small business, middle-market, and institutional clients and has no single-customer revenue concentration (>10%). Material concentrations instead arise in credit and asset portfolios—most notably commercial real estate (CRE) exposures and industry-specific lending verticals—as well as operational reliance on key third-party cloud, payment network, and processing vendors.",
+  "key_risks": [
+    "Ongoing regulatory compliance, remaining consent orders, and supervision of risk/control frameworks even after the June 3, 2025 removal of the Federal Reserve's $1.95T asset cap.",
+    "Operational, cybersecurity, and AI-governance risks from third-party vendors, cloud infrastructure providers (GOOGL, MSFT), and payment processors (FISV), where WFC notes limited ability to audit or indemnify all vendor failures.",
+    "Credit quality and market risks, particularly commercial real estate (CRE) office/property stress, consumer credit normalization, and net interest income sensitivity to Federal Reserve rate cuts.",
+    "Payment network and co-brand economics risk, evidenced by the early exit of the money-losing Bilt Mastercard partnership (card deactivated Feb 6, 2026) and potential Visa/Mastercard interchange reductions from U.S. merchant antitrust settlements.",
+    "Intense competition for deposits, wealth assets, and investment banking fees from larger or consolidating U.S. G-SIBs and fintechs (JPM, BAC, C, GS, MS, COF, SCHW, PYPL) as WFC deploys post-asset-cap balance sheet capacity."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-22T20:19:41",
+    "seconds": 59
+  }
+}
