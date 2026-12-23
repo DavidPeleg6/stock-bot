@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import sys
 import threading
@@ -152,6 +153,8 @@ def generate(months, n_names, slot_ids, samples, max_parallel, max_calls=None):
         if stop["flag"]:
             return
         s = dict(slot, no_tools=True)
+        if os.environ.get("PIT_NO_DAILY_CAP"):   # DP 2026-12-22: Claude limits lifted for the blitz; the plan's own limits still apply
+            s["daily_cap"] = 10 ** 9
         obj, info = LC.ask_json(pr, s, tag=f"pit_{m}_{t}_s{k}", require_keys=["forecasts"], timeout=600)
         if info.get("capped"):
             stop["flag"] = True
