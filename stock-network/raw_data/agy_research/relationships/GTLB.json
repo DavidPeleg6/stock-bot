@@ -199,6 +199,45 @@
       "hypothesis": "If European aerospace and defense digital-twin software programs expand, then GitLab's self-managed and Dedicated deployments across Airbus suppliers will grow within 2 to 4 quarters.",
       "source": "GitLab Airbus Customer Case Study (2025-2026), https://about.gitlab.com/",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft, through its GitHub and Azure DevOps products, is GitLab's principal competitor in DevOps and AI-assisted software development platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles GitHub Copilot or Azure DevOps more tightly or cuts their prices, then GitLab's new-customer wins and net expansion rates would come under pressure within 2-4 quarters.",
+      "source": "GitLab Form 10-K for fiscal year ended 2026-01-31, filed 2026-03-17 (accession 0001628280-26-018731), https://www.sec.gov/Archives/edgar/data/1653482/000162828026018731/gtlb-20260131.htm",
+      "confidence": "high",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:51:54"
+    },
+    {
+      "counterparty": "TEAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GitLab's FY2026 10-K names Atlassian (Jira, Bitbucket and related tools) among the vendors of DevOps product collections and point solutions that compete with GitLab's single DevSecOps platform. Microsoft/GitHub is named as the lead rival.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Atlassian bundles stronger CI/CD or AI-driven DevOps features into Bitbucket, Jira or Compass, or cuts prices, then GitLab could see more competitive pressure on new-seat and platform deals within 2-4 quarters.",
+      "source": "GitLab Inc. Form 10-K for fiscal year ended 2026-01-31, filed 2026-03-17, accession 0001628280-26-018731, https://www.sec.gov/Archives/edgar/data/1653482/000162828026018731/gtlb-20260131.htm. A Zacks article from February 2026 also lists Atlassian as a GitLab competitor.",
+      "confidence": "high",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:52:00"
+    },
+    {
+      "counterparty": "FROG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "GitLab (GTLB) and JFrog (FROG) compete in DevOps/DevSecOps tooling, including CI/CD, artifact management and software-supply-chain security. JFrog's own 10-K names GitLab as a competitor, and GitLab's FY2026 10-K reportedly names JFrog.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JFrog wins large platform-consolidation deals or ships a bundled CI/CD and security offering, then GitLab may face weaker net-new seat growth and pricing pressure in overlapping enterprise DevSecOps accounts within 2-4 quarters, and the reverse holds if GitLab bundles artifact management.",
+      "source": "JFrog Ltd Form 10-K for FY2024 (filed early 2025), which lists GitHub, GitLab, Cloudsmith and Sonatype as competitors: https://www.sec.gov/Archives/edgar/data/1800667/000095017025021340/frog-20241231.htm. GitLab's FY2026 10-K (0001628280-26-018731, 2026-03-17) was not retrieved. Only a secondary data site attributes Atlassian, JFrog and Harness to GitLab's competitor list.",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:52:02"
     }
   ],
   "customer_concentration_note": "GitLab has no single customer accounting for 10% or more of total revenue (FY2026 Form 10-K, $955.2M FY26 revenue). Revenue is diversified across tens of thousands of customers, though increasingly anchored by large enterprises: as of Q3 FY27 (ended October 31, 2026), 1,643 customers generating >$100,000 in ARR accounted for 79% of total ARR, and Ultimate represented 61% of total ARR.",

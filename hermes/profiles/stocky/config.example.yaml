@@ -180,9 +180,9 @@ fallback_providers:
   - provider: nous
     model: tencent/hy4
 cron:
-  model: upstage/solar-mini-4-5:free
-  model_provider: nous
-  max_parallel_jobs: 3
+  model: claude-haiku-5-5
+  model_provider: anthropic
+  max_parallel_jobs: 14
 delegation:
   max_concurrent_children: 1
 model_overrides:

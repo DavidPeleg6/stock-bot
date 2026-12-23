@@ -265,6 +265,19 @@
       "hypothesis": "If CrowdStrike data-protection ARR exceeds $500M, then Varonis net new ARR growth slows >=5 pts within 4 quarters.",
       "source": "Industry knowledge; unverified",
       "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "CrowdStrike sells its Falcon platform through Microsoft Marketplace, and customers can pay with their Azure Consumption Commitment. This is a marketplace and co-sell alliance, not a distributor arrangement. CrowdStrike also competes with Microsoft Defender in endpoint security.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft changes Azure Marketplace terms or pushes Defender bundling harder, then CrowdStrike's marketplace-sourced bookings and its Microsoft-channel deal velocity would shift within 1-2 quarters. If marketplace adoption grows, Azure commitment drawdown and CrowdStrike new ARR would both rise within 2-4 quarters.",
+      "source": "Microsoft and CrowdStrike, 'Microsoft and CrowdStrike announce the Falcon platform now available on Microsoft Marketplace', 2026-02-18, https://news.microsoft.com/source/2026/02/18/microsoft-and-crowdstrike-announce-the-falcon-platform-now-available-on-microsoft-marketplace/. Also CrowdStrike Q4 FY2026 results release, 2026-03-03, https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-fourth-quarter-and-fiscal-year-2026",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:51:47"
     }
   ],
   "customer_concentration_note": "CrowdStrike historically reports no single end-customer accounting for more than 10% of total revenue (FY2026 total revenue was $4.8B, 95% subscription). Concentration risk sits primarily on the infrastructure and channel side—specifically heavy operational reliance on Amazon Web Services (AWS) for hosting the Falcon platform and >$5B in cumulative AWS Marketplace sales, alongside global channel distributors such as TD SYNNEX and Arrow Electronics.",

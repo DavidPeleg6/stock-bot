@@ -155,6 +155,32 @@
       "hypothesis": "If Renesas gains industrial/interface share, then MaxLinear faces pricing pressure within 4 quarters.",
       "source": "MaxLinear FY2025 10-K filed 2026-02 (Competition)",
       "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "MaxLinear (fabless) names Intel as one of its four largest manufacturing partners in its FY2025 10-K, and its FY2024 10-K says certain products are supplied under an Intel supply agreement, which is consistent with Intel manufacturing wafers for MaxLinear's legacy Intel-origin home gateway products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intel Foundry curtails or reprices wafer supply for the legacy products covered by its supply agreement with MaxLinear, then MXL's gross margin and shipments of those products would be hit within 1-2 quarters, because MaxLinear would have to re-qualify at TSMC or UMC.",
+      "source": "MaxLinear FY2025 Form 10-K, filed 2026-01-29, accession 0001288469-26-000011, https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm; FY2024 Form 10-K (Intel supply agreement), https://www.sec.gov/Archives/edgar/data/1288469/000128846925000008/mxl-20241231.htm",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:02"
+    },
+    {
+      "counterparty": "UMC",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "MaxLinear is a fabless chip designer that buys silicon wafers from United Microelectronics Corporation (UMC, Taiwan). The FY2025 10-K lists UMC among its four largest manufacturing partners, alongside ASE, Intel and TSMC.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UMC cuts wafer capacity or output for MaxLinear (a fab disruption or a tight mature-node supply), then MXL's shipments and revenue will fall within 1-2 quarters, because wafers take about 3-4 months to produce.",
+      "source": "MaxLinear Form 10-K filed 2026-01-29, accession 0001288469-26-000011 (https://www.boardroomalpha.com/sec/mxl-10-k-2026-01-29-0001288469-26-000011). Corroborated by DatacenterDynamics, 'Wafer supply shortages impact MaxLinear's data center networking business', 2022 (https://www.datacenterdynamics.com/en/news/wafer-supply-shortages-impact-maxlinears-data-center-networking-business/).",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:16"
     }
   ],
   "customer_concentration_note": "FY2025: two customers = 28% of net revenue (one customer 12% in 2024); top ten customers = 65% (60% in 2024); distributor customers each <10%. Distributors were 37% of revenue in 2025 (44% 2024, 50% 2023). Customers are not named in the 10-K; pay-TV/broadband OEMs cited as key (Vantiva, Hitron, Compal, Humax, Samsung Electronics, all non-universe or non-US-listed). Terminated Silicon Motion merger with ongoing arbitration; Q1 2026 call says hyperscale optical (Keystone 400G/800G) concentrated on a few customers during ramp.",

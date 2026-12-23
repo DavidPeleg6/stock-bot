@@ -2,17 +2,167 @@
   "ticker": "BAND",
   "as_of": "2026-12-05",
   "relationships": [
-    {"counterparty": "MSFT", "direction": "supplies_to", "type": "customer", "what": "Named Global Voice Plans customer; Bandwidth provides Teams Direct Routing and Operator Connect PSTN voice.", "revenue_exposure": "unknown; no customer >=10% of BAND revenue in FY2025", "strength": "strong", "hypothesis": "If Microsoft Teams Phone seat growth accelerates, then Bandwidth Voice revenue grows faster within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19 (Business: Global Voice Plans)", "confidence": "high"},
-    {"counterparty": "GOOGL", "direction": "supplies_to", "type": "customer", "what": "Named UCaaS customer (Google Voice for Workspace SIP Link); also a Google conversational AI + Bandwidth voice claims-quoting deal cited on Q4 2025 call.", "revenue_exposure": "unknown; no customer >=10%", "strength": "moderate", "hypothesis": "If Google Voice adds seats, then Bandwidth Global Voice revenue rises within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19; Q4 2025 earnings call 2026-02-19", "confidence": "high"},
-    {"counterparty": "ZM", "direction": "supplies_to", "type": "customer", "what": "Named UCaaS/CCaaS customer via Zoom Phone Provider Exchange and Zoom Contact Center.", "revenue_exposure": "unknown; no customer >=10%", "strength": "moderate", "hypothesis": "If Zoom Phone seat growth slows, then Bandwidth voice minutes growth slows within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19", "confidence": "high"},
-    {"counterparty": "CSCO", "direction": "supplies_to", "type": "customer", "what": "Named customer via Webex Calling and Webex Contact Center BYOC partnerships.", "revenue_exposure": "unknown; no customer >=10%", "strength": "moderate", "hypothesis": "If Cisco Webex Calling seats rise, then Bandwidth voice revenue rises within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19", "confidence": "high"},
-    {"counterparty": "RNG", "direction": "supplies_to", "type": "customer", "what": "RingCentral named among UCaaS/CCaaS leaders Bandwidth powers.", "revenue_exposure": "unknown", "strength": "moderate", "hypothesis": "If RingCentral shifts carriers to in-house or rival CPaaS, then Bandwidth voice revenue falls within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19", "confidence": "high"},
-    {"counterparty": "FIVN", "direction": "supplies_to", "type": "customer", "what": "Five9 named CCaaS BYOC partner/customer.", "revenue_exposure": "unknown", "strength": "weak", "hypothesis": "If Five9 expands BYOC deployments, then Bandwidth CCaaS voice revenue rises within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19", "confidence": "high"},
-    {"counterparty": "CRM", "direction": "partners_with", "type": "customer", "what": "Bandwidth delivers voice infrastructure for Salesforce's new Agentforce Contact Center (announced 2026-03-27).", "revenue_exposure": "unknown", "strength": "moderate", "hypothesis": "If Agentforce Contact Center reaches 1,000+ customers, then Bandwidth voice minutes grow within 4 quarters.", "source": "Bandwidth press release 2026-03-27", "confidence": "high"},
-    {"counterparty": "AMZN", "direction": "partners_with", "type": "cloud", "what": "AWS speech-to-text/text-to-speech integrated with Bandwidth Maestro for virtual agents.", "revenue_exposure": "unknown", "strength": "weak", "hypothesis": "If AWS STT/TTS adoption through Maestro rises, then Bandwidth AI-voice usage revenue grows within 4 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19", "confidence": "high"},
-    {"counterparty": "TWLO", "direction": "competes_with", "type": "competitor", "what": "Twilio is the principal CPaaS competitor; not named in the extracted FY2025 10-K text (generic competition language), so basis is industry knowledge.", "revenue_exposure": "unknown", "strength": "moderate", "hypothesis": "If Twilio cuts voice/messaging prices 10%+, then Bandwidth net retention declines within 2 quarters.", "source": "Bandwidth FY2025 10-K filed 2026-02-19 (generic competition risk factor)", "confidence": "low"}
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named Global Voice Plans customer; Bandwidth provides Teams Direct Routing and Operator Connect PSTN voice.",
+      "revenue_exposure": "unknown; no customer >=10% of BAND revenue in FY2025",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Teams Phone seat growth accelerates, then Bandwidth Voice revenue grows faster within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19 (Business: Global Voice Plans)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named UCaaS customer (Google Voice for Workspace SIP Link); also a Google conversational AI + Bandwidth voice claims-quoting deal cited on Q4 2025 call.",
+      "revenue_exposure": "unknown; no customer >=10%",
+      "strength": "moderate",
+      "hypothesis": "If Google Voice adds seats, then Bandwidth Global Voice revenue rises within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19; Q4 2025 earnings call 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named UCaaS/CCaaS customer via Zoom Phone Provider Exchange and Zoom Contact Center.",
+      "revenue_exposure": "unknown; no customer >=10%",
+      "strength": "moderate",
+      "hypothesis": "If Zoom Phone seat growth slows, then Bandwidth voice minutes growth slows within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Named customer via Webex Calling and Webex Contact Center BYOC partnerships.",
+      "revenue_exposure": "unknown; no customer >=10%",
+      "strength": "moderate",
+      "hypothesis": "If Cisco Webex Calling seats rise, then Bandwidth voice revenue rises within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RNG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "RingCentral named among UCaaS/CCaaS leaders Bandwidth powers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RingCentral shifts carriers to in-house or rival CPaaS, then Bandwidth voice revenue falls within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIVN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Five9 named CCaaS BYOC partner/customer.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Five9 expands BYOC deployments, then Bandwidth CCaaS voice revenue rises within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Bandwidth delivers voice infrastructure for Salesforce's new Agentforce Contact Center (announced 2026-03-27).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Agentforce Contact Center reaches 1,000+ customers, then Bandwidth voice minutes grow within 4 quarters.",
+      "source": "Bandwidth press release 2026-03-27",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "AWS speech-to-text/text-to-speech integrated with Bandwidth Maestro for virtual agents.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS STT/TTS adoption through Maestro rises, then Bandwidth AI-voice usage revenue grows within 4 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TWLO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Twilio is the principal CPaaS competitor; not named in the extracted FY2025 10-K text (generic competition language), so basis is industry knowledge.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Twilio cuts voice/messaging prices 10%+, then Bandwidth net retention declines within 2 quarters.",
+      "source": "Bandwidth FY2025 10-K filed 2026-02-19 (generic competition risk factor)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Bandwidth (BAND, CIK 1514416) is a carrier partner for Microsoft Teams. It provides PSTN voice connectivity through Teams Direct Routing and Operator Connect, so Teams customers can bring their own carrier.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft changes Operator Connect or Direct Routing terms, or Teams adoption slows, then Bandwidth's UCaaS/BYOC voice volumes would change within 2-4 quarters.",
+      "source": "Bandwidth Inc. Form 10-K FY2025, filed 2026-02-19, accession 0001514416-26-000017, https://www.sec.gov/Archives/edgar/data/1514416/000151441626000017/band-20251231.htm; Bandwidth BYOC ecosystem release (undated in search results), https://www.bandwidth.com/newsroom/bandwidth-announces-the-largest-byoc-ecosystem-giving-enterprises-more-ways-to-solve-complex-challenges/; Bandwidth Operator Connect page, https://www.bandwidth.com/partners/microsoft-teams-operator-connect/",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:17"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Bandwidth (BAND) is a Cisco Certified Calling Provider. Its Maestro/Cloud Connect and Local Gateway products supply native PSTN and BYOC voice connectivity to Cisco Webex Calling and Webex Contact Center.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco changes Webex Calling or Contact Center PSTN/carrier-integration policy or certification (or shifts customers to its own calling plans), then Bandwidth's enterprise voice volumes and Maestro attach rates would be affected within 2-4 quarters.",
+      "source": "Bandwidth press release 'Bandwidth Announces Maestro Integration With Webex Calling To Simplify Cloud Migration' (2023-06-05) https://www.bandwidth.com/newsroom/bandwidth-announces-maestro-integration-with-webex-calling-to-simplify-cloud-migration/ ; Bandwidth Webex Calling partner page https://bandwidth.com/partners/webex-calling ; Bandwidth BYOC ecosystem release (Sep 2024) https://www.bandwidth.com/newsroom/bandwidth-announces-the-largest-byoc-ecosystem-giving-enterprises-more-ways-to-solve-complex-challenges/ ; claimed 10-K filed 2026-02-19, accession 0001514416-26-000017 https://www.sec.gov/Archives/edgar/data/1514416/0001514416-26-000017-index.html (filing confirmed to exist, but I did not read its Cisco text)",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:20"
+    },
+    {
+      "counterparty": "FIVN",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Bandwidth provides carrier-grade voice/SIP trunking and number provisioning to Five9's cloud contact center through a Bring-Your-Own-Carrier (BYOC) integration. Five9 is one of several CCaaS platforms Bandwidth lists, along with Genesys, Webex Contact Center and Zoom Contact Center.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Five9 moves its BYOC carrier integration away from Bandwidth, or Five9 customer volumes fall sharply, then Bandwidth's enterprise voice/CCaaS-related revenue would see a modest hit within 2-4 quarters. If Bandwidth expands its Five9 BYOC footprint, then Bandwidth's CCaaS-driven voice volumes would rise within the same window.",
+      "source": "Bandwidth Form 10-K FY2025, filed 2026-02-19, accession 0001514416-26-000017 (https://www.sec.gov/Archives/edgar/data/1514416/0001514416-26-000017-index.html). I could not retrieve the quoted BYOC sentence from the filing text itself. Corroboration from Bandwidth's own pages, which are undated: Five9 integration page (https://www.bandwidth.com/integrations/five9/), the BYOC for Five9 setup guide (https://www.bandwidth.com/support/en/articles/12822918-byoc-for-five9-hosted-proof-of-concept-setup-guide), and the Five9 customer page (https://www.bandwidth.com/customers/five9).",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:32"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Bandwidth's Maestro platform integrates AWS speech-to-text and text-to-speech services so enterprises can run virtual agents on Bandwidth's network. This is a technology integration, not a supply contract.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS changes pricing or availability for its STT/TTS services, or ends its Bandwidth integration, then Bandwidth's Maestro/AIBridge virtual-agent offering would lose one of several speech-engine options (Google and Microsoft are also pre-integrated) within 1-2 quarters. The effect on BAND revenue would be small. If Bandwidth's AI voice-agent traffic grows, AWS speech usage would grow with it, but the effect on AMZN would be negligible.",
+      "source": "Bandwidth press release 'Bandwidth Announces the Largest BYOC Ecosystem', 2024-09-12, https://www.bandwidth.com/newsroom/bandwidth-announces-the-largest-byoc-ecosystem-giving-enterprises-more-ways-to-solve-complex-challenges/ (the same text appears on PR Newswire and Nasdaq). Maestro launch release 2023-03-27, https://www.bandwidth.com/newsroom/bandwidth-announces-maestro-connecting-best-in-class-ai-and-cx-capabilities-for-next-gen-enterprise-cloud-communications-with-the-simplicity-of-software-control/. I could not open the 10-K 0001514416-26-000017 text itself.",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-23T07:50:37"
+    }
   ],
   "customer_concentration_note": "No single customer >=10% of FY2025 revenue; Voice ~60% and Programmable Messaging ~40% of revenue; average annual customer revenue $0.2M; 12-month customer retention >98.8%. Large UCaaS/CCaaS platforms (Microsoft, Google, Zoom, Cisco, RingCentral, Genesys (private), Five9) named as Global Voice Plans customers without disclosed percentages. Bandwidth also depends on third-party carriers (AT&T-type ILEC interconnection) for numbers/transport, and pass-through carrier messaging surcharges.",
-  "key_risks": ["Carrier regulation (FCC intercarrier compensation, A2P messaging fees)", "Usage-based, non-committed customer contracts", "Competition from larger CPaaS/UCaaS players", "Platform concentration among a few UCaaS vendors"],
-  "_meta": {"model": "claude-sonnet (Claude Code subagent, filing-based)", "researched_at": "2026-12-05T12:00:00"}
+  "key_risks": [
+    "Carrier regulation (FCC intercarrier compensation, A2P messaging fees)",
+    "Usage-based, non-committed customer contracts",
+    "Competition from larger CPaaS/UCaaS players",
+    "Platform concentration among a few UCaaS vendors"
+  ],
+  "_meta": {
+    "model": "claude-sonnet (Claude Code subagent, filing-based)",
+    "researched_at": "2026-12-05T12:00:00"
+  }
 }

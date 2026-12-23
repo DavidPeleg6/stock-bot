@@ -308,6 +308,21 @@ def auto_check(force: bool = False) -> list[str]:
         _log({"event": "pool_limited", "signals": sig})
         return []
     if fatal:
+        # DP 2026-12-22/23 ("never sleeps"): while the Claude override is on, a burst of failed runs means Anthropic's per-minute
+        # API limit at this width, so narrow the Claude lanes (12 -> 6 -> 3 -> 2) and stay in boost; drop only at 2 lanes.
+        ov_p = STOCKY / "cache" / "pools" / "claude_override.json"
+        try:
+            ov = json.loads(ov_p.read_text(encoding="utf-8"))
+        except Exception:
+            ov = None
+        if ov and int(ov.get("claude_lanes", 12)) > 2:
+            ov["claude_lanes"] = max(2, int(ov.get("claude_lanes", 12)) // 2)
+            ov_p.write_text(json.dumps(ov, indent=1), encoding="utf-8")
+            # restart the signal window so the same errors are not counted again at the narrower width
+            flag["since_epoch"] = time.time()
+            FLAG.write_text(json.dumps(flag, indent=1), encoding="utf-8")
+            _log({"event": "narrowed", "claude_lanes": ov["claude_lanes"], "signals": sig})
+            return []
         set_mode("normal", set_by="auto", reason="usage limit: " + "; ".join(sig))
     return sig
 
