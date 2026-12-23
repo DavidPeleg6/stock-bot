@@ -69,7 +69,10 @@ def check(c, info):
     px = info.get("currentPrice") or info.get("regularMarketPrice") or info.get("previousClose") or 0
     vol = info.get("averageDailyVolume3Month") or info.get("averageVolume") or 0
     otc = info.get("exchange") in OTC_EXCH
-    if vol * px < (MIN_DOLLAR_VOL / 20 if otc else MIN_DOLLAR_VOL):   # OTC ADRs trade thinly in the US; tracked, sized carefully
+    # DP rule (2026-12-08): foreign names only as USD ADRs with 3-month ADV >= $20M; OTC gets no lower bar (was $1M until 2026-12-23)
+    if otc and str(info.get("symbol") or (c.get("ticker") if isinstance(c, dict) else c) or "").upper().endswith("F"):
+        return "local OTC ordinary (F suffix), not a USD ADR"
+    if vol * px < MIN_DOLLAR_VOL:
         return f"avg dollar volume ${vol * px / 1e6:.1f}M < $20M"
     sec = info.get("sector")
     if sec in TECH_SECTORS:
