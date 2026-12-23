@@ -1429,8 +1429,10 @@ def import_membership(cur, now):
         every wave's `removed`/removed_reason.
     Live rows: valid_from = earliest wave date, or the seed date for base
     names, valid_to NULL. Retired rows: valid_to + reason, kept forever so
-    the negative set survives rebuilds (the additions file is the live net
-    list; a name absent from it and present in a retirement wave is retired).
+    the negative set survives rebuilds. The last wave event per ticker is
+    authoritative: a name removed in any wave is retired even if it is still
+    in the top-level tickers list (that list can be stale); a later wave
+    that re-admits it wins.
     Idempotent: a row whose content is unchanged is not rewritten (so a
     second run reports 0 changed); rows that are neither live nor retired
     and still have valid_to NULL are stale and deleted, counted.
@@ -1463,8 +1465,19 @@ def import_membership(cur, now):
             removed[t] = (d, reason)
     base = set(seed.get("core_tickers") or []) | set(seed.get("supply_chain_tickers") or [])
     seed_date = seed.get("date")
-    live_eff = live | base
-    retired = set(removed) - live_eff
+    # A removal wave is authoritative unless a later wave re-admits the name:
+    # the top-level tickers list can still hold names removed in the latest
+    # wave, so derive live/retired from the last event per ticker, not from
+    # the top-level list alone.
+    last_event = {}
+    for w in add.get("waves") or []:
+        d = w.get("date")
+        for t in w.get("tickers") or []:
+            last_event[t] = (d, "add")
+        for t in w.get("removed") or []:
+            last_event[t] = (d, "remove")
+    retired = {t for t, (d, k) in last_event.items() if k == "remove"}
+    live_eff = (live | base) - retired
 
     cur.execute("""CREATE TABLE IF NOT EXISTS imp_membership (
         ticker TEXT PRIMARY KEY, valid_from TEXT, valid_to TEXT,
@@ -1510,7 +1523,7 @@ def import_membership(cur, now):
               removed_reason=excluded.removed_reason, imported_at=excluded.imported_at""", row)
         stats["changed"] += 1
     # stale live rows (no longer live and not retired in the current waves)
-    stale = [t for t, r in existing.items() if r[1] is None and t not in live_eff]
+    stale = [t for t, r in existing.items() if r[1] is None and t not in live_eff and t not in retired]
     for t in stale:
         cur.execute("DELETE FROM imp_membership WHERE ticker=? AND valid_to IS NULL", (t,))
         stats["stale_deleted"] += 1

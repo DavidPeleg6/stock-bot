@@ -4793,5 +4793,995 @@
       ],
       "score": 0.7565
     }
+  },
+  {
+    "ticker": "EOG",
+    "counterparty": "BP",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "50/50 offshore natural gas joint ventures in Trinidad and Tobago (Mento, first gas May 2025; Coconut, FID targeting 2027 startup), operated by EOG.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Trinidad and Tobago offshore gas development or Mento/Coconut JV production faces a delay or curtailment, then EOG and BP Trinidad gas volumes and upstream cash flows co-move negatively within the same quarter.",
+    "source": "BP press release on Mento first gas and Coconut JV (May 29, 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.782,
+      "excess_corr_3m": 0.836,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CVX",
+        "XOM"
+      ],
+      "score": 0.9691
+    }
+  },
+  {
+    "ticker": "KMI",
+    "counterparty": "CVX",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Kinder Morgan provides long-term take-or-pay natural gas pipeline transportation to Chevron, including 20-year shipper commitments on the Kinder Morgan Louisiana Pipeline (KMLP) from Sabine Pass LNG.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Chevron increases or curtails Gulf Coast LNG and Permian natural gas shipments on Kinder Morgan pipelines, then Kinder Morgan's natural gas transport volumes and fee-based cash flows respond within 1-2 quarters.",
+    "source": "Kinder Morgan Form 10-K SEC filing disclosing Chevron KMLP shipper commitments",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.54,
+      "excess_corr_3m": 0.716,
+      "lead_lag": {
+        "leader": "CVX",
+        "lag": 5,
+        "r": -0.1596
+      },
+      "shared_counterparties": [
+        "LNG",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.9479
+    }
+  },
+  {
+    "ticker": "MGNI",
+    "counterparty": "U",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Magnite (via its DV+ SSP) partners with Unity as an indirect mobile in-app supply and mediation bidding partner, connecting programmatic DSP demand to mobile app and gaming inventory.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Unity restricts third-party SSP access or changes mediation bidding rules for its mobile in-app inventory, then Magnite DV+ mobile in-app impression volume will decline within 1-2 quarters.",
+    "source": "Unity & Magnite DV+ Channel Partnerships documentation (unity.com / magnite.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.487,
+      "excess_corr_3m": 0.609,
+      "lead_lag": {
+        "leader": "U",
+        "lag": 2,
+        "r": 0.2121
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "NFLX"
+      ],
+      "score": 0.8945
+    }
+  },
+  {
+    "ticker": "CNXC",
+    "counterparty": "EXLS",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Concentrix explicitly names ExlService (EXL) in its Form 10-K as a competitor in business process services, data analytics, and digital operations.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If ExlService gains share in AI-enabled digital operations and analytics BPO contracts, then Concentrix will experience greater pricing pressure and slower growth in its digital BPS offerings within 2-4 quarters.",
+    "source": "Concentrix Corporation Form 10-K (Competition disclosures, sec.gov)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.427,
+      "excess_corr_3m": 0.712,
+      "lead_lag": {
+        "leader": "CNXC",
+        "lag": 3,
+        "r": -0.1486
+      },
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CRM",
+        "CTSH",
+        "G",
+        "GOOGL",
+        "INFY",
+        "MSFT",
+        "WIT"
+      ],
+      "score": 0.8841
+    }
+  },
+  {
+    "ticker": "HWM",
+    "counterparty": "CW",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both companies supply critical aerospace components (engine airfoils, fasteners, and forgings for HWM; flight control actuation, sensors, and electronics for CW) to shared primary commercial airframe customers Boeing and Airbus.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Boeing announces a 737 MAX production rate cut or FAA cap reduction, then both HWM and CW commercial aerospace order growth and stock returns will decline within 1 quarter.",
+    "source": "Howmet Aerospace FY2025 Form 10-K (2026-02-12) and Curtiss-Wright Form 10-K",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.611,
+      "excess_corr_3m": 0.67,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BA",
+        "EADSY",
+        "GD",
+        "HON",
+        "NOC",
+        "PCAR",
+        "RYCEY"
+      ],
+      "score": 0.8807
+    }
+  },
+  {
+    "ticker": "ADP",
+    "counterparty": "EXLS",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "ADP supplies cloud-based human capital management and payroll software (ADP iHCM) to ExlService Holdings for its UK payroll operations.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If EXL replaces ADP iHCM with a competing global HCM platform during an enterprise IT consolidation, then ADP's UK enterprise seat count from EXL will decline within 2 quarters.",
+    "source": "ADP Customer Case Study: ADP iHCM simplifies payroll for EXL in the UK (adp.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.64,
+      "excess_corr_3m": 0.629,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CTSH"
+      ],
+      "score": 0.8741
+    }
+  },
+  {
+    "ticker": "RTX",
+    "counterparty": "CW",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "RTX (via Raytheon) procures rugged MOSA-based processing/networking modules and defense electronic subassemblies from Curtiss-Wright for programs such as the USAF AC/MC-130J NextGen SMP and Patriot systems.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If the U.S. Air Force delays or cancels AC/MC-130J NextGen SMP upgrades at Raytheon, then Curtiss-Wright Defense Solutions backlog and shipments will underperform expectations within 2 quarters.",
+    "source": "Curtiss-Wright Press Release (2021-09-27, shipments through 2032) and GovTribe Raytheon subaward records",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.547,
+      "excess_corr_3m": 0.539,
+      "lead_lag": {
+        "leader": "RTX",
+        "lag": 5,
+        "r": 0.1429
+      },
+      "shared_counterparties": [
+        "BA",
+        "EADSY",
+        "GD",
+        "HII",
+        "HON",
+        "LDOS",
+        "LHX",
+        "NOC",
+        "RYCEY"
+      ],
+      "score": 0.8543
+    }
+  },
+  {
+    "ticker": "LNG",
+    "counterparty": "BP",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both compete in global liquefied natural gas (LNG) supply and marketing to European and Asian buyers, including separate multi-year LNG supply agreements signed with Turkiye's BOTAS in September 2025.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If BP expands its global LNG liquefaction and portfolio offtake volumes faster than demand growth, then Cheniere's uncontracted spot and short-term LNG marketing margins will compress within 2-4 quarters.",
+    "source": "Cheniere Energy Form 10-K & Rigzone (BOTAS LNG agreements, Sep 2025)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.529,
+      "excess_corr_3m": 0.688,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BKR",
+        "CVX",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8482
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "EXLS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "EXL is an official Adobe Solution Partner (Silver tier) providing data analytics, cloud, and implementation services on Adobe Experience Platform.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise adoption of Adobe Experience Platform accelerates, then EXL's digital marketing and customer-analytics implementation bookings will grow within 2 quarters.",
+    "source": "Adobe Solution Partner Directory (https://solutionpartners.adobe.com/partner-directory/overview/EXL.html)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.559,
+      "excess_corr_3m": 0.501,
+      "lead_lag": {
+        "leader": "ADBE",
+        "lag": 1,
+        "r": 0.1551
+      },
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CRM",
+        "G",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "NVDA",
+        "PATH",
+        "SNOW"
+      ],
+      "score": 0.8477
+    }
+  },
+  {
+    "ticker": "DXC",
+    "counterparty": "EXLS",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both compete for enterprise outsourcing and insurance and financial-services digital operations and BPO contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If large insurers consolidate IT infrastructure and BPO vendors toward broad IT outsourcers like DXC, then EXL's insurance digital operations win rates will decline within 2-4 quarters.",
+    "source": "ExlService Holdings Form 10-K & DXC Technology Form 10-K business disclosures",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.553,
+      "excess_corr_3m": 0.643,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CGEMY",
+        "CTSH",
+        "G",
+        "NOW",
+        "WIT"
+      ],
+      "score": 0.8377
+    }
+  },
+  {
+    "ticker": "APPN",
+    "counterparty": "EXLS",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "EXL is an accredited Appian implementation partner that builds and deploys Appian low-code workflow and hyperautomation solutions (such as Connected Underwriting) for insurance and financial services clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Appian enterprise license deployments in insurance and financial services accelerate by more than 15% YoY, then EXL's digital operations and Appian-practice consulting bookings will rise within 1 to 2 quarters.",
+    "source": "Appian Partner Ecosystem & EXL Appian Alliance disclosures (appian.com, exlservice.com, accessed 2026-12-23)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.487,
+      "excess_corr_3m": 0.557,
+      "lead_lag": {
+        "leader": "APPN",
+        "lag": 1,
+        "r": 0.1432
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "CTSH",
+        "G",
+        "MSFT",
+        "NOW",
+        "PATH",
+        "SNOW"
+      ],
+      "score": 0.8336
+    }
+  },
+  {
+    "ticker": "TDY",
+    "counterparty": "LHX",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Teledyne (via Teledyne FLIR Defense) and L3Harris directly compete in military electro-optical/infrared (EO/IR) sensors, thermal imaging, and unmanned surveillance systems, while Teledyne Defense Electronics also acts as an electronic component subcontractor to L3Harris.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If L3Harris captures major DoD EO/IR sensor IDIQ awards (such as U.S. Army Counter-UAS WESCAM contracts), then Teledyne FLIR Defense's addressable DoD EO/IR order share will face headwinds within 1 to 2 quarters.",
+    "source": "L3Harris U.S. Army $500M WESCAM MX-Series IDIQ & Teledyne FLIR Defense contract announcements (l3harris.com, flir.com, Dec 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.454,
+      "excess_corr_3m": 0.724,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BA",
+        "BAESY",
+        "CW",
+        "GD"
+      ],
+      "score": 0.829
+    }
+  },
+  {
+    "ticker": "BKR",
+    "counterparty": "CVX",
+    "direction": "supplies_to",
+    "type": "equipment",
+    "what": "Baker Hughes supplies Aptara subsea production systems (subsea trees, wellheads, and controls) and subsea compression equipment to Chevron under a 20-year Chevron Australia framework agreement and offshore gas projects.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Chevron sanctions or delays major offshore natural gas final investment decisions in Australia or globally, then Baker Hughes' subsea equipment order intake will adjust within 1 to 2 quarters.",
+    "source": "Baker Hughes & Chevron Australia 20-year subsea framework agreement announcement (bakerhughes.com, Dec 2023; active 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.45,
+      "excess_corr_3m": 0.573,
+      "lead_lag": {
+        "leader": "CVX",
+        "lag": 1,
+        "r": 0.1537
+      },
+      "shared_counterparties": [
+        "BP",
+        "CAT",
+        "GEV",
+        "HAL",
+        "LNG",
+        "MSFT",
+        "SHEL",
+        "SLB",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8284
+    }
+  },
+  {
+    "ticker": "EOG",
+    "counterparty": "LNG",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "EOG Resources supplies natural gas feedstock to Cheniere Energy under amended 15-year Gas Supply and Integrated Production Marketing agreements totaling 720,000 MMBtu/day for Corpus Christi Stage III.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Cheniere's Corpus Christi Stage III liquefaction trains experience an unplanned outage or force majeure, then EOG's realized Gulf Coast natural gas realizations and JKM-linked marketing volumes will decline within 1 quarter.",
+    "source": "Cheniere Energy Press Release (2022-02-24) and EOG Resources / Cheniere Energy FY2025 Form 10-K filings (2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.587,
+      "excess_corr_3m": 0.748,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CVX",
+        "XOM"
+      ],
+      "score": 0.8276
+    }
+  },
+  {
+    "ticker": "LNG",
+    "counterparty": "SHEL",
+    "direction": "supplies_to",
+    "type": "customer",
+    "what": "Cheniere Energy's Sabine Pass Liquefaction subsidiary supplies LNG to Shell under a long-term 20-year Free-on-Board Sale and Purchase Agreement for approximately 3.5 mtpa.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Shell exercises cargo cancellation or diversion rights during a sharp narrowing of US-to-Europe/Asia LNG arbitrage spreads, then Cheniere's variable LNG marketing margins and lifting volumes will compress within 1 quarter.",
+    "source": "Cheniere Energy Form 10-K filings and RBN Energy / Cheniere corporate disclosures",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.482,
+      "excess_corr_3m": 0.69,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BKR",
+        "CVX",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8257
+    }
+  },
+  {
+    "ticker": "MAS",
+    "counterparty": "SWK",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Masco and Stanley Black & Decker sell materially to The Home Depot, which accounted for ~38% of Masco's 2025 net sales and ~15% of Stanley Black & Decker's 2025 net sales (with Lowe's representing an additional ~12% for SWK).",
+    "revenue_exposure": "38% (MAS to HD) / 15% (SWK to HD), 12% (SWK to LOW)",
+    "strength": "strong",
+    "hypothesis": "If The Home Depot announces an inventory destocking cycle or cuts DIY/pro home-improvement comparable-store sales guidance, then both Masco and Stanley Black & Decker will report organic revenue deceleration within 1-2 quarters.",
+    "source": "Masco Corporation FY2025 Form 10-K and Stanley Black & Decker FY2025 Form 10-K (2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.589,
+      "excess_corr_3m": 0.576,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "FERG",
+        "HD",
+        "LOW",
+        "WMT"
+      ],
+      "score": 0.8223
+    }
+  },
+  {
+    "ticker": "PBR",
+    "counterparty": "BP",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "Petrobras and BP are 50/50 joint venture partners in Brazil's pre-salt Alto de Cabo Frio Central block (Campos Basin) and Barreirinhas Basin blocks, and held farm-in talks in 2025-2026 for BP's Bumerangue discovery (Santos Basin) alongside a low-carbon/renewables MoU.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If appraisal drilling at Alto de Cabo Frio Central or Bumerangue confirms commercial pre-salt development viability and triggers a joint FID, then both Petrobras and BP will commit multi-year Brazil offshore capex within 2-4 quarters.",
+    "source": "BP and Petrobras disclosures, BNAmericas, and Oil & Gas Middle East (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.625,
+      "excess_corr_3m": 0.514,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CVX",
+        "HAL",
+        "SHEL",
+        "SLB"
+      ],
+      "score": 0.8094
+    }
+  },
+  {
+    "ticker": "KMI",
+    "counterparty": "BP",
+    "direction": "supplies_to",
+    "type": "customer",
+    "what": "Kinder Morgan provides natural gas gathering (KinderHawk) and interstate pipeline transportation (El Paso Natural Gas) to BP Energy Company and BPX Energy, and exited its 25% stake in their Eagle Ford gathering JV to BPX Energy for $396M on Dec 31, 2025.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If BPX Energy curtails Haynesville or Permian natural gas production volumes, then KMI's regional gathering and EPNG pipeline throughput volumes will decline within 1-2 quarters.",
+    "source": "Kinder Morgan, Inc. FY2025 Form 10-K (filed Feb 13, 2026) and FERC EPNG negotiated-rate filings",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.427,
+      "excess_corr_3m": 0.721,
+      "lead_lag": {
+        "leader": "BP",
+        "lag": 5,
+        "r": -0.1498
+      },
+      "shared_counterparties": [
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8089
+    }
+  },
+  {
+    "ticker": "DOW",
+    "counterparty": "CVX",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Dow competes directly in U.S. Gulf Coast ethylene and polyethylene production against Chevron's 50% equity-method joint venture, Chevron Phillips Chemical (CPChem).",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If CPChem's Golden Triangle Polymers facility ramps commercial polyethylene output in 2026-2027, then U.S. Gulf Coast polyethylene margins and Dow's Packaging & Specialty Plastics segment margins will compress within 1-2 quarters.",
+    "source": "Chevron Corporation and Dow Inc. 2025-2026 disclosures and Argus Media / S&P Global petrochemical reports",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.568,
+      "excess_corr_3m": 0.554,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "HAL",
+        "MSFT",
+        "XOM"
+      ],
+      "score": 0.8011
+    }
+  },
+  {
+    "ticker": "RNG",
+    "counterparty": "FRSH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "RingCentral and Freshworks maintain certified Freshworks Marketplace telephony/CTI integrations (Freshdesk, Freshchat, Freshservice), and RingCentral is a documented Freshservice ITSM customer.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Freshworks deprecates or restricts third-party CTI integrations in favor of native voice features, then joint RingCentral-Freshdesk enterprise seat expansion will slow within 2 quarters.",
+    "source": "Freshworks Marketplace documentation and Freshworks RingCentral customer case study (freshworks.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.547,
+      "excess_corr_3m": 0.566,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "FIVN",
+        "MSFT"
+      ],
+      "score": 0.7964
+    }
+  },
+  {
+    "ticker": "BOX",
+    "counterparty": "RNG",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box and RingCentral maintain native integrations (Box for RingCentral and RingCentral Archiver) connecting cloud content management with UCaaS messaging and FINRA/HIPAA compliance archiving.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If RingCentral accelerates enterprise adoption of RingCentral Archiver for regulated-industry communications compliance, then Box's regulated-sector seat expansion and net retention will improve within 2-4 quarters.",
+    "source": "RingCentral Integration Documentation: Box for RingCentral and RingCentral Archiver (2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.532,
+      "excess_corr_3m": 0.574,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "CSCO",
+        "MSFT"
+      ],
+      "score": 0.7929
+    }
+  },
+  {
+    "ticker": "EPAM",
+    "counterparty": "EXLS",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both compete in enterprise digital transformation, data analytics, and generative/agentic AI consulting and global delivery services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise IT spending shifts toward multi-vendor AI and data-analytics modernization or offshore engineering wage inflation accelerates, then EPAM and EXL will experience correlated bookings growth and margin pressure within 1-2 quarters.",
+    "source": "ExlService Holdings Form 10-K (February 2026) and EPAM Systems Form 10-K (early 2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.573,
+      "excess_corr_3m": 0.506,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CTSH",
+        "G",
+        "GOOGL",
+        "INFY",
+        "MSFT",
+        "WIT"
+      ],
+      "score": 0.7795
+    }
+  },
+  {
+    "ticker": "XOM",
+    "counterparty": "PBR",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "ExxonMobil and Petrobras are 50:50 exploration consortium partners in multiple Foz do Amazonas basin blocks (including FZA-M-477) in Brazil's Equatorial Margin and restructured their Campos Basin block C-M-789 JV in December 2026.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If IBAMA delays or denies drilling permits for the Foz do Amazonas joint-venture blocks, then both XOM and PBR will defer Equatorial Margin capex and exploration upside within 2 quarters.",
+    "source": "OE Digital (June 2025 ANP 5th Permanent Concession Offer Cycle) and CADE approval / ChemNet (December 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.552,
+      "excess_corr_3m": 0.486,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CVX",
+        "HAL",
+        "SHEL",
+        "SLB"
+      ],
+      "score": 0.7589
+    }
+  },
+  {
+    "ticker": "IFNNY",
+    "counterparty": "ABBNY",
+    "direction": "shared_customer",
+    "type": "power",
+    "what": "Both Infineon (GaN/SiC intermediate bus converters and protection components) and ABB (medium-voltage switchgear, UPS, and solid-state breakers) are formal 2025-2026 ecosystem partners supplying NVIDIA's 800 VDC AI data center power architecture.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA accelerates or delays its 800 VDC MGX/DSX AI data center rack rollout, then Infineon AI power semiconductor orders and ABB data center electrification orders will co-move within 1-2 quarters.",
+    "source": "Infineon Press Releases (May 20, 2025 and October 2026) and ABB Press Releases (October 13, 2025 and June 1, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.407,
+      "excess_corr_3m": 0.628,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ETN",
+        "NVDA",
+        "VWAGY"
+      ],
+      "score": 0.7574
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "CTSH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Adobe and Cognizant expanded their global strategic collaboration in January 2026 to scale enterprise GenAI content supply chains integrating Adobe Firefly Services, Custom Models, and Experience Cloud with Cognizant's AI Builder and managed services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of Adobe Firefly Services and Experience Cloud GenAI workflows accelerates, then Cognizant's Adobe-practice consulting bookings and Adobe's enterprise Experience Cloud ARR will co-move upward within 2 quarters.",
+    "source": "Cognizant / PR Newswire Press Release (January 30, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.551,
+      "excess_corr_3m": 0.482,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "CRM",
+        "G",
+        "GLOB",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "NVDA",
+        "ORCL",
+        "OTEX",
+        "PATH",
+        "PEGA",
+        "SAP",
+        "WDAY"
+      ],
+      "score": 0.7569
+    }
+  },
+  {
+    "ticker": "NTSK",
+    "counterparty": "RPD",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Official cybersecurity technology partnership integrating Netskope Cloud Exchange and cloud security telemetry with Rapid7 InsightIDR SIEM, Surface Command, and Cyber GRC.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Netskope or Rapid7 deprecates their native Cloud Exchange and InsightIDR log-streaming integration, joint enterprise SIEM/SSE win rates and renewal retention will weaken within two quarters.",
+    "source": "Netskope Technology Partners (https://www.netskope.com/partners/technology-partners) & Netskope Cloud Exchange Launch Announcement (Nov 2021, https://www.netskope.com/company/newsroom/netskope-announces-cloud-exchange-helping-teams-achieve-better-and-more-efficient-cloud-security)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.532,
+      "excess_corr_3m": 0.496,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CHKP",
+        "CRWD",
+        "FTNT",
+        "PANW",
+        "QLYS",
+        "S",
+        "TENB",
+        "ZS"
+      ],
+      "score": 0.754
+    }
+  },
+  {
+    "ticker": "HUBS",
+    "counterparty": "RNG",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "RingCentral embeds its UCaaS (RingEX), contact center (RingCX), and AI Receptionist (AIR) natively into HubSpot CRM for automated call logging and lead capture.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If HubSpot deprecates third-party telephony embeds or launches a bundled native AI voice agent, then RingCentral's SMB and mid-market net new ARR additions will decelerate within 2 quarters.",
+    "source": "RingCentral AI Receptionist & RingCX HubSpot integration announcements (January 2026, ringcentral.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.518,
+      "excess_corr_3m": 0.51,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "MSFT",
+        "NICE"
+      ],
+      "score": 0.7537
+    }
+  },
+  {
+    "ticker": "WDAY",
+    "counterparty": "FDS",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "Workday supplies enterprise cloud software (Workday HCM/recruiting and Workday Financial Management) to FactSet Research Systems for internal HR and finance operations.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If FactSet migrates off Workday Financial Management and HCM to a competing ERP suite, then Workday's financial-services seat footprint at FactSet will contract within 4 quarters.",
+    "source": "FactSet Workday career portal (factset.wd108.myworkdayjobs.com) and FactSet Workday Financial Management technical role postings (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.629,
+      "excess_corr_3m": 0.397,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "SCHW"
+      ],
+      "score": 0.753
+    }
+  },
+  {
+    "ticker": "GLW",
+    "counterparty": "TSEM",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both Corning (multiyear optical fiber and CPO connectivity supply agreement) and Tower Semiconductor (strategic collaboration for 1.6T silicon photonics optical modules) supply optical-networking infrastructure to NVIDIA.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA delays or scales back 1.6T and co-packaged optics deployments for Spectrum-X/Quantum-X clusters, then both Corning's Optical Communications and Tower Semiconductor's silicon photonics revenue growth will decelerate within 2 quarters.",
+    "source": "Tower Semiconductor-NVIDIA silicon photonics announcement (February 2026, towersemi.com) and Corning-NVIDIA optical connectivity partnership reports (2025-2026, corning.com / sdxcentral.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.453,
+      "excess_corr_3m": 0.573,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AVGO",
+        "COHR",
+        "INTC",
+        "LITE",
+        "NVDA",
+        "TSM"
+      ],
+      "score": 0.753
+    }
+  },
+  {
+    "ticker": "TDY",
+    "counterparty": "LMT",
+    "direction": "supplies_to",
+    "type": "equipment",
+    "what": "Teledyne Technologies (via Teledyne Brown Engineering) supplies mechanical ground support and booster handling equipment to Lockheed Martin for the Next Generation Interceptor (NGI) program, alongside F-35 microelectronics.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Lockheed Martin's Next Generation Interceptor (NGI) or F-35 production schedule slips following Critical Design Review, then Teledyne's defense backlog growth will slow within 2 quarters.",
+    "source": "Teledyne Brown Engineering NGI subcontract announcement (November 2026, tbe.com) and Teledyne F-35 component disclosures (teledyne.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.424,
+      "excess_corr_3m": 0.598,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BA",
+        "BAESY",
+        "GD"
+      ],
+      "score": 0.7513
+    }
+  },
+  {
+    "ticker": "NTSK",
+    "counterparty": "SAIC",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "SAIC integrates, deploys, and provides operations and maintenance (O&M) for Netskope SASE and Zero Trust security solutions across U.S. federal civilian agencies such as the Office of the Comptroller of the Currency.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If U.S. federal civilian Zero Trust IT spending decelerates by more than 10% YoY, then both Netskope federal ARR and SAIC civilian cybersecurity contract awards will slow within two quarters.",
+    "source": "HigherGov federal contract records (OCC Netskope O&M award to SAIC) and Netskope federal Zero Trust/USPTO announcements",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.339,
+      "excess_corr_3m": 0.683,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CSCO",
+        "GOOGL",
+        "HPE",
+        "MSFT",
+        "NOW"
+      ],
+      "score": 0.7512
+    }
+  },
+  {
+    "ticker": "ADSK",
+    "counterparty": "BOX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box is an official Autodesk AECO Technology Partner with native integrations in Autodesk Construction Cloud (ACC Connect and Box Partner Cards) to synchronize project documents and BIM files.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Autodesk Construction Cloud enterprise seat growth slows by more than 5% YoY, then Box's net new AECO vertical enterprise expansions will decelerate within two quarters.",
+    "source": "Autodesk AECO Technology Partner Program and Box Integration Documentation (autodesk.com, box.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.614,
+      "excess_corr_3m": 0.408,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "AMZN",
+        "ORCL"
+      ],
+      "score": 0.7508
+    }
+  },
+  {
+    "ticker": "NOW",
+    "counterparty": "FTNT",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "ServiceNow and Fortinet maintain native bi-directional integrations across Service Graph Connectors (CMDB/TSOM), FortiSOAR, and ServiceNow Security Operations and Vulnerability Response.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise SecOps and ITOM consolidation onto ServiceNow accelerates, then attach rates for joint Fortinet Service Graph Connector and FortiCNAPP deployments will increase within two quarters.",
+    "source": "ServiceNow Service Graph Connector for Fortinet and Fortinet FortiSOAR/FortiCNAPP Documentation (servicenow.com, fortinet.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.504,
+      "excess_corr_3m": 0.517,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "AVGO",
+        "CRWD",
+        "CSCO",
+        "DELL",
+        "EXTR",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NTSK",
+        "NVDA",
+        "ORCL",
+        "PANW"
+      ],
+      "score": 0.7506
+    }
+  },
+  {
+    "ticker": "CGEMY",
+    "counterparty": "PUBGY",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Capgemini and Publicis Groupe (via Publicis Sapient) compete directly for enterprise digital business transformation, AI modernization, and customer-experience consulting contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Capgemini gains share in large enterprise digital transformation RFPs, then Publicis Sapient's organic revenue growth will lag Capgemini's digital services segment within two quarters.",
+    "source": "Publicis Groupe 2025 Universal Registration Document (filed with the AMF April 30, 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.487,
+      "excess_corr_3m": 0.532,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "GOOGL",
+        "MCD",
+        "MSFT"
+      ],
+      "score": 0.7493
+    }
+  },
+  {
+    "ticker": "BIDU",
+    "counterparty": "JD",
+    "direction": "shared_input",
+    "type": "components",
+    "what": "Both Baidu (Apollo Go 6th-generation robotaxis) and JD.com (JD Logistics 6th-generation Lone Wolf autonomous delivery vehicles and robotics) rely on Hesai Technology (HSAI) for 3D LiDAR perception sensors.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Hesai Technology (HSAI) experiences a LiDAR production disruption or export restriction, then both Baidu Apollo Go and JD Logistics autonomous fleet deployment targets will be delayed within 1 to 2 quarters.",
+    "source": "Gasgoo (September 2026) on Hesai-JD.com physical AI partnership; Hesai Technology / Nasdaq disclosures on exclusive long-range LiDAR supply to Baidu Apollo Go",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-23",
+    "evidence": {
+      "excess_corr_1y": 0.453,
+      "excess_corr_3m": 0.566,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BABA",
+        "GDS",
+        "HSAI",
+        "TCEHY"
+      ],
+      "score": 0.7493
+    }
   }
 ]

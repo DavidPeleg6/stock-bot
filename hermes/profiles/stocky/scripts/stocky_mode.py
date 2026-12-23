@@ -323,6 +323,11 @@ def auto_check(force: bool = False) -> list[str]:
             FLAG.write_text(json.dumps(flag, indent=1), encoding="utf-8")
             _log({"event": "narrowed", "claude_lanes": ov["claude_lanes"], "signals": sig})
             return []
+        if ov:   # at the narrowest width this is the plan's own limit (e.g. the 5-hour window): stay in boost and wait it out
+            flag["since_epoch"] = time.time()
+            FLAG.write_text(json.dumps(flag, indent=1), encoding="utf-8")
+            _log({"event": "held_at_min", "signals": sig})
+            return []
         set_mode("normal", set_by="auto", reason="usage limit: " + "; ".join(sig))
     return sig
 
