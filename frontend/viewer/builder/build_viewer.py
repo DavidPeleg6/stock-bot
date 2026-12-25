@@ -623,6 +623,30 @@ try:
 except Exception as _e:
     print("importer pre-render FAILED (non-fatal):", _e)
 
+# 2026-12-24 (Claude, Stocky S-20261224-2): a partial import must not be silent. imp_manifest.json remembers every imp_
+# object ever built; if one is missing, re-run the importer once, then exit 3 after the page is written.
+# (If a surface is removed on purpose, delete imp_manifest.json.)
+_IMP_MISSING = []
+try:
+    import sqlite3 as _sq
+    _mf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "imp_manifest.json")
+    def _imp_names():
+        c = _sq.connect(db_path)
+        try:
+            return {r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE name LIKE 'imp\\_%' ESCAPE '\\' AND type IN ('table','view')")}
+        finally:
+            c.close()
+    _want = set(json.load(open(_mf, encoding="utf-8"))) if os.path.exists(_mf) else set()
+    if _want - _imp_names():
+        _sp.run([_sy.executable, _imp, "--db", db_path], capture_output=True, text=True, timeout=900)
+    _have = _imp_names()
+    _IMP_MISSING = sorted(_want - _have)
+    json.dump(sorted(_want | _have), open(_mf, "w", encoding="utf-8"), indent=0)
+    if _IMP_MISSING:
+        print("!!! IMPORT INCOMPLETE, missing:", ", ".join(_IMP_MISSING))
+except Exception as _e:
+    print("!!! import check failed:", _e)
+
 dived = sum(1 for t in tickers if info[t]["sections"] > 0)
 DATA = {
     "generated": now,
@@ -1688,3 +1712,5 @@ print("coverage dived:", dived, "/", len(tickers), "| tiers:", dict(tier_total))
 # DB-DEPTH: imp_* was refreshed and the two step-12 surfaces embedded just
 # before the render (see the block after con.close()), so no second importer
 # run is needed after the write. The importer is idempotent if someone calls it.
+if _IMP_MISSING:
+    raise SystemExit(3)

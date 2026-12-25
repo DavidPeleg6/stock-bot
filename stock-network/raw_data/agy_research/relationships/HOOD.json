@@ -1,0 +1,227 @@
+{
+  "ticker": "HOOD",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Robinhood relies primarily on Amazon Web Services (AWS) for cloud infrastructure to host and deliver its trading and financial platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged US-EAST-1 regional outage, then Robinhood will suffer platform service disruptions and elevated customer churn risk within 24 hours.",
+      "source": "Robinhood Markets, Inc. FY2025 Form 10-K (Risk Factors, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa operates the payment network for the Robinhood Gold Card, a Visa Signature credit card offering 3% cash back to Gold subscribers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa increases interchange or network assessment fees on premium Signature cards, then Robinhood will face margin compression on Gold Card rewards within 2 quarters.",
+      "source": "Robinhood Gold Card Product & Program Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard operates the payment network for the Robinhood Cash Card debit card issued via Sutton Bank.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mastercard debit interchange rates decline due to regulatory caps, then Robinhood's card-based transaction revenue per active cash user will decline within 2 quarters.",
+      "source": "Robinhood Cash Card Terms & Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CCB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Coastal Financial's Coastal Community Bank (CCBX) serves as the issuing bank for the Robinhood Gold Card and core BaaS partner for Robinhood Banking.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Coastal Community Bank faces a federal banking enforcement action restricting CCBX partner growth, then Robinhood's credit card and banking account onboarding will slow within 1 quarter.",
+      "source": "Coastal Financial / Robinhood Banking & Gold Card Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIRT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Robinhood routes retail equity and options order flow to Virtu Americas, LLC in exchange for Payment for Order Flow (PFOF) and spread-based execution rebates.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SEC Rule 606 or market-structure reforms restrict off-exchange PFOF payments, then Robinhood's equity and options transaction-based revenue per trade will fall within 2 quarters.",
+      "source": "Robinhood Securities & Robinhood Financial SEC Rule 606 Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CME",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CME Group partnered with Robinhood Derivatives in January 2025 to offer retail futures trading across equity indices, crypto, FX, metals, and energy.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If retail futures contract volumes on CME micro-contracts rise 20% YoY, then Robinhood's derivatives transaction revenue will accelerate within 2 quarters.",
+      "source": "CME Group & Robinhood Press Release (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Goldman Sachs Bank USA participates as an FDIC-insured program bank in Robinhood's Cash Sweep and High-Yield Cash programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs lowers the deposit rate paid on swept brokerage balances following Fed rate cuts, then Robinhood's net interest revenue spread will compress within 1 quarter.",
+      "source": "Robinhood Cash Sweep Program Bank List Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citibank, N.A. serves as an FDIC-insured program bank in Robinhood's Cash Sweep network holding uninvested customer brokerage cash.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citibank reduces its allocation capacity for third-party broker-dealer sweep deposits, then Robinhood will need to reallocate cash balances to other program banks within 1 quarter.",
+      "source": "Robinhood Cash Sweep Program Bank List Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple distributes Robinhood's iOS mobile application via the App Store, which is Robinhood's primary user acquisition and trading channel.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Apple imposes new App Store review delays or platform fees on financial/crypto features, then Robinhood's mobile user growth and feature rollouts will slow within 1 quarter.",
+      "source": "Robinhood Markets, Inc. FY2025 Form 10-K (Risk Factors, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Google distributes Robinhood's Android mobile application via Google Play, serving as a primary mobile distribution channel alongside iOS.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Play alters financial-app compliance policies or experience disruptions, then Robinhood's Android user acquisition will decline within 1 quarter.",
+      "source": "Robinhood Markets, Inc. FY2025 Form 10-K (Risk Factors, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Nasdaq serves as the listing exchange for HOOD stock, a major options/equities market data venue, and an ecosystem partner for retail index products.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nasdaq increases proprietary market data or index-options licensing fees, then Robinhood's brokerage and market-data operating expenses will increase within 2 quarters.",
+      "source": "Robinhood HOOD Summit & Nasdaq Market Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "S&P Global added HOOD to the S&P 500 Index in September 2025 and licenses S&P benchmark indices underlying ETFs, options, and futures traded on Robinhood.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If trading volume in S&P 500 index options and futures falls 15% sequentially, then Robinhood's options and futures transaction revenues will decline within 1 quarter.",
+      "source": "S&P Dow Jones Indices Press Release (September 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRCL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Circle issues USDC, a primary USD-pegged stablecoin used for spot crypto liquidity, rewards, and settlement across Robinhood Crypto and Bitstamp.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If federal stablecoin legislation restricts yield or reward programs on USDC holdings, then Robinhood's crypto user engagement and stablecoin balances will decline within 2 quarters.",
+      "source": "Robinhood & Bitstamp Crypto Liquidity / Stablecoin Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes directly with Robinhood in zero-commission retail equities, options, retirement accounts, and active trading via thinkorswim.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab matches Robinhood's IRA contribution match incentives, then Robinhood's net new retirement asset inflows will decelerate within 2 quarters.",
+      "source": "Brokerage Industry Competitive Coverage & 2025-2026 Earnings Comparisons",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coinbase competes directly with Robinhood in U.S. retail cryptocurrency trading and, following Robinhood's Bitstamp acquisition, in institutional crypto and perpetual futures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Coinbase cuts retail spot crypto trading fees on Coinbase One, then Robinhood's crypto transaction volume share will face downward pressure within 2 quarters.",
+      "source": "Robinhood & Coinbase 2025-2026 Earnings & Bitstamp Integration Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Interactive Brokers competes with Robinhood for active retail traders across equities, options, futures, margin lending, and prediction/event contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Interactive Brokers expands zero-commission retail marketing for event contracts and futures, then Robinhood's active trader net deposits will slow within 2 quarters.",
+      "source": "Brokerage Market Share & Prediction Markets Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block's Cash App competes with Robinhood as a mobile-first consumer financial super-app offering retail stock/Bitcoin trading, debit cards, and banking features.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cash App bundles higher-yield savings with zero-fee options trading, then Robinhood's younger retail user growth will moderate within 2 quarters.",
+      "source": "Fintech Super-App Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SOFI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SoFi Technologies competes with Robinhood for millennial and Gen-Z consumers across retail investing, high-yield cash accounts, and credit cards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SoFi expands active options and crypto trading capabilities inside its bank-chartered app, then Robinhood's Gold banking cross-sell conversion will face headwinds within 2 quarters.",
+      "source": "Fintech Super-App Competitive Coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley competes with Robinhood via E*TRADE in retail options and active trading, while Morgan Stanley banks also participate in Robinhood's cash sweep network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If E*TRADE lowers active options contract fees or introduces retail futures incentives, then Robinhood's options market share will experience pressure within 2 quarters.",
+      "source": "Robinhood Cash Sweep Program Bank List & Brokerage Competitive Reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Robinhood's FY2025 Form 10-K ($4,473M total net revenues) discloses that Citadel Securities, LLC (private) is its largest individual market-maker counterparty, accounting for approximately 13% of total net revenues, while combined market makers and exchanges represent roughly 50%-56% of total net revenues. Other notable private/non-tracked execution and prediction-market counterparties include Susquehanna International Group (joint venture partner on Rothera/MIAXdx), Wintermute Trading, B2C2 USA, and Kalshi.",
+  "key_risks": [
+    "Heavy concentration in transaction-based PFOF and crypto rebates (~50%-56% of total net revenues from market makers and exchanges, led by Citadel Securities at ~13%).",
+    "Regulatory and legislative risk to Payment for Order Flow (PFOF), CFTC event/prediction contracts, and stablecoin/crypto rules (e.g., CLARITY Act).",
+    "Operational dependence on Amazon Web Services (AWS) for cloud hosting and on Apple App Store / Google Play for mobile distribution.",
+    "Partner-bank and BaaS concentration risk with Coastal Community Bank (CCB) for Robinhood Gold Card issuance and Robinhood Banking infrastructure, alongside pending OCC approval for Robinhood National Trust Bank."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:25:48",
+    "seconds": 65
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "ticker": "BEP",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty_ticker": "BN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Brookfield Corporation is BEP's sponsor and controlling shareholder, holding an ~47% economic interest on a fully-exchanged basis and 100% of the Managing General Partner.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BN reduces its equity stake or alters capital allocation support for BEP, then BEP's cost of capital and M&A pace will deteriorate within 2 quarters.",
+      "source": "Brookfield Renewable Partners Form 20-F (FY2025, filed 2026) - https://bep.brookfield.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BAM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Brookfield Asset Management acts as Service Provider under the Master Services Agreement, providing executive management, M&A origination, and operational services for a base fee plus capitalization-linked fee.",
+      "revenue_exposure": "~1.6% of BEP FY2025 revenue (~$105M management service costs vs. $6,407M consolidated revenue, FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If BAM accelerates private infrastructure fundraising for clean energy transition funds, then BEP's co-investment deployment pipeline and fee-bearing asset base will expand within 4 quarters.",
+      "source": "Brookfield Renewable Partners Form 20-F (FY2025, filed 2026) - https://bep.brookfield.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BEP and BAM signed a landmark global renewable energy framework agreement to deliver over 10.5 GW of new wind, solar, and zero-carbon capacity to Microsoft between 2026 and 2030 across the U.S. and Europe.",
+      "revenue_exposure": "unknown (multi-year framework valued at >$10B total capex; ramp begins 2026-2030)",
+      "strength": "critical",
+      "hypothesis": "If MSFT slows AI data center capacity additions in North America or Europe, then BEP's 2026-2030 contracted development commissioning under the 10.5 GW framework will be delayed within 2-4 quarters.",
+      "source": "Brookfield Renewable Form 20-F (FY2025) & Brookfield/Microsoft Framework Announcement (May 2024) - https://bep.brookfield.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BEP signed a Hydro Framework Agreement in July 2025 to deliver up to 3,000 MW of U.S. hydroelectric capacity to Google by 2032, anchored by initial 20-year PPAs for 670 MW in Pennsylvania worth over $3B.",
+      "revenue_exposure": "unknown (~$3B+ total contract value over 20 years for initial 670 MW; ~2.3% annualized against BEP FY2025 revenue of $6,407M)",
+      "strength": "strong",
+      "hypothesis": "If GOOGL expands PJM data center load requirements faster than grid interconnection timelines, then BEP will execute additional hydro PPAs under the remaining 2,330 MW HFA tranche within 4 quarters.",
+      "source": "Brookfield Renewable Form 20-F (FY2025) & Hydro Framework Agreement Press Release (July 2025) - https://bep.brookfield.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BEP supplies clean electricity to Amazon under a 601.6 MW multi-continent PPA package spanning North America, Europe, and India, paired with AWS cloud migration collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN increases 24/7 carbon-free energy procurement targets for AWS regions in Europe or North America, then BEP's contracted development backlog with AMZN will expand within 4 quarters.",
+      "source": "Brookfield Renewable / Amazon PPA disclosures & RenewablesNow - https://renewablesnow.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CCJ",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "BEP (via Brookfield consortium, 51%) and Cameco (49%) jointly own Westinghouse Electric Company, which entered an $80B U.S. government strategic partnership in October 2025 to deploy AP1000 and AP300 nuclear reactors.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. federal permitting or DOE loan commitments for AP1000 builds accelerate under the $80B framework, then BEP's equity-accounted FFO from Westinghouse will increase materially within 4-8 quarters.",
+      "source": "Brookfield Renewable Form 20-F (FY2025) & Westinghouse/Cameco $80B U.S. Government Partnership (October 2025) - https://www.westinghousenuclear.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TSLA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "BEP's wholly owned subsidiary Neoen procures utility-scale Tesla Megapack 2XL battery energy storage systems for major grid-scale projects in Australia, including Collie Battery (560 MW) and Western Downs Stage 2 (140 units).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TSLA faces Megapack manufacturing bottlenecks or tariff-driven cost increases, then Neoen/BEP's 2026-2027 battery storage commissioning schedules and capex per MWh will slip within 2-3 quarters.",
+      "source": "Neoen / Western Downs Green Power Hub & Collie Battery project disclosures (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NEE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NextEra Energy Resources competes directly with BEP for U.S. utility-scale wind, solar, and battery storage development sites, grid interconnections, and hyperscaler corporate PPAs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NEE wins a disproportionate share of PJM or ERCOT hyperscaler RFPs via bundled utility-scale solar+storage, then BEP's U.S. development IRR spreads will compress within 2-4 quarters.",
+      "source": "Brookfield Renewable Q3 2026 Earnings Release (Nov 4, 2026) & peer benchmarking",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CEG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Constellation Energy competes with BEP's hydro and Westinghouse nuclear platforms to supply 24/7 carbon-free baseload power to AI data centers in PJM and U.S. deregulated markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CEG secures additional nuclear restart or co-location PPAs with hyperscalers at premium PJM prices, then BEP's merchant and re-contracted hydro pricing benchmarks in PJM will rise within 2-4 quarters.",
+      "source": "Brookfield Renewable 2025-2026 earnings commentary & industry peer comparisons",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Vistra Corp. competes with BEP in U.S. competitive power markets for data center baseload contracts and utility-scale battery energy storage deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If VST expands co-located nuclear and gas-backed data center power agreements in ERCOT/PJM, then BEP will face heightened competition for behind-the-meter hyperscaler load within 3-4 quarters.",
+      "source": "U.S. IPP peer benchmarking (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BEPC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Brookfield Renewable Corporation (expansion candidate) is BEP's paired corporate vehicle in which BEP holds a 75% voting interest; BEPC reimburses BEP for its proportionate share of Master Services Agreement fees.",
+      "revenue_exposure": "unknown (proportionate fee sharing based on relative market cap, FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If BEPC's share price trades at a sustained premium or discount to BEP LP units, then Brookfield's equity issuance and capital recycling will shift toward the higher-valued vehicle within 1-2 quarters.",
+      "source": "Brookfield Renewable Form 20-F (FY2025, filed 2026) - https://bep.brookfield.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AES",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The AES Corporation (expansion candidate) competes globally with BEP in contracting utility-scale wind, solar, and battery storage PPAs with multinational corporate and data center off-takers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AES accelerates asset sales or slows greenfield storage bids to deleverage, then BEP will gain market share in U.S. and Latin American corporate PPAs within 2-4 quarters.",
+      "source": "Global renewable IPP peer benchmarking (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "IBDRY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Iberdrola (expansion candidate) competes directly with BEP across Europe, the U.S. (Avangrid), and Brazil in hydroelectric, onshore/offshore wind, and corporate clean energy contracting.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBDRY shifts capex further toward regulated transmission grids over merchant/PPA renewables in Europe and the U.S., then BEP's bid-win rate on European corporate PPAs will improve within 3-4 quarters.",
+      "source": "Global clean energy peer benchmarking (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CWEN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Clearway Energy (expansion candidate) competes with BEP for U.S. contracted wind, solar, and battery storage asset acquisitions and corporate off-take agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CWEN's cost of capital improves relative to BEP, then acquisition multiples for operating U.S. wind and solar portfolios will rise within 2-4 quarters.",
+      "source": "North American renewable yieldco peer benchmarking (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per BEP's FY2025 Form 20-F ($6,407M total consolidated IFRS revenue), Brookfield Renewable does not disclose any single customer accounting for a material (>=10%) share of consolidated revenue; revenues are diversified across government entities, regulated utilities, state-owned enterprises, and investment-grade corporate/hyperscaler off-takers (led by multi-year frameworks with MSFT and GOOGL) with an average remaining PPA duration exceeding a decade and inflation-escalation clauses.",
+  "key_risks": [
+    "Interconnection queue delays, permitting bottlenecks, and curtailment in PJM, ERCOT, and European grids delaying commissioning of the 10.5 GW MSFT and 3,000 MW GOOGL frameworks.",
+    "Trade tariffs, Foreign Entity of Concern (FEOC) rules, and equipment supply-chain bottlenecks affecting solar modules, wind turbines, and Tesla Megapack BESS deliveries.",
+    "Execution, cost-overrun, and regulatory licensing risks on the $80B Westinghouse AP1000/AP300 U.S. nuclear buildout alongside Cameco.",
+    "Interest-rate sensitivity and private-market valuation shifts impacting BEP's asset recycling proceeds ($2.8B gross / ~$850M net in Q3 2026) and project-level debt refinancing."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:44:41",
+    "seconds": 60
+  }
+}

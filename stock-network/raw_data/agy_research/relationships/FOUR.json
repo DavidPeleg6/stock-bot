@@ -1,0 +1,238 @@
+{
+  "ticker": "FOUR",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty_ticker": "V",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Relies on Visa's card network rails, operating rules, and clearing/settlement infrastructure, paying assessment fees to route card transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa raises network assessment fees or alters routing rules and Shift4 cannot pass costs to merchants, then Shift4's gross margin less network fees will compress within 1-2 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Relies on Mastercard's card network rails, operating rules, and clearing/settlement infrastructure, paying assessment fees to route card transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard increases assessment fees or imposes new compliance fines on payment facilitators, then Shift4's network fee expenses will rise and net take rate will decline within 1-2 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AXP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Maintains card network acceptance and operating rule compliance with American Express to process Amex card volume across hospitality and retail merchants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Express changes merchant discount or network participation terms for hospitality acquirers, then Shift4's enterprise hotel/venue processing margins will shift within 2 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CFG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Citizens Bank, N.A. serves as Shift4's sponsor bank and lender under a Settlement Line Credit Agreement (up to $100M) that eliminates cash collateral requirements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Citizens Bank terminates or tightens Shift4's sponsorship or settlement line credit facility, then Shift4 will face higher restricted cash collateral requirements and disrupted card clearing within 1 quarter.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GPN",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Global Payments' TSYS subsidiary serves as a key third-party backend processor for Shift4 while Global Payments also competes in merchant acquiring.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TSYS experiences a major processing outage or raises backend processing fees to Shift4, then Shift4 will incur merchant remediation costs or processing margin compression within 1 quarter.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Shift4 in SMB/restaurant POS and merchant acquiring via Fiserv's Clover and First Data platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv accelerates Clover international and hospitality discounting, then Shift4's net new SkyTab merchant additions and net spreads will face pressure within 2-4 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27) & Payments Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TOST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary head-to-head competitor in U.S. restaurant POS and integrated payments, though Shift4 has diversified further into stadiums, hotels, and luxury retail.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Toast expands aggressively into enterprise hospitality and international restaurants, then Shift4's domestic restaurant SkyTab win rates will slow within 2-4 quarters.",
+      "source": "Shift4 Payments 2025 Investor Day & 2025-2026 earnings commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Shift4 in SMB restaurant and retail POS/integrated payments through Block's Square ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Square gains share among mid-market full-service restaurants, then Shift4's SMB hospitality payment volume growth will decelerate within 2-4 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K (filed 2026-02-27)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ADYEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Shift4's Unified Commerce platform in global enterprise omnichannel and cross-border payment processing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Adyen wins major luxury retail or global hospitality RFPs against Shift4's combined Global Blue offering, then Shift4's international unified commerce volume growth will fall below target within 2-4 quarters.",
+      "source": "Shift4 Payments FY2025 Form 10-K & 2025-2026 Unified Commerce commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shift4 is an Oracle Platinum Partner embedding its payment gateway, tokenization, and P2PE into Oracle Hospitality OPERA PMS, Simphony POS, and OPI.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle restricts third-party gateway certifications or favors its own Oracle Payment Cloud in OPERA/Simphony, then Shift4's hotel and enterprise hospitality onboarding will slow within 2-4 quarters.",
+      "source": "Shift4 Oracle Partner Network & hospitality integration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LYV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shift4 powers payment processing and food & beverage commerce transactions for Live Nation's House of Blues restaurant and music venues.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Live Nation experiences higher concert/venue attendance or expands Shift4's footprint beyond House of Blues, then Shift4's entertainment venue payment volume will rise within 1-2 quarters.",
+      "source": "Shift4 SEC filings & venue partner disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MAR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shift4 provides gift card and loyalty infrastructure to Marriott through its acquired Givex platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Marriott expands loyalty/gift card program volume or adopts broader Shift4 gateway services post-Givex integration, then Shift4's hospitality SaaS and cross-sell revenue will increase within 2-4 quarters.",
+      "source": "Seeking Alpha / Shift4 Givex acquisition commentary (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TKO",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shift4 handles retail and merchandise payment processing for TKO Group's UFC events via strategic integrations (including Fanatics).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UFC increases live event frequency or international merchandise sales, then Shift4's event-driven retail payment volume will grow within 1-2 quarters.",
+      "source": "Shift4 corporate disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shift4 natively integrates Apple Pay across its POS hardware, web components, and SDKs to enable tokenized contactless payments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple modifies NFC/Apple Pay fee or API terms for third-party payment gateways, then Shift4's contactless checkout adoption or gateway integration costs will shift within 2 quarters.",
+      "source": "Shift4 developer & POS platform documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shift4 natively integrates Google Pay across its POS hardware, web components, and SDKs for tokenized mobile and web checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Pay adoption accelerates across Shift4's Android SoftPOS and web merchants, then Shift4's omnichannel conversion and gateway volume will rise within 2 quarters.",
+      "source": "Shift4 developer & POS platform documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRCL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Shift4's December 2025 stablecoin settlement platform supports 24/7 merchant settlement in Circle's USDC and EURC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If cross-border merchants adopt Shift4's USDC/EURC 24/7 settlement at scale, then Shift4's cross-border merchant retention and settlement fee revenue will increase within 2-4 quarters.",
+      "source": "Shift4 press release: Global Stablecoin Settlement Platform (December 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COIN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Shift4's December 2025 stablecoin settlement platform supports merchant settlement on Base, Coinbase's Ethereum Layer 2 network.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If merchant stablecoin settlement volume on Base scales meaningfully, then Shift4 will reduce traditional banking settlement latency and working-capital friction within 4 quarters.",
+      "source": "Shift4 press release: Global Stablecoin Settlement Platform (December 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "MGM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shift4 processes payments for MGM-linked gaming/hospitality properties and BetMGM's online sports betting platform; MGM CFO Jonathan Halkyard serves on Shift4's board.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BetMGM online wagering volume or Las Vegas resort occupancy grows significantly, then Shift4's gaming and resort payment volume will increase within 1-2 quarters.",
+      "source": "Shift4 & MGM Resorts corporate disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CZR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shift4 provides payment infrastructure and processing for Caesars Entertainment hotel and casino properties.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Caesars Entertainment renovates or expands Las Vegas/regional resort properties using Shift4's unified commerce stack, then Shift4's hospitality volume will rise within 2-4 quarters.",
+      "source": "Shift4 hospitality & gaming disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "VYX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NCR Voyix competes with Shift4 in enterprise restaurant and hospitality POS software and integrated payment processing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NCR Voyix aggressively bundles legacy POS conversions with discounted payments, then Shift4's enterprise hospitality merchant conversion pace will slow within 2-4 quarters.",
+      "source": "Shift4 2025-2026 industry conference commentary (Payments Dive)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Shift4's FY2025 Form 10-K (filed February 27, 2026), no single customer accounts for more than 10% of total revenue, and no single value-added reseller (VAR) accounts for more than 2% of revenue.",
+  "key_risks": [
+    "Heavy operational and financial dependence on card networks (Visa, Mastercard, American Express) and sponsor banks (including Citizens Bank, N.A.) for clearing, settlement, and network compliance; fee hikes or sponsorship disruptions directly pressure margins and liquidity.",
+    "Reliance on third-party backend processors (such as TSYS/Global Payments) and cloud hosting infrastructure, where outages can trigger merchant remediation payments and reputational damage.",
+    "Intense competition across both SMB POS (Toast, Square, Clover/Fiserv, NCR Voyix) and global enterprise unified commerce (Adyen, Stripe, Global Payments), risking spread compression.",
+    "Execution and integration risks from large-scale M&A, notably the $2.5B Global Blue acquisition (closed mid-2025) and Smartpay acquisition (2025), alongside international regulatory and FX exposure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:49:24",
+    "seconds": 61
+  }
+}

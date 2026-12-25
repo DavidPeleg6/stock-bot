@@ -1,0 +1,194 @@
+{
+  "ticker": "IVZ",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty_ticker": "NDAQ",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses the Nasdaq-100 Index and related trademarks to power Invesco's flagship QQQ and QQQM ETFs (~$460B-$475B QQQ AUM).",
+      "revenue_exposure": "unknown (annual QQQ license fee capped at 0.09% of Trust NAV, absorbed within IVZ's 0.18% unitary fee post-Dec 2025 conversion)",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq-100 Index licensing terms for QQQM or competing Nasdaq-100 ETFs are expanded at lower fee tiers, then Invesco's net ETF fee capture on its Nasdaq-100 suite will compress by 10-20% within 4 quarters.",
+      "source": "Invesco QQQ Proxy & Open-End Conversion Announcements (Dec 2025) / Nasdaq Ecosystem Filings (2026), https://www.sec.gov/edgar/browse/?CIK=0000914208",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BLK",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides the Aladdin investment management and risk analytics platform as part of Invesco's hybrid front-to-back technology overhaul through 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Invesco's AUM migration onto BlackRock Aladdin experiences delays past year-end 2026, then Invesco's adjusted operating margin will face 50-100 bps of prolonged dual-platform transition costs over the next 2 quarters.",
+      "source": "Invesco Technology Overhaul Reports (2025-2026) / Invesco Ltd. FY2025 Form 10-K (filed Feb 24, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly via iShares ETFs (e.g., IWF, IVV) against Invesco's QQQ, QQQM, RSP, and factor/fixed-income ETFs for institutional and retail inflows.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BlackRock cuts expense ratios on core iShares growth or equal-weight ETFs by 3-5 bps, then Invesco's net long-term ETF inflows will decelerate by at least 15% over the following 2 quarters.",
+      "source": "ETF Competitive Flow Reports (2025-2026) / Invesco Ltd. FY2025 Form 10-K (filed Feb 24, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "STT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides the State Street Alpha front-to-back investment platform and fund custody/servicing for Invesco's global operating model migration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If State Street Alpha experiences data integration or settlement outages during Invesco's 2026 AUM migration, then Invesco will incur elevated operational remediation expenses and net outflows within 1-2 quarters.",
+      "source": "Invesco Hybrid Alpha/Aladdin Migration Reports & SEC Fund Filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "STT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in U.S. and global ETFs via SPDR funds (e.g., SPY, sector SPDRs) against Invesco's equity and equal-weight ETF lineup.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If State Street lowers fees on SPDR S&P 500 or sector ETFs, then Invesco's tactical and core equity ETF market share will decline by 25-50 bps over the next 4 quarters.",
+      "source": "U.S. ETF Issuer Market Share Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses S&P Dow Jones Indices benchmarks for major Invesco ETFs including S&P 500 Equal Weight (RSP) and S&P 500 Scored & Screened UCITS ETF.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If S&P Dow Jones Indices raises index licensing fees upon renewal for equal-weight benchmarks, then Invesco's net revenue yield on RSP will compress unless offset by AUM growth within 2 quarters.",
+      "source": "Invesco ETF Product Filings & ESMA Renaming Notices (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSCI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Licenses MSCI equity indices powering Invesco's international and swap-based ETFs, including Invesco MSCI World UCITS ETF and MSCI North America Swap UCITS ETF.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Invesco's early-2026 fee cut to 0.05% on its MSCI World UCITS ETF drives >$5B in net inflows without a matching MSCI licensing fee step-down, then Invesco's EMEA ETF gross margin will narrow over the next 3 quarters.",
+      "source": "Invesco EMEA ETF Fee Repricing & Launch Announcements (Jan-May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GLXY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-sponsors and manages spot digital asset ETPs—Bitcoin (BTCO), Ethereum (QETH), and Solana (QSOL launched Dec 2025)—combining Galaxy's crypto infrastructure with Invesco's distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If spot crypto ETP outflows exceed 20% of BTCO/QETH/QSOL AUM during a digital asset drawdown, then Invesco-Galaxy co-branded ETP fee revenue will fall below breakeven within 2 quarters.",
+      "source": "Invesco Galaxy Solana ETP (QSOL) Launch Announcement (Dec 15, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COIN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Serves as a primary qualified digital asset custodian via Coinbase Custody Trust Company for Invesco's spot crypto ETPs (BTCO, QETH, QSOL).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase Custody experiences a security incident or regulatory restriction, then Invesco will shift a majority of BTCO/QETH/QSOL assets to co-custodian BNY Mellon within 1 quarter.",
+      "source": "Invesco SEC Form 8-K Crypto Custody Filings (Nov 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides AWS cloud infrastructure and Amazon Bedrock AgentCore for Invesco's Kubernetes operations and generative AI automation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS experiences prolonged regional outages or raises Bedrock compute pricing by >15%, then Invesco's technology and infrastructure operating expenses will rise measurably within 2 quarters.",
+      "source": "AWS Financial Services Case Study: Invesco (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides the enterprise cloud data platform underpinning Invesco's centralized Investments Core Data & Analytics architecture.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Invesco expands Snowflake data-sharing adoption across its post-2026 Aladdin/Alpha stack, then Invesco's annual data-warehousing spend with Snowflake will grow >15% YoY within 4 quarters.",
+      "source": "Snowflake Enterprise Customer Spotlight: Invesco (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "JPM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in active and Nasdaq-linked ETFs (e.g., JEPQ vs. QQQ/QQQM) and institutional fixed income asset management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan's active income ETFs (JEPI/JEPQ) capture >$15B in incremental quarterly inflows during equity volatility, then Invesco's QQQ/QQQM retail growth inflows will slow by 10%+ over the next 2 quarters.",
+      "source": "JPMorgan Asset Management & Invesco ETF Distribution/Flow Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in low-cost equity and dividend ETFs (e.g., SCHD) while also serving as a major retail and RIA brokerage distribution channel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab restricts no-transaction-fee shelf placement or promotes proprietary ETFs over Invesco funds, then Invesco's U.S. retail mutual fund and ETF net flows will decline by 5-10% within 2 quarters.",
+      "source": "Charles Schwab & Invesco ETF Distribution Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Major global custodian, fund administrator, and transfer agent for Invesco ETFs/European funds, former QQQ UIT trustee, and 5-year digital asset co-custodian (effective Nov 6, 2026) for BTCO, QETH, and QSOL.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BNY Mellon loses custody mandates or suffers settlement failures across Invesco's $2.2T AUM base, then Invesco will face heightened operational risk and fund administration transition costs within 2 quarters.",
+      "source": "Invesco SEC Form 8-K (Nov 2026) & Form 10-K (Feb 24, 2026) / BNY Mellon Fund Servicing Releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TROW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Competes with Invesco in active U.S. and global equity/fixed-income mutual funds and expanding active ETF offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T. Rowe Price accelerates active ETF fee discounting below 30 bps, then Invesco's active equity net outflows will widen by >$2B per quarter within 3 quarters.",
+      "source": "Active ETF Competitive Landscape Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "BEN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Competes with Invesco in global active asset management, fixed income, and smart-beta/single-country ETFs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Franklin Templeton gains institutional multi-asset market share via recent acquisitions, then Invesco's institutional AUM win rate will decline by 50-100 bps over the next 4 quarters.",
+      "source": "Global Asset Management Competitive Filings (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "As a global asset manager with $2,169.9B (~$2.2T) in ending AUM and $6,377.1M in FY2025 operating revenue (per FY2025 Form 10-K filed Feb 24, 2026), Invesco does not disclose single-customer revenue concentration >10%. However, product and capital structure concentration is notable: (1) the Invesco QQQ Trust (~$460B-$475B AUM) is a massive flagship franchise whose Dec 22, 2025 conversion from a UIT to an open-end ETF (lowering TER from 0.20% to 0.18%) unlocked an estimated $140M+ in annual incremental management fee revenue; and (2) MassMutual (private/mutual, ~18% common equity holder) remains a major strategic partner via its April 2025 Barings U.S. wealth private-credit alliance ($650M seed capital) and preferred stock relationship (reduced via $1B buyback in May 2025 and $1.5B buyback in Oct 2026).",
+  "key_risks": [
+    "Execution and dual-platform cost risk from migrating global AUM onto the hybrid BlackRock Aladdin and State Street Alpha technology stack through year-end 2026.",
+    "Structural fee compression and internal cannibalization as investors shift from higher-fee active funds and QQQ (0.18%) into lower-cost passive vehicles like QQQM (0.15%) and 0.05% UCITS ETFs.",
+    "Third-party vendor, index licensing, and custodian concentration risk across Nasdaq (QQQ), S&P Dow Jones, MSCI, BNY Mellon, State Street, and Coinbase Custody.",
+    "Leverage and interest-cost sensitivity following debt-funded repurchases of MassMutual's 5.9% Series A Preferred Stock ($1.0B in 2025 and $1.5B in Oct 2026 via a 5-year term loan)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:24:45",
+    "seconds": 60
+  }
+}

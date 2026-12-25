@@ -1,0 +1,217 @@
+{
+  "ticker": "IRDM",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "RKLB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Rocket Lab acquired Iridium in an $8.0B enterprise value transaction ($27 cash plus 0.40 RKLB shares per IRDM share) that closed December 17, 2026, making Iridium a wholly owned subsidiary.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Rocket Lab integrates Iridium NEXT replacement satellite manufacturing and Neutron launch cadence ahead of schedule, then Iridium's long-term capex per satellite will decline by >15% over the next 24 months.",
+      "source": "Iridium/Rocket Lab Merger Closing Reports & SEC Form 8-K (2026-06-29, 2026-12-17)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "THLLY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Thales Alenia Space served as prime contractor for the 66+ operational Iridium NEXT LEO satellites and provides ongoing constellation engineering and maintenance support.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Thales Alenia Space experiences delays in orbital maintenance software or ground-segment engineering support, then Iridium's constellation availability or Certus upgrade timelines could slip within 2 quarters.",
+      "source": "Iridium FY2025 Form 10-K (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BHE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Benchmark Electronics is the sole/primary contract manufacturer (primarily in Thailand) for most of Iridium's subscriber handsets, L-band transceivers, SBD modems, and Certus terminals.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Benchmark Electronics suffers a disruption at its Thailand manufacturing facility or terminates its supply agreement, then Iridium's equipment revenue and subscriber additions will drop within 1 to 2 quarters.",
+      "source": "Iridium FY2025 Form 10-K (filed 2026-02-12)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GRMN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Garmin is a flagship Value-Added Maker and Reseller whose consumer and outdoor inReach satellite communicators operate on Iridium's LEO network.",
+      "revenue_exposure": "<10% of IRDM revenue (below standalone 10-K disclosure threshold); key driver of commercial personal communication subscribers",
+      "strength": "strong",
+      "hypothesis": "If Garmin's inReach subscriber net additions slow due to smartphone direct-to-device competition, then Iridium's commercial voice and data subscriber growth will decelerate within 2 quarters.",
+      "source": "Iridium FY2025 Form 10-K (filed 2026-02-12) & Garmin 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "RTX's Collins Aerospace division acts as a major aviation Value-Added Maker/Reseller, fielding IRT NX SATCOM systems and ARINCDirect/GLOBALink services on Iridium Certus.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If commercial and business aviation retrofits of Collins IRT NX Certus terminals accelerate, then Iridium's broadband ARPU and aviation service revenue will rise within 2 to 4 quarters.",
+      "source": "RTX / Collins Aerospace & Iridium Partner Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LHX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "L3Harris holds a five-year commercial contract for Iridium Satellite Time and Location (STL) to provide GPS-independent timing for FAA network backbone nodes and collaborates on defense payloads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GPS jamming and spoofing incidents drive broader FAA and defense adoption of STL via L3Harris, then Iridium's PNT/STL recurring service revenue will grow >20% year-over-year within 4 quarters.",
+      "source": "Iridium / L3Harris FAA STL Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GD",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Iridium teamed with General Dynamics Mission Systems on a $324.5M Space Development Agency (SDA) Tranche 1 NDSA Operations and Integration ground segment contract.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the SDA awards follow-on Tranche 2/3 ground operations and integration task orders to the GD-Iridium team, then Iridium's government engineering and support revenue will expand within 2 to 4 quarters.",
+      "source": "SDA / General Dynamics & Iridium Contract Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "T-Mobile installs Iridium Positioning, Navigation, and Timing (PNT) receivers across live 5G cell sites for resilient timing synchronization, while separately using SpaceX Starlink for consumer D2C.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile expands Iridium PNT deployments across additional 5G macro sites under U.S. DOT resilience initiatives, then Iridium's commercial PNT hardware and subscription revenue will increase within 3 quarters.",
+      "source": "Iridium PNT / T-Mobile Press Release (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Deutsche Telekom partnered with Iridium in September 2025 to integrate Iridium NTN Direct into its global terrestrial IoT network for pole-to-pole 3GPP NB-IoT roaming.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deutsche Telekom IoT commercializes multi-orbit NB-IoT roaming across its enterprise fleet in 2027, then Iridium's NTN Direct IoT subscriber additions will accelerate within 2 to 4 quarters.",
+      "source": "Iridium & Deutsche Telekom Partnership Announcement (2025-09, 2026 updates)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VOD",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Vodafone IoT partnered with Iridium in late 2025 to integrate Iridium NTN Direct for remote automotive, maritime, and enterprise IoT asset tracking outside cellular coverage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Vodafone IoT customers adopt 3GPP NTN-enabled cellular modules at scale following Iridium NTN Direct activation, then Iridium's wholesale MNO roaming revenue will ramp meaningfully within 4 quarters.",
+      "source": "Vodafone & Iridium NTN Direct Announcement (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) powers Iridium CloudConnect, routing Short Burst Data directly into Amazon SQS queues inside enterprise AWS VPCs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise IoT developers standardize on AWS-native satellite telemetry via Iridium CloudConnect, then Iridium's commercial IoT activation cycle time will shorten within 2 quarters.",
+      "source": "Iridium CloudConnect Technical Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon's Project Kuiper (Amazon Leo) is deploying a high-throughput LEO broadband constellation that competes with Iridium Certus in enterprise, maritime, and government connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon Project Kuiper achieves full commercial service availability across enterprise and maritime verticals, then Iridium's Certus broadband ARPU growth will face pricing pressure within 4 quarters.",
+      "source": "Industry & Satellite Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NRSDY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Nordic Semiconductor (expansion candidate; Oslo: NOD, US OTC ADR: NRSDY) certified its nRF9151 cellular IoT module as the first approved module for Iridium NTN Direct, with field firmware upgrades slated for early 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nordic Semiconductor releases its early-2027 NTN Direct firmware update for deployed nRF9151 modules, then Iridium's addressable base of NTN-ready IoT endpoints will expand rapidly within 2 quarters.",
+      "source": "Iridium NTN Direct Activation Press Release (2026-11)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SONY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Altair Semiconductor (operating as Sony Semiconductor Israel prior to its 2026 spin-off/brand restoration) partnered with Iridium in October 2026 to embed Iridium NTN Direct into its ALT1350 and ALT1550 IoT chipsets.",
+      "revenue_exposure": "unknown",
+      "strength": "medium",
+      "hypothesis": "If Altair's ALT1350/ALT1550 single-chip cellular-plus-satellite silicon gains design wins in wearables and logistics trackers, then Iridium's NTN Direct IoT volume will rise within 4 quarters.",
+      "source": "Iridium & Altair Semiconductor Press Release (2026-10)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GSAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Globalstar competes directly with Iridium in LEO mobile satellite services, L/S-band IoT, and consumer emergency messaging via its Apple partnership.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Globalstar expands its Apple-funded MSS constellation and enterprise IoT offerings, then Iridium's consumer personal communications and low-rate IoT market share will face heightened competition within 4 quarters.",
+      "source": "Satellite Industry Competitive Filings & Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSAT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Viasat (including Inmarsat's L-band assets) competes head-to-head with Iridium in maritime safety/GMDSS, commercial aviation connectivity, and government defense satcom.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Viasat bundles multi-orbit GEO/LEO broadband with Inmarsat L-band safety services at discounted enterprise rates, then Iridium's maritime and aviation Certus win rates will soften within 3 quarters.",
+      "source": "Satellite Industry Competitive Filings & Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASTS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AST SpaceMobile is deploying BlueBird LEO satellites to provide direct-to-device cellular broadband to unmodified smartphones for AT&T and Verizon, competing in the broader D2D space.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AST SpaceMobile achieves continuous commercial D2D voice and data service for AT&T and Verizon subscribers, then Iridium's addressable consumer D2D messaging opportunity will narrow within 4 quarters.",
+      "source": "AST SpaceMobile & Carrier JV Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Apple's Globalstar-powered satellite SOS and off-grid messaging on iPhones indirectly competes with Iridium-powered consumer devices like Garmin inReach.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple expands free or bundled satellite messaging and data features across newer iPhone generations, then Iridium's consumer personal communications subscriber growth will decelerate within 2 to 4 quarters.",
+      "source": "Iridium Risk Factors / Satellite D2D Market Analysis (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (total revenue $871.7M, service revenue $634.0M), the U.S. government (primarily U.S. Space Force/DoD under the fixed-price EMSS airtime contract, SITH, and SDA agreements) was Iridium's single largest customer, accounting for ~27%-29% of total revenue (~15%-17% of service revenue plus nearly all engineering and support revenue), with the EMSS contract alone exceeding 10% of total revenue. Commercial revenue is diversified across 500+ Value-Added Resellers and Makers (including Garmin and Collins Aerospace), with no single commercial customer exceeding 10% of total revenue.",
+  "key_risks": [
+    "Heavy revenue concentration in the U.S. government (~27%-29% of total revenue), exposing Iridium to federal budget cycles, EMSS contract renewal/pricing pressure, and defense procurement shifts.",
+    "Sole/primary-source hardware manufacturing dependency on Benchmark Electronics (Thailand) for subscriber handsets, modems, and transceivers.",
+    "Intensifying direct-to-device (D2D) and LEO broadband competition from SpaceX Starlink, Amazon Project Kuiper, AST SpaceMobile, and Apple/Globalstar eroding consumer and maritime/aviation share.",
+    "Integration and execution risk following Rocket Lab's $8.0B acquisition of Iridium (closed December 17, 2026) and Iridium's mid-2026 acquisition of Aireon.",
+    "Commercial ramp uncertainty for 3GPP-based Iridium NTN Direct as MNOs (Deutsche Telekom, Vodafone) and chipset/module partners (Nordic Semiconductor, Altair) roll out firmware and roaming in 2027."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:50:25",
+    "seconds": 61
+  }
+}

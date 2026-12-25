@@ -1,0 +1,217 @@
+{
+  "ticker": "UAL",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Boeing 737 MAX and 787 Dreamliner aircraft under multi-year firm purchase commitments central to the United Next fleet expansion.",
+      "revenue_exposure": "unknown (part of UAL's $57.0B total firm purchase commitments as of Dec 31, 2025, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If BA experiences further 737 MAX 10 certification or 787 production delays, then UAL will defer deliveries and lower its annual capacity growth guidance within 1-2 quarters.",
+      "source": "United Airlines Holdings, Inc. FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Airbus A321neo (146 firm), A321XLR (50 firm), and A350 (45 firm) aircraft to diversify UAL's narrowbody and international widebody fleet.",
+      "revenue_exposure": "unknown (part of UAL's $57.0B total firm purchase commitments as of Dec 31, 2025, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If EADSY delays A321neo or A321XLR deliveries due to supply-chain bottlenecks, then UAL will face slower international narrowbody expansion and higher maintenance costs on aging aircraft within 2-4 quarters.",
+      "source": "United Airlines Holdings, Inc. FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies GEnx engines for UAL's Boeing 787 fleet (300-engine order announced Feb 2026) and CFM56/LEAP engines via the CFM International joint venture.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE experiences GEnx or LEAP engine parts shortages or maintenance shop-visit backlogs, then UAL's widebody and narrowbody aircraft utilization will decline within 1-2 quarters.",
+      "source": "GE Aerospace press release (Feb 2026) & UAL FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-supplies CFM56 and LEAP narrowbody engines and aftermarket MRO services to UAL through the 50/50 CFM International joint venture with GE Aerospace.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAFRY reduces CFM LEAP engine module output due to forging or casting constraints, then UAL will experience delayed Boeing 737 MAX deliveries or spare-engine shortages within 2-3 quarters.",
+      "source": "UAL FY2025 Form 10-K (filed Feb 12, 2026) & GE Aerospace / CFM fleet disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Pratt & Whitney GTF and GTF Advantage engines powering UAL's Airbus A321neo and launch A321XLR aircraft.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If RTX's Pratt & Whitney division suffers renewed GTF powder-metal inspection or durability issues, then UAL's A321neo/XLR fleet availability will drop within 1-2 quarters.",
+      "source": "ch-aviation & Aviacionline A321XLR GTF Advantage delivery reports (2025-2026); UAL FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Provides cockpit avionics including IntuVue RDR-4000 3D weather radar for UAL's 737 MAX fleet and co-invests in the United Airlines Ventures Sustainable Flight Fund.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HON faces avionics semiconductor or component lead-time extensions, then UAL's new 737 MAX cockpit retrofits and delivery readiness will slip within 1-2 quarters.",
+      "source": "Aerospace Global News (2025-2026) & Carbon Herald SAF fund reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Issues MileagePlus co-branded credit cards through 2029 and purchases miles and marketing services from UAL, driving high-margin non-ticket loyalty revenue.",
+      "revenue_exposure": "~5.4% of UAL revenue (~$3.2B total partner-agreement revenue out of $59.07B FY2025 UAL operating revenue, predominantly Chase, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If JPM cardholder spending on MileagePlus co-brand cards slows materially during a consumer downturn, then UAL's Other operating revenue growth and free cash flow will decelerate within 1-2 quarters.",
+      "source": "United Airlines Holdings, Inc. FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Serves as the payment card network for Chase-issued MileagePlus credit cards and the United MileagePlus Debit Rewards Card launched in late 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UAL and V expand co-brand debit and credit card acquisition, then UAL's MileagePlus deferred revenue balance ($7.8B at year-end 2025) will grow faster than passenger ticket revenue over the next 4 quarters.",
+      "source": "United Airlines press release (late 2025) & FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides AWS cloud infrastructure and Amazon Bedrock generative AI models used by UAL to modernize legacy systems, automate flight rerouting, and power customer service.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AMZN AWS experiences a major regional cloud outage, then UAL's digital customer-service and automated rerouting tools will face temporary operational disruption within hours.",
+      "source": "AWS / United Airlines technology case studies (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VSAT",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies legacy satellite inflight Wi-Fi on certain UAL aircraft sub-fleets that are progressively being retrofitted to SpaceX Starlink.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UAL completes its fleet-wide SpaceX Starlink retrofit ahead of schedule (already >800 aircraft in 2026), then VSAT's inflight connectivity revenue from UAL will decline toward zero within 4-8 quarters.",
+      "source": "United Airlines Starlink Tracker & One Mile at a Time (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Previously partnered with UAL to offer free inflight Wi-Fi to T-Mobile postpaid subscribers, a perk that was terminated as UAL rolled out free Starlink Wi-Fi for MileagePlus members.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UAL's free Starlink Wi-Fi drives higher MileagePlus sign-ups without carrier subsidies, then UAL will not renew third-party telecom Wi-Fi sponsorships with TMUS over the next 4 quarters.",
+      "source": "PCMag & Jetsetter Guide (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Apple TV+ original series onto UAL seatback screens and supports Apple Wallet Live Activities for real-time iOS flight tracking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UAL expands exclusive Apple TV+ and iOS travel integrations, then UAL's Net Promoter Score and direct app engagement will outperform peers over the next 2-4 quarters.",
+      "source": "United Airlines press release & AppleInsider (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LYFT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Operates a strategic loyalty partnership enabling MileagePlus members to earn and redeem miles on Lyft rides, particularly airport commutes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If LYFT's airport ride volume grows via MileagePlus integration, then UAL will record incremental non-air partner mileage issuance within 2-4 quarters.",
+      "source": "The Points Guy (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MAR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Maintains the RewardsPlus loyalty alliance with UAL providing reciprocal elite status benefits and points-to-miles transfers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If corporate travel demand shifts toward bundled air-and-hotel loyalty perks, then UAL and MAR will see higher cross-brand elite member retention over the next 4 quarters.",
+      "source": "The Points Guy & Upgraded Points (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SKYW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate: Operates regional flights under capacity purchase agreements (CPAs) as United Express, feeding connecting traffic into UAL's mainline hubs.",
+      "revenue_exposure": "unknown (84% of SKYW's $4,058.2M FY2025 revenue came from CPAs across UAL, DAL, AAL, and ALK; SKYW FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If SKYW faces regional pilot or maintenance technician shortages, then UAL's small-market hub feed capacity and regional completion factor will decline within 1-2 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K & UAL FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Largest U.S. airline by revenue (~$63.3B in FY2025) competing head-to-head with UAL for premium corporate travelers, transatlantic routes, and co-brand card spend.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DAL aggressively expands transatlantic or premium cabin capacity out of East Coast hubs, then UAL's international passenger yields (PRASM) will compress within 1-2 quarters.",
+      "source": "BTS & FY2025 airline 10-K filings / Visual Capitalist (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Major U.S. network carrier (~$54.6B FY2025 revenue) competing directly with UAL in domestic hubs (e.g., Chicago O'Hare) and international long-haul markets.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AAL discounts close-in domestic fares to regain corporate share, then UAL's domestic main-cabin yield growth will slow within 1-2 quarters.",
+      "source": "UAL 2026 earnings call transcripts & BTS market share data (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Largest U.S. domestic point-to-point carrier (~$28.0B FY2025 revenue) competing with UAL on domestic leisure and short-haul routes while shifting away from open seating.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LUV's assigned-seating and premium-legroom rollout captures price-sensitive domestic travelers, then UAL's Basic Economy load factors will face pressure within 2-4 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K & BTS market share data (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a commercial airline selling tickets to millions of retail and corporate passengers, UAL has no single passenger customer representing 10% or more of revenue. However, on the non-ticket side, UAL has meaningful commercial concentration in its MileagePlus co-brand credit card relationship with JPMorgan Chase (JPM), which drives the bulk of UAL's ~$3.2B partner-agreement revenue (~5.4% of $59.07B FY2025 total operating revenue) and $7.8B frequent flyer deferred revenue balance.",
+  "key_risks": [
+    "Aircraft delivery delays and certification bottlenecks at Boeing (737 MAX 10, 787) and Airbus (A321neo/XLR) constraining United Next capacity growth and altering $57.0B in firm purchase commitments.",
+    "Engine supply-chain and MRO turnaround constraints at GE Aerospace, CFM International (GE/Safran), and Pratt & Whitney (RTX) impacting fleet utilization.",
+    "Jet fuel price volatility from geopolitical disruptions and rising compliance/blending costs from Sustainable Aviation Fuel (SAF) mandates such as ReFuelEU.",
+    "FAA flight caps, ATC staffing shortages, and airport infrastructure bottlenecks at key UAL hubs including Newark (EWR), Chicago O'Hare (ORD), and San Francisco (SFO).",
+    "Macroeconomic downturn reducing high-margin premium cabin, corporate travel, and Chase MileagePlus co-brand credit card spending."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:48:42",
+    "seconds": 63
+  }
+}

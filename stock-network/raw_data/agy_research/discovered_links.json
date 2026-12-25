@@ -5783,5 +5783,1021 @@
       ],
       "score": 0.7493
     }
+  },
+  {
+    "ticker": "EOG",
+    "counterparty": "TTE",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "EOG Resources operates (80% working interest) and partners with TotalEnergies (20% working interest) in the Dorado dry gas field in the Eagle Ford shale play in South Texas.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If EOG Resources accelerates or curtails drilling and completion activity at the Dorado field, then TotalEnergies' U.S. upstream natural gas production and LNG feedgas volumes will change correspondingly within 1 to 2 quarters.",
+    "source": "TotalEnergies announcement and SEC Form 6-K/20-F disclosures (April 2024, totalenergies.com / sec.gov)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.68,
+      "excess_corr_3m": 0.809,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BP",
+        "CVX",
+        "XOM"
+      ],
+      "score": 0.9845
+    }
+  },
+  {
+    "ticker": "EOG",
+    "counterparty": "KMI",
+    "direction": "buys_from",
+    "type": "other",
+    "what": "EOG Resources is a contracted shipper purchasing firm natural gas transportation capacity on Kinder Morgan's El Paso Natural Gas (EPNG) interstate pipeline system.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Kinder Morgan experiences capacity outages or tariff adjustments on El Paso Natural Gas, then EOG Resources' Permian natural gas takeaway costs and regional price realizations will change within 1 quarter.",
+    "source": "El Paso Natural Gas (Kinder Morgan) FERC negotiated rate TSA filings (FT3HT000-FT1EPNG, FT3JZ000-FT1EPNG, kindermorgan.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.481,
+      "excess_corr_3m": 0.75,
+      "lead_lag": {
+        "leader": "EOG",
+        "lag": 5,
+        "r": -0.1506
+      },
+      "shared_counterparties": [
+        "BP",
+        "CVX",
+        "LNG",
+        "XOM"
+      ],
+      "score": 0.9308
+    }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "SSNC",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact integrates SS&C Blue Prism's enterprise robotic process automation (RPA) and intelligent automation software into Genpact's digital transformation and process orchestration offerings.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If SS&C Blue Prism loses enterprise RPA market share or experiences a major platform disruption, then Genpact's intelligent automation implementation pipeline slows within 1-2 quarters.",
+    "source": "Genpact Partner Ecosystem & SS&C Blue Prism Partner Directory (2025-2026); Genpact Proxy Statement SEC filing (peer benchmarking)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.641,
+      "excess_corr_3m": 0.497,
+      "lead_lag": {
+        "leader": "G",
+        "lag": 3,
+        "r": -0.1698
+      },
+      "shared_counterparties": [
+        "ACN",
+        "APPN",
+        "GOOGL",
+        "PATH",
+        "PEGA"
+      ],
+      "score": 0.894
+    }
+  },
+  {
+    "ticker": "EXLS",
+    "counterparty": "SSNC",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "EXL maintains an ongoing technology alliance with SS&C Blue Prism (originally announced Feb 2020 and active in EXL's 2025-2026 partner ecosystem) combining EXL analytics/AI with Blue Prism RPA for insurance, healthcare, and banking clients.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If EXL shifts automation deployments away from SS&C Blue Prism toward competing RPA/agentic platforms, then SS&C Blue Prism's enterprise license renewals in insurance and banking decline within 2 quarters.",
+    "source": "EXL Form 10-K (filed Feb 24, 2026) & EXL/Blue Prism Partner Ecosystem disclosures",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.618,
+      "excess_corr_3m": 0.522,
+      "lead_lag": {
+        "leader": "SSNC",
+        "lag": 2,
+        "r": 0.1549
+      },
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "APPN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "PATH"
+      ],
+      "score": 0.8874
+    }
+  },
+  {
+    "ticker": "SWK",
+    "counterparty": "SHW",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Stanley Black & Decker (12% of FY2025 consolidated net sales) and Sherwin-Williams (Consumer Brands Group, 13% of FY2025 net sales, supplying Valspar/HGTV Home/Minwax/Krylon) sell materially to Lowe's Companies, Inc. (LOW).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Lowe's cuts home-improvement inventory or experiences a 5%+ comp sales contraction, then both SWK and SHW Consumer Brands Group report sequential North American retail volume declines within 1 quarter.",
+    "source": "Stanley Black & Decker FY2025 Form 10-K (filed 2026); Sherwin-Williams FY2025 Form 10-K (filed 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.553,
+      "excess_corr_3m": 0.572,
+      "lead_lag": {
+        "leader": "SHW",
+        "lag": 2,
+        "r": 0.1314
+      },
+      "shared_counterparties": [
+        "F",
+        "HD",
+        "LOW",
+        "MAS",
+        "WMT"
+      ],
+      "score": 0.868
+    }
+  },
+  {
+    "ticker": "KMI",
+    "counterparty": "SHEL",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Kinder Morgan (via Elba Liquefaction Company / Southern LNG) supplies 100% of the liquefaction capacity at the Elba Island LNG Terminal to Shell under a 20-year, fee-based, take-or-pay contract.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If an extended outage or force majeure halts liquefaction at Elba Island LNG, then Shell loses contracted USGC/Atlantic LNG export volumes and KMI faces terminal fee/performance-credit impacts within 1 quarter.",
+    "source": "Kinder Morgan, Inc. FY2025 Form 10-K (filed 2026) & 2026 quarterly filings",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.387,
+      "excess_corr_3m": 0.716,
+      "lead_lag": {
+        "leader": "SHEL",
+        "lag": 5,
+        "r": -0.1417
+      },
+      "shared_counterparties": [
+        "BIP",
+        "BP",
+        "CVX",
+        "LNG",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8623
+    }
+  },
+  {
+    "ticker": "HAL",
+    "counterparty": "TTE",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Halliburton supplies integrated deepwater drilling, completions, and well construction services to TotalEnergies, including for the GranMorgu Block 58 project offshore Suriname.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If TotalEnergies accelerates or delays GranMorgu Block 58 offshore drilling capex, then Halliburton's international drilling and completions revenue will move in the same direction within 1-2 quarters.",
+    "source": "Halliburton press release, July 2026 (halliburton.com / businesswire.com / offshore-technology.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.538,
+      "excess_corr_3m": 0.653,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "BP",
+        "CVX",
+        "FTI",
+        "MSFT",
+        "SAP",
+        "SHEL",
+        "SLB",
+        "XOM"
+      ],
+      "score": 0.8355
+    }
+  },
+  {
+    "ticker": "HII",
+    "counterparty": "TXT",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both sell materially to the U.S. Government / Department of Defense (including the U.S. Navy, where Textron Systems' Ship-to-Shore Connector LCACs operate from HII-built LHA/LPD amphibious well decks).",
+    "revenue_exposure": "substantially all of HII (~80% U.S. Navy) and ~27% of TXT revenue",
+    "strength": "strong",
+    "hypothesis": "If U.S. Department of Defense procurement funding or Navy amphibious shipbuilding budgets are cut by >=10% in a fiscal year, then both HII and TXT defense backlogs will decline within 2 quarters.",
+    "source": "HII Form 10-K (FY2024/2025) and Textron Form 10-K (FY2025); U.S. Navy SSC/LPD Lift of Opportunity reports",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.324,
+      "excess_corr_3m": 0.66,
+      "lead_lag": {
+        "leader": "HII",
+        "lag": 2,
+        "r": 0.1513
+      },
+      "shared_counterparties": [
+        "GD",
+        "GE",
+        "LHX",
+        "LMT",
+        "RTX",
+        "RYCEY"
+      ],
+      "score": 0.808
+    }
+  },
+  {
+    "ticker": "KMI",
+    "counterparty": "TTE",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Kinder Morgan provides natural gas pipeline transportation and storage capacity (including on the Kinder Morgan Louisiana Pipeline) to TotalEnergies' subsidiary TotalEnergies Gas & Power North America.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If U.S. Gulf Coast LNG export utilization drops by >=15% for a quarter, then TotalEnergies' gas transport volumes on Kinder Morgan's Gulf Coast pipelines will decline within 1 quarter.",
+    "source": "FERC tariff and regulatory filings (Kinder Morgan Louisiana Pipeline / TotalEnergies Gas & Power North America, 2024-2025)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.399,
+      "excess_corr_3m": 0.731,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BP",
+        "CVX",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8049
+    }
+  },
+  {
+    "ticker": "LNG",
+    "counterparty": "TTE",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Cheniere Energy supplies ~2.0 mtpa of LNG to TotalEnergies under a 20-year Sabine Pass Train 5 SPA and provides regasification/terminal capacity under a ~1 Bcf/d Terminal Use Agreement.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Cheniere experiences an unplanned liquefaction outage or curtailment at Sabine Pass Train 5, then TotalEnergies' lifted U.S. Gulf Coast LNG volumes decline within the affected quarter.",
+    "source": "Cheniere Energy, Inc. Form 10-K (Sabine Pass Train 5 SPA and TUA disclosures, sec.gov / cheniere.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.454,
+      "excess_corr_3m": 0.672,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BP",
+        "CVX",
+        "SHEL",
+        "VG",
+        "XOM"
+      ],
+      "score": 0.8028
+    }
+  },
+  {
+    "ticker": "BWXT",
+    "counterparty": "DRS",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both supply mission-critical naval nuclear propulsion/reactor systems (BWXT) and naval electric power, propulsion, and electronics (Leonardo DRS) to the U.S. Navy and U.S. Government (including via prime shipbuilders General Dynamics Electric Boat and HII).",
+    "revenue_exposure": "68% of BWXT FY25 revenue (U.S. Government); 36% of DRS FY25 revenue (U.S. Navy, 80% total U.S. Government)",
+    "strength": "critical",
+    "hypothesis": "If U.S. Navy Columbia-class or Virginia-class submarine procurement funding or build schedules slip by >10%, then both BWXT Government Operations and DRS Integrated Mission Systems revenue growth will decelerate within 2-4 quarters.",
+    "source": "BWX Technologies FY2025 Form 10-K (sec.gov) and Leonardo DRS FY2025 Form 10-K (leonardodrs.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.543,
+      "excess_corr_3m": 0.526,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CW",
+        "GD",
+        "HII",
+        "LMT",
+        "NOC"
+      ],
+      "score": 0.7747
+    }
+  },
+  {
+    "ticker": "CTSH",
+    "counterparty": "SSNC",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Cognizant is a global implementation and systems-integration partner deploying SS&C Blue Prism intelligent process automation and RPA software for enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise demand for SS&C Blue Prism intelligent automation deployments accelerates or stalls by >15% YoY, then Cognizant's intelligent-automation delivery bookings and SS&C Blue Prism license revenue will co-move within 1-2 quarters.",
+    "source": "Cognizant Intelligent Process Automation / SS&C Blue Prism Partner Award (cognizant.com, blueprism.com)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.589,
+      "excess_corr_3m": 0.461,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "APPN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "PATH",
+        "PEGA"
+      ],
+      "score": 0.765
+    }
+  },
+  {
+    "ticker": "CVLT",
+    "counterparty": "NTSK",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Commvault and Netskope maintain a documented technology partnership integrating Commvault's cyber-resilience platform with Netskope Cloud Threat Exchange (CTE) and Netskope One DSPM for bi-directional threat intelligence sharing and automated clean data recovery.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Commvault or Netskope expands or discontinues their joint Cloud Threat Exchange and DSPM integration, then joint enterprise cyber-resilience attach rates and co-sell pipeline will shift within 2-4 quarters.",
+    "source": "Commvault and Netskope partner integration documentation (commvault.com, netskope.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.343,
+      "excess_corr_3m": 0.676,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "RBRK"
+      ],
+      "score": 0.7498
+    }
+  },
+  {
+    "ticker": "BOX",
+    "counterparty": "MANH",
+    "direction": "shared_input",
+    "type": "cloud",
+    "what": "Both Box and Manhattan Associates depend on Google Cloud Platform (GCP) as a critical underlying cloud infrastructure provider hosting their core SaaS platforms (Box Content Cloud and Manhattan Active).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Google Cloud Platform experiences significant price increases, capacity constraints, or a major outage, then both Box and Manhattan Associates will experience gross-margin pressure or service-delivery disruptions within 1-2 quarters.",
+    "source": "Box, Inc. Form 10-K and Manhattan Associates, Inc. Form 10-K (SEC filings)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.599,
+      "excess_corr_3m": 0.419,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CRM",
+        "GOOGL",
+        "IBM",
+        "ORCL"
+      ],
+      "score": 0.7486
+    }
+  },
+  {
+    "ticker": "ESTC",
+    "counterparty": "TENB",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Elastic and Tenable maintain a cybersecurity technology partnership integrating Tenable vulnerability and exposure management data natively into Elastic Security SIEM/XDR.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Elastic Security accelerates enterprise SIEM displacement of legacy vendors, then joint deployments ingesting Tenable vulnerability telemetry will support incremental attach and retention for both within 2 to 4 quarters.",
+    "source": "Tenable Technology Partner Ecosystem (tenable.com) and Elastic Security Tenable Integration documentation (elastic.co), 2025-2026",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.519,
+      "excess_corr_3m": 0.494,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "CSCO",
+        "MSFT",
+        "PANW",
+        "RPD",
+        "S"
+      ],
+      "score": 0.7465
+    }
+  },
+  {
+    "ticker": "INFY",
+    "counterparty": "DXC",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both are global IT services, consulting, application modernization, and outsourcing providers competing for enterprise digital transformation and managed services contracts.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If DXC loses share in large enterprise IT outsourcing and application modernization RFPs to global IT services peers, then Infosys's large-deal TCV wins and revenue growth will outperform DXC's over the next 2 quarters.",
+    "source": "Infosys Form 20-F & DXC Technology Form 10-K (SEC EDGAR, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.481,
+      "excess_corr_3m": 0.531,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "CGEMY",
+        "CNXC",
+        "CTSH",
+        "EPAM",
+        "EXLS",
+        "G",
+        "GIB",
+        "GLOB",
+        "WIT"
+      ],
+      "score": 0.7459
+    }
+  },
+  {
+    "ticker": "PBR",
+    "counterparty": "TTE",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "Consortium and joint-venture partners in Brazil's offshore pre-salt oil fields, including Petrobras-operated Mero (38.6% PBR / 19.3% TTE, Mero-4 started May 2025), Atapu, and Sépia.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Petrobras delays or accelerates FPSO start-ups or capex on the Mero, Sépia, or Atapu pre-salt fields, then TotalEnergies' Brazil upstream equity production (~100 kboe/d from Mero at full capacity) and cash flow will move accordingly within 1-2 quarters.",
+    "source": "TotalEnergies press release 'Brazil: TotalEnergies announces start-up of Mero-4' (May 26, 2025) & Petrobras/TotalEnergies Form 20-F (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.595,
+      "excess_corr_3m": 0.41,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "BP",
+        "CVX",
+        "FTI",
+        "SHEL",
+        "SLB",
+        "XOM"
+      ],
+      "score": 0.7426
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "WIX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Wix integrates the Adobe Express Embed SDK natively into Wix Media Manager for in-dashboard image, text, and animation editing.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Wix deprecates or replaces the Adobe Express Embed SDK in Wix Media Manager, then Adobe Express SMB user-acquisition funnel from Wix will decline within 1-2 quarters with negligible impact on Adobe total revenue.",
+    "source": "Adobe Press Release, 'Teaming with Wix and introducing the Adobe Express Embed SDK' (Oct 18, 2022)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.519,
+      "excess_corr_3m": 0.486,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADYEY",
+        "FIG",
+        "SHOP"
+      ],
+      "score": 0.7421
+    }
+  },
+  {
+    "ticker": "LHX",
+    "counterparty": "BWXT",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both sell materially to the U.S. Department of Defense (U.S. Government), and BWXT also acquired L3Harris's Aerojet Ordnance Tennessee (A.O.T.) specialty materials subsidiary for ~$100M on Jan 3, 2025.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If U.S. DoD defense appropriations face a prolonged continuing resolution or procurement freeze, then both LHX and BWXT will report delayed contract awards or slower backlog conversion within 1-2 quarters.",
+    "source": "L3Harris and BWXT Press Releases, 'BWXT Completes Acquisition of Aerojet Ordnance Tennessee from L3Harris' (Jan 6, 2025); SEC Form 10-K filings",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.454,
+      "excess_corr_3m": 0.549,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CW",
+        "GD",
+        "HII",
+        "LDOS",
+        "LMT",
+        "NOC"
+      ],
+      "score": 0.7418
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "G",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Genpact is a Salesforce ecosystem consulting and implementation partner delivering Agentforce, Data Cloud, MuleSoft, and Salesforce OMS deployments for enterprise clients.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of Salesforce Agentforce and Data Cloud accelerates over the next four quarters, then Genpact's Salesforce-related transformation bookings will outpace its legacy BPO growth within 2-4 quarters.",
+    "source": "Genpact Press Release, 'Genpact Recognized in Salesforce 2025 Partner Innovation Awards' (Nov 13, 2025)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.511,
+      "excess_corr_3m": 0.492,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "ADBE",
+        "APPN",
+        "CNXC",
+        "CTSH",
+        "EXLS",
+        "GLOB",
+        "GOOGL",
+        "IBM",
+        "NOW",
+        "PATH",
+        "PEGA",
+        "SNOW",
+        "WDAY",
+        "WIT"
+      ],
+      "score": 0.7412
+    }
+  },
+  {
+    "ticker": "ADP",
+    "counterparty": "INTU",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Direct competitors in U.S. SMB payroll and workforce management (RUN Powered by ADP vs. QuickBooks Online Payroll), alongside a certified API general-ledger integration.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Intuit increases QuickBooks Online Payroll bundling or attach rates among QuickBooks Online subscribers, then ADP's small-business (RUN) net new client growth will face win-rate or pricing pressure within 2-4 quarters.",
+    "source": "Intuit Form 10-K and ADP Form 10-K / RUN-QuickBooks Online integration documentation (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.586,
+      "excess_corr_3m": 0.415,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "PAYC",
+        "PAYX"
+      ],
+      "score": 0.7406
+    }
+  },
+  {
+    "ticker": "MCO",
+    "counterparty": "NDAQ",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Moody's Analytics competes with Nasdaq's Financial Technology (Verafin AML/fraud) and data/analytics businesses in providing financial crime compliance, risk scoring, and institutional data to global financial institutions.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Nasdaq Verafin wins Tier-1 bank enterprise AML/KYC mandates over Moody's Analytics compliance suites, then Moody's Analytics KYC/compliance ARR growth will decelerate relative to Nasdaq Financial Technology within 2-4 quarters.",
+    "source": "Moody's Corporation Form 10-K (Competition / Moody's Analytics), Nasdaq, Inc. Form 10-K (Financial Technology / Verafin), 2025-2026",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.561,
+      "excess_corr_3m": 0.437,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "BAC",
+        "C",
+        "FDS",
+        "GS",
+        "ICE",
+        "JPM",
+        "MS",
+        "MSCI",
+        "MSFT",
+        "SPGI"
+      ],
+      "score": 0.7386
+    }
+  },
+  {
+    "ticker": "FN",
+    "counterparty": "MTSI",
+    "direction": "shared_customer",
+    "type": "networking",
+    "what": "Both Fabrinet (precision optical transceiver packaging and assembly) and MACOM (high-speed laser drivers, TIAs, and InP lasers for 800G/1.6T optical modules) sell into NVIDIA Corporation's AI data center optical interconnect supply chain and optical module OEMs such as Coherent.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA slows 800G/1.6T optical transceiver orders or delays next-generation AI cluster networking ramps, then both Fabrinet's datacom revenue and MACOM's datacenter optical revenue will miss consensus growth estimates within 1-2 quarters.",
+    "source": "Fabrinet Form 10-K (customer concentration disclosures), MACOM Technology Solutions 2025-2026 earnings calls & Form 10-K, Coherent/NVIDIA 2026 optical supply chain disclosures",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.516,
+      "excess_corr_3m": 0.481,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AVGO",
+        "COHR",
+        "MRVL"
+      ],
+      "score": 0.7385
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Adobe and Veeva maintain a strategic life-sciences partnership integrating Adobe Experience Manager, Adobe Express, and Acrobat Sign with Veeva Vault PromoMats and Veeva CRM for compliant pharma content workflows.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Veeva expands Vault PromoMats and Vault CRM adoption across top biopharma accounts, then joint Adobe Experience Manager and Adobe Express add-on attach rates in life sciences will increase within 2 to 4 quarters.",
+    "source": "Adobe and Veeva strategic partnership & Adobe Express Veeva Vault PromoMats integration release (Nov 2026), https://www.adobe.com, https://www.veeva.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.656,
+      "excess_corr_3m": 0.338,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "BOX",
+        "CRM",
+        "DOCU",
+        "MSFT",
+        "ORCL",
+        "OTEX",
+        "PATH",
+        "PFE",
+        "SAP",
+        "WDAY"
+      ],
+      "score": 0.7374
+    }
+  },
+  {
+    "ticker": "FIG",
+    "counterparty": "BOX",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Box and Figma maintain an official technology integration via the Box Model Context Protocol (MCP) server, allowing Figma Make to securely query and ground AI-generated prototypes in enterprise Box content.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If enterprise adoption of Figma Make AI prototyping accelerates, then Box MCP connector activations and Box AI enterprise tier upgrades among joint product teams will measurably increase within 2 quarters.",
+    "source": "Box MCP and Figma Make integration announcement (Feb 20, 2026), https://www.box.com, CMSWire",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.522,
+      "excess_corr_3m": 0.471,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MS",
+        "MSFT",
+        "NVDA"
+      ],
+      "score": 0.7365
+    }
+  },
+  {
+    "ticker": "TWLO",
+    "counterparty": "TEAM",
+    "direction": "buys_from",
+    "type": "software",
+    "what": "Twilio is an enterprise Atlassian Cloud customer (migrating 342 Jira projects and 2,170 Confluence spaces for ~4,000 users) while also integrating natively with Jira Service Management for incident alerting.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Twilio expands headcount or engineering seat growth, then Atlassian Cloud seat expansion and Jira Service Management usage at Twilio increase within 1-2 quarters.",
+    "source": "Atlassian Customer Case Study & Cprime Twilio Atlassian Cloud Migration Case Study (https://www.atlassian.com, https://www.cprime.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.634,
+      "excess_corr_3m": 0.359,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "score": 0.7365
+    }
+  },
+  {
+    "ticker": "AVT",
+    "counterparty": "NVT",
+    "direction": "buys_from",
+    "type": "components",
+    "what": "Avnet acts as an authorized global distributor (via Avnet Abacus, Farnell, and Newark) for nVent Schroff electronic enclosures, subracks, backplanes, power supplies, and thermal management components.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If industrial and data-center demand for nVent Schroff enclosures accelerates, then Avnet's electromechanical and components distribution bookings (Avnet Abacus, Farnell, Newark) reflect higher nVent order volume within 1-2 quarters.",
+    "source": "Avnet Abacus, Farnell, and Newark nVent Schroff Supplier Pages (2025-2026, https://www.avnet.com, https://www.farnell.com, https://www.newark.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.414,
+      "excess_corr_3m": 0.578,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMD",
+        "APH",
+        "ETN",
+        "WCC"
+      ],
+      "score": 0.7359
+    }
+  },
+  {
+    "ticker": "DBX",
+    "counterparty": "FRSH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Dropbox natively embeds Dropbox Sign e-signature workflows into Freshsales CPQ and integrates Dropbox Business with Freshdesk and Freshservice.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Freshworks expands Freshsales CPQ enterprise adoption or Dropbox deprecates its Freshworks connectors, then Dropbox Sign attach rates within Freshsales will shift over the next two quarters.",
+    "source": "Dropbox & Freshworks integration documentation (dropbox.com, freshworks.com, accessed 2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.526,
+      "excess_corr_3m": 0.465,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "BOX",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "TEAM"
+      ],
+      "score": 0.7359
+    }
+  },
+  {
+    "ticker": "ESTC",
+    "counterparty": "ASAN",
+    "direction": "supplies_to",
+    "type": "software",
+    "what": "Elastic supplies Elastic Site Search to power search and analytics across Asana's customer-facing documentation and support guide center.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Asana replaces Elastic Site Search with an internal AI search tool or competing vendor, then Elastic will lose Asana as a reference SaaS customer within two quarters.",
+    "source": "Elastic customer case study: Asana (elastic.co, accessed 2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.587,
+      "excess_corr_3m": 0.403,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "MSFT"
+      ],
+      "score": 0.7354
+    }
+  },
+  {
+    "ticker": "ADBE",
+    "counterparty": "TEAM",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Adobe and Atlassian partner to integrate Adobe Workfront with Atlassian Jira (via Workfront Fusion and marketplace connectors) to sync marketing/PMO workflows with software engineering execution.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Adobe discontinues Jira integration support in Workfront Fusion or Atlassian launches a competing creative-ops module, then joint enterprise cross-sell attachment will decline within 2 quarters.",
+    "source": "QKS Group coverage of Adobe Workfront and Atlassian Jira partnership (May 2023) and Adobe/Atlassian Marketplace documentation",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.615,
+      "excess_corr_3m": 0.374,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ASAN",
+        "CRM",
+        "DBX",
+        "GOOGL",
+        "HUBS",
+        "MNDY",
+        "MSFT",
+        "NOW",
+        "OTEX",
+        "WDAY"
+      ],
+      "score": 0.7344
+    }
+  },
+  {
+    "ticker": "FJTSY",
+    "counterparty": "HTHIY",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Fujitsu (Service Solutions / Uvance) and Hitachi (Digital Services / Lumada) compete directly in Japan's enterprise IT services, digital transformation, and government/financial systems integration market.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Japanese enterprise or public-sector DX spending shifts toward OT/IT convergence over traditional systems integration, then Hitachi Digital Services revenue growth will outperform Fujitsu Service Solutions over 2 to 4 quarters.",
+    "source": "Mordor Intelligence Japan IT Services Market report (2025-2026), Fujitsu FY2026 H1 results, and Hitachi FY2026 earnings guidance",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.432,
+      "excess_corr_3m": 0.556,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "DELL",
+        "NVDA"
+      ],
+      "score": 0.7339
+    }
+  },
+  {
+    "ticker": "DASH",
+    "counterparty": "MA",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "DoorDash and Mastercard partner on the co-branded DoorDash Rewards Mastercard (issued by Chase exclusively on the Mastercard network) and World/World Elite Mastercard DashPass cardholder benefits.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Mastercard or Chase materially reduces DoorDash Rewards Mastercard cashback tiers or DashPass promotional subsidies, then DoorDash co-branded card sign-ups and DashPass retention will decelerate within 2 quarters.",
+    "source": "DoorDash, Chase, and Mastercard official press release (March 1, 2023) and DoorDash DashPass Mastercard benefits terms (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.411,
+      "excess_corr_3m": 0.574,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACI",
+        "AMZN",
+        "BJ",
+        "CART",
+        "FISV",
+        "GOOGL",
+        "JPM",
+        "KR",
+        "MCD",
+        "SBUX",
+        "TOST",
+        "UBER",
+        "WMT",
+        "XYZ"
+      ],
+      "score": 0.7325
+    }
+  },
+  {
+    "ticker": "CRM",
+    "counterparty": "DXC",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "DXC Technology is a top-tier Salesforce Summit Partner and global system integrator delivering Salesforce CRM, Data Cloud, MuleSoft, and Agentforce implementations.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Salesforce accelerates enterprise adoption of Agentforce and Data Cloud, then DXC Technology's Salesforce consulting and implementation bookings will increase within 2 to 4 quarters.",
+    "source": "DXC Technology Salesforce Partner & Agentforce World Tour disclosures (2025), https://www.dxc.com; Salesforce Form 10-K (2025/2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.518,
+      "excess_corr_3m": 0.465,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "APPN",
+        "CNXC",
+        "CTSH",
+        "EXLS",
+        "GLOB",
+        "NOW",
+        "WIT"
+      ],
+      "score": 0.7312
+    }
+  },
+  {
+    "ticker": "PATH",
+    "counterparty": "NICE",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "UiPath and NICE (via NICE Robotic Automation and NEVA) compete directly in enterprise robotic process automation (RPA) and intelligent workflow automation.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If NICE increases bundling of its NEVA automation suite with CXone contact center contracts, then UiPath will experience higher pricing and win-rate pressure in front-office automation within 2 to 3 quarters.",
+    "source": "UiPath Form 10-K Competition Disclosures (2025/2026), https://www.uipath.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.507,
+      "excess_corr_3m": 0.474,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "SNOW"
+      ],
+      "score": 0.7307
+    }
+  },
+  {
+    "ticker": "STM",
+    "counterparty": "VSH",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Both manufacture and compete directly in discrete power semiconductors, specifically power MOSFETs (including automotive-grade SiC MOSFETs) and diodes for automotive and industrial markets.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If STMicroelectronics faces production constraints or raises prices in automotive or industrial power MOSFETs and diodes, then Vishay Intertechnology will see higher MOSFET/diode book-to-bill and revenue share gains within 1-2 quarters.",
+    "source": "Vishay Intertechnology Form 10-K (FY2025) and STMicroelectronics Form 20-F (FY2025, filed early 2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-24",
+    "evidence": {
+      "excess_corr_1y": 0.381,
+      "excess_corr_3m": 0.599,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ARW",
+        "AVT",
+        "IFNNY",
+        "LFUS",
+        "ON"
+      ],
+      "score": 0.7301
+    }
   }
 ]

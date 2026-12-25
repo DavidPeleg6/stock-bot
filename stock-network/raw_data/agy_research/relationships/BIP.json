@@ -1,0 +1,305 @@
+{
+  "ticker": "BIP",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "BN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Brookfield Corporation acts as BIP's parent/general partner and provides corporate management, administrative, and advisory services under the Master Services Agreement.",
+      "revenue_exposure": "unknown (BIP pays 1.25% annual base management fee on total capitalization plus incentive distributions; BIP FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If BN restructures or increases the Master Services Agreement fee terms, then BIP's corporate FFO drag will change proportionally in the following quarter.",
+      "source": "Brookfield Infrastructure Partners Form 20-F (Item 7.B, Related Party Transactions, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Brookfield Asset Management provides asset-management, fundraising, and co-investment origination across private infrastructure funds alongside BIP.",
+      "revenue_exposure": "unknown (shared fee and co-investment structure under the Master Services Agreement; BIP FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If BAM slows fundraising for flagship private infrastructure and AI infrastructure funds, then BIP's co-investment deployment pace will decline within 2-4 quarters.",
+      "source": "Brookfield Infrastructure Partners Form 20-F (2026) & Q3 2026 Earnings Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "partners_with",
+      "type": "foundry",
+      "what": "BIP and institutional partners hold a 49% stake in Intel's up to $30B Semiconductor Co-Investment Program (SCIP) funding Fab 52 and Fab 62 in Chandler, Arizona.",
+      "revenue_exposure": "unknown (up to $15B Brookfield/partner commitment; BIP completed equity funding phases by Q3 2026)",
+      "strength": "strong",
+      "hypothesis": "If INTC delays wafer ramp or faces utilization shortfalls at its Chandler, Arizona fabs, then BIP's Data segment FFO contribution from SCIP will trail initial yield targets within 4 quarters.",
+      "source": "Brookfield Infrastructure Q3 2026 Earnings Release & Brookfield SCIP disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BE",
+      "direction": "buys_from",
+      "type": "power",
+      "what": "BIP finances and deploys Bloom Energy behind-the-meter solid oxide fuel cells for AI data centers under a Brookfield-BE framework expanded from $5B to $25B in June 2026.",
+      "revenue_exposure": "unknown (~$375M BIP initial equity share in Q1 2026 and $80M additional share in Q2 2026; framework is a major driver of BE's $4.4B-$4.6B FY2026 revenue guidance)",
+      "strength": "strong",
+      "hypothesis": "If BE experiences fuel cell manufacturing bottlenecks below its 5 GW capacity target, then BIP's behind-the-meter AI data center commissioning timelines will slip by 1-2 quarters.",
+      "source": "Bloom Energy $25B Partnership Expansion Press Release (June 30, 2026) & BIP Q1/Q2 2026 Releases (https://www.bloomenergy.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Brookfield launched a $100B global AI Infrastructure program in November 2025 with NVDA committing $2B to pair NVDA compute with BIP's powered land and data center platforms.",
+      "revenue_exposure": "unknown ($2B NVDA commitment into Brookfield AI Infrastructure Fund; indirect demand driver for BIP Data FFO)",
+      "strength": "strong",
+      "hypothesis": "If NVDA cuts hyperscaler GPU allocation or delays next-generation rack architectures, then leasing velocity at BIP's AI-ready data center campuses will decelerate within 2-3 quarters.",
+      "source": "Brookfield $100B AI Infrastructure Program Announcement (November 2025) & Dealroom (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BEP",
+      "direction": "partners_with",
+      "type": "power",
+      "what": "Sister partnership Brookfield Renewable Partners supplies zero-emission hydro, wind, solar, and nuclear-backed power to pair with BIP's hyperscale data centers and AI factories.",
+      "revenue_exposure": "unknown (joint Brookfield ecosystem clean-power and AI infrastructure deployments)",
+      "strength": "strong",
+      "hypothesis": "If BEP faces permitting or transmission delays on dedicated clean-power projects, then BIP's hyperscale data center energization schedules will be delayed by 2-4 quarters.",
+      "source": "Brookfield AI Infrastructure & Clean Power Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DTEGY",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "BIP and co-investors own 51% of GD Towers alongside Deutsche Telekom's 49% stake, operating ~40,000 telecom towers in Germany and Austria with DTEGY as anchor tenant.",
+      "revenue_exposure": "unknown (€17.5B JV enterprise value; GD Towers completed €7.7B refinancing in Dec 2025 and €1B bond in Oct 2026)",
+      "strength": "strong",
+      "hypothesis": "If DTEGY slows 5G network densification in Germany and Austria, then GD Towers' organic colocation and amendment growth will moderate within 2-4 quarters.",
+      "source": "GD Towers Refinancing & Bond Issuance Reports (Dec 2025 & Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SFTBY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "SoftBank acquired DigitalBridge on September 30, 2026, making SFTBY BIP's co-investor in the 51% GD Towers JV as well as a global AI data center competitor.",
+      "revenue_exposure": "unknown (shared 51% GD Towers ownership via DigitalBridge)",
+      "strength": "moderate",
+      "hypothesis": "If SFTBY shifts DigitalBridge's capital allocation away from European towers, then BIP may have to fund a larger share of GD Towers' growth capex or seek a new co-investor within 4 quarters.",
+      "source": "SoftBank Acquisition of DigitalBridge Press Release (September 30, 2026) & GD Towers Filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PBR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Petrobras is the anchor gas transportation shipper on BIP's Brazilian regulated gas pipeline network (NTS), accounting for a majority of NTS's contractual revenues.",
+      "revenue_exposure": "unknown (majority of NTS segment revenue per BIP Form 20-F Risk Factors; legacy contracts face 2025-2026 renewal windows)",
+      "strength": "strong",
+      "hypothesis": "If PBR reduces contracted firm capacity during post-2025 NTS contract renewals under Brazil's New Gas Law, then BIP's Utilities segment FFO will experience margin pressure within 2-4 quarters.",
+      "source": "Brookfield Infrastructure Partners Form 20-F Risk Factors (2025/2026) & BNamericas",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "ExxonMobil is a major Gulf Coast-to-East Coast refined products shipper on BIP's Colonial Pipeline (acquired in 2025 for ~$9B EV).",
+      "revenue_exposure": "unknown (Colonial Pipeline is a core Midstream asset; exact shipper share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If XOM successfully wins FERC tariff or batch-specification concessions in its 2025-2026 Colonial Pipeline dispute, then BIP's Midstream segment FFO per barrel will decline within 2-4 quarters.",
+      "source": "S&P Global & Pipeline Journal Colonial Pipeline FERC Dispute Reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Chevron is a major refined products shipper on BIP's Colonial Pipeline and joined industry protests against Colonial's 2025 FERC gasoline specification changes.",
+      "revenue_exposure": "unknown (exact shipper volume share on Colonial Pipeline undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If CVX diverts Gulf Coast refined product volumes to marine or competing pipelines due to FERC tariff disputes, then Colonial Pipeline utilization and BIP Midstream FFO will soften within 2 quarters.",
+      "source": "S&P Global Colonial Pipeline FERC Dispute Coverage (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BP is a major refined products shipper on BIP's Colonial Pipeline that formally protested Colonial's 2025 FERC tariff and grade-consolidation filing.",
+      "revenue_exposure": "unknown (exact shipper volume share on Colonial Pipeline undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If BP reduces East Coast refined product shipments on Colonial Pipeline following adverse FERC rulings, then BIP's Midstream throughput revenues will dip within 2 quarters.",
+      "source": "S&P Global Colonial Pipeline FERC Dispute Coverage (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHEL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Shell remains a major refined products shipper on Colonial Pipeline after selling its 16.125% equity stake in Colonial Enterprises to BIP and partners for $1.45B in 2025.",
+      "revenue_exposure": "unknown (SHEL exited 16.125% equity stake in 2025; ongoing shipper volume undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If SHEL cuts East Coast fuel distribution volumes shipped via Colonial Pipeline, then BIP's Midstream segment volume growth will slow within 2-4 quarters.",
+      "source": "Shell Press Release on Colonial Enterprises Divestment (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Union Pacific is a primary Class I railroad interchange partner to BIP's Genesee & Wyoming (G&W) short-line network; UNP's proposed $85B merger with NSC directly affects G&W routing.",
+      "revenue_exposure": "unknown (G&W is a core BIP Transport asset; split into 3 regional entities announced Nov 2026)",
+      "strength": "strong",
+      "hypothesis": "If the Surface Transportation Board approves the UNP-NSC merger with unfavorable gateway switching rules, then G&W's interline carload volumes will decline within 2-4 quarters of closing.",
+      "source": "Trains.com & Genesee & Wyoming Restructuring Announcements (2025-Nov 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NSC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Norfolk Southern is a major Class I interchange partner for G&W in the eastern US and a party to the proposed $85B transcontinental merger with UNP.",
+      "revenue_exposure": "unknown (interline short-line/Class I freight rail relationship)",
+      "strength": "moderate",
+      "hypothesis": "If NSC and UNP consolidate eastern-western traffic onto single-line hauls bypassing G&W short lines, then BIP's North American rail FFO will face volume headwinds within 4 quarters.",
+      "source": "US Transport News & Trains.com (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CSX is a primary eastern Class I railroad interchange partner to G&W and has actively contested terminal switching and gateway terms in the proposed UNP-NSC merger.",
+      "revenue_exposure": "unknown (interline short-line/Class I freight rail relationship)",
+      "strength": "moderate",
+      "hypothesis": "If CSX expands eastern short-line interchange incentives to counter a UNP-NSC merger, then G&W's eastern carload volumes will increase within 2-3 quarters.",
+      "source": "Trains.com STB & Gateway Coverage (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Microsoft is a leading hyperscale cloud and AI tenant driving leasing demand across BIP's global data center platforms (Compass Datacenters, Data4, and DCI).",
+      "revenue_exposure": "unknown (BIP Data segment generated $502M FFO in FY2025 and $172M in Q3 2026; individual tenant shares undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If MSFT decelerates AI data center leasing or shifts capex away from third-party wholesale builds, then BIP's Data segment organic FFO growth will slow from its >25% pace within 2-4 quarters.",
+      "source": "Brookfield AI Infrastructure & Hyperscaler Outlook Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Amazon (AWS) is a major hyperscale tenant driving wholesale data center leasing and clean-energy demand across BIP's North American and European campuses.",
+      "revenue_exposure": "unknown (individual tenant share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If AMZN curtails third-party wholesale colocation leases in favor of self-build campuses, then Compass Datacenters and Data4 backlog conversion will slow within 2-4 quarters.",
+      "source": "Brookfield Hyperscaler Data Center Demand Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Alphabet (Google Cloud) is a major hyperscale customer driving demand for BIP's high-density, liquid-cooled AI data centers and dedicated power solutions.",
+      "revenue_exposure": "unknown (individual tenant share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If GOOGL reduces external data center lease commitments in North America or Europe, then BIP's Data segment development yields will compress within 3-4 quarters.",
+      "source": "Brookfield Hyperscaler Data Center Demand Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Meta is a core hyperscale AI infrastructure tenant driving high-density data center and behind-the-meter power demand across Brookfield's digital platforms.",
+      "revenue_exposure": "unknown (individual tenant share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If META pauses large-scale AI training cluster lease signings, then BIP's Data segment leasing backlog will decelerate within 2-4 quarters.",
+      "source": "Brookfield Hyperscaler Data Center Demand Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "supplies_to",
+      "type": "cloud",
+      "what": "Oracle is an expanding hyperscale cloud/AI tenant leasing high-density capacity from third-party developers including Brookfield's data center platforms.",
+      "revenue_exposure": "unknown (individual tenant share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If ORCL scales back OCI data center expansion capex, then wholesale hyperscale absorption at Compass Datacenters will slow within 2-4 quarters.",
+      "source": "Brookfield & Data Center Frontier Hyperscaler Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Equinix competes directly with BIP's Centersquare (Cyxtera/Evoque) retail colocation platform and Data4/Compass in global interconnection and data center leasing.",
+      "revenue_exposure": "unknown (direct market competitor in Data segment)",
+      "strength": "strong",
+      "hypothesis": "If EQIX accelerates retail and xScale hyperscale pricing discounts in North America or Europe, then BIP's Data segment colocation renewal spreads will compress within 2-3 quarters.",
+      "source": "BIP Form 20-F & Data Center Frontier (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Digital Realty competes directly with BIP's Compass Datacenters, Data4, and Centersquare for hyperscale and enterprise data center deployments globally.",
+      "revenue_exposure": "unknown (direct market competitor in Data segment)",
+      "strength": "strong",
+      "hypothesis": "If DLR secures scarce utility grid interconnections ahead of Compass or Data4 in tier-1 markets, then BIP's data center market share capture will lag within 2-4 quarters.",
+      "source": "BIP Form 20-F & Data Center Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "American Tower competes with BIP's global telecom tower platforms (GD Towers in Europe and Summit Digitel in India) for carrier tenancies and tower acquisitions.",
+      "revenue_exposure": "unknown (direct market competitor in telecom towers)",
+      "strength": "moderate",
+      "hypothesis": "If AMT aggressively bids for European or Indian tower portfolios, then BIP's tower M&A returns and tenancy growth will face competitive pressure within 4 quarters.",
+      "source": "BIP Form 20-F & Telecom Infrastructure Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KMI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Kinder Morgan was BIP's 37.5% co-owner and operator in NGPL until BIP sold its remaining 25% stake to ArcLight in Q2 2025, and remains a North American midstream competitor.",
+      "revenue_exposure": "unknown (BIP exited NGPL in Q2 2025, generating >$1.7B cumulative proceeds)",
+      "strength": "weak",
+      "hypothesis": "If KMI expands competing Gulf Coast-to-Midwest gas pipeline capacity, then BIP's remaining North American midstream assets will face greater re-contracting competition within 4 quarters.",
+      "source": "Nasdaq & Offshore Technology NGPL Sale Report (March 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "KKR is a global infrastructure and digital real estate competitor to BIP, and exited its 23.44% stake in Colonial Enterprises when BIP acquired Colonial in 2025.",
+      "revenue_exposure": "unknown (KKR sold its 23.44% Colonial stake in the 2025 $9B transaction)",
+      "strength": "moderate",
+      "hypothesis": "If KKR deploys larger dedicated infrastructure and AI data center funds at lower return hurdles, then BIP's M&A pipeline win rate will decline within 4 quarters.",
+      "source": "Brookfield Colonial Enterprises Acquisition Disclosures (2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "BIP's consolidated revenue (~$23.1B in FY2025) is diversified across Utilities, Transport, Midstream, and Data, with 90%-95% of Adjusted EBITDA backed by regulated frameworks or long-term take-or-pay/throughput contracts and no single customer disclosed as >10% of consolidated revenue. However, BIP's Form 20-F Risk Factors disclose high single-customer concentration within specific operating subsidiaries—most notably its Brazilian regulated gas transmission business (NTS), where Petrobras (PBR) represents a majority of contractual and regulated revenues, as well as concentrated track-access agreements in Transport rail operations.",
+  "key_risks": [
+    "Regulatory and shipper pushback at Colonial Pipeline (acquired 2025), where ExxonMobil, Chevron, and BP have contested 2025 FERC tariff and gasoline specification changes.",
+    "Contract renewal and volume re-contracting risk at Brazilian gas pipeline NTS as legacy Petrobras (PBR) transportation agreements hit 2025-2026 expiration windows.",
+    "Execution, construction, and counterparty utilization risk across massive digital/AI capital commitments—including the up to $30B Intel SCIP Arizona foundry JV and the $25B Bloom Energy fuel cell framework.",
+    "Rail gateway and switching disruption from the proposed $85B Union Pacific (UNP) and Norfolk Southern (NSC) merger affecting Genesee & Wyoming (G&W) interline volumes ahead of G&W's January 2027 three-way split.",
+    "Interest rate, refinancing, and capital recycling dependency given BIP's ~$473M annual corporate FFO drag and reliance on asset sales (e.g., NGPL exit) and non-recourse debt (e.g., GD Towers' €7.7B refinancing) to fund growth."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:45:06",
+    "seconds": 85
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "ticker": "BMY",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson is BMY's largest U.S. pharmaceutical wholesaler, distributing BMY's oncology, cardiovascular, and immunology medicines across hospitals and pharmacies.",
+      "revenue_exposure": "~36% of BMY U.S. gross revenues (~25% est. of total BMY revenue, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If McKesson experiences a major U.S. distribution disruption or inventory destocking event, then BMY's U.S. quarterly net sales will decline by >5% within 1-2 quarters.",
+      "source": "Bristol-Myers Squibb FY2025 Form 10-K (ended Dec 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora (formerly AmerisourceBergen) is BMY's second-largest U.S. wholesale distributor, handling specialty and retail drug logistics.",
+      "revenue_exposure": "~29% of BMY U.S. gross revenues (~20% est. of total BMY revenue, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Cencora loses a major U.S. oncology clinic or health-system GPO contract, then BMY's U.S. Growth Portfolio volume growth will slow by >200 bps within 2 quarters.",
+      "source": "Bristol-Myers Squibb FY2025 Form 10-K (ended Dec 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health is BMY's third-largest U.S. pharmaceutical wholesaler, providing nationwide distribution for legacy and growth products.",
+      "revenue_exposure": "~22% of BMY U.S. gross revenues (~15% est. of total BMY revenue, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Cardinal Health alters generic-to-brand stocking ratios ahead of Eliquis or Revlimid generic entries, then BMY's Legacy Portfolio U.S. revenue will swing by >3% within 1 quarter.",
+      "source": "Bristol-Myers Squibb FY2025 Form 10-K (ended Dec 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "BMY and Pfizer co-develop and co-commercialize the blockbuster oral anticoagulant Eliquis globally under a 50/50 profit-sharing alliance.",
+      "revenue_exposure": "~30.0% of BMY total revenue ($14,443M alliance revenue, $6,980M profit-share paid to PFE in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Eliquis faces earlier-than-expected U.S. generic entry or Medicare price negotiation pressure, then both BMY's total revenue and Pfizer's alliance profit-share income will drop by >10% within 4 quarters.",
+      "source": "Bristol-Myers Squibb FY2025 Form 10-K (ended Dec 31, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "BMY commercializes the anemia therapy Reblozyl ($2.3B FY2025 sales) and pays Merck tiered 20%-24% royalties on North American net sales under the inherited Acceleron agreement.",
+      "revenue_exposure": "~0.8% of MRK total revenue ($525M Reblozyl alliance revenue in MRK FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If BMY's Reblozyl North American net sales grow by >20% year-over-year, then Merck's Reblozyl alliance royalty revenue will increase by >$100M annually within 4 quarters.",
+      "source": "Merck & Co. FY2025 Form 10-K & BMY FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Merck's Keytruda is the primary immuno-oncology rival to BMY's flagship checkpoint inhibitor Opdivo ($10.0B FY2025 sales) and subcutaneous Opdivo Qvantig.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Merck's subcutaneous Keytruda formulation gains faster-than-expected oncology market share, then BMY's Opdivo and Opdivo Qvantig combined revenue growth will decelerate by >300 bps within 4 quarters.",
+      "source": "BMY FY2025 Form 10-K & Q3 2026 Earnings Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AbbVie competes directly with BMY in immunology (Skyrizi/Rinvoq vs. BMY's Sotyktu at $291M FY2025 sales, Orencia, and Zeposia) and hematology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AbbVie's Skyrizi and Rinvoq expand label share in psoriasis and inflammatory bowel disease, then BMY's Sotyktu and Zeposia revenue will miss consensus growth targets by >10% within 4 quarters.",
+      "source": "BMY FY2025 Form 10-K & Industry Competitive Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GILD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Gilead Sciences (Kite) competes head-to-head in autologous CAR-T cell therapy with Yescarta and Tecartus against BMY's Breyanzi ($1.4B FY2025 sales) and Abecma.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BMY's Breyanzi captures additional earlier-line lymphoma share and manufacturing slots, then Gilead's Yescarta U.S. revenue growth will slow by >500 bps within 2-4 quarters.",
+      "source": "BMY FY2025 Form 10-K (Breyanzi $1.4B FY2025 revenue)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roche competes with BMY in immuno-oncology (Tecentriq vs. Opdivo) and hematology/neuroscience franchises.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Roche's Tecentriq or bispecific antibodies gain preferred NSCLC or lymphoma guidelines, then BMY's European and U.S. Opdivo share will decline by >100 bps within 4 quarters.",
+      "source": "BMY Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AstraZeneca competes with BMY in immuno-oncology (Imfinzi vs. Opdivo) and emerging oncology/ADC pipelines.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AstraZeneca's Imfinzi expands perioperative lung cancer adoption, then BMY's Opdivo lung cancer indication growth will decelerate within 4 quarters.",
+      "source": "BMY Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eli Lilly competes with BMY in immunology (Taltz/Omvoh vs. Sotyktu/Zeposia) and neuroscience R&D.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eli Lilly's immunology biologics win preferred PBM tiering over oral TYK2 inhibitors, then BMY's Sotyktu commercial ramp will undershoot expectations within 4 quarters.",
+      "source": "BMY Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amgen competes with BMY in multiple myeloma and hematologic malignancies (Kyprolis, Blincyto vs. Revlimid, Pomalyst, Abecma).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amgen's bispecific and myeloma therapies gain earlier-line adoption, then BMY's Legacy and CAR-T myeloma revenues will decline faster than modeled within 4 quarters.",
+      "source": "BMY Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "BMY expanded its strategic collaboration with NVIDIA in July 2026 to deploy an NVIDIA DGX SuperPOD powered by DGX Vera Rubin NVL72 systems and BioNeMo for AI drug discovery.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BMY's NVIDIA DGX Vera Rubin SuperPOD deployment compresses preclinical candidate nomination timelines as targeted, then BMY's early-stage IND filings per R&D dollar will rise within 6-8 quarters.",
+      "source": "Bristol-Myers Squibb Press Release (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "BMY partnered with Microsoft in January 2026 to deploy FDA-cleared radiology AI algorithms via Microsoft's Precision Imaging Network for early lung cancer detection.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft's Precision Imaging Network increases early-stage lung nodule diagnosis across U.S. health systems, then BMY's early-stage Opdivo utilization will increase within 4-6 quarters.",
+      "source": "Bristol-Myers Squibb Press Release (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Accenture partners with BMY to scale enterprise generative AI across R&D, supply chain, and commercialization, including the Workbench Phase III clinical trial accelerator.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BMY's Accenture-built Workbench platform reduces Phase III trial enrollment bottlenecks, then BMY's late-stage trial cycle times will shorten within 4-8 quarters.",
+      "source": "Accenture Case Study & BMY Collaboration Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "BMY uses Veeva Systems' commercial and Medical, Legal, and Regulatory (MLR) software platform, including AI-enabled agentic MLR workflows for promotional approvals.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BMY expands adoption of Veeva's AI-enabled MLR and commercial cloud suite, then Veeva's enterprise subscription expansion rate in large-pharma accounts will remain resilient within 2-4 quarters.",
+      "source": "Veeva Summit Disclosures (Late 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "CVS Health (CVS Caremark PBM and specialty pharmacy) manages formulary placement, rebates, and prior authorization for BMY's Eliquis, Cobenfy, and specialty oncology brands.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark removes Eliquis or Cobenfy from preferred commercial or Medicare Part D formularies, then BMY's U.S. net prescription volume for that brand will fall by >10% within 2 quarters.",
+      "source": "U.S. PBM Formulary Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UNH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "UnitedHealth Group's Optum Rx manages national formulary tiering and utilization management for BMY products including Eliquis and Cobenfy.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Optum Rx tightens prior authorization or step-therapy criteria on Cobenfy, then BMY's Cobenfy launch trajectory in schizophrenia will decelerate within 2 quarters.",
+      "source": "Optum Rx Formulary & Product Review Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BNTX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "In June 2025, BMY and BioNTech entered a global 50/50 co-development and co-commercialization deal for PD-L1 x VEGF-A bispecific pumitamig (BNT327), with $1.5B upfront, $2.0B anniversary payments (2026-2028), and up to $7.6B milestones.",
+      "revenue_exposure": "unknown (pre-commercial; $1.5B upfront + $2.0B 2026-2028 payments from BMY to BNTX)",
+      "strength": "critical",
+      "hypothesis": "If pumitamig (BNT327) fails primary endpoints in Phase III ES-SCLC or TNBC trials, then BMY will record material IPRD/pipeline impairment and BioNTech's contingent milestone expectations ($7.6B) will drop sharply within 1 quarter of readout.",
+      "source": "Bristol-Myers Squibb FY2025 Form 10-K & June 2025 Press Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HALO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "BMY licenses Halozyme's ENHANZE (rHuPH20) subcutaneous delivery technology for Opdivo Qvantig ($238M FY2025 sales; $334M in Q3 2026), paying royalties to Halozyme.",
+      "revenue_exposure": "unknown (BMY Opdivo Qvantig $238M FY2025; part of HALO's $868M FY2025 royalty revenue)",
+      "strength": "strong",
+      "hypothesis": "If BMY converts >25% of intravenous Opdivo patients to subcutaneous Opdivo Qvantig, then Halozyme's annual ENHANZE royalty revenue will grow by >$50M within 4 quarters.",
+      "source": "BMY FY2025 Form 10-K, Q3 2026 Earnings & Halozyme FY2025 Release",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LZAGY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "In May 2026, BMY entered an exclusive single-target ADC licensing agreement with Lonza for its SYNtecan linker-payload and GlycoConnect/HydraSpace technologies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BMY advances the Lonza-licensed ADC candidate into Phase I/II clinical trials, then Lonza will recognize development milestone and clinical manufacturing revenue within 4-6 quarters.",
+      "source": "Lonza & CHEManager Disclosures (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JNJ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Johnson & Johnson competes directly with BMY across anticoagulants (Xarelto vs. Eliquis), immunology (Tremfya vs. Sotyktu), and multiple myeloma (Darzalex/Carvykti vs. Revlimid/Abecma).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If J&J's Carvykti expands community-center CAR-T capacity faster than BMY's Abecma, then BMY's Abecma myeloma market share will continue to contract within 2-4 quarters.",
+      "source": "BMY Competitive Landscape Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RPRX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Royalty Pharma holds indirect royalty interests tied to BMY's Cobenfy (via its PureTech Health / Karuna Therapeutics agreement), while historical BMY diabetes royalties expired in late 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If BMY's Cobenfy receives label expansion in Alzheimer's disease psychosis (ADEPT trials) and exceeds $1B annual sales, then Royalty Pharma's cash receipts from the PureTech/Karuna royalty stream will accelerate within 4 quarters.",
+      "source": "Royalty Pharma SEC Filings & 2026 Proxy Statement",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "BMY exhibits extreme downstream wholesaler concentration in the United States: McKesson (36%), Cencora (29%), and Cardinal Health (22%) together accounted for 87% of BMY's U.S. gross revenues in FY2025 (per BMY FY2025 Form 10-K, where U.S. net revenues were $33,279M out of $48,194M total consolidated revenues).",
+  "key_risks": [
+    "Patent cliff and generic/IRA pricing erosion on Legacy Portfolio anchors, led by Eliquis ($14.4B FY2025 alliance revenue, ~30% of total revenue) and ongoing Revlimid erosion (-47% YoY in Q3 2026).",
+    "High wholesaler concentration (87% of U.S. gross revenues via MCK, COR, and CAH) creates working-capital and inventory-destocking sensitivity.",
+    "Execution and clinical readout risk on multi-billion-dollar external BD commitments, including BioNTech's pumitamig ($1.5B upfront + $2.0B anniversary payments + $7.6B milestones), SystImmune's iza-bren, Hengrui's 13-program alliance, and Cobenfy label-expansion trials.",
+    "Intense competitive pressure from Merck's Keytruda against Opdivo ($10.0B FY2025), requiring rapid patient conversion to Halozyme-enabled Opdivo Qvantig ahead of Opdivo LOE."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:46:37",
+    "seconds": 63
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "ticker": "JKHY",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Google Cloud provides public cloud infrastructure, agentic AI cybersecurity defense (June 2026), and Google Cloud Universal Ledger (GCUL) tokenized deposit integration (October 2026) for JKHY's ~7,400 financial institution clients.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud experiences a major service outage or delays GCUL production rollout by more than two quarters, then JKHY's cloud migration timeline and tokenized deposit adoption among community banks will slow measurably within 2 quarters.",
+      "source": "Jack Henry press releases (June 2026 & October 2026), https://www.jackhenry.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Microsoft Azure hosts targeted non-core JKHY workloads under its multi-cloud modernization strategy, and Microsoft Entra ID integrates with JKHY's LoanVantage and JHA OpenAnywhere.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft increases Azure enterprise cloud pricing by >10% or deprecates Entra ID banking connectors, then JKHY's cloud hosting costs will rise and non-core workload migration margins will compress within 2-4 quarters.",
+      "source": "Jack Henry & Banno documentation (2025-2026), https://www.jackhenry.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa integrates Visa Direct into Jack Henry Rapid Transfers (launched Feb 2025) and processes debit/credit card network volume for JKHY's Payments segment.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa raises Visa Direct or debit network routing fees for community financial institutions, then JKHY's Payments segment transaction margins or Rapid Transfers adoption rate will decline within 2 quarters.",
+      "source": "Jack Henry press release (February 3, 2025), https://www.jackhenry.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard integrates Mastercard Move into Jack Henry Rapid Transfers (launched Mar 2025) and supports debit/credit card processing across JKHY's bank and credit union clients.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard experiences a prolonged network settlement disruption or alters Mastercard Move pricing tiers, then JKHY's Rapid Transfers volume growth will decelerate within 1-2 quarters.",
+      "source": "Jack Henry / PR Newswire press release (March 17, 2025), https://www.prnewswire.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv is one of JKHY's two primary legacy 'big three' competitors in US core banking processing, digital banking, and payment solutions for banks and credit unions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fiserv aggressively discounts bundled core-plus-payments renewals in the community bank tier, then JKHY's Core and Payments net new win rates will moderate within 2-4 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fidelity National Information Services (FIS) is a primary competitor to JKHY in core processing, digital banking, and payment services for financial institutions.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If FIS accelerates cloud-native core modernization wins among regional banks ($1B-$10B+ assets), then JKHY's upmarket core conversion pipeline will face heightened pricing pressure within 3-4 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "JKHY has remarketing and maintenance agreements with IBM to source and resell IBM Power Systems servers and related hardware to financial institution clients.",
+      "revenue_exposure": "<5% of JKHY total revenue (hardware is a subcomponent of Services & Support, which was 56.9% of FY2026 revenue)",
+      "strength": "strong",
+      "hypothesis": "If IBM discontinues or delays next-generation IBM Power Systems hardware releases, then JKHY's on-premise hardware resale revenue and legacy core refresh cycles will decline within 2-3 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "JKHY purchases and resells Dell servers and workstations that complement its core banking and complementary software deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell experiences enterprise server supply chain lead-time extensions >8 weeks, then JKHY's hardware fulfillment revenue recognition will shift out by 1-2 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HPE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "JKHY purchases and resells Hewlett Packard Enterprise servers and workstations alongside its financial institution software solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HPE increases server hardware list prices by >10%, then JKHY's hardware resale gross margins will compress unless passed through to bank clients within 1-2 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNVGY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "JKHY purchases and resells Lenovo servers and workstations to complement its software solutions for banks and credit unions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lenovo faces US import restrictions or supply disruptions on enterprise workstations, then JKHY will shift hardware resale volume toward Dell or HPE within 1-2 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "JKHY purchases and resells Cisco servers, networking gear, and workstations to support bank and credit union IT infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cisco suffers a critical enterprise networking vulnerability or hardware delivery delay, then JKHY's client infrastructure deployment timelines will slip by 1-2 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAJPY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "JKHY purchases and resells Canon check scanners to financial institution clients as complementary branch and remote deposit capture hardware.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Canon discontinues commercial check scanner lines, then JKHY will reallocate check-capture hardware procurement to Digital Check, Epson, or Panini within 2 quarters.",
+      "source": "Jack Henry & Associates FY2026 Form 10-K (filed August 28, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ServiceNow offers Financial Services Operations (FSO) integration with JKHY's jXchange API, enabling bank service agents to query SilverLake core account data inside ServiceNow.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow expands FSO adoption among mid-sized US banks, then JKHY's jXchange API ecosystem stickiness and complementary integration attach rates will increase within 2-4 quarters.",
+      "source": "ServiceNow Store FSO integration listing (2025-2026), https://store.servicenow.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce Financial Services Cloud and MuleSoft integrate with JKHY's SilverLake, Symitar, and Banno cores to connect CRM and commercial onboarding workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce alters MuleSoft API connector licensing for core banking integrations, then joint JKHY-CRM bank clients will experience higher integration costs within 2-3 quarters.",
+      "source": "Industry integration disclosures (2025-2026), https://www.ccgcatalyst.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes with JKHY's community bank and credit union clients for digital P2P payments, deposits, and retail financial services, including pursuing an ILC charter in 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal obtains a bank/ILC charter and captures higher retail deposit share from community banks, then JKHY's bank clients will accelerate spending on Banno and Rapid Transfers within 2-4 quarters.",
+      "source": "Bank Director 2026 Technology Survey sponsored by Jack Henry (2026), https://www.bankdirector.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block (Cash App / Square) is cited in JKHY-sponsored industry surveys as a top fintech competitive threat to community banks' consumer deposits and small-business payments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Block expands Cash App consumer banking penetration, then JKHY's SMB and retail banking clients will face deposit attrition, driving demand for JKHY's Tap2Local and Zelle for Small Business within 2-4 quarters.",
+      "source": "Bank Director 2026 Technology Survey sponsored by Jack Henry (2026), https://www.quantisnow.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "QTWO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Q2 Holdings (expansion candidate) competes directly with JKHY's Banno Digital Platform in retail and commercial digital banking for community and regional financial institutions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Q2 Holdings wins major multi-core digital banking mandates from JKHY core clients, then JKHY's Banno attach rate on new core wins will decline within 2-3 quarters.",
+      "source": "Digital banking competitive landscape reports (2025-2026), https://www.ccgcatalyst.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALKT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alkami Technology (expansion candidate) is a cloud-native digital banking competitor to JKHY's Banno suite, having expanded account opening capabilities via its MANTL acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alkami bundles MANTL onboarding to win digital banking RFPs at JKHY core banks, then JKHY's Complementary segment growth will decelerate within 2-4 quarters.",
+      "source": "Alkami / fintech industry filings and news (2025-2026), https://www.alkami.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VYX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "NCR Voyix (expansion candidate) competes with JKHY in digital banking and payment solutions for community and regional financial institutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NCR Voyix restructures or divests digital banking assets, then JKHY will gain net incremental Banno migration opportunities within 2-4 quarters.",
+      "source": "Jack Henry competitive disclosures & industry comparisons (2025-2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NCNO",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "nCino (expansion candidate) provides cloud commercial loan origination software that integrates with JKHY's SilverLake and Symitar core banking platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If nCino loses commercial LOS market share to in-house or competing platforms, then JKHY's SilverLake commercial lending API integration demand will soften within 2-3 quarters.",
+      "source": "Banking technology integration disclosures (2025-2026), https://www.finspectra.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EFX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Equifax (expansion candidate) maintains commercial partner agreements with JKHY to provide linked credit and identity data interface solutions to JKHY's financial institution clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equifax experiences a data interface outage or raises credit-check API fees, then JKHY's loan origination and account-opening workflow partners will face higher costs within 1-2 quarters.",
+      "source": "Jack Henry & Associates SEC filings / proxy disclosures (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Jack Henry & Associates' FY2026 Form 10-K (fiscal year ended June 30, 2026; total GAAP revenue $2.544B), JKHY serves a highly diversified base of thousands of community/regional banks, credit unions, and corporate clients, and no single customer accounts for a material concentration (10% or more) of consolidated revenues or accounts receivable.",
+  "key_risks": [
+    "Reliance on third-party public cloud hyperscalers (Google Cloud, Microsoft Azure) and colocation facilities under the EC2030 data center consolidation initiative creates vendor concentration, migration execution, and margin transition risks.",
+    "Cybersecurity vulnerabilities at third-party integrated fintechs, payment networks (Visa, Mastercard), or cloud vendors could disrupt JKHY's core processing and funds settlement operations and create financial/reputational liability.",
+    "Intense competition from larger core/payment incumbents (FISV, FIS), pure-play cloud digital banking vendors (QTWO, ALKT), and non-bank fintechs (PYPL, XYZ) pursuing bank charters and deposit share.",
+    "Payment processing and settlement exposure across debit, ACH, Zelle, RTP, and FedNow creates operational error and counterparty default risks during short-term settlement credit issuance.",
+    "Hardware remarketing dependence on OEMs (IBM Power Systems, DELL, HPE, LNVGY, CSCO, CAJPY) exposes a subcomponent of Services & Support revenue to OEM supply chain and product lifecycle shifts."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:49:01",
+    "seconds": 55
+  }
+}

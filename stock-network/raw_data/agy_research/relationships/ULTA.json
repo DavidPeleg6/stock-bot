@@ -1,0 +1,283 @@
+{
+  "ticker": "ULTA",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "LRLCY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies prestige and mass cosmetics, skincare, and haircare brands stocked across Ulta Beauty stores and e-commerce.",
+      "revenue_exposure": "unknown (part of Ulta's top 10 brand partners representing ~51% of Ulta FY2025 net sales; FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If L'Oreal experiences a major supply disruption or shifts top-tier exclusives away from Ulta, then Ulta Beauty's comparable store sales growth will decelerate within 1-2 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies core prestige skincare, makeup, and fragrance brands (including MAC, Clinique, and Estee Lauder) that anchor Ulta's prestige assortment.",
+      "revenue_exposure": "unknown (part of Ulta's top 10 brand partners representing ~51% of Ulta FY2025 net sales; FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Estee Lauder launches new prestige brand exclusives at Ulta rather than department stores, then Ulta's prestige beauty market share will expand within 2 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K (for fiscal year ended January 31, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ELF",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies high-velocity masstige cosmetics and skincare products that drive Gen Z and value-oriented foot traffic at Ulta.",
+      "revenue_exposure": "12% of ELF net sales in FY2025 (ended March 31, 2025), declining below 10% in FY2026 (e.l.f. Beauty Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ulta reduces e.l.f. Beauty endcap space in favor of emerging masstige brands, then e.l.f. Beauty's U.S. retail sell-through growth will slow within 1-2 quarters.",
+      "source": "e.l.f. Beauty FY2025 and FY2026 Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COTY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies prestige fragrances and consumer beauty cosmetics distributed across Ulta's omnichannel footprint.",
+      "revenue_exposure": "unknown (<10% of COTY global net revenues; Coty Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Coty loses a major prestige fragrance license, then Ulta's fragrance category sales growth will face headwinds within 2 quarters.",
+      "source": "Coty Inc. Form 10-K and Ulta Beauty FY2025 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Supplies mass-market haircare and skincare brands such as Olay and Pantene for Ulta's mass beauty aisles.",
+      "revenue_exposure": "unknown (<1% of PG net sales)",
+      "strength": "moderate",
+      "hypothesis": "If Procter & Gamble increases promotional discounting on mass haircare at Walmart and Target, then Ulta's mass haircare gross margins will compress within 1-2 quarters.",
+      "source": "Procter & Gamble FY2026 Form 10-K / Ulta Beauty assortment disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Operated ~600 Ulta Beauty at Target shop-in-shops generating royalty/other revenue under a 5-year agreement mutually set to end on August 16, 2026.",
+      "revenue_exposure": "unknown (included within Ulta's Other revenue; FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ulta fails to recapture displaced Target shop-in-shop loyalty members into standalone stores after August 2026, then Ulta's Other revenue and active loyalty member growth will decelerate within 2 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K & August 14, 2025 joint non-renewal announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BFH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Issues and manages the private-label Ulta Beauty Rewards Credit Card and co-branded Mastercard via subsidiary Comenity Capital Bank.",
+      "revenue_exposure": ">=10% of BFH total net interest and non-interest income (Bread Financial Form 10-K); ~$669M credit card revenue for Ulta (~5.4% of FY2025 net sales)",
+      "strength": "critical",
+      "hypothesis": "If Bread Financial tightens consumer credit underwriting standards, then Ulta's co-branded credit card approval rates and Other revenue growth will decline within 1-2 quarters.",
+      "source": "Bread Financial Form 10-K & Ulta Beauty FY2025 Form 10-K Note 3",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Google Cloud infrastructure (BigQuery, GKE) and Gemini Enterprise AI powering Ulta AI shopping assistant and Universal Commerce Protocol integration.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If Ulta's Gemini-powered Ulta AI assistant sustains higher digital conversion rates, then Ulta's e-commerce sales mix will increase by at least 100 bps within 4 quarters.",
+      "source": "Ulta Beauty & Google Cloud announcements (2026) and Ulta Q1/Q2 2026 earnings call transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides SAP S/4HANA ERP and SAP Fiori applications powering core enterprise resource planning, BOPIS, and real-time inventory visibility.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "strong",
+      "hypothesis": "If an SAP S/4HANA system outage or upgrade delay occurs during peak holiday volume, then Ulta's BOPIS and omnichannel fulfillment rates will degrade within days.",
+      "source": "SAP & Red Hat case studies and Ulta Beauty IT disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MANH",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Manhattan Warehouse Management System (WMS) across Ulta's distribution center network to orchestrate store replenishment and e-commerce fulfillment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ulta experiences integration delays deploying Manhattan WMS with new AutoStore automation in its Salt Lake City DC, then Ulta's supply chain unit fulfillment costs will rise within 1-2 quarters.",
+      "source": "ProShip / Supply Chain Dive logistics disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides IBM Sterling order management capabilities integrated with Manhattan WMS and SAP ERP to route ship-from-store and omnichannel orders.",
+      "revenue_exposure": "unknown (<1% of IBM software revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Ulta expands ship-from-store volume beyond 1,000 stores, then IBM Sterling order routing volume and associated software maintenance spend will rise within 2 quarters.",
+      "source": "ProShip / Ulta Beauty fulfillment stack disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CART",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides nationwide same-day delivery from 1,400+ Ulta Beauty stores with Ulta Beauty Rewards account linking (launched January 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Instacart increases beauty delivery promotions, then Ulta's third-party same-day digital order volume will grow faster than total e-commerce sales within 2 quarters.",
+      "source": "Instacart & Ulta Beauty partnership announcement (January 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides on-demand beauty delivery across 1,350+ Ulta Beauty stores in all 50 states via the DoorDash marketplace.",
+      "revenue_exposure": "unknown (<1% of DASH revenue)",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash reduces consumer delivery fees for non-restaurant retail, then Ulta's on-demand order frequency on DoorDash will increase within 1-2 quarters.",
+      "source": "DoorDash & Retail Dive coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides on-demand and scheduled same-day delivery from 1,500+ Ulta Beauty stores via Uber Eats with Uber One member perks (launched May 2026).",
+      "revenue_exposure": "unknown (<1% of UBER Delivery revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Uber One subscriber penetration rises in U.S. suburban markets, then Ulta's incremental same-day delivery sales via Uber Eats will accelerate within 2 quarters.",
+      "source": "Uber Eats & Ulta Beauty partnership announcement (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides Afterpay Buy Now, Pay Later installment checkout for U.S. shoppers on Ulta.com and the Ulta Beauty app.",
+      "revenue_exposure": "unknown (<1% of XYZ revenue)",
+      "strength": "weak",
+      "hypothesis": "If Ulta shifts BNPL promotional placement toward Klarna following its June 2026 launch, then Afterpay's share of Ulta digital checkout volume will decline within 2 quarters.",
+      "source": "Ulta Beauty checkout disclosures & Klarna June 2026 partnership release",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides PayPal digital wallet and Pay Later payment processing on Ulta Beauty's e-commerce platform.",
+      "revenue_exposure": "unknown (<1% of PYPL revenue)",
+      "strength": "weak",
+      "hypothesis": "If PayPal introduces targeted beauty cashback offers in its app, then PayPal's checkout share on Ulta.com will increase within 1-2 quarters.",
+      "source": "PayPal & Ulta Beauty e-commerce checkout disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KIM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Leases open-air shopping center retail locations to Ulta Beauty across ~59-61 stores.",
+      "revenue_exposure": "~0.9% of KIM annualized base rent (~$14.7M-$15.5M+ ABR; Kimco Realty Form 10-K / supplemental)",
+      "strength": "moderate",
+      "hypothesis": "If Kimco Realty's open-air center occupancy rises above 96%, then Ulta's lease renewal spreads at Kimco properties will increase within 4 quarters.",
+      "source": "Kimco Realty Form 10-K and Top Tenants supplemental disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BRX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Leases open-air shopping center retail locations to Ulta Beauty across ~39 stores (top-10 national tenant for Brixmor).",
+      "revenue_exposure": "~0.7%-1.0% of BRX annualized base rent (~$10.5M ABR; Brixmor Form 10-K / supplemental)",
+      "strength": "moderate",
+      "hypothesis": "If Ulta accelerates standalone store openings in suburban power centers, then Ulta's store count within Brixmor's portfolio will expand within 4 quarters.",
+      "source": "Brixmor Property Group Form 10-K and tenant disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KRG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Leases open-air retail locations to Ulta Beauty across ~21-24 stores.",
+      "revenue_exposure": "~0.7%-0.8% of KRG annualized base rent (Kite Realty Group Form 10-K / supplemental)",
+      "strength": "weak",
+      "hypothesis": "If Kite Realty redevelops suburban lifestyle centers with higher-income demographics, then Ulta's store sales productivity in KRG centers will outperform chain average within 4 quarters.",
+      "source": "Kite Realty Group Form 10-K and supplemental disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LVMUY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Owns Sephora, Ulta Beauty's primary direct specialty beauty retail competitor across standalone U.S. stores and e-commerce.",
+      "revenue_exposure": "not_applicable",
+      "strength": "critical",
+      "hypothesis": "If Sephora aggressively expands prestige brand exclusives and promotional discounting, then Ulta Beauty's prestige cosmetics gross margin and market share will compress within 2 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K & 2025-2026 earnings call transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in mass and prestige beauty e-commerce via Amazon Premium Beauty and rapid Prime delivery.",
+      "revenue_exposure": "not_applicable",
+      "strength": "critical",
+      "hypothesis": "If Amazon secures additional tier-one prestige beauty brand storefronts, then Ulta's e-commerce traffic growth will decelerate within 2 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K (E-commerce competition risk factors)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KSS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in suburban off-mall beauty retail via hundreds of Sephora at Kohl's shop-in-shop locations.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If Sephora at Kohl's drives higher beauty loyalty sign-ups in overlapping suburban trade areas, then Ulta's comparable store traffic in those markets will soften within 2 quarters.",
+      "source": "Kohl's Form 10-K & Ulta Beauty competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in mass-market cosmetics, skincare, and haircare with everyday low pricing and expanding trend-forward beauty assortments.",
+      "revenue_exposure": "not_applicable",
+      "strength": "strong",
+      "hypothesis": "If U.S. consumer discretionary spending weakens, then value-oriented beauty shoppers will trade down from Ulta's mass aisle to Walmart within 1-2 quarters.",
+      "source": "Walmart Form 10-K & Ulta Beauty FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "M",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes in prestige beauty and fragrance through Macy's department store beauty counters and its Bluemercury specialty chain.",
+      "revenue_exposure": "not_applicable",
+      "strength": "moderate",
+      "hypothesis": "If Macy's expands Bluemercury standalone stores and prestige fragrance promotions, then Ulta's prestige fragrance market share gains will moderate within 2-4 quarters.",
+      "source": "Ulta Beauty FY2025 Form 10-K (Department store competition)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "As a direct-to-consumer specialty retailer (FY2025 net sales of $12.39B), Ulta Beauty has no single retail customer accounting for >=10% of revenue. On the supplier side, Ulta's top 10 brand partners—explicitly including L'Oreal (LRLCY) and The Estee Lauder Companies (EL)—accounted for ~51% of Ulta's FY2025 net sales (down from ~54% in FY2024). Conversely, Ulta represents a material revenue concentration for select counterparties, accounting for >=10% of Bread Financial's (BFH) total net interest and non-interest income and 12% of e.l.f. Beauty's (ELF) FY2025 net sales (falling below 10% in FY2026).",
+  "key_risks": [
+    "Conclusion of the Ulta Beauty at Target (TGT) shop-in-shop partnership on August 16, 2026, eliminating royalty/other revenue and ~600 distribution touchpoints.",
+    "High supplier concentration with top 10 brand partners representing ~51% of FY2025 net sales, exposing Ulta to brand exclusivity shifts or direct-to-consumer channel conflict.",
+    "Intensifying omnichannel and prestige competition from Sephora (LVMUY), Sephora at Kohl's (KSS), and Amazon Premium Beauty (AMZN).",
+    "Promotional intensity and macroeconomic sensitivity weighing on mass and prestige beauty gross margins.",
+    "Execution and integration risk in supply chain modernization (Salt Lake City automated DC, Manhattan WMS, SAP S/4HANA) and international expansion (Space NK integration)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:24:45",
+    "seconds": 64
+  }
+}

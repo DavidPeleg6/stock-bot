@@ -199,6 +199,32 @@
       "hypothesis": "If Capgemini Workday practice grows >10%, then Workday subscription growth stays above 12% within 12 months.",
       "source": "Workday 10-K filed 2026-03-06 (competition/partners)",
       "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Workday runs production customer workloads on AWS, which it calls a preferred public cloud provider. The two companies also co-sell and integrate products, including Workday Data Cloud with AWS data and AI services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS has a major multi-region outage or sharply raises prices, then Workday faces service disruption or higher cost of revenues within one to two quarters. If Workday's AWS integrations succeed, then AWS Marketplace and AI-service usage tied to Workday customers rise within 12 months.",
+      "source": "AWS press release 'AWS and Workday expand partnership...' July 2024, https://press.aboutamazon.com/2024/7/aws-and-workday-expand-partnership-to-help-organizations-drive-productivity-improve-decision-making-and-develop-generative-ai-solutions; Workday Q2 FY2027 results release 2026-08-27, https://newsroom.workday.com/2026-08-27-Workday-Announces-Fiscal-2027-Second-Quarter-Financial-Results; the FY2026 10-K filed 2026-03-06 (0001327811-26-000014) was located at https://www.boardroomalpha.com/sec/wday-10-k-2026-03-06-0001327811-26-000014, but its search snippet only showed the cover page, so I could not read the quoted sentence.",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:50:24"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Workday and Microsoft announced a partnership on 2025-09-16 that integrates Workday's Agent System of Record with Microsoft Entra Agent ID. Customers who build agents in Azure AI Foundry and Copilot Studio can register and manage them in Workday, and Microsoft's Employee Self-Service Agent in Microsoft 365 Copilot can hand requests off to Workday agents.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft changes Entra Agent ID, Copilot Studio or Azure AI Foundry agent interoperability or pricing, then Workday's Agent System of Record adoption and agent-governance positioning could shift within 2-4 quarters. If Workday's Agent System of Record gains traction, it would likely raise Microsoft agent-platform usage among Workday customers within the same window.",
+      "source": "Workday newsroom press release 'Workday and Microsoft to Deliver Unified AI Agent Experience for the Enterprise', 2025-09-16, https://newsroom.workday.com/2025-09-16-Workday-and-Microsoft-to-Deliver-Unified-AI-Agent-Experience-for-the-Enterprise. Corroborated by Workday admin guide https://doc.workday.com/admin-guide/en-us/workday-ai/agents/external-agents/configure-microsoft-agent-sync-.html and the Workday Q1 FY2027 results release of 2026-05-21, which cites an expanded Microsoft partnership. The 10-K filed 2026-03-06 (0001327811-26-000014) exists, but I could not read its exact wording.",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:50:31"
     }
   ],
   "customer_concentration_note": "Workday reported $9.552 billion in FY2026 total revenue ($8.833 billion subscription) and disclosed in Note 1 of its FY2026 Form 10-K (filed March 6, 2026) that no single customer accounted for more than 10% of total revenues in fiscal 2026, 2025, or 2024, or more than 10% of net trade and other receivables as of January 31, 2026. Outside the United States, no individual country accounted for more than 10% of total revenues.",

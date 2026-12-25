@@ -1,0 +1,217 @@
+{
+  "ticker": "MSTR",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "COIN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Strategy uses Coinbase Custody Trust Company as a primary institutional custodian for its bitcoin holdings and Coinbase Prime for algorithmic (TWAP) spot bitcoin trade execution.",
+      "revenue_exposure": "unknown (custody and prime execution fees represent a minor share of COIN institutional transaction and custody revenue)",
+      "strength": "critical",
+      "hypothesis": "If Coinbase Custody experiences a security breach, operational outage, or regulatory freeze affecting institutional accounts, then Strategy's ability to access, transfer, or execute bitcoin purchases will be disrupted within 1-5 trading days.",
+      "source": "Strategy Inc. FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Strategy relies on Amazon Web Services (AWS) to host its MicroStrategy Cloud Environment (MCE) and Strategy One analytics deployments as well as critical internal workflows.",
+      "revenue_exposure": "unknown (<0.1% of AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major multi-region outage or raises enterprise cloud hosting prices by >10%, then Strategy's cloud software gross margins and SLA compliance will face measurable pressure within 1-2 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Strategy distributes Strategy One on the Microsoft Azure Marketplace, hosts customer workloads on Azure, and integrates Microsoft Azure OpenAI Service to power conversational AI analytics features.",
+      "revenue_exposure": "unknown (<0.1% of MSFT Intelligent Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft materially increases Azure OpenAI API pricing or deprecates marketplace co-sell incentives for third-party BI vendors, then Strategy's AI-enabled cloud subscription growth will decelerate within 2 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K (filed Feb 19, 2026) and Strategy.com Azure Marketplace documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Microsoft Power BI directly competes against Strategy One in the global enterprise business intelligence and analytics software market.",
+      "revenue_exposure": "not applicable (competing products)",
+      "strength": "strong",
+      "hypothesis": "If Microsoft bundles additional Copilot AI analytics features into existing Microsoft 365 E5 licenses at no extra cost, then Strategy's net-new enterprise software license bookings will decline by >5% YoY within 2-4 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K, Item 1 Competition (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Strategy utilizes Google Cloud Platform (GCP) as a supported third-party cloud hosting environment for Strategy One customer deployments and internal operations.",
+      "revenue_exposure": "unknown (<0.1% of GOOGL Google Cloud revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud experiences a prolonged service disruption or security incident, then Strategy's GCP-hosted enterprise analytics customers will experience service degradation within 24 hours.",
+      "source": "Strategy Inc. FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategy is a Snowflake technology partner whose Strategy One platform operates as a governed semantic and BI reporting layer directly on top of the Snowflake AI Data Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Snowflake expands native BI and visualization capabilities that overlap with Strategy's semantic layer, then Strategy's joint enterprise pipeline conversion on Snowflake workloads will slow within 2-3 quarters.",
+      "source": "Snowflake Partner Network & Strategy product integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce's Tableau platform competes directly with Strategy One for enterprise data visualization, dashboarding, and self-service analytics budgets.",
+      "revenue_exposure": "not applicable (competing products)",
+      "strength": "strong",
+      "hypothesis": "If Salesforce accelerates native Tableau-Data Cloud integration across its CRM installed base, then Strategy's renewal win rates in shared Fortune 500 accounts will compress within 2-4 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K, Item 1 Competition (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Oracle competes directly with Strategy in enterprise analytics and business intelligence software across large relational database and ERP customers.",
+      "revenue_exposure": "not applicable (competing products)",
+      "strength": "moderate",
+      "hypothesis": "If Oracle bundles Oracle Analytics Cloud more aggressively with Fusion ERP cloud migrations, then Strategy's legacy on-premise maintenance renewals at Oracle-centric enterprises will decline within 2-4 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K, Item 1 Competition (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SAP competes with Strategy in enterprise reporting and business intelligence through SAP Analytics Cloud and BusinessObjects.",
+      "revenue_exposure": "not applicable (competing products)",
+      "strength": "moderate",
+      "hypothesis": "If SAP mandates migration incentives toward SAP Analytics Cloud during S/4HANA upgrades, then Strategy's European enterprise BI seat retention will decline within 2-4 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K, Item 1 Competition (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "IBM competes with Strategy in enterprise business intelligence and governed reporting via IBM Cognos Analytics.",
+      "revenue_exposure": "not applicable (competing products)",
+      "strength": "moderate",
+      "hypothesis": "If IBM accelerates watsonx BI integration within its enterprise consulting accounts, then Strategy will face higher pricing pressure on legacy enterprise BI renewals within 2-4 quarters.",
+      "source": "Strategy Inc. FY2025 Form 10-K, Item 1 Competition (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Pfizer uses Strategy's enterprise analytics platform and semantic layer to deliver governed mobile and BI insights across dozens of global markets.",
+      "revenue_exposure": "<10% of MSTR revenue (FY2025 Form 10-K states no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Pfizer consolidates its global commercial analytics stack onto a hyperscaler-native BI tool, then Strategy's pharmaceutical vertical cloud subscription ARR will face a headwind within 2-4 quarters.",
+      "source": "Strategy.com Pfizer customer case study & Strategy Inc. FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "TD Securities (USA) LLC serves as a primary sales agent under Strategy's Omnibus Sales Agreement for multi-billion-dollar at-the-market (ATM) common and preferred stock offerings.",
+      "revenue_exposure": "unknown (capital markets placement commissions on multi-billion-dollar ATM issuances)",
+      "strength": "strong",
+      "hypothesis": "If Strategy suspends its ATM equity and preferred stock issuance programs due to mNAV compression, then TD Securities' equity capital markets fee revenue from digital asset treasury issuers will decline within 1-2 quarters.",
+      "source": "Strategy Inc. Omnibus Sales Agreement & SEC Prospectus Supplements (Nov 2025 - Mar 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Barclays Capital Inc. acts as a designated sales agent under Strategy's Omnibus Sales Agreement to distribute Class A common stock and perpetual preferred stock (STRF, STRC, STRK, STRD).",
+      "revenue_exposure": "unknown (ATM placement fees on Strategy equity and preferred issuances)",
+      "strength": "strong",
+      "hypothesis": "If regulatory or risk-committee limits curtail Barclays' participation in digital-asset-treasury ATM syndicates, then Strategy will rely more heavily on remaining syndicate agents for capital raises within 1 quarter.",
+      "source": "Strategy Inc. Omnibus Sales Agreement & SEC Prospectus Supplements (Nov 2025 - Mar 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Morgan Stanley & Co. LLC serves as a sales agent under Strategy's Omnibus Sales Agreement facilitating large-scale equity and preferred stock capital raises.",
+      "revenue_exposure": "unknown (ATM placement fees on Strategy issuances)",
+      "strength": "strong",
+      "hypothesis": "If institutional demand for Strategy's preferred stock series (e.g., STRC, STRK) weakens sharply, then Morgan Stanley's fee generation from MSTR ATM distributions will drop within 1-2 quarters.",
+      "source": "Strategy Inc. Omnibus Sales Agreement & SEC Prospectus Supplements (Nov 2025 - Mar 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BlackRock's iShares Bitcoin Trust (IBIT) competes with MSTR for institutional and retail capital seeking liquid, regulated equity-market exposure to bitcoin.",
+      "revenue_exposure": "not applicable (competing capital-allocation vehicles)",
+      "strength": "strong",
+      "hypothesis": "If BlackRock's IBIT attracts sustained net inflows while introducing options/lending liquidity that narrows MSTR's volatility advantage, then MSTR's market-cap-to-NAV (mNAV) premium will compress within 1-3 quarters.",
+      "source": "Institutional Digital Asset Treasury market coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GLXY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Galaxy Digital competes with Strategy as a publicly traded digital asset treasury and institutional crypto financial services proxy for equity investors.",
+      "revenue_exposure": "not applicable (competing digital asset equity proxies)",
+      "strength": "weak",
+      "hypothesis": "If Galaxy Digital scales its balance-sheet bitcoin holdings and institutional lending yield faster than MSTR's BTC-per-share accretion, then institutional crypto-equity flows will diversify away from MSTR within 2-4 quarters.",
+      "source": "Galaxy Research & Digital Asset Treasury coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MARA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MARA Holdings (outside tracked list; expansion candidate) competes with Strategy as a large-scale corporate bitcoin treasury holder utilizing a full-HODL model and capital markets issuances.",
+      "revenue_exposure": "not applicable (competing bitcoin treasury equities)",
+      "strength": "moderate",
+      "hypothesis": "If MARA successfully raises low-cost convertible debt to expand its BTC treasury while monetizing AI/HPC power assets, then MSTR's share of total corporate bitcoin-proxy equity volume will decline within 2-4 quarters.",
+      "source": "Corporate Bitcoin Treasury / DATCO industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MFG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Mizuho Financial Group's Mizuho Securities (outside tracked list; expansion candidate) participates as a sales agent in Strategy's Omnibus Sales Agreement for ATM equity and preferred stock offerings.",
+      "revenue_exposure": "unknown (ATM distribution fees)",
+      "strength": "moderate",
+      "hypothesis": "If Strategy shifts a larger share of its preferred stock issuance volume toward Asian and global institutional buyers, then Mizuho's syndicate allocation in Strategy's ATM programs will increase within 1-2 quarters.",
+      "source": "Strategy Inc. Omnibus Sales Agreement SEC filings (Nov 2025 - 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Strategy Inc.'s FY2025 Form 10-K (filed Feb 19, 2026), no individual software customer accounted for 10% or more of total revenues ($477.2 million in FY2025) or 10% or more of net accounts receivable as of December 31, 2025. However, on the asset and counterparty side, concentration is extreme: bitcoin represents roughly 99% of Strategy's total asset base, and substantially all of those holdings are concentrated across three institutional custodians (Coinbase Custody, Anchorage Digital, and Fidelity Digital Assets).",
+  "key_risks": [
+    "Extreme balance-sheet concentration in bitcoin (~99% of assets), causing severe earnings and book-value volatility under ASU 2023-08 fair-value accounting and potential Corporate Alternative Minimum Tax (CAMT) exposure on unrealized gains.",
+    "Heavy dependence on continuous capital markets access (Omnibus Sales Agreement ATM equity, perpetual preferred stock such as STRF/STRC/STRK/STRD, and convertible debt) to fund bitcoin purchases, service preferred dividends, and manage convertible note put/maturity windows.",
+    "Custodial and execution counterparty risk concentrated in a small group of institutional digital asset providers (Coinbase Custody/Prime, Fidelity Digital Assets, Anchorage Digital) exposed to cyberattacks, private-key loss, operational outages, or bankruptcy.",
+    "Structural erosion of MSTR's mNAV premium from proliferating spot bitcoin ETFs (e.g., BlackRock IBIT) and competing corporate Digital Asset Treasury companies (DATCOs such as MARA, Metaplanet, and Galaxy Digital).",
+    "Legacy enterprise analytics software business ($477.2M FY2025 revenue) faces intense competition from bundled hyperscaler/ISV suites (Microsoft Power BI, Salesforce Tableau, Oracle, SAP, IBM) and cannot independently service Strategy's capital structure obligations."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:49:42",
+    "seconds": 60
+  }
+}

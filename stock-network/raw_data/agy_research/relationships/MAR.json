@@ -1,0 +1,272 @@
+{
+  "ticker": "MAR",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Issues U.S. co-branded Marriott Bonvoy Visa credit cards under a multi-year licensing agreement, generating high-margin upfront and variable card-spend fees.",
+      "revenue_exposure": "Part of $716M total FY2025 co-branded credit card fees (~2.7% of MAR total revenue, ~13.2% of MAR gross fee revenue), split across JPM, AXP, and international issuers",
+      "strength": "critical",
+      "hypothesis": "If JPM tightens consumer credit underwriting or cuts co-brand card acquisition marketing, then MAR's high-margin franchise and credit card fee growth will decelerate within 2 quarters.",
+      "source": "Marriott International FY2025 Form 10-K (filed Feb 10, 2026) and Q4 2025 Earnings Release (Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Issues premium U.S. consumer and business Marriott Bonvoy co-branded American Express cards and supports Membership Rewards point transfers.",
+      "revenue_exposure": "Part of $716M total FY2025 co-branded credit card fees (~2.7% of MAR total revenue, ~13.2% of MAR gross fee revenue), split across AXP, JPM, and international issuers",
+      "strength": "critical",
+      "hypothesis": "If AXP experiences a slowdown in U.S. travel and entertainment billed business, then MAR's variable monthly co-branded card fee revenue will underperform consensus within 1-2 quarters.",
+      "source": "Marriott International FY2025 Form 10-K (filed Feb 10, 2026) and Q4 2025 Earnings Release (Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides primary cloud-native infrastructure (AWS EKS, Aurora PostgreSQL, Bedrock Guardrails) powering Marriott's multi-system replatforming across 9,000+ properties.",
+      "revenue_exposure": "unknown (immaterial to AMZN AWS revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major regional outage or pricing increase, then MAR's digital reservation and property-level application operations or IT capex will face disruption or cost pressure within 1-2 quarters.",
+      "source": "AWS / Marriott multi-cloud architecture disclosures (2025-2026) and CIO Dive Marriott tech overhaul coverage (2025-2026), https://www.ciodive.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Supplies Google Cloud Gemini models for Marriott's Ask Bonvoy conversational AI search and partners on direct-booking integration inside Google AI Mode.",
+      "revenue_exposure": "unknown (immaterial to GOOGL revenue)",
+      "strength": "strong",
+      "hypothesis": "If GOOGL alters AI Mode travel search monetization or ranking algorithms, then MAR's direct digital booking share and customer acquisition costs will shift within 2 quarters.",
+      "source": "Hospitality Net Google AI Mode & Marriott partnership report (2025-2026) and Q3 2026 Earnings Call, https://www.hospitalitynet.org",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Oracle Fusion Cloud HCM and Oracle Analytics Cloud to manage global HR, scheduling, and talent compliance across Marriott's hotel network.",
+      "revenue_exposure": "unknown (immaterial to ORCL revenue)",
+      "strength": "moderate",
+      "hypothesis": "If ORCL raises Fusion Cloud HCM enterprise renewal pricing, then MAR's corporate general and administrative IT expenses will increase at the next contract cycle within 4 quarters.",
+      "source": "Oracle Customer Story: Marriott International (2025), https://www.oracle.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies Salesforce Service Cloud to power Marriott Bonvoy's 360-degree guest recognition and cross-channel customer service platform.",
+      "revenue_exposure": "unknown (immaterial to CRM revenue)",
+      "strength": "strong",
+      "hypothesis": "If CRM introduces AI agentic service pricing tiers adopted by MAR, then MAR's loyalty and customer-support software spend will rise within 2-4 quarters.",
+      "source": "Salesforce Marriott International case study and Marketing Dive (2025), https://www.salesforce.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Snowflake AI Data Cloud and Cortex semantic modeling for property-level and enterprise RevPAR, ADR, and KPI analytics.",
+      "revenue_exposure": "unknown (immaterial to SNOW revenue)",
+      "strength": "moderate",
+      "hypothesis": "If MAR expands conversational AI analytics usage across its ~10,000 properties, then SNOW consumption-based data cloud revenue from MAR will grow within 2 quarters.",
+      "source": "Snowflake / Marriott Data Platform Engineering presentation (2025-2026), https://www.youtube.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise IT service management (ITSM) and internal employee workflow automation behind Marriott's corporate login layer.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MAR consolidates additional property-level IT ticketing onto NOW during its tech replatforming, then NOW's hospitality seat/module expansion will benefit within 3-4 quarters.",
+      "source": "Enterprise technology tracking data (2025-2026), https://technologychecker.io",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Supplies Cisco Umbrella and network security solutions across thousands of Marriott properties to secure guest Wi-Fi and block online threats.",
+      "revenue_exposure": "unknown (immaterial to CSCO revenue)",
+      "strength": "moderate",
+      "hypothesis": "If CSCO faces hardware or cloud-security supply/licensing delays, then MAR's property-level Wi-Fi security rollouts across new openings will slow within 2 quarters.",
+      "source": "Cisco Marriott Umbrella case study, https://www.cisco.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Serves as Marriott's exclusive global beverage partner across ~10,000 properties in 140+ countries under a landmark July 2026 agreement replacing PepsiCo.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KO accelerates fountain and packaged beverage rollout across MAR's ~10,000 properties, then KO's global away-from-home foodservice volume will see incremental lift within 2-4 quarters.",
+      "source": "Marriott / Coca-Cola global beverage partnership announcement (July 2026), https://www.foodbusinessmea.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with Marriott's direct Bonvoy channels for traveler booking intent while also serving as a major third-party OTA distribution partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BKNG increases performance marketing spend on hotel search terms, then MAR will face higher customer acquisition costs or higher OTA commission mix within 1-2 quarters.",
+      "source": "Marriott FY2025 Form 10-K (Feb 10, 2026) and PhocusWire OTA distribution coverage (2025-2026), https://www.phocuswire.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABNB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Marriott in leisure, extended-stay, and urban boutique lodging as Airbnb expands into licensed hotel and alternative inventory.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABNB scales boutique hotel and extended-stay supply in top urban markets, then MAR's urban select-service occupancy and ADR growth will face pricing pressure within 2-4 quarters.",
+      "source": "Marriott FY2025 Form 10-K (Feb 10, 2026) and Lighthouse hospitality distribution report (2025-2026), https://www.mylighthouse.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Operates the RewardsPlus preferred loyalty alliance providing reciprocal elite status and point-to-mile transfers between Marriott Bonvoy and United MileagePlus.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UAL devalues MileagePlus elite qualification or alters RewardsPlus reciprocity, then cross-program travel redemptions and co-loyalty engagement at MAR will decline within 2 quarters.",
+      "source": "Marriott Bonvoy & United Airlines RewardsPlus program terms (2025-2026), https://www.marriott.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SBUX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Links Marriott Bonvoy and Starbucks Rewards accounts so members earn double Stars during stays and convert Bonvoy points into Starbucks Stars.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If SBUX expands Bonvoy Week promotional campaigns, then MAR will see incremental Bonvoy app engagement and point redemptions within 1 quarter.",
+      "source": "Starbucks and Marriott Bonvoy loyalty partnership disclosures (2025-2026), https://www.starbucks.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Enables linked Marriott Bonvoy members to earn points on U.S. Uber rides and hotel-delivered Uber Eats orders.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UBER reduces Uber One travel perks or discontinues Bonvoy earn rates, then MAR's everyday non-stay Bonvoy engagement will soften within 2 quarters.",
+      "source": "Uber and Marriott Bonvoy partnership disclosures (2025-2026), https://www.uber.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides payment network rails for Chase-issued U.S. Marriott Bonvoy Visa co-branded credit cards and global card acceptance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If cross-border travel card volumes on V rails slow materially, then MAR's international co-branded card spend fees will decelerate within 1-2 quarters.",
+      "source": "Marriott Bonvoy Boundless Visa disclosures (2025-2026), https://www.marriott.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Provides payment network rails for international Marriott Bonvoy co-branded Mastercard offerings issued through global banking partners.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If international consumer travel spending on MA co-branded cards weakens, then MAR's international credit card licensing fees will slow within 1-2 quarters.",
+      "source": "Marriott Bonvoy global credit card disclosures (2025-2026), https://www.marriott.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ACN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Collaborates with Marriott on hospitality workforce skill-development and paid internship pipelines in India launched in February 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If ACN scales its India hospitality training program with MAR, then MAR's entry-level property staffing bottlenecks in South Asia will ease within 2-4 quarters.",
+      "source": "Marriott & Accenture India hospitality skills initiative announcement (Feb 2025), https://www.bottindia.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HLT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Primary global asset-light lodging competitor competing head-to-head with Marriott for net rooms growth, owner conversions, and loyalty share.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If HLT accelerates net unit growth via aggressive key-money incentives in luxury and lifestyle segments, then MAR's hotel conversion win rate and development pipeline share will face pressure within 2-4 quarters.",
+      "source": "Marriott FY2025 Form 10-K (Feb 10, 2026) and Hudson Labs lodging peer analysis (2025-2026), https://www.hudson-labs.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "H",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate: Key upscale and luxury lodging competitor vying with Marriott for high-end property conversions, corporate accounts, and loyalty travelers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If H expands World of Hyatt all-inclusive and luxury brand conversions, then MAR's luxury RevPAR share and fee growth in resort markets will face heightened competition within 2-4 quarters.",
+      "source": "Marriott FY2025 Form 10-K (Feb 10, 2026) and Brand Directory lodging analysis (2025-2026), https://www.brandirectory.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate: One of the two dominant global OTAs distributing Marriott room inventory worldwide while simultaneously competing for direct consumer bookings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If EXPE renegotiates commission structures or alters B2B wholesale syndication rules with major chains, then MAR's third-party distribution costs and rate parity will be impacted within 2 quarters.",
+      "source": "HOTREC OTA market study and Hospitality Net distribution analysis (2025-2026), https://www.hospitalitynet.org",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGM",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Expansion candidate: Operates a 20-year strategic licensing and loyalty agreement bringing 17 MGM U.S. casino resorts into the MGM Collection with Marriott Bonvoy.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Las Vegas convention or leisure demand at MGM's 17 Collection properties drops, then MAR's licensing fee contribution and Bonvoy redemption volume in Las Vegas will decline within 1-2 quarters.",
+      "source": "Marriott & MGM Resorts 20-year strategic licensing disclosures (2025-2026), https://www.mgmresorts.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate: Largest U.S. lodging REIT and a major third-party property owner paying Marriott management and franchise fees across ~64% of HST's hotel revenues.",
+      "revenue_exposure": "~64% of HST hotel revenues are Marriott-managed/franchised (HST FY2025 10-K); smaller single-digit % of MAR total fees",
+      "strength": "strong",
+      "hypothesis": "If HST sells Marriott-managed luxury properties to buyers who convert brands or delays renovation capex, then MAR's base and incentive management fees from HST will decline within 2-4 quarters.",
+      "source": "Host Hotels & Resorts FY2025 Form 10-K (filed early 2026), https://www.sec.gov",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Marriott International's FY2025 Form 10-K (filed February 10, 2026), Marriott operates an asset-light management, franchising, and licensing model generating $26,186 million in total revenue ($5,438 million in gross fee revenue) across nearly 10,000 properties in 145 countries and territories. No single hotel owner, franchisee, or guest accounts for a material share of consolidated revenues. The largest concentrated partner revenue stream is co-branded credit card fees ($716 million in FY2025, ~2.7% of total revenue and ~13.2% of gross fees), concentrated primarily with U.S. issuers JPMorgan Chase (JPM) and American Express (AXP).",
+  "key_risks": [
+    "Macroeconomic and geopolitical volatility reducing global leisure, business transient, and group RevPAR.",
+    "Tight credit markets and elevated interest rates constraining third-party hotel owners and franchisees from financing new builds, conversions, and renovations.",
+    "Distribution disintermediation and rising customer acquisition costs from OTAs (BKNG, EXPE), alternative lodging (ABNB), and AI-driven travel discovery platforms.",
+    "Cybersecurity, data privacy, and multi-year technology replatforming execution risks across ~10,000 properties and ~309 million Bonvoy loyalty members.",
+    "Intense competition from global lodging peers (HLT, H) for owner conversions, key-money deals, and loyalty ecosystem share."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:45:46",
+    "seconds": 56
+  }
+}

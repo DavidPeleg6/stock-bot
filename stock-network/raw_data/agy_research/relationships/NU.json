@@ -1,0 +1,172 @@
+{
+  "ticker": "NU",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Mastercard provides the primary credit and prepaid card payment network rails and licensing across Nu's core Latin American markets (Brazil, Mexico, Colombia), enabling interchange and transaction fee generation.",
+      "revenue_exposure": "unknown (contributes to NU's US$2,340.1M FY2025 fee & commission income, 14.8% of NU's US$15,774.8M total revenue; share of MA revenue is unknown)",
+      "strength": "critical",
+      "hypothesis": "If Mastercard experiences a prolonged network outage or materially raises network licensing fees in Brazil, then Nu's card purchase volume and net fee margins will decline within 1-2 quarters.",
+      "source": "Nu Holdings Ltd. FY2025 Form 20-F (filed April 8, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS serves as Nu's primary third-party cloud infrastructure provider (including Amazon Aurora PostgreSQL for NuPay and fraud/AI workloads), while Amazon Brazil also integrates NuPay at checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS suffers a major regional outage in South America (sa-east-1) or raises enterprise cloud pricing significantly, then Nu will experience service disruptions or higher technology operating expenses within 1 quarter.",
+      "source": "Nu Holdings Ltd. FY2025 Form 20-F (filed April 8, 2026); AWS / Nubank NuPay & Amazon Brazil announcements (Nov 2025 - mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Visa serves as Nu's exclusive card network partner for its September 2026 U.S. credit card launch, supporting Nu's expansion outside Latin America.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Visa-backed Nu Credit Card adoption in the U.S. accelerates above expectations, then Nu's U.S. fee and interest-earning asset growth will beat consensus within 4 quarters.",
+      "source": "Nasdaq / FF News coverage of Nubank U.S. launch (September 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "América Móvil's Brazilian subsidiary Claro supplies wholesale 5G/4G MVNO network infrastructure powering NuCel, which surpassed 1 million active mobile subscribers by mid-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Claro suffers network quality degradation or renegotiates wholesale MVNO rates upward, then NuCel subscriber growth and unit economics will deteriorate within 2 quarters.",
+      "source": "Nu Holdings / NuCel press releases and Developing Telecoms coverage (Jan 2025 - mid-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Uber partners with Nubank in Brazil to integrate NuPay into checkout and offer promotional perks such as 6-month free Uber One trials to drive payment engagement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber discontinues NuPay promotional subsidies in Brazil, then NuPay's share of non-card digital checkout volume will decelerate within 1-2 quarters.",
+      "source": "Nu Holdings / Nubank Uber One announcement (October 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Sea Limited's Shopee partners with Nubank in Brazil for co-funded checkout discounts and promotional campaigns to stimulate credit card and digital wallet purchase volume.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopee shifts exclusive e-commerce payment promotions to a rival Brazilian fintech wallet, then Nubank's e-commerce card purchase volume growth will soften within 1-2 quarters.",
+      "source": "Nu Holdings / Nubank Shopee 11.11 partnership announcement (late 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Apple provides iOS App Store distribution and Apple Pay tokenization rails, enabling contactless mobile payments for Nubank cardholders.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple restricts third-party NFC/wallet access or changes App Store financial app policies in Latin America, then Nu's mobile engagement and contactless transaction share will be impacted within 2 quarters.",
+      "source": "Nubank Apple Pay product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Google provides Android/Google Play app distribution and Google Pay integration for Nubank's mobile-first digital banking and contactless payment ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google Pay transaction fees or Play Store distribution terms change unfavorably in Brazil and Mexico, then Nu's customer acquisition or payment processing costs will increase within 2 quarters.",
+      "source": "Nubank Google Pay product documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EFX",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Equifax (via its Boa Vista subsidiary in Brazil) supplies consumer credit bureau and scoring data used in underwriting Nu's credit card and personal loan portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Equifax/Boa Vista experiences a data outage or regulatory restriction on credit scoring data in Brazil, then Nu's credit underwriting speed and approval accuracy will weaken within 1 quarter.",
+      "source": "Boa Vista / Equifax Brazil industry disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "MELI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MercadoLibre's Mercado Pago competes directly with Nu across digital accounts, credit cards, consumer lending, and merchant ecosystems in Brazil and Mexico.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mercado Pago increases deposit yield subsidies or loosens credit underwriting in Mexico and Brazil, then Nu's deposit growth and credit card market share gains will slow within 2-3 quarters.",
+      "source": "Nu Holdings Ltd. FY2025 Form 20-F (filed April 8, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ITUB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Itaú Unibanco is Brazil's largest private-sector bank and a primary incumbent competitor to Nu across retail banking, credit cards, payroll loans, and digital banking.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Itaú Unibanco lowers digital account fees or aggressively reprices payroll and personal loans in Brazil, then Nu's net interest margin and ARPAC expansion will face downward pressure within 2-4 quarters.",
+      "source": "Nu Holdings Ltd. FY2025 Form 20-F (filed April 8, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BBD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Banco Bradesco is a major incumbent Brazilian commercial bank competing with Nu across consumer lending, credit cards, and retail deposit gathering.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Bradesco accelerates its digital banking transformation and lowers consumer credit spreads, then Nu's customer acquisition cost in Brazil will rise within 2-4 quarters.",
+      "source": "Nu Holdings Ltd. FY2025 Form 20-F (filed April 8, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Inter & Co is a direct Latin American digital-first neobank peer competing with Nu across branchless banking, credit cards, investments, and insurance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Inter & Co expands cross-border U.S. and Brazilian super-app adoption faster than expected, then Nu's share of affluent digital banking customers will face increased competition within 2-4 quarters.",
+      "source": "Seeking Alpha / Nu Holdings competitive analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FMX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "FEMSA's OXXO convenience store chain provides physical cash-in/cash-out correspondent banking access across 22,000+ locations in Mexico for Nu Mexico customers (cash withdrawals were paused in March 2026 while deposits remained active).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FEMSA permanently terminates or fails to restore cash withdrawal services at OXXO stores for Nu Mexico, then Nu Mexico's retail deposit inflows from unbanked cash users will slow within 1-2 quarters.",
+      "source": "FEMSA / Nu Mexico press releases and Axis Negocios (Jan 2025 - March 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Nu Holdings has minimal customer concentration on the funding and retail revenue side, serving over 140 million retail customers directly without relying on third-party deposit brokers (FY2025 Form 20-F). However, Nu has high supplier and network concentration on the infrastructure side, relying heavily on Mastercard for Latin American card network rails and Amazon Web Services (AWS) as its primary cloud computing provider.",
+  "key_risks": [
+    "Heavy operational dependence on AWS for 100% digital cloud banking infrastructure with high short-term switching costs (FY2025 Form 20-F).",
+    "Critical reliance on Mastercard payment network agreements and compliance in Latin America, which underpin Nu's US$2,340.1M FY2025 fee and commission income.",
+    "Intense multi-front competition from incumbent Brazilian banks (Itaú Unibanco, Bradesco) and digital/fintech ecosystems (Mercado Pago, Inter & Co) across Brazil and Mexico.",
+    "Execution and partner-bank dependency risks in new verticals and geographies, including Nu Mexico physical cash-correspondent disruptions (OXXO withdrawal pause in March 2026) and the September 2026 U.S. launch via Lead Bank and Visa."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:25:38",
+    "seconds": 49
+  }
+}

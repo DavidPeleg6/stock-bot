@@ -1,0 +1,239 @@
+{
+  "ticker": "DKS",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "NKE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Nike supplies athletic footwear, apparel, and equipment (including Jordan brand) and is DKS's largest merchandise vendor driving store traffic and House of Sport assortments.",
+      "revenue_exposure": "unknown (~31% of DKS consolidated merchandise purchases in FY2025 per DKS Form 10-K, up from ~25% in FY2024; exact share of NKE revenue undisclosed)",
+      "strength": "critical",
+      "hypothesis": "If Nike cuts wholesale allocations or accelerates direct-to-consumer exclusivity, then DKS consolidated comparable sales and footwear gross margin will compress within two quarters.",
+      "source": "DICK'S Sporting Goods FY2025 Form 10-K (year ended Jan 31, 2026, filed Mar 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon competes directly with DKS in e-commerce sporting goods, fitness equipment, and casual activewear on price, selection, and delivery speed.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands Prime same-day delivery and branded athletic assortments in core sporting goods categories, then DKS e-commerce market share and digital gross margins will decline within four quarters.",
+      "source": "DICK'S Sporting Goods FY2025 Form 10-K (filed Mar 27, 2026); Adthena sports & outdoor click-share analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes with DKS as a mass merchant selling entry-level sporting goods, camping gear, and athletic apparel across its national store and online footprint.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Walmart aggressively discounts entry-level outdoor and team sports gear during peak back-to-school and holiday seasons, then DKS entry-price-point unit volumes will soften within one to two quarters.",
+      "source": "DICK'S Sporting Goods FY2025 Form 10-K (filed Mar 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target competes with DKS in everyday activewear, fitness accessories, and seasonal outdoor merchandise through its mass-market retail and omnichannel platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Target expands private-label activewear and national athletic brand shop-in-shops, then DKS women's and youth apparel comparable sales growth will decelerate within two to four quarters.",
+      "source": "DICK'S Sporting Goods FY2025 Form 10-K (filed Mar 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft provides Azure Arc and Azure Kubernetes Service (AKS) powering DKS's 'one store' edge-to-cloud architecture across ~900 core stores and e-commerce.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure experiences a major regional control-plane outage or steep enterprise cloud pricing increases, then DKS omnichannel order routing and in-store POS availability will suffer disruption or higher SG&A within one quarter.",
+      "source": "Microsoft Customer Story / Azure Architecture case study (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud Platform (GCP) supports DKS's enterprise data analytics, Athlete 360 personalization pipelines, and cloud-native engineering workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud raises data-analytics compute pricing or DKS migrates Athlete 360 workloads away from GCP, then DKS digital personalization ROI or IT operating costs will shift measurably within two quarters.",
+      "source": "Built In / DICK'S Sporting Goods Technology engineering disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Adobe supplies enterprise experience and conversational AI solutions (including Adobe Brand Concierge) to power AI-driven 'digital coaches' and personalization in DKS's mobile app.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DKS's deployment of Adobe Brand Concierge fails to lift mobile app conversion rates, then DKS will scale back incremental Adobe Experience Cloud seat/module expansion within four quarters.",
+      "source": "Adobe Summit 2026 announcement / Digital Commerce 360 (Apr 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MANH",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Manhattan Associates provides supply chain and omnichannel order management software enabling DKS to fulfill ~90% of online orders from its store network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DKS integrates Foot Locker's fulfillment network onto Manhattan Associates' platform, then MANH cloud subscription bookings and DKS ship-from-store speed will both improve within four quarters.",
+      "source": "Manhattan Associates Momentum conference / Supply Chain Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Synchrony issues and services the co-branded DICK'S Credit Card and DICK'S Mastercard loyalty program offering 10% back in rewards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If consumer credit delinquencies rise sharply and Synchrony tightens underwriting approvals, then DKS co-branded card sales penetration and average ticket will decline within two quarters.",
+      "source": "Synchrony Financial / DICK'S Sporting Goods Credit Card relaunch announcement (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard serves as the payment network for the co-branded DICK'S Mastercard issued in partnership with Synchrony.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DKS co-branded Mastercard adoption accelerates following the 10% rewards relaunch, then Mastercard's co-brand purchase volume from DKS cardholders will grow within two to four quarters.",
+      "source": "Synchrony / Nasdaq co-brand card coverage (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Adyen serves as DKS's primary enterprise payments processor, unifying online, mobile, and in-store checkout, tokenization, and fraud prevention.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DKS consolidates Foot Locker's North American payment processing onto Adyen, then Adyen's North American enterprise processed volume will increase noticeably within four quarters.",
+      "source": "Adyen enterprise customer case study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FDX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "FedEx provides parcel and freight delivery services supporting DKS's ship-from-store e-commerce fulfillment and distribution network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FedEx raises residential parcel surcharges above inflation, then DKS shipping expense as a percentage of e-commerce sales will rise within one to two quarters unless offset by BOPIS mix.",
+      "source": "FedEx supply chain executive forum / DKS fulfillment disclosures (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GRMN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Garmin supplies GPS wearables, fitness trackers, and golf launch monitors sold across DKS and Golf Galaxy stores and online.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Garmin delays next-generation wearable or golf launch monitor releases ahead of the holiday or spring golf seasons, then DKS hardlines electronics sales will soften within one to two quarters.",
+      "source": "DKS / Golf Galaxy promotional and merchandising disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPG",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Simon Property Group is a major mall REIT landlord leasing anchor and inline retail space to DKS and its Foot Locker subsidiary.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DKS executes its 'Fast Break' Foot Locker remodel and consolidation plan in Simon malls, then Foot Locker mall store productivity will improve or underperforming SPG leases will be exited within four quarters.",
+      "source": "Simon Property Group Form 10-K Schedule III (2025-2026); DKS Q3 2026 Foot Locker commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FRT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Federal Realty Investment Trust leases high-traffic open-air shopping center space to DKS as a corporate anchor tenant.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Federal Realty redevelops open-air centers toward experiential retail, then DKS will prioritize House of Sport or relocated larger-format boxes in FRT properties within four to eight quarters.",
+      "source": "Federal Realty Investment Trust Form 10-K property disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ASO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Academy Sports and Outdoors is DKS's closest direct brick-and-mortar broad-line sporting goods and outdoor retail competitor (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Academy Sports accelerates store openings in overlapping suburban markets while undercutting on price, then DKS regional comparable sales in overlapping territories will face pressure within two to four quarters.",
+      "source": "GlobalData / Craft.co / Sporting Goods retail peer analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADDYY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "adidas supplies core athletic footwear and apparel to DKS and Foot Locker, serving as a key brand diversification counterweight to Nike (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If adidas sustains lifestyle and performance footwear momentum while Nike resets legacy franchises, then adidas's share of DKS and Foot Locker footwear shelf space will expand within two quarters.",
+      "source": "DKS 2025-2026 earnings call transcripts; NextMSC Foot Locker acquisition analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Under Armour supplies performance apparel and footwear, using DKS's ~500-door rollouts as a primary launchpad for core training innovations (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Under Armour's performance apparel turnaround fails to gain sell-through at DKS, then DKS will reallocate floor space toward private labels (VRST, DSG) or competing brands within two quarters.",
+      "source": "DKS and Under Armour 2025-2026 earnings call transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "YETI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "YETI supplies premium coolers, drinkware, and outdoor gear featured prominently in DKS's hardlines and House of Sport experiential stores (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If YETI increases promotional discounting or expands direct/Amazon distribution, then DKS outdoor hardlines gross margins will compress within two quarters.",
+      "source": "DKS 2025-2026 earnings call transcripts & seasonal merchandising disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DECK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Deckers Outdoor supplies HOKA running and athletic footwear, a high-growth category driving traffic and shelf-space expansion at DKS (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HOKA running demand slows or Deckers restricts wholesale door growth, then DKS's non-Nike footwear growth rate will decelerate within two quarters.",
+      "source": "YipitData / NBC News / DKS 2025-2026 footwear merchandising coverage",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "DKS is a consumer-facing omnichannel retailer with no single customer accounting for 10% or more of revenue. Instead, DKS's primary concentration risk is on the supplier side: Nike (NKE) accounted for ~31% of consolidated merchandise purchases in FY2025 (year ended Jan 31, 2026, reflecting the Sept 8, 2025 acquisition of Foot Locker, now a wholly owned subsidiary), up from ~25% in FY2024, with no other vendor representing 10% or more and no long-term written purchase contracts.",
+  "key_risks": [
+    "Extreme vendor concentration in Nike (~31% of consolidated FY2025 merchandise purchases on a short-term purchase-order basis without long-term contracts), exposing DKS to NKE product-cycle resets, allocation shifts, or DTC competition.",
+    "Foot Locker turnaround and integration execution risk following the Sept 2025 ~$2.5B acquisition, with Foot Locker guiding to a $40M-$80M FY2026 segment operating loss amid inventory clearance and 'Fast Break' store remodels.",
+    "Promotional retail environment and inventory disconnect risks in legacy footwear silhouettes pressuring consolidated gross margins.",
+    "Intense omnichannel competition from e-commerce and mass-merchant giants (AMZN, WMT, TGT) alongside direct-to-consumer channels from key brand partners.",
+    "Macroeconomic discretionary spending headwinds, consumer credit tightening impacting co-branded card sales, and global tariff/supply chain cost pressures."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:45:38",
+    "seconds": 57
+  }
+}

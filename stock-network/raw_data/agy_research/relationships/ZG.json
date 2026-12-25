@@ -1,0 +1,129 @@
+{
+  "ticker": "ZG",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) serves as Zillow Group's preferred cloud provider, running the vast majority of computing, storage, and data processing for Zillow's mobile apps, websites, and AI products.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged US region outage or raises cloud compute/storage pricing by >10%, then Zillow Group's platform uptime will degrade or gross margins will compress by >50 bps within 2 quarters.",
+      "source": "Zillow Group FY2025 Form 10-K (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Zillow relies on Google Search for organic SEO traffic acquisition and Google Play for Android mobile app distribution and discoverability.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Google alters search result layouts to prioritize AI overviews or paid real estate units over organic portal links, then Zillow's unpaid user acquisition costs will rise and visit growth will slow within 1-2 quarters.",
+      "source": "Zillow Group FY2025 Form 10-K Risk Factors (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Zillow depends on Apple's iOS App Store as a primary distribution channel for its consumer real estate, rentals, and agent mobile applications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple modifies App Store review policies, search ranking algorithms, or in-app fee structures affecting real estate portals, then Zillow's iOS user engagement or customer acquisition costs will shift within 2 quarters.",
+      "source": "Zillow Group FY2025 Form 10-K Risk Factors (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "JPMorgan Chase Bank, N.A. provides a $200 million maximum capacity master repurchase (warehouse) credit facility to finance Zillow Home Loans mortgage originations held for sale ($126 million outstanding at year-end 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan reduces or fails to renew Zillow Home Loans' $200M warehouse facility upon maturity, then Zillow's mortgage origination capacity will tighten or funding spreads will widen within 1 quarter.",
+      "source": "Zillow Group FY2025 Form 10-K (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "UBS AG provides a $150 million maximum capacity master repurchase (warehouse) credit facility to finance Zillow Home Loans mortgage originations held for sale ($78 million outstanding at year-end 2025).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UBS AG tightens advance rates or covenants on its $150M repurchase line, then Zillow Home Loans will need to increase reliance on alternative warehouse lenders or cash reserves within 1-2 quarters.",
+      "source": "Zillow Group FY2025 Form 10-K (filed Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NWSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "News Corp's Move, Inc. operates Realtor.com, Zillow's #2 US residential portal competitor, while simultaneously partnering with Zillow since May 2026 (live Sept 2026) to syndicate Zillow Preview pre-market listings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the Zillow Preview syndication pact on Realtor.com drives a >15% increase in participating brokerage pre-market listings, then Zillow and News Corp will gain portal traffic share against private brokerage networks within 2-4 quarters.",
+      "source": "Zillow & Realtor.com Press Releases (May 2026 / Sept 2026); Zillow Group FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSGP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CoStar Group operates Homes.com, Apartments.com, and Matterport, competing aggressively against Zillow in both residential for-sale portals and multifamily rental advertising, alongside ongoing copyright litigation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CoStar sustains elevated Homes.com marketing spend and captures >10% incremental listing-agent adoption, then Zillow's Residential revenue growth and Premier Agent pricing power will decelerate within 2-4 quarters.",
+      "source": "Zillow Group FY2025 Form 10-K; CoStar/Zillow Litigation & Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RKT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Rocket Companies (which acquired Redfin in July 2025 for $1.75B) is both a major multifamily rentals syndication partner through at least 2030 under an August 2026 FTC settlement and a vertically integrated competitor in brokerage and mortgages.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rocket Companies rebuilds a standalone Redfin multifamily advertising sales force following the August 2026 FTC settlement, then Zillow's Rentals revenue growth rate will moderate within 4 quarters.",
+      "source": "Rocket Companies / Redfin / Zillow FTC Settlement Press Releases (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COMP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Compass is a major US residential brokerage competitor that clashed with Zillow over Listing Access Standards in 2025, filing an antitrust lawsuit that was voluntarily dismissed in March 2026 after Zillow rolled back aspects of its private-listing ban.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Compass expands its private pre-market listing network with Redfin/Rocket without syndicating to Zillow, then Zillow's exclusive/early listing inventory coverage will decline in major metro markets within 2-3 quarters.",
+      "source": "Compass & Industry Reports (March 2026); Zillow Group FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "OPEN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Opendoor Technologies has a multi-year referral partnership with Zillow allowing home sellers on Zillow to request instant Opendoor cash offers in exchange for referral fees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Opendoor materially curtails home acquisition volumes or offer spreads due to housing illiquidity, then Zillow's seller-funnel referral conversion and ancillary Residential revenue will soften within 2 quarters.",
+      "source": "Zillow & Opendoor Multi-Year Partnership Disclosures (2022-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Zillow Group has no single customer accounting for 10% or more of consolidated revenue ($2,583M in FY2025: Residential $1,704M, Rentals $630M, Mortgages $199M, Other $50M). Revenue is highly fragmented across Premier Agent/Flex real estate professionals, multifamily property managers, and mortgage borrowers, though Zillow faces indirect concentration risk in its reliance on MLS data feeds, AWS cloud infrastructure, and warehouse credit lines (JPM, UBS, BMO, BNS totaling $600M capacity).",
+  "key_risks": [
+    "Heavy operational dependence on Amazon Web Services (AWS) for cloud computing, storage, and AI workloads.",
+    "Traffic acquisition and mobile distribution concentration risk tied to Google Search algorithms, Google Play, and Apple App Store policies.",
+    "Intense portal and brokerage competition from CoStar Group (Homes.com/Apartments.com), Rocket Companies (Redfin/Rocket Mortgage), and private listing networks led by Compass.",
+    "Regulatory, antitrust, and industry rule risks following the post-NAR commission settlement, MLS data access disputes, and FTC scrutiny of rental partnerships.",
+    "Mortgage warehouse funding and interest-rate sensitivity within Zillow Home Loans across $600M in uncommitted master repurchase facilities."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:27:33",
+    "seconds": 48
+  }
+}

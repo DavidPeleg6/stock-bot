@@ -1,0 +1,206 @@
+{
+  "ticker": "BR",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "KD",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Kyndryl provides core data center, network, mainframe, and private cloud infrastructure plus AI-enabled operations and quantum-safe security under agreements extended in May 2026 through 2027-2030.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Kyndryl experiences a major mainframe or data center outage affecting its financial services clients, then Broadridge will suffer post-trade or proxy processing disruptions and SLA penalties within 1 quarter.",
+      "source": "Broadridge press release (May 2026) and Broadridge Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides cloud infrastructure (Lambda, MSK) and generative AI services (Amazon Bedrock, SageMaker) powering Broadridge's migrated Shareholder Disclosure Hub and AI workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS raises enterprise cloud or Bedrock AI compute pricing materially or suffers a multi-region outage, then Broadridge's cloud hosting costs will rise or digital proxy delivery SLAs will be impacted within 1-2 quarters.",
+      "source": "Broadridge press release (Dec 2025) and AWS case study disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Broadridge partnered with ICE's New York Stock Exchange to provide on-chain shareholder governance smart contracts and digital transfer agency services for NYSE's planned tokenized securities platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the SEC delays or rejects regulatory approval for NYSE's tokenized securities platform, then Broadridge's near-term revenue contribution from on-chain NYSE governance will remain immaterial over the next 4 quarters.",
+      "source": "Broadridge / Asset Servicing Times announcement (Nov 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "UBS Wealth Management USA is the anchor client for the Broadridge Wealth Platform, an open front-to-back office advisor workstation and core wealth processing solution.",
+      "revenue_exposure": "unknown (largest BR client is ~7% of FY2026 revenue, unnamed in 10-K)",
+      "strength": "strong",
+      "hypothesis": "If UBS accelerates advisor migration or expands module adoption on the Broadridge Wealth Platform, then Broadridge's Global Technology and Operations (GTO) recurring revenue growth will accelerate within 2-4 quarters.",
+      "source": "Broadridge investor disclosures and Wealth Platform announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "JPMorgan Chase participates as a dealer and investor in Broadridge's LTX AI-powered corporate bond platform, backed Proxymity (acquired by BR in Dec 2026), and acts as a joint book-running manager on BR senior notes.",
+      "revenue_exposure": "unknown (largest BR client is ~7% of FY2026 revenue, unnamed in 10-K)",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan increases electronic corporate bond volume routed through LTX or expands post-trade outsourcing, then Broadridge's capital markets recurring and transaction revenues will increase within 2 quarters.",
+      "source": "Broadridge LTX disclosures, Proxymity acquisition release (Dec 1, 2026), and senior notes filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Bank of America joined Broadridge's LTX AI-powered corporate bond e-trading platform as a fully integrated liquidity provider in May 2026 and participates in BR debt underwriting.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America expands institutional fixed-income liquidity quoting on LTX, then Broadridge's LTX platform adoption and buy-side trading volumes will grow within 2-3 quarters.",
+      "source": "Broadridge press release (May 2026) and senior notes filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Morgan Stanley participates as a major dealer and investor in Broadridge's LTX corporate bond platform and serves as a joint book-running manager on Broadridge senior notes offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Morgan Stanley's wealth management or institutional fixed-income desks shift more workflows onto Broadridge platforms, then Broadridge's GTO recurring revenue will benefit within 2-4 quarters.",
+      "source": "Broadridge LTX disclosures and senior notes filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Goldman Sachs participates as a major dealer and investor in Broadridge's LTX corporate bond e-trading platform, supporting electronic liquidity and BondGPT workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs reduces dealer participation on third-party corporate bond venues like LTX in favor of proprietary channels, then Broadridge's LTX liquidity growth will slow within 2 quarters.",
+      "source": "Broadridge LTX disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BNPQY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BNP Paribas Securities Services appointed Broadridge in February 2025 as its core service provider for global securities class action and asset recovery services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BNP Paribas Securities Services grows global custody assets under administration, then Broadridge's event-driven and asset recovery fee revenues will rise within 2-4 quarters.",
+      "source": "Broadridge press release (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BlackRock uses Broadridge as its confidential proxy tabulation agent and interfaces with Broadridge's proxy infrastructure, while also holding an 8.55% beneficial ownership stake in BR.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BlackRock expands its proprietary Voting Choice infrastructure away from third-party proxy intermediaries, then Broadridge's fund proxy distribution fee growth could face modest headwinds over 4-8 quarters.",
+      "source": "BlackRock proxy filings and Broadridge 2026 proxy statement",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Charles Schwab relies on Broadridge's proxy voting and regulatory investor communications infrastructure to distribute prospectuses, annual reports, and proxy materials to retail and RIA clients.",
+      "revenue_exposure": "unknown (largest BR client is ~7% of FY2026 revenue, unnamed in 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab's retail equity and ETF account positions grow significantly, then Broadridge's ICS equity/fund position growth and recurring communication revenues will increase within 1-2 quarters.",
+      "source": "Charles Schwab proxy statements (2025-2026) and Broadridge ICS disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SSNC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "SS&C Technologies competes directly with Broadridge in wealth management software, asset management technology, fund administration, and institutional post-trade processing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SS&C wins major North American wealth or post-trade outsourcing mandates with aggressive bundled pricing, then Broadridge's GTO net new sales bookings will face compression within 2-4 quarters.",
+      "source": "Broadridge FY2026 Form 10-K (Item 1) and industry competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "FIS competes with Broadridge in global capital markets technology, securities processing, and post-trade solutions for banks and broker-dealers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FIS accelerates modernization and cross-selling of its capital markets post-trade suite to Tier-1 banks, then Broadridge's GTO win rates in banking/capital markets will decline within 2-4 quarters.",
+      "source": "Broadridge FY2026 Form 10-K (Item 1) and industry competitive analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv competes with Broadridge in financial institution technology, wealth/banking processing, and digital customer communications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv expands digital investor and customer communications offerings to shared bank clients, then Broadridge's customer communications (ICS) pricing power will face pressure within 4 quarters.",
+      "source": "Industry competitive analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nasdaq competes with Broadridge's corporate issuer and governance businesses via its Corporate Platforms segment offering board portals, governance tools, and investor relations analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nasdaq bundles governance and IR software aggressively with equity listings, then Broadridge's corporate issuer governance software attach rates will slow within 2-4 quarters.",
+      "source": "Industry competitive analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DFIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Donnelley Financial Solutions (expansion candidate) competes directly with Broadridge in SEC regulatory filings, compliance software, and fund/corporate issuer communications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If DFIN captures market share in automated mutual fund and corporate regulatory filing software, then Broadridge's ICS regulatory communications revenue growth will decelerate within 2-4 quarters.",
+      "source": "DFIN and Broadridge 2025-2026 regulatory filings and market analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMSQY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Computershare (expansion candidate, OTC ADR for ASX: CPU) competes head-to-head with Broadridge globally in transfer agency, share registry, and corporate issuer proxy communications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Broadridge's December 2026 acquisition of Proxymity shifts global institutional proxy volume onto Broadridge rails, then Computershare's global issuer proxy market share will erode within 4 quarters.",
+      "source": "Broadridge Proxymity acquisition release (Dec 1, 2026) and Computershare disclosures",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Broadridge's FY2026 Form 10-K (filed August 4, 2026; ~$7.48B total revenue), its single largest unnamed financial institution client accounted for ~7% of consolidated revenues in FY2026 and FY2025 (down from 8% in FY2024). While diversified across thousands of banks, broker-dealers, asset managers, and corporate issuers, Broadridge discloses reliance on a relatively small number of large financial institutions.",
+  "key_risks": [
+    "Changes in SEC or global proxy, governance, and regulatory disclosure rules impacting ICS revenue streams",
+    "Client consolidation, pricing pressure, or in-house IT insourcing by major bank and broker-dealer clients",
+    "Cybersecurity breaches or operational disruptions across Kyndryl-managed mainframes/data centers and AWS cloud workloads",
+    "Capital markets cyclicality reducing equity/fund position growth, trading volumes, or event-driven proxy activity",
+    "Postage rate increases and secular print-to-digital transition in physical investor communications"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:49:50",
+    "seconds": 56
+  }
+}

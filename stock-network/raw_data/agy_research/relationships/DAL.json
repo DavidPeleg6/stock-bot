@@ -1,0 +1,305 @@
+{
+  "ticker": "DAL",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty_ticker": "AXP",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "DAL sells SkyMiles award travel, lounge/baggage/priority perks, and co-brand marketing rights to American Express under an agreement running through 2029.",
+      "revenue_exposure": "~12.9% of DAL revenue ($8.2B remuneration out of $63.36B FY2025 operating revenue, FY2025 10-K); Delta co-brand is ~13% of AXP worldwide billed business and ~21% of Card Member loans",
+      "strength": "critical",
+      "hypothesis": "If US co-brand card spend growth on AXP Delta cards decelerates below 5% YoY, then DAL's annual loyalty remuneration growth will slow below mid-single digits within 2 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K (filed Feb 11, 2026) and American Express FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Primary commercial aircraft supplier providing A220-300, A321neo, A330neo, and A350-900/-1000 jets for DAL's domestic and international fleet renewal.",
+      "revenue_exposure": "unknown (part of DAL's $15.4B total aircraft purchase commitments at Dec 31, 2025, plus Jan/Feb 2026 orders for 15 A350-900s and 34 A321neos)",
+      "strength": "critical",
+      "hypothesis": "If Airbus faces A321neo or A350 delivery delays exceeding 6 months due to airframe supply bottlenecks, then DAL's available seat mile (ASM) capacity growth will fall below guidance within 2 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K (Note 9, filed Feb 11, 2026) and DAL Jan/Feb 2026 fleet announcements",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Major commercial aircraft supplier with a 737-10 MAX backlog and a landmark Jan 2026 firm order for 30 Boeing 787-10 Dreamliners (plus 30 options) for long-haul expansion.",
+      "revenue_exposure": "unknown (part of DAL's $15.4B aircraft commitments at Dec 31, 2025, expanded by Jan 2026 787-10 order)",
+      "strength": "strong",
+      "hypothesis": "If Boeing experiences further 737-10 certification or 787 production delays, then DAL will defer narrowbody retirement schedules and incur higher maintenance CapEx within 4 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K (filed Feb 11, 2026) and DAL Jan 2026 787-10 order announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "RTX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Pratt & Whitney subsidiary supplies Geared Turbofan (GTF) engines powering DAL's A321neo and A220 fleets alongside aftermarket MRO support.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Pratt & Whitney GTF durability inspections or shop visit turn times worsen, then DAL will face elevated aircraft-on-ground (AOG) rates and higher CASM-ex within 2 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K (filed Feb 11, 2026) and DAL Feb 2026 A321neo option exercise",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies widebody and narrowbody engines (including GEnx for the 2026 787-10 order and CF6) and collaborates with Delta TechOps on lean MRO workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace experiences GEnx or CF6 parts shortages, then Delta TechOps' engine shop turnaround times and third-party MRO revenue ($826M in FY2025) will face margin compression within 2 quarters.",
+      "source": "Delta Air Lines Jan 2026 787-10/GEnx announcement and GE Aerospace FLIGHT DECK collaboration (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SAFRY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "50/50 JV partner with GE Aerospace in CFM International powering part of DAL's fleet (over 1,300 DAL aircraft use GE/CFM engines) plus aircraft interiors and components.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Safran faces nacelle or CFM aftermarket component bottlenecks, then DAL's narrowbody fleet utilization and TechOps MRO throughput will decline within 2 quarters.",
+      "source": "GE Aerospace / Safran commercial engine disclosures and DAL fleet disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "RYCEY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Trent XWB and Trent 7000 engines powering DAL's Airbus A350 and A330neo widebody fleets under long-term MRO service agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Rolls-Royce Trent XWB/7000 time-on-wing falls short of durability targets, then DAL's transpacific and transatlantic widebody dispatch reliability will decline within 3 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K and fleet engine disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Preferred cloud and AI provider (AWS, Amazon Bedrock, AWS Transform) hosting DAL core systems, plus a landmark deal to equip 500 aircraft with Amazon Leo satellite Wi-Fi starting in 2028.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a major US-East region outage or Amazon Leo satellite deployment slips past 2028, then DAL will suffer operational disruption or delay its next-gen in-flight connectivity rollout within 2 quarters of the event.",
+      "source": "AWS re:Invent / AboutAmazon and Delta Air Lines Amazon Leo announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VSAT",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Core satellite internet hardware and broadband connectivity provider powering Delta Sync fast, free in-flight Wi-Fi across DAL's mainline fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Viasat suffers satellite capacity degradation or antenna supply delays, then DAL's free Wi-Fi availability metrics and SkyMiles engagement on mainline flights will drop within 2 quarters.",
+      "source": "Delta Air Lines / T-Mobile / Viasat Delta Sync connectivity disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "TMUS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Telecommunications and loyalty partner sponsoring fast, free Delta Sync Wi-Fi for SkyMiles members and offering cross-brand travel perks via T-Life.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile discontinues its Delta Sync sponsorship upon contract renewal, then DAL will absorb higher per-passenger Wi-Fi subsidy costs or seek a replacement sponsor within 2 quarters.",
+      "source": "T-Mobile / Delta Air Lines Delta Sync partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "IBM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Hybrid cloud and application modernization partner (IBM Consulting and Red Hat OpenShift) supporting containerization of over 1,300 DAL applications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL accelerates migration of remaining Red Hat OpenShift workloads directly onto AWS, then IBM Consulting's application modernization billings from DAL will decline within 4 quarters.",
+      "source": "IBM / CAST Software / DatacenterKnowledge DAL hybrid cloud disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise HR and talent management software provider (SAP SuccessFactors) managing workforce mobility and upskilling across DAL's frontline employees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL switches enterprise HCM platforms away from SAP SuccessFactors, then SAP will lose recurring enterprise seat-license revenue from DAL's ~100,000-employee base within 4 quarters.",
+      "source": "SAP SuccessFactors Delta Air Lines customer case study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CRWD",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Endpoint cybersecurity vendor whose July 2024 Falcon update triggered a $500M+ operational meltdown at DAL, leading to ongoing Georgia state court litigation in 2025-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Georgia courts uphold DAL's gross negligence claims against CrowdStrike rather than enforcing contractual liability caps, then CRWD could face an unbudgeted settlement or judgment exceeding $10M within 4 quarters.",
+      "source": "Georgia state court rulings and Delta Air Lines vs. CrowdStrike litigation coverage (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise Windows OS and productivity software vendor whose operating system ecosystem was central to the July 2024 CrowdStrike outage dispute with DAL.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL reduces its Windows endpoint footprint in mission-critical airport operations, then MSFT enterprise license seat growth at DAL will flatten within 4 quarters.",
+      "source": "CIO Dive / Delta Air Lines outage dispute coverage (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SHEL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major aviation fuel and Sustainable Aviation Fuel (SAF) supplier under a 5-year agreement announced in July 2026 to build SAF supply and blending infrastructure at LAX, JFK, BOS, MSP, and PDX.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell Aviation fails to meet SAF blending volume milestones at LAX or JFK, then DAL's progress toward its 10% SAF by 2030 target will slip and DAL may face higher SAF procurement costs within 4 quarters.",
+      "source": "Delta Air Lines and Shell Aviation 5-year SAF agreement announcement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Exclusive multi-year rideshare and delivery loyalty partner (launched April 2025, replacing Lyft), allowing SkyMiles members to earn miles on Uber rides and Uber Eats.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber airport ride volume among SkyMiles-linked travelers grows >15% YoY, then DAL's non-air loyalty partner engagement and ancillary SkyMiles issuance will increase measurably within 2 quarters.",
+      "source": "Delta Air Lines and Uber partnership launch (April 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SBUX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-branded loyalty partner enabling linked members to earn 1 SkyMile per $1 spent at Starbucks and Double Stars on Delta flight days.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Starbucks tightens SkyMiles earning eligibility rules further, then co-branded loyalty member linkings and cross-channel engagement between SBUX and DAL will decline within 2 quarters.",
+      "source": "Starbucks and Delta SkyMiles partnership terms (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Exclusive onboard and Delta Sky Club beverage supplier and Atlanta-based corporate marketing partner.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KO experiences aluminum can or concentrate supply chain cost spikes, then DAL's onboard catering and Sky Club beverage unit costs will rise within 2 quarters.",
+      "source": "Delta Air Lines corporate partnership disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "EXPE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Authorized online travel agency (OTA) distributing DAL's flight inventory and bundled travel packages to retail consumers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL restricts basic economy or NDC content on third-party OTAs to favor direct channels, then EXPE's share of DAL leisure ticket bookings will decline within 2 quarters.",
+      "source": "Expedia and Delta Air Lines distribution disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "UAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary US legacy network airline competitor competing head-to-head on hub-and-spoke networks, international long-haul, premium cabins, corporate contracts, and co-brand loyalty.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If UAL expands widebody international capacity >8% YoY in overlapping transatlantic/transpacific hubs, then DAL's international passenger unit revenue (PRASM) growth will compress within 2 quarters.",
+      "source": "Delta Air Lines and United Airlines FY2025 Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary US legacy network airline competitor overlapping across domestic hubs, transatlantic/Latin American routes, corporate travel, and co-branded credit card loyalty.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AAL aggressively discounts domestic main-cabin fares to regain corporate share, then DAL's domestic yield and RASM will face downward pressure within 2 quarters.",
+      "source": "Delta Air Lines and American Airlines FY2025 Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SKYW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Largest regional capacity purchase partner operating Delta Connection flights under fixed-fee agreements where DAL controls scheduling and pricing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SkyWest experiences regional pilot or captain attrition limiting block-hour production, then DAL's small-market regional feed and hub connectivity will contract within 2 quarters.",
+      "source": "Delta Air Lines and SkyWest FY2025 Form 10-K filings",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LTM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): South American joint-venture partner (~20% equity stake held by DAL) operating antitrust-immunized North-South America routes and integrated loyalty.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If LATAM expands capacity between South America and DAL's Atlanta/Miami hubs by >10% YoY, then DAL's Latin American JV passenger revenue and connecting load factors will increase within 2 quarters.",
+      "source": "Delta Air Lines LATAM JV updates and equity disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LUV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Major US domestic point-to-point airline competitor increasingly overlapping with DAL on domestic leisure and managed business travel as LUV adds assigned seating.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Southwest's rollout of assigned seating and extra-legroom cabins captures >200 bps of domestic premium leisure share, then DAL's domestic Comfort+ yield premium will narrow within 4 quarters.",
+      "source": "Delta Air Lines FY2025 Form 10-K and US airline competitive benchmarking (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SABR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate (outside tracked list): Major Global Distribution System (GDS) partner under a multi-year value-based distribution and NDC agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL shifts >10% of corporate agency bookings from traditional EDIFACT to direct/NDC connections, then Sabre's legacy GDS booking fee revenue per DAL segment will decline within 3 quarters.",
+      "source": "Sabre and Delta Air Lines multi-year NDC/distribution agreement disclosures (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AFRAF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Core transatlantic antitrust-immunized JV partner that also joined DAL and Korean Air in the Oct 2025 WestJet minority equity investment.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If European airport slot caps or strike disruptions curtail Air France-KLM capacity at CDG/AMS, then DAL's transatlantic JV profit-sharing contribution will decline within 2 quarters.",
+      "source": "Delta Air Lines transatlantic JV and Oct 2025 WestJet equity deal disclosures",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "As a passenger and cargo airline, Delta Air Lines has a highly fragmented end-consumer base with no single passenger customer >10% of revenue; however, its co-branded credit card and loyalty partnership with American Express (AXP) is a critical single-counterparty revenue concentration, generating $8.2B in total remuneration in FY2025 (~12.9% of DAL's $63.36B operating revenue and exceeding DAL's $5.82B FY2025 operating income).",
+  "key_risks": [
+    "Co-brand loyalty concentration with American Express ($8.2B FY2025 remuneration, >100% of operating income) exposed to US consumer credit/spend cycles and interchange regulation.",
+    "Dual-source airframe and engine supply chain bottlenecks across Airbus (EADSY), Boeing (BA), Pratt & Whitney (RTX), GE Aerospace (GE), and Rolls-Royce (RYCEY) affecting $15.4B+ in aircraft commitments and fleet reliability.",
+    "Jet fuel price volatility ($9.8B adjusted fuel expense in FY2025) and Monroe Energy Trainer refinery margin swings, alongside SAF scaling execution with Shell (SHEL).",
+    "Technology and cybersecurity operational concentration (AWS cloud migration, legacy IT fragility, and ongoing CrowdStrike litigation following the $500M+ July 2024 outage).",
+    "Intense domestic and international fare/capacity competition from legacy peers (UAL, AAL) and evolving point-to-point carriers (LUV)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:25:01",
+    "seconds": 72
+  }
+}

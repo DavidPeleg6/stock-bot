@@ -111,6 +111,19 @@
       "hypothesis": "If Foxconn wins a major 800G/1.6T transceiver build award from Nvidia or a hyperscaler, then Fabrinet's datacom revenue growth will fall below 20% YoY within 3 quarters.",
       "source": "Industry knowledge; Fabrinet FY2026 10-K competitor list (Benchmark, Celestica, InnoLight, Jabil, Sanmina, Venture, Eoptolink) per Stratrix summary, Foxconn not listed",
       "confidence": "low"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Fabrinet provides advanced optical and electronic manufacturing services to Amazon (AWS) under a multi-year commercial agreement announced March 2025. Amazon's affiliate holds a Fabrinet warrant for up to 381,922 shares that vests as Amazon makes payments.",
+      "revenue_exposure": "about 10.5% of Fabrinet's FY2026 revenue (the 10-K shows Amazon at 11.5% of accounts receivable at 2026-06-26; the earnings call put it at about 11% of revenue)",
+      "strength": "strong",
+      "hypothesis": "If Amazon/AWS cuts or delays its AI data-center optical and networking build-out, then Fabrinet's revenue and receivables would fall by a similar amount, given Amazon is more than 10% of sales, within 1-2 quarters.",
+      "source": "Fabrinet Form 10-K FY2026 (accession 0001408710-26-000028, filed 2026-08-18) https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000028/fn-20260626.htm; Fabrinet 8-K on the Amazon warrant agreement, 2025-03-12 (reported by https://ng.investing.com/news/sec-filings/fabrinet-enters-strategic-agreement-with-amazon-revises-q3-guidance-93CH-1813631)",
+      "confidence": "high",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:56:51"
     }
   ],
   "customer_concentration_note": "In FY2026 (ended June 26, 2026), four customers each accounted for 10% or more of Fabrinet's $4.641 billion revenue, totaling 57.4%: Cisco Systems (19.9%), NVIDIA (16.3%, down from 27.6% in FY2025), Nokia (10.7%), and Amazon.com (10.5%), reflecting broader hyperscale diversification compared with two 10%+ customers (45.8% combined) in FY2025.",

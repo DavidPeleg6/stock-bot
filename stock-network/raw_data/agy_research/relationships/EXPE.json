@@ -1,0 +1,283 @@
+{
+  "ticker": "EXPE",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Expedia Group relies on Amazon Web Services (AWS) as its primary public cloud infrastructure provider for core travel platforms, data storage, and engineering operations.",
+      "revenue_exposure": "unknown (EXPE does not disclose AWS spend; immaterial <1% of AMZN AWS revenue)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged multi-region outage in North America, then EXPE's booking availability and gross bookings conversion will suffer measurable disruption within 24 hours.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026), Risk Factors",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expedia Group purchases performance marketing and search advertising on Google Search to acquire consumer traffic across Expedia, Hotels.com, and Vrbo.",
+      "revenue_exposure": "unknown (EXPE total Selling & Marketing - Direct was $7.349B or 49.9% of FY2025 revenue, with search engines a primary channel; <5% of GOOGL Search revenue)",
+      "strength": "critical",
+      "hypothesis": "If GOOGL raises hotel ad auction CPCs or changes travel SERP placement algorithms, then EXPE's B2C direct selling and marketing expense as a % of revenue will increase within 1-2 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Google competes directly with Expedia Group's OTAs at the top of the travel funnel through Google Travel, Google Flights, and Google Hotel Ads.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GOOGL expands direct-booking and AI travel itinerary features in Google Travel, then EXPE's B2C organic traffic share and room-night growth will decelerate within 2-4 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026), Competition & Risk Factors",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Booking Holdings (Booking.com, Priceline, Agoda, KAYAK) is Expedia Group's largest global OTA rival across lodging, flights, and connected-trip packages.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BKNG aggressively increases US performance marketing and loyalty incentives for its Connected Trip, then EXPE's US B2C lodging market share and take-rate will face compression within 2-3 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026); industry market share disclosures 2026",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABNB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Airbnb competes directly with Expedia's Vrbo brand in alternative accommodations and increasingly overlaps in traditional lodging and experiences.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ABNB accelerates urban hotel inventory onboarding and loyalty perks, then EXPE's Vrbo gross bookings growth will lag overall US lodging demand within 2-4 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026); Q3 2026 industry analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expedia Group's Rapid API B2B technology powers 'Hotels on Uber' (launched April 2026), enabling Uber users to search and book lodging directly inside the Uber app.",
+      "revenue_exposure": "unknown (part of EXPE's $4.84B FY2025 B2B segment, which grew 23% YoY to $1.708B in Q3 2026)",
+      "strength": "strong",
+      "hypothesis": "If UBER expands 'Hotels on Uber' to include vacation rentals and international markets, then EXPE's B2B gross bookings growth will exceed 15% YoY over the subsequent 2-4 quarters.",
+      "source": "Uber & Expedia Group press release (April 2026) and EXPE Q3 2026 earnings release (November 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expedia Group's White Label Technology powers Walmart+ Travel, supplying lodging, flights, car rentals, and vacation rentals with Walmart Cash rewards.",
+      "revenue_exposure": "unknown (part of EXPE B2B segment; no single customer >=10% of EXPE revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If WMT grows Walmart+ membership penetration and promotes travel cash-back campaigns, then EXPE's B2B white-label transaction volume will accelerate within 1-2 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K / 2025-2026 earnings transcripts; PhocusWire",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AFRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Affirm is Expedia Group's exclusive Buy Now, Pay Later (BNPL) provider for lodging and vacation packages across Expedia, Hotels.com, and Vrbo in the U.S. under a January 2026 multi-year deal.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AFRM tightens consumer credit underwriting standards during a macro slowdown, then EXPE's high-ticket vacation package conversion rate will decline within 1-2 quarters.",
+      "source": "Affirm & Expedia Group expanded multi-year partnership announcement (January 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expedia Group uses Adyen's Intelligent Money Movement platform to unify global payment pay-ins, supplier pay-outs, and liquidity management across regions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ADYEY experiences payment-processing outages or FX settlement delays, then EXPE's cross-border checkout authorization rates and merchant settlement costs will worsen within 1 quarter.",
+      "source": "Adyen & Expedia Group Intelligent Money Movement partnership announcement (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expedia Group integrates trip-planning tools with Microsoft Copilot Actions and links Bing travel bookings with One Key and Microsoft Rewards across 16 markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MSFT increases Bing and Copilot Actions travel query share, then EXPE's referral bookings from non-Google search channels will grow sequentially within 2-3 quarters.",
+      "source": "Expedia Group & Microsoft Explore / Bing Rewards partnership announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expedia Group buys social performance ads on Meta platforms and partners on in-feed travel planning ads, Instagram Trip Matching, and Meta's Muse AI agent.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If META restricts travel ad targeting or changes Muse AI partner routing economics, then EXPE's social customer acquisition cost per booking will rise within 1-2 quarters.",
+      "source": "PhocusWire & Seeking Alpha coverage of Expedia-Meta Muse AI and in-feed ads (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MAR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Marriott International supplies global hotel room inventory to Expedia's consumer sites and designates Expedia Group as its optimized global wholesale rate distributor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MAR shifts more wholesale and leisure inventory exclusively to its Bonvoy direct channel upon contract renewal, then EXPE's B2B wholesale lodging margins will compress within 2-4 quarters.",
+      "source": "Expedia Group & Marriott International distribution agreements; 2025-2026 earnings commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HLT",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Hilton supplies global hotel inventory across Expedia Group's B2C and B2B platforms and leverages Expedia's B2B software capabilities for packaged travel.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HLT raises direct-booking member-rate discounts relative to OTA parity, then EXPE's B2C branded-chain room-night share will soften within 2 quarters.",
+      "source": "Expedia Group 2025-2026 earnings call transcripts; AlphaStreet",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "United Airlines supplies airfare inventory to Expedia and partners with Expedia Group's B2B infrastructure to power hotel bookings for MileagePlus members.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UAL curtails third-party OTA fare content or alters MileagePlus hotel-earn economics, then EXPE's air and B2B airline-portal volumes will decline within 1-2 quarters.",
+      "source": "Expedia Group 2025-2026 B2B partner disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "American Airlines distributes flight inventory to Expedia Group via direct New Distribution Capability (NDC) technology connections.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AAL experiences capacity cuts or NDC connectivity disruptions, then EXPE's US domestic air ticket volumes will fall within 1 quarter.",
+      "source": "Insider Travel Report & Expedia distribution disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Delta Air Lines supplies flight inventory to Expedia Group's consumer and B2B travel platforms under ongoing airline distribution arrangements.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DAL further restricts basic-economy or loyalty-earning fares on third-party OTAs, then EXPE's US air ticket attach rate for hotel packages will decline within 2 quarters.",
+      "source": "Expedia Group 2025-2026 B2B & airline ecosystem disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard is the payment network for Expedia Group's co-branded One Key and One Key+ credit cards and integrates with Travel with Rewards points redemption.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If MA and issuing partners scale One Key cardholder acquisition incentives, then EXPE's repeat B2C booking frequency among loyalty members will rise within 2-4 quarters.",
+      "source": "Expedia Group, Wells Fargo & Mastercard One Key Card announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "PayPal provides digital wallet and Pay Later checkout acceptance for prepaid travel bookings across Expedia Group's consumer domains.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PYPL experiences checkout downtime or loses wallet share to competing wallets on Expedia sites, then EXPE's prepaid mobile conversion rate will experience minor friction within 1 quarter.",
+      "source": "PayPal & Expedia Group payment options documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa supports global card acceptance for Expedia bookings, runs targeted cardholder hotel promotions, and includes major travel platforms in its Agentic Ready commerce program.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If V lowers cross-border interchange or expands Agentic Ready AI checkout adoption, then EXPE's international payment processing unit costs will improve within 2-4 quarters.",
+      "source": "Visa & Expedia promotional and Agentic Ready disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TCOM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Trip.com Group (outside tracked universe) is a major global OTA competitor with dominant Asia-Pacific scale and accelerating international cross-border gross bookings.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If TCOM expands aggressive international hotel discounting outside APAC, then EXPE's EMEA and APAC B2B/B2C lodging take-rates will face downward pressure within 2-4 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026); 2026 OTA market share reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRIP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tripadvisor and its Viator subsidiary (outside tracked universe) compete with Expedia in travel discovery, metasearch referrals, and tours/experiences.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TRIP shifts more metasearch traffic toward direct Viator experiences and in-app bookings, then EXPE's referral traffic from Tripadvisor and experiences attachment will soften within 2 quarters.",
+      "source": "Expedia Group FY2025 Form 10-K (filed February 2026); 2026 industry analyses",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SABR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Sabre Corporation (outside tracked universe) provides core GDS air/travel aggregation to Expedia and its SynXis platform (Aven Hospitality) is an Elite Connectivity Partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SABR experiences GDS/SynXis API latency or raises segment fees upon renewal, then EXPE's air/hotel connectivity costs and fulfillment speed will deteriorate within 1-2 quarters.",
+      "source": "Aven Hospitality (Sabre) Elite Connectivity Partner announcement & EXPE 10-K GDS disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUV",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Southwest Airlines (outside tracked universe) partnered with Expedia Group in February 2025, making EXPE the first major OTA to sell LUV flights across the U.S., Mexico, and Caribbean.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If LUV expands OTA distribution to competing platforms like BKNG, then EXPE's incremental domestic air-plus-hotel package share from Southwest shoppers will moderate within 2 quarters.",
+      "source": "Expedia Group & Southwest Airlines partnership announcement (February 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WFC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Wells Fargo (outside tracked universe) is the issuing bank for Expedia Group's co-branded One Key and One Key+ credit cards.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WFC tightens co-branded credit card underwriting or reduces sign-up bonus marketing, then EXPE's One Key cardholder acquisition and loyalty-driven repeat bookings will slow within 2-3 quarters.",
+      "source": "Expedia Group & Wells Fargo One Key Card disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Expedia Group reports no single customer or B2B partner accounting for 10% or more of consolidated revenue ($14.733B in FY2025; $16.37B-$16.43B FY2026 guidance). Revenue is diversified across B2C (~64% of pre-elimination FY2025 revenue), B2B (~33% of FY2025 revenue, spanning ~75,000 partners), and trivago (~4%).",
+  "key_risks": [
+    "Heavy dependence on Google (GOOGL) for performance marketing traffic ($7.349B total Selling & Marketing - Direct in FY2025, ~49.9% of revenue) while simultaneously competing against Google Travel and AI search disintermediation.",
+    "Operational and cybersecurity reliance on Amazon Web Services (AMZN) for core travel platform hosting, data storage, and engineering operations.",
+    "Intense competition from Booking Holdings (BKNG), Airbnb (ABNB), Trip.com (TCOM), and hotel/airline direct-booking loyalty programs pressuring B2C market share and take-rates.",
+    "B2B margin mix pressure as rapid enterprise partner scaling (e.g., WMT, UBER, airlines) drives higher B2B partner commissions within direct selling and marketing expenses.",
+    "Supplier concentration and disintermediation risk from major global hotel chains (MAR, HLT) and airlines (LUV, UAL, AAL, DAL) via wholesale and NDC contract renewals."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:23:45",
+    "seconds": 62
+  }
+}

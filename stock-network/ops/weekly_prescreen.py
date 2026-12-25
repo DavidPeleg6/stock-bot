@@ -285,8 +285,12 @@ def build_queue(days=8):
     cutoff = (dt.datetime.now() - dt.timedelta(days=days)).isoformat()
     last = {}
     try:
-        for ln in open(CHECKS, encoding="utf-8"):
-            r = json.loads(ln)
+        for ln in open(CHECKS, encoding="utf-8", errors="replace"):
+            try:
+                r = json.loads(ln)
+            except ValueError:   # a torn append must not take the whole queue down (2026-12-24)
+                print("prescreen: skipped one unreadable line in checks.jsonl")
+                continue
             if r["ts"] < cutoff:
                 continue
             key = (r["kind"], r.get("hash") or r.get("key"))

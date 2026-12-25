@@ -1,0 +1,139 @@
+{
+  "ticker": "OUST",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "BHE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Benchmark Electronics provides outsourced contract manufacturing and high-volume assembly for Ouster's digital lidar sensors, including scaling the Rev8 family toward 100,000+ annual unit capacity.",
+      "revenue_exposure": "unknown (named as one of two primary contract manufacturers producing the majority of OUST products; BHE revenue share not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If Benchmark Electronics experiences a facility disruption or capacity bottleneck on Ouster's Rev8 lines, then Ouster's quarterly sensor shipments and gross margins will decline within 1-2 quarters.",
+      "source": "Ouster FY2025 Form 10-K (filed March 2, 2026) and Benchmark/Ouster Rev8 partnership expansion press release (June 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Fabrinet serves as a primary contract manufacturing partner in Thailand producing the majority of Ouster's digital lidar hardware alongside Benchmark.",
+      "revenue_exposure": "unknown (named as one of two primary contract manufacturers producing the majority of OUST products; FN revenue share not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If Fabrinet's Thailand manufacturing operations face tariff increases or geopolitical/supply disruptions, then Ouster's product lead times and unit manufacturing costs will increase within 1-2 quarters.",
+      "source": "Ouster FY2025 Form 10-K (filed March 2, 2026) and Q3 2026 financial disclosures, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TSM",
+      "direction": "buys_from",
+      "type": "foundry",
+      "what": "TSMC is widely identified in industry analyses as the outsourced semiconductor foundry fabricating Ouster's custom digital lidar ASICs/SoCs (such as Chronos and L4 Ouster Silicon).",
+      "revenue_exposure": "unknown (<0.1% of TSM revenue; OUST 10-K cites reliance on single/limited-source foundry without naming TSMC)",
+      "strength": "critical",
+      "hypothesis": "If TSMC experiences wafer allocation constraints or Taiwan-related export disruptions affecting Ouster's L4 silicon nodes, then Ouster's Rev8 sensor production ramp will be delayed within 1-2 quarters.",
+      "source": "Ouster FY2025 Form 10-K (filed March 2, 2026) and industry supply-chain analyses (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Ouster integrates its Rev8 digital lidar and Stereolabs multi-sensor perception stack into NVIDIA DRIVE and Jetson edge-AI compute platforms for robotics and autonomous machines.",
+      "revenue_exposure": "unknown (ecosystem/platform integration; no direct revenue split disclosed)",
+      "strength": "strong",
+      "hypothesis": "If NVIDIA accelerates commercial adoption of Jetson/DRIVE Thor for Physical AI and robotics deployments, then Ouster's multi-sensor attach rate and industrial/robotics bookings will rise within 2-4 quarters.",
+      "source": "Ouster 2026 earnings call transcripts and Rev8/NVIDIA ecosystem announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KMTUY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Ouster supplies 3D digital lidar sensors (REV7/REV8 OS series) under a multimillion-dollar strategic agreement for Komatsu's autonomous mining equipment.",
+      "revenue_exposure": "unknown (<10% of OUST revenue; multimillion-dollar multi-year agreement)",
+      "strength": "strong",
+      "hypothesis": "If Komatsu expands autonomous haulage and mining fleet retrofits from 2D to 3D perception, then Ouster's industrial vertical revenue will grow sequentially over the next 2-4 quarters.",
+      "source": "Ouster-Komatsu strategic agreement press release (May 2025), https://ouster.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "John Deere's wholly owned subsidiary GUSS Automation integrates Ouster's Rev8 OS0 native color digital lidar sensors into its next-generation Autonomous Orchard Machine fleet.",
+      "revenue_exposure": "unknown (<10% of OUST revenue)",
+      "strength": "moderate",
+      "hypothesis": "If John Deere scales commercial production of GUSS autonomous orchard sprayers across specialty crop farms, then Ouster's Rev8 OS0 unit orders from agriculture will increase within 2-4 quarters.",
+      "source": "Ouster and GUSS Automation (John Deere) press release (August 2026), https://ouster.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HSAI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hesai Technology is the global volume leader in automotive and robotaxi lidar, competing with Ouster on sensor pricing and performance outside U.S. NDAA-restricted defense and infrastructure markets.",
+      "revenue_exposure": "unknown (direct competitor; no bilateral revenue)",
+      "strength": "strong",
+      "hypothesis": "If Hesai expands non-U.S. industrial and robotics lidar sales at aggressive sub-$200-$300 price points, then Ouster will face ASP and gross margin pressure in non-defense international markets within 2-4 quarters.",
+      "source": "2025-2026 Lidar industry competitive analyses and NDAA defense market reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FUJIY",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "FUJIFILM collaborated closely with Ouster to integrate specialized organic color filters at the silicon level for Ouster's Rev8 native color digital lidar sensors.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list; component/co-development partnership)",
+      "strength": "strong",
+      "hypothesis": "If Fujifilm's silicon-level organic color filter supply scales smoothly with Ouster's L4 chip production, then Ouster's Rev8 native color lidar shipments will hit commercial volume targets within 1-3 quarters.",
+      "source": "Ouster Rev8 launch and FUJIFILM collaboration press release (May 2026), https://ouster.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SERV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serve Robotics uses Ouster digital lidar sensors under a multi-year supply agreement to equip its autonomous sidewalk delivery robot fleet.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list; <10% of OUST revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Serve Robotics executes its multi-thousand-unit sidewalk delivery robot rollout with Uber Eats, then Ouster's recurring robotics sensor deliveries will increase within 1-3 quarters.",
+      "source": "Ouster and Serve Robotics supply agreement updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INVZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Innoviz Technologies is a Western automotive-grade lidar and perception software competitor (and defense entrant via Perciz) vying with Ouster for Western OEM and defense contracts.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list; direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Innoviz wins additional Western defense or industrial/L4 shuttle production awards following Luminar's restructuring, then Ouster's win rate in non-China Western tenders could face increased competition within 2-4 quarters.",
+      "source": "2025-2026 Lidar sector competitive analyses",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AEVA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Aeva Technologies develops FMCW 4D lidar sensors targeting automotive and industrial automation, competing with Ouster's time-of-flight digital lidar in high-precision sensing.",
+      "revenue_exposure": "unknown (expansion candidate outside tracked list; direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Aeva secures high-volume industrial automation or commercial vehicle contracts for its 4D FMCW sensors, then Ouster's share in long-range industrial perception could face substitution pressure within 3-4 quarters.",
+      "source": "2025-2026 Lidar sector competitive analyses",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Ouster's FY2025 Form 10-K (filed March 2, 2026), two unnamed customers each accounted for more than 10% of total revenue in fiscal year 2025, and major accounts periodically represent elevated shares of quarterly revenue and accounts receivable.",
+  "key_risks": [
+    "Heavy manufacturing concentration in two outsourced contract manufacturers (Benchmark Electronics and Fabrinet, including Thailand facilities) that produce the majority of Ouster's sensors.",
+    "Single- or limited-source dependency on outsourced silicon foundry capacity and specialized optical/color-filter components for custom L4 and Chronos lidar chips.",
+    "Customer concentration risk, with two individual customers exceeding 10% of FY2025 revenue, creating quarterly order-timing and accounts receivable volatility.",
+    "Intense price competition from high-volume Chinese lidar suppliers like Hesai in non-restricted international robotics and industrial markets, alongside U.S.-China tariff and trade policy exposure."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:50:20",
+    "seconds": 54
+  }
+}

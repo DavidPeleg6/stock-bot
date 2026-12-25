@@ -1,0 +1,261 @@
+{
+  "ticker": "UPS",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "UPS's largest parcel delivery customer (and emerging rival via Amazon Shipping), accounting for 10.6% of FY2025 consolidated revenue as UPS executed a >50% volume glide-down completed mid-2026.",
+      "revenue_exposure": "10.6% of UPS consolidated revenue in FY2025, down from 11.8% in FY2024 (FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Amazon shifts additional regional parcel volume onto its captive Amazon Shipping network faster than UPS's network reconfiguration, then UPS U.S. Domestic Package operating margins will compress by >50 bps within 2 quarters.",
+      "source": "UPS FY2025 Form 10-K (filed Feb 2026) and Q2/Q3 2026 Earnings Call Transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FDX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary U.S. and global integrated parcel and express air cargo rival; UPS replaced FedEx on the ~$10B 5.5-year USPS domestic air cargo contract effective Sept 30, 2024.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If FedEx aggressively discounts B2B ground and express pricing following its Express restructuring, then UPS U.S. Domestic revenue per piece growth will slow by >100 bps within 2 quarters.",
+      "source": "Supply Chain Dive / AP News USPS Air Cargo Reporting (2024-2026) and UPS FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Primary widebody cargo aircraft supplier (767-300F, 747-8F, 757-200PF, and Dec 2026 777F orders) critical to UPS's air network following the Q4 2025 permanent retirement of UPS's MD-11 fleet.",
+      "revenue_exposure": "unknown (part of UPS's $12.6B combined BA/EADSY purchase commitments for 218 aircraft as of YE 2025)",
+      "strength": "critical",
+      "hypothesis": "If Boeing experiences >6-month production or FAA certification delays on 767-300F or 777F deliveries, then UPS will incur higher third-party air charter and lease expenses within 2 quarters.",
+      "source": "UPS FY2025 Form 10-K (filed Feb 2026) and TradingView/Cargo Facts Fleet Reporting (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplier of Airbus A300-600RF freighters and part of UPS's 218-aircraft ($12.6B) combined Airbus/Boeing purchase commitments through 2031.",
+      "revenue_exposure": "unknown (part of UPS's $12.6B combined BA/EADSY purchase commitments as of YE 2025)",
+      "strength": "strong",
+      "hypothesis": "If Airbus delays scheduled freighter or component deliveries under UPS's long-term fleet modernization plan, then UPS capital expenditures and lease-in costs will shift by >$100M within 4 quarters.",
+      "source": "UPS FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Exclusive supplier of CF6-80C2 turbofan engines for UPS's Boeing 767-300F fleet and GEnx engines for its 747-8F freighters.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GE Aerospace experiences shop-visit turnaround delays or parts shortages on CF6-80C2 engines, then UPS Airlines aircraft utilization and air maintenance costs will worsen within 2 quarters.",
+      "source": "GE Aerospace Form 10-K and UPS Fleet Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "UPS's primary strategic cloud, BigQuery data analytics, and AI/ML partner powering route optimization and network tools such as HEAT.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UPS expands deployment of Google Cloud AI/ML routing models across its automated hubs, then UPS U.S. Domestic cost per piece will decline by >50 bps within 4 quarters.",
+      "source": "Google Cloud Press Corner & Supply Chain Digital (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides enterprise IT, Microsoft 365, and hybrid cloud infrastructure supporting UPS's global corporate operations and security workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft increases enterprise cloud and M365 licensing tiers at renewal, then UPS corporate IT operating expenses will rise modestly within 4 quarters.",
+      "source": "Enterprise Cloud Industry Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides core enterprise ERP software (SAP S/4HANA) supporting UPS's global financial accounting, invoicing, and international supply chain compliance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UPS accelerates S/4HANA cloud migration across international subsidiaries, then UPS will incur elevated near-term IT transformation capex within 2 quarters.",
+      "source": "IoT-Now / Enterprise ERP Case Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise database and mission-critical transactional data management systems supporting UPS's back-office logistics infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Oracle database licensing or cloud infrastructure costs rise during multi-year contract renewals, then UPS general and administrative IT spend will increase within 4 quarters.",
+      "source": "Enterprise Cloud & Database Reporting (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty_ticker": "ZBRA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "UPS Digital Connections hardware partner supplying rugged mobile computers, barcode scanners, and thermal shipping label printers for drivers and sortation hubs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If UPS accelerates automated hub retrofits and driver handheld refresh cycles, then Zebra Technologies' North America enterprise mobile computing orders will increase within 2 quarters.",
+      "source": "UPS Digital Connections & Zebra Technologies MODEX Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HON",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "UPS Digital Connections partner providing enterprise barcode scanning and warehouse automation hardware, though Honeywell divested its PSS/WWS units in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If post-divestiture integration of Honeywell's former PSS scanning unit disrupts hardware support timelines, then UPS hub maintenance teams will shift incremental orders to Zebra within 3 quarters.",
+      "source": "UPS Digital Connections & Honeywell 2026 Divestiture Releases",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "F",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Major commercial vehicle supplier providing Ford Transit vans and light/medium-duty chassis for UPS's last-mile delivery fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ford delays commercial van deliveries or raises fleet pricing due to North American tariffs, then UPS ground fleet capex per vehicle will increase within 3 quarters.",
+      "source": "UPS Fleet Operations & Commercial Vehicle Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "PCAR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Key supplier of Kenworth and Peterbilt Class 8 heavy-duty tractors used across UPS's long-haul and inter-facility freight network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PACCAR faces Class 8 truck supply bottlenecks or emissions-related cost spikes ahead of 2027 EPA standards, then UPS tractor replacement capex will rise within 3 quarters.",
+      "source": "PACCAR Disclosures & UPS Fleet Modernization Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "CMI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies heavy-duty diesel, natural gas, and alternative-fuel powertrains powering UPS's commercial delivery and tractor fleets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cummins experiences component shortages or regulatory compliance cost increases on heavy-duty engines, then UPS ground fleet maintenance and acquisition costs will increase within 3 quarters.",
+      "source": "Commercial Fleet & Powertrain Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Native e-commerce shipping integration enabling Shopify SMB merchants to access UPS contract rates, Ground Saver, and automated return labels directly in Shopify Admin and Flow.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shopify expands native UPS Ground Saver and international shipping adoption among Shopify Plus merchants, then UPS SMB average daily volume will grow >2% YoY within 3 quarters.",
+      "source": "Shopify Editions & UPS Merchant Integration Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EBAY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "E-commerce marketplace partner offering pre-negotiated UPS shipping rates and cubic-volume surcharge integrations through eBay Labels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If eBay shifts default seller label incentives toward competing carriers following UPS's 2026 cubic-volume surcharge changes, then UPS C2C/recommerce parcel volume will soften within 2 quarters.",
+      "source": "eBay Seller Center & ValueAddedResource Reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "High-value global consumer electronics customer utilizing UPS air and express logistics for secure product launches and global distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple shifts a larger share of Asia-to-U.S. iPhone launch airfreight to competing integrators or charter carriers, then UPS International Package air cargo yields will decline within 2 quarters.",
+      "source": "Global Electronics & Logistics Trade Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "UAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Co-awardee alongside UPS on U.S. Transportation Command (USTRANSCOM) Next Generation Delivery Service and defense airlift IDIQ contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If USTRANSCOM reallocates defense airlift task orders among IDIQ awardees, then UPS government air charter revenue could fluctuate within 2 quarters.",
+      "source": "U.S. Department of Defense / war.gov Contract Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MANH",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supply chain execution and warehouse management software ecosystem partner with executive-level ties to UPS's former CIO.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If UPS expands third-party healthcare and contract logistics fulfillment using Manhattan Associates WMS, then MANH enterprise services revenue will see incremental upside within 4 quarters.",
+      "source": "Manhattan Associates Press Releases & Supply Chain Tech Awards (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DHLGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Top global international express and contract logistics competitor holding >43% global Time-Definite International express share versus UPS's ~22%.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If DHL Group captures incremental Europe-to-U.S. and intra-Asia cross-border share amid de minimis rule changes, then UPS International Package revenue growth will trail DHL Express by >200 bps within 2 quarters.",
+      "source": "Red Stag Fulfillment / DHL Group Investor Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "DTRUY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Major supplier of Freightliner and Western Star medium- and heavy-duty commercial trucks and electric vehicles in UPS's ground fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Daimler Truck delays Class 6-8 electric or diesel chassis deliveries to North American fleets, then UPS's alternative-fuel fleet rollout targets will slip within 4 quarters.",
+      "source": "UPS Fleet Modernization & Commercial Vehicle Reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "ULTA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Key physical storefront 'Return Bar' partner for UPS's Happy Returns box-free, label-free reverse logistics network (including its late-2026 exclusive TikTok Shop U.S. returns deal).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Ulta Beauty expands or terminates Happy Returns Return Bar kiosks across its U.S. store base, then UPS consolidated return-package drop-off density will shift within 2 quarters.",
+      "source": "UPS Happy Returns Releases & Seeking Alpha / BigGo Reporting (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Amazon.com, Inc. and its affiliates represented 10.6% of UPS's consolidated revenues in FY2025 (substantially all within U.S. Domestic Package), down from 11.8% in FY2024 and FY2023. UPS executed a deliberate 'Amazon glide down' to reduce Amazon volume by >50% from 2024 levels by June 2026, successfully completing the network reconfiguration mid-2026 to pivot toward higher-margin SMB and healthcare segments.",
+  "key_risks": [
+    "Customer concentration and transition execution around the >50% Amazon volume glide-down while simultaneously defending against Amazon Shipping as a direct parcel competitor.",
+    "Global trade policy volatility, tariff escalations, and U.S. de minimis exemption changes compressing high-margin China-to-U.S. International Package volumes and increasing customs compliance friction.",
+    "Structural labor cost commitments under the International Brotherhood of Teamsters national master agreement running through July 31, 2028, alongside multiemployer pension and health/welfare obligations.",
+    "Aircraft fleet capacity and transition risks following the Q4 2025 permanent grounding and retirement of the MD-11 freighter fleet ($137M after-tax write-down), increasing reliance on timely Boeing 767-300F/777F deliveries and third-party air charters.",
+    "Intense pricing and volume competition from FedEx (FDX), DHL Group (DHLGY), USPS Ground Advantage, and regional carriers."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:47:39",
+    "seconds": 59
+  }
+}

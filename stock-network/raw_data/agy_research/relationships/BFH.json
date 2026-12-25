@@ -1,0 +1,195 @@
+{
+  "ticker": "BFH",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "FISV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Bread Financial relies on Fiserv as its primary outsourced core credit card processing vendor for private-label and co-brand card portfolios and also collaborates commercially with Fiserv's merchant acquiring network for Bread Pay.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Fiserv experiences a prolonged core card-processing outage or contract pricing dispute, then Bread Financial's card transaction authorization volume and operating expense ratio will deteriorate within 1 quarter.",
+      "source": "Bread Financial Holdings, Inc. FY2025 Form 10-K (filed Feb 13, 2026) and Bread Financial commercial partnership disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard serves as a primary payment network rail for Bread Financial's co-brand credit cards (including Victoria's Secret, Saks, Hard Rock, and the December 2026 eBay Mastercard), generating interchange revenue.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Mastercard increases network assessment fees or alters co-brand interchange economics, then Bread Financial's net interchange income will compress within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026) and eBay/Bread Financial launch announcement (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa serves as a major payment network rail for Bread Financial's co-brand credit card programs (such as AAA Daily Advantage Visa Signature), enabling global acceptance and interchange revenue.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa reduces co-brand network incentives or experiences a shift in routing volume toward competing rails, then Bread Financial's co-brand card yield and interchange revenue will decline within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026) and Bread Financial partner product disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "American Express operates the payment network for Bread Financial's direct-to-consumer general-purpose cards, including the Bread Cashback and Bread Rewards American Express Credit Cards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If American Express changes network participation terms or cardholder offer funding for third-party issuers, then Bread Financial's direct-to-consumer card acquisition and spend volume will slow within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DELL",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Bread Financial (via Comenity Capital Bank) is the exclusive provider of Dell's U.S. private-label consumer credit program (Dell Pay Credit), offering promotional financing and BNPL options.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Dell Technologies' U.S. consumer PC and electronics sales decline by more than 10% YoY, then Bread Financial's Dell Pay credit sales and loan originations will contract within 1 quarter.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026) and Dell Pay program disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EBAY",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Bread Financial partnered with eBay in December 2026 to launch and issue the co-branded eBay Mastercard Credit Card via Comenity, targeting U.S. buyers and sellers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If eBay's U.S. gross merchandise volume and eBay Live adoption accelerate in 2027, then Bread Financial's new co-brand account originations and credit card receivables will increase within 2 quarters.",
+      "source": "Bread Financial and eBay launch press release (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Bread Financial utilizes Amazon Web Services (AWS) as part of its multi-vendor cloud computing and data infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS raises cloud compute/storage pricing or suffers a major regional outage, then Bread Financial's technology operating expenses or digital servicing uptime will be negatively impacted within 1 quarter.",
+      "source": "Bread Financial corporate filings and technology infrastructure disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Bread Financial relies on Microsoft Azure and enterprise software as part of its multi-cloud and corporate technology infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft increases enterprise Azure and software licensing costs upon renewal, then Bread Financial's information technology expense ratio will rise within 2 quarters.",
+      "source": "Bread Financial corporate filings and technology infrastructure disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synchrony Financial is Bread Financial's most direct competitor, bidding head-to-head for multi-year retail private-label and co-brand credit card program partnerships and online retail deposits.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Synchrony Financial wins a major retail partner renewal away from Bread Financial or offers higher partner revenue-sharing terms, then Bread Financial's loan receivables growth and partner renewal margins will compress within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026) and Synchrony Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Capital One competes with Bread Financial for co-brand credit card partnerships, prime/near-prime consumer credit balances, and digital consumer deposits.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One aggressively expands co-brand bidding with superior digital banking incentives, then Bread Financial's win rate on large enterprise co-brand RFPs will fall within 3 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AFRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Affirm competes directly with Bread Financial's Bread Pay point-of-sale installment lending and merchant checkout financing solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Affirm captures a larger share of enterprise retail checkout integrations with 0% APR merchant-subsidized offers, then Bread Financial's Bread Pay loan originations will decelerate within 2 quarters.",
+      "source": "Affirm Holdings Form 10-K and Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSCO",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Victoria's Secret & Co. is one of Bread Financial's longest-standing and largest retail partners for private-label store cards and the Victoria's Secret Mastercard (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Victoria's Secret experiences a sharp drop in same-store sales or decides not to renew its card program agreement upon expiration, then Bread Financial's specialty apparel receivables and net interest income will decline materially within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SIG",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Signet Jewelers is a major long-term brand partner for which Bread Financial operates credit programs across KAY Jewelers, Zales, Jared, and Blue Nile (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Signet Jewelers' U.S. bridal and fine jewelry demand weakens during a consumer slowdown, then Bread Financial's jewelry portfolio credit sales and delinquency rates will deteriorate within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ULTA",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Ulta Beauty partners with Bread Financial to manage and issue the Ulta Beauty Rewards credit card loyalty program (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Ulta Beauty's loyalty member spend slows or beauty retail competition intensifies, then Bread Financial's Ulta co-brand card volume will decelerate within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CZR",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Caesars Entertainment partners with Bread Financial to issue and manage the Caesars Rewards Visa co-brand credit card program (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Caesars Entertainment's regional gaming and Las Vegas travel demand softens, then Bread Financial's travel and entertainment card spend volume will decline within 2 quarters.",
+      "source": "Bread Financial FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ASO",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Academy Sports + Outdoors partners with Bread Financial to issue the myAcademy Rewards credit card program (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Academy Sports + Outdoors slows store openings or sees weaker discretionary sporting goods demand, then Bread Financial's new account originations from the myAcademy program will decline within 2 quarters.",
+      "source": "Bread Financial partner disclosures and FY2025 Form 10-K (filed Feb 13, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Bread Financial's FY2025 Form 10-K (filed Feb 13, 2026) highlights partner and portfolio concentration across roughly 100 retail and brand partners as a principal risk factor, though it does not break out exact revenue or receivable percentages for individual partners such as Victoria's Secret, Signet Jewelers, Ulta Beauty, Caesars, or Dell. Historical departures of large partners (e.g., Wayfair, Meijer, BJ's Wholesale Club) underscore the financial impact of non-renewals or partner bankruptcies.",
+  "key_risks": [
+    "Loss, non-renewal, or bankruptcy of major co-brand and private-label retail partners",
+    "Elevated U.S. consumer credit delinquency and net principal loss rates (7.7% in FY2025) among low- to middle-income borrowers",
+    "Regulatory and legislative changes affecting credit card late fees, interchange, and bank compliance oversight",
+    "Heavy operational dependence on outsourced core card processor Fiserv (FISV) and external payment networks (MA, V, AXP)",
+    "Funding and deposit retention sensitivity across Bread Savings direct-to-consumer high-yield deposits"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:48:06",
+    "seconds": 41
+  }
+}

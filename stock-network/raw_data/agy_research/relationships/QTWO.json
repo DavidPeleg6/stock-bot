@@ -1,0 +1,139 @@
+{
+  "ticker": "QTWO",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Q2 Holdings hosts its digital banking platform, digital lending, and relationship pricing solutions on Amazon Web Services (AWS) public cloud infrastructure after completing its migration off private data centers.",
+      "revenue_exposure": "unknown (immaterial to AMZN; critical infrastructure cost for QTWO)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged US region outage or raises enterprise cloud compute pricing materially, then QTWO will experience service disruption or gross margin compression within 1-2 quarters.",
+      "source": "Q2 Holdings, Inc. FY2025 Form 10-K (filed February 11, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Q2 Holdings uses Microsoft Azure as a primary public cloud provider alongside AWS to run its core digital banking, lending, and relationship pricing workloads.",
+      "revenue_exposure": "unknown (immaterial to MSFT; critical infrastructure cost for QTWO)",
+      "strength": "critical",
+      "hypothesis": "If Microsoft Azure modifies enterprise hosting terms or experiences a major availability incident affecting financial-services workloads, then QTWO's platform SLA compliance and cloud hosting costs will be adversely impacted within 1-2 quarters.",
+      "source": "Q2 Holdings, Inc. FY2025 Form 10-K (filed February 11, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "FIS competes directly with Q2 in digital banking, digital lending, and relationship pricing while Q2 also maintains API integrations to connect its digital overlay with FIS core banking systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FIS bundles its modern digital banking suite at aggressive discounts for existing core banking clients, then QTWO's win rate among Tier 2/Tier 3 banks running FIS cores will decline within 2-4 quarters.",
+      "source": "Q2 Holdings, Inc. FY2025 Form 10-K (filed February 11, 2026) and Q2 core integration documentation, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Fiserv competes with Q2 across digital banking, lending, and pricing solutions for financial institutions, while Q2 simultaneously integrates with Fiserv core systems via standardized APIs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv accelerates cross-selling of its proprietary digital banking modules to its core processing base, then QTWO will face longer sales cycles and higher customer acquisition costs in overlapping regional bank deals within 2-4 quarters.",
+      "source": "Q2 Holdings, Inc. FY2025 Form 10-K (filed February 11, 2026) and Q2 core integration documentation, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JKHY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Jack Henry & Associates competes directly with Q2 in community and regional banks and credit unions via its Banno digital platform, while Q2 also integrates with Jack Henry's SilverLake and Symitar cores.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Jack Henry increases Banno adoption among its Symitar credit union and SilverLake bank customers, then QTWO's net-new digital banking bookings in the credit union and community bank segments will decelerate within 2-4 quarters.",
+      "source": "Q2 Holdings, Inc. FY2025 Form 10-K (filed February 11, 2026) and Q2 core integration documentation, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Helix by Q2 collaborates with Visa Debit Processing Service (DPS) to embed Visa card issuing and Risk Services Manager fraud tools into Q2's embedded finance admin console.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If fintech and consumer brand card-issuing volumes on Helix by Q2 expand materially, then Visa DPS transaction processing volumes from embedded finance programs will increase proportionally within 2-4 quarters.",
+      "source": "Q2 Holdings & Visa DPS partnership documentation (2024-2026), https://www.q2.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Q2's Helix embedded finance platform powers consumer banking and savings infrastructure for Intuit's Credit Karma subsidiary.",
+      "revenue_exposure": "unknown (<2% of QTWO revenue based on 10-K single-customer concentration threshold)",
+      "strength": "moderate",
+      "hypothesis": "If Credit Karma expands embedded checking and savings adoption across its consumer user base, then QTWO's Helix transaction and account-based subscription revenue will grow within 2-4 quarters.",
+      "source": "Embedded Finance Index & Q2 Helix customer disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Q2 integrates its digital banking platform (Q2 HDX) and PrecisionLender commercial pricing suite natively with Salesforce Financial Services Cloud and Sales Cloud via AppExchange.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise banks increase adoption of Salesforce Financial Services Cloud as their primary banker desktop, then attach rates for Q2's PrecisionLender and Q2 HDX connectors will rise within 2-4 quarters.",
+      "source": "Q2 Holdings & Salesforce AppExchange documentation (2025-2026), https://www.salesforce.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Q2 utilizes Snowflake as a core component of its cloud data platform to power data pipelines, analytics, and reporting workloads.",
+      "revenue_exposure": "unknown (immaterial to SNOW)",
+      "strength": "moderate",
+      "hypothesis": "If Q2 scales AI-driven analytics and Q2 Assistant usage across its bank customer base without further query optimization, then Q2's Snowflake compute consumption expenses will increase within 2-4 quarters.",
+      "source": "Coalesce / Q2 Holdings data architecture case study (2025), https://coalesce.io",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ALKT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Alkami Technology (expansion candidate outside tracked list) is Q2's closest pure-play cloud-native digital banking SaaS competitor targeting regional banks and credit unions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alkami's MANTL acquisition drives higher bundled digital account-opening and banking win rates in credit unions, then QTWO will face increased pricing pressure or share loss in mid-market RFPs within 2-4 quarters.",
+      "source": "Q2 Holdings & Alkami Technology 2025-2026 industry comparisons and earnings disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NCNO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "nCino (expansion candidate outside tracked list) competes with Q2 in cloud banking and commercial digital lending workflows, overlapping with Q2's digital lending and PrecisionLender offerings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If nCino's agentic AI banking and commercial lending tools gain share among Tier 1 and regional banks, then QTWO's PrecisionLender and digital lending expansion bookings will face headwinds within 2-4 quarters.",
+      "source": "nCino FY2027 / 2026 earnings disclosures and industry competitive analyses",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Q2 Holdings has low single-customer concentration, with revenue diversified across hundreds of regional and community financial institutions, credit unions, and enterprise accounts; historically, no single customer accounts for more than ~2% of total revenue (FY2025 total revenue was $794.8 million per the Form 10-K filed February 11, 2026).",
+  "key_risks": [
+    "Heavy operational reliance on third-party public cloud providers (AWS and Microsoft Azure) following full migration away from private data centers, exposing Q2 to outages, SLA breaches, and cloud pricing changes.",
+    "Dependence on third-party AI vendors and underlying model providers for newer AI capabilities, introducing vendor concentration, cost, and accuracy/compliance risks per Item 1A of the FY2025 Form 10-K.",
+    "Intense competition and bundling pressure from entrenched core banking providers (FIS, Fiserv, Jack Henry) and pure-play cloud SaaS peers (Alkami, nCino).",
+    "Banking sector consolidation (M&A among regional and community financial institutions), macroeconomic headwinds, and heightened regulatory scrutiny over Banking-as-a-Service (Helix) and money movement."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:28:04",
+    "seconds": 43
+  }
+}

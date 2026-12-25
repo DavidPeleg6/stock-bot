@@ -1,0 +1,184 @@
+{
+  "ticker": "NYT",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Multiyear GenAI content licensing deal (signed May 2025) for Alexa/model training plus Wirecutter affiliate commerce referrals, diversifying NYT's $308.1M FY2025 affiliate, licensing and other revenue.",
+      "revenue_exposure": "~0.7%-0.9% of NYT revenue for AI licensing ($20M-$25M/yr reported on $2,824.9M FY2025 revenue); Wirecutter Amazon Associates share unknown",
+      "strength": "strong",
+      "hypothesis": "If Amazon expands Alexa+ and AI-driven shopping conversion on Prime Day or terminates Wirecutter affiliate commission tiers, then NYT's affiliate, licensing and other revenue growth will deviate by >=300 bps within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K (filed Feb 2026) and May 2025 Amazon AI licensing coverage (TechTarget / MLQ.ai)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Primary cloud hosting and database infrastructure (AWS, Amazon Aurora PostgreSQL, Bedrock, EKS, DynamoDB), including late-2026 migration of NYT's core PLATO subscription engine and gaming workloads.",
+      "revenue_exposure": "<0.1% of AMZN revenue (unknown exact contract value)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged US-East outage or raises enterprise compute/database pricing, then NYT digital subscription checkout or gaming uptime will degrade or cost of revenue will rise within 1 quarter.",
+      "source": "AWS Case Study on NYT PLATO migration to Amazon Aurora PostgreSQL (late 2026) and NYT FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Expanded multiyear generative AI content partnership announced Dec 15, 2026 enabling Google AI summaries/excerpts and model training on NYT journalism.",
+      "revenue_exposure": "unknown (terms undisclosed; part of NYT affiliate, licensing and other revenue)",
+      "strength": "strong",
+      "hypothesis": "If Google scales real-time NYT excerpts across AI Overviews and Gemini, then NYT's licensing revenue will accelerate while direct organic search referral traffic to nytimes.com shifts within 2 quarters.",
+      "source": "Google-NYT Expanded AI Partnership announcement (Dec 15, 2026, MLQ.ai)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Third-party app store distribution (Google Play), ad server (Google Ad Manager 360), and Google Cloud (GCP) data/analytics pipelines.",
+      "revenue_exposure": "<0.1% of GOOGL revenue (unknown exact fee/spend)",
+      "strength": "strong",
+      "hypothesis": "If Google changes Google Play subscription fee structures or deprecates ad-targeting signals in Google Ad Manager, then NYT's digital subscription margins or programmatic ad yield will shift within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K (filed Feb 2026) and Google Cloud / Ad Manager documentation",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Third-party digital subscription distribution via Apple App Store and commercial content distribution on Apple News, critical for mobile subscriber acquisition and retention.",
+      "revenue_exposure": "unknown (NYT does not break out App Store vs. direct billing)",
+      "strength": "critical",
+      "hypothesis": "If Apple modifies App Store in-app subscription commission rates or Safari privacy/tracking rules, then NYT's digital-only subscription gross margin or mobile ad monetization will change within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K (filed Feb 2026) and Digiday ad-tech reporting (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MGNI",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Preferred sell-side platform (Magnite DV+) for private marketplace (PMP) deals monetizing NYT's mobile in-app and video-forward advertising inventory.",
+      "revenue_exposure": "unknown (early 2026 expanded strategic collaboration)",
+      "strength": "moderate",
+      "hypothesis": "If Magnite DV+ increases programmatic fill rates on NYT's mobile in-app inventory, then NYT's digital advertising revenue growth (>=12% YoY in Q3 2026) will sustain or accelerate within 2 quarters.",
+      "source": "Magnite-NYT Expanded Strategic Collaboration press release (early 2026, magnite.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FSLY",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Edge cloud and content delivery network (CDN) caching and delivering NYT digital content during massive traffic spikes such as elections and breaking news.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fastly suffers a major CDN outage or NYT shifts traffic share to competing CDNs, then NYT site availability during peak news events or Fastly's media vertical revenue will be impacted within 1 quarter.",
+      "source": "Fastly / NYT engineering presentations and outage reporting",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cloud observability, monitoring, and SRE stress-testing for NYT digital infrastructure (Datadog also subleases office space in The New York Times Building).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NYT scales multi-cloud observability workloads or changes its sublease footprint at 620 Eighth Avenue, then NYT's infrastructure operating expenses or rental income will adjust within 2 quarters.",
+      "source": "Datadog engineering case studies and corporate headquarters filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Legacy database provider for NYT's core PLATO subscription billing system, which NYT migrated off Oracle onto Amazon Aurora PostgreSQL in late 2026.",
+      "revenue_exposure": "<0.01% of ORCL revenue (declining due to late-2026 migration)",
+      "strength": "weak",
+      "hypothesis": "If NYT completes full decommissioning of legacy Oracle database licenses following the late-2026 PLATO migration, then NYT's software licensing cost of revenue will decline within 2 quarters.",
+      "source": "AWS / NYT PLATO migration case study (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for digital audience and generative AI information discovery; also an active legal adversary in NYT's ongoing copyright lawsuit against Microsoft and OpenAI.",
+      "revenue_exposure": "not applicable (competitor / litigation adversary)",
+      "strength": "strong",
+      "hypothesis": "If a court rules against Microsoft/OpenAI in NYT's copyright litigation or orders statutory damages/injunctive relief, then NYT's legal expense will drop and licensing leverage across AI peers will rise within 4 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K (filed Feb 2026) and 2025-2026 AI litigation coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant competitor for digital display advertising budgets, user targeting data, and mobile consumer attention across Facebook and Instagram.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Meta captures incremental brand digital ad spend via AI-automated ad targeting, then NYT's digital advertising revenue growth will face pricing or volume headwinds within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NWSA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Closest direct news publishing rival via Dow Jones (The Wall Street Journal, Barron's) competing for English-language digital subscriptions and premium ads; NYT also prints NY-area Dow Jones editions at College Point.",
+      "revenue_exposure": "not applicable (primary competitor; minor commercial printing revenue)",
+      "strength": "strong",
+      "hypothesis": "If News Corp's Dow Jones aggressively discounts WSJ digital bundles, then NYT's net digital-only subscriber additions or digital ARPU ($9.93 in Q3 2026) will decelerate within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K, News Corp FY2026 Form 10-K, and News Corp College Point printing announcement",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DIS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for consumer digital subscription wallets, sports engagement (ESPN vs. The Athletic), and leisure screen-time.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Disney bundles ESPN flagship streaming with Disney+/Hulu at aggressive promotional pricing, then The Athletic's standalone and bundle subscriber churn will rise within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K and Disney FY2026 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NFLX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes for consumer recurring digital subscription budgets, casual mobile gaming attention, and brand video/display advertising dollars via its ad-supported tier.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Netflix expands its ad-supported tier and casual mobile game engagement, then NYT's digital advertising CPMs or NYT Games engagement growth will soften within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K and Netflix 10-K filings",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SPOT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly for digital audio/podcast listeners (vs. The Daily and NYT Audio app), podcast advertising budgets, and multi-format subscription retention.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Spotify increases exclusive podcast monetization and ad-insertion share, then NYT's audio advertising revenue growth will decelerate within 2 quarters.",
+      "source": "The New York Times Company FY2025 Form 10-K and 2025-2026 media competitive analysis",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "NYT has no single customer accounting for 10% or more of total revenue; its $2,824.9M FY2025 revenue (and $768.5M Q3 2026 revenue) is highly diversified across ~13.76M total subscribers (69% of FY2025 revenue), thousands of advertisers (20%), and affiliate/licensing/other counterparties (11%). However, NYT has meaningful platform distribution and infrastructure concentration with Apple, Alphabet (Google), and Amazon (AWS, AI licensing, and Wirecutter affiliate commerce).",
+  "key_risks": [
+    "Platform gatekeeper risk: heavy reliance on Apple App Store and Google Play for mobile subscription billing/discovery and on Google Search for organic traffic amid AI Overviews.",
+    "Generative AI copyright & traffic disintermediation: ongoing litigation against Microsoft/OpenAI, Perplexity, and xAI while balancing selective licensing deals (Amazon, Google).",
+    "Cloud & edge infrastructure concentration: critical dependence on AWS (following late-2026 PLATO migration) and Fastly CDN for uptime during peak news/election events.",
+    "Secular print decline & newsprint/distribution cost inflation: fixed printing and delivery costs spread across shrinking print circulation ($516.4M print subscription and $155.4M print ad revenue in FY2025).",
+    "Digital advertising competition: intense rivalry from scaled ad platforms (Alphabet, Meta, Amazon) and ad-supported streaming/audio peers (Netflix, Spotify)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:28:04",
+    "seconds": 53
+  }
+}

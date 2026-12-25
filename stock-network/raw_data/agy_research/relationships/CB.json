@@ -1,0 +1,184 @@
+{
+  "ticker": "CB",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "MRSH",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Marsh acts as Chubb's largest global insurance and reinsurance broker, placing commercial and specialty policies in exchange for commissions.",
+      "revenue_exposure": "~11% of CB gross premiums written (FY2025 10-K, FY2023-FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Marsh shifts commercial property or casualty placement volume away from Chubb to rival carriers, then Chubb's North America and International gross premiums written growth will decelerate within 2 quarters.",
+      "source": "Chubb Limited FY2025 Form 10-K (filed Feb 27, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AON",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Aon serves as a major wholesale and reinsurance broker for Chubb (including Chubb Bermuda placements) and has been a recurring M&A counterparty, selling Healthy Paws to Chubb and agreeing to buy USI from Chubb's KKR partnership.",
+      "revenue_exposure": "unknown (<10% of CB gross premiums written per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Aon consolidates additional specialty brokerage share or changes reinsurance placement terms, then Chubb Bermuda and wholesale E&S premium volume will shift within 2-4 quarters.",
+      "source": "Chubb Limited FY2025 Form 10-K (filed Feb 27, 2026); Chubb Q3 2026 Earnings Call (Oct 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Chubb partners with Google Cloud under the Risk Protection Program to underwrite cyber insurance (including AI and quantum exploit coverage) using Google Cloud Security Command Center telemetry.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Google Cloud's Cyber Insurance Hub accelerates, then Chubb's cyber gross premiums written and telemetry-underwritten policy count will increase within 4 quarters.",
+      "source": "Google Cloud & Chubb Risk Protection Program announcement (Apr-May 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb underwrites embedded product protection for Amazon customers in the UK and Spain and serves as a global provider for the Amazon Seller Protection program.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon expands point-of-sale electronics checkout volume in Europe or third-party merchant sales, then Chubb's Overseas General embedded consumer lines premiums will grow within 2-4 quarters.",
+      "source": "Coverager / Chubb Amazon embedded device insurance launch (Jul 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citigroup distributes Chubb's P&C, auto, home, SME, and A&H products in Mexico under a long-term Banamex bancassurance deal, and Chubb took a minority equity stake (<4.9%) in Banamex in early 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Banamex retail banking volume or branch/digital origination grows post-stake sale, then Chubb's Latin America consumer and SME premium growth will accelerate within 2-4 quarters.",
+      "source": "Citigroup / TradingView Banamex equity stake & bancassurance disclosures (early 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb operates a long-term Strategic Holdings private equity co-investment partnership with KKR (~50% of Chubb's private portfolio), which generated a $460M expected pre-tax gain on the Q3 2026 USI sale.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If KKR-managed Strategic Holdings portfolio companies experience lower distributions or valuation markdowns, then Chubb's alternative investment income and realized gains will decline within 2-4 quarters.",
+      "source": "Chubb Q3 2026 Earnings Call Transcript (Oct 21, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NU",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Nubank distributes Chubb-underwritten life, mobile phone, and financial protection policies across Brazil, Mexico, and Colombia via Chubb Studio APIs, scaling to millions of active policies.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Nubank's active customer base or digital insurance attach rate in Brazil and Mexico slows, then Chubb's Latin America life and A&H policy growth will decelerate within 2 quarters.",
+      "source": "Chubb 2025-2026 Earnings Calls & Chubb Studio disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABNB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb partnered with Airbnb in October 2026 to launch automated parametric rainfall protection insurance across 10 European countries at checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If European travel bookings on Airbnb rise and checkout attach rates hold, then Chubb's parametric travel insurance premiums in Europe will increase within 2-4 quarters.",
+      "source": "ITIJ Airbnb & Chubb parametric weather insurance launch (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb provides embedded Partner Injury Protection and driver/delivery partner insurance coverages for Uber across multiple international markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Uber's international active driver and courier trip volume declines, then Chubb's gig-economy A&H premium volume will contract within 2 quarters.",
+      "source": "Chubb & Uber Partner Injury Protection program disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GRAB",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb underwrites embedded passenger and driver protection products (Ride Cover, Partner Cover) for Grab in Southeast Asia alongside Grab's own GrabInsure operations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Grab shifts more Ride Cover or travel policies in-house to GrabInsure, then Chubb's Southeast Asia mobility embedded premium volume will decline within 2-4 quarters.",
+      "source": "Chubb & Grab embedded insurance disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb underwrites embedded travel, medical, purchase protection, and rental car CDW benefits for eligible Visa cardholders across multiple issuing banks globally.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If issuing banks reduce premium Visa cardholder travel insurance benefits or switch underwriters, then Chubb's card-linked A&H and travel premiums will decrease within 4 quarters.",
+      "source": "Chubb & Visa cardholder benefit certificates (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Chubb underwrites embedded travel, purchase security, and rental car collision benefits for eligible Mastercard tiers through global issuing bank programs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Mastercard issuers experience lower cross-border travel spend or renegotiate card benefit programs, then Chubb's card-linked travel underwriting volume will soften within 2-4 quarters.",
+      "source": "Chubb & Mastercard cardholder insurance disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BRK-B",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Berkshire Hathaway competes directly with Chubb in global commercial P&C, specialty lines, and reinsurance (via BHReinsurance and National Indemnity), while also holding a major equity stake in CB.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Berkshire Hathaway aggressively expands reinsurance or large-account commercial P&C capacity at lower rates, then Chubb's commercial and reinsurance pricing power and combined ratio will compress within 2-4 quarters.",
+      "source": "Chubb FY2025 Form 10-K (filed Feb 27, 2026); Berkshire Hathaway FY2025 Form 10-K (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Travelers is a primary U.S. competitor to Chubb in North America commercial P&C, middle-market, and affluent personal lines insurance.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Travelers cuts commercial P&C renewal pricing in North America to gain market share, then Chubb's North America Commercial retention or rate increases will moderate within 2 quarters.",
+      "source": "Chubb FY2025 Form 10-K (filed Feb 27, 2026); Travelers FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AIG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AIG competes directly with Chubb across global commercial property, casualty, financial lines, and specialty insurance markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AIG deploys excess underwriting capacity into large-account property or financial lines following its 2025 underwriting turnaround, then Chubb's large-account commercial rate adequacy will soften within 2-4 quarters.",
+      "source": "Chubb FY2025 Form 10-K (filed Feb 27, 2026); AIG FY2025 Form 10-K (filed Feb 12, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Chubb Limited's FY2025 Form 10-K (filed Feb 27, 2026), no single insured accounted for more than 10% of consolidated gross premiums written in 2025, 2024, or 2023. However, broker concentration exists: Marsh & McLennan (MRSH) placed approximately 11% of Chubb's consolidated gross premiums written in each of 2025, 2024, and 2023, while no other broker exceeded 10%.",
+  "key_risks": [
+    "Broker channel concentration and consolidation risk, particularly reliance on Marsh (MRSH, ~11% of GPW) and Aon (AON) for commercial and reinsurance placements.",
+    "Natural catastrophe and climate-related loss volatility (e.g., wildfires, severe convective storms, and shifting global weather patterns) impacting property combined ratios and reinsurance costs.",
+    "Social inflation, litigation trends, and medical/repair cost inflation driving higher casualty loss severity.",
+    "Reinsurance counterparty credit and collectability risk on ceded loss recoverables, alongside sensitivity to AM Best/S&P/Moody's financial strength ratings.",
+    "International tax and regulatory changes, including Bermuda's 15% corporate income tax effective January 1, 2025, and geopolitical war-risk exposures."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:48:29",
+    "seconds": 54
+  }
+}

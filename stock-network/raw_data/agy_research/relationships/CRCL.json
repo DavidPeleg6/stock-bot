@@ -1,0 +1,228 @@
+{
+  "ticker": "CRCL",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "COIN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Joint USDC distribution and revenue-sharing collaboration agreement (renewed through 2029) under which Coinbase retains 100% of reserve interest on on-platform USDC and 50% of residual off-platform reserve income.",
+      "revenue_exposure": "~50.4% of CRCL reserve income ($331.3M of $657.6M in Q3 2026 10-Q)",
+      "strength": "critical",
+      "hypothesis": "If Coinbase's share of total USDC held on-platform rises by 500 bps, then Circle's retained reserve income margin will compress by at least 200 bps within two quarters.",
+      "source": "Circle Internet Group, Inc. Form 10-Q (filed 2026-11-04) and Q2 2026 Earnings Call",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "BlackRock Advisors manages the Circle Reserve Fund (Rule 2a-7 government money market fund) holding ~84%-88% of USDC reserves and serves as a founding validator on Circle's Arc blockchain, while also backing the rival Open USD consortium.",
+      "revenue_exposure": "unknown (manages ~84%-88% of USDC reserves; fee rate not separately disclosed in CRCL Q3 2026 10-Q)",
+      "strength": "critical",
+      "hypothesis": "If BlackRock shifts institutional tokenized fund settlement from USDC on Arc to Open USD, then Circle's institutional USDC circulation growth will decelerate by at least 10% YoY within four quarters.",
+      "source": "Circle Internet Group, Inc. Form 10-Q (filed 2026-11-04); Business Wire Arc Validator Release (2026-08); Open Standard Release (2026-06-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BK",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Primary custodian for USDC reserves that integrated native USDC mint/burn and institutional custody into its Digital Asset Custody platform in June 2026, while also serving as a reserve manager for rival Open USD.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BNY Mellon's institutional clients adopt native USDC mint/burn custody workflows over rival bank-issued tokens, then Circle's institutional USDC minting volume will increase by at least 15% within three quarters.",
+      "source": "BNY Mellon & Circle Press Releases (2026-06); Open Standard Release (2026-06-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Founding institutional validator for Circle's Arc Layer-1 blockchain (mainnet Sept 2026) and USDC card-settlement partner, while simultaneously backing the rival Open USD consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Visa routes cross-border merchant settlement volume predominantly through Open USD rather than USDC on Arc, then Circle's transaction and CPN fee revenue growth will miss consensus by at least 15% within four quarters.",
+      "source": "Business Wire Arc Validator Release (2026-08); Open Standard Release (2026-06-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Founding institutional validator for Circle's Arc Layer-1 blockchain (mainnet Sept 2026) and payments settlement partner, while also participating in the rival Open USD consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mastercard enables native USDC settlement across its commercial card rails via Arc, then Circle's non-reserve transaction revenue will grow by at least 20% QoQ within three quarters.",
+      "source": "Business Wire Arc Validator Release (2026-08); Open Standard Release (2026-06-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Signed a 2025 MoU to explore USDC and USYC across ICE derivatives exchanges and clearinghouses, and joined Circle's Arc blockchain founding validator and investor cohort in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ICE approves USDC as eligible margin collateral across its major futures clearinghouses, then institutional USDC circulation will expand by at least $5B within two quarters.",
+      "source": "Intercontinental Exchange Press Release (2025); Business Wire Arc Validator Release (2026-08)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GPN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Joined Circle's founding third-party validator cohort for the Arc Layer-1 blockchain in 2026 to support real-time merchant and institutional money movement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Global Payments integrates USDC settlement on Arc into its core merchant acquiring rails, then Circle's Arc network transaction volume will increase by at least 15% within three quarters.",
+      "source": "Circle Arc Validator Announcement (2026-08)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Collaborating since June 2025 to integrate Circle's regulated USDC infrastructure and Circle Payments Network into Fiserv's digital banking and merchant ecosystem alongside FIUSD.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv's FIUSD captures greater bank adoption than USDC within Fiserv's banking core, then Circle's U.S. banking partner CPN volume will grow less than 10% YoY within four quarters.",
+      "source": "Circle & Fiserv Press Release (2025-06)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Integrated Circle's USDC infrastructure into the FIS Money Movement Hub in July 2025 to enable domestic and cross-border stablecoin payments for U.S. financial institutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FIS onboards at least 50 U.S. regional banks onto USDC payments via its Money Movement Hub, then Circle's domestic institutional USDC transfer volume will rise by at least 10% within three quarters.",
+      "source": "FIS Press Release (2025-07)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GLXY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Founding validator on Circle's Arc blockchain in 2026 and institutional capital markets participant settling on-chain debt and commercial paper issuances in USDC.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Galaxy Digital scales on-chain debt and repo issuances settled in USDC on Arc, then Circle's institutional DeFi and capital markets USDC velocity will increase by at least 10% within two quarters.",
+      "source": "Business Wire Arc Validator Release (2026-08); The Asian Banker (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Commerce platform enabling merchants to accept USDC payments via Shopify Payments (with Coinbase and Stripe) in 2025-2026, while also joining the rival Open USD consortium.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shopify defaults merchant stablecoin checkout to Open USD instead of USDC, then Circle's retail commerce USDC payment volume will decline by at least 15% within two quarters.",
+      "source": "Shopify Newsroom (2025); Open Standard Release (2026-06-30)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Retail brokerage and crypto platform supporting USDC trading pairs and self-custody wallet rails for retail Web3 onboarding.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Robinhood promotes rival consortium stablecoins over USDC in its default crypto cash sweep, then Circle's retail off-platform USDC balances will decline by at least 5% within two quarters.",
+      "source": "Robinhood Crypto & Circle Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NU",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Latin American digital bank partnering with Circle to distribute USDC via Nubank Cripto in Brazil for digital dollar savings and cross-border payments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nubank expands USDC integration beyond Brazil into Mexico and Colombia, then Circle's Latin American USDC active wallet growth will accelerate by at least 20% within three quarters.",
+      "source": "Circle & Nubank Partnership Reports (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Co-member with Circle in the Linux Foundation's x402 Foundation for AI-agentic payment standards, with former AWS CEO Adam Selipsky also serving on Circle's board since July 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS adopts x402 USDC payment rails natively inside Bedrock agent workflows, then Circle's automated micro-transaction revenue on Arc will double within four quarters.",
+      "source": "Circle x402 Foundation Release (2025-2026); Circle Form 10-K (2026-03-09)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Co-member with Circle in the Linux Foundation's x402 Foundation for agentic web payments, while also backing the rival Open USD consortium unveiled in June 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google embeds Open USD rather than USDC as the default settlement token in Google Cloud agentic commerce APIs, then Circle's x402 developer adoption will trail rival rails within four quarters.",
+      "source": "Circle x402 Foundation Release (2025-2026); Open Standard Release (2026-06-30)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Issues rival USD stablecoin PYUSD and partnered with Fiserv on FIUSD interoperability to capture merchant and cross-border payment flows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal expands PYUSD merchant fee waivers and FIUSD interoperability, then Circle's merchant payment stablecoin market share will compress by at least 200 bps within four quarters.",
+      "source": "PayPal Newsroom & Digital Transactions (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Co-backer of Project Faro, a $270M consortium of 21 global banks launching a rival regulated USD stablecoin targeting H1 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Project Faro launches its bank-backed USD stablecoin in H1 2027 with institutional treasury adoption, then Circle's institutional USDC circulation growth will slow by at least 10% YoY within four quarters of launch.",
+      "source": "Ledger Insights & Santander/Project Faro Reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Co-backer of Project Faro and operator of Citi Token Services, building bank-issued stablecoin and tokenized deposit rails that compete with USDC for institutional settlement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup migrates corporate treasury clients from third-party stablecoins to Project Faro and Citi Token Services, then Circle's enterprise CPN onboarding will miss targets by at least 15% within four quarters.",
+      "source": "Ledger Insights & Project Faro Reports (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DB",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Co-backer of Project Faro ($270M bank consortium) developing a rival USD stablecoin and planned euro-backed stablecoin targeting H1 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Deutsche Bank and Project Faro launch a MiCA-compliant euro stablecoin in 2027, then Circle's EURC European institutional market share will decline by at least 300 bps within four quarters.",
+      "source": "Ledger Insights & Project Faro Reports (2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Circle's revenue is heavily concentrated in reserve income (>96% historically; $657.6M in Q3 2026) generated from USDC reserves, ~84%-88% of which are held in the BlackRock-managed Circle Reserve Fund and custodied at banks including BNY Mellon. On the distribution side, Coinbase is CRCL's single largest economic counterparty, capturing $331.3M (~50.4% of CRCL's reserve income) in Q3 2026 alone under a Collaboration Agreement renewed through 2029 (100% of on-platform USDC interest and 50% of residual off-platform reserve income).",
+  "key_risks": [
+    "Severe distribution cost concentration with Coinbase (~50.4% of Q3 2026 reserve income) limiting net margin retention",
+    "Interest rate sensitivity as lower Fed funds/Treasury yields directly compress reserve return rates (down 61 bps YoY to 3.54% in Q3 2026)",
+    "Coopetition and disintermediation risk from key partners (Visa, Mastercard, BlackRock, BNY Mellon, Coinbase, Shopify, Google) backing the yield-sharing Open USD (OUSD) consortium",
+    "Upcoming bank-consortium competition from Project Faro ($270M backed by Goldman Sachs, Citigroup, Deutsche Bank, BofA, UBS, etc.) targeting H1 2027 launch",
+    "Regulatory and reserve custody concentration risks around Rule 2a-7 money market funds and U.S. stablecoin legislation (GENIUS Act / MiCA)"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:45:31",
+    "seconds": 60
+  }
+}

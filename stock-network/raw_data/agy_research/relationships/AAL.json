@@ -1,0 +1,239 @@
+{
+  "ticker": "AAL",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies mainline narrowbody and widebody aircraft including Boeing 737 MAX, 737-800, 777, and 787 Dreamliner jets that form a core pillar of AAL's fleet and 2026-2031 delivery orderbook.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Boeing delays 737 MAX or 787 deliveries by more than 6 months, then AAL's planned capacity growth (ASMs) and fleet renewal capex timing will miss guidance within 2 quarters.",
+      "source": "American Airlines Group FY2025 Form 10-K (filed Feb 18, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies mainline Airbus narrowbody aircraft—including 218 A321-200s, 84 A321neos, and A321XLRs as of year-end 2025—making AAL the largest A321-200 operator and sole U.S. A321XLR operator.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Airbus A321neo or A321XLR production bottlenecks delay deliveries by 10+ airframes in a year, then AAL's transatlantic narrowbody expansion and unit cost (CASM-ex) targets will slip within 2 quarters.",
+      "source": "American Airlines Group FY2025 Form 10-K (filed Feb 18, 2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies GEnx (Boeing 787) and GE90 (Boeing 777) widebody engines and, via the 50/50 CFM International JV with Safran, CFM LEAP-1A/1B and CFM56 narrowbody engines plus multi-year maintenance services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CFM LEAP-1A/1B shop visit turnaround times lengthen by 15%+, then AAL's spare engine requirements and narrowbody aircraft-on-ground (AOG) rates will rise within 1-2 quarters.",
+      "source": "GE Aerospace / American Airlines CFM LEAP-1A agreement disclosures (2025-2026), https://www.aa.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-owns CFM International (50/50 JV with GE Aerospace), supplying CFM LEAP-1A engines for AAL's A321neo/XLR backlog, LEAP-1B engines for 737 MAXs, and long-term engine MRO services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Safran experiences casting or forging shortages on LEAP engine modules, then AAL's scheduled 2026-2027 narrowbody deliveries will face delays within 2 quarters.",
+      "source": "Safran / CFM International & American Airlines disclosures (2025-2026), https://www.safran-group.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Became the exclusive U.S. issuer of AAdvantage co-branded credit cards in January 2026 under a 10-year agreement, driving high-margin loyalty cash remuneration ($6.2B total partner cash in 2025, scaling toward $10B).",
+      "revenue_exposure": "~11% of AAL revenue (co-branded card and loyalty partner cash remuneration of $6.2B vs $54.6B FY2025 operating revenue, FY2025 Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Citigroup's AAdvantage card acquisition pace or consumer spend slows by 10% YoY, then AAL's loyalty cash remuneration and pre-tax margin will fall below management's multi-year trajectory within 2 quarters.",
+      "source": "American Airlines Group FY2025 Form 10-K & Citi 2026 Earnings Disclosures, https://www.citigroup.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Former co-issuer of U.S. AAdvantage Aviator co-branded credit cards whose portfolio transitioned exclusively to Citigroup beginning in January 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If any residual Barclays AAdvantage card account migration experiences friction in 2026, then AAL's near-term co-branded card sign-up velocity will dip temporarily within 1 quarter.",
+      "source": "American Airlines Group Form 10-K & Citi transition disclosures (2025-2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Signed a 10-year extension in mid-2025 to remain the exclusive payment network partner for the AAdvantage co-branded credit card ecosystem alongside Citigroup.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citigroup expands AAdvantage cardholder spend by 15%+ post-2026 exclusivity transition, then Mastercard's U.S. co-brand travel card purchase volume will outpace overall domestic card growth within 4 quarters.",
+      "source": "American Airlines / Mastercard 10-year extension filing (2025), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Serves as AAL's preferred cloud platform (Microsoft Azure), powering core airline operational workloads, AI-driven intelligent gating at hubs like DFW, and frontline employee apps.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Microsoft Azure experiences a major regional cloud outage affecting AAL's operational apps, then AAL's hub turnaround times and on-time departure rates will degrade within 24 hours.",
+      "source": "Microsoft / American Airlines cloud partnership disclosures (2025-2026), https://www.aa.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "T",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Exclusive brand sponsor of AAL's complimentary high-speed inflight Wi-Fi for AAdvantage members launched in 2026, including cross-promotional mileage offers for AT&T wireless customers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T expands co-branded AAdvantage wireless promotions, then AAL's new AAdvantage loyalty member sign-ups will accelerate within 2 quarters.",
+      "source": "American Airlines complimentary Wi-Fi announcement (2026), https://www.aa.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSAT",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Provides high-speed satellite inflight connectivity (IFC) across roughly 90%+ of AAL's mainline and regional fleet to power free AAdvantage inflight Wi-Fi.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Viasat suffers satellite capacity degradation or antenna hardware delays, then AAL's inflight Wi-Fi availability and customer Net Promoter Score will decline within 1 quarter.",
+      "source": "American Airlines & Runway Girl Network IFC coverage (2026), https://www.aa.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Partners with AAL on Sustainable Aviation Fuel (SAF) procurement at Chicago O'Hare and the Infinium Project Atlas e-SAF initiative, with Google purchasing SAF environmental attributes to offset corporate travel emissions.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If corporate SAF credit demand from partners like Google rises materially, then AAL's net effective cost premium for voluntary SAF deliveries will decline within 4 quarters.",
+      "source": "American Airlines & Google SAF partnership disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Major Online Travel Agency (OTA) connected to AAL via scalable New Distribution Capability (NDC) APIs to distribute AAL fares, seats, and ancillary bundles.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AAL restricts lowest-fare inventory on non-NDC channels, then Expedia's share of AAL third-party leisure bookings via NDC will increase within 2 quarters.",
+      "source": "American Airlines & Expedia Group B2B/NDC disclosures (2025-2026), https://www.expediagroup.com/",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Major global OTA distributing AAL flight inventory and bundled offers through modern API/NDC connectivity.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Booking Holdings accelerates flight attach rates on AAL routes via NDC content, then AAL's indirect leisure yield on competitive routes will improve within 3 quarters.",
+      "source": "Industry NDC distribution reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary U.S. legacy network competitor (~18% U.S. market share) competing head-to-head with AAL for premium corporate travelers, transatlantic routes, and co-branded card spend.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Delta expands capacity in overlapping corporate or transatlantic markets by 5%+ YoY, then AAL's TRASM (total revenue per available seat mile) will face pricing pressure within 2 quarters.",
+      "source": "BTS / OAG & U.S. airline market share data (2025-2026), https://www.bts.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary U.S. legacy network competitor (~16-17% U.S. market share) competing aggressively with AAL at Chicago O'Hare (ORD), coastal gateways, and long-haul international routes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If United increases Chicago O'Hare hub capacity faster than AAL, then AAL's ORD local market share and corporate contract win rates will erode within 2 quarters.",
+      "source": "BTS / OAG & U.S. airline market share data (2025-2026), https://www.oag.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ERJ",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Expansion candidate (outside tracked universe): supplies Embraer E175 regional jets (deliveries continuing through 2026 and financed in AAL's 2026-2 EETC) to replace older 50-seat regional aircraft.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Embraer delays E175 deliveries by more than 1 quarter, then AAL's regional upgauging and small-market feed capacity growth will slow within 2 quarters.",
+      "source": "American Airlines EETC Series 2026-2 & SEC filings (2026), https://www.sec.gov/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SKYW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked universe): third-party regional carrier operating dual-class regional jets under Capacity Purchase Agreements (CPAs) for American Eagle out of hubs like DFW and LAX.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SkyWest faces regional pilot attrition or captain shortages, then AAL's regional block hours and small-city hub feed will contract within 2 quarters.",
+      "source": "SkyWest & American Airlines regional CPA disclosures (2025-2026), https://www.prnewswire.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SABR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Expansion candidate (outside tracked universe): provides AAL's core SabreSonic Passenger Service System (PSS), PRISM corporate travel analytics, and GDS/NDC booking distribution.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Sabre's SabreSonic PSS experiences a prolonged system outage, then AAL's reservation, check-in, and flight dispatch operations will be severely disrupted immediately.",
+      "source": "Sabre / American Airlines IT & NDC partnership disclosures (2025-2026), https://www.sabre.com/",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked universe): major U.S. domestic competitor overlapping heavily in Dallas (DFW vs. Dallas Love Field) and Phoenix.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Southwest expands assigned-seating and premium-legroom adoption in 2026, then AAL's domestic Main Cabin Extra ancillary revenue growth will face headwinds within 2-3 quarters.",
+      "source": "U.S. domestic airline competitive disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMADY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Expansion candidate (outside tracked universe): global distribution system (GDS) and NDC technology partner enabling travel agencies and TMCs to book AAL's NDC fares and ancillaries.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amadeus increases NDC adoption among European and global TMCs, then AAL's international corporate booking recovery will accelerate within 2-3 quarters.",
+      "source": "Amadeus / American Airlines NDC agreement disclosures (2025-2026), https://www.amadeus.com/",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "As a consumer passenger airline ($54.63B FY2025 operating revenue), AAL has no single passenger customer >10% of revenue, but exhibits material commercial concentration in its AAdvantage co-branded credit card ecosystem: cash remuneration from co-branded card and loyalty partners reached $6.2B in FY2025 (~11% of operating revenue) and consolidated exclusively with Citigroup (C) on the Mastercard (MA) network starting January 2026.",
+  "key_risks": [
+    "Airframe and engine supply chain bottlenecks at Boeing (BA), Airbus (EADSY), and CFM International (GE/SAFRY) delaying aircraft deliveries and raising maintenance/AOG costs.",
+    "Jet fuel price volatility: AAL consumed 4,488 million gallons in FY2025 ($10,718M, 20% of operating expenses), with each $0.01/gal increase adding ~$50M to annual fuel expense in 2026.",
+    "Execution and credit-cycle risk around the January 2026 transition to Citigroup (C) as exclusive U.S. AAdvantage card issuer following the Barclays (BCS) exit.",
+    "Intense domestic and international yield competition from Delta (DAL), United (UAL), and Southwest (LUV), alongside AAL's higher balance-sheet leverage relative to legacy peers.",
+    "Single-point operational dependence on SabreSonic PSS (SABR) and Microsoft Azure (MSFT) cloud infrastructure for reservations, gate management, and dispatch."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:24:43",
+    "seconds": 54
+  }
+}

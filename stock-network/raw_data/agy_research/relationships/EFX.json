@@ -1,0 +1,227 @@
+{
+  "ticker": "EFX",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Equifax runs its ~$3 billion Equifax Cloud Single Data Fabric, BigQuery analytics, and EFX.AI models on Google Cloud and distributes data suites via Google Cloud Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud suffers a prolonged multi-region BigQuery or Vertex AI outage, then Equifax's USIS and Workforce Solutions real-time decisioning and Ignite delivery will experience material SLA disruptions within hours.",
+      "source": "Equifax FY2025 Form 10-K (filed Feb 2026); Equifax Google Cloud Marketplace & Partner of the Year press release (April 2025), equifax.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ORCL",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Equifax migrated its core global billing system database handling billions of monthly transactions to Oracle Autonomous AI Database on AWS and deploys Oracle Fusion Applications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Oracle increases Autonomous Database licensing or support pricing at renewal, then Equifax's global billing infrastructure operating costs will rise within the next fiscal year.",
+      "source": "SiliconANGLE / theCUBE coverage of Equifax Oracle Autonomous AI Database migration (2025-2026); ERP Today / ERP News (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Equifax utilizes AWS infrastructure for select workloads including Oracle Autonomous Database on AWS and distributes consumer and commercial datasets via AWS Data Exchange.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS customers accelerate enterprise data-sharing spend on AWS Data Exchange, then Equifax's cloud-native USIS commercial and credit-trend data licensing revenue will increase over the next 2-4 quarters.",
+      "source": "Equifax AWS Data Exchange documentation; SiliconANGLE Oracle Autonomous AI Database on AWS report (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Equifax distributes anonymized U.S. consumer credit trends and commercial marketing datasets natively through the Snowflake Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Snowflake Marketplace for third-party risk and marketing enrichment grows by 20% YoY, then Equifax's non-mortgage USIS data-as-a-service bookings will expand over the subsequent two quarters.",
+      "source": "Equifax Snowflake Marketplace partnership announcements and product documentation, equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Equifax provides native Salesforce integrations including BusinessConnect, Revenue Cloud, and Lightning Data packages to embed business credit checks and EFX IDs into CRM workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce expands Revenue Cloud seat adoption among mid-market B2B lenders, then Equifax's USIS commercial credit inquiry volume via BusinessConnect will increase within two quarters.",
+      "source": "Salesforce AppExchange / Equifax BusinessConnect integration documentation (2025-2026), salesforce.com & equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Workday and Equifax operate an opt-in Employment Verification Connector that natively links Workday Payroll to The Work Number for automated income and employment verifications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Workday Payroll enterprise customers opt into the Equifax Employment Verification Connector at a faster pace, then Equifax Workforce Solutions' active record count and Verification Services revenue will increase within 2-4 quarters.",
+      "source": "Equifax & Workday strategic partnership announcement, equifax.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ADP integrates its payroll and SmartCompliance platforms with Equifax Workforce Solutions to synchronize employer payroll records into The Work Number for instant verifications and unemployment claims.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If ADP experiences a material loss of U.S. enterprise payroll clients or alters data-sharing terms for The Work Number, then Equifax Workforce Solutions' verification hit rate and revenue growth will decelerate within 2-4 quarters.",
+      "source": "Equifax Workforce Solutions & ADP SmartCompliance integration documentation, equifax.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PAYX",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Paychex integrates Paychex Flex with Equifax Workforce Solutions to automate HR compliance, tax credit screening, and income/employment verification workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paychex Flex SMB payroll client growth slows due to U.S. hiring contraction, then Equifax Workforce Solutions' Employer Services and SMB verification volumes will soften within 1-2 quarters.",
+      "source": "Paychex Flex partner ecosystem documentation (paychex.com); Equifax Workforce Solutions partner materials",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PCTY",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Paylocity integrates natively with The Work Number and Equifax compliance tools to streamline FCRA-compliant employment verifications and WOTC screening.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Paylocity loses mid-market HCM market share or shifts verification traffic to an alternative verifier, then Equifax Workforce Solutions' mid-market record additions will slow within 2 quarters.",
+      "source": "Paylocity & Equifax Workforce Solutions integration documentation, paylocity.com & equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Equifax integrates The Work Number with Intuit QuickBooks Online, QuickBooks Desktop Payroll, and QuickBooks Workforce for contractor and employee income verification.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intuit QuickBooks Payroll expands adoption among U.S. small businesses and gig workers, then Equifax's non-enterprise income verification record coverage will increase within 2-4 quarters.",
+      "source": "Intuit QuickBooks & The Work Number integration documentation, intuit.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Equifax expanded its Mastercard Open Finance partnership in October 2026 to combine consumer-permissioned cash flow analytics with Equifax credit files, alongside fraud and open-banking collaborations in Latin America and Australia.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. lenders adopt Mastercard Open Finance cash-flow insights bundled with Equifax credit reports for thin-file underwriting, then Equifax's USIS alternative-data revenue per inquiry will rise within 2-4 quarters.",
+      "source": "Equifax & Mastercard Open Finance expanded collaboration press release (October 16, 2026), equifax.com; Equifax Australia press release (July 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Under a February 2026 expanded partnership, Gen Digital embeds Equifax data across Norton, Avast, LifeLock, and MoneyLion while Equifax integrates Engine by Gen into myEquifax.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Gen Digital's consumer identity-protection subscriber base grows across LifeLock and MoneyLion, then Equifax's consumer data licensing and myEquifax referral monetization will increase within 2-4 quarters.",
+      "source": "Equifax & Gen Digital expanded strategic partnership press release (February 4, 2026), equifax.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Equifax and Fiserv collaborate on the cloud-based Merchant Data Network combining Equifax's Commercial Financial Network with Fiserv aggregated card transaction data for SMB credit scoring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv merchant acquiring card volume growth slows sharply in U.S. SMB retail, then the predictive freshness and commercial adoption of the joint Merchant Data Network will weaken within 2 quarters.",
+      "source": "Equifax & Fiserv Merchant Data Network SEC/press disclosures, sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "T",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "AT&T participates in the Equifax-managed National Consumer Telecom and Utilities Exchange (NCTUE), contributing telecom payment histories and consuming alternative credit risk insights.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T reduces or ceases consumer payment-history contributions to the NCTUE, then Equifax's alternative-data thin-file scoring coverage in USIS will degrade within 2 quarters.",
+      "source": "Equifax NCTUE exchange documentation and Impact Report, equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Verizon participates in the Equifax-managed NCTUE exchange, contributing customer payment history and utilizing exchange data for identity verification and credit risk management.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon shifts consumer credit underwriting toward non-NCTUE alternative data sources, then Equifax's telecom vertical USIS inquiry revenue will decline within 2-4 quarters.",
+      "source": "Equifax NCTUE exchange documentation, equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "T-Mobile participates in the Equifax-managed NCTUE exchange, sharing subscriber account and payment performance data while consuming Equifax risk and verification services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile subscriber gross additions slow materially in a U.S. wireless downturn, then Equifax's telecom-related USIS credit and identity check volumes will decline within 1-2 quarters.",
+      "source": "Equifax NCTUE exchange documentation, equifax.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FICO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Equifax licenses FICO credit scoring algorithms for consumer and mortgage credit reports, while actively competing against FICO's 2025-2026 direct mortgage licensing and $10 score pricing by discounting VantageScore 4.0.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If mortgage lenders adopt FICO's Mortgage Direct License Program or shift en masse to Equifax-discounted VantageScore 4.0, then Equifax's USIS mortgage pass-through score revenue and margin profile will shift materially within 2-4 quarters.",
+      "source": "Equifax 2025-2026 earnings call transcripts (Seeking Alpha / Investing.com); Scotsman Guide & Equifax VantageScore 4.0 pricing announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TransUnion competes directly with Equifax across U.S. and international credit reporting, fraud, and analytics, while co-owning one-third of VantageScore Solutions LLC alongside Equifax and Experian.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If TransUnion undercuts Equifax on tri-merge mortgage credit report or fraud-analytics pricing, then Equifax's USIS non-score report margin or market share will compress within 2-4 quarters.",
+      "source": "Equifax FY2025 Form 10-K; FHFA Credit Score Modernization Initiative & VantageScore announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Experian competes directly with Equifax globally in consumer and commercial credit bureaus, identity verification, and decision analytics, while co-owning one-third of VantageScore Solutions LLC.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Experian accelerates enterprise adoption of its Ascend cloud analytics platform over Equifax Ignite, then Equifax's USIS and International analytics win rates will decline within 2-4 quarters.",
+      "source": "Equifax FY2025 Form 10-K; Experian & Equifax FHFA VantageScore 4.0 industry disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2025 Form 10-K ($6,074.5M consolidated operating revenue across Workforce Solutions $2,582.3M, USIS $2,078.5M, and International $1,413.7M), Equifax reports a diversified global client base across financial institutions, employers, governments, and corporations with no single customer accounting for a material concentration threshold.",
+  "key_risks": [
+    "Disruption to U.S. mortgage origination volumes and pricing/margin volatility from FICO's Mortgage Direct License Program and the FHFA transition to dual FICO 10T / VantageScore 4.0 scoring",
+    "Operational and third-party platform concentration risk on Google Cloud (GCP) and AWS/Oracle Autonomous Database following completion of the ~$3B Equifax Cloud transformation",
+    "Data-contribution dependency on major payroll/HCM partners (ADP, Workday, Paychex, Paylocity, Intuit) for The Work Number record growth and exclusivity",
+    "Heightened regulatory and litigation scrutiny from the CFPB and state regulators over credit reporting accuracy, BNPL data standardization, and data security"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:26:39",
+    "seconds": 49
+  }
+}

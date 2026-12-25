@@ -1,0 +1,305 @@
+{
+  "ticker": "AFRM",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Amazon integrates Affirm as a primary pay-over-time checkout option across Amazon Retail and Amazon Business under a commercial agreement extended through January 2031.",
+      "revenue_exposure": "22% of AFRM GMV (FY2026 Form 10-K); <10% of AFRM total revenue",
+      "strength": "critical",
+      "hypothesis": "If Amazon shifts checkout prominence or reduces Affirm integration share on Amazon.com, then Affirm's quarterly GMV growth rate will decelerate by at least 500 bps within two quarters.",
+      "source": "Affirm Holdings, Inc. FY2026 Form 10-K (filed August 27, 2026, sec.gov) & Amazon/Affirm partnership disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Affirm relies on Amazon Web Services (AWS) as its core cloud infrastructure to host transaction processing, underwriting models, and security operations.",
+      "revenue_exposure": "unknown (immaterial to AMZN total revenue)",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged US region outage or Affirm migrates core underwriting workloads to another hyperscaler, then Affirm's transaction availability or cloud hosting cost-per-loan will materially change within one quarter.",
+      "source": "AWS / Affirm Security & Cloud Architecture Case Study (amazon.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Affirm serves as the exclusive BNPL provider for Shopify's Shop Pay Installments in the US and Canada under a February 2025 global agreement, expanded to the UK in late 2025.",
+      "revenue_exposure": "unknown (not separately broken out in FY2026 10-K; <10% of AFRM total revenue)",
+      "strength": "critical",
+      "hypothesis": "If Shopify terminates Affirm's exclusivity on Shop Pay Installments or introduces a competing native installment provider, then Affirm's active merchant count and SMB GMV growth will slow within two quarters.",
+      "source": "Affirm / Shopify Global Customer Installment Program Agreement announcement (February 2025) & FY2026 Form 10-K Risk Factors",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Affirm is integrated into Apple Pay for online, in-app (iOS 18), and in-store physical checkout (expanded September 2025 on iOS 26), enabling eligible US users to split purchases at Apple Pay merchants.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Apple expands Apple Pay installment support to additional international markets or promotes Affirm as a default Wallet funding option, then Affirm's off-platform checkout GMV will accelerate within two quarters.",
+      "source": "Affirm / Apple Pay In-Store Expansion Press Release (September 2025, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Costco offers Affirm as a primary pay-over-time option on Costco.com in the US (launched May 2025), expanded to Costco UK in September 2026 and in-warehouse purchases in late 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Costco's in-warehouse Affirm adoption reaches mid-single-digit share of big-ticket electronics and appliance sales, then Affirm's average order value and active consumer base will expand measurably within three quarters.",
+      "source": "Affirm / Costco Partnership Announcements (May 2025, September 2026, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Walmart replaced Affirm's native checkout integration with Klarna/OnePay in March 2025, though Affirm retains residual volume at Walmart stores via the Visa-based Affirm Card.",
+      "revenue_exposure": "~5% of AFRM GMV and ~2% of adjusted operating income prior to March 2025 transition (6M ended Dec 2024 disclosure); lower post-transition",
+      "strength": "moderate",
+      "hypothesis": "If Affirm Card spending at Walmart declines faster than Affirm's broader card growth over the next four quarters, then Affirm's off-network retail GMV contribution will compress further.",
+      "source": "Affirm disclosures on Walmart transition (March 2025) & Payments Dive (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Fiserv and Affirm entered an exclusive January 2026 collaboration to embed turnkey debit BNPL capabilities natively into Fiserv's bank and credit union clients, building on their 2022 Commerce Hub merchant integration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fiserv onboards more than 100 debit-issuing financial institutions onto the Affirm pay-over-time module within 12 months, then Affirm's bank-distributed transaction volume will become a meaningful growth driver by FY2028.",
+      "source": "Affirm / Fiserv Exclusive Collaboration Press Release (January 2026, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FIS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "FIS partnered with Affirm in February 2025 to integrate Affirm's BNPL and monthly installment solutions directly into digital banking and mobile apps for FIS's US debit-issuing bank clients.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FIS-powered banks see higher debit card engagement from post-purchase installment splits, then Affirm will capture incremental zero-CAC consumer originations within four quarters.",
+      "source": "FIS / Affirm Strategic Partnership Announcement (February 2025, fisglobal.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen integrates Affirm across Adyen for Platforms in North America and launched Affirm checkout support for UK merchants in March 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Adyen's UK enterprise merchants adopt Affirm at parity with North American peers, then Affirm's UK GMV share will rise noticeably within three quarters.",
+      "source": "Affirm / Adyen UK Launch Press Release (March 2025, affirm.com) & Adyen Platform Update (adyen.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Google deepened its integration with Affirm in August 2025 via Google Pay and native Chrome browser autofill support for installment checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Chrome autofill integration lifts checkout conversion at long-tail merchants, then Affirm's direct-to-consumer and browser-initiated GMV will increase within two quarters.",
+      "source": "The Paypers / Affirm Google Pay & Chrome Autofill Coverage (August 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Visa licenses and processes the physical Affirm Card (Visa debit card) and Affirm's one-time-use virtual cards, enabling Affirm installments anywhere Visa is accepted.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Visa changes interchange or network rules governing decoupled debit / BNPL virtual cards, then Affirm Card unit economics and virtual-card gross margins will shift within two quarters.",
+      "source": "Affirm Legal & Card Disclosures (affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "JPMorgan Chase serves as a major arranger and lender for Affirm's revolving warehouse credit facilities and underwriter for its asset-backed securitizations (ABS).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan tightens warehouse advance rates or credit spreads on Affirm's ABS issuances during a consumer credit downturn, then Affirm's funding cost as a percentage of GMV will rise within one quarter.",
+      "source": "Affirm Funding & Capital Strategy Disclosures (2025-2026, affirm.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Lowe's partnered with Affirm in February 2026 to offer transparent installment payment plans online and in the Lowe's mobile app.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US home improvement demand rebounds, then Lowe's will contribute incremental high-AOV 0%-APR promotional volume to Affirm within three quarters.",
+      "source": "Affirm / Lowe's Partnership Press Release (February 2026, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Target offers Affirm as an integrated online and app checkout option for Pay in 4 and monthly installment financing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Target expands Affirm promotional 0% APR campaigns during holiday quarters, then Affirm's retail category GMV will outperform broader US discretionary retail growth.",
+      "source": "Affirm Merchant Directory & Target Checkout Disclosures (affirm.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BBY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Best Buy integrates Affirm at checkout to finance consumer electronics, laptops, and appliances over fixed installment schedules.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If consumer electronics upgrade cycles accelerate (e.g., AI PCs and smartphones), then Best Buy installment originations on Affirm will increase within two quarters.",
+      "source": "Affirm Merchant Directory & Best Buy Financing Disclosures (affirm.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BKNG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Booking Holdings brands including Booking.com and Priceline accept Affirm installments for travel bookings via direct and virtual-card integrations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If cross-border travel demand softens, then Affirm's travel vertical GMV growth will decelerate within one quarter.",
+      "source": "Affirm Travel Partner Disclosures (2025-2026, affirm.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Klarna (NYSE: KLAR, IPO September 2025) is Affirm's primary pure-play BNPL rival, competing for enterprise merchant exclusives and displacing Affirm at Walmart/OnePay in March 2025.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Klarna wins another top-10 US enterprise retailer away from Affirm or compresses merchant discount rates post-IPO, then Affirm's revenue less transaction costs (RLTC) margin will face downward pressure within two quarters.",
+      "source": "Klarna IPO filings (September 2025) & Retail Dive Walmart/OnePay reporting (March 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes directly at online checkout via PayPal Pay in 4 and Pay Monthly, leveraging its massive existing digital wallet base.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If PayPal bundles zero-fee Pay Monthly offers more aggressively into Braintree and PayPal Checkout, then Affirm's merchant conversion share at overlapping mid-market merchants will decline within two quarters.",
+      "source": "Industry & Competitor Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block competes directly in BNPL via Afterpay across online and in-store retail, Cash App Pay, and Square merchant ecosystems.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Block accelerates Afterpay monthly installment adoption inside Cash App and Square sellers, then Affirm will face heightened competition for younger-cohort discretionary retail GMV.",
+      "source": "Industry & Competitor Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Synchrony Financial competes with Affirm in retail point-of-sale financing through private-label credit cards, promotional financing, and PayPal Credit.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If major retailers shift back toward co-brand revolving credit cards over closed-end BNPL loans, then Synchrony will capture share from Affirm in big-ticket retail.",
+      "source": "Industry & Competitor Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BFH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bread Financial competes with Affirm in retail co-brand credit cards and point-of-sale installment lending for specialty retailers.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "weak",
+      "hypothesis": "If Bread Financial undercuts merchant fees on mid-market retail installment programs, then Affirm's take rate on new specialty retail renewals could compress slightly.",
+      "source": "Industry & Competitor Analysis (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Capital One competes with Affirm for near-prime and prime consumer credit spend via revolving credit cards and post-purchase installment features.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Capital One expands Discover-network closed-loop installment offers at merchant checkouts, then Affirm could face greater competition in US card-linked installment spend.",
+      "source": "Industry & Competitor Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expedia Group (expansion candidate) signed an expanded multi-year agreement in January 2026 making Affirm the exclusive BNPL provider for lodging and vacation packages across Expedia, Hotels.com, and Vrbo in the US.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US leisure travel bookings on Expedia Group brands grow >10% YoY, then Affirm's travel vertical will remain one of its fastest-growing non-retail GMV contributors over the next four quarters.",
+      "source": "Affirm / Expedia Group Exclusive Partnership Announcement (January 2026, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PRU",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Prudential Financial's PGIM Fixed Income (expansion candidate) entered a $3 billion, 36-month revolving pass-through loan sale facility with Affirm in June 2025 (up to $500 million at any time).",
+      "revenue_exposure": "unknown (major off-balance-sheet funding capacity)",
+      "strength": "strong",
+      "hypothesis": "If credit performance on Affirm's loans sold into the PGIM facility deteriorates beyond delinquency triggers, then PGIM could curtail revolving purchases, forcing Affirm to retain more loans on balance sheet.",
+      "source": "Affirm / PGIM Fixed Income $3B Facility Press Release (June 2025, affirm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "W",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Wayfair (expansion candidate) expanded its multi-year partnership with Affirm in October 2025 across Wayfair, Joss & Main, AllModern, Birch Lane, and Perigold.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If US home furnishings e-commerce demand recovers, then Wayfair's multi-brand checkout integration will lift Affirm's home-goods GMV within two quarters.",
+      "source": "Affirm / Wayfair Expanded Partnership Press Release (October 2025, businesswire.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WSM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Williams-Sonoma (expansion candidate) expanded its US Affirm partnership into Canada in June 2025 across Williams Sonoma, West Elm, Pottery Barn, and Mark & Graham.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Canadian discretionary home retail spending stabilizes, then Williams-Sonoma's cross-border rollout will incrementally boost Affirm's international GMV.",
+      "source": "Retail Insider / Affirm Williams-Sonoma Canada Expansion (June 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its FY2026 Form 10-K (filed August 27, 2026), Affirm reported $50.2B in GMV (+37% YoY) and $4.26B in total revenue, with no individual merchant exceeding 10% of total revenue. However, GMV concentration remains material: Amazon accounted for 22% of total GMV in both FY2025 and FY2026 (under an agreement extended to January 2031), and Shopify is a critical platform distribution partner via an exclusive US/Canada Shop Pay Installments agreement expanded to the UK in late 2025. Conversely, Walmart (~5% of GMV / ~2% of adjusted operating income prior to transition) replaced Affirm's native checkout with Klarna/OnePay in March 2025, demonstrating platform displacement risk.",
+  "key_risks": [
+    "Platform and merchant concentration risk: Amazon accounts for 22% of FY2026 GMV, and loss or renegotiation of Amazon or Shopify exclusivity would materially impact GMV growth.",
+    "Intensifying BNPL and big-tech competition: Klarna (NYSE: KLAR) displaced Affirm at Walmart/OnePay in 2025, alongside ongoing competition from PayPal, Block (Afterpay), and card issuers.",
+    "Capital markets and funding dependency: Affirm relies on third-party warehouse facilities, securitizations, and forward-flow buyers (e.g., PGIM, Sixth Street, CPP Investments) prior to its planned Affirm Bank ILC launch (targeted FY2028).",
+    "Consumer credit and interest-rate sensitivity: Rising consumer delinquencies or higher benchmark rates can compress revenue less transaction costs (RLTC) and tighten forward-flow buyer appetite.",
+    "Regulatory and network-rule risk: Changes to CFPB/state BNPL oversight, credit-bureau reporting mandates, or Visa network rules affecting the Affirm Card could increase compliance costs or alter unit economics."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:44:41",
+    "seconds": 60
+  }
+}

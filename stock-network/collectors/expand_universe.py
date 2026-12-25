@@ -85,6 +85,18 @@ def check(c, info):
     return f"sector {sec} needs >=2 linked universe tickers and a non-competitor link (has {n_t}, non-competitor={non_comp})"
 
 
+def write_audit(tickers, plan, source):
+    """Permanent record of one applied wave: what was admitted, the checks behind it and what was rejected."""
+    d = RAW / "expansion_audit"
+    d.mkdir(exist_ok=True)
+    chosen = set(tickers)
+    save_json(d / f"wave_{time.strftime('%Y%m%d_%H%M%S')}.json", {
+        "date": today(), "source": source, "tickers": tickers, "argv": sys.argv[1:], "plan_date": plan.get("date"),
+        "checks": "US exchange or OTC ADR; min market cap; 3-month dollar volume >= $20M; no F-suffix OTC ordinary; "
+                  "sector/link rule; traded in the last 10 days",
+        "selected": [r for r in plan.get("selected", []) if r["ticker"] in chosen], "rejected": plan.get("rejected", [])})
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-wave", type=int, default=25)
@@ -113,6 +125,7 @@ def main():
         adds["tickers"] = list(dict.fromkeys(list(adds.get("tickers", [])) + tk))
         adds.setdefault("waves", []).append({"date": today(), "tickers": tk, "source": "graph expansion (saved plan)"})
         save_json(RAW / "universe_additions.json", adds)
+        write_audit(tk, saved, "graph expansion (saved plan)")
         log(f"applied saved plan from {saved.get('date')}: +{len(tk)} -> universe_additions.json {len(adds['tickers'])} tickers")
         return
 
@@ -186,6 +199,7 @@ def main():
                                              "rules": {"min_cap_b": a.min_cap, "allow_otc": a.allow_otc,
                                                        "forced": a.force, "excluded": a.exclude}})
         save_json(RAW / "universe_additions.json", adds)
+        write_audit(tk, plan, "graph expansion")
         log(f"  applied: universe_additions.json now {len(adds['tickers'])} tickers. Next: universe.py, agy_relationships.py, refresh_prices.py, signals.py --force, build_graph.py")
 
 

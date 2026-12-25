@@ -1,0 +1,238 @@
+{
+  "ticker": "SNY",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "REGN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Global antibody collaboration (outside-US/US co-commercialization and profit sharing) anchored by Dupixent and Kevzara, with Sanofi recording global net sales (~EUR 15.7B for Dupixent in FY2025).",
+      "revenue_exposure": "~36% of SNY net sales (Dupixent EUR 15.7B of EUR 43.63B in FY2025); ~41% of REGN total revenue ($5.242B collaboration revenue, REGN FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Dupixent loses US market share by >500 bps to competing IL-13/TSLP biologics or faces an adverse FDA label change, then Sanofi consolidated revenue growth and Regeneron collaboration profit-share revenue will both miss consensus within 2 quarters.",
+      "source": "Sanofi FY2025 Form 20-F / FY2025 Results (Feb 2026) & Regeneron FY2025 Form 10-K (https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Primary US pharmaceutical wholesale distribution channel delivering Sanofi specialty, vaccine, and primary care products to pharmacies and hospitals.",
+      "revenue_exposure": "~6% to ~18% of SNY consolidated net sales (unattributed among top 3 US wholesalers at 18%, 12%, and 6% in FY2025 Form 20-F)",
+      "strength": "critical",
+      "hypothesis": "If McKesson experiences a major distribution center disruption or renegotiates US wholesale stocking terms, then Sanofi US quarterly net sales will reflect working-capital and inventory volatility within 1-2 quarters.",
+      "source": "Sanofi Form 20-F for FY ended Dec 31, 2025 (https://www.sanofi.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major US pharmaceutical wholesale distributor handling logistics and hospital/pharmacy fulfillment for Sanofi's US portfolio.",
+      "revenue_exposure": "~6% to ~18% of SNY consolidated net sales (unattributed among top 3 US wholesalers at 18%, 12%, and 6% in FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If Cencora shifts specialty distribution fee structures or reduces US wholesaler inventory days on hand, then Sanofi US Specialty Care gross-to-net margins and shipment timing will fluctuate within 1-2 quarters.",
+      "source": "Sanofi Form 20-F for FY ended Dec 31, 2025 (https://www.sanofi.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major US pharmaceutical wholesaler distributing Sanofi prescription medicines and vaccines across retail and institutional channels.",
+      "revenue_exposure": "~6% to ~18% of SNY consolidated net sales (unattributed among top 3 US wholesalers at 18%, 12%, and 6% in FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health loses a major US retail pharmacy distribution contract, then Sanofi's short-term US wholesale order volume will shift across the remaining top-three distributors within 1 quarter.",
+      "source": "Sanofi Form 20-F for FY ended Dec 31, 2025 (https://www.sanofi.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AZN",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Global alliance to develop and commercialize Beyfortus (nirsevimab) for infant RSV prevention, where AstraZeneca manufactures and supplies product to Sanofi and shares profits/royalties.",
+      "revenue_exposure": "~4.1% of SNY net sales (Beyfortus EUR 1.78B of EUR 43.63B in FY2025); $703M of AZN total revenue in FY2025",
+      "strength": "strong",
+      "hypothesis": "If AstraZeneca encounters sterile fill-finish manufacturing bottlenecks for nirsevimab ahead of the Northern Hemisphere RSV season, then Sanofi's Q3-Q4 Vaccines segment revenue will underperform guidance within 2 quarters.",
+      "source": "AstraZeneca FY2025 Form 20-F (Feb 24, 2026) & Sanofi FY2025 Results (https://www.astrazeneca.com, https://www.sanofi.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Contract sterile fill-finish manufacturing and packaging services for a portfolio of established Sanofi therapies following Thermo Fisher's September 2025 acquisition of Sanofi's Ridgefield, NJ site.",
+      "revenue_exposure": "unknown (<1% of TMO revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Thermo Fisher experiences regulatory or operational downtime at its Ridgefield, NJ sterile fill-finish facility, then Sanofi will face supply interruptions for affected established therapies within 1-2 quarters.",
+      "source": "Thermo Fisher Scientific press release (July/September 2025, https://www.thermofisher.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVAX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-commercialization and licensing agreement under which Sanofi assumed US/EU Nuvaxovid marketing authorizations, expanded Matrix-M adjuvant access, and initiated a Phase 3 flu-COVID-19 combo vaccine trial in October 2026.",
+      "revenue_exposure": "unknown (<1% of SNY net sales; >$1B cumulative economic value / $125M Phase 3 milestone for NVAX)",
+      "strength": "moderate",
+      "hypothesis": "If Sanofi's Phase 3 influenza-COVID-19 combination vaccine trial fails to meet immunogenicity endpoints, then Novavax will lose projected future tiered royalties and milestone payments within 4 quarters.",
+      "source": "Novavax press releases (Oct 2025 & Oct 2026, https://www.novavax.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEVA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "50/50 global co-development and profit/cost-sharing collaboration for duvakitug (anti-TL1A mAb) in ulcerative colitis and Crohn's disease, advancing into Phase 3 SUNSCAPE trials in 2025-2026.",
+      "revenue_exposure": "unknown (pre-commercial Phase 3 asset)",
+      "strength": "moderate",
+      "hypothesis": "If duvakitug Phase 3 SUNSCAPE trials miss primary remission endpoints or show safety signals, then Sanofi's post-Dupixent immunology pipeline valuation and Teva's peak-sales outlook will be revised downward within 1 quarter of readout.",
+      "source": "Sanofi & Teva press releases (2025-2026, https://www.sanofi.com, https://www.tevapharm.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "AWS serves as a foundational cloud infrastructure backbone for Sanofi's Digital Accelerator and the 2026 Scientific Workflow Experience Labs (SWEL) AI drug-discovery platform.",
+      "revenue_exposure": "unknown (<0.1% of AMZN AWS revenue)",
+      "strength": "moderate",
+      "hypothesis": "If AWS AI/compute capacity constraints delay Sanofi's SWEL in-silico modeling workflows, then Sanofi's target of cutting physical wet-lab molecule validation by 50% will slip by at least 2 quarters.",
+      "source": "AWS / Sanofi announcement (2026, https://www.amazon.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Microsoft Azure hybrid cloud infrastructure supporting enterprise server and application migrations for Sanofi's global IT operations.",
+      "revenue_exposure": "unknown (<0.1% of MSFT revenue)",
+      "strength": "moderate",
+      "hypothesis": "If a major Azure regional outage disrupts Sanofi's migrated enterprise applications, then Sanofi's global commercial and manufacturing IT operations will experience temporary operational delays within 1 week.",
+      "source": "Enterprise IT partnership disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Cloud software platform (Veeva Vault) powering Sanofi's connected clinical trial operations, quality management, and regulatory compliance workflows.",
+      "revenue_exposure": "unknown (small single-digit % of VEEV revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Veeva's clinical and quality Vault AI rollout encounters integration delays at Sanofi, then Sanofi's clinical trial site activation timelines will fail to compress as targeted within 3 quarters.",
+      "source": "Veeva R&D and Quality Summit presentations (2026, https://www.veeva.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Snowflake Data Cloud and Cortex AI unify Sanofi's R&D, manufacturing, supply chain, and commercial data and power the 'Concierge for Field' sales agent.",
+      "revenue_exposure": "unknown (<1% of SNOW revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Sanofi curtails enterprise data-cloud consumption or replaces Snowflake Cortex AI agents, then Snowflake's life-sciences net revenue retention will see a measurable headwind within 2 quarters.",
+      "source": "Snowflake Summit case study (2026, https://www.snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct immunology rivalry as AbbVie's Skyrizi and Rinvoq compete with Sanofi's Dupixent across atopic dermatitis, asthma/respiratory, and inflammatory bowel disease.",
+      "revenue_exposure": "unknown (competes against ~36% of SNY net sales from Dupixent)",
+      "strength": "critical",
+      "hypothesis": "If AbbVie's Rinvoq or Skyrizi captures >300 bps of new-to-brand atopic dermatitis or IBD patient share from Dupixent, then Sanofi's Specialty Care constant-exchange-rate growth will decelerate below guidance within 2 quarters.",
+      "source": "Sanofi & AbbVie 2025-2026 earnings disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competition in atopic dermatitis (Lilly's Ebglyss/lebrikizumab with 8-week maintenance dosing) and psoriasis/immunology (Taltz) against Dupixent, plus legacy basal insulin competition.",
+      "revenue_exposure": "unknown (competes against ~36% of SNY net sales from Dupixent)",
+      "strength": "strong",
+      "hypothesis": "If Lilly's Ebglyss gains preferential US PBM formulary tiering over Dupixent following its 8-week maintenance approval, then Dupixent's US dermatology volume growth will slow by >200 bps within 3 quarters.",
+      "source": "Eli Lilly press releases & industry filings (2025-2026, https://www.lilly.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Head-to-head specialty competition in Multiple Sclerosis (Roche's Ocrevus and Phase 3 fenebrutinib vs Sanofi's tolebrutinib/Cenrifki) and Hemophilia A (Hemlibra vs Altuviiio).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Roche's fenebrutinib wins broad FDA/EMA approval in RMS and PPMS while Sanofi's tolebrutinib remains delayed by US FDA CRL safety hurdles, then Sanofi's neurology franchise peak-sales estimates will be cut within 2 quarters.",
+      "source": "Roche & Sanofi clinical/regulatory disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Immunology competition from Amgen/AstraZeneca's Tezspire (anti-TSLP) challenging Dupixent in severe asthma, nasal polyps (CRSwNP), and eosinophilic esophagitis (EoE).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tezspire secures broad EoE and CRSwNP adoption with monthly dosing advantages, then Dupixent's net price realization in respiratory/type-2 indications will face rebate pressure within 3 quarters.",
+      "source": "Clinical and commercial updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competition in RSV infant protection (Pfizer's maternal vaccine Abrysvo vs Sanofi/AZN's Beyfortus), atopic dermatitis (Cibinqo vs Dupixent), and global adult/pediatric vaccines.",
+      "revenue_exposure": "unknown (competes against ~4.1% of SNY net sales from Beyfortus)",
+      "strength": "strong",
+      "hypothesis": "If US and EU public-health guidelines shift preference toward maternal Abrysvo vaccination over infant monoclonal antibodies, then Sanofi's Beyfortus seasonal sales will decline year-over-year within 2 quarters.",
+      "source": "Pfizer & Sanofi 2025-2026 commercial reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major global rival in institutional/government vaccine tenders (influenza, pediatric, meningitis, and RSV via GSK's Arexvy) and specialty respiratory/immunology biologics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If GSK wins key national immunization program tenders or expands Arexvy/vaccine share at Sanofi's expense, then Sanofi's Vaccines segment revenue growth will miss consensus within 2 quarters.",
+      "source": "Sanofi Form 20-F & GSK 2025-2026 disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competition in global vaccines (Merck's pediatric/adult vaccine portfolio vs Sanofi Vaccines) and select immunology/IBD pipeline programs (TL1A).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Merck's rival anti-TL1A program reaches Phase 3 readout ahead of Sanofi/Teva's duvakitug with superior efficacy, then duvakitug's projected IBD market share will compress within 2 quarters.",
+      "source": "Sanofi & Merck 2025-2026 filings/news",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Historic competition in global basal insulin and diabetes care (Novo Nordisk's Tresiba vs Sanofi's Lantus and Toujeo).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Novo Nordisk's next-generation weekly insulins gain rapid formulary adoption over daily basal insulins, then Sanofi's Toujeo revenue will face accelerated volume erosion within 4 quarters.",
+      "source": "Sanofi & Novo Nordisk 2025-2026 reports",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In its Form 20-F for FY2025, Sanofi discloses that its three largest customers (US pharmaceutical wholesalers) accounted for 18%, 12%, and 6% of consolidated net sales (36% combined, up from 15%, 11%, and 8% in 2024). Sanofi does not name these wholesalers individually in the 20-F; industry mapping associates them with McKesson (MCK), Cencora (COR), and Cardinal Health (CAH).",
+  "key_risks": [
+    "Extreme product and partner concentration: Dupixent generated ~EUR 15.7B (~36% of Sanofi's EUR 43.63B FY2025 net sales) under the Regeneron collaboration, creating outsized exposure to competing IL-13/TSLP/JAK therapies (ABBV, LLY, AMGN, PFE) and eventual patent expiry.",
+    "US wholesaler and PBM concentration: 36% of consolidated net sales flow through the top three US wholesalers, while US PBMs (CVS Caremark, Express Scripts, OptumRx) exert heavy rebate/formulary pressure and Sanofi remains a defendant in MDL 3080 insulin pricing litigation.",
+    "Pipeline and regulatory execution risk: US FDA issued a Complete Response Letter (CRL) for tolebrutinib in nrSPMS and Sanofi discontinued PPMS development, leaving R&D growth dependent on Phase 3 readouts (duvakitug with Teva, flu-COVID combo with Novavax).",
+    "Manufacturing and alliance supply risk: Reliance on partner manufacturing (AstraZeneca for Beyfortus) and third-party CDMOs (Thermo Fisher for the divested Ridgefield, NJ sterile fill-finish site) exposes Vaccines and Established Products to potential supply bottlenecks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T20:25:50",
+    "seconds": 61
+  }
+}

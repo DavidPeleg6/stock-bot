@@ -210,6 +210,32 @@
       "hypothesis": "If McKesson completes the spin-off of its Medical-Surgical Solutions workforce, then McKesson's Workday seat count will decrease proportionally within 4 quarters.",
       "source": "McKesson Careers / Technology Disclosures (2025-2026)",
       "confidence": "low"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "McKesson names Cencora, Inc. (formerly AmerisourceBergen, NYSE: COR) and Cardinal Health as its primary competitors in pharmaceutical distribution, wholesaling and logistics, and as rivals that combine distribution, GPO and provider services. The U.S. drug distribution market is an oligopoly, with McKesson, Cencora and Cardinal holding over 90% by revenue.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cencora wins or loses a major pharmacy or health-system distribution contract, or if the three distributors' pricing or margin terms shift, then McKesson's U.S. pharmaceutical distribution volumes and margins face a similar, opposite-direction effect within 1-2 quarters of contract transition.",
+      "source": "McKesson Corp Form 10-K for fiscal year ended 2026-03-31, filed 2026-05-08 (accession 0000927653-26-000069), https://www.sec.gov/Archives/edgar/data/0000927653/000092765326000069/mck-20260331.htm. Market share context: Morningstar, Drug Distribution Industry Trends, https://www.morningstar.com/stocks/drug-distribution-industry-trends-2025",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:54:24"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "McKesson Corporation (MCK) and Cardinal Health, Inc. (CAH) compete directly in US pharmaceutical distribution and wholesaling, and in medical-surgical products and provider services. McKesson's FY2026 10-K names Cardinal Health and Cencora as competitors.",
+      "revenue_exposure": "unknown (neither company discloses revenue by competitor; McKesson's FY2026 revenue was about $403.4B)",
+      "strength": "strong",
+      "hypothesis": "If Cardinal Health wins or loses a major pharma distribution or GPO contract, such as a large health-system, retail or specialty account, then McKesson's volume and pricing in that channel move the opposite way within 1-3 quarters.",
+      "source": "McKesson FY2026 Annual Report / Form 10-K (filed 2026-05-08, accession 0000927653-26-000069, CIK 927653 = McKesson), https://s24.q4cdn.com/128197368/files/doc_financials/2026/ar/2026-Annual-Report.pdf. The exact quoted sentence was not checked in the filing text. A third-party tracker reports the 10-K names Cencora and Cardinal Health as primary distribution competitors.",
+      "confidence": "high",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:54:28"
     }
   ],
   "customer_concentration_note": "In FY2026 (ended March 31, 2026), McKesson's top 10 customers (including GPOs) accounted for ~73% of consolidated revenues (~$403.43B total) and ~43% of trade accounts receivable. CVS Health alone represented ~24% of consolidated revenues and ~21% of trade accounts receivable, while the next two largest unnamed customers accounted for 11% and 10% of consolidated revenues. On the supply side, the top 10 suppliers represented ~71% of total purchases, with the largest single supplier at 11%.",

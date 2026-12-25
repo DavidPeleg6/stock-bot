@@ -1,0 +1,195 @@
+{
+  "ticker": "NDAQ",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Nasdaq relies on AWS cloud infrastructure, AWS Outposts/Local Zones, and Amazon Bedrock to host its core market infrastructure migration and deliver Nasdaq Calypso as a fully managed cloud service.",
+      "revenue_exposure": "unknown (below 10% threshold; AWS is a multi-year strategic cloud vendor)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a prolonged regional outage or architectural delay in its Local Zones/Outposts serving U.S. financial markets, then Nasdaq's cloud-hosted matching, clearing, and Calypso SaaS operations will face service disruption or delayed customer migrations within 1-2 quarters.",
+      "source": "Nasdaq Press Release & Form 10-K (FY2025, filed Feb 12, 2026) / Nasdaq-AWS Partnership Expansion (Sep 2025), https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Equinix provides the NY11/NY11-4 colocation data center in Carteret, New Jersey, housing Nasdaq's primary U.S. equities and options matching engines and hybrid AWS edge hardware.",
+      "revenue_exposure": "unknown (below 10% of EQIX revenue per EQIX 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Equinix experiences power capacity constraints or physical infrastructure outages at its NY11 Carteret campus, then Nasdaq's U.S. equities and options matching engine latency and uptime will be adversely impacted immediately.",
+      "source": "Nasdaq / Equinix NY11 Carteret Technical & Regulatory Filings (2025-2026), https://www.nasdaqtrader.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Nasdaq runs its Nasdaq Boardvantage governance platform on Microsoft Azure, integrating Azure OpenAI Service and Azure AI Foundry for automated boardroom document summarization and workflow analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft materially increases Azure OpenAI API pricing or experiences an Azure compliance outage, then Nasdaq's Corporate Platforms SaaS gross margins or Boardvantage enterprise renewals will compress within 2-4 quarters.",
+      "source": "Microsoft Customer Story & Nasdaq Boardvantage AI Announcement (2025-2026), https://www.microsoft.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IVZ",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Invesco licenses the Nasdaq-100 Index for its flagship Invesco QQQ Trust (converted to an open-end ETF in Dec 2025) and QQQ Innovation Suite, anchoring Nasdaq's $640B Nasdaq-100 ETP AUM base.",
+      "revenue_exposure": "unknown (Index segment generated $232M in Q4 2025; no single customer >=10% of NDAQ revenue)",
+      "strength": "critical",
+      "hypothesis": "If Invesco QQQ experiences sustained net outflows exceeding 15% of AUM due to tech-sector drawdowns or fee competition, then Nasdaq's Index licensing revenue growth will decelerate by at least 300-500 bps within 1-2 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K (filed Feb 12, 2026) & Invesco QQQ Open-End Conversion Filing (Dec 20, 2025), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "BlackRock licenses Nasdaq indices for its >$41B iShares Nasdaq-100 ETF suite (including the July 2026 launch of IQQ) and uses Nasdaq eVestment institutional asset-manager analytics.",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If BlackRock accelerates product launches and net inflows into its iShares Nasdaq-100 ETF suite, then Nasdaq's Index AUM-linked licensing fees will increase sequentially within 1-2 quarters.",
+      "source": "BlackRock iShares Nasdaq 100 ETF (IQQ) Launch Coverage (Jul 2026) & Nasdaq FY2025 10-K, https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Citigroup deploys Nasdaq Verafin anti-financial crime and fraud detection solutions alongside Nasdaq's enterprise regulatory and capital markets software stack.",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Citigroup expands enterprise anti-fraud and regulatory compliance automation spending, then Nasdaq's Financial Technology ARR growth will accelerate within 2-3 quarters.",
+      "source": "Nasdaq Verafin & Citigroup Collaboration Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "JPMorgan Chase is a major Tier-1 institutional participant across Nasdaq's Market Services execution/data venues and G-SIB target base for AxiomSL regulatory reporting (~90% G-SIB penetration), having also co-led Adenza bridge financing.",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan increases equity/options market-making volumes or expands AxiomSL regulatory reporting modules for Basel III/IV, then Nasdaq's Market Services and Financial Technology revenues will rise within 1-2 quarters.",
+      "source": "Nasdaq Financial Technology & Adenza Financing Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Goldman Sachs consumes Nasdaq Market Services trading/market data and AxiomSL/Calypso institutional financial technology, and served as a lead financing bank for Nasdaq's Adenza acquisition.",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs's institutional equities and derivatives trading activity contracts sharply, then Nasdaq's U.S. Market Services transaction and market data revenue will soften within 1 quarter.",
+      "source": "Nasdaq FY2025 Form 10-K & Adenza Financing Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Morgan Stanley utilizes Nasdaq's U.S. equities/options execution, proprietary market data feeds, and G-SIB regulatory/post-trade software infrastructure (AxiomSL/Calypso).",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Morgan Stanley shifts U.S. equities order flow away from lit exchanges toward off-exchange/ATS venues, then Nasdaq's U.S. cash equities market share and transaction revenue will decline within 1-2 quarters.",
+      "source": "Nasdaq Financial Technology & Market Services Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Bank of America interfaces with Nasdaq across Market Services execution/data and G-SIB regulatory/AI governance workflows tied to Nasdaq AxiomSL and Calypso.",
+      "revenue_exposure": "unknown (below 10% of NDAQ revenue per FY2025 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America expands deployment of agentic AI compliance and regulatory reporting tools across its global banking units, then Nasdaq's Financial Technology upsell bookings will increase within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K & FIA Expo Industry Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intercontinental Exchange competes directly with Nasdaq in U.S. cash equities (NYSE), U.S. equity options, market data, and capital markets technology infrastructure.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If ICE captures incremental U.S. cash equities listings or options market share via NYSE fee incentives or Polymarket-linked institutional data products, then Nasdaq's Market Services net capture and listing share will face pressure within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K (Item 1A Risk Factors, filed Feb 12, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CME",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CME Group competes with Nasdaq across global derivatives, equity index products, market data, and global exchange brand positioning.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If CME Group expands equity index derivatives liquidity or lowers clearing fees for Nasdaq-100 futures relative to Nasdaq's index options ecosystem, then Nasdaq's index-linked derivatives volume growth will slow within 1-2 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K & Brand Finance / Market Share Reports (2025-2026), https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CBOE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cboe Global Markets competes directly with Nasdaq in U.S. and European cash equities, options trading, and extended/overnight trading hours.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Cboe accelerates institutional adoption of its Global Trading Hours (GTH) overnight session and 0DTE index options, then Nasdaq's U.S. options market share and 23-hour trading rollout traction will face competitive headwinds within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K & Cboe 2025-2026 Market Share Disclosures, https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "MSCI is explicitly named in Nasdaq's Form 10-K as a primary competitor in global equity index licensing, benchmarks, and institutional investment analytics.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If MSCI wins major institutional ETP or pension benchmark mandates away from Nasdaq-branded indices, then Nasdaq's Investment Intelligence Index revenue growth will decelerate within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K (filed Feb 12, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "S&P Global competes head-to-head with Nasdaq in index licensing (via S&P Dow Jones Indices) and institutional financial data and market intelligence.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If S&P Dow Jones Indices expands exclusive ETP licensing agreements with major asset managers, then Nasdaq's share of global ETP AUM inflows will compress within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K (filed Feb 12, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNSTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "London Stock Exchange Group (LSEG) competes with Nasdaq in European cash equities, equity derivatives/clearing, and global financial data and workflow analytics.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If LSEG bundles Refinitiv data and LCH post-trade clearing discounts for European banks, then Nasdaq's Nordic equities market share and European Financial Technology ARR expansion will slow within 2-4 quarters.",
+      "source": "Nasdaq FY2025 Form 10-K & European Exchange Competitive Disclosures (2025-2026), https://www.nasdaq.com",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Nasdaq, Inc.'s FY2025 Form 10-K (filed February 12, 2026), no single customer accounted for 10.0% or more of Nasdaq's consolidated revenues in 2025 or 2024. However, Nasdaq's Index franchise ($882B total ETP AUM as of Dec 31, 2025) has meaningful product concentration in the Nasdaq-100 Index ($640B AUM, ~73% of total ETP AUM), anchored by Invesco QQQ and BlackRock iShares suites.",
+  "key_risks": [
+    "Operational and vendor concentration risk in cloud infrastructure (AWS) and primary colocation data centers (Equinix NY11 Carteret) supporting matching engines and managed FinTech SaaS platforms.",
+    "Intense competition across Market Services (ICE, Cboe, CME), Index licensing (MSCI, S&P Global, FTSE Russell/LSEG), and enterprise Financial Technology.",
+    "Macroeconomic sensitivity and equity/options trading volume cyclicality impacting transaction revenues and AUM-linked index licensing fees.",
+    "Cybersecurity threats, system outages, and evolving global regulatory mandates across U.S. (SEC) and European jurisdictions.",
+    "Execution and cross-sell risk in scaling Adenza (Calypso, AxiomSL) and Verafin Agentic AI products into Tier-1 G-SIB banks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:47:34",
+    "seconds": 53
+  }
+}

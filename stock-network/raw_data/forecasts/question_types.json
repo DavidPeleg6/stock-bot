@@ -11,20 +11,20 @@
       "why": "Isolates company-specific share shifts, pricing power and bottleneck position from the chain-wide move (est. base rate ~50%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 591,
+        "n": 594,
         "months_tested": 4,
-        "coverage": 0.984,
-        "base_rate": 0.463,
-        "brier_model": 0.274,
-        "brier_base": 0.2507,
+        "coverage": 0.989,
+        "base_rate": 0.465,
+        "brier_model": 0.2646,
+        "brier_base": 0.2511,
         "gain_ci90": [
-          -0.03129,
-          -0.01557
+          -0.01982,
+          -0.00632
         ],
-        "skill": -0.0929,
+        "skill": -0.0538,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:01"
+      "tested_at": "2026-12-24T05:41:46"
     },
     "sharp_lag_vs_links": {
       "name": "sharp_lag_vs_links",
@@ -36,20 +36,20 @@
       "why": "Customer loss, design-outs, inventory gluts or supply disruption often hit one node while its neighbors hold up (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 591,
+        "n": 594,
         "months_tested": 4,
-        "coverage": 0.984,
-        "base_rate": 0.19,
-        "brier_model": 0.1343,
-        "brier_base": 0.1301,
+        "coverage": 0.989,
+        "base_rate": 0.189,
+        "brier_model": 0.1368,
+        "brier_base": 0.1303,
         "gain_ci90": [
-          -0.0102,
-          0.00165
+          -0.01168,
+          -0.00116
         ],
-        "skill": -0.0323,
+        "skill": -0.0499,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:02"
+      "tested_at": "2026-12-24T05:41:46"
     },
     "deep_intramonth_drawdown": {
       "name": "deep_intramonth_drawdown",
@@ -64,17 +64,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.157,
-        "brier_model": 0.1373,
-        "brier_base": 0.126,
+        "base_rate": 0.153,
+        "brier_model": 0.1038,
+        "brier_base": 0.1027,
         "gain_ci90": [
-          -0.0164,
-          -0.00608
+          -0.00537,
+          0.00361
         ],
-        "skill": -0.0897,
+        "skill": -0.0107,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:02"
+      "tested_at": "2026-12-24T05:41:46"
     },
     "orderly_month": {
       "name": "orderly_month",
@@ -89,17 +89,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.473,
-        "brier_model": 0.278,
-        "brier_base": 0.2538,
+        "base_rate": 0.471,
+        "brier_model": 0.2778,
+        "brier_base": 0.2547,
         "gain_ci90": [
-          -0.03456,
-          -0.01398
+          -0.03323,
+          -0.01365
         ],
-        "skill": -0.0954,
+        "skill": -0.0907,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:02"
+      "tested_at": "2026-12-24T05:41:47"
     },
     "volatility_flare": {
       "name": "volatility_flare",
@@ -114,17 +114,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.219,
-        "brier_model": 0.1626,
-        "brier_base": 0.1597,
+        "base_rate": 0.233,
+        "brier_model": 0.171,
+        "brier_base": 0.1657,
         "gain_ci90": [
-          -0.00766,
-          0.00212
+          -0.01114,
+          0.00066
         ],
-        "skill": -0.0182,
+        "skill": -0.032,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:02"
+      "tested_at": "2026-12-24T05:41:47"
     },
     "volatility_calms": {
       "name": "volatility_calms",
@@ -139,17 +139,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.261,
-        "brier_model": 0.2463,
-        "brier_base": 0.2454,
+        "base_rate": 0.265,
+        "brier_model": 0.2426,
+        "brier_base": 0.2461,
         "gain_ci90": [
-          -0.00936,
-          0.00957
+          -0.00608,
+          0.01288
         ],
-        "skill": -0.0037,
+        "skill": 0.0142,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:03"
+      "tested_at": "2026-12-24T05:41:47"
     },
     "consensus_target_cut": {
       "name": "consensus_target_cut",
@@ -161,20 +161,20 @@
       "why": "Weak signals from customers and suppliers often precede analyst cuts; assumes pt_change is fractional (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 426,
+        "n": 442,
         "months_tested": 4,
-        "coverage": 0.712,
-        "base_rate": 0.234,
-        "brier_model": 0.1594,
-        "brier_base": 0.1781,
+        "coverage": 0.741,
+        "base_rate": 0.252,
+        "brier_model": 0.1721,
+        "brier_base": 0.1876,
         "gain_ci90": [
-          0.0063,
-          0.03094
+          0.0028,
+          0.02757
         ],
-        "skill": 0.105,
+        "skill": 0.0826,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:03"
+      "tested_at": "2026-12-24T05:41:48"
     },
     "consensus_target_jump": {
       "name": "consensus_target_jump",
@@ -186,20 +186,20 @@
       "why": "Capex announcements and strong guidance from linked customers can foreshadow large upgrades, a stricter event than any upward revision (est. ~20%).",
       "proposed_at": "2026-12-10T02:18:26",
       "test": {
-        "n": 426,
+        "n": 442,
         "months_tested": 4,
-        "coverage": 0.712,
-        "base_rate": 0.199,
-        "brier_model": 0.133,
-        "brier_base": 0.1353,
+        "coverage": 0.741,
+        "base_rate": 0.192,
+        "brier_model": 0.1341,
+        "brier_base": 0.142,
         "gain_ci90": [
-          -0.00597,
-          0.01103
+          -0.00016,
+          0.01636
         ],
-        "skill": 0.017,
+        "skill": 0.0556,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:03"
+      "tested_at": "2026-12-24T05:41:48"
     },
     "top_quartile_month": {
       "name": "top_quartile_month",
@@ -215,16 +215,16 @@
         "months_tested": 4,
         "coverage": 1.0,
         "base_rate": 0.253,
-        "brier_model": 0.2092,
+        "brier_model": 0.2114,
         "brier_base": 0.1892,
         "gain_ci90": [
-          -0.02715,
-          -0.01268
+          -0.03058,
+          -0.01453
         ],
-        "skill": -0.1057,
+        "skill": -0.1173,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:04"
+      "tested_at": "2026-12-24T05:41:48"
     },
     "bottom_quartile_month": {
       "name": "bottom_quartile_month",
@@ -240,16 +240,16 @@
         "months_tested": 4,
         "coverage": 1.0,
         "base_rate": 0.247,
-        "brier_model": 0.1939,
+        "brier_model": 0.2003,
         "brier_base": 0.1858,
         "gain_ci90": [
-          -0.01592,
-          -0.00059
+          -0.02076,
+          -0.00798
         ],
-        "skill": -0.0436,
+        "skill": -0.078,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:04"
+      "tested_at": "2026-12-24T05:41:48"
     },
     "above_median_rank": {
       "name": "above_median_rank",
@@ -265,16 +265,16 @@
         "months_tested": 4,
         "coverage": 1.0,
         "base_rate": 0.5,
-        "brier_model": 0.2821,
+        "brier_model": 0.2746,
         "brier_base": 0.25,
         "gain_ci90": [
-          -0.04183,
-          -0.02285
+          -0.03342,
+          -0.0155
         ],
-        "skill": -0.1284,
+        "skill": -0.0984,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:04"
+      "tested_at": "2026-12-24T05:41:49"
     },
     "outperform_spy_by_margin": {
       "name": "outperform_spy_by_margin",
@@ -289,17 +289,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.301,
-        "brier_model": 0.2221,
-        "brier_base": 0.2033,
+        "base_rate": 0.294,
+        "brier_model": 0.2179,
+        "brier_base": 0.2014,
         "gain_ci90": [
-          -0.02528,
-          -0.01194
+          -0.02341,
+          -0.00902
         ],
-        "skill": -0.0925,
+        "skill": -0.0819,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:04"
+      "tested_at": "2026-12-24T05:41:49"
     },
     "underperform_spy_by_margin": {
       "name": "underperform_spy_by_margin",
@@ -314,17 +314,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.323,
-        "brier_model": 0.2463,
-        "brier_base": 0.2184,
+        "base_rate": 0.326,
+        "brier_model": 0.2361,
+        "brier_base": 0.2169,
         "gain_ci90": [
-          -0.03627,
-          -0.0192
+          -0.0275,
+          -0.01081
         ],
-        "skill": -0.1277,
+        "skill": -0.0885,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:05"
+      "tested_at": "2026-12-24T05:41:49"
     },
     "big_move_up_sigma": {
       "name": "big_move_up_sigma",
@@ -339,17 +339,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.204,
-        "brier_model": 0.1418,
-        "brier_base": 0.1351,
+        "base_rate": 0.197,
+        "brier_model": 0.1401,
+        "brier_base": 0.1329,
         "gain_ci90": [
-          -0.01153,
-          -0.00134
+          -0.01188,
+          -0.00258
         ],
-        "skill": -0.0496,
+        "skill": -0.0542,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:05"
+      "tested_at": "2026-12-24T05:41:49"
     },
     "significant_loss_sigma": {
       "name": "significant_loss_sigma",
@@ -364,17 +364,17 @@
         "n": 600,
         "months_tested": 4,
         "coverage": 1.0,
-        "base_rate": 0.161,
-        "brier_model": 0.1439,
-        "brier_base": 0.1319,
+        "base_rate": 0.157,
+        "brier_model": 0.1263,
+        "brier_base": 0.1237,
         "gain_ci90": [
-          -0.01663,
-          -0.00674
+          -0.00719,
+          0.00191
         ],
-        "skill": -0.091,
+        "skill": -0.021,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:05"
+      "tested_at": "2026-12-24T05:41:50"
     },
     "lead_linked_peers_by_margin": {
       "name": "lead_linked_peers_by_margin",
@@ -386,21 +386,221 @@
       "why": "A stricter version of the tested beat_linked_peers question; the margin filters out noise and favors company-specific catalysts.",
       "proposed_at": "2026-12-22T20:11:20",
       "test": {
-        "n": 591,
+        "n": 594,
         "months_tested": 4,
-        "coverage": 0.984,
-        "base_rate": 0.285,
-        "brier_model": 0.217,
-        "brier_base": 0.206,
+        "coverage": 0.989,
+        "base_rate": 0.283,
+        "brier_model": 0.2133,
+        "brier_base": 0.203,
         "gain_ci90": [
-          -0.01743,
-          -0.00517
+          -0.01587,
+          -0.00452
         ],
-        "skill": -0.0534,
+        "skill": -0.0507,
         "status": "weak"
       },
-      "tested_at": "2026-12-22T20:12:06"
+      "tested_at": "2026-12-24T05:41:50"
+    },
+    "positive_month_modest_gain": {
+      "name": "positive_month_modest_gain",
+      "text": "Will {T} post a monthly return above +1% over the window?",
+      "metric": "ret",
+      "op": ">",
+      "threshold": 0.01,
+      "units": "abs",
+      "why": "Low absolute hurdle differs from sigma and zero-return classes; news and guidance can tilt the odds of a modest gain.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.454,
+        "brier_model": 0.2687,
+        "brier_base": 0.247,
+        "gain_ci90": [
+          -0.02934,
+          -0.01405
+        ],
+        "skill": -0.0879,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:50"
+    },
+    "loses_more_than_3pct": {
+      "name": "loses_more_than_3pct",
+      "text": "Will {T} fall more than 3% over the window?",
+      "metric": "ret",
+      "op": "<",
+      "threshold": -0.03,
+      "units": "abs",
+      "why": "Raw-percent loss threshold, a milder tail than the 1-sigma loss; negative supplier or customer news should help.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.421,
+        "brier_model": 0.268,
+        "brier_base": 0.2469,
+        "gain_ci90": [
+          -0.03028,
+          -0.0122
+        ],
+        "skill": -0.0855,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:51"
+    },
+    "gain_over_5pct": {
+      "name": "gain_over_5pct",
+      "text": "Will {T} rise more than 5% over the window?",
+      "metric": "ret",
+      "op": ">",
+      "threshold": 0.05,
+      "units": "abs",
+      "why": "Absolute-return upside hurdle that supply-chain demand signals and guidance may help predict.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.341,
+        "brier_model": 0.2395,
+        "brier_base": 0.215,
+        "gain_ci90": [
+          -0.0332,
+          -0.01532
+        ],
+        "skill": -0.114,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:51"
+    },
+    "beat_spy_by_2pct": {
+      "name": "beat_spy_by_2pct",
+      "text": "Will {T} outperform SPY by more than 2% over the window?",
+      "metric": "rel_spy",
+      "op": ">",
+      "threshold": 0.02,
+      "units": "abs",
+      "why": "Absolute margin over the market, unlike the sigma-based and zero-margin SPY tests.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.404,
+        "brier_model": 0.2748,
+        "brier_base": 0.2424,
+        "gain_ci90": [
+          -0.0411,
+          -0.02341
+        ],
+        "skill": -0.1337,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:51"
+    },
+    "lag_spy_by_2pct": {
+      "name": "lag_spy_by_2pct",
+      "text": "Will {T} underperform SPY by more than 2% over the window?",
+      "metric": "rel_spy",
+      "op": "<",
+      "threshold": -0.02,
+      "units": "abs",
+      "why": "Absolute underperformance margin where negative stock-specific news should give an edge.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.461,
+        "brier_model": 0.2761,
+        "brier_base": 0.2495,
+        "gain_ci90": [
+          -0.03566,
+          -0.0182
+        ],
+        "skill": -0.1066,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:51"
+    },
+    "mild_drawdown_under_5pct": {
+      "name": "mild_drawdown_under_5pct",
+      "text": "Will {T} suffer a peak-to-trough drawdown worse than -5% inside the window?",
+      "metric": "max_dd",
+      "op": "<",
+      "threshold": -0.05,
+      "units": "abs",
+      "why": "Raw-percent drawdown threshold, probably near a 40-60% base rate, where event risk should matter.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 600,
+        "months_tested": 4,
+        "coverage": 1.0,
+        "base_rate": 0.857,
+        "brier_model": 0.1277,
+        "brier_base": 0.1387,
+        "gain_ci90": [
+          0.00147,
+          0.02053
+        ],
+        "skill": 0.0793,
+        "status": "promising"
+      },
+      "tested_at": "2026-12-24T05:41:52"
+    },
+    "lead_links_by_2pct": {
+      "name": "lead_links_by_2pct",
+      "text": "Will {T} beat the mean return of its graph-linked companies by more than 2% over the window?",
+      "metric": "rel_links",
+      "op": ">",
+      "threshold": 0.02,
+      "units": "abs",
+      "why": "Absolute lead over linked peers; company-specific catalysts should separate it from its supply chain.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 594,
+        "months_tested": 4,
+        "coverage": 0.989,
+        "base_rate": 0.386,
+        "brier_model": 0.2554,
+        "brier_base": 0.2402,
+        "gain_ci90": [
+          -0.02225,
+          -0.0073
+        ],
+        "skill": -0.0633,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:52"
+    },
+    "target_raised_any": {
+      "name": "target_raised_any",
+      "text": "Will the analyst consensus price target for {T} rise by more than 1% over the window?",
+      "metric": "pt_change",
+      "op": ">",
+      "threshold": 0.01,
+      "units": "abs",
+      "why": "Lower bar than the tested 5% jump, so the base rate is higher and guidance or news momentum should predict revisions.",
+      "proposed_at": "2026-12-24T05:41:02",
+      "test": {
+        "n": 442,
+        "months_tested": 4,
+        "coverage": 0.741,
+        "base_rate": 0.373,
+        "brier_model": 0.219,
+        "brier_base": 0.2336,
+        "gain_ci90": [
+          0.00101,
+          0.02765
+        ],
+        "skill": 0.0625,
+        "status": "weak"
+      },
+      "tested_at": "2026-12-24T05:41:52"
     }
   },
-  "updated_at": "2026-12-22T20:12:06"
+  "updated_at": "2026-12-24T05:41:52"
 }

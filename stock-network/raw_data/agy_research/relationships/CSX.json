@@ -1,0 +1,217 @@
+{
+  "ticker": "CSX",
+  "as_of": "2026-12-24",
+  "relationships": [
+    {
+      "counterparty": "NSC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary eastern U.S. Class I railroad competitor across overlapping freight corridors, while also co-owning Conrail Inc. (58% NSC / 42% CSX economic interest) to operate Shared Assets Areas in NJ and Philadelphia.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If the Surface Transportation Board approves the proposed $85B Union Pacific-Norfolk Southern merger in 2027, then CSX will lose eastern merchandise and intermodal market share to single-line transcontinental routing within 12-24 months of closing.",
+      "source": "CSX FY2025 Form 10-K (filed 2026-02-12) & STB/UP-NS Merger Filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Western Class I railroad historically interchanging freight with CSX at Mississippi River gateways, now an emerging direct transcontinental rival following its July 2025 agreement to acquire Norfolk Southern for $85B.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If UNP and NSC close their proposed transcontinental merger, then UNP will divert western-to-eastern interchange traffic away from CSX onto Norfolk Southern tracks within 4 quarters of integration.",
+      "source": "CSX FY2025 Form 10-K (filed 2026-02-12) & CSX STB Merger Opposition Filing (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BRK-B",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Through Berkshire Hathaway subsidiary BNSF Railway, operates a strategic coast-to-coast intermodal alliance with CSX (launched Aug 2025, expanded Nov 2025, and upgraded to a 100-hour LA-to-South Kearny express train in Oct 2026) to counter the proposed UNP-NSC merger.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BNSF and CSX sustain sub-100-hour transcontinental transit reliability on their Los Angeles-to-New Jersey corridor through 2027, then CSX intermodal volume will grow faster than eastern rail peers as shippers convert highway freight to rail within 2-4 quarters.",
+      "source": "Trains.com / FreightWaves / Eno Transportation (Aug 2025 - Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WAB",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Primary locomotive and rail-tech supplier under a $670M agreement announced Feb 2026 for 100 new Evolution Series locomotives, 50 DC-to-AC Dash 9 modernizations, and Trip Optimizer digital fuel-management systems.",
+      "revenue_exposure": "~1.5%-3% of WAB annual revenue (est. from $670M multi-year deal starting 2026 vs $11.17B WAB FY2025 revenue, Wabtec FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Wabtec experiences Erie plant production delays or component bottlenecks on CSX's 150-unit order in 2026-2027, then CSX locomotive availability and fuel-efficiency gains will lag guidance within 1-2 quarters.",
+      "source": "Wabtec & CSX Joint Press Release (Feb 2026) & Wabtec FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Core enterprise cloud, data governance, and AI infrastructure provider powering CSX's migration off legacy VMware/on-prem systems onto Azure, Microsoft Fabric, Microsoft Purview, and Copilot Studio ('Chessie for ShipCSX').",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CSX's Microsoft Fabric and Azure AI deployment reduces manual reporting and improves predictive maintenance across its 28 data domains, then CSX operating ratio will improve by 50-100 bps over 4-6 quarters excluding fuel and severance items.",
+      "source": "Microsoft Customer Story & Infosys/CSX Announcement (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INFY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Lead IT systems integrator that completed CSX's data modernization program in Feb 2026 using Infosys Topaz alongside Microsoft Fabric/Purview, consolidating 50,000 legacy reports into 1,200 analytics insights.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Infosys expands follow-on AI and predictive maintenance work for CSX post-Feb 2026 go-live, then CSX technology rationalization costs will normalize while self-service analytics adoption rises within 2-4 quarters.",
+      "source": "Infosys Press Release via PR Newswire (Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major e-commerce and retail intermodal customer utilizing CSX eastern rail corridors and the Oct 2026 BNSF-CSX 100-hour Los Angeles-to-South Kearny express intermodal service for fulfillment line-haul.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; Intermodal segment is $2.1B or 15% of CSX revenue)",
+      "strength": "strong",
+      "hypothesis": "If Amazon shifts additional domestic retail line-haul from over-the-road trucking to the BNSF-CSX 100-hour express corridor during peak shipping seasons, then CSX domestic intermodal volumes will grow mid-single digits year-over-year within 2 quarters.",
+      "source": "Trains.com & Logistics Navigators (2025 - Oct 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JBHT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked list): major domestic intermodal marketing company increasingly routing eastern freight onto CSX via the BNSF-CSX coast-to-coast alliance alongside its legacy Norfolk Southern network.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If J.B. Hunt diversifies more eastern intermodal container volume away from Norfolk Southern toward the BNSF-CSX alliance amid UNP-NSC merger uncertainty, then CSX intermodal revenue per unit and load count will outperform eastern peers within 2-3 quarters.",
+      "source": "FreightWaves & Trains.com (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Canadian Pacific Kansas City (CPKC), which operates a direct Class I interchange with CSX at Myrtlewood, AL via the Meridian & Bigbee corridor linking Mexico, Texas, and the U.S. Southeast.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If cross-border automotive and industrial shipments between Mexico and the U.S. Southeast scale on the Myrtlewood interchange corridor, then CSX merchandise and intermodal cross-border carloads will rise within 2-4 quarters.",
+      "source": "STB Decision & CPKC/CSX Corridor Announcements (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CNI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Expansion candidate (outside tracked list): Canadian National Railway, which signed a late-2025 MOU with CSX to launch a joint steel-wheel intermodal service from Canadian West Coast gateways via Memphis to Nashville, TN.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If the CN-CSX Memphis-to-Nashville intermodal corridor captures Asia-to-Southeast container traffic from trucking, then CSX international intermodal volumes will increase within 2-4 quarters of full ramp.",
+      "source": "CN Press Release (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major automotive OEM shipping finished vehicles via CSX multi-tier autorack fleet and auto parts across eastern North American assembly plants and distribution hubs.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; Merchandise segment is $8.8B or 62% of CSX revenue)",
+      "strength": "strong",
+      "hypothesis": "If North American light-vehicle production or Ford's eastern U.S. assembly plant output falls by >5% due to tariff or EV-transition adjustments, then CSX automotive carload volumes will decline within 1-2 quarters.",
+      "source": "CSX FY2025 Form 10-K & Industry Logistics Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major automotive OEM relying on CSX autorack and merchandise rail networks to distribute finished vehicles and components from assembly facilities to eastern U.S. markets.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If General Motors curtails ICE/truck production or shifts cross-border USMCA sourcing in response to tariff changes, then CSX automotive revenue will face sequential volume headwinds within 1-2 quarters.",
+      "source": "CSX FY2025 Form 10-K & Industry Logistics Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "UPS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Global parcel and logistics leader utilizing CSX intermodal rail for cost-efficient deferred/ground line-haul across the eastern U.S., while also competing with rail on surface freight.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If UPS shifts more ground parcel line-haul back from rail intermodal to its own truck fleet when diesel prices and spot truck rates are depressed, then CSX parcel-linked intermodal yields will soften within 1-2 quarters.",
+      "source": "Freight/Intermodal Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FDX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major parcel and freight integrator interfacing with CSX intermodal corridors for eastern U.S. container line-haul while competing in broader surface freight transport.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If FedEx Ground network consolidation increases reliance on third-party rail intermodal line-haul over highways, then CSX domestic intermodal volumes will benefit within 2-3 quarters.",
+      "source": "Freight/Intermodal Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major chemical shipper on CSX's network, recognized with CSX's 32nd Annual Chemical Safety Excellence Award in Aug 2026 for safely shipping >=600 hazardous materials carloads in 2025.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "strong",
+      "hypothesis": "If Dow reduces Gulf Coast-to-East Coast petrochemical and plastics production volumes amid weak industrial demand, then CSX high-margin chemical carloads will decline within 1-2 quarters.",
+      "source": "CSX 32nd Annual Chemical Safety Excellence Awards Release (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major fertilizer and nitrogen producer shipping >=600 hazardous materials carloads annually on CSX, honored in Aug 2026 for 2025 Chemical Safety Excellence.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If U.S. agricultural planting acreage or nitrogen fertilizer demand contracts sharply in spring 2027, then CSX fertilizer and agricultural carload volumes will fall within 1-2 quarters.",
+      "source": "CSX 32nd Annual Chemical Safety Excellence Awards Release (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CVX",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major integrated energy and chemical shipper moving >=600 hazardous materials carloads on CSX in 2025, recognized in CSX's Aug 2026 Chemical Safety Excellence Awards.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If Chevron adjusts U.S. downstream refining or chemical throughput, then CSX petroleum and chemical carload volumes on eastern corridors will fluctuate correspondingly within 1-2 quarters.",
+      "source": "CSX 32nd Annual Chemical Safety Excellence Awards Release (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XOM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Integrated energy and petrochemical producer utilizing CSX's specialized chemical and TRANSFLO terminal network for industrial and hazardous materials freight.",
+      "revenue_exposure": "<10% of CSX revenue (FY2025 10-K; exact share undisclosed)",
+      "strength": "moderate",
+      "hypothesis": "If ExxonMobil expands U.S. Gulf/East Coast chemical shipments onto rail due to truck driver shortages or pipeline constraints, then CSX chemical segment revenue per carload will rise within 2 quarters.",
+      "source": "CSX Chemical Safety & TRANSFLO Customer Disclosures (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per CSX Corporation's FY2025 Form 10-K (total revenue $14.09B, down 3% YoY), no single customer accounts for 10% or more of consolidated operating revenues. Revenue is diversified across Merchandise ($8.8B, 62% of revenue / 41% of volume), Intermodal ($2.1B, 15% of revenue / 48% of volume), Coal, and Trucking (Quality Carriers), though CSX faces cyclical industry-level concentration in automotive, chemicals, construction/minerals, and export coal.",
+  "key_risks": [
+    "Regulatory and competitive disruption from the proposed $85B Union Pacific (UNP) - Norfolk Southern (NSC) transcontinental merger, which CSX formally opposed before the STB in late 2026.",
+    "Supplier concentration in specialized rail equipment (locomotives, freight cars, rail, and ties), creating exposure to manufacturing bottlenecks, trade tariffs, or labor disruptions at key vendors such as Wabtec (WAB).",
+    "Macroeconomic and commodity cyclicality in export coal benchmark rates, automotive production, housing/construction, and industrial chemicals, alongside lower fuel surcharge recovery when diesel prices fall.",
+    "Federal common carrier mandate requiring CSX to transport hazardous materials regardless of risk or liability exposure.",
+    "Competitive pricing and service pressure from deregulated trucking carriers when spot truck rates and diesel prices are low."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-24T07:45:40",
+    "seconds": 59
+  }
+}

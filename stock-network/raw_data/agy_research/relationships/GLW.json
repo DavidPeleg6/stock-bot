@@ -243,6 +243,19 @@
       "hypothesis": "If T cuts spending on customer agreement by 10%+, then GLW related revenue declines within 2 quarters.",
       "source": "grafa.com, https://grafa.com/en/news/united-states/corning-q3-2026-earnings-ai-optical-communications-growth",
       "confidence": "medium"
+    },
+    {
+      "counterparty": "APH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Corning's FY2025 10-K lists Amphenol among its principal competitors in optical connectivity. Amphenol's $10.5B purchase of CommScope's connectivity business strengthened its fiber-optic connectivity position for AI data centers, so the two now compete more directly.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amphenol wins a large hyperscaler fiber-connectivity award or deploys CommScope-derived high-density fiber products, then Corning's Optical Communications segment may face pricing pressure or share loss in data-center connectivity within 2-4 quarters.",
+      "source": "Corning Inc. Form 10-K, filed 2026-02-12 (accession 0000024741-26-000124), via https://fortune.com/company-assets/820/quartr/annual-report-10-k-5ec3b-2026-02-12-09-57-42.pdf. Competitor wording was relayed by a search summary and a third-party aggregator (https://www.stratrix.com/companies/corning/competitors). I did not read the filing text directly. News on Amphenol's CommScope deal: https://www.nasdaq.com/articles/corning-expands-ai-data-center-portfolio-will-it-drive-growth",
+      "confidence": "medium",
+      "origin": "boost filings 10-K diff, verified by Claude Sonnet",
+      "verified_at": "2026-12-24T14:54:09"
     }
   ],
   "customer_concentration_note": "In its FY2025 Form 10-K (total GAAP net sales $15.63B; core sales $16.41B), Corning discloses segment-level rather than consolidated customer concentration: 2 combined end customers accounted for 28% of Optical Communications ($6.27B segment), 3 accounted for 59% of Display Technologies ($3.70B), 2 accounted for 43% of Specialty Materials ($2.21B), 3 accounted for 61% of Automotive, and 2 accounted for 45% of Life Sciences. In 2026, Display and Specialty Materials were combined into Glass Innovations while multi-year AI fiber deals with Meta ($6B), Amazon, NVIDIA, AT&T (>$3B), Verizon, and Apple ($2.5B) further anchored concentration.",
