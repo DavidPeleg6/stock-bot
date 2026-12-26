@@ -169,6 +169,23 @@
       "deliver": "local",
       "model": null,
       "provider": null
+    },
+    {
+      "id": "8124c21078a0",
+      "name": "Stocky end-of-week Claude blitz start (one-off, Tue 29 Dec 03:00)",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 29 12 *",
+        "display": "0 3 29 12 *"
+      },
+      "enabled": true,
+      "script": "stocky_blitz_start.py",
+      "no_agent": true,
+      "prompt": "",
+      "skills": [],
+      "deliver": "origin",
+      "model": null,
+      "provider": null
     }
   ]
 }
