@@ -138,7 +138,12 @@ if stale_plan:
 if asof:
     try:
         d0 = dt.date.fromisoformat(str(asof)[:10])
-        missed = sum(1 for i in range(1, (today - d0).days) if (d0 + dt.timedelta(days=i)).weekday() < 5)
+        # NYSE full-day closures (Claude 2026-12-26): do not count market holidays as missed days
+        _nyse_closed = {"2026-01-01","2026-01-19","2026-02-16","2026-04-03","2026-05-25","2026-06-19","2026-07-03",
+                        "2026-09-07","2026-11-26","2026-12-25","2027-01-01","2027-01-18","2027-02-15","2027-03-26",
+                        "2027-05-31","2027-06-18","2027-07-05","2027-09-06","2027-11-25","2027-12-24"}
+        missed = sum(1 for i in range(1, (today - d0).days)
+                     if (d0 + dt.timedelta(days=i)).weekday() < 5 and (d0 + dt.timedelta(days=i)).isoformat() not in _nyse_closed)
         if missed >= 1:
             notes.append(f"Price marks are from the {asof} close and {missed} newer trading day{'s' if missed != 1 else ''} "
                          f"{'have' if missed != 1 else 'has'} no marks. Stocky's tracking job may be stalled or the PC was off.")

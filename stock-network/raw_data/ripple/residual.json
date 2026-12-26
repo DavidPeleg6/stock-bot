@@ -13,28 +13,35 @@
       ]
     },
     "LRCX": {
-      "residual": 0.189799,
-      "n": 5,
+      "residual": 0.190089,
+      "n": 7,
       "events": [
         "AMAT",
+        "KLAC",
+        "MKSI",
         "MU",
         "UCTT"
       ]
     },
     "AMAT": {
-      "residual": 0.348215,
-      "n": 5,
+      "residual": 0.349222,
+      "n": 8,
       "events": [
+        "KLAC",
         "LRCX",
+        "MKSI",
         "MU",
+        "ONTO",
         "UCTT"
       ]
     },
     "KLAC": {
-      "residual": 0.130499,
-      "n": 2,
+      "residual": 0.130721,
+      "n": 4,
       "events": [
-        "MU"
+        "MKSI",
+        "MU",
+        "ONTO"
       ]
     },
     "RMBS": {
@@ -144,12 +151,13 @@
       ]
     },
     "FN": {
-      "residual": 0.008771,
-      "n": 5,
+      "residual": 0.008897,
+      "n": 6,
       "events": [
         "CIEN",
         "COHR",
-        "CSCO"
+        "CSCO",
+        "VIAV"
       ]
     },
     "CDW": {
@@ -199,18 +207,20 @@
       ]
     },
     "KEYS": {
-      "residual": 0.009727,
-      "n": 2,
+      "residual": 0.00993,
+      "n": 3,
       "events": [
         "AVGO",
-        "SNPS"
+        "SNPS",
+        "VIAV"
       ]
     },
     "CHKP": {
-      "residual": -0.036918,
-      "n": 2,
+      "residual": -0.036414,
+      "n": 3,
       "events": [
-        "FTNT"
+        "FTNT",
+        "RPD"
       ]
     },
     "EXTR": {
@@ -228,8 +238,8 @@
       ]
     },
     "MSFT": {
-      "residual": 0.002286,
-      "n": 4,
+      "residual": 0.002382,
+      "n": 5,
       "events": [
         "IREN",
         "NBIS",
@@ -269,11 +279,13 @@
       ]
     },
     "AMKR": {
-      "residual": 0.048893,
-      "n": 2,
+      "residual": 0.04901,
+      "n": 4,
       "events": [
         "AMD",
-        "AVGO"
+        "AVGO",
+        "MKSI",
+        "ONTO"
       ]
     },
     "DOCN": {
@@ -284,22 +296,26 @@
       ]
     },
     "TSM": {
-      "residual": -0.037099,
-      "n": 5,
+      "residual": -0.036989,
+      "n": 7,
       "events": [
         "AMD",
         "AVGO",
+        "MKSI",
+        "ONTO",
         "ORCL",
         "TSEM"
       ]
     },
     "MU": {
-      "residual": 0.1743,
-      "n": 9,
+      "residual": 0.174596,
+      "n": 11,
       "events": [
         "AMD",
         "HPE",
         "LNVGY",
+        "MKSI",
+        "ONTO",
         "P",
         "PENG",
         "SIMO",
@@ -308,11 +324,12 @@
       ]
     },
     "CRWV": {
-      "residual": -0.656868,
-      "n": 6,
+      "residual": -0.654465,
+      "n": 8,
       "events": [
         "APLD",
         "DELL",
+        "GLXY",
         "IREN",
         "NBIS",
         "ORCL",
@@ -329,8 +346,8 @@
       ]
     },
     "NVDA": {
-      "residual": -0.077379,
-      "n": 10,
+      "residual": -0.077274,
+      "n": 11,
       "events": [
         "CRWV",
         "DELL",
@@ -355,11 +372,12 @@
       ]
     },
     "ONTO": {
-      "residual": 0.07066,
-      "n": 3,
+      "residual": 0.070672,
+      "n": 4,
       "events": [
         "AMAT",
         "AMKR",
+        "MKSI",
         "MU"
       ]
     },
@@ -372,11 +390,12 @@
       ]
     },
     "ASX": {
-      "residual": 0.135793,
-      "n": 3,
+      "residual": 0.136045,
+      "n": 4,
       "events": [
         "AMKR",
-        "AVGO"
+        "AVGO",
+        "ONTO"
       ]
     },
     "CRDO": {
@@ -468,9 +487,10 @@
     },
     "VIAV": {
       "residual": 0.020235,
-      "n": 2,
+      "n": 3,
       "events": [
         "CIEN",
+        "KEYS",
         "LUMN"
       ]
     },
@@ -482,19 +502,21 @@
       ]
     },
     "UCTT": {
-      "residual": 0.0,
-      "n": 2,
-      "events": [
-        "AMAT",
-        "LRCX"
-      ]
-    },
-    "ICHR": {
-      "residual": -0.093214,
+      "residual": 8e-06,
       "n": 3,
       "events": [
         "AMAT",
         "LRCX",
+        "MKSI"
+      ]
+    },
+    "ICHR": {
+      "residual": -0.093164,
+      "n": 4,
+      "events": [
+        "AMAT",
+        "LRCX",
+        "MKSI",
         "UCTT"
       ]
     },
@@ -508,17 +530,19 @@
     },
     "TSEM": {
       "residual": 0.016821,
-      "n": 1,
-      "events": [
-        "COHR"
-      ]
-    },
-    "CIEN": {
-      "residual": -0.010879,
       "n": 2,
       "events": [
         "COHR",
-        "LUMN"
+        "KEYS"
+      ]
+    },
+    "CIEN": {
+      "residual": -0.010739,
+      "n": 3,
+      "events": [
+        "COHR",
+        "LUMN",
+        "VIAV"
       ]
     },
     "AEIS": {
@@ -607,17 +631,19 @@
       ]
     },
     "APLD": {
-      "residual": -0.08206,
-      "n": 2,
+      "residual": -0.081998,
+      "n": 3,
       "events": [
-        "CRWV"
+        "CRWV",
+        "IREN"
       ]
     },
     "CORZ": {
-      "residual": -0.030322,
-      "n": 2,
+      "residual": -0.030262,
+      "n": 3,
       "events": [
-        "CRWV"
+        "CRWV",
+        "IREN"
       ]
     },
     "NBIS": {
@@ -637,10 +663,11 @@
       ]
     },
     "MS": {
-      "residual": 0.009545,
-      "n": 1,
+      "residual": 0.009815,
+      "n": 2,
       "events": [
-        "CRWV"
+        "CRWV",
+        "MSTR"
       ]
     },
     "IBM": {
@@ -713,9 +740,10 @@
     },
     "AMD": {
       "residual": 0.05945,
-      "n": 2,
+      "n": 3,
       "events": [
         "INTC",
+        "KEYS",
         "ORCL"
       ]
     },
@@ -792,15 +820,15 @@
       ]
     },
     "QLYS": {
-      "residual": 0.038233,
-      "n": 1,
+      "residual": 0.03984,
+      "n": 2,
       "events": [
         "RPD"
       ]
     },
     "TENB": {
-      "residual": 0.0,
-      "n": 1,
+      "residual": 0.00189,
+      "n": 2,
       "events": [
         "RPD"
       ]
@@ -907,11 +935,12 @@
       ]
     },
     "NTSK": {
-      "residual": -0.006204,
-      "n": 2,
+      "residual": -0.005364,
+      "n": 3,
       "events": [
         "AKAM",
-        "CRWD"
+        "CRWD",
+        "RPD"
       ]
     },
     "LEA": {
@@ -964,10 +993,12 @@
       ]
     },
     "GLXY": {
-      "residual": -0.096353,
-      "n": 1,
+      "residual": -0.096233,
+      "n": 3,
       "events": [
-        "CRWV"
+        "CRWV",
+        "IREN",
+        "MSTR"
       ]
     },
     "WOLF": {
@@ -1024,6 +1055,171 @@
       "n": 1,
       "events": [
         "VRT"
+      ]
+    },
+    "COIN": {
+      "residual": 0.00054,
+      "n": 1,
+      "events": [
+        "MSTR"
+      ]
+    },
+    "BLK": {
+      "residual": 0.0001,
+      "n": 1,
+      "events": [
+        "MSTR"
+      ]
+    },
+    "TD": {
+      "residual": 0.000198,
+      "n": 1,
+      "events": [
+        "MSTR"
+      ]
+    },
+    "BCS": {
+      "residual": 0.000158,
+      "n": 1,
+      "events": [
+        "MSTR"
+      ]
+    },
+    "LUMN": {
+      "residual": 5.6e-05,
+      "n": 1,
+      "events": [
+        "VIAV"
+      ]
+    },
+    "NTCT": {
+      "residual": 0.000105,
+      "n": 1,
+      "events": [
+        "VIAV"
+      ]
+    },
+    "BHE": {
+      "residual": 3.1e-05,
+      "n": 1,
+      "events": [
+        "MKSI"
+      ]
+    },
+    "SANM": {
+      "residual": 2.3e-05,
+      "n": 1,
+      "events": [
+        "MKSI"
+      ]
+    },
+    "ASML": {
+      "residual": 0.000255,
+      "n": 2,
+      "events": [
+        "KLAC",
+        "MKSI"
+      ]
+    },
+    "BESIY": {
+      "residual": 8.4e-05,
+      "n": 1,
+      "events": [
+        "MKSI"
+      ]
+    },
+    "MKSI": {
+      "residual": 0.000535,
+      "n": 2,
+      "events": [
+        "KLAC",
+        "ONTO"
+      ]
+    },
+    "VECO": {
+      "residual": 0.000198,
+      "n": 1,
+      "events": [
+        "ONTO"
+      ]
+    },
+    "ENTG": {
+      "residual": 0.00035,
+      "n": 2,
+      "events": [
+        "KLAC",
+        "ONTO"
+      ]
+    },
+    "NVMI": {
+      "residual": 0.0001,
+      "n": 1,
+      "events": [
+        "ONTO"
+      ]
+    },
+    "CAMT": {
+      "residual": 0.000172,
+      "n": 2,
+      "events": [
+        "KLAC",
+        "ONTO"
+      ]
+    },
+    "CRCL": {
+      "residual": 0.00055,
+      "n": 1,
+      "events": [
+        "GLXY"
+      ]
+    },
+    "MSTR": {
+      "residual": 0.001339,
+      "n": 1,
+      "events": [
+        "GLXY"
+      ]
+    },
+    "GSAT": {
+      "residual": 0.00171,
+      "n": 1,
+      "events": [
+        "ASTS"
+      ]
+    },
+    "IRDM": {
+      "residual": 0.0009,
+      "n": 1,
+      "events": [
+        "ASTS"
+      ]
+    },
+    "RKLB": {
+      "residual": -0.000269,
+      "n": 1,
+      "events": [
+        "ASTS"
+      ]
+    },
+    "SBGSY": {
+      "residual": -2.7e-05,
+      "n": 1,
+      "events": [
+        "ASTS"
+      ]
+    },
+    "AVT": {
+      "residual": 0.0,
+      "n": 1,
+      "events": [
+        "KEYS"
+      ]
+    },
+    "SMTC": {
+      "residual": 0.0,
+      "n": 1,
+      "events": [
+        "KEYS"
       ]
     }
   }
