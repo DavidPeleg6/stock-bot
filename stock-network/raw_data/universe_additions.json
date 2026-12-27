@@ -552,7 +552,6 @@
     "MSTR",
     "BR",
     "SSNC",
-    "IRDM",
     "OUST",
     "AMTM",
     "JBHT",
@@ -1450,6 +1449,17 @@
           "DIS",
           "SIRI"
         ]
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "source": "Stocky retirement",
+      "tickers": [],
+      "removed": [
+        "IRDM"
+      ],
+      "removed_reason": {
+        "IRDM": "Acquired by Rocket Lab Corporation; merger completed 2026-12-17, last trading day 2026-12-16, Nasdaq trading suspension effective 2026-12-18, Form 25 delist / Form 15 deregister requested. Sources: Nasdaq Equity Corporate Actions Alert ECA2026-941 (2026-12-16, https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-941) and Iridium 8-K as reported by Nasdaq/Fintel (2026-12-17, https://www.nasdaq.com/articles/rocket-lab-completes-acquisition-iridium-communications-inc-2700-cash-and-04000-shares). Our raw_data/ohlcv/IRDM.csv last bar 2026-12-16 (close 48.46) matches the last trading date, so this is an acquisition/delisting, not a collector gap."
       }
     }
   ]
