@@ -1,0 +1,194 @@
+{
+  "ticker": "FICO",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "EFX",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Licenses FICO Score algorithms to Equifax for distribution to mortgage and consumer lenders, though Equifax also co-owns rival VantageScore and pushed back on FICO's 2025 Mortgage Direct License Program.",
+      "revenue_exposure": ">10% of FICO revenue (FY2026 10-K; part of 60% collective tri-bureau share)",
+      "strength": "critical",
+      "hypothesis": "If Equifax shifts 20% of its tri-merge mortgage credit pulls from Classic FICO to VantageScore 4.0, then FICO's B2B Scores revenue growth will decelerate by more than 400 bps within 4 quarters.",
+      "source": "FICO FY2026 Form 10-K (fiscal year ended Sep 30, 2026) & Equifax response to FICO Mortgage Direct License Program (Oct 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TRU",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Licenses FICO Score models to TransUnion (expansion candidate outside tracked list) for resale to financial institutions, while TransUnion also competes via VantageScore and TruValidate decisioning.",
+      "revenue_exposure": ">10% of FICO revenue (FY2026 10-K; part of 60% collective tri-bureau share)",
+      "strength": "critical",
+      "hypothesis": "If TransUnion expands direct lender adoption of its TruValidate decisioning and VantageScore 4.0 bundles, then FICO's Scores volume growth through TransUnion will slow by at least 300 bps within 4 quarters.",
+      "source": "FICO FY2026 Form 10-K (fiscal year ended Sep 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPGY",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Licenses FICO Score algorithms to Experian (expansion candidate outside tracked list) as one of FICO's three largest distributors, while Experian also competes via VantageScore and Experian Decision Analytics.",
+      "revenue_exposure": ">10% of FICO revenue (FY2026 10-K; part of 60% collective tri-bureau share)",
+      "strength": "critical",
+      "hypothesis": "If Experian loses mortgage reseller pass-through volume to FICO's Mortgage Direct License Program, then Experian's credit-scoring distribution margin will compress within 4 quarters.",
+      "source": "FICO FY2026 Form 10-K (fiscal year ended Sep 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Runs the core FICO Platform on AWS infrastructure and distributes FICO Decision Modeler via AWS Marketplace under an expanded May 2025 Strategic Collaboration Agreement.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional cloud outage or raises enterprise compute pricing, then FICO Software segment gross margins will decline by at least 50 bps within 2 quarters.",
+      "source": "FICO & AWS Strategic Collaboration Agreement announcement (May 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Licenses FICO Xpress Optimization Suite to Amazon for internal enterprise and Amazon Connect workforce/operations optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amazon expands Amazon Connect enterprise seats by 15% year-over-year, then FICO's optimization software bookings will increase within 3 quarters.",
+      "source": "FICO / AWS Strategic Collaboration Agreement coverage (May 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COF",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Provides credit scoring and enterprise decision-management analytics to Capital One, a prominent FICO World case-study customer.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Capital One integrates Discover's card portfolio onto FICO decisioning and scoring workflows, then FICO's Software annual recurring revenue from tier-1 U.S. card issuers will rise within 4 quarters.",
+      "source": "FICO World 2025 speaker/customer disclosures (May 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "software",
+      "what": "Supplies credit risk scoring and fraud/decisioning analytics to Citigroup across its consumer banking and card portfolios.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Citigroup accelerates cloud migration of legacy risk workflows onto FICO Platform, then FICO Software ARR growth will accelerate by 100+ bps within 4 quarters.",
+      "source": "FICO World 2025 executive participation disclosures (May 2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Provides FICO Scores and risk-scoring baselines used across JPMorgan Chase's consumer lending, mortgage, and credit card underwriting.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan Chase increases mortgage origination volume by 15% year-over-year, then FICO's B2B Scores transaction revenue will grow sequentially within 2 quarters.",
+      "source": "Industry lending & FHFA credit-score transition disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Provides FICO scoring models used by American Express for consumer and small-business credit underwriting and portfolio risk tracking.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If American Express tightens U.S. consumer card underwriting and cuts new account originations by 10%, then FICO's card-origination score volumes will dip within 2 quarters.",
+      "source": "Consumer credit risk ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Supplies FICO Scores used by Synchrony Financial for private-label credit card onboarding, credit-line management, and portfolio risk monitoring.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Synchrony Financial's new retail card account volume contracts by 10% year-over-year, then FICO's non-mortgage B2B Scores volume growth will slow within 2 quarters.",
+      "source": "Consumer credit risk ecosystem disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "RKT",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Supplies FICO Scores for Rocket Mortgage loan originations, though Rocket expanded qualification to also accept VantageScore 4.0 under FHFA modernization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rocket Mortgage shifts 25% of its conventional GSE loan submissions to VantageScore 4.0 alone, then FICO's mortgage-score unit volume from non-bank originators will decline within 3 quarters.",
+      "source": "HousingWire & FHFA VantageScore 4.0 adoption reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UWMC",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "Supplies FICO Scores to United Wholesale Mortgage (expansion candidate outside tracked list), which has also adopted VantageScore 4.0 for GSE-eligible loans.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UWM routes a majority of wholesale mortgage pulls through VantageScore 4.0 to avoid closed-loan FICO fees, then FICO's Mortgage Direct License uptake will undershoot expectations within 4 quarters.",
+      "source": "HousingWire & FICO Mortgage Direct License reporting (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PEGA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with FICO Platform in enterprise real-time decisioning, Next-Best-Action customer engagement, and automated fraud/dispute workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Pegasystems wins two or more top-10 global bank decisioning replacements from legacy FICO Blaze Advisor deployments, then FICO Software net retention will drop below 110% within 4 quarters.",
+      "source": "Enterprise decisioning competitive landscape & Gartner evaluations (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Uses ServiceNow's SaaS platform internally to modernize IT service delivery and external customer-facing self-service portals.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If FICO expands its AI-driven internal restructuring and consolidates IT workflows onto ServiceNow, then FICO's G&A operating expense ratio will decline within 4 quarters.",
+      "source": "ServiceNow customer case study for FICO (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Partners with IBM on IBM Z mainframe analytics and enterprise model risk management / AI governance deployments for large banks.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If large banks delay migrating core decisioning off IBM Z to public cloud, then FICO's on-premises software maintenance revenue will remain flat rather than converting to FICO Platform SaaS within 4 quarters.",
+      "source": "IBM Z & FICO enterprise architecture disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FISV",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates in banking and card-issuer ecosystems where Fiserv payment/core processing integrates alongside FICO fraud and decisioning tools.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Fiserv bundles competing native fraud/risk modules into its core banking renewals, then FICO's mid-market bank software attach rate will decline within 4 quarters.",
+      "source": "FICO World 2025 partner/participant disclosures (May 2025)",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "In FICO's FY2026 Form 10-K (fiscal year ended September 30, 2026), revenues from agreements with the three major consumer reporting agencies—Equifax (EFX), Experian (EXPGY), and TransUnion (TRU)—collectively accounted for 60% of FICO's total revenues (up from 51% in FY2025 and 45% in FY2024), with each bureau individually exceeding 10% of total revenue.",
+  "key_risks": [
+    "Extreme tri-bureau revenue concentration (60% of FY2026 revenue from EFX, EXPGY, and TRU) paired with channel conflict from FICO's October 2025 Mortgage Direct License Program.",
+    "Regulatory and competitive disruption in U.S. mortgages as FHFA and FHA enable VantageScore 4.0 (co-owned by EFX, EXPGY, and TRU) alongside FICO Score 10T, with major lenders like Rocket (RKT) and UWM (UWMC) already integrating VantageScore 4.0.",
+    "Ongoing antitrust class-action litigation involving FICO and the three major credit bureaus over FICO Score pricing and distribution practices.",
+    "Execution risk in migrating legacy on-premises Software customers onto the AWS-hosted FICO Platform amid competition from Pegasystems (PEGA), SAS, and bureau decisioning suites."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:48:30",
+    "seconds": 49
+  }
+}

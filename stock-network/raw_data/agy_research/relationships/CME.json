@@ -1,0 +1,250 @@
+{
+  "ticker": "CME",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "CME Group is migrating its core trading, clearing, and market data infrastructure to Google Cloud under a 10-year strategic partnership, including a dedicated ultra-low-latency Aurora Cloud Region and Google Cloud Universal Ledger (GCUL) tokenization pilots.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud's Aurora private cloud region experiences a deployment delay beyond mid-2027, then CME Group will delay its late-2027 live Globex market migration and incur extended dual-run data center costs through 2028.",
+      "source": "CME Group FY2025 Form 10-K (filed Feb 26, 2026) and CME Group press release (Oct 2026), https://www.sec.gov / https://www.cmegroup.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "CME Group licenses S&P 500 and Dow Jones equity index benchmarks from S&P Dow Jones Indices LLC (a JV in which CME holds a noncontrolling ~$1.4B stake) to list its flagship equity index futures and options.",
+      "revenue_exposure": "~1.3% of SPGI revenue ($193M in FY2025 per S&P Global Form 10-K)",
+      "strength": "critical",
+      "hypothesis": "If U.S. equity index futures volumes at CME Group fall by 15% year-over-year over two consecutive quarters, then S&P Dow Jones Indices' CME licensing revenue will decline by at least 10% over the same period.",
+      "source": "S&P Global FY2025 Form 10-K and CME Group FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KKR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "KKR acquired the 50/50 post-trade infrastructure joint venture OSTTRA from CME Group and S&P Global for a $3.1 billion enterprise value in a deal completed in October 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If KKR expands OSTTRA's post-trade connectivity and optimization services to competing interest-rate clearinghouses over the next 12 months, then CME Group's post-trade workflow stickiness with OTC swap dealers will weaken.",
+      "source": "S&P Global & CME Group OSTTRA sale completion announcement (Oct 10, 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "CME Group holds exclusive license agreements with Nasdaq through 2039 for key Nasdaq-100 equity index futures and options, while also listing CME common stock on the Nasdaq exchange and competing in equity derivatives.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq-100 futures average daily volume at CME increases by 20% in a quarter due to tech sector volatility, then Nasdaq's index licensing fee receipts from CME will rise proportionally in that quarter.",
+      "source": "CME Group FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intercontinental Exchange is CME Group's primary global derivatives competitor across energy, agricultural, and interest rate futures, multi-asset clearing, and market data.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ICE gains 500 bps of global crude oil or natural gas futures market share over two consecutive quarters, then CME Group's energy clearing and transaction fee revenue will underperform consensus by at least 3% over the following two quarters.",
+      "source": "CME Group FY2025 Form 10-K (Item 1 Business and Item 1A Risk Factors, filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Robinhood integrated CME Group futures across equity indices, crypto, FX, and commodities (gold, crude oil, natural gas) directly onto its retail mobile app starting in January 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Robinhood expands active retail futures traders by 50% over the next 12 months, then CME Group's micro-contract equity and commodity average daily volume will grow by at least 5% year-over-year.",
+      "source": "CME Group & Robinhood launch announcement (Jan 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "J.P. Morgan Securities LLC acts as a major CME Clearing firm member, clearing futures, options, and OTC derivatives for institutional clients and providing settlement banking services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If J.P. Morgan shifts 10% of its cleared U.S. Treasury and SOFR futures flow to competing venues such as FMX over two quarters, then CME Group's interest rate clearing fee market share will decline measurably within six months.",
+      "source": "CME Group Clearing Firm Member Directory & FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Goldman Sachs & Co. LLC is a major CME Clearing firm member and Goldman Sachs Bank USA serves as an approved letter-of-credit and settlement bank supporting CME collateral management.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs increases institutional client adoption of CME Securities Clearing for cash U.S. Treasury cross-margining in 2027, then CME's interest rate complex open interest will rise by at least 5% within 12 months.",
+      "source": "CME Group Clearing Firm Member & Approved Letter-of-Credit Bank Lists (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Morgan Stanley & Co. LLC is an active CME Clearing firm member executing and clearing multi-asset futures, options, and swaps on behalf of global institutional clients.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley's institutional prime brokerage derivatives balances contract by 15% during a market deleveraging event, then CME Group's clearing and transaction fee revenue from institutional flows will fall within one quarter.",
+      "source": "CME Group Clearing Firm Member Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Citigroup Global Markets Inc. operates as a major CME Clearing firm member while Citibank, N.A. serves as an approved settlement and letter-of-credit bank for CME Clearing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citigroup's futures commission merchant (FCM) client margin balances at CME grow by 10% year-over-year, then CME's collateral management and interest income on cash performance bonds will increase within two quarters.",
+      "source": "CME Group Clearing Firm Member & Approved Letter-of-Credit Bank Lists (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "BofA Securities, Inc. is an active CME Clearing firm member clearing futures, options, and OTC interest rate products for institutional clients.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BofA Securities routes a larger share of Treasury basis trades through CME Securities Clearing following the SEC Treasury clearing mandate, then CME's repo and Treasury clearing volumes will rise within two quarters.",
+      "source": "CME Group Clearing Firm Member Directory (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Charles Schwab distributes CME Group futures and options products to active retail traders through its thinkorswim trading platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Charles Schwab's active derivatives trader accounts decline by 10% year-over-year, then CME Group's retail-driven equity index and commodity micro-futures volume will slow within two quarters.",
+      "source": "CME Group Broker Distribution Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "VIRT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Virtu Financial acts as a major electronic market maker and high-frequency liquidity provider across CME Group's futures, options, and commodities venues.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Virtu Financial reduces quoting capacity in CME Globex interest rate or commodity order books during an infrastructure migration, then bid-ask spreads and institutional execution volumes on CME will widen within one quarter.",
+      "source": "Virtu Financial filings & CME Group market-making ecosystem disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FDS",
+      "direction": "supplies_to",
+      "type": "licensing",
+      "what": "FactSet is a licensed CME Group market data distributor that ingests CME Market Data Platform feeds to deliver real-time and historical derivatives pricing on FactSet Workstations.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CME Group enforces stricter synthetic-feed and enterprise audit terms under its updated market data license agreements, then FactSet's pass-through exchange fee compliance costs and institutional client data fees will rise within 12 months.",
+      "source": "CME Group Market Data Distributor List & FactSet Exchange Agreement Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Equinix provides carrier-neutral colocation and interconnection hubs (such as NY4, LD4, and Chicago CH1-CH4) used by CME for multi-site connectivity, testing, and market participant routing into Aurora.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If CME Group completes its full migration of matching engines to Google Cloud's Aurora region by 2029, then demand for legacy third-party Equinix-to-Aurora cross-connect gateways will decline within 12 months of cutover.",
+      "source": "CME Group Connectivity & Colocation Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coinbase operates regulated U.S. and international crypto derivatives and perpetual futures platforms that compete for institutional and retail digital asset derivatives volume as CME scales toward 24/7 crypto futures trading.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase captures over 20% of U.S. regulated Bitcoin and Ether futures open interest over the next 12 months, then CME Group's crypto futures volume growth will decelerate below 15% year-over-year.",
+      "source": "CME Group crypto futures announcements & Coinbase product filings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CBOE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Cboe Global Markets is a direct competitor in U.S. equity index options, volatility derivatives (VIX), and global multi-asset trading venues.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cboe's proprietary S&P 500 index options and VIX derivatives capture incremental hedging flow away from CME's E-mini S&P 500 options over two quarters, then CME's equity options market share will decline within six months.",
+      "source": "CME Group FY2025 Form 10-K (filed Feb 26, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LSEGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "London Stock Exchange Group (LSEG) competes directly via LCH's swap clearing and cross-margining partnership with FMX, while also licensing FTSE Russell equity indices exclusively to CME through 2037.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If LCH's cross-margining arrangement with FMX attracts 15% of U.S. SOFR and Treasury futures open interest over the next 12 months, then CME Group's interest rate clearing fee growth will turn negative within four quarters.",
+      "source": "CME Group FY2025 Form 10-K (filed Feb 26, 2026) and FMX/LCH industry reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BGC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "BGC Group operates the FMX Futures Exchange and U.S. Treasury cash platform, mounting a direct institutional challenge to CME's dominance in SOFR and U.S. Treasury futures.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BGC's FMX Futures Exchange achieves 10% market share in U.S. Treasury futures within 12 months, then CME Group will cut clearing fees or expand fee rebates in its interest rate complex within two quarters.",
+      "source": "BGC Group FY2025 results & industry coverage of CME vs. FMX (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLUT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Flutter Entertainment's FanDuel partnered with CME Group in a 49%/51% joint venture (FanDuel Predicts, launched Dec 2025) to distribute CME-cleared financial and economic event contracts to retail users.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If FanDuel Predicts scales active retail users by 50% in 2027 after routing sports contracts to Crypto.com, then CME Group's event-contract clearing revenues will become a material contributor within 12 months.",
+      "source": "CME Group & Flutter/FanDuel Predicts JV announcements (Aug-Dec 2025; mid-2026 update)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBKR",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Interactive Brokers is a premier global electronic broker providing full execution and clearing access to CME Group's futures and options suite for active individual and institutional traders.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Interactive Brokers' cleared futures contract volume grows by 20% year-over-year, then CME Group's electronic retail and active-trader clearing revenues will expand over the same period.",
+      "source": "CME Group Broker Directory & Interactive Brokers platform disclosures (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per CME Group's FY2025 Form 10-K (filed Feb 26, 2026), one unnamed clearing firm accounted for 12% of clearing and transaction fee revenue in 2025 (up from 10% in 2024 and under 10% in 2023). Clearing and transaction fees totaled $5.28B (~81% of CME's $6.52B total FY2025 revenue). Management notes that because clearing firm fees largely reflect trades executed on behalf of underlying customers, a clearing firm's withdrawal would likely result in customer activity transferring to another clearing firm rather than a permanent revenue loss.",
+  "key_risks": [
+    "Execution, latency, and third-party cybersecurity risks from the 10-year Google Cloud migration, including the Aurora private cloud region buildout targeted for client testing in mid-2027 and live migration starting late 2027.",
+    "Intensifying interest-rate derivatives competition from BGC Group's FMX Futures Exchange paired with LSEG/LCH swap cross-margining, threatening CME's core U.S. Treasury and SOFR futures franchise.",
+    "Dependency on exclusive third-party equity index licensing agreements (S&P Dow Jones Indices, Nasdaq through 2039, and FTSE Russell through 2037) to sustain equity index futures and options volumes.",
+    "Regulatory and operational complexity from the SEC's U.S. Treasury central clearing mandate (effective Dec 31, 2026) and the December 2026 launch of CME Securities Clearing Inc.",
+    "Macroeconomic sensitivity to prolonged periods of low interest-rate or equity-market volatility, which directly depresses clearing and transaction fee volumes."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:46:35",
+    "seconds": 70
+  }
+}

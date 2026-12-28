@@ -1,0 +1,261 @@
+{
+  "ticker": "ANT",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty_ticker": "AVGO",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies custom AI accelerator systems and TPU-based hardware infrastructure under massive multi-year non-cancelable equipment lease agreements.",
+      "revenue_exposure": "unknown (S-1 discloses ~$161.2B multi-year TPU hardware/lease commitment; annualized share of AVGO revenue not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If Broadcom experiences CoWoS packaging or custom TPU delivery delays exceeding one quarter, then Anthropic's planned 2027-2028 TPU cluster capacity expansion will slip by at least one quarter.",
+      "source": "Anthropic Form S-1/A (Oct-Nov 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Google Cloud infrastructure and up to 1 million TPUs (including 7th-gen TPUv7 Ironwood, >1 GW capacity) while also acting as equity investor, Vertex AI distributor, and Gemini competitor.",
+      "revenue_exposure": "unknown (S-1 discloses >=$121.3B multi-year take-or-pay Google Cloud/TPU commitment through early 2030s)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud prioritizes internal Gemini 4 workloads over third-party TPU allocations during a compute shortage, then Anthropic's training throughput and gross margins will compress within two quarters.",
+      "source": "Anthropic Form S-1/A (Oct-Nov 2026) & Anthropic TPU expansion announcement (2026), https://www.anthropic.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Serves as primary cloud training partner via AWS (Project Rainier, >1M Trainium2 chips), equity backer, and key enterprise distribution channel via Amazon Bedrock.",
+      "revenue_exposure": "unknown (S-1 discloses >=$110B non-cancelable AWS commitment through April 2036)",
+      "strength": "critical",
+      "hypothesis": "If AWS Bedrock enterprise Claude consumption slows below Anthropic's minimum take-or-pay schedule, then Anthropic will incur unutilized cloud commitment penalties within four quarters.",
+      "source": "Anthropic Form S-1/A (Oct-Nov 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Azure GPU compute capacity (including NVIDIA GB300 Blackwell Ultra) and distributes Claude via Microsoft Foundry under a strategic investment and cloud commitment pact.",
+      "revenue_exposure": "unknown (S-1 discloses $47.2B-$49.2B minimum Azure commitment through June 2033)",
+      "strength": "critical",
+      "hypothesis": "If enterprise adoption of Claude on Microsoft Foundry accelerates faster than OpenAI Azure workloads in FY2027, then Anthropic's Azure compute utilization will exceed its $30B-$49B commitment pace ahead of schedule.",
+      "source": "Microsoft-Anthropic Strategic Partnership (Nov 2025) & Anthropic Form S-1/A (Oct-Nov 2026), https://www.microsoft.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Blackwell and Vera Rubin GPU architectures (directly via neoclouds and through hyperscalers, ~42% of ANT's compute footprint) and committed up to $10B in strategic equity.",
+      "revenue_exposure": "unknown (GPUs represent ~42% of ANT's multi-GW compute footprint; direct vs. cloud-intermediated share of NVDA revenue not disclosed)",
+      "strength": "critical",
+      "hypothesis": "If NVIDIA Vera Rubin rack shipments are delayed by two quarters in 2027, then Anthropic's GPU-based frontier model training milestones on Azure and CoreWeave will be pushed back by at least one quarter.",
+      "source": "NVIDIA-Microsoft-Anthropic Partnership (Nov 2025) & Anthropic S-1/compute disclosures (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMD",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies Instinct MI355X GPUs today and committed to a 2 GW deployment of AMD Helios racks (MI450/MI455X GPUs with HBM4, EPYC Venice CPUs) starting H1 2027 alongside up to $5B in equity.",
+      "revenue_exposure": "unknown (2 GW MI450/Helios deployment begins H1 2027; future share of AMD Data Center revenue not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If AMD successfully delivers the first 1 GW of Helios MI455X racks in H1 2027 on schedule, then Anthropic's non-NVIDIA GPU share will rise materially by Q4 2027.",
+      "source": "AMD-Anthropic Strategic Partnership Press Release (July 22, 2026), https://www.amd.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRWV",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides dedicated NVIDIA GPU compute capacity across U.S. data centers under a multi-year, multi-billion-dollar infrastructure contract to train and serve Claude models.",
+      "revenue_exposure": "unknown (multi-billion-dollar multi-year contract; exact share of CRWV revenue not disclosed)",
+      "strength": "strong",
+      "hypothesis": "If CoreWeave faces debt-financing or power-delivery bottlenecks on its 2026-2027 U.S. data center builds, then Anthropic's near-term GPU inference capacity growth will slow within two quarters.",
+      "source": "CoreWeave-Anthropic Infrastructure Agreement Press Release (April 10, 2026), https://www.coreweave.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Embeds Claude models natively into Snowflake Cortex AI and Snowflake Intelligence across 12,600+ enterprise customers under a $200M multi-year partnership expansion.",
+      "revenue_exposure": "<10% of ANT revenue (S-1: no single customer >10% in 9M 2026; $200M multi-year joint deal)",
+      "strength": "strong",
+      "hypothesis": "If enterprise agentic AI query volume on Snowflake Cortex AI doubles in FY2027, then Anthropic's indirect enterprise API revenue through data-cloud channels will increase measurably within two quarters.",
+      "source": "Snowflake-Anthropic $200M Partnership Expansion (Dec 2025), https://www.snowflake.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Claude as a preferred foundational model for Salesforce Agentforce 360 and Slack, targeting regulated industries such as financial services and healthcare.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "strong",
+      "hypothesis": "If Salesforce Agentforce 360 enterprise seat adoption stalls in 2027, then Anthropic's enterprise workflow token growth in regulated verticals will decelerate within two quarters.",
+      "source": "Salesforce-Anthropic Strategic Partnership Expansion (Oct 2025), https://www.salesforce.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ACN",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Operates the Accenture Anthropic Business Group, training ~30,000 professionals on Claude and deploying Claude Code across tens of thousands of internal developers.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "strong",
+      "hypothesis": "If Accenture's 30,000 Claude-trained consultants convert enterprise pilots into production deployments at scale, then Anthropic's >$1M ARR enterprise customer cohort will expand significantly within three quarters.",
+      "source": "Accenture-Anthropic Partnership Announcement (Dec 2025), https://www.accenture.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CTSH",
+      "direction": "partners_with",
+      "type": "customer",
+      "what": "Serves as a Global Premier Partner in the Claude Partner Network, rolling out Claude to up to 350,000 employees and building a 25,000+ person Claude Frontier Capability Group.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "strong",
+      "hypothesis": "If Cognizant's Claude Frontier Capability Group wins major legacy-modernization contracts in financial services and life sciences in 2027, then Anthropic's enterprise coding and agentic revenue will grow faster than consumer subscriptions within two quarters.",
+      "source": "Cognizant-Anthropic Partnership & Capability Group Releases (2025-2026), https://www.cognizant.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NOW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adopted Claude as the default model for ServiceNow Build Agent and preferred model across the ServiceNow AI Platform, plus internal Claude Code deployment for 29,000+ employees.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "strong",
+      "hypothesis": "If ServiceNow shifts its default Build Agent model away from Claude due to pricing or latency, then Anthropic's IT-workflow API token volume will experience a measurable drop within one quarter.",
+      "source": "ServiceNow-Anthropic Partnership Announcement (Jan 2026), https://www.anthropic.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "INTU",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Entered a multi-year partnership embedding Claude Agent SDK into Intuit Enterprise Suite and integrating QuickBooks, TurboTax, Credit Karma, and Mailchimp into Claude.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If SMB adoption of Claude for Small Business with native QuickBooks connectors lags expectations in H1 2027, then Anthropic's SMB ARPU expansion will underperform consensus within two quarters.",
+      "source": "Intuit-Anthropic Multi-Year Partnership (Feb 2026), https://www.intuit.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Embedded Claude as a primary reasoning engine across the SAP Business AI Platform, powering 200+ specialized AI agents and 50+ domain-specific Joule assistants.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "strong",
+      "hypothesis": "If SAP ERP customers accelerate Joule agentic AI adoption in 2027, then Anthropic's European and global ERP-linked enterprise token consumption will increase within two quarters.",
+      "source": "SAP Sapphire Partnership Announcement (May 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Integrates Claude into Palantir FedStart on AWS and Google Cloud to deliver FedRAMP High and DoD Impact Level 5 compliant AI to U.S. defense and intelligence agencies.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If U.S. federal agencies expand FedRAMP High and DoD IL5 AI procurement in FY2027, then Anthropic's public-sector revenue via Palantir FedStart will grow within two quarters.",
+      "source": "Palantir-Anthropic FedStart Integration Disclosures (2025-2026), https://www.anthropic.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AAPL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Partnered with Anthropic on internal AI-powered coding workflows (Xcode with Claude Sonnet) and joined Anthropic's $100M Project Glasswing cybersecurity initiative in April 2026.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If Apple expands Claude integration beyond internal Xcode tooling into broader developer or enterprise workflows, then Anthropic's developer mindshare and API revenue will rise within two quarters.",
+      "source": "Project Glasswing Announcement (April 2026) & Apple-Anthropic Xcode Reporting (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "PANW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Partnered to embed Claude Mythos into Unit 42 Continuous Frontier AI Defense and enlisted Anthropic in its Frontier AI Critical Defense Program while using Claude via AWS internally.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise demand for automated zero-day remediation via Unit 42 grows in 2027, then Anthropic's specialized cybersecurity model licensing revenue will increase within two quarters.",
+      "source": "Palo Alto Networks Unit 42 & Frontier AI Critical Defense Releases (2026), https://www.paloaltonetworks.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CRWD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Participates in Project Glasswing, integrated Falcon into the Anthropic Claude Marketplace, and deployed Falcon Guardian AI Detection and Response natively inside Claude Cowork.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of Claude Cowork accelerates in 2027, then joint security attach rates with CrowdStrike Falcon Guardian will lift enterprise seat expansion within two quarters.",
+      "source": "CrowdStrike Falcon & Claude Marketplace Announcements (2026), https://www.crowdstrike.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SHOP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Uses Claude Sonnet to power Shopify Sidekick and co-developed Claude Commerce Agents blueprints and native MCP connectors for merchant storefront and inventory management.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "moderate",
+      "hypothesis": "If agentic commerce checkout volume via Claude Commerce Agents scales across Shopify merchants in 2027, then Anthropic's retail/e-commerce API volume will grow within two quarters.",
+      "source": "Shopify-Anthropic Claude Commerce Agents & Sidekick Disclosures (2025-2026), https://www.claude.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COIN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Adopted Claude security testing via Project Glasswing and launched official Coinbase MCP connectors in Anthropic's directory for market data and account queries.",
+      "revenue_exposure": "unknown (<10% of ANT revenue per S-1)",
+      "strength": "weak",
+      "hypothesis": "If crypto market activity and MCP-driven portfolio automation surge in 2027, then Coinbase-linked Claude API usage will rise modestly within one quarter.",
+      "source": "Coinbase MCP & Project Glasswing Disclosures (2026), https://www.coinbase.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly in frontier and enterprise AI via Meta's open-weight Llama model ecosystem, applying continuous pricing and performance pressure on proprietary APIs.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Meta releases a new open-weight Llama generation that matches Claude's coding and agentic benchmarks at significantly lower self-hosted cost, then Anthropic's API pricing power and gross margins will compress within two quarters.",
+      "source": "Anthropic Form S-1 Risk Factors & 2026 Frontier AI Competitive Reports, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "FIG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Faces direct competitive encroachment after Anthropic launched Claude Design (powered by Claude Opus 4.7) in April 2026 for natural-language UI mockups and app prototyping.",
+      "revenue_exposure": "N/A (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If enterprise product teams adopt Claude Design over standalone collaborative UI tools in 2027, then Anthropic's application-layer seat revenue will grow at the expense of Figma's net dollar retention within three quarters.",
+      "source": "Claude Design Launch & Market Reaction Reports (April 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Anthropic's Form S-1/A (Oct-Nov 2026), no single customer exceeded 10% of revenue in the first nine months of 2026, and the top five customers represented ~25% of revenue (diluting from early confidential-draft disclosures where two customers accounted for ~20% of H1 revenue). Customers outside the top five grew to ~79% of revenue by Q3 2026, though revenue remains heavily concentrated in the Claude model family and cloud marketplace/API consumption.",
+  "key_risks": [
+    "Massive non-cancelable compute and hardware lease commitments totaling ~$895B-$901B through 2045 (including ~$161.2B Broadcom, >=$121.3B Google Cloud, >=$110B AWS, and $47.2B-$49.2B Microsoft Azure) create severe fixed-cost risk if AI demand or pricing softens.",
+    "Hyperscaler 'frenemy' conflict: AWS, Google Cloud, and Microsoft act simultaneously as critical compute suppliers, equity investors, and marketplace distributors while marketing competing frontier AI models (Nova, Gemini, OpenAI/Copilot).",
+    "Rapidly narrowing performance gaps and open-weight model competition (e.g., Meta Llama) could commoditize frontier intelligence and compress API margins.",
+    "Neocloud and data-center execution bottlenecks, including power constraints and debt-financing delays (e.g., Nscale's West Virginia project pause), could delay contracted GPU capacity delivery.",
+    "Self-imposed Responsible Scaling Policy and Public Benefit Corporation (PBC) charter guardrails restrict certain defense and surveillance revenue opportunities, while the S-1 flags potentially uninsurable catastrophic AI liability risks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:47:48",
+    "seconds": 73
+  }
+}

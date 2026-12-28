@@ -1,0 +1,239 @@
+{
+  "ticker": "RDWR",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Global OEM agreement under which Cisco rebrands and sells Radware DDoS, WAF, Bot Management, and ADC solutions as part of Cisco Security and Cisco Enterprise Agreements.",
+      "revenue_exposure": "unknown (not separately quantified; no single customer/partner >10% of RDWR revenue per FY2025 Form 20-F)",
+      "strength": "strong",
+      "hypothesis": "If Cisco expands or decelerates security bundle attach rates within Cisco Enterprise Agreements, then Radware's OEM-driven ARR and product bookings will move directionally within 1-2 quarters.",
+      "source": "Radware Q1 2026 & Q3 2026 Earnings Calls; Cisco Security / Radware OEM Alliance Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CHKP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic technology and integration alliance combining Radware Alteon ADC and DefensePro DDoS mitigation with Check Point next-generation firewalls for SSL/TLS offload and threat defense.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Check Point enterprise firewall refresh cycles accelerate with encrypted traffic inspection requirements, then joint Radware ADC/DDoS attach deals will increase within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); Check Point Technology Partner Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ARW",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Authorized global IT and cybersecurity wholesale distributor for Radware cloud security, DDoS protection, and application delivery solutions across North America and EMEA.",
+      "revenue_exposure": "unknown (no single distributor >10% of RDWR revenue per FY2025 Form 20-F)",
+      "strength": "moderate",
+      "hypothesis": "If Arrow Electronics expands cybersecurity line-card allocations in North America or EMEA, then Radware's indirect channel bookings will rise within 1-2 quarters.",
+      "source": "Arrow ECS Radware Vendor Line Card (2025-2026); Radware Form 20-F (FY2025, filed March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNX",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Authorized distributor carrying Radware cybersecurity and application delivery solutions across commercial and public-sector (DLT) reseller channels.",
+      "revenue_exposure": "unknown (no single distributor >10% of RDWR revenue per FY2025 Form 20-F)",
+      "strength": "moderate",
+      "hypothesis": "If TD SYNNEX public-sector security bookings grow or contract, then Radware's North American government and enterprise channel revenue will reflect the shift within 2 quarters.",
+      "source": "TD SYNNEX / DLT Radware Vendor Line Card (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INGM",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Global IT distributor offering Radware enterprise security and cloud infrastructure solutions through regional and cloud distribution entities.",
+      "revenue_exposure": "unknown (no single distributor >10% of RDWR revenue per FY2025 Form 20-F)",
+      "strength": "weak",
+      "hypothesis": "If Ingram Micro experiences channel inventory destocking in enterprise networking security, then Radware's hardware appliance sell-in will soften within 1 quarter.",
+      "source": "Ingram Micro Cloud & Regional Partner Listings (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Colocation and interconnection provider hosting Radware's global cloud scrubbing centers, Cloud WAF, and DDoS PoPs across major IBX facilities and Equinix Fabric.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Radware's Cloud ARR grows above 20% YoY, then Radware's colocation bandwidth and PoP footprint spend with Equinix will expand within 2-4 quarters.",
+      "source": "Radware Cloud Security PoP & Equinix Fabric Integration Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DLR",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Data center colocation provider hosting Radware cloud scrubbing and security PoPs in regions such as Frankfurt and Toronto and listing Radware in its partner ecosystem.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Radware adds European or North American cloud scrubbing capacity to support Cloud ARR growth, then its data center footprint with Digital Realty will expand within 2-4 quarters.",
+      "source": "Digital Realty Partner Directory & Radware PoP Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloud ecosystem and marketplace partner enabling Radware Cloud WAF, DDoS, and multi-cloud application security deployments via Microsoft Azure Marketplace and Copilot-era architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise adoption of multi-cloud security via Azure Marketplace accelerates, then Radware's cloud security subscription attach rate on Azure will rise within 2 quarters.",
+      "source": "Microsoft Azure Marketplace & Radware Multi-Cloud Security Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cloud ecosystem partner supporting Radware Cloud WAF, API security, and application delivery integrations for Google Cloud workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Google Cloud enterprise workload migrations increase demand for third-party WAAP, then Radware's GCP-attached cloud ARR will grow within 2-4 quarters.",
+      "source": "Radware Multi-Cloud Technology Alliance Documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "INTC",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplier of server-grade multi-purpose CPUs used in Radware's DefensePro DDoS mitigation appliances and Alteon ADC hardware platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Intel experiences server CPU supply constraints or pricing increases, then Radware's hardware appliance lead times and gross margins will face pressure within 1-2 quarters.",
+      "source": "Radware DefensePro & Alteon Hardware Architecture Datasheets; Form 20-F Supply Chain Risk Factors (FY2025, filed March 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AVGO",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplier of high-performance network switching and packet-processing silicon used in Radware's Alteon ADC hardware appliances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Broadcom extends lead times or raises prices on enterprise switching ASICs, then Radware's Alteon hardware delivery timelines and COGS will be adversely impacted within 1-2 quarters.",
+      "source": "Radware Alteon Hardware Architecture Documentation; Form 20-F Supply Chain Risk Factors (FY2025, filed March 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "FFIV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Primary direct competitor across Application Delivery Controllers (ADCs), enterprise WAF, bot management, and distributed cloud WAAP/DDoS protection.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If F5 accelerates enterprise migrations from legacy BIG-IP hardware to F5 Distributed Cloud WAAP, then Radware's ADC and WAAP win rates will face heightened competitive pressure within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); 2025-2026 ADC Market Share Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AKAM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major cloud security and edge competitor contesting enterprise cloud DDoS scrubbing (Prolexic), WAAP, and bot management contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Akamai bundles aggressive cloud DDoS and API security pricing with its CDN/edge renewals, then Radware's Cloud ARR net-new bookings growth could decelerate within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Dominant edge-cloud competitor offering cloud DDoS mitigation, WAF, API protection, and zero-trust services that directly contest Radware's cloud security deals.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cloudflare expands enterprise penetration in application and API security, then Radware's standalone Cloud WAAP win rates will face margin and share headwinds within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Hyperscaler competitor whose native AWS WAF and AWS Shield services compete directly with Radware for cloud-native application and DDoS protection, alongside an AWS Marketplace integration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS enhances native AWS WAF and Shield capabilities at lower bundled cost, then Radware's cloud security attach rates on AWS-hosted workloads will compress within 2-4 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); AWS Marketplace Listings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTCT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct competitor in carrier-grade and enterprise network-layer DDoS mitigation (Arbor Networks) and packet visibility.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NetScout wins major telecom carrier DDoS refresh cycles, then Radware's carrier appliance and DefensePro bookings will face headwinds within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); 2025-2026 DDoS Market Analysis",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ATEN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Direct mid-to-high enterprise and service-provider competitor in hardware/software ADCs and AI-driven DDoS defense (A10 Defend).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If A10 Networks captures incremental hyperscale or AI cloud DDoS infrastructure contracts, then Radware's share of large service-provider DDoS deals will face pressure within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); 2025-2026 ADC & DDoS Market Reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "THLLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major enterprise WAAP, WAF, API security, and application-layer DDoS competitor through Thales Group's Imperva subsidiary.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Thales successfully cross-sells Imperva WAAP across its broader enterprise cybersecurity base, then Radware's enterprise WAF/API security win rates will tighten within 2 quarters.",
+      "source": "Radware Form 20-F (FY2025, filed March 2026); Gartner / Market Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FTNT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Enterprise network security competitor offering integrated FortiGate firewall, WAF, ADC, and anti-DDoS capabilities.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If enterprise buyers consolidate perimeter firewall, WAF, and DDoS onto Fortinet's Security Fabric, then Radware's standalone appliance attach opportunities will decline within 2-4 quarters.",
+      "source": "2025-2026 Enterprise Network Security & ADC Market Reports",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Large enterprise cybersecurity competitor competing for broader network and cloud security budgets against specialized Radware deployments.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Palo Alto Networks expands cloud-native application and API security bundling in large enterprise renewals, then Radware's enterprise security wallet share will face compression within 2-4 quarters.",
+      "source": "2025-2026 Enterprise Cybersecurity Competitive Landscape Reports",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Radware sells globally through a diversified indirect channel (distributors, VARs, OEMs, MSSPs, and telecom carriers) as well as directly to enterprises. Per Radware's Form 20-F (for FY2025, filed March 2026), no single customer or individual distributor accounts for more than 10% of total revenue.",
+  "key_risks": [
+    "Reliance on non-exclusive third-party distributors, VARs, and OEM partners (such as Cisco and Check Point) without minimum purchase commitments.",
+    "Dependency on single-source or limited-source contract manufacturers, specialized ASICs, and semiconductor components for DefensePro and Alteon hardware appliances.",
+    "Intense competition from larger, better-capitalized cloud-native, CDN, and enterprise security vendors (FFIV, NET, AKAM, AMZN, NTCT, ATEN, THLLY, PANW, FTNT).",
+    "Geopolitical and operational concentration in Israel, where Radware is headquartered and maintains core R&D and operations.",
+    "Execution risk in transitioning customers from on-premises hardware appliances to recurring Cloud ARR subscriptions while scaling global scrubbing center capacity."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:47:39",
+    "seconds": 66
+  }
+}

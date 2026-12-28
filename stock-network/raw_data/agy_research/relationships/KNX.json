@@ -1,0 +1,206 @@
+{
+  "ticker": "KNX",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "HD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "KNX provides dedicated and over-the-road truckload freight transportation to support The Home Depot's retail supply chain, earning Home Depot's 2025 Carrier of the Year award.",
+      "revenue_exposure": "unknown (<10% of KNX revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If The Home Depot increases North American store replenishment volumes by more than 5% year-over-year, then KNX's dedicated and truckload contract revenue will increase within 1 to 2 quarters.",
+      "source": "Knight Transportation press release (2025 Carrier of the Year, knighttrans.com, 2026); KNX FY2025 Form 10-K (filed 2026-02-19)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "KNX supplies asset-based truckload capacity for Target's retail distribution network and was named Target's 2025 Asset Carrier of the Year.",
+      "revenue_exposure": "unknown (<10% of KNX revenue per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Target shifts a greater share of domestic freight from spot brokerage to asset-based dedicated contracts during annual bid season, then KNX's revenue per loaded mile and tractor utilization will improve within 2 quarters.",
+      "source": "Knight Transportation press release (2025 Asset Carrier of the Year, knighttrans.com, mid-2026); KNX FY2025 Form 10-K (filed 2026-02-19)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "KNX hauls consumer packaged goods freight for Procter & Gamble across its North American network and has been named P&G Carrier of the Year three times in four years.",
+      "revenue_exposure": "~0.6% of KNX revenue (>$47M in 2024 freight vs. $7,469.7M FY2025 KNX revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Procter & Gamble experiences a 5% or greater volume contraction in North American shipments, then KNX's consumer staples truckload load count will decline within 1 quarter.",
+      "source": "Knight Transportation press release (knighttrans.com, 2025); KNX FY2025 Form 10-K (filed 2026-02-19)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Union Pacific serves as KNX's primary western Class I intermodal rail partner for domestic container linehaul, and KNX publicly endorsed UNP's proposed $85 billion merger with Norfolk Southern.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Union Pacific experiences severe western rail network congestion or service delays exceeding 10% on intermodal transit times, then KNX's intermodal segment load volumes and operating margin will deteriorate within 1 quarter.",
+      "source": "Knight-Swift press release (Sep 2025); Journal of Commerce (joc.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NSC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "KNX publicly endorsed the proposed $85 billion Union Pacific and Norfolk Southern transcontinental rail merger in September 2025 to eliminate mid-journey intermodal rail interchanges.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If regulators approve the Union Pacific and Norfolk Southern merger, then KNX's coast-to-coast intermodal transit times and container turns will improve within 4 quarters of integration.",
+      "source": "Knight-Swift press release (Sep 2025, knight-swift.com); Business Wire (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PCAR",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "KNX procures Class 8 tractors and powertrains from PACCAR's Kenworth division, including Kenworth T680 diesel units and T680E battery-electric trucks for Southern California port drayage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If PACCAR faces Class 8 chassis or powertrain production bottlenecks ahead of 2027 EPA emissions standards, then KNX's fleet replacement capital expenditure timing and tractor age profile will shift within 2 to 3 quarters.",
+      "source": "Kenworth press release (2025); Swift Transportation / Truckers News (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CMI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "KNX deploys Cummins heavy-duty engines across its fleet and tests Cummins X15N natural gas engines in Southern California to reduce greenhouse gas emissions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cummins X15N natural gas engine reliability or fuel-cost savings fall short of diesel parity in California fleets, then KNX will slow alternative-powertrain tractor orders within 2 to 4 quarters.",
+      "source": "MWS Magazine / FleetOwner (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TRMB",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "KNX uses Trimble's transportation and AI-powered fleet management tools, including automated vendor and repair invoice-scanning agents, to reduce administrative and maintenance processing hours.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Trimble's AI maintenance and workflow tools fail to integrate cleanly following Platform Science's acquisition of Trimble's telematics units, then KNX's back-office maintenance processing costs will increase within 2 quarters.",
+      "source": "FleetOwner (Trimble Insight Tech Conference coverage, 2025-2026); Platform Science press release",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JBHT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "J.B. Hunt competes directly with KNX across North American truckload, dedicated contract services, domestic intermodal, and freight brokerage.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If J.B. Hunt aggressively cuts intermodal or dedicated contract pricing by more than 3% during bid season, then KNX's intermodal and dedicated revenue per load will face downward pressure within 1 to 2 quarters.",
+      "source": "GetTransport / Trucking Dive industry analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNDR",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Schneider National competes directly with KNX in over-the-road dry van, dedicated truckload, intermodal (including its late-2026 shift to Norfolk Southern), and logistics brokerage.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Schneider National's transition of eastern intermodal volume to Norfolk Southern intensifies competition on UNP-NSC lanes, then KNX's eastern intermodal pricing growth will moderate within 2 quarters.",
+      "source": "Railway Supply (late 2026); GetTransport (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "FedEx Freight is the largest U.S. less-than-truckload carrier and competes with KNX's expanding national LTL network (AAA Cooper, Midwest Motor Express, and Dependable Highway Express).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FedEx Freight's separation from its parcel parent leads to more aggressive LTL pricing or service center expansion, then KNX's LTL shipment growth and margin expansion will slow within 2 to 4 quarters.",
+      "source": "Red Stag Fulfillment / Intek Logistics / Trucking Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UPS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "UPS competes with KNX in freight brokerage, third-party logistics, and dedicated supply chain transportation solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UPS expands its asset-light truckload brokerage volume by more than 10% year-over-year, then KNX's logistics segment gross margins will compress within 1 to 2 quarters.",
+      "source": "KNX Q2 2026 earnings call commentary; freight industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ODFL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Old Dominion Freight Line is a premier national LTL carrier (expansion candidate) competing directly with KNX as KNX scales its LTL terminal network and density.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Old Dominion uses its industry-leading operating ratio to hold LTL rate increases below inflation during a soft industrial cycle, then KNX's LTL yield growth will decelerate within 2 quarters.",
+      "source": "FreightWaves / TTNews / AxiaGrowth (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAIA",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Saia is a rapidly expanding national LTL carrier (expansion candidate) competing with KNX for industrial and retail LTL market share across newly opened terminals.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Saia opens additional terminals in overlapping regional corridors faster than freight demand grows, then KNX's LTL door-utilization and operating ratio improvement will stall within 2 to 3 quarters.",
+      "source": "FreightWaves / DataTruck (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XPO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "XPO is a major technology-driven North American LTL carrier (expansion candidate) competing with KNX's LTL segment on transit times, damage claims, and yield.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If XPO gains additional LTL share through superior on-time service metrics, then KNX's LTL revenue per hundredweight growth will lag peer averages within 2 quarters.",
+      "source": "The Loadstar / Red Stag Fulfillment (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WERN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Werner Enterprises is a top-tier truckload, refrigerated, and dedicated carrier (expansion candidate) competing with KNX for enterprise retail and CPG freight contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Werner Enterprises expands its dedicated tractor fleet by more than 5% in core retail lanes, then KNX's dedicated contract win rates will decline within 2 quarters.",
+      "source": "Intek Logistics / Trucking Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DTRUY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Daimler Truck Holding AG (expansion candidate, Freightliner brand) supplies KNX with heavy-duty tractors including battery-electric Freightliner eCascadia units for regional operations.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Daimler Truck North America experiences supply-chain delays on Freightliner Cascadia deliveries, then KNX's seated tractor count growth will slow within 1 to 2 quarters.",
+      "source": "Transport Topics / Daimler Truck North America releases (2024-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per KNX's FY2025 Form 10-K (filed February 19, 2026), no single customer accounted for 10% or more of total revenue ($7,469.7M in FY2025). However, top-tier concentration increased slightly year-over-year: top 5 customers accounted for 25.6% of total revenue (vs. 24.1% in 2024), top 10 customers accounted for 34.8% (vs. 33.6% in 2024), and top 25 customers accounted for 49.3% (vs. 47.2% in 2024).",
+  "key_risks": [
+    "Cost inflation and operating expense pressure: management highlighted ongoing difficulty keeping cost-per-mile growth contained (3.3% to 3.8% range) amid rising equipment, maintenance, and insurance/claim expenses.",
+    "Fuel price volatility: sharp swings in diesel prices pressure operating margins and test the effectiveness of fuel-surcharge recovery programs.",
+    "Driver sourcing and retention: recruiting and retaining qualified drivers to keep tractors seated remains a structural constraint, especially when launching new dedicated fleets.",
+    "Acquisition integration and LTL start-up costs: digesting U.S. Xpress and absorbing new LTL terminal openings create near-term margin drag and discrete expense risks (such as claim development spikes or regional tax/VAT issues).",
+    "Freight cycle and brokerage margin volatility: prolonged softness or rapid rate swings can compress asset-light logistics gross margins and delay return on fleet capital expenditures."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:46:27",
+    "seconds": 58
+  }
+}

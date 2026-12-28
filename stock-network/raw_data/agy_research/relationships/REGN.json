@@ -1,0 +1,249 @@
+{
+  "ticker": "REGN",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cencora subsidiary Besse Medical is Regeneron's largest U.S. specialty distributor for retinal and biologic products such as Eylea and Eylea HD.",
+      "revenue_exposure": "~50% to 55% of REGN gross product revenue (FY2024 10-K 50%; >10% threshold in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Besse Medical experiences a cold-chain or distribution outage exceeding two weeks, then Regeneron's quarterly U.S. Eylea and Eylea HD net sales and trade receivable collections will drop by more than 10% within 1 quarter.",
+      "source": "Regeneron FY2024 & FY2025 Form 10-K (SEC filings, Feb 2025 / Feb 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson acts as Regeneron's second-largest U.S. pharmaceutical wholesaler and specialty distributor.",
+      "revenue_exposure": "~24% to 28% of REGN gross product revenue (FY2024 10-K 24%; >10% threshold in FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If McKesson alters specialty distribution fee terms or loses major ophthalmology clinic accounts, then Regeneron's U.S. gross-to-net product realization will compress by at least 100 bps within 2 quarters.",
+      "source": "Regeneron FY2024 & FY2025 Form 10-K (SEC filings, Feb 2025 / Feb 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Sanofi co-develops and co-commercializes Dupixent and Kevzara, records global net sales, and shares profits and commercial supply reimbursements with Regeneron; expanded in October 2026 to four next-generation immunology antibodies.",
+      "revenue_exposure": "41% of REGN total revenue in FY2025 ($5,884M of $14,343M, FY2025 10-K); ~53% of Q3 2026 revenue ($2,724M of $5,116M)",
+      "strength": "critical",
+      "hypothesis": "If Sanofi's quarterly global Dupixent net sales growth decelerates below 15% year-over-year, then Regeneron's collaboration revenue will miss consensus by more than 5% within 1 quarter.",
+      "source": "Regeneron FY2025 Form 10-K (Feb 4, 2026) and Q3 2026 Financial Results (Oct 30, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAYRY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Bayer holds exclusive ex-U.S. commercialization rights to Eylea and Eylea HD, recording ex-U.S. net sales and sharing profits and supply reimbursements with Regeneron.",
+      "revenue_exposure": "~9.9% of REGN total revenue ($1,422M of $14,343M, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If ex-U.S. biosimilar aflibercept uptake reduces Bayer's international Eylea sales by 15%, then Regeneron's Bayer collaboration revenue will decline by over $200M annualized within 2 quarters.",
+      "source": "Regeneron FY2025 Form 10-K (Feb 4, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RHHBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Roche's dual Ang-2/VEGF-A inhibitor Vabysmo directly competes against Eylea and Eylea HD in wet AMD and diabetic macular edema.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Roche's Vabysmo gains an additional 5 percentage points of U.S. anti-VEGF retinal market share, then Regeneron's combined U.S. Eylea and Eylea HD franchise revenue will decline year-over-year within 2 quarters.",
+      "source": "Regeneron Q3 2026 Earnings Release (Oct 30, 2026) and Competitive Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMGN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amgen launched Pavblu (aflibercept-ayyh) at-risk as the first U.S. biosimilar to 2 mg Eylea and is engaged in ongoing BPCIA patent litigation with Regeneron.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Amgen prevails on patent validity in the '099 patent litigation or expands Pavblu payor coverage, then Regeneron's standard 2 mg Eylea U.S. net sales will fall by more than 40% year-over-year within 2 quarters.",
+      "source": "U.S. District Court N.D.W.Va. ruling (July 2026) & Federal Circuit Pavblu decision (March 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABBV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "AbbVie's immunology blockbusters Skyrizi and Rinvoq compete with Dupixent across atopic dermatitis and Type 2/autoimmune inflammatory indications.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AbbVie's Rinvoq secures broader first-line dermatology formulary preference over biologics, then Dupixent's U.S. atopic dermatitis new-to-brand prescription share will decline by 3 percentage points within 3 quarters.",
+      "source": "Immunology Market & Competitive Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LLY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Eli Lilly competes with Dupixent in dermatology/immunology (Taltz, Ebglyss) and with Regeneron's obesity pipeline (olatorepatide, trevogrumab) via Zepbound.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Eli Lilly's Ebglyss captures over 10% of new atopic dermatitis biologic starts, then Sanofi and Regeneron's Dupixent dermatology growth will slow by at least 300 bps within 4 quarters.",
+      "source": "Immunology & Obesity Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Novo Nordisk's semaglutide (Wegovy) competes with Regeneron's metabolic pipeline while also serving as the background GLP-1 therapy in Regeneron's Phase 2 COURAGE trevogrumab trial.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Regeneron advances trevogrumab into Phase 3 combination trials following 52-week COURAGE muscle-preservation data, then Regeneron's obesity R&D spend will increase by over $150M annually within 4 quarters.",
+      "source": "Regeneron Phase 2 COURAGE 52-Week Results / EASD & The Lancet (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Merck's Keytruda is the dominant PD-1 checkpoint inhibitor competing against Regeneron's Libtayo in NSCLC and skin cancers, though Libtayo won adjuvant CSCC approval where Keytruda failed.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Merck launches subcutaneous Keytruda with broad oncology uptake, then Libtayo's non-CSCC lung cancer market share growth will decelerate within 3 quarters.",
+      "source": "Regeneron Libtayo C-POST Approval & Q3 2026 Results (late 2025 - Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BMY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bristol Myers Squibb's Opdivo competes directly with Regeneron's Libtayo in non-small cell lung cancer and broader immuno-oncology indications.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bristol Myers Squibb's subcutaneous Opdivo captures significant clinic administration share in NSCLC, then Regeneron's U.S. Libtayo lung cancer volume growth will slow within 3 quarters.",
+      "source": "Immuno-Oncology Competitive Landscape (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Novartis competes with Regeneron in immunology via Cosentyx and historically in ophthalmology anti-VEGF therapies.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Novartis expands Cosentyx label utilization in overlapping dermatology indications, then Dupixent's market share expansion in those segments will moderate within 4 quarters.",
+      "source": "Immunology & Ophthalmology Competitive Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services provides Regeneron's primary cloud and high-performance computing infrastructure (EKS, Batch, FSx for Lustre, RDS Custom) for the Regeneron Genetics Center and GxP databases.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS experiences a prolonged regional outage or significant cloud compute price hike in US-East, then Regeneron Genetics Center's weekly genomic sequencing throughput will drop by over 20% within 1 quarter.",
+      "source": "AWS Life Sciences Case Studies & Regeneron Engineering Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VEEV",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Regeneron globally committed to Veeva Vault CRM in August 2026 to power AI-driven commercial field engagement and therapy adoption.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Regeneron's global rollout of Veeva Vault CRM encounters migration delays, then commercial field-force productivity and Eylea HD conversion velocity will lag targets for 1 to 2 quarters.",
+      "source": "Veeva Systems Press Release (Aug 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Regeneron deploys Microsoft Windows 365 Cloud PCs to provide FDA-compliant virtual desktop infrastructure across laboratory and hybrid environments.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Microsoft suffers a major Windows 365 service disruption, then Regeneron's laboratory technician workflow continuity will face temporary operational delays within 1 week.",
+      "source": "Microsoft Customer Story (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Regeneron relies on NVIDIA GPU accelerators for bioinformatics and variant calling (DeepVariant) and co-invests alongside NVentures in biotech startups such as ArsenalBio.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA data-center GPU supply tightens or pricing rises sharply, then Regeneron's AI drug-discovery compute expansion costs will increase within 2 quarters.",
+      "source": "NVIDIA Life Sciences & ArsenalBio Series C Co-Investment Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "CVS Caremark and CVS Specialty manage formulary placement, prior authorization, and specialty pharmacy dispensing for Dupixent and Eylea/Eylea HD.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CVS Caremark excludes or tiers down Eylea in favor of biosimilars on its national commercial formulary, then Regeneron's U.S. 2 mg Eylea volume will drop by over 15% within 2 quarters.",
+      "source": "PBM Formulary & Specialty Distribution Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health distributes Regeneron specialty biologics via cold-chain logistics alongside Besse Medical and McKesson, though below the 10% individual revenue concentration threshold.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health expands specialty clinic distribution share in ophthalmology, then Regeneron's reliance on Besse Medical and McKesson will diversify by 2 to 4 percentage points within 4 quarters.",
+      "source": "Specialty Distribution Disclosures & Regeneron 10-K (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ALNY",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Alnylam and Regeneron co-develop and co-commercialize RNAi therapeutics across CNS, ocular, and cardiometabolic diseases including cemdisiran (Livsayis) and ALN-5288.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alnylam and Regeneron's cemdisiran achieves strong commercial uptake following FDA approval progress, then Regeneron's non-Dupixent/non-Eylea collaboration revenue will rise materially within 4 quarters.",
+      "source": "Regeneron & Alnylam Pipeline Updates (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NTLA",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Intellia and Regeneron co-develop and co-commercialize in vivo CRISPR/Cas9 gene-editing therapies, led by nexiguran ziclumeran (NTLA-2001) for ATTR amyloidosis.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Intellia's Phase 3 nexiguran ziclumeran trial misses its primary endpoint or faces safety holds, then Regeneron's gene-editing pipeline valuation and milestone obligations will be impaired within 1 quarter.",
+      "source": "Regeneron Pipeline & Collaboration Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CTMX",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "CytomX and Regeneron expanded their oncology alliance in June 2026 to ~$4B in potential milestones across ~10 targets combining PROBODY masking with Veloci-Bi bispecifics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If lead PROBODY-bispecific candidates under the expanded CytomX alliance fail IND-enabling toxicity studies, then Regeneron will terminate target programs and avoid up to $4B in downstream milestones within 4 quarters.",
+      "source": "CytomX Therapeutics Press Releases (June 2026 & Nov 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Regeneron's U.S. product distribution is heavily concentrated in two specialty wholesalers: Besse Medical (a subsidiary of Cencora, COR) and McKesson (MCK), which together account for roughly 74% to 76% of total gross product revenue (~50%-55% COR, ~24%-28% MCK). Additionally, collaboration revenue from Sanofi (SNY) represented 41% of total FY2025 revenue ($5.88B of $14.34B) and surged to ~53% in Q3 2026 ($2.72B of $5.12B), while Bayer (BAYRY) represented ~9.9% of FY2025 total revenue ($1.42B).",
+  "key_risks": [
+    "Extreme revenue concentration in Sanofi collaboration (41% of FY2025 revenue; ~53% in Q3 2026) and two U.S. distributors (COR and MCK at ~75% combined gross product sales).",
+    "Erosion of standard 2 mg Eylea U.S. sales (-41% YoY in Q3 2026) driven by Roche's Vabysmo and Amgen's at-risk Pavblu biosimilar launch, alongside late-2026 biosimilar settlements.",
+    "Single-source third-party raw material suppliers and regional/China-linked service dependencies disclosed in the 10-K, plus biologic manufacturing disruption risks (e.g., Limerick bulk facility repairs in early 2026).",
+    "PBM formulary and prior-authorization controls from CVS Caremark, OptumRx, and Express Scripts affecting Dupixent and Eylea HD patient access."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:47:41",
+    "seconds": 69
+  }
+}

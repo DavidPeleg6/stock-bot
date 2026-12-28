@@ -58,6 +58,8 @@ def due(t):
     d = load_json(OUT / f"{t}.json")
     if not d:
         return True
+    if not d.get("earnings_call") and not d.get("annual_changes"):   # an earlier run got nothing (e.g. Claude capped): redo
+        return True
     return datetime.now() - datetime.fromisoformat(d["built_at"]) > timedelta(days=REFRESH_DAYS)
 
 

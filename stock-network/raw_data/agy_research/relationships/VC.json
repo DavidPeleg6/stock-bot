@@ -1,0 +1,239 @@
+{
+  "ticker": "VC",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty_ticker": "F",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies digital instrument clusters, infotainment, and cockpit display electronics to Ford Motor Company across global vehicle platforms.",
+      "revenue_exposure": "~26% of VC revenue (FY2025 Form 10-K, up from 23% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Ford discontinues additional vehicle lines or cuts North American production by 10% YoY, then Visteon's Americas net sales will decline by at least 3-5% within two quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026) and Q1-Q3 2026 Earnings Releases",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies cockpit displays, optoelectronics, and Battery Management Systems (BMS) for General Motors' ICE and EV platforms.",
+      "revenue_exposure": "~12% of VC revenue (FY2025 Form 10-K, down from 15% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If GM further reduces EV production schedules or insources BMS modules, then Visteon's Americas segment revenue will face continued sequential headwinds within two quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026) and Q2/Q3 2026 Earnings Releases (July/October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VWAGY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies infotainment systems and panoramic multi-display cockpit solutions across Volkswagen Group brands including VW and Audi.",
+      "revenue_exposure": "~10% of VC revenue (FY2025 Form 10-K, up from 9% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Volkswagen Group delays software-defined vehicle platform launches in Europe, then Visteon's European revenue growth-over-market will decelerate within two quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026) and 2026 Earnings Commentary",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "STLA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies digital cockpit electronics and display programs for Stellantis's global light-vehicle lineup.",
+      "revenue_exposure": "~9% of VC revenue (FY2025 Form 10-K customer concentration disclosures)",
+      "strength": "strong",
+      "hypothesis": "If Stellantis reduces European or North American vehicle builds by 10% due to inventory adjustments, then Visteon's quarterly net sales will decline by ~1% within one to two quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MBGYY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies high-resolution digital cockpit displays and electronics for Mercedes-Benz passenger vehicles.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Mercedes-Benz shifts premium cockpit display sourcing to competing European Tier-1 suppliers on next-generation platforms, then Visteon's European backlog growth will slow within four quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "TM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies upgraded digital instrument clusters and display systems for Toyota models including the Corolla and Frontlander, expanding its under-represented Asian OEM footprint.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Toyota accelerates digital cluster adoption across additional global high-volume models, then Visteon's Asia-Pacific ex-China growth-over-market will expand within three quarters.",
+      "source": "Visteon Q1 and Q3 2026 Earnings Calls (April 23, 2026 and October 22, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HMC",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies automotive digital clusters and large-format digital displays for Honda's passenger vehicles and global two-wheeler segment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honda scales its two-wheeler digital display standardization across emerging markets, then Visteon's non-passenger vehicle display revenue will increase meaningfully within four quarters.",
+      "source": "Visteon 2025-2026 Earnings Call Transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NSANY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies optoelectronics and cockpit display programs to Nissan, which helped offset Americas BMS headwinds in 2026 (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Nissan cuts global vehicle production due to restructuring, then Visteon's Americas display ramp gains will moderate within two quarters.",
+      "source": "Visteon Q1 and Q3 2026 Earnings Calls (April 23, 2026 and October 22, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "HYMTF",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Visteon supplies digital instrument clusters and cockpit display programs to Hyundai Motor (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Hyundai shifts more cockpit display programs to in-house affiliate Hyundai Mobis, then Visteon's new business win rate in Korea will decline within four quarters.",
+      "source": "Visteon 2025-2026 Earnings Call Transcripts",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "QCOM",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Visteon builds its SmartCore High-Performance Compute (HPC) cockpit domain controllers and edge AI solutions on Qualcomm's Snapdragon Cockpit Elite SoC platform.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Qualcomm experiences lead-time extensions or pricing increases on Snapdragon Cockpit Elite SoCs, then Visteon's SmartCore HPC launch margins and delivery timelines will be pressured within two quarters.",
+      "source": "Visteon CES 2026 Press Release (January 2026) and Q2 2026 Earnings Release (July 23, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "NVDA",
+      "direction": "partners_with",
+      "type": "components",
+      "what": "Visteon integrates NVIDIA DRIVE AGX Orin into its AI-ADAS compute module and collaborates with NVIDIA on an edge-to-cloud AI arbitration architecture using NVIDIA NIM microservices.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If OEMs adopt Visteon's NVIDIA-powered AI-ADAS compute module for legacy vehicle upgrades, then Visteon's non-display domain controller backlog will grow within four quarters.",
+      "source": "Visteon Press Releases (CES January 2026 and Edge-to-Cloud AI announcement March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "MU",
+      "direction": "buys_from",
+      "type": "memory",
+      "what": "Micron supplies automotive-grade DRAM and NAND flash storage to Visteon under a multi-year Strategic Customer Agreement (SCA) for AI-enabled digital cockpits and SDVs.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If automotive DRAM/NAND spot prices surge, then Visteon's multi-year SCA with Micron will insulate its gross margins relative to peers without long-term supply agreements over the next four quarters.",
+      "source": "Micron Technology Strategic Customer Agreement Announcement (July 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "GOOGL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Visteon integrates Google's Android Automotive OS as a core software layer across its infotainment and SmartCore digital cockpit platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If major Western OEMs accelerate migration to Android Automotive OS over proprietary Linux/RTOS stacks, then Visteon's engineering reuse and software integration margins will improve within four quarters.",
+      "source": "Visteon Technology & Software-Defined Vehicle Publications (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Visteon leverages AWS IoT, cloud storage, and compute infrastructure to power its AllGo connected vehicle ecosystem and cloud-based automotive services.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If OEMs adopt Visteon's cloud-connected AllGo services across new SDV launches, then Visteon's recurring software/cloud service costs with AWS will scale within four quarters.",
+      "source": "Visteon & S&P Global Connected Vehicle Ecosystem Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DLB",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Visteon integrates Dolby Atmos spatial audio and Dolby Vision HDR standards into its next-generation multi-display cockpit architectures.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If OEM demand for cinema-grade in-cabin entertainment rises across mid-tier vehicles, then Visteon's Dolby-enabled display and SmartCore attach rates will increase within four quarters.",
+      "source": "Visteon CES 2026 Showcase and Counterpoint Research (January 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "APTV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Aptiv competes directly with Visteon as an independent Tier-1 supplier in automotive cockpit domain controllers, software-defined vehicle architectures, and connected car electronics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Aptiv wins major Smart Vehicle Architecture (SVA) cockpit consolidation awards at GM or Stellantis, then Visteon's market share in North American domain controllers will decline within four to six quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "DNZOY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Denso competes directly with Visteon in digital instrument clusters, cockpit displays, and automotive electronics, particularly with Japanese OEMs like Toyota and Honda.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Denso defends its incumbent share of Toyota digital clusters through aggressive pricing, then Visteon's Asia-Pacific growth-over-market will slow within four quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "PCRFY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Panasonic competes with Visteon in automotive infotainment systems, cockpit domain controllers, and head-up displays (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Panasonic secures next-generation North American EV cockpit awards, then Visteon's competitive win rate in premium infotainment will face pricing pressure within four quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CTTAY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Continental AG competes directly with Visteon in automotive displays, instrument clusters, and high-performance cockpit computers, especially in Europe (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Continental's automotive spin-off or restructuring lowers its cockpit pricing in Europe, then Visteon's European display gross margins will compress within four quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "VLEEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Valeo competes with Visteon in cockpit electronics, interior displays, and ADAS/comfort domain integration across European and global OEMs (expansion candidate outside tracked list).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Valeo bundles cockpit displays with ADAS sensors at a discount for European OEMs, then Visteon's standalone display win rate in Europe will decline within four quarters.",
+      "source": "Visteon Corporation FY2025 Form 10-K (filed February 19, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (per the 10-K filed February 19, 2026), Visteon's top three customers accounted for 48% of total net sales: Ford (26%), General Motors (12%), and Volkswagen (10%), with Stellantis at ~9%. While Visteon has been diversifying into Toyota, Honda, Nissan, and Chinese OEMs (such as Chery), North American and European legacy OEM production schedules and EV/BMS volume shifts remain the primary near-term revenue drivers.",
+  "key_risks": [
+    "High customer concentration with Ford (26%), GM (12%), and VW (10%) representing nearly half of FY2025 net sales, exposing Visteon to OEM model discontinuations, insourcing, and annual price-down pressure.",
+    "EV adoption slowdown in the Americas causing sharp declines in Battery Management System (BMS) volumes, particularly with General Motors in Q1-Q3 2026.",
+    "Single-source and limited-source semiconductor dependencies for advanced cockpit SoCs and automotive memory, creating supply and cost volatility risk.",
+    "Legacy quality and warranty execution risk, evidenced by a $77 million exceptional warranty charge in Q3 2026 tied to legacy instrument cluster programs.",
+    "Intense Tier-1 competition from global incumbents (Aptiv, Denso, Continental, Panasonic, Bosch, Harman) and expanding Chinese domestic suppliers."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:49:31",
+    "seconds": 58
+  }
+}

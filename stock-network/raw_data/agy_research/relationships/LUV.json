@@ -1,0 +1,249 @@
+{
+  "ticker": "LUV",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Sole commercial aircraft supplier providing all 803 Boeing 737 jets in Southwest's fleet plus 465 firm 737 MAX orders and 152 options through 2031.",
+      "revenue_exposure": "unknown (% of BA revenue not disclosed; 465 firm 737 MAX orders as of FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Boeing delays 737-7 FAA certification or MAX deliveries by another 6 months, then Southwest's available seat mile capacity growth will miss consensus by >150 bps within 2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-owns the CFM International 50/50 joint venture with Safran that supplies and services all CFM56 and LEAP-1B engines powering Southwest's 737 fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace experiences LEAP-1B MRO turnaround delays or parts shortages, then Southwest's aircraft-on-ground rate and maintenance CASM-X will rise within 1-2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026) & GE Aerospace disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-owns the CFM International 50/50 joint venture with GE Aerospace supplying CFM56 and LEAP-1B engines for Southwest's all-Boeing 737 fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Safran faces LEAP-1B turbine assembly bottlenecks, then Boeing 737 MAX deliveries to Southwest will slip and force capacity cuts within 2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026) & CFM International disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Exclusive co-branded credit card issuer (Chase Rapid Rewards Visa) driving the vast majority of Southwest's $2.6B FY2025 loyalty partner revenue under agreements amended twice in 2025.",
+      "revenue_exposure": "~9.3% of LUV revenue ($2.6B FY2025 loyalty partner revenues predominantly from Chase out of $28.1B total operating revenues, FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If U.S. consumer card spend on Chase Rapid Rewards Visa decelerates by >5% YoY, then Southwest's loyalty partner revenue growth will slow by >300 bps within 2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026, https://www.sec.gov)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Payment network powering Southwest Rapid Rewards co-branded Visa credit cards issued by Chase and processing high-volume passenger ticket settlements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. regulatory caps or interchange fee reductions hit Visa credit rails, then co-brand card economics for Chase and Southwest will compress within 4 quarters.",
+      "source": "Southwest Airlines & Chase Rapid Rewards disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Preferred cloud provider (AWS) powering real-time fare search, generative AI tools, and an expanded June 2026 initiative to migrate off on-premises IT by 2028.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If AWS migration milestones slip during peak travel seasons, then Southwest's digital booking conversion and IT operating cost savings will lag targets within 4 quarters.",
+      "source": "Southwest Airlines & AWS Press Release (June 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides Service Cloud and Agentforce as the unified operational hub connecting Southwest's booking, loyalty, and customer service workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Agentforce adoption reduces average call-handling time by >15%, then Southwest's customer-service labor cost per passenger will decline within 3 quarters.",
+      "source": "Salesforce & Southwest Airlines Case Study / Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HON",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Supplies EGPWS avionics and SmartRunway/SmartLanding runway safety software deployed fleet-wide across 700+ Southwest Boeing 737s in June 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Honeywell avionics software updates require unscheduled hangar downtime, then Southwest's fleet utilization will dip measurably within 1 quarter.",
+      "source": "Honeywell Aerospace Press Release (June 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "First major online travel agency distribution partner (launched Feb 2025), enabling direct search, bundling, and booking of Southwest flights across Expedia Group brands.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Expedia Group merchandising drives >3% incremental bookings for Southwest, then Southwest's load factor and unit revenue will outperform domestic peers within 2-3 quarters.",
+      "source": "Expedia Group & Southwest Airlines Partnership Announcement (Feb 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Metasearch distribution partner displaying Southwest flight schedules and fares on Google Flights with direct handoff to Southwest.com for checkout.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Flights alters metasearch placement algorithms against direct-handoff carriers, then Southwest's organic web traffic and direct-booking share will decline within 2 quarters.",
+      "source": "Google Flights & Southwest Airlines Distribution Disclosures (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VSAT",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "Legacy inflight Wi-Fi satellite connectivity provider on a portion of Southwest's fleet, now facing displacement as Southwest rolls out Starlink fleet-wide from June 2026 through fall 2027.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Southwest accelerates its Starlink fleet-wide retrofit schedule ahead of fall 2027, then Viasat's commercial aviation IFC recurring revenue from Southwest will drop toward zero within 4-6 quarters.",
+      "source": "Southwest Airlines Starlink Rollout Announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Telecom partner that sponsored free inflight Wi-Fi for Rapid Rewards members across Southwest's legacy connectivity fleet prior to the Starlink transition.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Southwest completes its free-for-members Starlink rollout, then T-Mobile's inflight Wi-Fi sponsorship value on Southwest will diminish within 4 quarters.",
+      "source": "Southwest Airlines & T-Mobile Inflight Wi-Fi Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Primary onboard soft-drink supplier collaborating with Southwest on packaging and refrigerated ramp logistics to prevent heat-related can failures.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If extreme summer heat persists at Southwest's Phoenix and Las Vegas hubs without cold-chain upgrades, then onboard beverage spoilage and catering costs will rise within 1-2 quarters.",
+      "source": "Southwest Airlines Onboard Menu & News Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. legacy carrier competing with Southwest across domestic capacity, corporate travel, and premium cabin seating as Southwest rolls out assigned seating in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Delta expands basic economy capacity in Southwest's top 10 focus cities by >5%, then Southwest's domestic PRASM will compress by >100 bps within 2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026) & OAG Capacity Data",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. legacy carrier competing head-to-head with Southwest in shared hubs including Denver, Chicago, and Houston for both leisure and business travelers.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If United adds narrow-body frequencies at Denver and Houston by >6% YoY, then Southwest's local market share and yield in those hubs will decline within 2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major U.S. legacy carrier competing directly with Southwest in overlapping Sunbelt and metro markets such as Dallas (DFW vs. DAL) and Phoenix.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If American aggressively discounts domestic fares in Dallas and Phoenix, then Southwest's unit revenue growth will lag management guidance within 1-2 quarters.",
+      "source": "Southwest Airlines FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMADY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Global distribution system and Amadeus Altéa NDC technology partner enabling Southwest to distribute personalized offers and ancillaries to corporate and third-party channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Amadeus Altéa NDC adoption increases corporate travel agency bookings on Southwest, then Southwest's managed-business revenue share will rise within 3 quarters.",
+      "source": "Southwest Airlines Amadeus NDC Partnership Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SABR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Global distribution system partner distributing Southwest fares and business-priority products to travel management companies and corporate buyers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sabre loses corporate agency share to direct NDC pipes, then Southwest bookings routed through Sabre GDS will decline within 3 quarters.",
+      "source": "Southwest Airlines GDS Distribution Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major West Coast and Pacific U.S. airline competitor (~5.8-6.1% domestic market share) competing with Southwest on intra-West Coast and Hawaii routes.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Alaska Air Group expands Hawaii and West Coast narrow-body capacity by >5%, then Southwest's West Coast yields will face downward pressure within 2 quarters.",
+      "source": "OAG Domestic Capacity Data & Industry Market Share Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JBLU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Low-cost/hybrid U.S. airline competitor (~3.4-5% domestic market share) overlapping with Southwest on East Coast and leisure routes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JetBlue cuts unprofitable leisure capacity to restore margins, then Southwest's East Coast load factors and fares on overlapping routes will improve within 2 quarters.",
+      "source": "OAG Domestic Capacity Data & Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ULCC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Ultra-low-cost U.S. carrier (~3% domestic capacity share) competing with Southwest for price-sensitive leisure travelers, especially following Southwest's 2025 checked-bag policy changes.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Frontier aggressively targets disaffected Southwest leisure flyers with no-bag-fee promotions, then Southwest's basic-tier load factor will dip within 2 quarters.",
+      "source": "OAG Domestic Capacity Data & Southwest FY2025 Form 10-K",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Southwest Airlines serves millions of retail and corporate passengers, so no single flying customer accounts for >=10% of revenue. However, on the partner side, JPMorgan Chase (JPM) is a critical concentration point: loyalty partner revenues (predominantly from the Chase co-branded credit card agreement) totaled $2.6B in FY2025, representing ~9.3% of Southwest's $28.1B total operating revenues.",
+  "key_risks": [
+    "Single-fleet dependency on Boeing (BA) 737 aircraft and CFM International (GE/SAFRY) engines exposes capacity growth to 737-7 FAA certification delays and OEM/engine supply-chain bottlenecks.",
+    "High sensitivity to jet fuel price volatility ($5.24B fuel and oil expense in FY2025, 18.6% of operating revenues) sourced across diversified spot and consortium refiner contracts.",
+    "Execution risk on 2025-2027 commercial and IT transformations—including assigned/extra-legroom seating, checked-bag policy changes, Chase co-brand amendments, Starlink Wi-Fi retrofits displacing Viasat, and AWS cloud migration by 2028.",
+    "Intense domestic fare and product competition from Big Four peers (DAL, UAL, AAL) as well as ALK, JBLU, and ULCCs."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:48:40",
+    "seconds": 60
+  }
+}

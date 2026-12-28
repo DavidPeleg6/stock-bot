@@ -1,0 +1,315 @@
+{
+  "ticker": "W",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud hosts Wayfair's core e-commerce platform, Google Workspace, and Vertex AI Gemini models (cutting catalog curation time by 67%), while Google Ads/Shopping is a primary paid-search customer acquisition channel.",
+      "revenue_exposure": "unknown (part of W's ~$1.4B FY2025 total advertising spend and IT/cloud operating expenses; immaterial share of GOOGL revenue)",
+      "strength": "critical",
+      "hypothesis": "If Google Cloud suffers a multi-hour outage or Google alters search/Shopping ad auction algorithms, then Wayfair will experience immediate storefront downtime or a measurable spike in customer acquisition costs within the same quarter.",
+      "source": "Google Cloud Press Corner (Jan 2025) & Wayfair FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "META",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Meta's Facebook and Instagram platforms serve as core top-of-funnel and retargeting performance advertising channels for Wayfair's visual home goods catalog.",
+      "revenue_exposure": "unknown (part of W's ~$1.4B FY2025 total advertising spend; <1% of META revenue)",
+      "strength": "strong",
+      "hypothesis": "If Meta increases CPMs or restricts ad-targeting attribution in home-goods verticals, then Wayfair's advertising expense as a percentage of net revenue will rise or active customer growth will slow within 1-2 quarters.",
+      "source": "Wayfair FY2025 Form 10-K Risk Factors (filed Feb 19, 2026) & Digital Commerce 360 (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FDX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "FedEx provides third-party small-parcel delivery services for Wayfair's non-oversized orders shipped from suppliers and CastleGate fulfillment centers.",
+      "revenue_exposure": "unknown (part of W's $2.0B FY2025 total shipping and fulfillment costs)",
+      "strength": "strong",
+      "hypothesis": "If FedEx implements peak-season surcharges or experiences network labor disruptions, then Wayfair's shipping and fulfillment cost ratio will increase or delivery speeds will degrade within 1 quarter.",
+      "source": "Wayfair FY2025 Form 10-K Risk Factors (filed Feb 19, 2026) & Wayfair Earnings Calls (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UPS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "UPS provides third-party small-parcel shipping and fulfillment capacity for Wayfair's domestic and cross-border home goods deliveries.",
+      "revenue_exposure": "unknown (part of W's $2.0B FY2025 total shipping and fulfillment costs)",
+      "strength": "strong",
+      "hypothesis": "If UPS raises small-parcel general rate schedules or faces capacity constraints, then Wayfair will shift borderline-weight SKUs or absorb higher fulfillment costs within 1-2 quarters.",
+      "source": "Wayfair FY2025 Form 10-K Risk Factors (filed Feb 19, 2026) & Wayfair Earnings Calls (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYF",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Synchrony Financial signed a December 2026 agreement to acquire Wayfair's ~$500M co-branded and private-label credit card portfolio and become the program's new issuer in 2H 2027.",
+      "revenue_exposure": "unknown (~$500M loan receivables portfolio; SYF recorded ~$70M reserve in Q4 2026)",
+      "strength": "strong",
+      "hypothesis": "If Synchrony completes the portfolio transition and relaunches the Wayfair co-branded card in 2H 2027, then Wayfair's repeat purchase conversion and Synchrony's Home & Auto receivables will increase within 2 quarters of launch.",
+      "source": "Synchrony Financial SEC Form 8-K / PYMNTS / Nasdaq (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citibank is the incumbent issuer of the Wayfair Credit Card and Wayfair Mastercard, whose ~$500M loan portfolio is transitioning to Synchrony Financial under a December 2026 agreement.",
+      "revenue_exposure": "unknown (~$500M loan receivables portfolio; negligible share of C revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Citibank completes the transfer of Wayfair's ~$500M credit card receivables to Synchrony in 2027, then C's retail services card balances will decline by ~$500M in the closing quarter.",
+      "source": "Citibank Wayfair Card Disclosures & PYMNTS (Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AFRM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Affirm provides transparent monthly Buy Now, Pay Later (BNPL) financing at Wayfair checkout to support higher-ticket furniture and home goods purchases.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Affirm tightens consumer credit underwriting for home furnishings, then Wayfair's average order value or checkout conversion on big-ticket items will soften within 1-2 quarters.",
+      "source": "Wayfair Payment Options & Investor Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Prologis is a key industrial REIT landlord for Wayfair's CastleGate fulfillment centers (including a 2.01M sq ft lease renewal in Perris, CA) and provides rooftop solar/battery microgrids via Prologis Energy Solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Prologis raises industrial renewal rents in key Inland Empire or Midwest logistics hubs, then Wayfair's CastleGate occupancy and warehousing overhead will rise at the next lease renewal cycle.",
+      "source": "CoStar Perris Logistics Center Report & Prologis Energy Solutions Case Study (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PINS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Pinterest is a high-intent visual discovery and performance advertising partner where Wayfair beta-tested Top of Search ads and generative-AI ad units.",
+      "revenue_exposure": "unknown (part of W's ~$1.4B FY2025 advertising spend)",
+      "strength": "moderate",
+      "hypothesis": "If Pinterest expands high-intent shopping ad placements such as Top of Search, then Wayfair's return on ad spend (ROAS) on upper-to-mid-funnel home decor campaigns will improve within 1-2 quarters.",
+      "source": "Pinterest Advertising Case Studies & Digital Commerce 360 (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Salesforce and its Slack platform serve as Wayfair's enterprise digital command center for global operations, sales, and cross-functional workflows.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce increases Slack/CRM enterprise seat pricing or AI add-on tiers, then Wayfair's G&A technology operating expenses will increase upon contract renewal.",
+      "source": "Slack / Salesforce Customer Stories (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DDOG",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Datadog provides cloud monitoring and observability across Wayfair's distributed microservices, Kubernetes clusters, and hybrid cloud infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wayfair's e-commerce traffic and microservice telemetry volume spike during Way Day events, then Wayfair's usage-based Datadog observability spend will increase in that quarter.",
+      "source": "Datadog / Wayfair Engineering Presentations (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "ServiceNow provides enterprise workflow automation (including Legal Service Delivery) to streamline Wayfair's internal compliance and operations.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Wayfair consolidates additional internal IT or compliance workflows onto ServiceNow, then its annual SaaS subscription spend with ServiceNow will expand at renewal.",
+      "source": "ServiceNow Customer Case Study (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "PayPal and PayPal Credit are integrated checkout payment options across Wayfair's online storefronts.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If PayPal checkout adoption shifts toward competing BNPL options like Klarna or Affirm on Wayfair, then PayPal's share of Wayfair's gross merchandise volume will decline over 2-4 quarters.",
+      "source": "Wayfair Accepted Payment Methods Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple provides Apple Pay one-touch checkout integration and iOS App Store distribution for Wayfair's mobile app, while iOS privacy controls affect Wayfair's social ad attribution.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Apple tightens iOS ad-tracking or App Store payment rules, then Wayfair's mobile app customer acquisition efficiency on third-party social networks will decline within 1-2 quarters.",
+      "source": "Wayfair Checkout Documentation & FY2025 Form 10-K Risk Factors (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa serves as a core credit and debit card payment network for Wayfair's online checkout transactions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Visa increases cross-border or e-commerce interchange and network assessment fees, then Wayfair's merchant processing fees (tracked in Contribution Margin) will rise within 1 quarter.",
+      "source": "Wayfair Accepted Payment Methods Documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Mastercard serves as a core payment network at Wayfair checkout and is the card network for the co-branded Wayfair Mastercard.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Synchrony relaunches the Wayfair co-branded Mastercard in 2H 2027 with enhanced rewards, then Mastercard's co-branded transaction volume on Wayfair will increase within 2 quarters.",
+      "source": "Wayfair Accepted Payment Methods & Citibank/Synchrony Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Amazon is Wayfair's largest e-commerce competitor in online furniture and home goods, competing on Prime delivery speed, pricing, and catalog breadth (and prompting Wayfair to avoid AWS for Google Cloud).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Amazon expands free-shipping or assembly incentives on bulky home furnishings, then Wayfair's U.S. active customer growth and gross margin will face downward pressure within 1-2 quarters.",
+      "source": "Wayfair FY2025 Form 10-K (filed Feb 19, 2026) & OpenBrand Furniture Market Share Data (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Walmart competes directly with Wayfair in value-oriented furniture and home decor, leveraging its physical footprint and expanding online marketplace to capture lower-to-mid-tier unit share.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Walmart accelerates marketplace subsidies or rollback pricing in sub-$250 furniture categories, then Wayfair's unit order growth will slow within 1-2 quarters.",
+      "source": "OpenBrand Furniture Market Share Data & Retail Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TGT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Target competes with Wayfair for design-conscious, value-seeking home decor and furniture shoppers through proprietary brands like Threshold both in-store and online.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Target expands seasonal home decor promotions and same-day fulfillment on furniture, then Wayfair's discretionary home accent sales will face share pressure within 1-2 quarters.",
+      "source": "Wayfair FY2025 Form 10-K & Retail Industry Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The Home Depot competes with Wayfair in online home furnishings, bath, kitchen, lighting, and patio decor through its scaled digital catalog.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If The Home Depot increases digital marketing spend or pro-contractor bundling in bath and lighting, then Wayfair's home improvement and fixture category growth will decelerate within 2 quarters.",
+      "source": "ECDB & Wayfair FY2025 Form 10-K (filed Feb 19, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LOW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Lowe's competes with Wayfair in outdoor/patio furniture, bathroom vanities, and home storage solutions across online and store channels.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Lowe's discounts seasonal patio and outdoor living sets heavily in Q2, then Wayfair's seasonal outdoor furniture gross margin will compress within the same quarter.",
+      "source": "OpenBrand & Home Furnishing Competitive Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WSM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Williams-Sonoma (Pottery Barn, West Elm) competes with Wayfair's higher-tier specialty banners such as AllModern, Birch Lane, and Perigold.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Williams-Sonoma maintains full-price discipline while Wayfair promotes specialty banners, then Wayfair can gain unit share among trade-down shoppers within 1-2 quarters.",
+      "source": "Wayfair FY2025 Form 10-K & Specialty Retail Analysis (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TJX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TJX Companies (via HomeGoods and Homesense) competes with Wayfair for budget-conscious home decor, rugs, and accent furniture shoppers.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TJX accelerates HomeGoods store openings in suburban U.S. markets, then Wayfair's impulse decor and rug repeat-purchase frequency will face localized headwinds within 2-4 quarters.",
+      "source": "Home Goods Retail Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "COST",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Costco competes with Wayfair in higher-ticket furniture sets, mattresses, and seasonal patio bundles targeted at middle-to-upper-income households.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Costco expands online-only furniture and mattress roadshow assortments, then Wayfair's mid-to-upper-tier sectional and mattress conversion will soften within 1-2 quarters.",
+      "source": "Home Goods Retail Competitive Analysis (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "KLAR",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Klarna (NYSE: KLAR) renewed and expanded its North American BNPL partnership with Wayfair in October 2026, adding always-on 0% APR 6-month U.S. financing and launching in Canada.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Klarna's 0% APR financing across Wayfair's U.S. and Canadian banners drives higher checkout conversion, then Wayfair's active customer order frequency and Klarna's North American GMV will rise within 1-2 quarters.",
+      "source": "Klarna Press Release (Oct 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RH competes with Wayfair's luxury Perigold banner at the high end of the U.S. furniture and interior design market ($1,000+ AOVs).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If luxury housing turnover rebounds and RH expands its design gallery footprint, then Wayfair's Perigold luxury segment will face stiffer competition for affluent shoppers within 2-4 quarters.",
+      "source": "Chain Store Age & Market Share Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BBBY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Bed Bath & Beyond, Inc. (NYSE: BBBY, formerly Beyond/Overstock) is Wayfair's most direct pure-play online home goods, rug, and value furniture competitor.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BBBY aggressively discounts rugs and bedding via Overstock/Bed Bath & Beyond storefronts, then Wayfair will face promotional pricing pressure in entry-level home decor within 1-2 quarters.",
+      "source": "OpenBrand & Investing.com BBBY Ticker Transition Report (Aug 2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Wayfair sells directly to millions of retail consumers (22.2M active customers as of Q3 2026) and has no customer concentration risk. On the supply side, Wayfair's FY2025 Form 10-K (filed Feb 19, 2026) notes a highly fragmented base of over 20,000 suppliers, with no single supplier accounting for a material portion of inventory or total purchases.",
+  "key_risks": [
+    "Heavy dependence on Google (GOOGL) and Meta (META) for digital traffic acquisition (~$1.4B FY2025 ad spend, ~11.4% of revenue; 9.9% in Q3 2026), exposing Wayfair to search algorithm updates, ad auction inflation, and privacy/tracking changes.",
+    "Reliance on third-party parcel carriers (FDX, UPS) and industrial real estate/logistics infrastructure (PLD, CastleGate) for $2.0B in annual shipping and fulfillment costs, creating vulnerability to rate hikes, labor strikes, and ocean freight volatility.",
+    "Overseas supplier sourcing exposure to tariffs, trade policy shifts, and macroeconomic softness in U.S. housing and discretionary home furnishings spending.",
+    "Intense competition across price tiers from scaled omnichannel/e-commerce giants (AMZN, WMT, TGT, HD, LOW, COST) and specialty/online home retailers (WSM, TJX, RH, BBBY, IKEA)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:49:44",
+    "seconds": 73
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "ticker": "MRNA",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Distributes Moderna's commercialized respiratory vaccines (Spikevax, mResvia, mNexspike) to U.S. pharmacies, clinics, and healthcare providers.",
+      "revenue_exposure": "23% of MRNA revenue (FY2025 Form 10-K, up from 16% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If McKesson loses a major U.S. retail pharmacy distribution contract for seasonal respiratory vaccines, then Moderna's U.S. commercial vaccine sell-in will experience a measurable quarterly volume disruption within 1-2 quarters.",
+      "source": "Moderna FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Serves as one of Moderna's top three U.S. pharmaceutical wholesale distributors for commercial vaccine delivery.",
+      "revenue_exposure": "17% of MRNA revenue (FY2025 Form 10-K, up from 12% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Cencora reduces seasonal respiratory vaccine inventory stocking ahead of the autumn campaign, then Moderna's Q3-Q4 U.S. revenue recognition will fall below consensus within 1 quarter.",
+      "source": "Moderna FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Provides U.S. wholesale pharmaceutical distribution and cold-chain logistics for Moderna's commercial vaccine portfolio.",
+      "revenue_exposure": "14% of MRNA revenue (FY2025 Form 10-K, up from 10% in FY2024)",
+      "strength": "critical",
+      "hypothesis": "If Cardinal Health's pharmaceutical distribution segment shifts cold-chain allocation toward competing respiratory vaccines, then Moderna's U.S. market share in retail/provider channels will decline within 2 quarters.",
+      "source": "Moderna FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MRK",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Co-develops and co-commercializes individualized neoantigen therapy intismeran autogene (mRNA-4157/V940) in combination with Merck's Keytruda under a 50/50 global cost and profit/loss sharing agreement.",
+      "revenue_exposure": "unknown (pre-commercial; FDA Priority Review granted Dec 2026 with PDUFA June 28, 2027)",
+      "strength": "critical",
+      "hypothesis": "If the FDA approves intismeran autogene plus Keytruda by the June 28, 2027 PDUFA date, then Moderna's oncology collaboration revenue and R&D cost-sharing leverage will inflect materially within 2-4 quarters post-launch.",
+      "source": "Moderna/Merck INTerpath-001 Phase 3 & FDA Priority Review announcements (Aug-Dec 2026), https://www.modernatx.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Blackstone Life Sciences committed up to $750M in R&D funding for Moderna's seasonal flu vaccine portfolio (mRNA-1010) in exchange for up to $750M in commercial milestones and low-single-digit royalties.",
+      "revenue_exposure": "unknown (non-dilutive R&D funding offset; royalties contingent on commercial sales)",
+      "strength": "strong",
+      "hypothesis": "If mRNA-1010 achieves commercial uptake following its 2026 FDA review cycle, then Moderna will begin accruing low-single-digit royalty obligations and milestone payments to Blackstone within 2-4 quarters of launch.",
+      "source": "Moderna Form 10-K / SEC filings & Blackstone Life Sciences funding agreement disclosures (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TMO",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Provides dedicated large-scale U.S. aseptic fill-finish manufacturing and packaging services for Spikevax and pipeline mRNA medicines under a 15-year strategic collaboration.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Moderna's respiratory and oncology vaccine volumes scale above internal fill-finish capacity in 2027, then Thermo Fisher's U.S. sterile fill-finish utilization and biopharma services revenue will rise within 2 quarters.",
+      "source": "Moderna FY2025 Form 10-K & Thermo Fisher 15-year strategic collaboration disclosures (2022-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DHR",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies bioprocessing consumables, chromatography resins, filtration, and single-use systems (via Cytiva/Pall) as well as GMP plasmid DNA (via Aldevron) used in mRNA production.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moderna ramps commercial manufacturing for intismeran autogene and combination respiratory vaccines, then Danaher's bioprocessing order growth will receive incremental demand within 2-3 quarters.",
+      "source": "Moderna supply chain & Danaher/Cytiva bioprocessing expansion disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "PFE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly against Moderna in COVID-19 (Comirnaty) and RSV (Abrysvo) vaccines while fighting multi-jurisdictional patent infringement lawsuits over mRNA chemistry.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Moderna prevails on damages or infringement in its UPC Hamburg divisional patent suits against Pfizer/BioNTech, then Pfizer could face royalty or settlement liabilities on Comirnaty sales within 4-8 quarters.",
+      "source": "UK Court of Appeal / EPO EP'949 revocation & UPC Hamburg filings (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BNTX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Co-develops competing mRNA COVID-19 vaccine Comirnaty with Pfizer, advances rival mRNA oncology candidates, and is co-defendant in Moderna's global mRNA patent litigation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If BioNTech advances a competing individualized mRNA cancer vaccine into late-stage melanoma/NSCLC trials, then Moderna and Merck's intismeran autogene peak market share expectations could face competitive pressure within 4-8 quarters.",
+      "source": "Moderna/Pfizer/BioNTech patent litigation & respiratory vaccine market reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes against Moderna's seasonal flu (mRNA-1010) and combination vaccine pipeline as the incumbent flu vaccine leader and Novavax's COVID-19 co-commercialization partner.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Moderna secures broad approval and preferential recommendation for mRNA-1010 or its COVID/flu combination vaccine, then Sanofi's seasonal influenza vaccine market share will face measurable erosion within 2-4 flu seasons.",
+      "source": "Respiratory vaccine competitive landscape reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides core cloud computing infrastructure, data analytics, and machine learning services via AWS to run Moderna's digital and R&D platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moderna expands AI-driven individualized neoantigen manufacturing and clinical trial analytics, then its AWS cloud compute consumption will scale proportionally within 2-4 quarters.",
+      "source": "Moderna digital infrastructure & AWS partnership reporting (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "IBM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates with Moderna on quantum computing and AI research for mRNA sequence folding, including an 80-qubit IBM Quantum Heron simulation published in July 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If quantum variational algorithms demonstrate superior mRNA stability prediction over classical HPC, then Moderna will expand its enterprise quantum computing usage with IBM within 4-8 quarters.",
+      "source": "IBM & Moderna Quantum Case Study (July 2025), https://www.ibm.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GSK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Moderna in RSV vaccination (Arexvy vs. mResvia) and settled multi-year U.S./EU LNP patent litigation in November 2026 via a zero-payment infectious-disease cross-license.",
+      "revenue_exposure": "unknown (no financial payments under Nov 2026 cross-license)",
+      "strength": "strong",
+      "hypothesis": "If GSK's Arexvy maintains superior contracting and payer coverage in older adults, then Moderna's mResvia commercial revenue growth will remain constrained over the next 2-4 quarters.",
+      "source": "GSK & Moderna Global Patent Settlement and Cross-License Announcement (Nov 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LZAGY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Historically served as Moderna's primary external CDMO for mRNA drug substance (Visp and Portsmouth), though Moderna has been tapering external Lonza volumes as internal sites scale.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Moderna completes shifting drug substance production to its Norwood and new international sites (UK, Canada, Australia), then Lonza's mRNA-related revenue contribution from Moderna will decline further within 2-4 quarters.",
+      "source": "Moderna FY2025 Form 10-K & manufacturing network disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABUS",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Granted Moderna a global non-exclusive SM-102 LNP delivery license (with Genevant) in March 2026 in exchange for $950M upfront and up to $1.3B contingent on U.S. government liability appeals.",
+      "revenue_exposure": "unknown (non-recurring $950M upfront settlement + up to $1.3B contingent)",
+      "strength": "strong",
+      "hypothesis": "If Moderna loses its 28 U.S.C. section 1498 appeal regarding U.S. government contractor liability, then Moderna will owe Arbutus/Genevant up to $1.3B in additional contingent settlement payments within 2 quarters of the ruling.",
+      "source": "Moderna/Arbutus/Genevant Global LNP Patent Settlement (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVAX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes against Spikevax and mNexspike in COVID-19 and combination respiratory vaccines with a non-mRNA protein-subunit vaccine co-commercialized by Sanofi.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Sanofi's commercial backing drives higher U.S. and EU market share for Novavax's protein-based COVID-19 vaccine, then Moderna's seasonal COVID-19 vaccine volume will face incremental share pressure within 2-4 quarters.",
+      "source": "Respiratory vaccine competitive landscape reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Moderna exhibits high wholesale distributor concentration in the U.S. commercial market: in FY2025, McKesson (23%), Cencora (17%), and Cardinal Health (14%) together accounted for 54% of total revenue (up from 38% combined in FY2024 as sales shifted from direct U.S. government procurement, which fell to 6%, into commercial retail/provider channels).",
+  "key_risks": [
+    "High customer concentration with three U.S. drug wholesalers (McKesson, Cencora, Cardinal Health representing 54% of FY2025 revenue) and reliance on seasonal respiratory vaccine uptake.",
+    "Contingent $1.3B patent settlement liability to Arbutus/Genevant tied to Moderna's 28 U.S.C. section 1498 government-contractor appeal following the $950M upfront payout in 2026, alongside ongoing global mRNA patent litigation with Pfizer and BioNTech (including the Sept 2026 EPO revocation of EP'949).",
+    "Regulatory and commercial execution risks for pipeline diversification, including FDA review outcomes for seasonal flu (mRNA-1010) and combination vaccines, and commercialization readiness for intismeran autogene (PDUFA June 28, 2027) with Merck.",
+    "Minimum purchase obligations and potential excess capacity or inventory write-downs as Moderna transitions manufacturing from external CDMOs (e.g., Lonza) to newly commissioned internal regional facilities."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:49:28",
+    "seconds": 57
+  }
+}

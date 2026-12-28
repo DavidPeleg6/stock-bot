@@ -1,0 +1,207 @@
+{
+  "ticker": "HCA",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "UNH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA provides inpatient and outpatient hospital services to UnitedHealthcare commercial and Medicare Advantage members under multi-year in-network agreements.",
+      "revenue_exposure": "unknown (part of Managed Care 43% and Managed Medicare 20% of HCA FY2025 inpatient revenues)",
+      "strength": "critical",
+      "hypothesis": "If UnitedHealthcare and HCA fail to renew a major multi-state network contract upon expiration, then HCA equivalent admissions growth in overlapping markets will decelerate by >100 bps within two quarters.",
+      "source": "HCA Healthcare FY2025 Form 10-K (filed Feb 2026) and Becker's Payer Issues (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ELV",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA delivers acute and emergency care to Elevance Health (Anthem) commercial and BlueCard members, marked by heightened reimbursement and claim-denial litigation in 2026.",
+      "revenue_exposure": "unknown (part of Managed Care 43% of HCA FY2025 inpatient revenues)",
+      "strength": "strong",
+      "hypothesis": "If Elevance Health expands restrictive nonparticipating-provider and medical-necessity denial policies, then HCA bad-debt/denial write-offs and legal recovery expenses will rise within two quarters.",
+      "source": "Becker's Hospital Review (Oct 2026, HCA multi-state lawsuit vs Anthem Blue Cross Blue Shield Georgia)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CI",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA provides hospital and outpatient services to The Cigna Group commercial members, having finalized a multi-year New Hampshire network renewal in December 2026.",
+      "revenue_exposure": "unknown (part of Managed Care 43% of HCA FY2025 inpatient revenues)",
+      "strength": "strong",
+      "hypothesis": "If Cigna commercial enrollment declines in HCA core states due to employer plan switching, then HCA commercial payer mix share will fall by >50 bps within two quarters.",
+      "source": "New Hampshire Insurance Department (Dec 2026, HCA-Cigna multiyear agreement)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA treats Humana Medicare Advantage enrollees across its acute-care hospitals and outpatient centers, particularly in core Southeastern and Texas markets.",
+      "revenue_exposure": "unknown (part of Managed Medicare 20% of HCA FY2025 inpatient revenues)",
+      "strength": "strong",
+      "hypothesis": "If Humana trims Medicare Advantage plan benefits or narrows hospital networks to protect margins, then HCA Managed Medicare admission growth will slow within two quarters.",
+      "source": "HCA Healthcare FY2025 Form 10-K (filed Feb 2026) and Fierce Healthcare (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA provides in-network hospital and surgical care to CVS Health's Aetna commercial and Medicare Advantage health plan members.",
+      "revenue_exposure": "unknown (part of Managed Care 43% and Managed Medicare 20% of HCA FY2025 inpatient revenues)",
+      "strength": "strong",
+      "hypothesis": "If Aetna accelerates site-of-care steerage toward freestanding ASCs over hospital outpatient departments, then HCA hospital outpatient surgical margin growth will compress within three quarters.",
+      "source": "HCA Healthcare FY2025 Form 10-K (filed Feb 2026) and Healthcare Dive (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "HCA uses Google Cloud BigQuery and Healthcare APIs as its enterprise data analytics backbone and serves as a launch partner for Gemini for Healthcare and AI-powered Nurse Handoff tools.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If HCA scales Google Cloud Gemini agentic clinical documentation across >150 hospitals, then HCA nurse overtime and administrative labor expense as a % of revenue will decline within four quarters.",
+      "source": "Google Cloud Press Corner & HCA Healthcare announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "HCA built its proprietary Timpani nurse staffing and scheduling platform on Palantir Foundry, deployed across 130+ hospitals and 1,200+ nursing departments by 2026.",
+      "revenue_exposure": "unknown (<5% of PLTR commercial revenue)",
+      "strength": "moderate",
+      "hypothesis": "If legislative or labor union pushback forces HCA to restrict algorithmic scheduling in Timpani, then HCA contract-labor and overtime costs will rise within two quarters.",
+      "source": "Becker's Hospital Review & Nurse.org (late 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WDAY",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "HCA uses Workday human capital management and recruiting portals to manage high-volume clinical hiring, onboarding, and workforce administration across U.S. and UK facilities.",
+      "revenue_exposure": "unknown (<1% of WDAY revenue)",
+      "strength": "moderate",
+      "hypothesis": "If HCA expands enterprise-wide Workday HCM modules across newly acquired outpatient facilities, then HCA HR administrative overhead per employee will decline within four quarters.",
+      "source": "HCA Healthcare Careers / MyWorkdayJobs portals (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "HCA and McKesson operate an oncology research joint venture combining Sarah Cannon Research Institute (SCRI) and US Oncology Research (51% MCK-owned), alongside wholesale drug distribution under HealthTrust GPO.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If McKesson expands USOR/SCRI clinical trial enrollment and specialty MSO acquisitions, then HCA inpatient oncology referral capture could face outpatient competition within three quarters.",
+      "source": "McKesson & Sarah Cannon Research Institute filings/releases (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cencora supplies pharmaceuticals and specialty drugs to HCA facilities under HealthTrust GPO master contracts while expanding competing community oncology MSOs.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cencora shifts specialty drug volume toward its owned physician MSO networks (OneOncology), then HCA outpatient infusion buy-and-bill volume growth will decelerate within three quarters.",
+      "source": "Drug Channels & HealthTrust Performance Group industry reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Cardinal Health distributes pharmaceuticals and medical-surgical consumables to HCA hospitals and ASCs under HealthTrust Performance Group agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health experiences supply-chain disruption or generic drug shortages on HealthTrust-contracted lines, then HCA medical-surgical supply costs per admission will spike within one quarter.",
+      "source": "HealthTrust Performance Group & Healthcare Management Academy reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ISRG",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "HCA purchases Intuitive Surgical da Vinci robotic surgical systems (including da Vinci 5) and recurring instruments/accessories for minimally invasive procedures across its hospitals.",
+      "revenue_exposure": "unknown (~1-3% est. of ISRG U.S. system placements)",
+      "strength": "strong",
+      "hypothesis": "If HCA slows hospital capital expenditures due to ACA uninsured volume pressure as warned in July 2026, then ISRG U.S. hospital system placement growth will decelerate within two quarters.",
+      "source": "HCA Florida Healthcare releases & Seeking Alpha / Investing.com (Jul 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEHC",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "HCA partners with GE HealthCare for Medical Technology Advanced Services (MTAS) fleet management and CareIntellect for Perinatal cloud monitoring across its hospital network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If HCA defers diagnostic imaging equipment upgrades due to margin compression, then GEHC U.S. imaging order growth will soften within two quarters.",
+      "source": "GE HealthCare press releases & MD+DI (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MDT",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "HCA purchases cardiovascular, surgical, and pulsed-field ablation devices (such as Affera PFA at HCA Healthcare UK) from Medtronic.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HCA accelerates adoption of Medtronic's Affera PFA and Hugo RAS systems across U.S. hospitals, then MDT U.S. cardiac ablation revenue growth will outperform peers within three quarters.",
+      "source": "HCA Healthcare UK releases & MedTech Dive (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SYK",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "HCA procures orthopedic implants and Mako robotic-arm surgical systems from Stryker for joint replacement procedures in acute and ambulatory settings.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If HCA shifts orthopedic volume toward freestanding ASCs and tightens inpatient capex budgets, then SYK U.S. Mako capital order growth will moderate within two quarters.",
+      "source": "Seeking Alpha & MD+DI (Jul 2026 medtech sell-off coverage)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "THC",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Tenet Healthcare competes directly with HCA in overlapping U.S. acute-care hospital and ambulatory surgery center (USPI) markets for patients, physicians, nurses, and commercial payer contracts.",
+      "revenue_exposure": "not applicable",
+      "strength": "strong",
+      "hypothesis": "If Tenet expands USPI ambulatory surgery centers in HCA's core Texas and Florida markets, then HCA outpatient surgical share in those MSAs will erode within three quarters.",
+      "source": "HCA Healthcare FY2025 Form 10-K (filed Feb 2026) and Becker's Hospital Review (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UHS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Universal Health Services competes with HCA in overlapping U.S. acute-care hospital markets and for clinical nursing labor and managed care contracts.",
+      "revenue_exposure": "not applicable",
+      "strength": "moderate",
+      "hypothesis": "If UHS increases nurse sign-on bonuses and wage rates in shared Sunbelt markets, then HCA local labor cost per adjusted admission will rise within two quarters.",
+      "source": "HCA Healthcare FY2025 Form 10-K (filed Feb 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "In FY2025 (total revenue $75,600M), HCA Healthcare did not disclose any single commercial insurer exceeding 10% of revenue. By payer category, Managed Care & Insurers accounted for 32% of admissions and 43% of inpatient revenues; Managed Medicare 27% of admissions and 20% of inpatient revenues; Traditional Medicare 19% of admissions and 20% of inpatient revenues; Managed Medicaid 11% of admissions and 5% of inpatient revenues; Traditional Medicaid 4% of admissions and 12% of inpatient revenues; and Uninsured 7% of admissions.",
+  "key_risks": [
+    "Heavy reliance on government reimbursement (Medicare and Medicaid combined exceed 40% of inpatient revenues), exposing margins to federal rate cuts, sequestration, and state Medicaid supplemental payment timing.",
+    "Intensifying commercial payer friction, prior-authorization denials, and ACA marketplace subsidy/enrollment shifts driving higher uninsured volumes and litigation (e.g., 2026 Elevance/Anthem lawsuit).",
+    "Nursing and physician labor shortages and wage inflation constraining hospital bed capacity and elevating operating expenses.",
+    "Cybersecurity, ransomware, and third-party vendor data breach risks alongside complex EHR and AI platform rollouts.",
+    "Substantial debt load exposing HCA to refinancing and variable interest-rate risks.",
+    "Geographic concentration in hurricane- and flood-prone Southeastern and Gulf Coast states (notably Florida and Texas)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:48:34",
+    "seconds": 61
+  }
+}

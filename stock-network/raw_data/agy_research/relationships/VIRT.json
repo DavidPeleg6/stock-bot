@@ -1,0 +1,206 @@
+{
+  "ticker": "VIRT",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "SCHW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu Americas LLC pays payment for order flow (PFOF) to Charles Schwab for routing non-directed retail equity and options order flow to Virtu's wholesale market-making engine.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Charles Schwab's retail equity and options trading volume declines by 20% YoY, then Virtu's Market Making Adjusted Net Trading Income will decline by at least 5% within two quarters.",
+      "source": "Charles Schwab SEC Rule 606 Held NMS Stocks and Options Order Routing Public Reports (2025-2026), https://www.schwab.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu Americas LLC serves as a primary wholesale market center receiving non-directed retail equity and options order flow from Robinhood Financial and Robinhood Securities under PFOF agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Robinhood shifts 25% of its non-directed retail order flow away from Virtu Americas LLC to competing wholesalers, then Virtu's U.S. retail wholesaling market share and net trading income will drop measurably within one quarter.",
+      "source": "Robinhood Financial LLC & Robinhood Securities, LLC SEC Rule 606(a) Quarterly Reports (2025-2026), https://www.robinhood.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Morgan Stanley's E*TRADE subsidiary routes non-directed retail equity and options orders to Virtu Americas LLC under disclosed PFOF and execution-quality arrangements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley's E*TRADE reduces order routing allocation to Virtu Americas LLC by 15% in its Rule 606 disclosures, then Virtu's retail wholesaling volume will underperform industry retail volume growth over the next two quarters.",
+      "source": "E*TRADE from Morgan Stanley Quarterly Order Routing Report (SEC Rule 606, 2025-2026), https://us.etrade.com/l/quarterly-order-routing-report",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBKR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Interactive Brokers routes non-directed retail equity and options orders (including IBKR-LITE) to Virtu Americas LLC, providing high-volume retail order flow for Virtu's market-making desk.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Interactive Brokers alters its IBKR-LITE smart-routing weights away from Virtu Americas LLC, then Virtu's Rule 605 executed share volume will decline within one quarter.",
+      "source": "Interactive Brokers Regulatory Reports / SEC Rule 606 Disclosures (2025-2026), https://www.interactivebrokers.com/regulatoryreports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu trades equities, options, and commodities across Intercontinental Exchange venues including NYSE and ICE Futures, paying exchange, colocation, and market data fees while also maintaining its primary stock listing on NYSE.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Intercontinental Exchange raises NYSE and ICE Futures market data and colocation fees by 10%, then Virtu's brokerage, exchange, and clearance fee ratio will increase within two quarters.",
+      "source": "Virtu Financial FY2025 Form 10-K (filed Feb 2026) and NYSE listing disclosures, https://www.virtu.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu executes trades and provides liquidity across Nasdaq equities, options, and futures markets while consuming low-latency Nasdaq market data feeds and paying net exchange fees.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq modifies its maker-taker fee rebates on U.S. equities by 15%, then Virtu's net exchange fee expense as a percentage of trading income will shift within one quarter.",
+      "source": "Virtu Financial FY2025 Form 10-K (filed Feb 2026) and Nasdaq market center disclosures, https://www.nasdaq.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CME",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu operates as an electronic market maker in commodities, FX, and financial futures on CME Group exchanges and purchases real-time CME market data feeds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CME Group futures trading volatility and volume spike by 25% QoQ, then Virtu's non-customer FICC market-making Adjusted Net Trading Income will increase within the same quarter.",
+      "source": "Virtu Financial FY2025 Form 10-K & Q3 2026 Earnings Call Transcript, https://www.virtu.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CBOE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Virtu provides liquidity across Cboe Global Markets' U.S. and European equities and options exchanges (BZX, BYX, EDGX, EDGA) and consumes Cboe market data feeds.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cboe Global Markets experiences a 20% decline in U.S. multi-listed options volume, then Virtu's options market-making revenue contribution will contract within one quarter.",
+      "source": "Cboe Global Markets exchange disclosures & Virtu Financial FY2025 Form 10-K, https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "JPMorgan Chase Bank, N.A. serves as administrative agent, collateral agent, joint lead arranger, and lender on Virtu's $2.03 billion senior secured Term B-2 credit facility, alongside prime clearing and financing services.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Term SOFR rises by 100 bps, then Virtu's interest expense on its JPMorgan-agented $2.03B Term B-2 credit facility will increase proportionally within one quarter.",
+      "source": "Virtu Financial Form 8-K / Amendment No. 4 to Credit Agreement (July 23, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Goldman Sachs Bank USA acts as joint lead arranger and bookrunner on Virtu's July 2026 Amendment No. 4 $500 million incremental Term B-2 loan facility and provides institutional financing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Goldman Sachs tightens prime brokerage and syndicated lending spreads for non-bank market makers, then Virtu's incremental debt refinancing costs will rise within two quarters.",
+      "source": "Virtu Financial Form 8-K / Amendment No. 4 to Credit Agreement (July 23, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "BofA Securities, Inc. serves as joint lead arranger and bookrunner on Virtu's July 2026 Amendment No. 4 $500 million incremental senior secured Term B-2 credit facility.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Bank of America reduces syndicated credit commitments to electronic trading firms, then Virtu's cost of debt capital on future term loan amendments will increase within four quarters.",
+      "source": "Virtu Financial Form 8-K / Amendment No. 4 to Credit Agreement (July 23, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BCS",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Barclays Bank PLC serves as joint lead arranger and bookrunner on Virtu's July 2026 Amendment No. 4 $500 million incremental senior secured Term B-2 credit facility.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Barclays Bank PLC scales back European and U.S. leveraged loan underwriting for financial intermediaries, then Virtu will face higher syndication fees on its next debt facility amendment within four quarters.",
+      "source": "Virtu Financial Form 8-K / Amendment No. 4 to Credit Agreement (July 23, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "RBC Capital Markets (Royal Bank of Canada) serves as joint lead arranger and bookrunner on Virtu's July 2026 Amendment No. 4 $500 million incremental Term B-2 credit facility.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If RBC Capital Markets curtails balance sheet allocation to market-maker credit facilities, then Virtu's available incremental term debt capacity will tighten within four quarters.",
+      "source": "Virtu Financial Form 8-K / Amendment No. 4 to Credit Agreement (July 23, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Virtu participates as an institutional liquidity provider on Coinbase Derivatives' 24/7 CFTC-regulated Bitcoin and Ethereum futures launched in 2025 and collaborates with Coinbase as a first-party data publisher on the Pyth Network.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase Derivatives' 24/7 crypto futures average daily volume doubles over two consecutive quarters, then Virtu's digital asset market-making revenue contribution will expand within two quarters.",
+      "source": "Bitcoin Magazine & Pyth Network publisher reports (2025-2026), https://pyth.network",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TW",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Virtu Financial and Tradeweb (with M1X Global) executed the first fully on-chain repo transaction using sovereign digital bond USDM1 on the Canton Network via Tradeweb's institutional venue in August 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Tradeweb scales atomic on-chain repo settlement across institutional fixed-income clients in 2027, then Virtu's fixed-income liquidity provision and collateral efficiency will improve within four quarters.",
+      "source": "Tradeweb & Virtu Financial Press Release (August 2026), https://www.tradeweb.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FLTLF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Flow Traders is a publicly traded electronic market maker specializing in ETFs/ETPs, fixed income, and digital assets that directly competes with Virtu for global institutional and ETP liquidity.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Flow Traders expands its U.S. equity and options ETP market-making share by 200 bps, then Virtu's ETP net trading income growth will lag overall ETP market volume over the next two quarters.",
+      "source": "Virtu Financial FY2025 Form 10-K & industry peer comparisons (2025-2026), https://www.sec.gov",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Virtu utilizes Amazon Web Services (AWS) cloud compute and storage alongside low-latency on-premise servers for historical market data processing, analytics, and machine learning workloads.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Virtu accelerates its AI and quantitative research compute pivot on AWS, then Virtu's communications and data processing expenses will rise faster than headcount costs over the next four quarters.",
+      "source": "AWS financial services & Virtu technology disclosures (2025-2026), https://aws.amazon.com",
+      "confidence": "low"
+    }
+  ],
+  "customer_concentration_note": "Virtu Financial does not disclose any single customer accounting for 10% or more of consolidated revenues in its FY2025 Form 10-K; however, its Market Making segment depends heavily on aggregate U.S. retail order flow routed from top retail broker-dealers (including SCHW, HOOD, MS/E*TRADE, and IBKR) and faces intense competition from private wholesale market makers Citadel Securities, Jane Street, Hudson River Trading, and GTS.",
+  "key_risks": [
+    "Regulatory restrictions or bans on Payment for Order Flow (PFOF) and SEC Rule 605/606 market structure changes could compress retail wholesaling margins.",
+    "High concentration of retail order flow among a handful of mega-brokers (SCHW, HOOD, MS) creates routing reallocation risk if Virtu's price-improvement metrics lag Citadel Securities or Jane Street.",
+    "Dependence on major exchanges (ICE/NYSE, NDAQ, CME, CBOE) exposes Virtu to rising exchange transaction, colocation, and market data fees.",
+    "Elevated debt load ($2.03B senior secured Term B-2 facility as of July 2026) exposes earnings to higher-for-longer SOFR interest rates.",
+    "Low-volatility equity regimes can compress bid-ask spreads and reduce trading income if cross-asset diversification (options, FICC, crypto) does not offset equity lulls."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:47:30",
+    "seconds": 64
+  }
+}

@@ -7135,5 +7135,65 @@
       ],
       "score": 0.7271
     }
+  },
+  {
+    "ticker": "SHOP",
+    "counterparty": "DASH",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "DoorDash launched a native sales channel integration inside the Shopify App Store and Admin on July 14, 2026, enabling U.S. brick-and-mortar Shopify merchants to sync catalogs and fulfill same-day local orders via DoorDash.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If DoorDash expands adoption of its native Shopify sales channel among U.S. retail merchants, then DoorDash non-restaurant retail gross order value and Shopify offline merchant omnichannel GMV will both increase over the next 2-4 quarters.",
+    "source": "DoorDash and Shopify official integration announcement, July 14, 2026 (doordash.com, shopify.com)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.524,
+      "excess_corr_3m": 0.447,
+      "lead_lag": {
+        "leader": "DASH",
+        "lag": 5,
+        "r": 0.1341
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL",
+        "MA",
+        "TOST",
+        "UBER",
+        "WMT",
+        "XYZ"
+      ],
+      "score": 0.7927
+    }
+  },
+  {
+    "ticker": "ZM",
+    "counterparty": "VEEV",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Zoom and Veeva maintain an established technology partnership and native integration embedding Zoom enterprise video meetings and automated attendee reconciliation into Veeva CRM, Vault CRM, and Veeva Engage for life sciences.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Veeva accelerates customer migration from legacy Veeva CRM to Vault CRM with native Zoom integration, then Zoom enterprise seat retention among life sciences accounts will remain stable or improve over the next 2-4 quarters.",
+    "source": "Veeva Vault CRM / Veeva CRM integration documentation and Zoom App Marketplace (veeva.com, zoom.us, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.469,
+      "excess_corr_3m": 0.5,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "FIVN",
+        "MSFT",
+        "ORCL"
+      ],
+      "score": 0.7242
+    }
   }
 ]

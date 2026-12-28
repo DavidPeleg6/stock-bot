@@ -1,0 +1,95 @@
+{
+  "ticker": "SKYW",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "UAL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SkyWest operates regional flights as United Express using E175 and CRJ550/700 aircraft under capacity purchase and prorate agreements, representing its largest mainline partner.",
+      "revenue_exposure": "unknown (exact revenue not broken out in FY2025 10-K; ~940 of ~2,260 daily departures, or ~41.6% of scheduled departures, within flying agreements representing 95.7% of SKYW's $4.06B FY2025 revenue)",
+      "strength": "critical",
+      "hypothesis": "If UAL reduces regional Express block-hour schedules or modifies pilot scope-clause allocations, then SKYW's contract flying revenue and E175 utilization will decline within 1-2 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K and Q3 2026 Earnings Release (Oct 29, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SkyWest operates regional flights as Delta Connection using E175, CRJ900, and CRJ700 aircraft under capacity purchase and prorate agreements.",
+      "revenue_exposure": "unknown (exact revenue not broken out in FY2025 10-K; ~680 of ~2,260 daily departures, or ~30.1% of scheduled departures)",
+      "strength": "critical",
+      "hypothesis": "If DAL shifts regional flying toward its wholly owned Endeavor Air subsidiary or trims Delta Connection capacity, then SKYW's block-hour production will decrease within 2-4 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAL",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SkyWest operates regional flights as American Eagle using E175 and CRJ700 aircraft under capacity purchase and prorate agreements.",
+      "revenue_exposure": "unknown (exact revenue not broken out in FY2025 10-K; ~420 of ~2,260 daily departures, or ~18.6% of scheduled departures)",
+      "strength": "strong",
+      "hypothesis": "If AAL accelerates retirement of 50-seat regional jets in favor of dual-class E175s allocated to SKYW, then SKYW's American Eagle block hours and revenue per departure will increase within 2-4 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ALK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "SkyWest operates Embraer E175 regional flights for Alaska Airlines under capacity purchase agreements (outside tracked universe, expansion candidate).",
+      "revenue_exposure": "unknown (exact revenue not broken out in FY2025 10-K; ~210 of ~2,260 daily departures, or ~9.3% of scheduled departures, including 42 E175s under CPA)",
+      "strength": "strong",
+      "hypothesis": "If ALK expands Pacific Northwest regional routes with additional E175 allocations to SKYW rather than wholly owned Horizon Air, then SKYW's Alaska CPA fleet count will grow within 2-4 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K and Q1-Q3 2026 Earnings Updates",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EMBJ",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Embraer S.A. (NYSE ticker changed from ERJ to EMBJ on Nov 3, 2025; expansion candidate) supplies E175 regional jets and heavy airframe maintenance for SKYW's core growth fleet.",
+      "revenue_exposure": "unknown (SKYW had firm purchase commitments for 69 E175s and spare engines totaling ~$2.3B as of Dec 31, 2025)",
+      "strength": "critical",
+      "hypothesis": "If EMBJ experiences E175 final-assembly or supply-chain delivery delays, then SKYW's scheduled 2027-2028 fleet additions and CPA revenue growth will slip within 1-3 quarters.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K and Embraer NYSE Ticker Change Notice (Nov 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "GE Aerospace is the exclusive engine supplier for SKYW's entire regional fleet, providing CF34-3B, CF34-8C, and CF34-8E engines and spare units.",
+      "revenue_exposure": "unknown (over 1,200 CF34 engines in SKYW's fleet, plus July 2025 order for CF34-8E engines and spares for 60 new E175s)",
+      "strength": "critical",
+      "hypothesis": "If GE experiences CF34-8E production or MRO parts bottlenecks, then SKYW's new E175 inductions and fleet completion rates will face delays within 1-2 quarters.",
+      "source": "GE Aerospace Press Release (July 2025, https://www.geaerospace.com) and SkyWest FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RJET",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Republic Airways Holdings Inc. (merged with Mesa Air Group on Nov 25, 2025; expansion candidate) is SKYW's largest independent regional airline competitor operating 310+ Embraer E-Jets for AAL, DAL, and UAL.",
+      "revenue_exposure": "unknown (0% direct revenue; competes for mainline CPA renewals, E175 allocations, and regional pilots)",
+      "strength": "strong",
+      "hypothesis": "If RJET leverages its post-merger scale to win incremental E175 CPA contracts or offer higher pilot pay at UAL, DAL, or AAL, then SKYW will face tighter CPA margins or slower fleet growth within 2-4 quarters.",
+      "source": "Republic Airways & Mesa Air Group Merger Completion Release (Nov 25, 2025)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Substantially all of SkyWest's operating revenue ($4.06B in FY2025, with 95.7% from flying agreements and ~84% of flying agreement revenue under fixed-fee CPAs) is concentrated across four major U.S. airline partners: United Airlines (~940 daily departures), Delta Air Lines (~680 daily departures), American Airlines (~420 daily departures), and Alaska Airlines (~210 daily departures).",
+  "key_risks": [
+    "Extreme customer concentration across four mainline airline partners (UAL, DAL, AAL, ALK) whose scheduling, insourcing to wholly owned regionals, and pilot scope clauses directly dictate SKYW's capacity.",
+    "Single-OEM and single-engine supplier dependency on Embraer (EMBJ) for E175 aircraft and GE Aerospace (GE) for CF34-series engines and spares, creating exposure to delivery delays and maintenance bottlenecks.",
+    "Elevated fuel cost and fare volatility in the ~16% prorate and charter segment (prorate fuel rose to $4.56/gal in Q3 2026) where costs are not reimbursed by mainline partners.",
+    "Heightened competitive pressure for pilot recruitment and mainline CPA renewals following the November 2025 merger of Republic Airways and Mesa Air Group (RJET)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:47:27",
+    "seconds": 60
+  }
+}

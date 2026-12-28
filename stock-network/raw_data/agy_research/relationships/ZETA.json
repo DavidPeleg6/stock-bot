@@ -1,0 +1,217 @@
+{
+  "ticker": "ZETA",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Zeta hosts its Zeta Marketing Platform (ZMP) on the Zeta Hybrid Cloud, utilizing AWS infrastructure including Amazon S3 Tables, Amazon EMR, and Amazon MSK to process petabyte-scale consumer data.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a major multi-region outage or raises S3/EMR compute pricing materially, then ZETA's platform availability or gross margins will compress within 1-2 quarters.",
+      "source": "Zeta Global FY2025 Form 10-K (2026) and AWS/Zeta Global technical case studies (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Zeta utilizes Google Cloud as part of its public cloud pairing within the Zeta Hybrid Cloud architecture to balance workload efficiency and performance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Google Cloud alters enterprise egress or compute pricing for ad-tech workloads, then ZETA's cost of revenue will shift within 1-2 quarters.",
+      "source": "Zeta Global FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Zeta utilizes Microsoft Azure alongside AWS and Google Cloud within the Zeta Hybrid Cloud to host and scale the Zeta Marketing Platform.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft Azure modifies enterprise hosting terms or suffers regional capacity constraints, then ZETA will shift workloads across its hybrid cloud within 1-2 quarters.",
+      "source": "Zeta Global FY2025 Form 10-K (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PLTR",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "In June 2026, Zeta and Palantir signed a 7-year strategic partnership rearchitecting Zeta Data Cloud on Palantir Foundry to power AthenaOS, expanded in December 2026 to integrate Tealium real-time data.",
+      "revenue_exposure": "~5-8% of ZETA FY2025 revenue at scale (management targets >$100M incremental annual revenue vs. $1.305B FY2025 revenue)",
+      "strength": "strong",
+      "hypothesis": "If enterprise adoption of the joint Palantir Foundry and AthenaOS stack accelerates as projected, then ZETA will realize over $100M in incremental annual revenue within 24 months.",
+      "source": "Zeta Global Q3 2026 Earnings Call (Nov 2026) & Zeta Global/Palantir Press Releases (June & Dec 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zeta integrates with Snowflake Data Clean Rooms via the Zeta Media Engine Powered by Snowflake and co-spearheaded Snowflake's Open Semantic Interchange (OSI) in May 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprises standardize customer data governance on Snowflake Data Clean Rooms and OSI, then ZETA's enterprise RFP win rate and data-cloud attach rate will increase within 2-4 quarters.",
+      "source": "Zeta Global Press Releases (May 2026) & Investor Communications (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Zeta developed specialized Athena Inference Models (AIM) using NVIDIA Nemotron (with Fireworks) to power low-latency agentic AI workflows in AthenaOS.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA Nemotron inference efficiency improves or GPU compute costs decline, then ZETA's AI inference unit costs for AthenaOS will decrease within 2-3 quarters.",
+      "source": "Zeta Global AthenaOS Launch Announcements (Late 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "T-Mobile uses the Zeta Marketing Platform to power large-scale digital customer acquisition and device/network-pass marketing journeys.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile increases or shifts its subscriber acquisition budget toward owned and programmatic channels, then ZETA's telecom vertical revenue will move in tandem within 1-2 quarters.",
+      "source": "Industry Award Disclosures / IAC Awards & Communicator Awards (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AXP",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "American Express is a longstanding enterprise client leveraging Zeta's data-driven marketing and identity resolution solutions.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If American Express consolidates its marketing stack onto a competing CDP, then ZETA's financial services vertical growth would decelerate within 2-4 quarters.",
+      "source": "Business Wire & Industry Disclosures (2025-2026)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "PUBGY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Publicis Groupe integrates Zeta's data and intelligence capabilities for programmatic marketing and first-party data onboarding, while also competing via its Epsilon and newly acquired LiveRamp assets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Publicis Groupe prioritizes its newly acquired LiveRamp and Epsilon assets over third-party identity partners, then ZETA's agency-channeled spend from Publicis will slow within 2-4 quarters.",
+      "source": "Zeta Global Partner Disclosures & Adweek/Digiday Agency Consolidation Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "OMC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Omnicom integrates Zeta's platform and SuperGraph identity data across agency trading desks and planning workflows, a relationship Zeta views as an expansion opportunity post-IPG merger.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Omnicom standardizes post-IPG merger media buying and data activation across fewer tech vendors, then ZETA's agency-channel volume could expand or consolidate within 2-4 quarters.",
+      "source": "Zeta Global Management Commentary & Digiday (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Salesforce Marketing Cloud and Data Cloud compete directly with ZMP for enterprise CDP, omnichannel marketing automation, and AI-driven customer engagement budgets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Salesforce's acquisition of Braze and Data Cloud bundling gain enterprise share, then ZETA's super-scaled customer net additions or RFP win rates will face headwinds within 2-4 quarters.",
+      "source": "Zeta Global Market Positioning & MarTech Competitive Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADBE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Adobe Experience Platform and Journey Optimizer compete directly with Zeta for Fortune 500 marketing cloud and customer journey orchestration contracts.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprises accelerate legacy MarTech replacement cycles away from Adobe Experience Platform, then ZETA's RFP pipeline growth (>100% YoY in 2026) will sustain above-20% revenue growth over the next 4 quarters.",
+      "source": "Zeta Global Earnings Call Commentary & Competitive Landscape Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BRZE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Braze competes with Zeta in real-time cross-channel customer engagement and lifecycle messaging, particularly for mobile-first consumer brands.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Braze integrates deeply into Salesforce post-acquisition to offer bundled CRM+messaging, then ZETA will face stiffer win-rate competition in mid-to-enterprise B2C deals within 2-4 quarters.",
+      "source": "MarTech Competitive Reports & Industry News (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "KVYO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Klaviyo competes in automated email/SMS marketing and customer data activation, though Klaviyo focuses primarily on mid-market/DTC e-commerce whereas Zeta targets large enterprises.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Klaviyo moves upmarket into enterprise omnichannel accounts with expanded data tools, then ZETA's mid-market and retail e-commerce pipeline will experience pricing pressure within 2-4 quarters.",
+      "source": "MarTech Competitive Benchmarks (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "The Trade Desk competes with Zeta's DSP for open-web programmatic and CTV advertising budgets, though TTD is pure-play ad-tech while Zeta bundles owned martech with paid media.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If large advertisers unbundle programmatic DSP spend from martech platforms in favor of independent DSPs like TTD, then ZETA's integrated paid-media revenue mix will decelerate within 2-4 quarters.",
+      "source": "Ad-Tech Industry Comparisons & Digiday (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HUBS",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "ZMP offers native channel integrations to sync customer data and triggers with HubSpot CRM, while also competing in adjacent marketing automation.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If HubSpot expands its upmarket enterprise AI marketing suite, then ZETA's mid-market cross-sell opportunities with HubSpot CRM users will narrow within 2-4 quarters.",
+      "source": "Zeta Global Integrations Documentation & Analyst Benchmarking (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TWLO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Twilio Segment competes with Zeta Data Cloud and newly acquired Tealium in customer data platform (CDP) event collection and real-time data routing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Zeta successfully cross-sells Tealium's real-time CDP into its enterprise base, then Twilio Segment's enterprise CDP net retention will face pressure within 2-4 quarters.",
+      "source": "CDP Competitive Analyses & Zeta Global Tealium Acquisition Disclosures (2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "WPP",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "WPP (expansion candidate, NYSE: WPP) is a major global agency holding company operating in Zeta's agency ecosystem while also competing in data/AI marketing via WPP's InfoSum acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If WPP consolidates client identity resolution onto InfoSum across its agencies, then ZETA's data-graph activation volume through WPP agencies will soften within 2-4 quarters.",
+      "source": "Zeta Global Agency Commentary & Adweek (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Zeta Global's FY2025 Form 10-K, one unnamed customer accounted for more than 10% of total revenues in FY2025 (vs. none in FY2024) and one customer represented more than 10% of accounts receivable as of December 31, 2025 and 2024. Broader revenue is anchored by 184 'super-scaled' customers (>$1M TTM revenue) generating 87% of FY2025 total revenue ($1.305B).",
+  "key_risks": [
+    "Customer concentration emerged in FY2025 with one unnamed customer exceeding 10% of total revenue and >10% of accounts receivable (FY2025 10-K).",
+    "Heavy operational reliance on third-party public cloud infrastructure (AWS, Google Cloud, Azure) within the Zeta Hybrid Cloud for real-time data processing and margin stability.",
+    "Privacy regulation (GDPR, CCPA/CPRA, state privacy laws) and deprecation/restriction of third-party cookies and mobile identifiers (IDFA) threatening data-graph efficacy.",
+    "Integration and execution risks from aggressive M&A, including Marigold's Enterprise Business (Nov 2025) and Tealium (up to $725M agreement in late 2026).",
+    "Intensifying competition from consolidated mega-cap suites (Salesforce/Braze, Adobe) and agency holdco vertical integration (Publicis/LiveRamp, Omnicom/IPG)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:49:38",
+    "seconds": 58
+  }
+}

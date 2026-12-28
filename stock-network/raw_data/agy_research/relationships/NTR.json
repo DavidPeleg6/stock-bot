@@ -1,0 +1,162 @@
+{
+  "ticker": "NTR",
+  "as_of": "2026-12-28",
+  "relationships": [
+    {
+      "counterparty": "CNI",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Class I freight railroad hauling Nutrien's Saskatchewan potash unit trains (including Canpotex offshore exports) to West Coast marine terminals such as Neptune Terminals in Vancouver.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CNI experiences a labor strike or major Western Canadian rail outage lasting more than two weeks, then NTR's quarterly potash export sales volumes will decline by at least 10% within 90 days.",
+      "source": "Nutrien 2025 Annual Report (Form 40-F, Feb 2026); Canpotex & CBC Rail Coverage (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Class I freight railroad transporting Nutrien's Saskatchewan potash unit trains and North American fertilizer shipments to export ports and domestic agricultural hubs.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If CPKC raises Western Canadian bulk rail freight tariffs or faces corridor congestion, then NTR's potash logistics and freight cost per tonne will increase within 1-2 quarters.",
+      "source": "Nutrien 2025 Annual Report (Feb 2026); CPKC 2025-2026 Crop Year Operational Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UNP",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "US Class I railroad interconnecting with Canadian carriers to distribute Nutrien's potash, nitrogen, and phosphate products across Western US farm markets and Pacific Northwest ports.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If UNP's bulk agricultural carload service velocity deteriorates across Western US corridors, then NTR's North American fertilizer inventory prepositioning ahead of spring planting will be delayed within 1 quarter.",
+      "source": "USDA Rail & Freight Reports (2025); Nutrien Port of Longview & Logistics Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CF",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Pure-play North American nitrogen and ammonia producer competing directly with Nutrien's Nitrogen segment ($2,147M FY2025 Adjusted EBITDA) on North American natural gas-advantaged fertilizer and low-carbon ammonia.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CF expands North American ammonia capacity or achieves higher utilization (>95%) while global urea/ammonia prices soften, then NTR's Nitrogen segment gross margins will compress within 2 quarters.",
+      "source": "Nutrien 2025 Annual Report (Feb 2026); CF Industries 2025-2026 Market & Faustina Acquisition Releases",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Strategic digital agronomy integration linking Nutrien Ag Solutions Digital Hub with John Deere Operations Center to wirelessly push variable-rate prescriptions and dispatch custom application equipment.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If DE's Operations Center adoption among North American row-crop growers rises by 10% year-over-year, then NTR's Retail digital prescription acreage and proprietary crop input attach rates will increase within 2 planting seasons.",
+      "source": "Nutrien Ag Solutions & Precision Farming Dealer Digital Partnership Coverage (2023-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise ERP, procurement, and retail platform provider (SAP S/4HANA, SAP BTP, SAP Fiori, SAP Business Network) running Nutrien's global finance, vendor invoicing, and Nutrien Ag Solutions retail branches.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If NTR expands its SAP BTP and Mobile Start retail rollout from Australia into additional North American retail locations, then NTR's Retail SG&A as a percentage of gross margin will decline within 4 quarters.",
+      "source": "Nutrien Ag Solutions 2025 SAP Best Tech Awards Release; SAP & Nutrien Vendor Network Disclosures (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Cloud infrastructure provider (AWS) hosting Nutrien's centralized operational technology data lake for brownfield potash and nitrogen plant analytics and predictive maintenance.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NTR scales its AWS-hosted predictive maintenance analytics across all six Saskatchewan potash mines, then unplanned plant downtime in Potash and Nitrogen will decrease within 4 quarters.",
+      "source": "AWS & Nutrien Industrial OT Data Lake Case Study (2024-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Enterprise workplace software provider (Microsoft Viva and M365) supporting internal communications and collaboration across Nutrien's global retail and mining workforce.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If NTR consolidates frontline retail branch tools onto MSFT's collaboration suite, then NTR's IT workplace licensing spend with MSFT will grow modestly over 4 quarters.",
+      "source": "2toLead & Nutrien Digital Workplace Implementation Coverage (2024-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MOS",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "50/50 joint venture partner in Canpotex Limited (which markets all offshore Saskatchewan potash exports, representing 57% of NTR's FY2025 potash sales revenue) and direct competitor in potash and phosphate.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If MOS experiences prolonged mine downtime at Esterhazy or Colonsay, then NTR's share of Canpotex offshore potash shipment allocations (~63-64% baseline) will increase within 1-2 quarters.",
+      "source": "Nutrien 2025 Annual Report Note 3 (Feb 2026); Mosaic SEC Filings & Canpotex Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BHP",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Emerging Saskatchewan potash competitor developing the Jansen Potash Project, having signed 4-year rail contracts with CN and CPKC in June 2026 ahead of expected 2027 production.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BHP commissions Jansen Stage 1 on schedule in 2027 and ramps shipments through Westshore Terminals, then global potash benchmark prices and NTR's offshore market share will face downward pressure within 4 quarters of first production.",
+      "source": "BHP Rail Agreement Press Release (June 2026); Nutrien 2025-2026 Investor Disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CTVA",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Major agricultural seed and crop protection supplier whose products are distributed through Nutrien Ag Solutions' 1,800+ retail locations, while also competing in biologicals.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CTVA raises wholesale seed or crop protection prices ahead of the North American spring season while farm incomes remain tight, then NTR's Retail segment crop protection gross margins will compress within 2 quarters.",
+      "source": "Nutrien 2025 Annual Report (Feb 2026); Upstream Ag & Crop Input Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BAYRY",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Global seed and crop protection manufacturer supplying major herbicide and seed traits sold through Nutrien Ag Solutions' global agricultural retail network.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If BAYRY faces supply constraints or regulatory restrictions on key herbicide active ingredients, then NTR's Retail crop protection volumes and working capital turns will tighten within 2 quarters.",
+      "source": "Nutrien 2025 Annual Report (Feb 2026); Global Agriculture & Ag-Chem Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "YARIY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Major global nitrogen fertilizer producer competing with Nutrien in international ammonia, urea, and specialty crop nutrition markets.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If European natural gas prices spike by >30%, forcing YARIY to curtail European ammonia capacity, then North American nitrogen producers including NTR will capture higher global clearing prices and margins within 1-2 quarters.",
+      "source": "Nutrien 2025 Annual Report (Feb 2026); Mining.com & Fertilizer Market Reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Nutrien has minimal single-customer concentration risk: its downstream Nutrien Ag Solutions Retail segment serves over 600,000 grower accounts across North America, South America, and Australia, while upstream Potash, Nitrogen, and Phosphate segments sell to thousands of agricultural, industrial, and feed buyers in over 50 countries. The primary commercial channel concentration is offshore potash marketing through Canpotex Limited (50/50 JV with Mosaic), which handled offshore potash sales accounting for 57% of Nutrien's total potash sales revenue in FY2025 (up from 49% in FY2024).",
+  "key_risks": [
+    "Single-corridor Canadian rail and port bottleneck: Nutrien relies critically on CNI and CPKC unit trains from Saskatchewan to West Coast marine terminals (Neptune Terminals), exposing potash export volumes to rail labor strikes and weather disruptions.",
+    "Natural gas feedstock availability and pricing: While North American assets benefit from low AECO/Henry Hub gas, feedstock depletion and contract expiration with NGC in Trinidad forced an indefinite shutdown of Nutrien's Trinidad nitrogen complex in October 2026.",
+    "New low-cost potash supply entry: BHP's Jansen Potash Project in Saskatchewan (with CN and CPKC rail agreements signed in June 2026) threatens long-term global potash supply-demand balance and pricing.",
+    "Retail margin and credit pressure: Regional farm liquidity constraints (notably in Brazil) and compressed plant-health seasons in North America pressured Nutrien Ag Solutions' FY2026 Retail Adjusted EBITDA guidance ($1.72B-$1.85B).",
+    "Geopolitical and trade-flow volatility: Shifts in Belarus/Russia potash sanctions, Chinese nitrogen/phosphate export quotas, and Middle East energy disruptions drive sharp swings in global fertilizer benchmarks."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-28T23:46:26",
+    "seconds": 64
+  }
+}
