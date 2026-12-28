@@ -6799,5 +6799,341 @@
       ],
       "score": 0.7301
     }
+  },
+  {
+    "ticker": "G",
+    "counterparty": "EFX",
+    "direction": "supplies_to",
+    "type": "other",
+    "what": "Genpact provides outsourced computer data processing, application development, maintenance, and administrative BPO services to Equifax (and uses Equifax's The Work Number for employee verification).",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Equifax terminates or materially reduces its third-party data-processing and IT outsourcing contracts, then Genpact's financial-services BPO revenue growth will decelerate within 1-2 quarters.",
+    "source": "Equifax, Inc. Form 10-K (Commitments and Contingencies - Outsourcing Agreements, sec.gov)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.549,
+      "excess_corr_3m": 0.504,
+      "lead_lag": {
+        "leader": "EFX",
+        "lag": 3,
+        "r": -0.1371
+      },
+      "shared_counterparties": [
+        "CRM",
+        "GOOGL",
+        "SNOW",
+        "WDAY"
+      ],
+      "score": 0.835
+    }
+  },
+  {
+    "ticker": "KEYS",
+    "counterparty": "MTSI",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "MACOM supplies official III-V foundry Process Design Kits (PDKs) and component simulation models for Keysight's Advanced Design System (ADS) EDA software for RF, mmWave, and high-speed optical design.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Keysight releases major ADS electro-optical or mmWave PDK updates supporting MACOM's GaN/GaAs or 800G/1.6T processes, then MACOM foundry design-win momentum and Keysight RF/optical EDA adoption will co-move positively within 1-2 quarters.",
+    "source": "Keysight Technologies Foundry Partners & ADS PDK Documentation (https://www.keysight.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.42,
+      "excess_corr_3m": 0.56,
+      "lead_lag": {
+        "leader": "KEYS",
+        "lag": 5,
+        "r": -0.1375
+      },
+      "shared_counterparties": [
+        "AVGO",
+        "COHR",
+        "MRVL",
+        "SMTC"
+      ],
+      "score": 0.799
+    }
+  },
+  {
+    "ticker": "SWK",
+    "counterparty": "MMM",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both Stanley Black & Decker (~15% Home Depot, ~12% Lowe's in FY2025 10-K) and 3M (Consumer Business Group home-improvement lines, though <10% consolidated) sell materially through The Home Depot and Lowe's.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If The Home Depot or Lowe's cuts DIY/pro home-improvement inventory or reports weaker comp-store sales, then both SWK and 3M's Consumer segment will experience order and sell-through headwinds within 1 quarter.",
+    "source": "Stanley Black & Decker FY2025 Form 10-K & 3M Company Form 10-K / Consumer Segment Disclosures (SEC EDGAR, 2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.46,
+      "excess_corr_3m": 0.647,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "EADSY",
+        "F",
+        "GM",
+        "GWW",
+        "HD",
+        "LOW",
+        "SHW",
+        "WMT"
+      ],
+      "score": 0.7934
+    }
+  },
+  {
+    "ticker": "YELP",
+    "counterparty": "EXPE",
+    "direction": "shared_input",
+    "type": "other",
+    "what": "Both Yelp and Expedia Group depend critically on Google Search (Alphabet) for organic SEO and paid SEM user traffic acquisition, while facing disintermediation from Google's native local/travel SERP units.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Google modifies its search algorithm or AI Overviews to further prioritize Google Maps and Google Travel over third-party links, then both Yelp and Expedia will suffer organic traffic declines or higher traffic acquisition costs within 1-2 quarters.",
+    "source": "Yelp Inc. Form 10-K & Expedia Group, Inc. Form 10-K Risk Factors (SEC EDGAR, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.515,
+      "excess_corr_3m": 0.584,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "score": 0.7893
+    }
+  },
+  {
+    "ticker": "BABA",
+    "counterparty": "BILI",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "Strategic e-commerce and performance-advertising partnership linking Bilibili video/creator traffic to Alibaba's Taobao/Tmall storefronts and Double 11 campaigns, alongside Alibaba's ~8% equity stake and Bilibili's related-party purchases of Alibaba Cloud services.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If Alibaba significantly reduces merchant ad subsidies or terminates Taobao/Tmall conversion link-outs on Bilibili, then Bilibili's year-over-year advertising revenue growth will decelerate within two quarters.",
+    "source": "Bilibili Form 20-F (filed April 2026) and SCMP/Yicai Global reporting (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.545,
+      "excess_corr_3m": 0.693,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "DLB",
+        "TCEHY"
+      ],
+      "score": 0.7786
+    }
+  },
+  {
+    "ticker": "SMTC",
+    "counterparty": "NVT",
+    "direction": "shared_customer",
+    "type": "components",
+    "what": "Both supply critical AI rack infrastructure into NVIDIA's Blackwell/GB200 data center ecosystem: Semtech provides CopperEdge/FiberEdge high-speed interconnects validated on NVIDIA 224G SerDes, and nVent supplies liquid-cooling CDUs, manifolds, and heat exchangers for NVIDIA GB200 NVL72/DGX SuperPOD reference architectures.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If NVIDIA delays or cuts shipments of Blackwell/GB200 NVL72 rack systems, then both Semtech's Signal Integrity data center sales and nVent's data center liquid-cooling order growth will miss consensus within one to two quarters.",
+    "source": "Semtech FY2026 earnings/Form 10-K & 2026 OFC/DesignCon releases; nVent Q2 2026 earnings & NVIDIA GB200 reference architecture disclosures",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.464,
+      "excess_corr_3m": 0.583,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "APH",
+        "AVT",
+        "NVDA"
+      ],
+      "score": 0.7635
+    }
+  },
+  {
+    "ticker": "APLD",
+    "counterparty": "BE",
+    "direction": "shared_customer",
+    "type": "customer",
+    "what": "Both companies supply critical AI data center infrastructure to CoreWeave, with Applied Digital leasing 400 MW of HPC data center capacity and Bloom Energy supplying on-site solid oxide fuel cell power.",
+    "revenue_exposure": "APLD: 59% of FY2026 revenue from CoreWeave; BE: unknown",
+    "strength": "strong",
+    "hypothesis": "If CoreWeave reduces or delays its AI data center capacity expansion capex, then Applied Digital's lease revenue ramp and Bloom Energy's AI data center fuel-cell order growth will decelerate within 2 quarters.",
+    "source": "Applied Digital FY2026 Form 10-K (FY ended May 31, 2026); Bloom Energy / CoreWeave strategic partnership release (July 2024, Q3 2025 commissioning)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.452,
+      "excess_corr_3m": 0.551,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CRWV",
+        "EQIX",
+        "NVDA",
+        "ORCL"
+      ],
+      "score": 0.7413
+    }
+  },
+  {
+    "ticker": "ABBNY",
+    "counterparty": "NVT",
+    "direction": "competes_with",
+    "type": "equipment",
+    "what": "ABB and nVent compete directly in industrial and data center electrical enclosures, protection systems, and panel-building infrastructure (ABB Electrification vs. nVent HOFFMAN/SCHROFF), while also maintaining DTM engineering-tool compatibility.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If hyperscale AI data center capex or industrial panel-building demand accelerates, then both ABBNY Electrification and NVT Enclosures order growth will co-move positively within 1-2 quarters.",
+    "source": "Mordor Intelligence Electrical Enclosures Market Report & nVent DTM Partnership documentation (2025-2026), https://www.nvent.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.372,
+      "excess_corr_3m": 0.619,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ETN",
+        "HUBB",
+        "NVDA",
+        "VRT",
+        "WCC"
+      ],
+      "score": 0.7353
+    }
+  },
+  {
+    "ticker": "FRSH",
+    "counterparty": "NICE",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "Freshworks (Freshdesk Omni/Freshcaller) and NICE (CXone) compete in mid-market and enterprise customer experience and cloud contact center software, while also co-existing via Freshworks Marketplace CTI integrations.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise customer service budgets shift toward AI-native ticketing and CCaaS consolidation, then FRSH and NICE net retention and seat expansion will reflect competitive win/loss shifts within 2 quarters.",
+    "source": "Freshworks Marketplace & TrustRadius/OnClarity CX comparisons (2025-2026), https://www.freshworks.com",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.539,
+      "excess_corr_3m": 0.45,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "CRM",
+        "FIVN",
+        "GOOGL",
+        "HUBS",
+        "MSFT",
+        "NOW",
+        "ORCL",
+        "RNG"
+      ],
+      "score": 0.7345
+    }
+  },
+  {
+    "ticker": "NVT",
+    "counterparty": "LGRDY",
+    "direction": "competes_with",
+    "type": "power",
+    "what": "Both compete directly in data center white-space and grey-space infrastructure, including racks/enclosures, intelligent PDUs, switchgear/busways, and liquid cooling solutions for AI/HPC workloads.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If hyperscale AI data center capex decelerates by more than 15% YoY, then both NVT and LGRDY data center order growth will slow within 1-2 quarters.",
+    "source": "nVent Form 10-K / Legrand Universal Registration Document & Data Centre Magazine (2025-2026), https://www.nvent.com / https://www.legrand.com",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.446,
+      "excess_corr_3m": 0.537,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ETN",
+        "HUBB",
+        "NVDA",
+        "VRT"
+      ],
+      "score": 0.7311
+    }
+  },
+  {
+    "ticker": "NET",
+    "counterparty": "SNOW",
+    "direction": "partners_with",
+    "type": "cloud",
+    "what": "Cloudflare and Snowflake partner to allow customers to store data in Cloudflare R2 with zero egress fees and query it natively in Snowflake via External Volumes and the R2 Data Catalog (Apache Iceberg REST catalog).",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of Apache Iceberg external tables in Snowflake accelerates, then Cloudflare R2 storage and data catalog consumption will grow over 2-4 quarters.",
+    "source": "Cloudflare R2 & Iceberg Documentation / R2 Data Catalog release (2025-2026), https://developers.cloudflare.com/r2/",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.483,
+      "excess_corr_3m": 0.497,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ACN",
+        "AMZN",
+        "COIN",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NBIS",
+        "NOW",
+        "NTSK",
+        "NVDA",
+        "ORCL",
+        "PANW",
+        "V"
+      ],
+      "score": 0.7303
+    }
+  },
+  {
+    "ticker": "VSH",
+    "counterparty": "WCC",
+    "direction": "supplies_to",
+    "type": "components",
+    "what": "Vishay manufactures discrete semiconductors and passive electronic components distributed on WESCO International's industrial and electrical product line cards.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If industrial and electrical OEM MRO demand weakens sharply, then WESCO's pass-through orders for Vishay components will contract within 1-2 quarters.",
+    "source": "WESCO International line cards and SKU listings (wesco.com, 2025-2026)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-28",
+    "evidence": {
+      "excess_corr_1y": 0.406,
+      "excess_corr_3m": 0.568,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ARW",
+        "AVT",
+        "LFUS"
+      ],
+      "score": 0.7271
+    }
   }
 ]

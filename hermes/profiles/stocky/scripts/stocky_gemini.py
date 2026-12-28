@@ -23,6 +23,13 @@ from pathlib import Path
 
 AGY = r"C:\Users\David\AppData\Local\agy\bin\agy.exe"
 MODEL = "Gemini 4 Hydrogen (Medium)"
+# DP 2026-12-28: use the Gemini quota fully. While the agy Gemini pool has plenty of room, leads come from Gemini 4 Neon
+# (the balanced model DP picked); Hydrogen otherwise.
+try:
+    if runpy.run_path(str(Path(__file__).parent / "stocky_pools.py"), run_name="stocky_pools_lib")["state_of"]("agy_gemini") == "plenty":
+        MODEL = "gemini-4-neon-medium"
+except Exception:
+    pass
 ROOT = Path(r"D:\Hermes\profiles\stocky\cache\agy")
 LOCK, LAST, COOLDOWN = ROOT / "agy.lock", ROOT / "last_call", ROOT / "agy_out_of_usage"
 COOLDOWN_S = 3600

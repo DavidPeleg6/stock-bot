@@ -173,20 +173,22 @@ _default_plugins_installed:
 fallback_providers:
   - provider: nous
     model: upstage/solar-mini-4-5:free
-  - provider: llamacpp
-    model: gemma-4-12b-it-Q6_K
-    base_url: http://127.0.0.1:18434/v1
-    api_key: <your local server key>
   - provider: nous
     model: tencent/hy4
+  - provider: llamacpp
+    model: Inkling-2-Mini-UD-IQ3_XXS
+    base_url: http://127.0.0.1:18434/v1
+    api_key: <your local server key>
 cron:
   model: claude-haiku-5-5
   model_provider: anthropic
-  max_parallel_jobs: 3
+  max_parallel_jobs: 14
 delegation:
   max_concurrent_children: 1
 model_overrides:
   llamacpp:
+    Inkling-2-Mini-UD-IQ3_XXS:
+      context_window: 65536
     gemma-4-12b-it-Q6_K:
       context_window: 65536
   custom:

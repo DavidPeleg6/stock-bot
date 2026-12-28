@@ -50,7 +50,7 @@ NOUS_AUTH = Path(r"D:/Hermes/shared/nous_auth.json")
 AGY = r"C:\Users\David\AppData\Local\agy\bin\agy.exe"
 HERMES = r"D:\Hermes\bin\hermes.exe"
 GEMMA_URL = "http://127.0.0.1:18434"
-GEMMA_MODEL = "gemma-4-12b-it-Q6_K"
+GEMMA_MODEL = "Inkling-2-Mini-UD-IQ3_XXS"   # DP 2026-12-28: local model is now Inkling 2 Mini (pool id stays "gemma")
 NOUS_INFER = "https://inference-api.nousresearch.com/v1"
 
 LEAD = 0.05                 # may run this far ahead of even pacing on a long window

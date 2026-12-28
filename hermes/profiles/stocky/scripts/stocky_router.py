@@ -51,7 +51,7 @@ NOUS_CHAT = "https://inference-api.nousresearch.com/v1/chat/completions"
 AGY = r"C:\Users\David\AppData\Local\agy\bin\agy.exe"
 CLAUDE = r"C:\Users\David\AppData\Roaming\npm\claude.cmd"
 GEMMA_URL = "http://127.0.0.1:18434/v1/chat/completions"
-GEMMA_MODEL = "gemma-4-12b-it-Q6_K"
+GEMMA_MODEL = "Inkling-2-Mini-UD-IQ3_XXS"   # DP 2026-12-28: local model is now Inkling 2 Mini (pool id stays "gemma")
 AGY_ARG_MAX = 24000          # longer prompts go to agy through a file in its workspace
 NOUS_PREFERRED = ["tencent/hy4", "upstage/solar-pro-4-contributor", "upstage/solar-pro4", "upstage/solar-mini-4-5",
                   "upstage/solar-mini-4-5:free"]   # DP 2026-12-10: Hy4 (80% off) first, solar as the failover
@@ -60,15 +60,15 @@ NOUS_PREFERRED = ["tencent/hy4", "upstage/solar-pro-4-contributor", "upstage/sol
 CLASSES = {
     # web research leads (deep-dive lanes, validator follow-ups): web search matters most
     "research": [("agy:claude-sonnet-5-5-medium", "agy_claude"), ("agy:gemini-4-hydrogen-medium", "agy_gemini"),
-                 ("claude:sonnet", "claude"), ("nous:best", "nous"), ("gemma", "gemma")],
+                 ("claude:sonnet", "claude"), ("nous:best", "nous"), ("nous:free", "nous"), ("gemma", "gemma")],
     # heavy reasoning without web (red team drafts, synthesis)
     "reasoning": [("claude:opus", "claude"), ("agy:claude-opus-5-5-high", "agy_claude"),
-                  ("agy:gemini-4-neon-high", "agy_gemini"), ("nous:best", "nous"), ("gemma", "gemma")],
+                  ("agy:gemini-4-neon-high", "agy_gemini"), ("nous:best", "nous"), ("nous:free", "nous"), ("gemma", "gemma")],
     # cheap bulk text work (summaries, tagging, extraction): free tokens first
     "bulk": [("gemma", "gemma"), ("nous:free", "nous"), ("nous:best", "nous"), ("agy:gemini-4-hydrogen-low", "agy_gemini"),
              ("claude:haiku", "claude")],
     # no tools allowed at all (point-in-time work must not look anything up)
-    "no_tools": [("claude-notools:opus", "claude"), ("nous:best", "nous"), ("gemma", "gemma")],
+    "no_tools": [("claude-notools:opus", "claude"), ("nous:best", "nous"), ("nous:free", "nous"), ("gemma", "gemma")],
 }
 WEB_CLASSES = {"research"}
 TIER = {"plenty": 0, "ok": 1, "busy": 1, "unknown": 2, "conserve": 2}

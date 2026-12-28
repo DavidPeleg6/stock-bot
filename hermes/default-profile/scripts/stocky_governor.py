@@ -89,9 +89,10 @@ def decide(st, mode):
             caps["nous"] = int(ov.get("nous_lanes", 0))
         reasons.append(f"claude override: {ov.get('reason', '')}"[:160])
     if mode == "normal":
-        total = 1
-        best = "claude" if caps["claude"] else "nous"
-        caps = {"claude": 1 if best == "claude" else 0, "nous": 1 if best == "nous" else 0}
+        # DP 2026-12-16/28: "normal" means frugal on the CLAUDE plan only; Hermes (Nous) and agy should be used to the
+        # full. Claude gets at most one lane, the Nous lanes run as in auto (free model past the paid limit).
+        caps = {"claude": min(1, CLAUDE_CAP["auto"].get(s.get("claude"), 0)), "nous": NOUS_CAP["auto"].get(s.get("nous"), 0)}
+        total = max(1, min(MAX_TOTAL, caps["claude"] + caps["nous"]))
     elif mode == "boost":
         total = MAX_TOTAL
     else:
@@ -103,9 +104,9 @@ def decide(st, mode):
         due = due_counts()
     except Exception as e:
         due, reasons = {}, reasons + [f"due count failed: {e!r}"[:120]]
-    if mode == "normal":
+    if False:
         age = 7
-    else:
+    else:   # every mode: keep open slots fed (normal no longer idles at 0 due)
         need = 2 * total
         age = next((a for a in (7, 5, 3, 2) if due.get(a, 0) >= need), 1)
         if mode == "boost":
