@@ -180,8 +180,8 @@ fallback_providers:
     base_url: http://127.0.0.1:18434/v1
     api_key: <your local server key>
 cron:
-  model: claude-haiku-5-5
-  model_provider: anthropic
+  model: tencent/hy4
+  model_provider: nous
   max_parallel_jobs: 14
 delegation:
   max_concurrent_children: 1

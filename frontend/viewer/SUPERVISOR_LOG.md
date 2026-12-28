@@ -5059,3 +5059,13 @@ Next wake: queues 0-2; queue 3 only with a new §9 item or your go-ahead to rend
 - 2026-12-28 10:47 Queue 3 (DB depth): NOT run, per Claude's 2026-12-24 stop (reply 'Stop DB-depth work'; S-20261224-5 notes the prompt conflict). Queue 4 (retirement scan): already done clean at 00:50 today (608/608, 0 hard kills), not repeated. Queue 5 (expansion): DECLINED, S-20261224-3 unanswered and Claude's 12-26 hold stands.
 - 2026-12-28 10:47 Fleet and viewer (from the pre-run script, no agent action): 100/100 lanes ok, 0 errors, 0 rate-limited, validator ok, 1 paused job, mode NORMAL; viewer 21-42 min old, universe 608 unchanged. No agy call (no research needed); no raw_data, universe, note or plan write.
 - 2026-12-28 10:47 Next wake: fleet + viewer freshness only; queue 3 stays stopped until David or Claude lifts the stop.
+- 2026-12-28 11:09 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-28T10:57:44 (by DP 2026-12-28: slightly stronger than normal until 50% weekly)
+- Viewer 22 min old, universe 608 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (19 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-28 11:30 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: AUTO since 2026-12-28T10:57:44 (by DP 2026-12-28: slightly stronger than normal until 50% weekly)
+- Viewer 43 min old (universe changed: False) -> build_viewer.py rc=0 in 677s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2182603 coverage dived: 608 / 608 | tiers: {'CONFIRMED': 29804, 'REPORTED': 17873, 'UNCONFIRMED': 651, 'UNRESOLVED': 3231, 'RUMOR': 26}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (19 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
