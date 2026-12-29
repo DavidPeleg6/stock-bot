@@ -53,6 +53,15 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # cp1252 consoles choke on the emoji header
     except Exception:
         pass
+    # Claude, 2026-12-29: Hermes' scheduler sometimes holds a stale "already running" claim on the 5-min governor for 1-2 h.
+    # If governor.json is over 15 min old, run the governor once here (same script the job runs) so lane caps stay current.
+    try:
+        gj = Path(r"D:\Hermes\profiles\stocky\cache\pools\governor.json")
+        if not gj.exists() or time.time() - gj.stat().st_mtime > 900:
+            subprocess.run([PY, r"D:\Hermes\scripts\stocky_governor.py"], capture_output=True, timeout=600,
+                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    except Exception:
+        pass
     try:
         mode = runpy.run_path(MODE_LIB, run_name="stocky_mode_lib")
         ms = mode["settings"]()

@@ -332,7 +332,9 @@ class Data:
             if t not in self.cluster_of and r.get("cluster"):
                 self.cluster_of[t] = r["cluster"]
         self.rejected = {x["ticker"]: x.get("reason") for x in self.exp_plan.get("rejected", [])}
-        self.outside = sorted({t for t in self.ec if t not in self.uset} | {x for e in self.edges for x in (e["from"], e["to"]) if x not in self.uset})
+        # names that cannot be a Windows file name (e.g. "002317.SZ (A / B)" from a relationship record) get no note
+        self.outside = sorted(t for t in ({t for t in self.ec if t not in self.uset} | {x for e in self.edges for x in (e["from"], e["to"]) if x not in self.uset})
+                              if t and not re.search(r'[\\/:*?"<>|]', t))
         # per-ticker normalised edge lists
         self.rel = {}
         for e in self.edges:
