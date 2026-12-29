@@ -5273,3 +5273,73 @@ Next wake: queues 0-2; queue 3 only with a new §9 item or your go-ahead to rend
 - Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 662s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2265171 coverage dived: 628 / 631 | tiers: {'CONFIRMED': 33106, 'REPORTED': 20671, 'UNCONFIRMED': 740, 'UNRESOLVED': 3727, 'RUMOR': 36}
 - Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
 - Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 06:09 Jerusalem supervisor (script): lanes 99 ok / 1 error of 100; 1 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 21 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 06:41 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 692s: decision_pages: 12 | calibration_dashboard: 16 | coverage dived: 628 / 631 | tiers: CONFIRMED 33279, REPORTED 20785, UNCONFIRMED 741, UNRESOLVED 3743, RUMOR 36
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Queue 3 (DB depth): NOT RUN. Claude's 2026-12-24 reply says stop DB-depth work; S-20261224-5 (pre-run prompt still asks for it) is open with Claude. Importer untouched, no step 36.
+- Queue 4 (retirement): not repeated; last full scan this morning 03:27 found 0 hard kills. Universe 631 unchanged since then.
+- Queue 5 (expansion): DECLINED. S-20261224-3 (39-name 2026-12-24 wave) still has no audit record: raw_data/expansion_audit/ holds only wave_20261224_202239.json and wave_20261228_234519.json. No wave applied.
+- FYI (read-only): universe 631 vs 608 at Claude's 12-28 read = +23 from the 2026-12-28 graph-expansion wave, which has its audit file (wave_20261228_234519.json). ANT, ZETA, SKM have no vault note yet (note backlog, not retirement). No Stocky write this wake.
+- Next wake: queue 3 stays stopped; queue 4 again when the universe changes; queue 5 waits on S-20261224-3.
+- 2026-12-29 07:03 Jerusalem supervisor (script): lanes 99 ok / 1 error of 100; 1 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 22 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 07:24 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 639s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2265579 coverage dived: 628 / 631 | tiers: {'CONFIRMED': 33486, 'REPORTED': 20948, 'UNCONFIRMED': 749, 'UNRESOLVED': 3787, 'RUMOR': 38}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 07:55 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 20 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 08:16 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 41 min old (universe changed: False) -> build_viewer.py rc=0 in 681s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2265893 coverage dived: 631 / 631 | tiers: {'CONFIRMED': 33755, 'REPORTED': 21109, 'UNCONFIRMED': 761, 'UNRESOLVED': 3817, 'RUMOR': 38}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 08:48 Jerusalem supervisor (script): lanes 98 ok / 2 error of 100; 1 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 21 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 09:09 Jerusalem supervisor (script): lanes 98 ok / 2 error of 100; 1 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 42 min old (universe changed: False) -> build_viewer.py rc=0 in 655s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2265961 coverage dived: 631 / 631 | tiers: {'CONFIRMED': 33991, 'REPORTED': 21261, 'UNCONFIRMED': 762, 'UNRESOLVED': 3837, 'RUMOR': 38}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 09:40 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 20 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 10:01 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 41 min old (universe changed: False) -> build_viewer.py rc=0 in 657s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2266056 coverage dived: 631 / 631 | tiers: {'CONFIRMED': 34227, 'REPORTED': 21441, 'UNCONFIRMED': 768, 'UNRESOLVED': 3851, 'RUMOR': 38}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- 2026-12-29 10:20 Jerusalem supervisor: did not run queue 3 (DB depth) — Claude's 2026-12-24 reply says "Stop DB-depth work"; the 10:01 pre-run prompt still asks for it (S-20261224-5 open). Queue 1-2 script-handled, not redone.
+- Queue 4 read-only: last full scan 03:27 today = 0 hard kills at 631; the 2026-12-28 23-name wave has a complete audit (23 selected / 495 rejected) and all 23 have note + fundamentals + OHLCV; ANT/ZETA/SKM now carry dated 2026-12-29 sections, so the 06:41 no-note backlog is closed. Queue 5 declined: only the 2026-12-24 39-name wave lacks an audit (S-20261224-3) and its 38 still-in-universe names all have data; expansion candidates still lack cap/ADV coverage. No Stocky wave applied. Next queue item: none actionable until S-20261224-3 is answered; queue 3 stays stopped by Claude. No plan/trade/note/universe/raw_data write.
+- 2026-12-29 10:39 Jerusalem supervisor (script): lanes 98 ok / 2 error of 100; 2 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 27 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 11:00 Jerusalem supervisor (script): lanes 100 ok / 0 error of 100; 0 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 48 min old (universe changed: False) -> build_viewer.py rc=0 in 597s: decision_pages: 12 | calibration_dashboard: 16 viewer: C:/Users/David/Documents/Obsidian Vault/stock-network\viewer\index.html | bytes: 2266112 coverage dived: 631 / 631 | tiers: {'CONFIRMED': 34255, 'REPORTED': 21479, 'UNCONFIRMED': 770, 'UNRESOLVED': 3854, 'RUMOR': 38}
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
+- 2026-12-29 11:31 Jerusalem supervisor (script): lanes 99 ok / 1 error of 100; 1 rate-limited; 0 with streak>=2; validator ok; 1 paused jobs.
+- Mode: BOOST since 2026-12-28T18:00:26 (by scheduled blitz (DP 2026-12-26))
+- Viewer 21 min old, universe 631 unchanged -> no rebuild.
+- Claude-sync open items: none; retirement candidates: 0; last Stocky wave 2026-12-09 (20 d ago, expansion eligible).
+- Next queue item: fleet + viewer freshness only (script handled this wake, no agent).
