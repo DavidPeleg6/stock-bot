@@ -7195,5 +7195,157 @@
       ],
       "score": 0.7242
     }
+  },
+  {
+    "ticker": "BN",
+    "counterparty": "ARES",
+    "direction": "competes_with",
+    "type": "competitor",
+    "what": "Brookfield (including its Oaktree Capital Management credit platform, where it moved to acquire the remaining 26% stake in late 2025/2026) and Ares Management compete directly in global private credit, direct lending, and institutional/wealth alternative asset fundraising.",
+    "revenue_exposure": "unknown",
+    "strength": "strong",
+    "hypothesis": "If Brookfield accelerates private credit fundraising and deployment via full Oaktree integration, then Ares Management experiences slower net inflows or fee-rate compression in direct lending within 2 to 4 quarters.",
+    "source": "Alternative Credit Investor (late 2025/2026) & Brookfield/Ares annual filings (20-F/10-K)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-29",
+    "evidence": {
+      "excess_corr_1y": 0.592,
+      "excess_corr_3m": 0.718,
+      "lead_lag": {
+        "leader": "ARES",
+        "lag": 4,
+        "r": 0.1339
+      },
+      "shared_counterparties": [
+        "APO",
+        "BAM",
+        "BX",
+        "KKR",
+        "MSFT"
+      ],
+      "score": 0.9621
+    }
+  },
+  {
+    "ticker": "SKYW",
+    "counterparty": "LUV",
+    "direction": "partners_with",
+    "type": "other",
+    "what": "SkyWest and Southwest Airlines partner through Southwest's Destination 225° pilot career pathway program, under which aspiring pilots build flight hours as First Officers at SkyWest before transitioning to Southwest Airlines.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If Southwest Airlines significantly expands or curtails pilot hiring through Destination 225°, then SkyWest experiences corresponding shifts in First Officer attrition and recruitment pipeline throughput within 2 quarters.",
+    "source": "Southwest Airlines Destination 225° Partner Page & Flying Magazine (2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-29",
+    "evidence": {
+      "excess_corr_1y": 0.511,
+      "excess_corr_3m": 0.468,
+      "lead_lag": {
+        "leader": "LUV",
+        "lag": 1,
+        "r": -0.1765
+      },
+      "shared_counterparties": [
+        "AAL",
+        "DAL",
+        "GE",
+        "UAL"
+      ],
+      "score": 0.818
+    }
+  },
+  {
+    "ticker": "CRWD",
+    "counterparty": "RDWR",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Radware provides the Radware Alteon Data Connector on the CrowdStrike Marketplace, integrating Alteon WAF and application delivery telemetry into CrowdStrike Falcon Next-Gen SIEM and Falcon LogScale for joint customers.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If CrowdStrike accelerates adoption of Falcon Next-Gen SIEM among enterprise network-security buyers, then joint enterprise deployments and Radware Alteon connector usage increase measurably within 2 to 4 quarters.",
+    "source": "CrowdStrike Marketplace - Radware Alteon Data Connector & LogScale Package (radware/alteon)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-29",
+    "evidence": {
+      "excess_corr_1y": 0.526,
+      "excess_corr_3m": 0.593,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "AMZN",
+        "ARW",
+        "AVGO",
+        "CHKP",
+        "CSCO",
+        "FTNT",
+        "GOOGL",
+        "INGM",
+        "INTC",
+        "MSFT",
+        "NET",
+        "NTCT",
+        "PANW",
+        "SNX"
+      ],
+      "score": 0.7999
+    }
+  },
+  {
+    "ticker": "NTCT",
+    "counterparty": "FFIV",
+    "direction": "competes_with",
+    "type": "networking",
+    "what": "NetScout (via NetScout Arbor) competes directly with F5 in service provider and enterprise DDoS mitigation and network/application security, alongside an F5 Technology Alliance integration for BIG-IP traffic visibility.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If F5 wins incremental enterprise or carrier DDoS and application-security deployments via BIG-IP bundling, then NetScout's Arbor cybersecurity revenue growth will decelerate over the following 2-4 quarters.",
+    "source": "NetScout Systems, Inc. Form 10-K (FY2025/FY2026, Item 1 - Competition)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-29",
+    "evidence": {
+      "excess_corr_1y": 0.477,
+      "excess_corr_3m": 0.55,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "CSCO",
+        "PANW",
+        "RDWR"
+      ],
+      "score": 0.7535
+    }
+  },
+  {
+    "ticker": "SAP",
+    "counterparty": "HUBS",
+    "direction": "competes_with",
+    "type": "software",
+    "what": "SAP (via SAP Customer Experience, Sales Cloud, and Emarsys) and HubSpot compete in CRM, sales automation, and marketing automation software, particularly as HubSpot moves up-market, though SAP's core business remains ERP and many customers integrate HubSpot with SAP back-office systems.",
+    "revenue_exposure": "unknown",
+    "strength": "weak",
+    "hypothesis": "If HubSpot accelerates up-market enterprise CRM expansion or SAP aggressively bundles SAP Sales Cloud with S/4HANA migrations, then HubSpot's enterprise net-new ARR growth and win rates will face measurable competitive pressure within 2-4 quarters.",
+    "source": "HubSpot, Inc. Form 10-K (SEC EDGAR, Item 1 Competition / Risk Factors) and SAP SE Form 20-F (SEC EDGAR)",
+    "confidence": "medium",
+    "origin": "discovery",
+    "discovered_at": "2026-12-29",
+    "evidence": {
+      "excess_corr_1y": 0.616,
+      "excess_corr_3m": 0.36,
+      "lead_lag": null,
+      "shared_counterparties": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "DOCU",
+        "FRSH",
+        "GOOGL",
+        "MSFT",
+        "WDAY"
+      ],
+      "score": 0.7281
+    }
   }
 ]
