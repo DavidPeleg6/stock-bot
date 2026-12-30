@@ -7347,5 +7347,37 @@
       ],
       "score": 0.7281
     }
+  },
+  {
+    "ticker": "SNOW",
+    "counterparty": "TWLO",
+    "direction": "partners_with",
+    "type": "software",
+    "what": "Twilio Segment is a Snowflake Elite Partner with bidirectional data integrations (Segment Data Graph, Linked Audiences, Reverse ETL, and Snowflake Cortex) serving nearly 700 joint enterprise customers.",
+    "revenue_exposure": "unknown",
+    "strength": "moderate",
+    "hypothesis": "If enterprise adoption of Snowflake Cortex and zero-copy CDP workflows accelerates, then Twilio Segment retention and joint Snowflake data-cloud consumption will show measurable uplift within 1 to 2 quarters.",
+    "source": "Twilio & Snowflake Elite Partner documentation (twilio.com / snowflake.com, 2025-2026)",
+    "confidence": "high",
+    "origin": "discovery",
+    "discovered_at": "2026-12-30",
+    "evidence": {
+      "excess_corr_1y": 0.401,
+      "excess_corr_3m": 0.579,
+      "lead_lag": {
+        "leader": "SNOW",
+        "lag": 2,
+        "r": 0.1276
+      },
+      "shared_counterparties": [
+        "AMZN",
+        "BRZE",
+        "GOOGL",
+        "MSFT",
+        "NICE",
+        "ZETA"
+      ],
+      "score": 0.7936
+    }
   }
 ]

@@ -8,7 +8,9 @@ Does the routine queue items in code, which is what most supervisor wakes amount
   4) retirement screen: universe tickers with no/stale OHLCV or no fundamentals (candidates only)
   5) expansion gate: days since last Stocky wave (universe freeze per PORTFOLIO_PLAN §6)
 Then it appends the SUPERVISOR_LOG lines itself. The agent is woken only when there is judgment
-work: an open Claude-sync item, a retirement candidate, or DB-depth work (every 3h). Otherwise {"wakeAgent": false}.
+work: an open Claude-sync item, a retirement candidate, queue-5 expansion (>=14 d since the last
+Stocky wave, not Wednesday), or DB-depth work (every 3h; disabled by David's 2026-12-24 stop via
+STOP_DEPTH). Otherwise {"wakeAgent": false}.
   --dry-run  report only; no rebuild, no log write.
 """
 from __future__ import annotations
@@ -33,7 +35,8 @@ INDEX = L.VIEWER / "index.html"
 STATE = L.CACHE / "supervisor_state.json"
 VIEWER_MAX_AGE_MIN = 30
 STALE_OHLCV_DAYS = 10
-DEPTH_EVERY_H = 3      # still wake the agent this often for queue item 3 (DB depth)
+DEPTH_EVERY_H = 3      # wake interval for queue item 3 (DB depth); unused while STOP_DEPTH is true
+STOP_DEPTH = True      # David 2026-12-24: "no new DB-depth item ... Stop DB-depth work"
 ACTION_TYPES = ("REQUEST", "DECISION", "NEW", "QUESTION")
 
 
@@ -158,8 +161,10 @@ def main(argv=None) -> int:
     lines.append(f"- Claude-sync open items: {', '.join(f'{i} ({k})' for i, k in sync) or 'none'}; "
                  f"retirement candidates: {len(retire)}; last Stocky wave {last_wave} ({days} d ago, "
                  f"expansion {'eligible' if days is not None and days >= 14 else 'skipped'}).")
-    depth_due = time.time() - st.get("last_agent_wake", 0) > DEPTH_EVERY_H * 3600
-    wake = bool(sync or retire or depth_due)
+    wednesday = dt.datetime.now().weekday() == 2   # Claude's weekly expansion - don't stack a Stocky wave
+    expansion_due = days is not None and days >= 14 and not wednesday
+    depth_due = (not STOP_DEPTH) and time.time() - st.get("last_agent_wake", 0) > DEPTH_EVERY_H * 3600
+    wake = bool(sync or retire or depth_due or expansion_due)
     if wake and not a.dry_run:
         st["last_agent_wake"] = time.time()
         STATE.write_text(json.dumps(st), encoding="utf-8")
@@ -177,7 +182,12 @@ def main(argv=None) -> int:
         for t, why in retire[:15]:
             print(f"RETIREMENT CANDIDATE: {t}: {', '.join(why)}")
         if not sync and not retire:
-            print("No sync items or retirement candidates: spend this wake on queue item 3 (DB depth).")
+            if expansion_due:
+                print(f"No sync items or retirement candidates: expansion due ({days} d since the last Stocky wave) - draft the next wave (queue 5) after a clean validator pass.")
+            elif wednesday:
+                print("No sync items or retirement candidates: Wednesday is Claude's weekly expansion - queue 5 declined today; queue 3 (DB depth) is stopped by David's 2026-12-24 instruction.")
+            else:
+                print("No sync items or retirement candidates: queue 3 (DB depth) is stopped by David's 2026-12-24 instruction; no optional work this wake.")
     print(json.dumps({"wakeAgent": wake}))
     return 0
 
