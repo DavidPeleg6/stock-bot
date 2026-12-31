@@ -1,0 +1,217 @@
+{
+  "ticker": "CBOE",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Cboe licenses exclusive U.S. exchange-listed options rights for S&P 500 (SPX), S&P 100 (OEX/XEO), and S&P Select Sector indices from S&P Dow Jones Indices through 2051, underpinning Cboe's highest-margin proprietary options and VIX ecosystem.",
+      "revenue_exposure": "unknown (Cboe paid $256.3M total royalty fees across all index licensors in FY2025, ~10.5% of Cboe's $2,429.1M net revenue; S&P DJI is the largest licensor)",
+      "strength": "critical",
+      "hypothesis": "If S&P 500 index volatility rises by more than 5 points for 2 consecutive quarters, then Cboe's SPX options average daily volume and royalty payments to SPGI will increase by at least 10% within 1 quarter.",
+      "source": "Cboe Global Markets FY2025 Form 10-K (filed Feb 20, 2026) and Cboe S&P DJI 25-year extension press release (Sep 2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSCI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Cboe holds a licensing agreement through April 1, 2031 to offer U.S.-listed options on MSCI global indices (such as MSCI EAFE and MSCI Emerging Markets) and calculate related strategy benchmarks.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If institutional demand for non-U.S. equity hedging drives a 15% year-over-year increase in MSCI EAFE and EM options ADV on Cboe, then MSCI's index derivatives licensing fees from Cboe will rise within 2 quarters.",
+      "source": "Cboe Global Markets FY2025 Form 10-K (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LNSTY",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "Cboe holds exclusive or first-right U.S. licensing privileges through April 1, 2030 with FTSE Russell (owned by LSEG) to list options on over two dozen indices, most notably the Russell 2000 Index (RUT).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. small-cap equity volatility spikes and Russell 2000 options ADV on Cboe rises 20% year-over-year, then Cboe's proprietary index options revenue and FTSE Russell royalty expense will increase within 1 quarter.",
+      "source": "Cboe Global Markets FY2025 Form 10-K (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Equinix provides primary physical data center colocation and ultra-low-latency cross-connects for Cboe's U.S. matching engines in Secaucus (NY4/NY5/NY6) and Chicago (CH1/CH3) as well as European equities in Slough.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Equinix suffers an unscheduled power or cooling outage at its Secaucus NY4/NY5 campus during U.S. market hours, then Cboe U.S. equities and options trading volumes will experience immediate disruption within 1 trading day.",
+      "source": "Cboe Global Markets Connectivity & Colocation Documentation (2025-2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) powers Cboe Global Cloud, a real-time multi-region market data streaming platform delivering low-latency feeds across North America, Europe, and Asia-Pacific via AWS PrivateLink and managed Kafka.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Cboe expands its DataVantage cloud subscriber base by 15% year-over-year on Cboe Global Cloud, then Cboe's AWS cloud infrastructure consumption and DataVantage recurring revenue will grow within 2 quarters.",
+      "source": "Cboe Global Cloud Documentation & Press Releases (2025-2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Cboe migrated its corporate data and analytics platform to the Snowflake Data Cloud and distributes historical and end-of-day market data such as the Cboe Global Indices Feed via the Snowflake Marketplace.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If institutional quant adoption of Cboe Global Indices Feed on Snowflake Marketplace doubles over 12 months, then Cboe's DataVantage non-transaction market data revenue will increase within 2 quarters.",
+      "source": "Cboe Global Markets & Snowflake Press Releases (2025-2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Robinhood is a major retail options brokerage customer and served as Cboe's primary retail launch partner for SEC-regulated KPI Binary Options in 2026 alongside high-volume SPX and XSP index options routing.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Robinhood's retail options contract volume grows 20% year-over-year following the repeal of the Pattern Day Trader rule, then Cboe's multi-list and mini-index (XSP) options transaction fees will increase within 1 quarter.",
+      "source": "Cboe Q3 2026 Earnings Call Transcript (Oct 30, 2026) and Cboe KPI Binary Options Launch Disclosures (2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "IBKR",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Interactive Brokers is a high-volume retail and institutional brokerage routing options and futures orders to Cboe venues and integrating Cboe's KPI Binary Options into its Prediction Markets offering.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Interactive Brokers expands global client access to Cboe KPI Binary Options and 0DTE SPX options, then Cboe's options average daily volume will rise measurably within 2 quarters.",
+      "source": "Interactive Brokers & Cboe Product Integration Disclosures (2026), https://www.interactivebrokers.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Charles Schwab is one of the largest U.S. retail brokerage order-flow providers routing equity and index options volume to Cboe's U.S. options exchanges.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Charles Schwab experiences a 10% sequential decline in retail derivatives trading activity, then Cboe's U.S. equity and index options transaction volume will soften within 1 quarter.",
+      "source": "Cboe LiveVol & Rule 606 Retail Options Flow Disclosures (2025-2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIRT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Virtu Financial is a leading electronic market maker consuming Cboe exchange connectivity, colocation, and market data to provide liquidity on Cboe options and equities venues while also competing via off-exchange wholesale execution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Virtu Financial shifts a larger share of U.S. retail equity flow to off-exchange wholesale execution, then Cboe's North American Equities on-exchange market share will decline within 1 quarter.",
+      "source": "Cboe Global Markets 2025-2026 Earnings Call Transcripts and Industry Disclosures, https://www.cboe.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BLK",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "BlackRock (iShares) licenses Cboe strategy indices such as BuyWrite and volatility benchmarks for ETF products, lists funds on Cboe exchanges including Cboe Canada, and holds an ~9% institutional equity stake in Cboe.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If BlackRock iShares launches additional options-based or covered-call ETFs benchmarked to Cboe indices, then Cboe's index licensing revenue and underlying SPX/VIX hedging volume will increase within 2 quarters.",
+      "source": "BlackRock Schedule 13G Filings and Cboe Product Announcements (2025-2026), https://www.cboe.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Goldman Sachs is a major institutional broker-dealer and clearing participant across Cboe's U.S. options, equities, FX, and futures platforms, and hosts Cboe executive investor briefings.",
+      "revenue_exposure": "unknown (Cboe's FY2025 10-K notes its top 3 clearing members clear ~71% of market-maker sides on U.S. options exchanges, though individual firms are not named)",
+      "strength": "strong",
+      "hypothesis": "If Goldman Sachs reduces institutional options prime brokerage or market-maker clearing balances, then Cboe's institutional options liquidity and transaction revenue could face pressure within 2 quarters.",
+      "source": "Cboe Global Markets FY2025 Form 10-K (filed Feb 20, 2026) and Goldman Sachs Financial Services Conference (2025-2026), https://www.cboe.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "JPMorgan Chase is a major institutional trading, prime brokerage, and clearing participant interacting with Cboe's options, futures, and extended-hours (23/5) U.S. equity trading initiatives.",
+      "revenue_exposure": "unknown (top 3 unnamed clearing members clear ~71% of Cboe U.S. options market-maker sides per FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If JPMorgan expands overnight institutional equity order routing onto Cboe EDGX's 23/5 trading session, then Cboe's North American Equities off-hours volume will increase within 2 quarters.",
+      "source": "Cboe Global Markets FY2025 Form 10-K (filed Feb 20, 2026) and JPMorgan Market Structure Commentary (2025-2026), https://www.jpmorgan.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Nasdaq competes directly with Cboe across U.S. multi-list equity options, U.S. and European cash equities, market data feeds, and proprietary index options (Nasdaq-100 NDX vs. Cboe SPX).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq cuts maker-taker fee rebates or launches competing zero-day-to-expiry (0DTE) index options promotions, then Cboe's U.S. multi-list options market share or net capture per contract will compress within 1 quarter.",
+      "source": "Cboe Global Markets FY2025 Form 10-K Item 1/1A (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Intercontinental Exchange (NYSE) competes directly with Cboe in U.S. equity options (NYSE Arca/American), U.S. cash equities, global derivatives, and institutional market data packages.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If ICE/NYSE gains U.S. cash equities or multi-list options market share through aggressive pricing tiers, then Cboe's North American Equities or Options net revenue capture will decline within 1 quarter.",
+      "source": "Cboe Global Markets FY2025 Form 10-K Item 1/1A (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CME",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "CME Group competes with Cboe in U.S. equity index derivatives (CME E-mini S&P 500 futures/options vs. Cboe SPX/VIX options) and regulated crypto futures (CME Bitcoin/Ether futures vs. Cboe PBT/PET).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If CME captures a larger share of retail and institutional S&P 500 0DTE options volume via its micro E-mini options, then Cboe's SPX/XSP options growth rate will moderate within 2 quarters.",
+      "source": "Cboe Global Markets FY2025 Form 10-K and 2025-2026 Earnings Call Transcripts, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Coinbase competes with Cboe in regulated U.S. crypto derivatives, pitting Coinbase Derivatives Exchange against Cboe's Bitcoin and Ether Continuous Futures (PBT/PET) cleared through Cboe Clear U.S.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase expands institutional perpetual-style crypto futures adoption in the U.S., then Cboe's PBT and PET continuous futures volume growth on CFE will face competitive headwinds within 2 quarters.",
+      "source": "Cboe Bitcoin/Ether Continuous Futures Launch Releases (2025-2026) and Coinbase Institutional Reports, https://www.cboe.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DBOEY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Deutsche Börse AG (Eurex and Xetra) competes directly with Cboe Europe and Cboe Clear Europe in pan-European cash equities, equity derivatives, and clearing services.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Deutsche Börse's Eurex reduces European equity derivatives clearing or trading fees, then Cboe Europe Derivatives volume growth will slow within 2 quarters.",
+      "source": "Cboe Global Markets FY2025 Form 10-K Item 1/1A (filed Feb 20, 2026), https://www.sec.gov",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Cboe Global Markets' FY2025 Form 10-K (filed Feb 20, 2026), one unnamed customer accounted for approximately 10% of Cboe's total revenue across multiple segments ($480.0M in FY2025, $403.1M in FY2024, and $389.4M in FY2023). Additionally, the three largest clearing members clear approximately 71% of the market-maker sides of transactions across all of Cboe's U.S. options exchanges, and all U.S. listed options clear through a single central counterparty, The Options Clearing Corporation (OCC).",
+  "key_risks": [
+    "Dependence on third-party index licensing agreements—particularly S&P Dow Jones Indices (SPGI, extended through 2051 with a 2027 royalty reset), FTSE Russell (LNSTY, through April 2030), and MSCI (through April 2031)—for flagship proprietary products (SPX, VIX, RUT).",
+    "Single-customer and clearing-member concentration (~10% of total revenue from one unnamed customer; ~71% of U.S. options market-maker sides cleared by top 3 clearing members) with no contractual volume commitments.",
+    "Single point of clearing dependency on The Options Clearing Corporation (OCC) for all U.S. standardized options exchanges and physical data center concentration at Equinix Secaucus (NY4/NY5/NY6).",
+    "Intense fee and market-share competition from NDAQ, ICE, CME, DBOEY, off-exchange wholesale market makers (e.g., VIRT), and emerging crypto/prediction platforms (e.g., COIN).",
+    "Regulatory and market-structure shifts affecting retail options order flow, 0DTE trading, and exchange pricing/rebate models."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:06",
+    "seconds": 59
+  }
+}

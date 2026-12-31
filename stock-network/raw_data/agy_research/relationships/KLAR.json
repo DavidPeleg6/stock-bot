@@ -1,0 +1,250 @@
+{
+  "ticker": "KLAR",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Visa powers the debit-first Klarna Card via Visa Flexible Credential and integrates Klarna into the Visa Acceptance Platform across the U.S., Canada, U.K., and Europe.",
+      "revenue_exposure": "unknown (not separately disclosed; supports Klarna Card and PSP acceptance scale)",
+      "strength": "critical",
+      "hypothesis": "If Visa expands native Klarna Acceptance Platform enablement across its top-tier U.S. acquirers, then Klarna's active merchant count and U.S. GMV growth will accelerate by at least 300 bps within 2 quarters.",
+      "source": "Klarna / BusinessWire press release on Visa Acceptance Platform expansion (Nov 2026) & Klarna Form 20-F",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Amazon Web Services (AWS) provides foundational cloud hosting and microservices infrastructure (EKS) for Klarna's core banking and payment platform.",
+      "revenue_exposure": "unknown (<1% of AMZN AWS revenue; core IT infrastructure vendor for KLAR)",
+      "strength": "critical",
+      "hypothesis": "If AWS experiences a major multi-hour regional outage in Europe or North America, then Klarna will suffer checkout authorization disruptions and elevated SLA penalties within 24 hours.",
+      "source": "Klarna Form F-1 / Form 20-F operational infrastructure risk disclosures & AWS case study",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Google Cloud supplies Klarna with its full AI stack including Gemini and Veo 2 for personalized shopping experiences, creative velocity, and automated fraud/AML detection.",
+      "revenue_exposure": "unknown (<1% of GOOGL Cloud revenue)",
+      "strength": "strong",
+      "hypothesis": "If Klarna deepens deployment of Google Cloud Gemini fraud and shopping models across its 122M active consumers, then Klarna's transaction margin dollars as a share of GMV will improve by at least 15 bps within 4 quarters.",
+      "source": "Google Cloud Press Corner (Oct 2025) & Klarna Q3 2026 earnings disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Apple Pay integrates Klarna natively on iOS 18+ devices, allowing consumers to select Klarna installment plans directly inside Apple Pay online and in-app checkouts.",
+      "revenue_exposure": "unknown (no single partner exceeds 10% of KLAR volume per Form F-1/20-F)",
+      "strength": "strong",
+      "hypothesis": "If Apple Pay expands default Klarna installment visibility to additional international iOS markets, then Klarna's mobile checkout conversion and U.S./European GMV will rise measurably within 2 quarters.",
+      "source": "Klarna Form F-1 / Form 20-F & Klarna Apple Pay integration documentation (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ADYEY",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Adyen acts as a major PSP distribution partner for Klarna and integrated Klarna as the first non-card option in Adyen Agentic for AI shopping agents in November 2026.",
+      "revenue_exposure": "unknown (material PSP distribution channel, not separately quantified)",
+      "strength": "strong",
+      "hypothesis": "If Adyen's enterprise merchant base adopts Adyen Agentic checkouts at scale, then Klarna's agentic commerce transaction volume will grow faster than its overall GMV within 4 quarters.",
+      "source": "Klarna / Adyen Agentic announcement (Nov 2026) & Klarna Form 20-F",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "J.P. Morgan Payments integrated Klarna onto its Commerce Platform in the U.S. (live August 2026), enabling JPM's enterprise and SMB merchants to turn on Klarna without custom integration.",
+      "revenue_exposure": "unknown (U.S. enterprise PSP distribution channel)",
+      "strength": "strong",
+      "hypothesis": "If J.P. Morgan Payments activates Klarna as a default-on checkout option across its U.S. enterprise merchant base, then Klarna's U.S. GMV growth (up 24% YoY in Q3 2026) will sustain >20% YoY growth over the next 3 quarters.",
+      "source": "Klarna press release (Aug 2026) & J.P. Morgan Payments partnership announcement (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Klarna serves as the exclusive installment loan provider for Walmart in the U.S. through OnePay Later (powered by Klarna), displacing Affirm in March 2025.",
+      "revenue_exposure": "<10% of KLAR transaction volume (Klarna Form F-1/20-F confirms no single merchant exceeds 10%)",
+      "strength": "strong",
+      "hypothesis": "If Walmart's OnePay Later penetration reaches mid-single-digit share of Walmart U.S. e-commerce and in-store checkout, then Klarna's U.S. Fair Financing loan originations will increase by >15% YoY within 3 quarters.",
+      "source": "Klarna / OnePay announcement (Mar 2025) & Klarna SEC Form F-1 correspondence",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SHOP",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Shopify integrates Klarna directly into Shopify Payments across major European and North American markets, enabling frictionless merchant onboarding at scale.",
+      "revenue_exposure": "unknown (major SMB/mid-market e-commerce distribution channel)",
+      "strength": "strong",
+      "hypothesis": "If Shopify modifies default checkout placement in Shopify Payments to favor competing installment providers, then Klarna's SMB merchant acquisition pace will slow within 2 quarters.",
+      "source": "Klarna / Shopify Payments integration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Salesforce Commerce Cloud embeds Klarna as a native alternative payment and BNPL cartridge for large enterprise retail clients.",
+      "revenue_exposure": "unknown (enterprise e-commerce software ecosystem channel)",
+      "strength": "moderate",
+      "hypothesis": "If Salesforce Commerce Cloud expands native agentic checkout workflows that include Klarna, then Klarna's enterprise merchant integration cycle time will decline within 3 quarters.",
+      "source": "Klarna Salesforce Commerce Cloud integration documentation (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EBAY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "eBay offers Klarna as a direct BNPL and installment payment option at checkout across key global marketplaces.",
+      "revenue_exposure": "<10% of KLAR transaction volume (below 10% single-merchant threshold per SEC filings)",
+      "strength": "moderate",
+      "hypothesis": "If eBay expands Klarna's checkout prominence across additional European and U.S. categories, then Klarna's marketplace GMV will benefit within 2 quarters.",
+      "source": "Klarna Form F-1 / Form 20-F & Klarna merchant disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABNB",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Airbnb integrates Klarna into its checkout flow to allow travelers to split accommodation bookings into installments over time.",
+      "revenue_exposure": "<10% of KLAR transaction volume",
+      "strength": "moderate",
+      "hypothesis": "If global leisure travel bookings on Airbnb decelerate by >10% YoY, then Klarna's travel vertical GMV growth will slow within 2 quarters.",
+      "source": "Klarna merchant partner disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UBER",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Uber partners with Klarna to offer flexible payment options across Uber rides and Uber Eats transactions.",
+      "revenue_exposure": "<10% of KLAR transaction volume",
+      "strength": "moderate",
+      "hypothesis": "If Uber increases incentives for non-card/Klarna checkout in high-frequency transit and delivery, then Klarna's transaction frequency per active consumer will increase within 3 quarters.",
+      "source": "Klarna merchant partner disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DASH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "DoorDash integrates Klarna at checkout for food delivery and convenience orders, extending Klarna into everyday high-frequency spend.",
+      "revenue_exposure": "<10% of KLAR transaction volume",
+      "strength": "moderate",
+      "hypothesis": "If DoorDash experiences heightened consumer pushback or regulatory scrutiny on BNPL for food delivery, then Klarna's small-ticket U.S. Pay in 4 volume growth will moderate within 2 quarters.",
+      "source": "Klarna DoorDash merchant integration disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expedia Group offers Klarna's Pay Now and Pay in 4 options across its travel brands in North America and Europe to lift conversion and basket size.",
+      "revenue_exposure": "<10% of KLAR transaction volume",
+      "strength": "moderate",
+      "hypothesis": "If Expedia Group shifts installment financing share toward a competing lender at renewal, then Klarna's U.S. travel GMV will face a measurable headwind within 2 quarters.",
+      "source": "Klarna Expedia Group partnership disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NKE",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Nike uses Klarna as an embedded installment and checkout partner across its digital retail stack.",
+      "revenue_exposure": "<10% of KLAR transaction volume",
+      "strength": "moderate",
+      "hypothesis": "If Nike's direct-to-consumer digital sales contract by >5% YoY, then Klarna's apparel/footwear vertical GMV will soften proportionally within 2 quarters.",
+      "source": "Klarna merchant directory & embedded finance disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AFRM",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Affirm is Klarna's primary direct BNPL competitor in North America, competing head-to-head for enterprise retail exclusives (such as Walmart) and longer-term installment financing.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "critical",
+      "hypothesis": "If Affirm wins back a major U.S. enterprise checkout exclusive or undercuts merchant discount rates by >20 bps, then Klarna's U.S. GMV growth and transaction margin will compress within 2 quarters.",
+      "source": "Klarna / Affirm market disclosures & Walmart OnePay transition (Mar 2025 - 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "PayPal competes directly with Klarna via PayPal Pay in 4 and Pay Monthly, leveraging its massive incumbent digital wallet user base at online checkouts.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If PayPal bundles zero-fee Pay Monthly promos into its core branded checkout button across major U.S. and European merchants, then Klarna's share of wallet at overlapping merchants will decline within 3 quarters.",
+      "source": "Industry BNPL competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "XYZ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Block competes with Klarna through Afterpay (and Clearpay in the U.K.) in fashion, beauty, and small-ticket retail BNPL checkouts.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "strong",
+      "hypothesis": "If Block deepens integration between Cash App and Afterpay at U.S. retail POS, then Klarna's U.S. Gen Z/Millennial Pay in 4 acquisition cost will rise within 3 quarters.",
+      "source": "Industry BNPL competitive disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NNI",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Nelnet (expansion candidate outside tracked list) signed a multi-year $26B forward-flow funding agreement with Klarna in August 2025 to purchase U.S. Pay in 4 receivables on a rolling basis.",
+      "revenue_exposure": "unknown (capital markets / off-balance-sheet funding partner for up to $26B in U.S. Pay in 4 volume)",
+      "strength": "critical",
+      "hypothesis": "If Nelnet reduces or pauses forward-flow purchases due to credit performance deterioration, then Klarna will need to fund more U.S. Pay in 4 volume on-balance-sheet, pressuring its capital ratios within 2 quarters.",
+      "source": "Klarna press release on $26B Nelnet forward-flow agreement (Aug 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAN",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Banco Santander (expansion candidate outside tracked list) provided Klarna's inaugural €1.4B (~$1.6B) warehouse financing facility in August 2025 backed by German consumer receivables.",
+      "revenue_exposure": "unknown (key European wholesale liquidity provider)",
+      "strength": "strong",
+      "hypothesis": "If European credit spreads widen by >150 bps at facility renewal, then Klarna's cost of funds on German warehouse financing will rise, compressing European transaction margins within 2 quarters.",
+      "source": "Klarna press release on €1.4B Santander warehouse facility (Aug 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SEZL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Sezzle (expansion candidate outside tracked list) competes with Klarna in the U.S. BNPL market with budgeting tools and credit-building Pay in 4 products.",
+      "revenue_exposure": "0% (direct competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Sezzle gains material share among subprime/near-prime U.S. shoppers via its subscription model, then Klarna's U.S. consumer growth in lower credit tiers will face modest headwinds within 3 quarters.",
+      "source": "Public BNPL competitive filings and market reports (2025-2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Klarna Group plc's Form F-1 and Form 20-F SEC disclosures, Klarna has no material single-consumer or single-merchant concentration: it serves 122 million active consumers and 1.35 million merchants as of Q3 2026, and no single merchant accounts for more than 10% of total transaction volume (including major partners such as Walmart, Airbnb, eBay, and Apple). However, Klarna relies heavily on concentrated distribution channels via major PSPs (Visa, Adyen, J.P. Morgan Payments, Stripe, Shopify) and concentrated off-balance-sheet funding partners (Nelnet, Elliott Investment Management, Värde Partners, Banco Santander) to scale U.S. and European loan originations capital-efficiently.",
+  "key_risks": [
+    "Credit and underwriting risk: deterioration in consumer repayment behavior or macroeconomic downturns could raise credit loss provisions (historically ~0.6% of GMV) and impair forward-flow/SRT economics.",
+    "Funding and liquidity concentration: reliance on third-party forward-flow buyers (e.g., Nelnet, Elliott), warehouse facilities (e.g., Santander), and Significant Risk Transfers (SRTs) to keep lending capital-light.",
+    "Distribution and PSP dependency: loss of 'default-on' status or unfavorable economic renegotiations with major PSPs (Visa, Adyen, J.P. Morgan Payments, Shopify) or digital wallets (Apple Pay) could slow merchant acquisition and GMV growth.",
+    "Intense BNPL and digital wallet competition: pricing and promotional pressure from Affirm (AFRM), PayPal (PYPL), Block/Afterpay (XYZ), and Sezzle (SEZL) could compress merchant discount rates and transaction margins.",
+    "Regulatory and banking compliance: evolving global consumer credit, BNPL, capital adequacy, and AI/data privacy regulations across the EU, U.K., and U.S."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:59",
+    "seconds": 53
+  }
+}

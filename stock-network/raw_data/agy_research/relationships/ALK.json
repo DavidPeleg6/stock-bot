@@ -1,0 +1,316 @@
+{
+  "ticker": "ALK",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "BA",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Alaska Air Group's core mainline narrowbody (737 NG/MAX), widebody (787), and interisland (717) aircraft, with 174 B737s and 12 B787s on firm order as of Dec 31, 2025.",
+      "revenue_exposure": "unknown (material portion of BA Commercial Airplanes backlog; 186 firm aircraft on order as of FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If Boeing delays 737-10 FAA certification or 737/787 deliveries by more than two quarters, then ALK's available seat mile (ASM) capacity growth will fall below guidance within 2 quarters.",
+      "source": "Alaska Air Group FY2025 Form 10-K (filed Feb 2026) and Jan 2026 supplemental order disclosures, https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EADSY",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Airbus A330-200/300 widebodies, A330-300P2F freighters, and A321neo narrowbodies integrated into ALK via the Hawaiian Airlines acquisition.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Airbus faces A321neo or A330 spare-parts bottlenecks, then ALK's Hawaii and transpacific widebody utilization will decline within 1-2 quarters.",
+      "source": "Alaska Air Group FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EMBJ",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Supplies Embraer E175 regional jets operated by wholly-owned Horizon Air (including 3 firm E175 orders for 2026) and regional partner SkyWest.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Embraer delays E175 deliveries or structural parts supply, then ALK's Pacific Northwest regional feed capacity will tighten within 2 quarters.",
+      "source": "Alaska Air Group FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GE",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies GEnx-1B engines for ALK's Boeing 787-9 widebodies and co-owns CFM International (with Safran) powering ALK's core 737 NG and MAX fleet under RPFH maintenance agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If GE Aerospace or CFM experiences LEAP-1B or GEnx-1B shop-visit turnaround delays, then ALK's mainline fleet availability will drop and maintenance CASM will rise within 2 quarters.",
+      "source": "GE Aerospace & Safran disclosures; Alaska Air Group FY2025 Form 10-K, https://www.geaerospace.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAFRY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Co-owns CFM International (50/50 JV with GE Aerospace), supplying CFM56 and LEAP-1B engines and Rate Per Flight Hour maintenance for ALK's Boeing 737 fleet.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Safran faces LEAP-1B nacelle or high-pressure turbine module supply constraints, then ALK's 737 MAX delivery ramp and utilization will slow within 2 quarters.",
+      "source": "Safran Group CFM56/LEAP disclosures (2025-2026), https://www.safran-group.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RTX",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Pratt & Whitney supplies PW1000G (GTF) engines powering ALK's Hawaiian A321neo fleet, while Collins Aerospace supplies commercial avionics and cabin systems.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Pratt & Whitney expands PW1000G powder-metal inspection groundings, then ALK's A321neo capacity between the U.S. West Coast and Hawaii will contract within 1-2 quarters.",
+      "source": "Aviation Week & Alaska Air Group FY2025 Form 10-K risk disclosures (2025-2026), https://aviationweek.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RYCEY",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies and supports Trent 700 engines for ALK's Hawaiian Airbus A330-200 widebody fleet and BR715 engines for Boeing 717 interisland aircraft.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Rolls-Royce increases Trent 700 overhaul lead times or TotalCare shop rates, then ALK's widebody maintenance expense per flight hour will increase within 2 quarters.",
+      "source": "The Air Current & Alaska Air Group fleet disclosures (2025-2026), https://www.theaircurrent.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SKYW",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Operates Embraer E175 regional feeder flights for Alaska Airlines under long-term Capacity Purchase Agreements (CPAs) with leases extending to 2030-2034.",
+      "revenue_exposure": "~8.6% of SKYW scheduled/contracted fleet (SKYW FY2025 Form 10-K)",
+      "strength": "strong",
+      "hypothesis": "If SkyWest faces regional captain shortages or E175 maintenance groundings, then ALK's regional feeder departures and SkyWest's CPA block-hour revenue will fall within 1 quarter.",
+      "source": "SkyWest, Inc. FY2025 Form 10-K & Alaska Air Group FY2025 Form 10-K (filed Feb 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Serves as the primary co-branded credit card issuer for ALK's Atmos Rewards Visa portfolio under an agreement extended in early 2026 through the mid-2030s.",
+      "revenue_exposure": "unknown (loyalty program revenue is ~16% of ALK's ~$14.24B FY2025 revenue, or ~$2.3B total)",
+      "strength": "critical",
+      "hypothesis": "If Bank of America tightens consumer credit underwriting or slows Atmos Rewards card acquisitions, then ALK's high-margin loyalty cash remuneration growth will decelerate within 2 quarters.",
+      "source": "Alaska Air Group Form 8-K / FY2025 Form 10-K & PR Newswire (early 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Operates the payment network for ALK's co-branded Atmos Rewards Ascent Visa Signature, Summit Visa Infinite, and Business cards.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If U.S. travel and discretionary Visa card spend slows sharply, then ALK's co-branded loyalty mileage sales and ancillary cash inflows will decline within 1-2 quarters.",
+      "source": "Alaska Air Group SEC filings & Atmos Rewards launch disclosures (2025-2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Operates and maintains 10 Airbus A330-300P2F freighters exclusively for Amazon Air under an Air Transportation Services Agreement (ATSA) inherited from Hawaiian Airlines.",
+      "revenue_exposure": "unknown (cargo and other revenue segment of ALK; 10 dedicated freighters)",
+      "strength": "strong",
+      "hypothesis": "If Amazon reduces dedicated A330-300P2F block hours or restructures ATSA rates, then ALK's cargo revenue and freighter margin contribution will shift within 1-2 quarters.",
+      "source": "Alaska Air Group FY2025 Form 10-K & FreightWaves (2025-2026), https://www.freightwaves.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Uses AWS cloud infrastructure and AWS-backed platforms (such as Amperity and Airspace Intelligence) for hybrid cloud and flight operations analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AWS experiences a prolonged U.S. West region outage, then ALK's dispatch analytics and customer data personalization workflows will experience disruption within 24 hours.",
+      "source": "AWS customer case studies (2025-2026), https://aws.amazon.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Microsoft Azure, Azure OpenAI (powering Alaska Inspires), Microsoft Defender, and GitHub for ALK's core cloud, cybersecurity, and AI stack.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft raises Azure enterprise AI/cloud pricing or suffers an identity-service outage, then ALK's IT operating expenses will rise or digital booking tools will degrade within 1 quarter.",
+      "source": "Microsoft customer stories (2025-2026), https://www.microsoft.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Google Cloud (BigQuery, Vertex AI, Gemini) and Google Meridian marketing mix modeling for search and media spend optimization.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ALK shifts more digital marketing analytics to Google Meridian and Vertex AI, then ALK's marketing ROI will improve measurably within 2-3 quarters.",
+      "source": "Google Cloud & Marketing Dive (2025-2026), https://www.marketingdive.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Acts as presenting partner for ALK's free high-speed Starlink inflight Wi-Fi rollout to Atmos Rewards members starting in 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile and ALK accelerate Starlink installations across mainline 737s ahead of schedule, then ALK's Atmos Rewards member sign-ups and NPS scores will rise within 2 quarters.",
+      "source": "Alaska Airlines & T-Mobile press release (2025-2026), https://news.alaskaair.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EXPE",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Powers Stays by Alaska Vacations via Expedia's White Label Template platform, giving Atmos Rewards members access to 900,000+ lodging properties.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Expedia's white-label lodging conversion rate improves among Atmos Rewards cardholders, then ALK's non-air ancillary loyalty revenue will increase within 2 quarters.",
+      "source": "Expedia Group & PhocusWire (2025-2026), https://www.phocuswire.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LYFT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Maintains a loyalty partnership allowing Atmos Rewards members to earn 2x-3x points per dollar on Lyft and airport rides.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Lyft loses West Coast airport rideshare share to Uber, then ALK's co-partnered ground-transport point redemptions and accruals will decline within 2 quarters.",
+      "source": "Lyft & Alaska Airlines partnership disclosures (2025-2026), https://www.lyft.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SHEL",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Partners with Shell Aviation to supply neat Sustainable Aviation Fuel (SAF) at hubs like Los Angeles and develop West Coast SAF infrastructure.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Shell Aviation expands West Coast SAF blending capacity, then ALK's scope-1 emissions intensity and SAF compliance costs per gallon will improve within 4 quarters.",
+      "source": "Alaska Airlines & PR Newswire (2025-2026), https://news.alaskaair.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AAL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Anchors the West Coast International Alliance and oneworld codeshare/loyalty reciprocity with ALK, alongside DOT filings for Atlantic and Pacific Joint Business inclusion (while competing on overlapping domestic routes).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If the DOT approves ALK's entry into AAL's Atlantic and Pacific Joint Businesses, then ALK's international connecting passenger revenue will increase within 2-4 quarters.",
+      "source": "Alaska Airlines, American Airlines & Travel Weekly (2025-2026), https://www.travelweekly.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "DAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with ALK as its primary arch-rival in the Seattle-Tacoma hub as well as on Pacific Northwest domestic, transcontinental, and long-haul international routes.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Delta expands Seattle widebody and domestic hub capacity by >5% YoY, then ALK's Seattle-originating passenger RASM will face yield pressure within 1-2 quarters.",
+      "source": "Travel Weekly & ALK earnings commentary (2025-2026), https://www.travelweekly.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "UAL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes heavily with ALK across U.S. West Coast hubs (SFO, LAX), mainland-to-Hawaii routes, and transpacific international markets.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If United increases capacity on California-to-Hawaii or West Coast-to-Asia routes, then ALK's Pacific RASM will compress within 1-2 quarters.",
+      "source": "Alaska Air Group FY2025 Form 10-K & competitive filings (2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "LUV",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with ALK for West Coast short- and medium-haul traffic (e.g., San Diego, Portland) and California-to-Hawaii leisure passengers.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Southwest retreats from or restructures West Coast point-to-point capacity in San Diego and Portland, then ALK will capture incremental local market share within 2 quarters.",
+      "source": "Travel Weekly & ALK network strategy updates (2025-2026), https://www.travelweekly.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SABR",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides ALK's core SabreSonic Passenger Service System (PSS), Dynamic Availability, and Intelligence Exchange platforms for reservations and pricing (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Sabre experiences a SabreSonic PSS outage or delays post-merger Hawaiian PSS cutover support, then ALK's ticket distribution and check-in operations will face disruption within 1 quarter.",
+      "source": "Sabre & CIO.com (2025-2026), https://www.sabre.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PARR",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Operates Hawaii's sole petroleum refinery (Par Hawaii in Kapolei, Oahu), supplying jet fuel and partnering on local SAF production for ALK/Hawaiian (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Par Pacific's Kapolei refinery experiences an unplanned turnaround outage, then ALK's Hawaii interisland and Honolulu jet fuel costs will spike within 1 quarter.",
+      "source": "Par Hawaii & Alaska Airlines disclosures (2025-2026), https://www.parhawaii.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GEVO",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Holds a multi-year Sustainable Aviation Fuel (SAF) offtake agreement to supply millions of gallons of low-carbon jet fuel to ALK (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Gevo's commercial SAF facility commissioning slips by more than a year, then ALK will need to source replacement SAF credits elsewhere to meet interim 2030 targets.",
+      "source": "ESG Today & Alaska Airlines (2025-2026), https://www.esgtoday.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AER",
+      "direction": "buys_from",
+      "type": "equipment",
+      "what": "Major global aircraft lessor providing operating leases for commercial narrowbody and widebody aircraft in ALK's combined fleet (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AerCap raises lease renewal rates amid tight global aircraft supply, then ALK's aircraft rent expense will rise on expiring leases within 2-4 quarters.",
+      "source": "Aviation Finance & industry lease disclosures (2025-2026), https://www.airinsight.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JBLU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes with ALK on U.S. transcontinental East-West Coast routes and leisure markets (expansion candidate).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If JetBlue reallocates transcontinental A321 capacity away from West Coast routes, then ALK's transcon load factors and yields will improve within 2 quarters.",
+      "source": "Industry capacity filings (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "As a commercial passenger and cargo airline, ALK has a highly fragmented retail passenger customer base with no single passenger representing >=10% of revenue. However, ALK has material commercial concentration in its co-branded credit card partnership with Bank of America (BAC), which anchors its Atmos Rewards loyalty ecosystem (~16% of ALK's ~$14.24B FY2025 total revenue, or ~$2.3B), and in its dedicated 10-aircraft A330-300P2F cargo agreement (ATSA) with Amazon (AMZN).",
+  "key_risks": [
+    "Heavy fleet and order-book concentration with Boeing (BA) — 174 B737s and 12 B787s on firm order as of Dec 31, 2025 — exposing ALK to FAA certification delays (737-10) and production bottlenecks.",
+    "Engine and aerospace supply-chain constraints, including CFM/GE (LEAP-1B/GEnx), Pratt & Whitney/RTX (PW1000G GTF inspections on A321neo), and Rolls-Royce (Trent 700 on A330) maintenance backlogs.",
+    "Jet fuel price volatility and West Coast/Hawaii refining margin spikes (e.g., reliance on regional refineries such as Par Hawaii/PARR).",
+    "Post-merger integration execution risks from combining Hawaiian Airlines' operations, IT/PSS systems (Sabre), labor groups, and Atmos Rewards loyalty platform.",
+    "Intense hub and route competition from Delta (DAL) in Seattle, United (UAL) on West Coast/Pacific routes, and Southwest (LUV) in California/Oregon/Hawaii."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:18",
+    "seconds": 72
+  }
+}

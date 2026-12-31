@@ -605,7 +605,23 @@
     "MRNA",
     "VC",
     "ZETA",
-    "SKM"
+    "SKM",
+    "IBKR",
+    "CBOE",
+    "ALK",
+    "MOS",
+    "ALNY",
+    "TRU",
+    "EMBJ",
+    "KLAR",
+    "CLF",
+    "ELF",
+    "BHP",
+    "COTY",
+    "MDT",
+    "FWONK",
+    "SYK",
+    "KT"
   ],
   "waves": [
     {
@@ -1532,6 +1548,38 @@
       ],
       "removed_reason": {
         "VRNS": "Acquired by Proofpoint, Inc. (Thoma Bravo-controlled) for $49.75 cash per share (about $6.3B). Stockholders approved the merger on 2026-12-22 (8-K on EDGAR, 2026-12-22: https://www.stocktitan.net/sec-filings/VRNS/8-k-varonis-systems-inc-reports-material-event-6c2f88aa9a4d.html). Nasdaq Equity Corporate Actions Alert ECA2026-985 (2026-12-23, https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-985): last trading day 2026-12-24, halt after the 2026-12-24 session, suspension effective 2026-12-29. Nasdaq Form 25 filed 2026-12-28 (https://stockdocs.dev/news/vrns-2026-12-28-nasdaq-files-form-25-to-delist-varonis-systems-common-stock). Completion reported 2026-12-28 by finscans (https://finscans.com/news/2026/12/28/proofpoint-completes-63-billion-acquisition-of-varonis) and SECNEWS (2026-12-29, https://secnews.co.uk/2026/12/follow-up-proofpoint-closes-varonis-deal-early/). DISCREPANCY: Varonis's own 8-K (2026-10-15 signing) had expected closing in H1 2027; the early close rests on secondary sources, so the delisting is confirmed by Nasdaq/Form 25 but the exact close date should be checked against the 8-K. Our raw_data/ohlcv/VRNS.csv last trading bar is 2026-12-24 (close 49.73, volume 8.0M); the 2026-12-28 bar is volume 0 with flat O=H=L=C (placeholder), so this is an acquisition/delisting, not a collector gap."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "tickers": [
+        "IBKR",
+        "CBOE",
+        "ALK",
+        "MOS",
+        "ALNY",
+        "TRU",
+        "EMBJ",
+        "KLAR",
+        "CLF",
+        "ELF",
+        "BHP",
+        "COTY",
+        "MDT",
+        "FWONK",
+        "SYK",
+        "KT"
+      ],
+      "source": "graph expansion",
+      "rules": {
+        "min_cap_b": 2.0,
+        "allow_otc": true,
+        "forced": [],
+        "excluded": [
+          "F",
+          "DIS",
+          "SIRI"
+        ]
       }
     }
   ]

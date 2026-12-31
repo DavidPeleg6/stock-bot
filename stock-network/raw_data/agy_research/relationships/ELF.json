@@ -1,0 +1,172 @@
+{
+  "ticker": "ELF",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty_ticker": "TGT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "e.l.f. Beauty's largest brick-and-mortar retail partner, carrying core e.l.f. cosmetics and serving as the primary initial retail launchpad for Naturium skincare.",
+      "revenue_exposure": "18% of ELF net sales (FY2026 10-K, down from 23% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Target reduces e.l.f. Beauty's linear shelf space or experiences a >=5% decline in US beauty traffic, then ELF's US retail net sales growth will decelerate by at least 200 bps within 2 quarters.",
+      "source": "e.l.f. Beauty FY2026 Form 10-K (filed May 21, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "WMT",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Second-largest mass retail customer distributing e.l.f. Cosmetics across US stores with expanded 12-foot linear shelf footprints.",
+      "revenue_exposure": "13% of ELF net sales (FY2026 10-K, down from 16% in FY2025)",
+      "strength": "critical",
+      "hypothesis": "If Walmart slows shelf-space expansion or increases private-label beauty promotions, then ELF's mass-channel unit volume growth will slow by >=300 bps within 2 quarters.",
+      "source": "e.l.f. Beauty FY2026 Form 10-K (filed May 21, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "AMZN",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Primary third-party e-commerce marketplace driving digital consumption for e.l.f. Cosmetics and scaling Naturium skincare online.",
+      "revenue_exposure": "11% of ELF net sales (FY2026 10-K, down from 12% in FY2025)",
+      "strength": "strong",
+      "hypothesis": "If Amazon changes beauty marketplace fee structures or search-ad algorithms unfavorably for mass cosmetics, then ELF's digital channel gross margin or sales growth will compress within 1-2 quarters.",
+      "source": "e.l.f. Beauty FY2026 Form 10-K (filed May 21, 2026), https://www.sec.gov",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "LVMUY",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Parent of Sephora, which became a 10% customer in FY2026 following the September 2025 North America and UK retail launch of acquired brand Rhode and international e.l.f. rollouts in Sephora Mexico and Europe.",
+      "revenue_exposure": "10% of ELF net sales (FY2026 10-K, via Sephora)",
+      "strength": "strong",
+      "hypothesis": "If Rhode sell-through velocity at Sephora North America and Europe slows by >=15% post-launch, then ELF's prestige/specialty channel growth will miss consensus estimates within 2 quarters.",
+      "source": "e.l.f. Beauty FY2026 Form 10-K (filed May 21, 2026) & Rhode acquisition/Sephora launch disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "ULTA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Key specialty beauty retail partner carrying expanded assortments of e.l.f. Cosmetics and brick-and-mortar rollouts of Naturium skincare.",
+      "revenue_exposure": "<10% of ELF net sales in FY2026 (down from 12% in FY2025 10-K)",
+      "strength": "strong",
+      "hypothesis": "If Ulta Beauty allocates additional spring/fall endcap space to competing masstige brands over e.l.f. or Naturium, then ELF's specialty-channel sell-through will soften within 2 quarters.",
+      "source": "e.l.f. Beauty FY2025 & FY2026 Form 10-K filings (May 2025 & May 2026) & FY2026 earnings transcripts",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "CVS",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "National drugstore retail partner providing mass-market pharmacy distribution for e.l.f. Cosmetics across US locations.",
+      "revenue_exposure": "unknown (<10% of ELF net sales, FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If CVS closes underperforming pharmacy locations or reduces front-of-store cosmetics space, then ELF's drug-channel revenue will decline within 2-3 quarters.",
+      "source": "e.l.f. Beauty FY2026 earnings call transcripts (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "DG",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Expansion candidate (outside tracked list): rural and underserved-market discount retailer carrying a curated assortment of affordable e.l.f. Cosmetics and skincare staples.",
+      "revenue_exposure": "unknown (<10% of ELF net sales, FY2026 10-K)",
+      "strength": "moderate",
+      "hypothesis": "If Dollar General expands e.l.f. door counts across additional rural stores, then ELF will gain incremental low-income household penetration within 2-4 quarters.",
+      "source": "e.l.f. Beauty Q2 earnings call & Glossy report (2024-2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides SAP S/4HANA Cloud Private Edition, SAP Finance, and SAP Business Technology Platform as e.l.f. Beauty's core global ERP backbone replacing NetSuite to support multi-brand and international scaling.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If SAP S/4HANA integration issues occur during international market or acquired-brand (Rhode) onboarding, then ELF could face temporary order-fulfillment or inventory-reconciliation delays within 1 quarter.",
+      "source": "SAP customer case study on e.l.f. Beauty S/4HANA migration (2025-2026), https://www.sap.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "SHOP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Powers e.l.f. Beauty's direct-to-consumer e-commerce storefronts across international markets following a migration from legacy Salesforce Commerce Cloud.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Shopify experiences major checkout outages during peak holiday or viral product drops, then ELF's DTC conversion and quarterly e-commerce revenue will dip within 1 quarter.",
+      "source": "e.l.f. Beauty e-commerce architecture & Shopify case disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "META",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "Core paid social advertising and dynamic showcase marketing channel used to drive customer acquisition and viral product demand across Instagram and Facebook.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Meta ad CPMs for beauty categories rise by >=20% YoY, then ELF's marketing-to-sales ratio will increase or its DTC customer acquisition velocity will slow within 1-2 quarters.",
+      "source": "e.l.f. Beauty performance marketing & social commerce disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "RBLX",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Immersive virtual commerce and Gen Z/Alpha brand-engagement partner hosting the 'e.l.f. UP!' experience and avatar makeup launches.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If Roblox reduces brand-integration visibility or Gen Z engagement on the platform declines, then ELF's virtual-to-physical brand awareness funnel among younger cohorts will weaken within 2-4 quarters.",
+      "source": "e.l.f. Beauty Roblox e.l.f. UP! press releases (2025-2026), https://www.elfbeauty.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty_ticker": "LRLCY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): world's largest beauty company whose mass-market brands (NYX, Maybelline, L'Oreal Paris) directly contest e.l.f.'s value color cosmetics share.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If L'Oreal steps up promotional discounting and viral innovation in NYX and Maybelline, then ELF's US mass color cosmetics market share gains will moderate further within 1-2 quarters.",
+      "source": "SPINS retail tracking & beauty market share reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "EL",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global prestige makeup and skincare competitor (MAC, Clinique, The Ordinary) competing with e.l.f.'s masstige positioning and acquired skincare brands Naturium and Rhode.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Estee Lauder's The Ordinary or MAC accelerates value-tier pricing or Sephora/Ulta promotions, then ELF's Naturium and Rhode skincare/prestige growth will face stiffer share competition within 2 quarters.",
+      "source": "Beauty sector competitive analysis & 2025-2026 industry reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty_ticker": "COTY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Global mass-market color cosmetics competitor (CoverGirl, Rimmel) vying for shelf space and budget-conscious consumers at Target, Walmart, and drugstores.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coty regains shelf space or launches aggressive value-priced color cosmetics campaigns at Walmart and Target, then ELF's mass-channel growth could face incremental pressure within 2-3 quarters.",
+      "source": "Beauty sector market share & consumer beauty reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per e.l.f. Beauty's FY2026 Form 10-K (fiscal year ended March 31, 2026; net sales of $1,636.5M), its top four customers accounted for 52% of net sales: Target (18%, down from 23% in FY2025), Walmart (13%, down from 16% in FY2025), Amazon (11%, down from 12% in FY2025), and Sephora (10%, newly >=10% following Rhode's September 2025 launch). Ulta Beauty dropped below the 10% individual disclosure threshold in FY2026 after representing 12% in FY2025. National and international retailers represented 76% of FY2026 net sales, with e-commerce channels accounting for 24%.",
+  "key_risks": [
+    "Heavy reliance on third-party contract manufacturers in China (~75% of products sourced from China), exposing gross margins to US-China tariffs, trade restrictions, and rising Chinese labor costs.",
+    "High customer concentration with 52% of FY2026 net sales tied to four accounts (Target 18%, Walmart 13%, Amazon 11%, Sephora 10%), creating vulnerability to retail destocking or shelf-space reallocation.",
+    "Intensifying competition in US mass color cosmetics and prestige skincare from legacy conglomerates (L'Oreal's NYX/Maybelline, Estee Lauder, Coty) moderating e.l.f.'s domestic share gains.",
+    "Execution and integration risk from scaling the $1B Rhode acquisition (closed August 2025) and international Sephora rollouts alongside ongoing SAP S/4HANA ERP and supply-chain diversification initiatives."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:57",
+    "seconds": 47
+  }
+}

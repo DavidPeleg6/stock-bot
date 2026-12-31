@@ -1,0 +1,205 @@
+{
+  "ticker": "TRU",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "FICO",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "TransUnion licenses FICO credit scoring models (including FICO Score and 10T) and remits usage-based royalties, notably pass-through FICO mortgage royalties.",
+      "revenue_exposure": "unknown (pass-through royalties dilutive to TRU EBITDA margin; FY2025 10-K)",
+      "strength": "critical",
+      "hypothesis": "If FICO shifts a majority of mortgage tri-merge resellers onto its Mortgage Direct License Program ($4.95/score + $33 funded loan fee), then TransUnion's reported mortgage pass-through revenue and gross score distribution volume will decline within 4 quarters.",
+      "source": "TransUnion FY2025 Form 10-K (SEC, Feb 2026); FICO Mortgage Direct License Program announcement (Oct 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FICO",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "TransUnion competes against FICO's scoring monopoly by aggressively pricing and bundling its co-owned VantageScore 4.0 at $0.99 per mortgage score through 2028.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Fannie Mae and Freddie Mac lenders accelerate adoption of VantageScore 4.0 under FHFA's multi-score mandate, then TransUnion's higher-margin proprietary scoring share will expand relative to FICO within 6 quarters.",
+      "source": "TransUnion press release on VantageScore 4.0 $0.99 pricing extension (Sep 2026); FHFA Credit Score Modernization Initiative",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EFX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Equifax is a primary U.S. and international credit bureau competitor across financial services underwriting, mortgage, fraud, and identity solutions, while co-owning VantageScore.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Equifax gains share in U.S. mortgage or employment-verification bundles, then TransUnion's U.S. Markets Financial Services organic growth will lag Equifax's USIS segment over the following 2 to 4 quarters.",
+      "source": "TransUnion FY2025 Form 10-K (SEC, Feb 2026); Equifax and TransUnion 2025-2026 pricing disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "TransUnion integrates Google Cloud and Gemini models into its OneTru platform, launching the Analytics Orchestrator Agent for TruIQ in March 2026.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If enterprise lenders adopt OneTru's Gemini-powered Analytics Orchestrator Agent to compress model-building timelines, then TransUnion's TruIQ analytics recurring revenue will accelerate within 4 quarters.",
+      "source": "TransUnion and Google Cloud announcement (Mar 2026, transunion.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "TransUnion relies on AWS for core cloud infrastructure hosting and distributes TruAudience Identity Resolution and Identity Extracts via AWS Marketplace and AWS Entity Resolution.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If an AWS regional outage or cloud-egress cost spike disrupts OneTru workloads, then TransUnion will experience elevated tech-modernization opex or SLA credits within 1 quarter.",
+      "source": "TransUnion FY2025 Form 10-K (SEC, Feb 2026); AWS Marketplace TruAudience listings",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "TransUnion operates a Premier Tier partnership with Snowflake, offering TruAudience and TruIQ Data Enrichment natively in Snowflake clean rooms without moving raw customer data.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake enterprise customers expand native clean-room data enrichment usage, then TransUnion's Emerging Verticals and Marketing Solutions revenue will grow faster than core credit within 4 quarters.",
+      "source": "TransUnion 2026 Media & Entertainment Snowflake Product Partner of the Year announcement (transunion.com / snowflake.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "TransUnion uses Microsoft Azure alongside AWS as a third-party cloud hosting provider to run its global data networks and software platforms.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TransUnion shifts additional OneTru workloads onto Azure, then Microsoft Azure consumption revenue from financial-data workloads will increase modestly within 4 quarters.",
+      "source": "TransUnion FY2025 Form 10-K (SEC, Feb 2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "TransUnion uses Salesforce for enterprise CRM and customer-support workflows, where a third-party connected-app OAuth token breach exposed over 4.4 million U.S. consumers in July 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If TransUnion incurs heightened regulatory fines, remediation costs, or client churn from the 2025 Salesforce-linked breach, then SG&A security expenses will rise or Emerging Verticals net retention will soften within 2 to 4 quarters.",
+      "source": "TransUnion 2025 data breach disclosure (Aug/Sep 2025, databreach.com / cloudskope.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "INTU",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "TransUnion supplies consumer credit reports and VantageScore 3.0 data to Intuit's Credit Karma platform for consumer credit monitoring and lending lead generation.",
+      "revenue_exposure": "unknown (<10% of TRU revenue)",
+      "strength": "strong",
+      "hypothesis": "If Credit Karma's revenue growth slows toward Intuit's lowered 3%-7% FY2026-2027 outlook due to AI-search shifts, then TransUnion's Consumer Interactive and partner lead-gen inquiry volumes will moderate within 2 quarters.",
+      "source": "Intuit 2026 Credit Karma outlook disclosures (tradingview.com / tradingkey.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CMCSA",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TransUnion partners with Comcast Advertising to match advertisers' first-party data against TransUnion's TruAudience identity graph across ~32 million households for addressable TV.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Comcast Advertising expands addressable linear and streaming campaign adoption, then TransUnion's TruAudience media measurement and identity revenue will grow within 4 quarters.",
+      "source": "TransUnion and Comcast Advertising partnership release (transunion.com)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TTD",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "TransUnion's TruAudience identity resolution (incorporating Neustar and Tru Optik) integrates with The Trade Desk's DSP and UID2 framework for open-internet and CTV targeting.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If The Trade Desk increases adoption of Kokai and UID2 across CTV campaigns, then demand for TransUnion's TruAudience identity matching will rise within 4 quarters.",
+      "source": "The Trade Desk & TransUnion TruAudience ecosystem coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "META",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "TransUnion's TruAudience provides omnichannel marketing mix modeling and cross-channel attribution bridging Meta's walled-garden ad ecosystem with open-web campaigns.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If advertisers shift more budget into walled gardens requiring independent attribution, then TransUnion's TruAudience MMM adoption will increase within 4 quarters.",
+      "source": "TransUnion marketing measurement & MMM disclosures (transunion.com)",
+      "confidence": "low"
+    },
+    {
+      "counterparty": "VZ",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "TransUnion's TruContact Branded Call Display and STIR/SHAKEN caller ID authentication operate across Verizon's mobile network to verify enterprise calls and curb spoofing.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Verizon expands native branded calling adoption among enterprise subscribers, then TransUnion's TruContact communications revenue in Emerging Verticals will grow within 4 quarters.",
+      "source": "TransUnion TruContact Branded Call Display & carrier network disclosures (2025-2026, transunion.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "T",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "TransUnion's TruContact and STIR/SHAKEN call authentication solutions integrate with AT&T's carrier network to validate business caller identity and reduce voice fraud.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If AT&T tightens enterprise caller authentication requirements to combat AI voice scams, then TransUnion's TruContact transaction volumes will increase within 4 quarters.",
+      "source": "TransUnion TruContact carrier ecosystem disclosures (2025-2026, transunion.com)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TMUS",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "TransUnion's TruContact caller ID and Line Information Database (LIDB) services interoperate with T-Mobile's network to support verified business calling and spam protection.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If T-Mobile's native call-protection tools increasingly rely on proprietary in-house registries over third-party LIDB lookups, then TransUnion's telecom verification growth will slow within 4 quarters.",
+      "source": "TransUnion TruContact & T-Mobile call-protection disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "EXPGY",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Experian (expansion candidate) is TransUnion's largest global credit bureau rival across U.S., U.K., and Latin American consumer credit, analytics, and consumer direct-to-consumer services, while co-owning VantageScore.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Experian captures incremental U.S. lender wallet share via FICO Score 8 consumer bundling and Ascend analytics, then TransUnion's U.S. Financial Services and Consumer Interactive growth will trail Experian's North America segment over 2 to 4 quarters.",
+      "source": "TransUnion FY2025 Form 10-K; Experian 2025-2026 bureau pricing and VantageScore coverage",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "RELX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "RELX's LexisNexis Risk Solutions (expansion candidate) competes directly with TransUnion in fraud prevention, digital identity verification, public records, and insurance analytics.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If banks and insurers consolidate fraud and identity spending onto LexisNexis ThreatMetrix/Risk Solutions, then TransUnion's TruValidate and insurance vertical growth will decelerate within 4 quarters.",
+      "source": "LexisNexis Risk Solutions & TransUnion 2025-2026 fraud/alternative data coverage",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per TransUnion's FY2025 Form 10-K ($4,576M total revenue), no single customer accounts for more than 10% of consolidated revenue or accounts receivable. Revenue is diversified across U.S. Markets (Financial Services, Emerging Verticals, Consumer Interactive) and International, though TransUnion flags bank, lender, and insurer M&A consolidation as a structural risk that increases large-client pricing leverage.",
+  "key_risks": [
+    "FICO Mortgage Direct License Program disintermediation and margin dilution from pass-through FICO mortgage royalties",
+    "Regulatory and operational execution risk around the FHFA Credit Score Modernization bi-scoring transition (VantageScore 4.0 vs. FICO 10T) and antitrust scrutiny of bureau-owned VantageScore",
+    "Third-party cloud and SaaS cybersecurity risk, highlighted by the July 2025 breach of >4.4M U.S. consumers via a third-party OAuth app connected to TransUnion's Salesforce environment",
+    "Macroeconomic and interest-rate sensitivity affecting U.S. mortgage, auto, and consumer lending origination volumes"
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:11",
+    "seconds": 65
+  }
+}

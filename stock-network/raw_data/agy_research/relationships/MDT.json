@@ -1,0 +1,195 @@
+{
+  "ticker": "MDT",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "NVDA",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Medtronic integrates NVIDIA Holoscan edge AI software and IGX Orin hardware into its GI Genius intelligent endoscopy module and collaborates on surgical AI and simulation.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If NVIDIA delays or discontinues support for the IGX Orin or Holoscan medical-edge stack, then Medtronic's GI Genius AI Access third-party module rollout will experience integration delays within 2-4 quarters.",
+      "source": "NVIDIA & Medtronic press/GTC 2026 coverage (https://www.medtronic.com / https://www.nvidia.com, 2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ISRG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Medtronic's Hugo robotic-assisted surgery (RAS) system competes directly against Intuitive Surgical's dominant da Vinci platform in urologic and general soft-tissue surgery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Medtronic achieves rapid hospital adoption of Hugo following its November 2026 U.S. FDA general surgery clearance, then Intuitive Surgical's U.S. da Vinci system placement growth will decelerate by at least 200 bps within 4 quarters.",
+      "source": "Medtronic FDA clearance announcements for Hugo RAS (Dec 2025 urology; Nov 2026 general surgery)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SYK",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Stryker competes directly against Medtronic across cranial and spinal technologies, neurovascular devices, surgical navigation, and medical-surgical instrumentation.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Stryker gains market share in spine and neurovascular procedures via new navigation launches, then Medtronic's Neuroscience portfolio organic revenue growth will underperform Stryker's MedSurg and Neurotechnology segment over the next 4 quarters.",
+      "source": "Medtronic FY2026 Form 10-K (ended April 24, 2026) & MedTech industry comparisons (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNOW",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Medtronic uses Snowflake as its enterprise supply chain data lake and ERP integration layer connecting all 45 global manufacturing sites and feeding its Blue Yonder planning system.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Snowflake experiences a prolonged multi-region cloud data warehouse outage or pricing dispute, then Medtronic's cross-site demand forecasting and inventory planning visibility will degrade within 1 quarter.",
+      "source": "EY Pulse of the Medtech Industry / MD+DI Medtronic supply chain transformation report (2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRM",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Medtronic deploys Salesforce Data Cloud and Agentforce to unify customer touchpoints, automate sales-prep summaries, and power medical education enablement.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Medtronic expands Salesforce Agentforce across additional global operating units, then Medtronic's commercial SG&A productivity in field sales enablement will improve measurably within 3-4 quarters.",
+      "source": "Salesforce Medtronic customer case study (late 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NOW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Medtronic runs its global HRmony employee experience portal and AI-driven HR and finance workflow automation on ServiceNow.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If ServiceNow workflow automation fails to scale across Medtronic's post-MiniMed separation workforce structure, then Medtronic's HR and finance shared-services operating costs will miss efficiency targets within 2-3 quarters.",
+      "source": "ServiceNow Medtronic HRmony case study and 2026 executive webinar (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Medtronic uses Microsoft Power BI for global supply chain analytics alongside Microsoft 365 Copilot and internal generative AI tooling.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Microsoft increases enterprise Copilot and Power BI licensing prices materially at renewal, then Medtronic's corporate IT operating expenses will rise within 2-4 quarters.",
+      "source": "Microsoft customer story & enterprise AI coverage (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "partners_with",
+      "type": "cloud",
+      "what": "Medtronic LABS collaborates with Amazon Web Services (AWS) under the AWS Health Equity Initiative for cloud compute and scalable community healthcare delivery.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If AWS discontinues Health Equity Initiative compute credits, then Medtronic LABS's cloud infrastructure costs for emerging-market care programs will increase within 2 quarters.",
+      "source": "Medtronic LABS / AWS Health Equity Initiative disclosure (2025)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HCA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "HCA Healthcare, as the largest U.S. acute-care hospital operator, procures Medtronic cardiovascular, surgical, and neuroscience devices through GPO and direct contracts.",
+      "revenue_exposure": "<10% of MDT revenue (FY2026 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If HCA Healthcare shifts acute-care inpatient surgical volume or GPO preference toward rival vendors, then Medtronic's U.S. Medical Surgical and Cardiovascular unit volumes will soften within 2 quarters.",
+      "source": "Medtronic FY2026 Form 10-K & Vizient/hospital supply chain reporting (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Cardinal Health distributes Medtronic medical-surgical products and clinical supplies across U.S. acute-care and ambulatory healthcare facilities.",
+      "revenue_exposure": "<10% of MDT revenue (FY2026 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health reduces medical-surgical distributor inventory days on hand due to working capital tightening, then Medtronic's quarterly U.S. wholesale sell-in revenue will face a temporary headwind within 1-2 quarters.",
+      "source": "Medtronic FY2026 Form 10-K & Vizient Excellence Awards / Becker's Hospital Review (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "McKesson acts as a major U.S. wholesale distributor for Medtronic medical-surgical devices and supplies to hospitals, clinics, and physician offices.",
+      "revenue_exposure": "<10% of MDT revenue (FY2026 10-K: no single customer >=10%)",
+      "strength": "moderate",
+      "hypothesis": "If McKesson experiences distribution center automation bottlenecks or DSCSA compliance delays, then Medtronic's indirect channel fulfillment times in the U.S. will lengthen within 1-2 quarters.",
+      "source": "Medtronic FY2026 Form 10-K & Vizient Excellence Awards / Becker's Hospital Review (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "BSX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Boston Scientific (expansion candidate) competes head-to-head with Medtronic in pulsed field ablation (Farapulse vs. PulseSelect/Affera), cardiac rhythm, structural heart, and neuromodulation.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Boston Scientific expands Farapulse PFA label indications and hospital share faster than Medtronic's PulseSelect and Affera rollouts, then Medtronic's Cardiac Ablation Solutions growth will trail market growth over the next 4 quarters.",
+      "source": "Boston Scientific & Medtronic HRS/EHRA 2026 PFA disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ABT",
+      "direction": "partners_with",
+      "type": "licensing",
+      "what": "Abbott (expansion candidate) supplies a custom FreeStyle Libre-based CGM sensor (Instinct) integrated exclusively with Medtronic's MiniMed automated insulin delivery and smart dosing systems, while also competing in structural heart and electrophysiology.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If FDA clearance or commercial manufacturing scale-up of the Abbott-supplied Instinct sensor is delayed, then Medtronic/MiniMed's interoperable automated insulin delivery adoption will lag consensus expectations within 2-3 quarters.",
+      "source": "Medtronic-Abbott partnership & April 2025 FDA 510(k) submission releases (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Edwards Lifesciences (expansion candidate) is Medtronic's primary rival in transcatheter aortic valve replacement (TAVR), with SAPIEN competing against Medtronic's Evolut platform as both pursue moderate aortic stenosis indications.",
+      "revenue_exposure": "unknown",
+      "strength": "critical",
+      "hypothesis": "If Edwards Lifesciences wins earlier FDA label expansion for SAPIEN in moderate aortic stenosis following its TCT 2026 PROGRESS readout, then Medtronic's Evolut TAVR market share will face pressure until Evolut EXPAND TAVR II reads out within 4-6 quarters.",
+      "source": "TCT 2026 Edwards PROGRESS & Medtronic Evolut EXPAND TAVR II updates (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MMED",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "MiniMed Group (expansion candidate), Medtronic's carved-out diabetes business (March 2026 IPO, October 2026 full divestiture), remains linked to Medtronic via transition services, manufacturing, and supply agreements.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If MiniMed Group experiences post-separation supply chain friction as Medtronic's transition services agreements wind down, then both companies could incur higher standalone operating or manufacturing overhead within 2-4 quarters.",
+      "source": "Medtronic FY2026 Form 10-K & MiniMed March/October 2026 separation filings (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JNJ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Johnson & Johnson MedTech (expansion candidate) competes across surgical stapling/energy, electrophysiology, spine, and soft-tissue robotic surgery.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Johnson & Johnson accelerates commercial launches in pulsed field ablation or soft-tissue robotics, then Medtronic's Surgical and Cardiac Ablation pricing and share gains will face increased competitive pressure within 4 quarters.",
+      "source": "MedTech competitive landscape reports (2025-2026)",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per Medtronic's FY2025 (ended April 25, 2025) and FY2026 (ended April 24, 2026) Form 10-K filings, Medtronic has a highly diversified customer base (hospitals, clinics, GPOs, third-party payers, and distributors) and no single customer accounts for 10% or more of consolidated net sales ($36.364 billion in FY2026).",
+  "key_risks": [
+    "Sole-source and limited-supplier dependencies for specialized raw materials, electronic sub-assemblies, and components where FDA/global regulatory rules prevent rapid vendor replacement.",
+    "Semiconductor and resin shortages that have previously disrupted and could again disrupt medical device manufacturing schedules.",
+    "Constrained sterilization and manufacturing capacities at specialized facilities, alongside tightening chemical regulations around ethylene oxide (EtO) and PFAS.",
+    "Execution and transitional supply/manufacturing risks following the March-October 2026 carve-out and full separation of MiniMed Group (MMED).",
+    "Intense competitive pressure in high-growth medtech categories including TAVR (EW), pulsed field ablation (BSX), and robotic-assisted surgery (ISRG)."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:46:43",
+    "seconds": 50
+  }
+}

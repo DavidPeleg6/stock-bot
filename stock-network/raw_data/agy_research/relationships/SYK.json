@@ -1,0 +1,272 @@
+{
+  "ticker": "SYK",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "MSFT",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise IT infrastructure and Microsoft Intune endpoint management across Stryker's global corporate and manufacturing operations.",
+      "revenue_exposure": "unknown (<1% of MSFT revenue)",
+      "strength": "strong",
+      "hypothesis": "If a global vulnerability or administrative compromise hits Microsoft Intune, then Stryker faces acute order-processing, manufacturing, and shipping disruptions within 1-3 weeks.",
+      "source": "Stryker Form 8-K (March 11, 2026) and Cybersecurity Dive (March 2026), https://www.sec.gov / https://www.cybersecuritydive.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SAP",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provides enterprise resource planning (ERP) software underpinning Stryker's global order-entry, supply chain, and financial workflows.",
+      "revenue_exposure": "unknown (<1% of SAP revenue)",
+      "strength": "strong",
+      "hypothesis": "If Stryker experiences friction during regional SAP ERP cutovers, then Stryker experiences temporary order-entry delays and commercial execution headwinds within 1 quarter.",
+      "source": "Stryker Q3 2026 Earnings Call & Citeline/Medtech reports (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PANW",
+      "direction": "buys_from",
+      "type": "software",
+      "what": "Provided Unit 42 forensic investigation and cybersecurity incident response services following Stryker's March 2026 global network attack.",
+      "revenue_exposure": "unknown (<1% of PANW revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Stryker expands zero-trust endpoint hardening post-breach, then Palo Alto Networks' recurring security services revenue from large medtech enterprises increases within 2-4 quarters.",
+      "source": "Stryker Form 8-K/A (March 2026) and NeuroNews International (March 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AAPL",
+      "direction": "partners_with",
+      "type": "software",
+      "what": "Collaborates on spatial computing surgical apps (myMako and FDA-authorized SportSuite Vision) running on Apple Vision Pro for pre-op planning and intraoperative arthroscopy visualization.",
+      "revenue_exposure": "unknown (<0.1% of AAPL revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Stryker expands FDA-cleared SportSuite Vision deployments across orthopedic and sports medicine hospitals, then enterprise adoption of Apple Vision Pro in surgical suites rises within 4 quarters.",
+      "source": "Stryker Press Release on SportSuite Vision (September 1, 2026), https://www.stryker.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "AMZN",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides AWS cloud infrastructure hosting connected Stryker medical products and clinical communication platforms such as Vocera Edge.",
+      "revenue_exposure": "unknown (<0.1% of AMZN AWS revenue)",
+      "strength": "moderate",
+      "hypothesis": "If an AWS regional outage disrupts healthcare cloud workloads, then Stryker's Vocera Edge connected clinical communication services experience degraded availability within 24 hours.",
+      "source": "Stryker March 2026 Cyberattack Customer Update, https://www.stryker.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "GOOGL",
+      "direction": "buys_from",
+      "type": "cloud",
+      "what": "Provides Google Cloud Platform (GCP) infrastructure supporting select connected Stryker medical product ecosystems.",
+      "revenue_exposure": "unknown (<0.1% of GOOGL Cloud revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Stryker scales cloud-connected surgical analytics on Google Cloud, then Stryker's GCP consumption spend increases within 2-4 quarters.",
+      "source": "Stryker March 2026 Cyberattack Customer Update, https://www.stryker.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "JBL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Serves as a contract manufacturer (EMS) producing medical PCBAs, sub-assemblies, and power/charger modules for Stryker surgical systems in Mexico and China.",
+      "revenue_exposure": "unknown (part of JBL Healthcare segment)",
+      "strength": "strong",
+      "hypothesis": "If Jabil experiences regulatory or labor disruptions at its Chihuahua or Shanghai medical facilities, then Stryker faces sub-assembly bottlenecks in surgical instruments within 1-2 quarters.",
+      "source": "FDA Recall/Module Records & MedAccred PCBA Accreditations for Jabil Chihuahua/Shanghai (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "TEL",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies precision medical interconnects, sensors, and minimally invasive catheter/guidewire components via Creganna Medical for Stryker electro-surgical and vascular devices.",
+      "revenue_exposure": "unknown (<2% of TEL revenue)",
+      "strength": "moderate",
+      "hypothesis": "If TE Connectivity faces lead-time extensions in medical-grade sensor and interconnect manufacturing, then Stryker's MedSurg and Neurotechnology production timelines lengthen within 1-2 quarters.",
+      "source": "Industry Supply Chain Disclosures & TE Connectivity Medical Solutions (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ADI",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies high-precision analog and mixed-signal integrated circuits used for motor control, haptic feedback, and sensing in Stryker surgical equipment and robotics.",
+      "revenue_exposure": "unknown (<1% of ADI revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Analog Devices experiences wafer fab capacity constraints for industrial/medical analog ICs, then Stryker faces higher component costs or lead times on Mako and power tools within 2 quarters.",
+      "source": "Medtech Semiconductor Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "TXN",
+      "direction": "buys_from",
+      "type": "components",
+      "what": "Supplies embedded processors, microcontrollers, and analog power-management ICs for Stryker medical devices and hospital capital equipment.",
+      "revenue_exposure": "unknown (<1% of TXN revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Texas Instruments raises pricing or allocates analog/embedded chips, then Stryker's MedSurg electronics bill-of-materials cost rises within 2 quarters.",
+      "source": "Medtech Semiconductor Supply Chain Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "DD",
+      "direction": "buys_from",
+      "type": "packaging",
+      "what": "Supplies DuPont Tyvek sterile barrier packaging and medical-grade engineering polymers used across Stryker's implantable and surgical device portfolios.",
+      "revenue_exposure": "unknown (<1% of DD revenue)",
+      "strength": "moderate",
+      "hypothesis": "If DuPont experiences a Tyvek supply disruption or resin price spike, then Stryker faces sterile packaging delays or margin pressure on disposable surgical kits within 1-2 quarters.",
+      "source": "Medical Device Packaging & DuPont Tyvek Industry Reports (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "ZBRA",
+      "direction": "partners_with",
+      "type": "equipment",
+      "what": "Provides healthcare-grade rugged mobile computers (TC-series) certified to run Stryker's Vocera clinical communications and alarm-management software.",
+      "revenue_exposure": "unknown (<2% of ZBRA revenue)",
+      "strength": "moderate",
+      "hypothesis": "If hospitals standardize on Zebra TC-series mobile fleets for nursing workflows, then Stryker's Vocera software seat deployments expand in tandem within 2-4 quarters.",
+      "source": "Zebra Technologies & Stryker Vocera Partner Documentation (2025-2026), https://www.zebra.com",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CSCO",
+      "direction": "partners_with",
+      "type": "networking",
+      "what": "Provides enterprise hospital Wi-Fi and secure wireless networking infrastructure over which Stryker's Vocera badges and mobile clinical apps operate.",
+      "revenue_exposure": "unknown (<1% of CSCO revenue)",
+      "strength": "weak",
+      "hypothesis": "If hospitals upgrade to Cisco next-generation wireless infrastructure, then Stryker's Vocera Smartbadge deployment reliability and adoption improve within 2-4 quarters.",
+      "source": "Cisco Healthcare Mobility & Vocera Integration Guides (2025-2026), https://www.cisco.com",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "HCA",
+      "direction": "supplies_to",
+      "type": "customer",
+      "what": "Major U.S. hospital network and HealthTrust GPO anchor purchasing Stryker orthopedic implants, Mako systems, MedSurg capital equipment, and neurotechnology devices.",
+      "revenue_exposure": "unknown (<5% of SYK revenue; no single customer >10%)",
+      "strength": "strong",
+      "hypothesis": "If HCA Healthcare curtails hospital capital expenditures or shifts HealthTrust GPO orthopedic share, then Stryker's U.S. MedSurg and Orthopaedics organic growth slows within 1-2 quarters.",
+      "source": "Stryker Form 10-K (Feb 11, 2026) & HealthTrust/Stryker Conference Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MCK",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Acts as a medical-surgical distributor fulfilling select Stryker MedSurg and emergency care supplies to hospitals and non-acute clinics under GPO contracts.",
+      "revenue_exposure": "unknown (<2% of SYK revenue)",
+      "strength": "moderate",
+      "hypothesis": "If McKesson Medical-Surgical loses a major national GPO prime-vendor contract, then Stryker's indirect distribution volume for select MedSurg consumables shifts within 1-2 quarters.",
+      "source": "Premier / MMCAP Infuse GPO Contract Records (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "CAH",
+      "direction": "supplies_to",
+      "type": "other",
+      "what": "Acts as a national healthcare distributor and logistics partner for select Stryker medical-surgical and emergency care product lines.",
+      "revenue_exposure": "unknown (<2% of SYK revenue)",
+      "strength": "moderate",
+      "hypothesis": "If Cardinal Health expands OptiFreight and medical distribution share with U.S. IDNs, then Stryker's fulfillment throughput for non-implantable supplies increases within 2 quarters.",
+      "source": "Public GPO Distribution Agreements & Cardinal Health Disclosures (2025-2026)",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "MDT",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes directly with Stryker in spine and cranial navigation/robotics (Mazor vs. Stryker spine/navigation), neurovascular devices, and ENT/surgical instruments.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Medtronic gains U.S. market share with Mazor and Hugo RAS in hospital capital budgets, then Stryker's spine and neurotechnology capital equipment growth faces pricing and win-rate pressure within 2-4 quarters.",
+      "source": "Stryker FY2025 Form 10-K (Feb 11, 2026) & Surgical Robotics Market Analyses (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ISRG",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Competes indirectly for hospital surgical robotics capital budgets (da Vinci 5 soft-tissue vs. Stryker Mako orthopedics) and increasingly overlaps via Stryker's CMR Surgical Versius distribution.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Intuitive Surgical's da Vinci 5 upgrades consume a larger share of hospital annual robotic capex, then Stryker's Mako capital placements decelerate within 2-4 quarters.",
+      "source": "Stryker Strategic Updates on CMR Surgical Versius & Surgical Robotics Reports (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ZBH",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Direct head-to-head rival in hip/knee orthopedic reconstruction and robotic-assisted surgery (ROSA vs. Mako).",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Zimmer Biomet accelerates ROSA Knee and ZBEdge placements at major U.S. orthopedic centers, then Stryker's U.S. knee and hip implant market share growth moderates within 2-4 quarters.",
+      "source": "Stryker FY2025 Form 10-K (Feb 11, 2026) & Q3 2026 Earnings Release (October 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JNJ",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Direct competitor via DePuy Synthes in orthopedic implants, VELYS robotic knee systems, and neurovascular interventions.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Johnson & Johnson's DePuy Synthes bundles VELYS robotics with broad hospital MedTech contracts, then Stryker faces heightened GPO pricing pressure in joint reconstruction within 2-4 quarters.",
+      "source": "Stryker FY2025 Form 10-K (Feb 11, 2026) & MedTech Dive (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SNN",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Direct competitor in orthopedic joint reconstruction (CORI robotics vs. Mako), sports medicine, and endoscopy.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Smith & Nephew wins ASC contracts with its compact CORI robotic system, then Stryker's ambulatory surgery center Mako penetration slows within 2-4 quarters.",
+      "source": "Stryker FY2025 Form 10-K (Feb 11, 2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BSX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Direct competitor in peripheral vascular, thrombectomy, and neurovascular devices following Stryker's acquisition of Inari Medical.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Stryker experiences prolonged post-cyberattack supply softness in Inari Medical thrombectomy lines, then Boston Scientific captures incremental peripheral vascular market share within 1-2 quarters.",
+      "source": "Stryker Inari Acquisition & Q3 2026 Earnings Call Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "BAX",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Expansion candidate (outside tracked list): Direct competitor in acute-care hospital beds, stretchers, and connected patient-monitoring workflows (Hillrom vs. Stryker Medical).",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Baxter accelerates hospital bed replacement cycles via Hillrom connected-care bundles, then Stryker's MedSurg hospital bed and stretcher order growth faces headwinds within 2-4 quarters.",
+      "source": "Stryker FY2025 Form 10-K (Feb 11, 2026)",
+      "confidence": "high"
+    }
+  ],
+  "customer_concentration_note": "Per Stryker's FY2025 Form 10-K (filed February 11, 2026), its customer base is highly fragmented across doctors, hospitals, surgical centers, and international dealers; no single customer or small group of customers accounts for a material percentage of consolidated net sales ($25.1B in FY2025). However, large Group Purchasing Organizations (GPOs) such as Vizient, Premier, and HealthTrust (HCA) govern contract pricing and access across U.S. health systems.",
+  "key_risks": [
+    "Enterprise IT and cybersecurity disruption: The March 11, 2026 wiper attack on Stryker's Microsoft Intune environment temporarily halted global ordering, manufacturing, and shipping, with lingering supply recovery extending into 2027.",
+    "ERP implementation friction: Stryker's July 2026 SAP rollout caused temporary order-entry delays and commercial distraction in Q3 2026.",
+    "Sole-source component and post-M&A supply constraints: Certain advanced devices and newly acquired product lines (such as Inari Medical thrombectomy devices) face specialized component bottlenecks and integration risks.",
+    "Procedure volume and payer headwinds: Increased insurer pre-authorization denials slowed U.S. elective hip and knee reconstruction volumes in Q3 2026, prompting a FY2026 organic growth guidance cut to 6.5%-7%.",
+    "Intense medtech and robotics competition: Heavy rivalry from Zimmer Biomet (ROSA), Johnson & Johnson (VELYS), Smith & Nephew (CORI), Medtronic (Mazor/Hugo), and Intuitive Surgical (da Vinci 5) for hospital capital budgets and GPO contracts."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:46:53",
+    "seconds": 55
+  }
+}

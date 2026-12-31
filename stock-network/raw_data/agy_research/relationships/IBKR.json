@@ -1,0 +1,216 @@
+{
+  "ticker": "IBKR",
+  "as_of": "2026-12-31",
+  "relationships": [
+    {
+      "counterparty": "CME",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "IBKR routes and clears global futures and options-on-futures trades through CME Group exchanges and clearinghouses, a core pillar of its multi-asset execution offering.",
+      "revenue_exposure": "unknown (part of IBKR's $420M FY2025 execution, clearing and distribution fees)",
+      "strength": "critical",
+      "hypothesis": "If CME Group raises futures clearing or market data fees by 10% or experiences a multi-hour matching engine outage, then IBKR's execution/clearing expense ratio will rise or daily average revenue trades (DARTs) in futures will drop measurably in the same quarter.",
+      "source": "Interactive Brokers Group, Inc. FY2025 Form 10-K (filed Feb 27, 2026) & IBKR global market access disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "ICE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "IBKR routes US equities, options, and global futures/fixed income orders to Intercontinental Exchange venues (including NYSE, NYSE Arca, and ICE Futures) and clears via ICE clearinghouses.",
+      "revenue_exposure": "unknown (part of IBKR's $420M FY2025 execution, clearing and distribution fees)",
+      "strength": "critical",
+      "hypothesis": "If ICE alters NYSE equity/options maker-taker fee schedules or liquidity rebates, then IBKR's net execution, clearing and distribution fees as a percentage of commissions will shift within 1-2 quarters.",
+      "source": "Interactive Brokers Group, Inc. FY2025 Form 10-K (filed Feb 27, 2026) & IBKR SEC Rule 606 reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "NDAQ",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "IBKR routes US equity and options orders to Nasdaq exchanges (NASDAQ, BX, PSX, NOM) and licenses real-time Nasdaq market data feeds for client trading terminals.",
+      "revenue_exposure": "unknown (part of IBKR's $420M FY2025 execution, clearing and distribution fees)",
+      "strength": "critical",
+      "hypothesis": "If Nasdaq equity/options market volumes surge 20% YoY, then IBKR's commission revenues and exchange liquidity rebates will increase concurrently in that quarter.",
+      "source": "Interactive Brokers Group, Inc. FY2025 Form 10-K (filed Feb 27, 2026) & IBKR SEC Rule 606 reports",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CBOE",
+      "direction": "buys_from",
+      "type": "other",
+      "what": "IBKR routes US options and equities orders to Cboe exchanges (Cboe Options, BZX, EDGX) and Cboe Europe, while consuming Cboe market data feeds.",
+      "revenue_exposure": "unknown (part of IBKR's $420M FY2025 execution, clearing and distribution fees)",
+      "strength": "strong",
+      "hypothesis": "If Cboe Global Markets experiences a sustained surge in SPX/VIX index options volume, then IBKR's options contract volume and commission revenue will rise in the same reporting quarter.",
+      "source": "Interactive Brokers Group, Inc. FY2025 Form 10-K (filed Feb 27, 2026) & IBKR market center disclosures",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "VIRT",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Virtu Americas LLC acts as an OTC wholesale market maker receiving non-directed IBKR Lite retail equity and options order flow in exchange for payment for order flow (PFOF).",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If SEC regulation restricts or bans payment for order flow on zero-commission retail orders, then IBKR's PFOF revenue from wholesalers like Virtu will decline within 1-2 quarters of implementation.",
+      "source": "Interactive Brokers SEC Rule 606 Quarterly Order Routing Reports (2025-2026) & FY2025 Form 10-K",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "C",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Citibank, N.A. holds segregated client cash deposits and participates as a program bank in IBKR's FDIC Insured Bank Deposit Sweep Program (up to $246,500 per bank).",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Citibank's credit rating is downgraded below investment grade or clients opt out of Citibank in the sweep portal, then IBKR will reallocate swept client cash balances to other program banks within 30 days.",
+      "source": "Interactive Brokers Financial Strength & Insured Bank Deposit Sweep Program disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "JPM",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "JPMorgan Chase Bank, N.A. serves as a depository and custodial banking partner holding client cash balances and participating in IBKR's Insured Bank Deposit Sweep Program.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If US short-term interest rates fall by 100 bps, then yields on IBKR's client cash balances held across partner banks like JPMorgan Chase will compress net interest income within 1 quarter.",
+      "source": "Interactive Brokers Financial Strength & Insured Bank Deposit Sweep Program disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "EQIX",
+      "direction": "buys_from",
+      "type": "networking",
+      "what": "IBKR maintains points of presence in Equinix data centers (such as NY4/NY5 in Secaucus, Zurich, and Hong Kong) to enable low-latency direct cross-connects for institutional and algorithmic clients.",
+      "revenue_exposure": "unknown",
+      "strength": "strong",
+      "hypothesis": "If Equinix experiences a major power or network outage at its NY4/NY5 campus, then institutional API order routing latency and connectivity to IBKR's US servers will degrade immediately until traffic fails over to backup sites.",
+      "source": "Interactive Brokers Connectivity & Colocation Documentation (2025-2026) & FY2025 Form 10-K",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "COIN",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "IBKR offers eligible clients access to CFTC-regulated Nano Bitcoin and Nano Ethereum futures via Coinbase Derivatives, while also competing with Coinbase Advanced in spot crypto.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Coinbase Derivatives launches new CFTC-regulated retail crypto futures contracts and IBKR lists them, then IBKR's crypto derivatives trading volume will increase within 1-2 quarters.",
+      "source": "Interactive Brokers Crypto & Futures Product Disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "CRCL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "IBKR integrated Circle's USDC stablecoin (via Zero Hash) for 24/7 retail account funding starting in late 2025/January 2026 and two-way withdrawals in mid-2026.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If USDC experiences a severe de-pegging event or regulatory restriction on stablecoin settlement, then IBKR will suspend 24/7 USDC funding and conversion within 24 hours.",
+      "source": "Interactive Brokers Stablecoin Funding Announcements (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "PYPL",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "IBKR added PayPal's PYUSD stablecoin in 2026 (via Zero Hash) to enable 24/7 instant client account deposits and withdrawals with automated USD conversion.",
+      "revenue_exposure": "unknown",
+      "strength": "weak",
+      "hypothesis": "If PayPal expands PYUSD adoption among international retail traders, then IBKR's non-wire 24/7 account funding share will grow over the subsequent 2-4 quarters.",
+      "source": "Interactive Brokers Stablecoin Funding Announcements (2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "V",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "In October 2025, IBKR partnered with Visa to launch the Karta Visa Infinite charge card, allowing eligible global clients to spend directly against their IBKR accounts with zero FX fees.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If IBKR expands Karta Visa Infinite eligibility to additional international jurisdictions, then IBKR's client retention and cash-management asset stickiness will improve over the following 4 quarters.",
+      "source": "Interactive Brokers Karta Visa Card Launch Disclosures (October 2025)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "SPGI",
+      "direction": "buys_from",
+      "type": "licensing",
+      "what": "IBKR licenses S&P Dow Jones market data and news/index feeds for its trading platforms, and IBKR joined the S&P 500 index on August 28, 2025.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If S&P Global raises index and market data licensing fees for broker-dealers, then IBKR's market data distribution costs will increase within 1-2 quarters.",
+      "source": "Interactive Brokers S&P 500 Inclusion Press Release (Aug 2025) & Platform Market Data Disclosures",
+      "confidence": "medium"
+    },
+    {
+      "counterparty": "SCHW",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Charles Schwab competes directly with IBKR for US retail investors and registered investment advisors (RIAs), where IBKR targets Schwab's custody share via multi-custodial integrations and lower margin rates.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "critical",
+      "hypothesis": "If Schwab cuts margin lending rates by 100 bps or matches IBKR's FX conversion spreads, then IBKR's net new RIA and margin-loan account growth will decelerate within 2 quarters.",
+      "source": "Interactive Brokers 2026 Earnings Calls & FY2025 Form 10-K Item 1 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "HOOD",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Robinhood competes with IBKR for active retail traders in US equities, options, crypto, and European investing, where IBKR contrasts its real-share 24/5 access against Robinhood's derivative stock tokens.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Robinhood expands low-cost international margin and options access in Europe and Asia, then IBKR's retail account growth rate in those regions will face measurable pressure within 2-4 quarters.",
+      "source": "Interactive Brokers 2025-2026 Earnings Calls & FY2025 Form 10-K Item 1 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "MS",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Morgan Stanley (via E*TRADE and its institutional/wealth units) competes with IBKR for active derivatives traders, high-net-worth individuals, and prime brokerage clients.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "strong",
+      "hypothesis": "If Morgan Stanley's E*TRADE significantly lowers options contract and margin rates for active traders, then IBKR's US active-trader market share growth will slow within 2 quarters.",
+      "source": "Interactive Brokers FY2025 Form 10-K Item 1 (Competition)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "WFC",
+      "direction": "partners_with",
+      "type": "other",
+      "what": "Wells Fargo Bank, N.A. (outside tracked universe) is a named depository and program bank in IBKR's Insured Bank Deposit Sweep Program holding client cash balances.",
+      "revenue_exposure": "unknown",
+      "strength": "moderate",
+      "hypothesis": "If Wells Fargo exits IBKR's bank deposit sweep priority list, then IBKR's maximum per-account FDIC sweep capacity ($5M individual) could tighten unless replaced by another program bank within 1 quarter.",
+      "source": "Interactive Brokers Financial Strength & Insured Bank Deposit Sweep Program disclosures (2025-2026)",
+      "confidence": "high"
+    },
+    {
+      "counterparty": "FUTU",
+      "direction": "competes_with",
+      "type": "competitor",
+      "what": "Futu Holdings (Moomoo, outside tracked universe) is a major Nasdaq-listed online brokerage competing head-to-head with IBKR for international retail and APAC cross-border trading market share.",
+      "revenue_exposure": "not applicable (competitor)",
+      "strength": "moderate",
+      "hypothesis": "If Futu aggressively discounts US equity/options commissions and margin rates in Singapore, Hong Kong, and Japan, then IBKR's APAC retail DARTs growth will moderate within 2 quarters.",
+      "source": "Interactive Brokers FY2025 Form 10-K Item 1 (Competition) & 2025-2026 brokerage market analyses",
+      "confidence": "medium"
+    }
+  ],
+  "customer_concentration_note": "Per IBKR's FY2025 Form 10-K (filed February 27, 2026), no single customer represented more than 2% of commissions in 2025 (consistent with FY2024). IBKR's $6,205M net revenues are broadly diversified across individual investors, hedge funds, proprietary trading groups, RIAs, and introducing brokers.",
+  "key_risks": [
+    "Interest rate sensitivity: A large portion of IBKR's net revenues comes from net interest income on margin loans and segregated client cash; Fed and global rate cuts directly compress net interest margins.",
+    "Exchange, clearinghouse, and third-party infrastructure dependencies: IBKR routes across 170+ market centers and relies on major exchanges/CCPs (CME, ICE, Nasdaq, Cboe), colocation hubs (Equinix), and third-party crypto custodians (Zero Hash, Paxos), exposing it to outages, fee hikes, and counterparty/cyber risks.",
+    "Regulatory and market-structure changes: Potential restrictions on payment for order flow (affecting IBKR Lite), margin/leverage rules, or crypto/prediction-market (ForecastEx) regulations across 40+ countries.",
+    "Intense multi-tier competition: Zero-commission retail brokers (Schwab, Robinhood), global wealth platforms (Morgan Stanley/E*TRADE), and APAC cross-border fintechs (Futu) compete aggressively on pricing, UI, and advisor custody."
+  ],
+  "_meta": {
+    "model": "gemini-4-hydrogen-medium",
+    "researched_at": "2026-12-31T00:45:10",
+    "seconds": 63
+  }
+}
